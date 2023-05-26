@@ -2,8 +2,8 @@
 
 ## IMP White Papers
 * [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* ProtocolBuffers 
-* BigTable
+* [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* ProtocolBuffers
 * Thrift
 * Hadoop
 * REST API
