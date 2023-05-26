@@ -58,6 +58,20 @@ Welcome to the turbo-guide wiki!
 * Quality
 * statistics
 
+## R-6 Agile and Devops
+### Agile
+* CSM
+* CSPO
+* SAFE
+### JIRA
+* Basics
+* JQL
+* Admin
+### Devops
+* Github
+* Maven
+* Jenkins
+* Docker
 
 
 ## R-7 I
@@ -73,10 +87,23 @@ Welcome to the turbo-guide wiki!
 * Guesstimation
 ### Domain
 * System Design
+* OOAD
+* DB Design
+* DSA
 * Magento
 * AWS cloud
-* DSA
 
+## R-8 P Finance
+### Income Tax
+### CFP
+* Basics
+* Revision
+* Advanced
+* Case Study
+### ETW
+* ETW articles
+* P Fin I
+* P Fin U
 
 
 
