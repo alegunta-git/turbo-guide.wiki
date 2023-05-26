@@ -61,9 +61,9 @@
 * C C++ 
 
 ## Front-End tech	
-HTML5  
-CSS  
-Jquery
+* HTML5  
+* CSS  
+* Jquery
 
 ## Web Frameworks
 * Ruby on Rails   
