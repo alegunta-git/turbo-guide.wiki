@@ -102,6 +102,13 @@ Welcome to the turbo-guide wiki!
 * Case Study
 ### ETW
 * ETW articles
+* * Uma S 
+* * Dhirendra
+* * Rule of Thumb
+* * wk Qs
+* * MF List
+* * Tax Qs
+* * CFP Case Study
 * P Fin I
 * P Fin U
 
