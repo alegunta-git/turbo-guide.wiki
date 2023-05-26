@@ -1,7 +1,7 @@
 
 
 ## IMP White Papers
-* MapReduce[link](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
 * ProtocolBuffers 
 * BigTable
 * Thrift
