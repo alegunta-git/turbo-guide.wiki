@@ -13,9 +13,17 @@
 
 ## Utils
 * File Explorer
+* Evernote
+* Onenote
 * Notepad 
 * Notepad++
 * MS paint
 * Snipit
 * Adobe Reader
+* Adobe Digital edition
+* Apple Books
 * Greenshot 
+* ilovepdf
+* iloveimg
+
+
