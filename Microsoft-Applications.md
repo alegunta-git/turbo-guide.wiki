@@ -25,5 +25,7 @@
 * Greenshot 
 * ilovepdf
 * iloveimg
+* GIMP
+* IrfanView
 
 
