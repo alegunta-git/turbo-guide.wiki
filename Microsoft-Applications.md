@@ -1,6 +1,6 @@
 ## Operating System
-Windows 10
-Windows 11 
+* Windows 10
+* Windows 11 
 
 ## MS Office 
 * Onenote
