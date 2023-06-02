@@ -35,8 +35,12 @@
 * Translate
 * Classroom
 * Blogger
+* Chromedev
+* G Analytics
 
 
-
-
-
+## Chrome Extensions
+* Linkclump 
+* ShortKeys
+* Copy Tables
+* GetThemAll
