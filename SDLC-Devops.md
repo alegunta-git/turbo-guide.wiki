@@ -5,13 +5,15 @@
 
 ## Requirements	
 * [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* Requirements Patterms
-* WSR Deck
+* Requirements Patterns
 
 ## Design
-* WBS
-* Estimations
-* WSR Deck
+* FE : UI Patterns (web) 
+* FE : Mobile Patterns
+* Code : Design Patterns ( GoF)
+* API : Guidelines
+* BE : DB Models OLTP , DWBI
+* BE : Effective SQL/Perf Tuning , 
 
 
 ## Coding
