@@ -1,46 +1,53 @@
 ## Browser
 * Chrome
-* Firefox 
 * Edge
-* Vivaldi/Brave/Opera
+* Firefox 
 
 ## Search
-* G Search
 * Duck Duck bangs
+* G Search / G Voice Search /G Image Search
+* Lens
 * Bing
-* SEO 
+
+## Dev
+* Chromedev
 
 ## Core Apps
-* youtube
-* G calendar
-* G Keep(Notes)
 * G Drive (Storage)
-* G gmail
-* G Lens
-* G Finance
+* G Calendar
+* G Keep(Notes)
+* Gmail
+* Photos
 
-## Office
+## G Suite
 * Docs
 * Sheets 
 * Slides
 
-## Utils
-* News
-* maps
-* books
-* Scholar
-* Photos
+## SEO
 * Adwords
 * Shopping
-* Translate
-* Classroom
-* Blogger
-* Chromedev
 * G Analytics
 
+## Products
+* Youtube
+* G Finance
+* G News
+* G maps
+* Translate
+
+## Edu
+* books
+* Classroom
+* Blogger
+* Scholar
 
 ## Chrome Extensions
 * Linkclump 
-* ShortKeys
+* AutoCopy
+* Adblock for youtube
+* Context Menu search
 * Copy Tables
 * GetThemAll
+* ShortKeys
+
