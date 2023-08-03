@@ -1,11 +1,11 @@
 
-## Project Management	
-* WBS
-* Estimations
+## Project Management : 
+* WBS , Estimations , Roadmap
 
 ## Requirements	
 * [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * Requirements Patterns
+* Use Case , User Stories
 
 ## Design
 * FE : UI Patterns (web) 
@@ -14,7 +14,6 @@
 * API : Guidelines
 * BE : DB Models OLTP , DWBI
 * BE : Effective SQL/Perf Tuning , 
-
 
 ## Coding
 * Coding guidelines
@@ -25,37 +24,16 @@
 * Test Scenarios
 * [Test Cases](https://onecore.net/archives)
 
-
-## ALM	
-* JIRA
-
-## Build
-* Maven 
-
-## CICD	
-* Jenkins
-
-## Code Configuration	
-* Chef
-* Puppet
-* Ansible
-
-## Container	
-* Docker
-
-## Orchestration	
-* Kubernetes
-
-## Unit Testing	
-* Junit
-
-## Test Automation Framework	
-* Selenium
-* Playwright
-* Katalon
-
-## RPA	
-* UI Path
-* RPA
+## Devops
+* ALM : JIRA , TFS
+* Unit Testing : Junit
+* Configuration Mgmt  : Git , Github
+* Build : Maven 
+* CICD : Jenkins
+* Code Configuration : Chef , Puppet , Ansible
+* Deployment : Docker
+* Orchestration	: Kubernetes
+* Test Automation : Selenium , Playwright , SOAP/Postman
+* RPA : UI Path
 
 
