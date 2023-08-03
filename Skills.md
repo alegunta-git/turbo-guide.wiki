@@ -1,20 +1,24 @@
 
+## Prog Lang	
+* Javascript , NodeJS 
+* Java  , Python 
+* Ruby , PHP
+* Scala , C C++ 
 
-## IMP White Papers
-* [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* ProtocolBuffers
-* Thrift
-* Hadoop
-* REST API
+## Front-End tech	
+* HTML5  
+* CSS  
+* Jquery
 
+## Web Frameworks
+* Ruby on Rails   
+* React , Angular
+* Django	 
 
-## Adv Tech	
-* Big Data   
-* Machine Learning 
-* NLP 
-* Computer Vision 
-* Chat GPT
+## Java Frameworks	
+* Spring  
+* Struts 
+* Hibernate 
 
 ## Mobile	
 * IOS  
@@ -23,7 +27,6 @@
 ## Cloud	
 * AWS  
 * Azure
-* Heroku  
 * GCP
 
 ## CRM	
@@ -50,31 +53,6 @@
 * Stripe
 * Dropbox
 
-## Prog Lang	
-* Javascript  
-* NodeJS 
-* Java  
-* Python 
-* Ruby
-* PHP
-* Scala
-* C C++ 
-
-## Front-End tech	
-* HTML5  
-* CSS  
-* Jquery
-
-## Web Frameworks
-* Ruby on Rails   
-* React
-* Django	 
-
-## Java Frameworks	
-* Spring  
-* Struts 
-* Hibernate 
-
 ## WebServer	
 * Apache  
 * IIS  
@@ -89,15 +67,16 @@
 * Redis  
 * S3
 
+## Big Data	
+* Hadoop , HDFS , Map Reduce 
+* Spark , Storm , Scoop
+* Hive , HBase , Tableau  
+
 ## Database	
 * MySQL
+* SQL lite
 * Oracle
-* postgres 
 * MS SQL server 
-
-## Networking	
-* HTTPS  
-* TCPIP  
 
 ## Operating System	
 * Windows  
@@ -105,16 +84,20 @@
 * Unix 
 * Linux 
 
+## Networking	
+* HTTPS  
+* TCPIP  
 
-## Big Data	
-* Hadoop  
-* Map Reduce 
-* HDFS  
-* Spark 
-* Storm  
-* Kafka  
-* Hive 
-* HBase
-* Tableau  
-* Scoop
+## Adv Tech	
+* Big Data   
+* Machine Learning 
+* NLP 
+* Computer Vision 
 
+## IMP White Papers
+* [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* ProtocolBuffers
+* Thrift
+* Hadoop
+* REST API (https://www.restapitutorial.com/)
