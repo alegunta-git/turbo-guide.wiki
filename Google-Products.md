@@ -1,44 +1,28 @@
 ## Browser
 * Chrome
+* Chromedev
 * Edge
 * Firefox 
 
 ## Search
 * Duck Duck bangs
-* G Search / G Voice Search /G Image Search
-* Lens
-* Bing
+* G Search / G Image Search / Lens Search / G Voice Search
+* Bing Search
 
-
-
-
-
-## Dev
-* Chromedev
-
-## Core Apps
-* G Drive (Storage)
+## G Core Apps
+* Youtube
 * G Calendar
 * G Keep(Notes)
+* G Drive (Storage)
 * Gmail
-* Photos
-
-## G Suite
-* Docs
-* Sheets 
-* Slides
-
-## SEO
-* Adwords
-* Shopping
-* G Analytics
-
-## Products
-* Youtube
+* G Photos
 * G Finance
 * G News
 * G maps
 * Translate
+* Books
+* Blogger
+* Scholar
 
 ## MS Office Core 
 * Onenote
@@ -46,7 +30,7 @@
 * Powerpoint
 * Word
 
-## Office Others
+## MS Office Others
 * Outlook
 * Project
 * Visio
@@ -75,17 +59,6 @@
 * iloveimg
 * Evernote
 
-
-## Operating System
-* Windows 10
-* Windows 11 
-
-## Edu
-* books
-* Classroom
-* Blogger
-* Scholar
-
 ## Chrome Extensions
 * Linkclump 
 * AutoCopy
@@ -95,3 +68,13 @@
 * GetThemAll
 * ShortKeys
 
+## G Suite
+* Docs
+* Sheets 
+* Slides
+* SEO : Adwords / Shopping / G Analytics
+
+
+## Operating System
+* Windows 10
+* Windows 11 
