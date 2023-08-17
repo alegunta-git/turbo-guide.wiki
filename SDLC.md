@@ -16,16 +16,16 @@
   * UI Patterns
   * Web Patterns
   * Mobile Patterns  
-* Code
+* Design Patterns
   * Design Patterns GOF 
   * Design Patterns Cloud Integration / EAI
+* Code
   * Coding guidelines
   * Dev Interview Qs 
 * API
   * API Design
-* Back End /DB
-  * OLTP
-  * OLAP/DWBI
+* Back End 
+  * DB Schema : OLTP , DWBI 
   * Effective SQL/Perf Tuning , 
 
 ## Testing
