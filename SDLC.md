@@ -28,6 +28,21 @@
   * DB Schema : OLTP , DWBI 
   * Effective SQL/Perf Tuning , 
 
+
+## System Design Basics
+*  SD Basics
+*  Key chars of Dist System
+*  Load Balancing
+*  Caching
+*  Data Partition
+*  Indexes
+*  Proxies
+*  Redundancy & Replication
+*  SQL vs NOSQL
+*  CAP theorem
+*  Consistency hashing
+*  Long-Polling vs WebSockets vs Server-Sent Events
+
 ## Testing
 * Test Plans
 * Test Scenarios
