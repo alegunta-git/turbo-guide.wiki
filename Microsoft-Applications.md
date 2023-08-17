@@ -5,19 +5,21 @@
 * Powerpoint
 * Word
 
-## MS Office Others
+## Office Others
 * Outlook
 * Project
 * Visio
 
-
-
-## Utils
+## Windows Utils
 * File Explorer
+* MS paint
+* Snipit
+* MS Photo
+* 7 Zip
 * Notepad 
 * Notepad++
 
-## PDF and ebook Reader
+## ebook Reader
 * Adobe Reader
 * Adobe Digital edition
 * Apple Books
@@ -25,18 +27,14 @@
 ## Image
 * GIMP
 * IrfanView
-* MS paint
-* Snipit
 * Greenshot 
 
-## Note taking
-* Evernote
-
-## Cloud based Utils
+## Cloud Utils
 * ilovepdf
 * iloveimg
+* Evernote
+
 
 ## Operating System
 * Windows 10
 * Windows 11 
-
