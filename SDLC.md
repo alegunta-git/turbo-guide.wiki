@@ -1,23 +1,33 @@
 
 ## Project Management : 
-* WBS , Estimations , Roadmap
+* Roadmap
+* Estimations
+* WBS
 
 ## Requirements	
 * [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * Requirements Patterns
-* Use Case , User Stories
+* Use Case
+* User Stories
 
 ## Design
-* FE : UI Patterns (web) 
-* FE : Mobile Patterns
-* Code : Design Patterns ( GoF)
-* API : Guidelines
-* BE : DB Models OLTP , DWBI
-* BE : Effective SQL/Perf Tuning , 
+* Front End
+* > Design Interfaces 2e 
+* > UI Patterns
+* > Web Patterns
+* > Mobile Patterns
+* Code
+* > Design Patterns GOF 
+* > Design Patterns Cloud Integration / EAI
+* > Coding guidelines
+* > Dev Interview Qs 
 
-## Coding
-* Coding guidelines
-* Dev Interview
+* API
+* > API Design
+* Back End /DB
+* > OLTP
+* > OLAP/DWBI
+* > Effective SQL/Perf Tuning , 
 
 ## Testing
 * Test Plans
