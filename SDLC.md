@@ -46,3 +46,10 @@
 * RPA : UI Path
 
 
+## White Papers
+* [REST API](https://www.restapitutorial.com/)
+* [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* ProtocolBuffers
+* Thrift
+* Hadoop
