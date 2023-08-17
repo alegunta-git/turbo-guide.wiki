@@ -6,13 +6,15 @@
   * Scala , C C++ 
 
 ## Front-End tech	
-  * FE :  HTML5 , CSS , Jquery , Javascript
-  * Web Frameworks : React , Angular , Ruby on Rails  , Django	 
+  * FE :  HTML5 , CSS , Jquery , Javascript , JSON
+  * Web Frameworks : React , Angular , NodeJS ,  Ruby on Rails  , Django	 
 
-## Java Frameworks	
-* Spring  
-* Struts 
-* Hibernate 
+## Microservices	
+
+## API Integration	
+  * Integration : Facebook  , Twitter  , Google Maps 
+  * Others : Parse , Stripe , Dropbox
+  * REST API
 
 ## Mobile	
   * IOS  
@@ -23,40 +25,33 @@
   * Azure
   * GCP
 
+## eCommerce	
+  * Magento
+
 ## CRM	
   * Salesforce 
   * open CRM
-
-## eCommerce	
-  * Magento
 
 ## Search	
   * Elastic Search  
   * Solr
   * Lucene
 
-## Microservices	
-
-## API Integration	
-  * Integration : Facebook  , Twitter  , Google Maps 
-  * Others : Parse , Stripe , Dropbox
-
-## WebServer	
-  * Apache / Tomcat / IIS 
-
 ## Messaging	
   * AMPQ 
   * Kafka
 
-## Storage/Caching	
+## WebServer	
+  * Apache / Tomcat / IIS 
+
+## Storage/Caching / NoSQL DB
   * MongodB 
   * Redis  
   * S3
 
 ## Database	
-  * MySQL
-  * SQL lite
-  * Oracle
+  * MySQL , SQL lite
+  * Oracle 
   * MS SQL server 
 
 ## Operating System	
@@ -69,6 +64,11 @@
   * HTTPS  
   * TCPIP  
 
+## Java Frameworks	
+* Spring  
+* Struts 
+* Hibernate 
+
 ## Adv Tech	
   * Big Data   
   * Machine Learning 
@@ -80,11 +80,3 @@
   * Spark , Storm , Scoop
   * Hive , HBase , Tableau  
 
-
-## White Papers
-* [REST API](https://www.restapitutorial.com/)
-* [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* ProtocolBuffers
-* Thrift
-* Hadoop
