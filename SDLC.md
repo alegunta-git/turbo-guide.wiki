@@ -12,15 +12,15 @@
 
 ## Design
 * Front End
-* > Design Interfaces 2e 
-* > UI Patterns
-* > Web Patterns
-* > Mobile Patterns
+* Design Interfaces 2e 
+* UI Patterns
+* Web Patterns
+* Mobile Patterns
 * Code
-* > Design Patterns GOF 
-* > Design Patterns Cloud Integration / EAI
-* > Coding guidelines
-* > Dev Interview Qs 
+* Design Patterns GOF 
+* Design Patterns Cloud Integration / EAI
+* Coding guidelines
+* Dev Interview Qs 
 
 * API
 * > API Design
