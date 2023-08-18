@@ -18,9 +18,9 @@ Welcome to the turbo-guide wiki!
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 
 ## github dev sites
-[Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan)
-[Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook)
-[Free for Dev](https://github.com/ripienaar/free-for-dev)
+[Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+[Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/) 
+[Free for Dev](https://github.com/ripienaar/free-for-dev/)
 
 
 ## github pdm sites
