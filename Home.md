@@ -19,9 +19,8 @@ Welcome to the turbo-guide wiki!
 
 ## github dev sites
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/) 
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
-
 
 ## github pdm sites
 * [Open PDM](https://github.com/ProductHired/open-product-management)
