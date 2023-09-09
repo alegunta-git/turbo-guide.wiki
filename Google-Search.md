@@ -31,6 +31,8 @@
 * youtube videos , context terms , images "electric motor" motorcycle diagram
 * tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
 * Google Advanced Search , this word or phrase : iphone 15 , Site : https://www.theverge.com
+* Dorks  intitle:index.of?pdf  java complete reference
+
 
 
  
