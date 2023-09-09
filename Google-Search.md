@@ -73,10 +73,7 @@ Search   operator | What   it does | Example
 |Topic       | Example      |
 --           |  ---          |
 |Word Order  | Who / a who /  the who , blue sky or sky blue, #hashtag  @dmrusell         |
-|SERP        | suggestions as you type , Oranges - related searches , sagittarria - web images videos news shopping
-resume - web , images , related searches ,  title URL link
-automatic import licenses ( people also ask) , argentina automatic import license
-reviews "space.com" , who owns zagat |
+|SERP        | suggestions as you type , Oranges - related searches , sagittarria : web images videos news shopping / resume : web , images , related searches ,  title URL link , automatic import licenses ( people also ask) , argentina automatic import license , reviews "space.com" , who owns zagat |
 
 
 
