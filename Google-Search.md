@@ -70,6 +70,10 @@ Search   operator | What   it does | Example
 |source: | Search   for results  in Google News. | apple   source:the_verge|
 
 
+|Topic       | Example      |
+--           |  ---          |
+|Word Order  | Who / a who /  the who , blue sky or sky blue, #hashtag  @dmrusell              |
+
 
 
 
