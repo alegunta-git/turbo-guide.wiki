@@ -7,7 +7,11 @@
 * Test Automation : Selenium , Playwright , SOAP/Postman
 
 ### Agile 
-* Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
+* SM , PO , Team , Sprints , Velocity , Timeboxing , Release Plan ,MVP , MMF ,
+* Sprint Planning , Sprint Review , Sprint Demo , Daily Standup , Estimation(Story Points),Capacity
+* Backlog (Product/Sprint) refinement , Epics , User Stories (INVEST) ,User Story Mapping , Acceptance Criteria 
+* Burn down chart , TDD , BDD , FDD Scrum Board , DoD , DOR ,Dependency , Impediment ,
+* Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , , Personas ,Spike
 
 ### Design 
 * Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
