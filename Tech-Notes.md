@@ -4,15 +4,33 @@
 * PM : WBS, Estimations
 * Requirements : Req Patterns/Documents / User Stories Dev 
 * Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
+* System Design : Load Balancing , Caching , Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
 * Development : 
 * Testing : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing
 * Test Automation : Selenium , Playwright , SOAP/Postman
 
-### CICD 
-* System Design : Load Balancing , Caching , Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL
-* Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
-* Devops : JIRA , TFS , Build : Maven , Junit , Jenkins , Git,Github , Deployment : Docker / Kubernetes /Chef , Puppet , Ansible 
 
+### Software Components
+* Devops : JIRA , TFS , Build : Maven , Junit , Jenkins , Git,Github , Deployment : Docker / Kubernetes /Chef , Puppet , Ansible 
+* Programming Languages : Javascript , NodeJS, Java  , Python ,  Ruby , PHP , Scala , C C++ 
+* Front End : HTML5 , CSS , Jquery , Javascript , JSON
+* Web Frameworks : React , Angular , NodeJS ,  Ruby on Rails  , Django	
+* Java Frameworks : Spring  ,  Struts , Hibernate 
+* API : Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)
+* Mobile : IOS, Android
+* ecommerce : magento 
+* CRM : Salesforce , open CRM
+* Microservices:
+* Messaging  : AMPQ , Kafka
+* Search : Elastic Search  ,  Solr , Lucene
+* Webserver : Apache , Tomcat , IIS
+* Database : MySQL , SQL lite , Oracle ,MS SQL server 
+* Storage/Caching / NoSQL DB :  MongodB ,  Redis  ,  S3
+* Cloud : AWS , Azure , GCP 
+* Operating system : windows , macos , unix , linux
+* Networking : HTTPS , TCPIP
+* Adv Tech : Big Data , Machine Learning , NLP , Computer Vision 
+* Big Data :  Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  
 
 
 
