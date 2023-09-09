@@ -34,4 +34,7 @@
 
 
 
+### Software Applications
+* Browser : Chrome , Chromedev , Edge , Firefox 
+* Search : Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search
 
