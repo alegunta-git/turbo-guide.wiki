@@ -18,7 +18,7 @@
 * System Design : Load Balancing , Caching , Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
 
 ### Software Components
-* Devops : JIRA , TFS , Build : Maven , Junit , Jenkins , Git,Github , Deployment : Docker / Kubernetes /Chef , Puppet , Ansible 
+* Devops : JIRA , TFS , Build : Maven , Junit , Jenkins , Git(hub), Deployment : Docker/Kubernetes/Chef, Ansible 
 * Programming Languages : Javascript , NodeJS, Java  , Python ,  Ruby , PHP , Scala , C C++ 
 * Front End : HTML5 , CSS , Jquery , Javascript , JSON
 * Web Frameworks : React , Angular , NodeJS ,  Ruby on Rails  , Django	
