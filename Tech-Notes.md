@@ -37,4 +37,7 @@
 ### Software Applications
 * Browser : Chrome , Chromedev , Edge , Firefox 
 * Search : Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search
+* Chrome Extensions : Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys
+* Image : GIMP , IrfanView , Greenshot 
+* Cloud Utils : ilovepdf , iloveimg , Evernote
 
