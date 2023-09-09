@@ -1,14 +1,17 @@
 
-
 ### SDLC 
 * PM : WBS, Estimations
 * Requirements : Req Patterns/Documents / User Stories Dev 
-* Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
-* System Design : Load Balancing , Caching , Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
 * Development : 
 * Testing : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing
 * Test Automation : Selenium , Playwright , SOAP/Postman
 
+### Agile 
+* Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
+
+### Design 
+* Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
+* System Design : Load Balancing , Caching , Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
 
 ### Software Components
 * Devops : JIRA , TFS , Build : Maven , Junit , Jenkins , Git,Github , Deployment : Docker / Kubernetes /Chef , Puppet , Ansible 
@@ -31,7 +34,6 @@
 * Networking : HTTPS , TCPIP
 * Adv Tech : Big Data , Machine Learning , NLP , Computer Vision 
 * Big Data :  Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  
-
 
 
 ### Software Applications
