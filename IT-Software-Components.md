@@ -1,82 +1,23 @@
 
-## Prog Lang	
-  * Javascript , NodeJS 
-  * Java  , Python 
-  * Ruby , PHP
-  * Scala , C C++ 
+### Software Components
+* Programming Languages : Javascript , NodeJS, Java  , Python ,  Ruby , PHP , Scala , C C++ 
+* Front End : HTML5 , CSS , Jquery , Javascript , JSON
+* Web Frameworks : React , Angular , NodeJS ,  Ruby on Rails  , Django	
+* Java Frameworks : Spring  ,  Struts , Hibernate 
+* API : Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)
+* Mobile : IOS, Android
+* ecommerce : magento 
+* CRM : Salesforce , open CRM
+* Microservices:
+* Messaging  : AMPQ , Kafka
+* Search : Elastic Search  ,  Solr , Lucene
+* Webserver : Apache , Tomcat , IIS
+* Database : MySQL , SQL lite , Oracle ,MS SQL server 
+* Storage/Caching / NoSQL DB :  MongodB ,  Redis  ,  S3
+* Cloud : AWS , Azure , GCP 
+* Operating system : windows , macos , unix , linux
+* Networking : HTTPS , TCPIP
+* Adv Tech : Big Data , Machine Learning , NLP , Computer Vision 
+* Big Data :  Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  
 
-## Front-End tech	
-  * FE :  HTML5 , CSS , Jquery , Javascript , JSON
-  * Web Frameworks : React , Angular , NodeJS ,  Ruby on Rails  , Django	 
-
-## Microservices	
-
-## API Integration	
-  * Integration : Facebook  , Twitter  , Google Maps 
-  * Others : Parse , Stripe , Dropbox
-  * REST API
-
-## Mobile	
-  * IOS  
-  * Android
-
-## Cloud	
-  * AWS  
-  * Azure
-  * GCP
-
-## eCommerce	
-  * Magento
-
-## CRM	
-  * Salesforce 
-  * open CRM
-
-## Search	
-  * Elastic Search  
-  * Solr
-  * Lucene
-
-## Messaging	
-  * AMPQ 
-  * Kafka
-
-## WebServer	
-  * Apache / Tomcat / IIS 
-
-## Storage/Caching / NoSQL DB
-  * MongodB 
-  * Redis  
-  * S3
-
-## Database	
-  * MySQL , SQL lite
-  * Oracle 
-  * MS SQL server 
-
-## Operating System	
-  * Windows  
-  * macOS  
-  * Unix 
-  * Linux 
-
-## Networking	
-  * HTTPS  
-  * TCPIP  
-
-## Java Frameworks	
-* Spring  
-* Struts 
-* Hibernate 
-
-## Adv Tech	
-  * Big Data   
-  * Machine Learning 
-  * NLP 
-  * Computer Vision 
-
-## Big Data	
-  * Hadoop , HDFS , Map Reduce 
-  * Spark , Storm , Scoop
-  * Hive , HBase , Tableau  
 
