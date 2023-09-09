@@ -37,9 +37,17 @@
 
 
 ### Software Applications
+* MS Office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio
+* Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad , Notepad++
+* Image : GIMP , IrfanView , Greenshot 
+* ebook Reader : Adobe Reader , Digital edition , Apple Books
+
 * Browser : Chrome , Chromedev , Edge , Firefox 
 * Search : Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search
 * Chrome Extensions : Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys
-* Image : GIMP , IrfanView , Greenshot 
 * Cloud Utils : ilovepdf , iloveimg , Evernote
 
+* G Search , Chrome , Youtube |  G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos
+* G Finance , G News , G maps , Translate , Books , Blogger , Scholar
+* Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics
+* Operating System : Windows 10 / 11
