@@ -1,5 +1,9 @@
 ### Web Apps  
 * Chrome : Manage Search Engines , Print custom Pages , Ctrl click ,Cast Tabs
 * Extensions : adblock , linkclump , screen castify, copy tables , context menu search
-* DDG : bangs 
 
+### DDG Bangs
+* news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
+* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
+* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
+* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
