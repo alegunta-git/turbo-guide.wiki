@@ -16,6 +16,23 @@
 * Where terms appear (anywhere , title , text , links , URL ) of the page
 * food joints 110033
 * Wikipedia - references , talk page
+
+
+<html>
+<body>
+<!--StartFragment-->
+
+rator | What it does | Example
+-- | -- | --
+“ ” | Search for results that mention a word or phrase. | “steve jobs”
+OR | Search for results related to X or Y. | jobs OR gates
+\| | Same as OR: | jobs \| gates
+AND | Search for results related to X and Y. | jobs AND gates
+- | Search for results that don’t mention a word or phrase. | jobs -a
+
+<!--EndFragment-->
+</body>
+</html>
 * Terminology - define term , childhood * obesity , apraxia * treatment
 * Language of the Domain - domain glossary , domain dictionary
 * special content - domain database , site:wikipedia.org domain database  Category
@@ -37,3 +54,38 @@
 
  
 
+rator
+
+What it does
+
+Example
+
+“ ”
+
+Search for results that mention a word or phrase.
+
+[“steve jobs”](https://www.blogger.com/blog/post/edit/1882019388501619639/4238561947129176395#)
+
+OR
+
+Search for results related to X or Y. 
+
+[jobs OR gates](https://www.blogger.com/blog/post/edit/1882019388501619639/4238561947129176395#)
+
+|
+
+Same as OR:
+
+[jobs | gates](https://www.blogger.com/blog/post/edit/1882019388501619639/4238561947129176395#)
+
+AND
+
+Search for results related to X and Y. 
+
+[jobs AND gates](https://www.blogger.com/blog/post/edit/1882019388501619639/4238561947129176395#)
+
+-
+
+Search for results that don’t mention a word or phrase.
+
+[jobs -a](https://www.blogger.com/blog/post/edit/1882019388501619639/4238561947129176395#)
