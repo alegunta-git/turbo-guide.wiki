@@ -41,6 +41,16 @@ Search   operator | What   it does | Example
 |            | ~behaviroal health , Synonyms market research data ~grocery                                     | 
 
 
+### Vertical Search Engine
+
+|Topic       | Example      |
+--           |  ---          |
+|Using Google sites | G Maps : travel , buildings , floor plans , G News : Customize Topics , Locations , Sources |
+|                   | G Finance , G Books , G Scholar :  Journals , Patents , Conf Papers , G Patents , G Translate |
+
+
+
+
 
 
 
