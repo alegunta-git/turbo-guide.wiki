@@ -47,6 +47,8 @@ Search   operator | What   it does | Example
 --           |  ---          |
 |Using Google sites | G Maps : travel , buildings , floor plans , G News : Customize Topics , Locations , Sources |
 |                   | G Finance , G Books , G Scholar :  Journals , Patents , Conf Papers , G Patents , G Translate |
+| Google Images | Sales funnel png , customer relationship management , introduction to accounting book             |
+| |blue wildflowers henry coe image collection|
 
 
 
@@ -56,6 +58,7 @@ Search   operator | What   it does | Example
 
 
 
+### G Search Tutorial 
 
 |Topic       | Example      |
 --           |  ---          |
