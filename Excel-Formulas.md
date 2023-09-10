@@ -26,3 +26,19 @@
 * not ( isblank (b1))
 * True()
 * False()
+
+### Math : ABS , EXP , FACT , GCD , LCM	 , MOD	 , POWER ,  PRODUCT , QUOTIENT ,SIGN , SQRT , SUM
+* abs(-10)
+* exp(3)
+* gcd ( 1,5) ( 15,25)
+* lcm(1,8,12)
+* mod ( 6, 4)
+* power ( 2 , 5) 
+* product(3,6,2,8,5)
+* quotient(5,2)    
+* sign(9.5)
+* sqrt(25)
+* sum(a1:a5)(5,6,7,8)   ( b16,b18)
+* fact(12)
+* factdouble(5)
+
