@@ -1,5 +1,4 @@
-asdadsa
-### PMT , PPMT , PV, FV , RATE , NPER , NPV , XNPV, XIRR
+### Investment : PMT , PPMT , PV, FV , RATE , NPER , NPV , XNPV, XIRR
 * PMT   (10% , 3 , 1000)   -402.11
 * PMT   (5%/12 , 60 , 50000)
 * PPMT  ( 10% , 1 , 3 , 1000) -302.11 ppmt(10%,2,3,1000) -332
@@ -16,3 +15,14 @@ asdadsa
 * rate ( 24 , -800 , 0 , 20000 , 1)
 * xirr( c4:c8 , d4:d8 , 0.1 )  c4c8 - investment , d4d8 - dates , -10000 , 200 , 400 , 01 Jan to Apr
 
+
+### Logical :  AND , OR , IF, NOT , TRUE , FALSE
+* and ( a1 > 0 , a1 < b1 ) 
+* or ( a1 > 0 , a1 < b1) 
+* if ( b1 = 0 , "div zero" , a1/b1)
+* if ( a1> = 0 , a1 , -a1)
+* if (iserror(1/a3) , 1 , 1/a3)
+* if ( len(a1)<>0 , 1,0 )
+* not ( isblank (b1))
+* True()
+* False()
