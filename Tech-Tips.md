@@ -1,5 +1,5 @@
 ### Web Apps  
-* Chrome : Manage Search Engines , Print custom Pages , Ctrl click ,Cast Tabs
+* Chrome : Manage Search Engines , Print custom Pages , Cast Tabs , Open New tab w/ Ctrl Click
 * Extensions : adblock , linkclump , screen castify, copy tables , context menu search
 
 ### DDG Bangs
@@ -11,3 +11,8 @@
 * Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
 * !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
 
+
+### Chrome Custom Search Engine
+* SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
+* Twitter   https://twitter.com/search?q=%s
+* Youtube  video search https://www.youtube.com/results/search_query=
