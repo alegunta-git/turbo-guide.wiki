@@ -42,3 +42,18 @@
 * fact(12)
 * factdouble(5)
 
+### Rounding : CEILING ,  COMBIN , EVEN , FLOOR , INT , MROUND , ODD , ROUND , ROUNDDOWN , ROUNDUP , TRUNC
+* arabic("iv")
+* base (12,2)
+* ceiling ( a2, 0.1) 
+* combin(6,1)
+* decimal("100",2)
+* even(23)
+* int ( 1009)
+* mround(a2 , 0.5) 
+* odd(22)
+* round(a1,1) -1 , -5 
+* rounddown(a1,1)
+* roundup( a2 , 2)
+* trunc (a1,2) 
+
