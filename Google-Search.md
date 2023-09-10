@@ -32,6 +32,20 @@ Search   operator | What   it does | Example
 
 
 
+### Search Operator Examples
+
+|Topic       | Example      |
+--           |  ---          |
+|Stemming    | electronics + distributing market research , ohio car buyer statistics 2019 ( NOT : statistics ) |
+|Synonyms    | "inbound marketing" ~professional  ,  "direct marketing" ~strategies , algebra ~references       |
+|            | ~behaviroal health  | Synonyms market research data ~grocery                                     | 
+
+
+
+
+
+
+
 
 |Topic       | Example      |
 --           |  ---          |
