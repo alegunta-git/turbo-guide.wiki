@@ -49,6 +49,13 @@ Search   operator | What   it does | Example
 |                   | G Finance , G Books , G Scholar :  Journals , Patents , Conf Papers , G Patents , G Translate |
 | Google Images | Sales funnel png , customer relationship management , introduction to accounting book             |
 | |blue wildflowers henry coe image collection|
+| Infographic |pizza  intitle:infographic inurl:infographic ,  gdpr intitle:infographic OR inurl:infographic  |
+| Image Search - Pinterest | infographics  , paris france , architecture , historical photos , art nouveau  |
+| Image Search - Instagram | site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript |
+ |
+
+
+
 
 
 
