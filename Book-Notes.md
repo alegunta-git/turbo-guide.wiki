@@ -9,9 +9,9 @@ Interview guide (key qs )listen and guide  , post it /flipchart ,  1pg memo PG ,
 
 
 ### Notes
-* Apple : Simplify , Simplify , Simplify , DRI , 
+* Apple : Simplify , Simplify , Simplify , Focus , Relentless in execution , DRI , Reduce Inventory and Suppliers ( 100 to 12)
 * Amazon : 6p Narratives
-* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , 
+* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
 
 
 ### Lists
