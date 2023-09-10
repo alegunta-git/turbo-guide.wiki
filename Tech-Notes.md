@@ -17,13 +17,16 @@
 * Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
 * System Design : Load Balancing , Caching , Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
 
+### Tech Startup 
+
+
 ### Software Components
-* Devops : JIRA , TFS , Build : Maven , Junit , Jenkins , Git(hub), Deployment : Docker/Kubernetes/Chef, Ansible 
-* Programming Languages : Javascript , NodeJS, Java  , Python ,  Ruby , PHP , Scala , C C++ 
-* Front End : HTML5 , CSS , Jquery , Javascript , JSON
+* Prog Languages : Javascript/NodeJS,Ruby on Rails , PHP ,Java ,Python, Scala, Closure/Haskell/Erlang, C/C++ 
+* Front End : HTML5 , CSS , Jquery , Bootstrap,AngularJS,CSS3, D3/Express , React 
 * Web Frameworks : React , Angular , NodeJS ,  Ruby on Rails  , Django	
 * Java Frameworks : Spring  ,  Struts , Hibernate 
 * API : Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)
+* Devops : JIRA , TFS , Build : Maven , Junit , Jenkins , Git(hub), Deployment : Docker/Kubernetes/Chef, Ansible 
 * Mobile : IOS, Android
 * ecommerce : magento 
 * CRM : Salesforce , open CRM
@@ -31,14 +34,11 @@
 * Messaging  : AMPQ , Kafka
 * Search : Elastic Search  ,  Solr , Lucene
 * Webserver : Apache , Tomcat , IIS
-* Database : MySQL , SQL lite , Oracle ,MS SQL server 
-* Storage/Caching / NoSQL DB :  MongodB ,  Redis  ,  S3
 * Cloud : AWS , Azure , GCP 
 * Operating system : windows , macos , unix , linux
 * Networking : HTTPS , TCPIP
 * Adv Tech : Big Data , Machine Learning , NLP , Computer Vision 
 * Big Data :  Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  
-
 
 ### Software Applications
 * MS Office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio
