@@ -17,3 +17,7 @@ Interview guide (key qs )listen and guide  , post it /flipchart ,  1pg memo PG ,
 ### Lists
 * Top economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Top Websites : Google Search , Youtube , Facebook , Instagram , pinterest,Whatsapp , Telegram ,Tiktok ,netflix , IMDB , Linkedin ,Yahoo , Reddit , openAI , MS office , Samsung , Apple , Zoom , Live , Amazon ,Walmart , Paypal , aliexpress , ESPN , CNN ,  Weather ,Twitter , Baidu , Wikipedia , 
+* Excel : Formulas  , Pivot ,Data  Analysis , Charts / Graphs , Dashboard , Statistics , Finance Modeling , VBA Macros
+* Excel Charts : Line , Bar , Stacked Bar , Column , Clustered Col , Pie , Area , Treemap , Sunburst , Histogram , XY SCatter , Radar , Combo , Waterfall , Run Chart  , Control C
+
+
