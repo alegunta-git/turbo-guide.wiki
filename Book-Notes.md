@@ -7,16 +7,11 @@ Annual Report , Look outliers , Top/bottom 3 ,best practice , find out why , 80/
 Data - sales /product , margin/product , success rate , geo distribution of customer , analyze data - identify problem/opportunity , make chart every day , hit singles ( do what you are supposed to do , first base consistently rather than home run) , look at big picture , educated guess 
 Interview guide (key qs )listen and guide  , post it /flipchart ,  1pg memo PG ,keep it simple one msg/chart , waterfall chart ,brevity msg
 
-### Ikigai
-Pg 75 Ever since his first trip to Japan, Jobs was fascinated and inspired by the country's artisans, engineers (especially at Sony), philosophy (especially Zen), and cuisine (especially sushi).
-What do Japanese artisans, engineers, Zen philosophy, and cuisine have in common? Simplicity and attention to detail. It is not a lazy simplicity but a sophisticated one that searches out new frontiers, always taking the object, the body and mind, or the cuisine to the next level, according to one's ikigai.
-Pg 177 be conservative in certain  areas and take many small risks in others
-Pg 178 get rid of things that make you fragile.
 
-BEGINNER'S GUIDE JAPAN
-On arrival in Japan, I hurried to the rock garden at the temple called Ryoanji, Now that I've spent time in Japan, I walk past that garden to the stone basin around the corner, whose characters, one on each of its four sides, read, "What you have is all you need."
-My friend says nothing; that's one of the practices he's trained me in since we met, my third day in the country. Back home, when I tell friends that I
-always buy Toyotas because they're so uncomplicated and reliable-fewer features mean fewer things to go wrong-they don't always realize I'm speaking about relationships and conversations as much as about cars. 
+### Notes
+* Apple : Simplify , Simplify , Simplify , DRI , 
+* Amazon : 6p Narratives
+* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , 
 
 
 ### Lists
