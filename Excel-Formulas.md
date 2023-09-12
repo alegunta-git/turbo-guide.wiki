@@ -107,6 +107,11 @@
 * var( b3:b100 , d3:d100 , f3:f100) ,  var.p( - do -)
 * vara( a1:a4) , varp( a1:a4)
 
+### Deviation
+* MEDIAN , GEOMEAN , HARMEAN, TRIMMEAN, CONFIDENCE , STDEV , STDEVA,STDEVP,STDEVPA , COVAR , DEVSQ
+* confidence.norm ( 0.05 , 0.07 , 100) ,  covar ( a2:a9 , b2:b9) ,  devsq ( a1:a6 )
+* geomean( a1:a5) ,  harmean( a1:a5) ,  median( a1:a7 , 12)
+* stdev ( b2:b100 , d3:d100  , f3:f100) ,  stdev.p (-do- ) ,  stdeva (a1:a4) ,  trimmean(a1:a10, 15%)
 
 
 ### Summation
