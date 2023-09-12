@@ -107,6 +107,11 @@
 |Site | tesla coil site:stanford.edu  ,  mariculture site:.gov , "artificial intelligence" site:edu syllabus textbooks |
 ||site:stanford.edu “coral bleaching” intext:geophysics , [ site:apple.com iphone 4 scratches ] |
 ||polymorphism site:stackoverflow.com ,  site:stackoverflow.com python print carriage return |
+| G Images | football field ( filter : blue) , Tesla : Face , Photo , clip art , fossils - Image (Filter image results by color ) : Tools - Color |
+||introduction to accounting book  ,  [ planetary gear diagram ] [ bicycle parts] [ bicycle diagram ] ,  resume |
+||images : cichlid evolution , machine intelligence diagram , sailing tutorial ,ship sails diagram |
+
+
 
 
 
