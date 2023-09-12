@@ -27,7 +27,10 @@
 | Image Search - Instagram | site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript |
 |Social media search - Twitter |Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments |
 |Social media search - Twitter |shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows #bananas ,  bananas@twitter  @jsavitt |
-
+| Video Search - Youtube | Filters , Playlists , Shorts , #youtubetipsandtricks ,  allintitle : "beautiful places" |
+|   | google hacks , this year ,short | math tricks , long |  python programming , short  , |
+|   | startup , channel / learn german , channel |  startup ideas short/long , playlist / paper tricks , playlist |
+|   | 1940s passenger trains , cat chasing mouse , latest songs , movies trailers , tom hanks ,movie |
 
 
 
