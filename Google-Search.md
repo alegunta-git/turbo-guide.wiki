@@ -31,6 +31,19 @@
 |   | google hacks , this year ,short | math tricks , long |  python programming , short  , |
 |   | startup , channel / learn german , channel |  startup ideas short/long , playlist / paper tricks , playlist |
 |   | 1940s passenger trains , cat chasing mouse , latest songs , movies trailers , tom hanks ,movie |
+|News    | top stories <Place> , Latest news  , headlines today |
+|Movies    | movies near me , star wars release date , titanic casts | budget | characters | director |
+|TV Shows  | parks and recreation episodes  , Lyrics , songs by creed ,“avatar songs”  , books by Tom clancy , Full schedules for favorite TV Shows |
+|Health  | “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti |
+|Recipes | naan recipes site:.in |
+|How to queries | outlook tips  |  outlook tricks  , “how to paint a room " |
+| | “I have a flat tire” could be replaced by “repair a flat tire.” “My head hurts” could be replaced by “headache relief.”|
+
+
+
+
+
+
 
 
 
