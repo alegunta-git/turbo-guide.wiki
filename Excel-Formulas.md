@@ -231,11 +231,11 @@
 
 
 ### Links
-[Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
-[Excel Jet 350 Functions](https://exceljet.net/functions)
-[Excel Stats Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)
-[Real Stats ](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
-[2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
+* [Excel Jet 350 Functions](https://exceljet.net/functions)
+* [Excel Stats Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)* 
+* [Real Stats ](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
+* [2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
 
 
 
