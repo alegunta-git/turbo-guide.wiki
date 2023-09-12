@@ -29,7 +29,7 @@
 * product(3,6,2,8,5) , quotient(5,2)  , sign(9.5) ,  sqrt(25) ,  sum(a1:a5)(5,6,7,8)   ( b16,b18)
 * fact(12) , factdouble(5)
 
-### Rounding : 
+### Rounding 
 * CEILING ,  COMBIN , EVEN , FLOOR , INT , MROUND , ODD , ROUND , ROUNDDOWN , ROUNDUP , TRUNC
 * arabic("iv") , base (12,2) , combin(6,1) , decimal("100",2) , 
 * even(23) , odd(22) , int ( 1009) , ceiling ( a2, 0.1)  , trunc(a1,2)
@@ -39,7 +39,8 @@
 *  LN , LOG , LOG10 , PI ,ROMAN ,RAND , RANDBETWEEN , MDETERM ,MINVERSE ,MMULT ,MULTINOMIAL
 * ln(100) , log10(100) , log(64,2)  ,  rand() * 100 ,  randbetween(10,20)
 
-### Text : CHAR , CLEAN , CODE , CONCATENATE , DOLLAR , EXACT  , FIND , FIXED , LEFT , LEN , LOWER , MID , PROPER , REPLACE , REPT , RIGHT, SEARCH ,  SUBSTITUTE , T , TEXT , TRIM ,UPPER , VALUE
+### Text 
+* CLEAN , CODE , CONCATENATE , EXACT , FIND ,LEFT,LEN,LOWER,MID, PROPER , REPLACE , REPT , RIGHT, SEARCH ,  SUBSTITUTE , T , TEXT , TRIM ,UPPER , VALUE
 * char(65) , code(a1) 65  , code("2") , exact(a1,b1) ,  len (a1)  , clean( a2) ,  lower(a1) , upper(a1) , proper(a1) , 
 *  find("T", a1) , find("t", a2)  ,  find("i", a4 , 4)
 * search("T", a1) ,  search("t", a2) ,  , search("i", a3) , search("i", a4,4)
