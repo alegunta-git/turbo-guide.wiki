@@ -241,4 +241,7 @@
 * [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
 * [Excel Fn Easy Excel](https://www.excel-easy.com/functions.html)
 * [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
+* [Fin Modeling books](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+
 
