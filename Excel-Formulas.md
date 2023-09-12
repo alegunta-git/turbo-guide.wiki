@@ -173,3 +173,58 @@
 * t.dist ( 1, 10 , 1) ,  t.dist ( 1, 10 , true) ,  t.dist.2t( 1,10) ,  t.dist.rt ( 1,10) 
 *  t.inv ( 0.25 , 10) ,  t.test ( a1:a12 , b1:b12 , 2, 1 ) ,  weibull( 1,3,1,false) 
 * z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
+
+
+### Shortcut Keys
+| Key              | Notes              |
+| ---------------- | ------------------ |
+| Ctrl + Home      | Beg of w/sheet     |
+| Alt =            | Autosum            |
+| Alt arrowdonw    | filter             |
+| Alt Enter        | new line           |
+| Alt F11          | vba editor         |
+| Alt F8           | macro dialog box   |
+| Alt H DS         | delete w/sheet     |
+| Alt H FS         | Font Size          |
+| Alt H IS         | insert w/sheet     |
+| Alt H MM         | merge cells        |
+| Alt H o          | format w/sheet     |
+| Alt H OM         | move w/sheet       |
+| Alt H OR         | rename w/sheet     |
+| Alt H W          | Wrap text          |
+| Alt N V          | insert pvt tbl     |
+| Alt W C          | freeze first col   |
+| Alt W FF         | view freeze pane   |
+| Alt W R          | freeze first row   |
+| Alt W S          | split w/sheet posn |
+| Ctrl '           | Duplicate formula  |
+| Ctrl -           | Delete row/col     |
+| Ctrl [           | precendets         |
+| Ctrl ]           | dependents         |
+| Ctrl + End       | End of w/sheet     |
+| Ctrl 1           | Format cells       |
+| Ctrl A           | Select All         |
+| Ctrl A formula   | Edit formula       |
+| Ctrl Alt V       | Paste spl menu     |
+| Ctrl Alt V V     | Paste values       |
+| Ctrl Alt V W     | Col Width          |
+| Ctrl D           | Fill Down          |
+| Ctrl Enter       | comlete cell entry |
+| Ctrl F3          | define name        |
+| Ctrl H           | Find and replace   |
+| Ctrl R           | Fill Right         |
+| Ctrl S           | Save file          |
+| Ctrl Shift Arrow | Selection          |
+| Ctrl ShifT End   | Extend Selection   |
+| Ctrl Shift F3    | create names lbl   |
+| Ctrl Shift L     | Autofilter Off     |
+| Ctrl Space       | Current Col        |
+| Ctrl T           | table              |
+| f2               | edit cell          |
+| F4               | abs reference      |
+| Shift F10        | context menu       |
+| Shift F10 m      | delete comment     |
+| Shift F2         | edit cell comment  |
+| Shift F3         | ins functiona box  |
+| Shift F4         | Find next          |
+| Shift Space      | Current row        |
