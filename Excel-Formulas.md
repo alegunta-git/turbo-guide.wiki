@@ -108,6 +108,13 @@
 * choose ( a1 , "red" , "blue" , "green")  ,  index ( c1 : c5 , 5) ,  index ( c1 : d5 , 5 , 2 ) ,   sum ( index ( c1 : d5 , 5 , 0)) , offset ( a3,3,1)
 * match ( 6 , a1:a6 , 1) ,  match ( "aaaa" , a1:a5 , 0) ,  match ( "?eee" , a1:a5 , 0) ,  match ( "*b" , a1:a5 , 0) , 
 
+### Information
+* N,IFNA,ISNA,NA,SHEET,TYPE,CELL,INFO,ERROR.TYPE,IFERROR,ISERR,ISERROR,ISTEXT,ISNONTEXT,ISREF,ISBLANK,ISLOGICAL,ISEVEN,ISODD,ISFORMULA,ISNUMBER
+* cell ("address" , a1) ,  cell ("col" , a1) ,  error.type(a1)
+* isblank(a1) ,  iserror(559) , iserror("text") ,  iseven(0) (2) ,  isodd(0) (1)
+* isformula(a1) ,  islogical(true) , islogical(false) , islogical(text) ,  isna(536) ("text") (#n/a)
+* isnontext() ,  isnumber(1) , isnumber("text")  ,  isref(b)  ,  sheet() ,  type(2) , N(10) ,  NA()
+
 
 ### Regression
 * INTERCEPT , SLOPE , STEYX
