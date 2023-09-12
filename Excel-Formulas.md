@@ -229,7 +229,6 @@
 | Shift F4         | Find next          |
 | Shift Space      | Current row        |
 
-
 ### Links
 * [Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
 * [Excel Jet 350 Functions](https://exceljet.net/functions)
