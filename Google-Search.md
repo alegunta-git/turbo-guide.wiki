@@ -10,6 +10,20 @@
 | " "          | "digital marketing news"   "search Marketing guides" ,  "power user guide"    , "direct sales" training |
 |              | "market research” consultants “country”|NOT:market research  , "winter jackers for women" |
 | +            | dance classes in bangalore / btm ,  dance classes +jazz , science books +children |
+| -            | music downloads -torrents , using flash -photography |
+|OR           | digital marketing OR content marketing  , (baseball OR soccer) athletes  , travel andaman OR mauritius |
+|Range        | business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 |
+|             | business plan $2000000..$5000000 , link building services 450..1000 |
+|related      | related:amazon.com |
+|intitle      | intitle:self help books ,  intitle login password  ,  intitle index of mp3 ,  marketing blogs intitle:inbound , paleo diet intitle:resources inurl:resources |
+
+
+ 
+
+
+
+
+
 
 
 
