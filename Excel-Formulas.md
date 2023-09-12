@@ -17,6 +17,26 @@
 * xirr( c4:c8 , d4:d8 , 0.1 )  c4c8 - investment , d4d8 - dates , -10000 , 200 , 400 , 01 Jan to Apr
 
 
+
+
+### Interest
+* FV, IPMT,ISPMT, IRR , MIRR, NOMINAL,EFFECT , CUMIPMT,CUMPRINC ,FVSCHEDULE	
+* fv ( 10% , 3 , 1 , -100 ) 3 nper , 1 pmt
+* fv ( 5% / 12 , 60 , -10000)
+* fv ( 10% / 4 , 16 , -2000 , 0 , 1 )
+* IPMT  (5%/12 , 1, 60, 50000) , IPMT(5%/12 , 2, 60 , 50000)
+* ISPMT ( 7.5%/12 , 8 TH MONTH , 2*12 2 YRS, 5000) * -20.833
+* irr ( c3:c7 , 0.1) , -1000 , 3000 400 400 300
+* mirr ( c3:c7 , 12% , 10% ) finrate reinvstmnt rate
+* nominal(12%,12)
+* effect(12%,12)
+* effect(10%,4)
+* CUMIPMT ( 5%/12 , 60 , 50000 , 1 , 12 , 0 ) * CUMIPMT ( 5%/12 , 60 , 50000 , 13,24 ,0)
+* CUMPRINC ( 5%/12 , 60 , 50000 , 1 ,12 , 0)  13.24 , 25 TO 36
+* fvschedule ( c1 , c2:c4)  100 principal , rate percent
+
+
+
 ### Depreciation
 * DB , DDB, SLN , SYD
 * sln ( 10000 , 1000 , 5)
@@ -76,4 +96,25 @@
 
 ### Transformation 
 * CORREL ,  FISHER , FISHERINV ,  PEARSON , RSQ , STANDARDIZE
+
+
+### Variance
+* VAR, VARP ,  VARA , VARPA
+* var( b3:b100 , d3:d100 , f3:f100) ,  var.p( - do -)
+* vara( a1:a4) , varp( a1:a4)
+
+
+
+### Summation
+* sumif(a2:a9 , "Feb" , c2:c9 , "North") ,  sumifs ( a2:d13 , a2:a13 , 1 , b2:b13 , " ")
+* subtotal( 1, c2:c10)  ,  subtotal( 9, c2:c10) ,  sumproduct ( a2:a4 , b2:b4)
+* sumsq(a2:a5) 5^2 + 2 ^ 2 + 1 ^ 2 + 3^2 
+* sumx2my2(a2:a4,b2:b4) ,  sumx2py2(a2:a4,b2:b4) ,  seriessum(5,1,1,{1,1,11,})
+
+### Conversion
+* convert(20.2, "mi","yd") , bind2dec("10") ,  erf(0,1.5) ,  acos(-1) ,  asin(-1)
+* degrees(acos(1/sqrt(2)),  degrees(1) ,  radians(50) , pi()
+
+
+
 
