@@ -86,6 +86,8 @@
 * max ( a1: a5) , min( a1: a5) , percentile(a1:a6 , 0.2) , percentrank ( a1:a9 , 6.5 , 7.5) ,  quartile ( a1:a7 , 0)   2  ,  
 * rank( 5 , a1:a7 , 1) ,  rank( 9 , a1:a7 ) ,  large ( a1:a5 , 3) ,  small ( a1:a5 , 2)
 
+
+
 ### Time
 * TIME,NOW , Timelvalue , HOUR,Minute,SECOND
 * now() ,  today() ,  time( 5 , 44 , 3 )  ,  timevalue("2:23 am")
@@ -96,6 +98,15 @@
 * date ( 2001, 1 , 2) ,  datedif(d1,d2,"d") ,  datevalue("01/01/2016")  ,  day(a2)   31-may-2020  ,  year(a2) ,  month(a2)
 * edate(a1,1)  ( a2,-1) ,  eomonth(a1,9) , (a2,-12) , (a3,0) ,  days360(a1,a2) ,  networkdays(b1.b2 , b3:b5) with Hols ,  networkdays(b1.b2)
 * today() ,  weekday(a2) ,  weeknum(a1) ,  workday(b1,25 ) ,  workday(b1,25 , b2:b4) with Hols ,  yearfrac(b1 , b2)
+
+### lookup , address
+* Address,AREAS,CHOOSE,COLUMN,COLUMNS,HLOOKUP,HYPERLINK,INDEX,INDIRECT,LOOKUP,MATCH,OFFSET,ROW,ROWS,TRANSPOSE,VLOOKUP
+* address(1,1) ,  address(1,1,3) ,  address (row() , col()) ,   areas(c1:e2) ,  areas((c1:e2 , b2:b5))
+* transpose(a1:a6) ,  column(c6) ,  columns(b1:e5) ,  row() ,  rows()
+* lookup ( f2 , a2:c7) ,  vlookup ( d2 , a:b , 2 , false ) - exact match ,  vlookup ( f2 , a2:c7 , 3 , true )  
+* hlookup ( c6 ,  c1 : f3 , 3 , true ) ,  hlookup ( a10  , a2:f6 , 5 , false )
+* choose ( a1 , "red" , "blue" , "green")  ,  index ( c1 : c5 , 5) ,  index ( c1 : d5 , 5 , 2 ) ,   sum ( index ( c1 : d5 , 5 , 0)) , offset ( a3,3,1)
+* match ( 6 , a1:a6 , 1) ,  match ( "aaaa" , a1:a5 , 0) ,  match ( "?eee" , a1:a5 , 0) ,  match ( "*b" , a1:a5 , 0) , 
 
 
 ### Regression
