@@ -83,6 +83,13 @@
 * now() ,  today() ,  time( 5 , 44 , 3 )  ,  timevalue("2:23 am")
 * hour("12:45:10") ,  minute("12:45:10") , second("12:45:10")
 
+### Date
+* DATE , DATEDIF , DATEVALUE , DAY , DAYNAME , DAYS360 , EDATE , EOMONTH , MONTH , MONTHNAME , NETWORKDAYS , NETWORKDAYS.INTL , TODAY , WEEKDAY , WEEKNUM , WORKDAY,YEAR, YEARFRAC
+* date ( 2001, 1 , 2) ,  datedif(d1,d2,"d") ,  datevalue("01/01/2016")  ,  day(a2)   31-may-2020  ,  year(a2) ,  month(a2)
+* edate(a1,1)  ( a2,-1) ,  eomonth(a1,9) , (a2,-12) , (a3,0) ,  days360(a1,a2) ,  networkdays(b1.b2 , b3:b5) with Hols ,  networkdays(b1.b2)
+* today() ,  weekday(a2) ,  weeknum(a1) ,  workday(b1,25 ) ,  workday(b1,25 , b2:b4) with Hols ,  yearfrac(b1 , b2)
+
+
 ### Regression
 * INTERCEPT , SLOPE , STEYX
 * intercept( g2:g7 , f2:f7 ) known y , known x
