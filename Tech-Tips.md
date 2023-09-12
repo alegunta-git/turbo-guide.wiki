@@ -16,3 +16,7 @@
 * SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
 * Twitter   https://twitter.com/search?q=%s
 * Youtube  video search https://www.youtube.com/results/search_query=
+
+### Links 
+* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
+* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/
