@@ -1,4 +1,5 @@
-### Investment : PMT , PPMT , PV, FV , RATE , NPER , NPV , XNPV, XIRR
+### Investment
+* PMT , PPMT , PV, FV , RATE , NPER , NPV , XNPV, XIRR
 * PMT   (10% , 3 , 1000)   -402.11
 * PMT   (5%/12 , 60 , 50000)
 * PPMT  ( 10% , 1 , 3 , 1000) -302.11 ppmt(10%,2,3,1000) -332
