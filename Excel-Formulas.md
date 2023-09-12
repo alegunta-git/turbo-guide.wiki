@@ -17,76 +17,35 @@
 * xirr( c4:c8 , d4:d8 , 0.1 )  c4c8 - investment , d4d8 - dates , -10000 , 200 , 400 , 01 Jan to Apr
 
 
-### Logical :  AND , OR , IF, NOT , TRUE , FALSE
-* and ( a1 > 0 , a1 < b1 ) 
-* or ( a1 > 0 , a1 < b1) 
-* if ( b1 = 0 , "div zero" , a1/b1)
-* if ( a1> = 0 , a1 , -a1)
-* if (iserror(1/a3) , 1 , 1/a3)
-* if ( len(a1)<>0 , 1,0 )
-* not ( isblank (b1))
-* True()
-* False()
+### Logical
+* AND , OR , IF, NOT , TRUE , FALSE
+* and ( a1 > 0 , a1 < b1 )  , or ( a1 > 0 , a1 < b1) 
+* if ( b1 = 0 , "div zero" , a1/b1) ,  if ( a1> = 0 , a1 , -a1) , if (iserror(1/a3) , 1 , 1/a3) ,  if ( len(a1)<>0 , 1,0 )
+* not ( isblank (b1)) ,  True() ,  False()
 
-### Math : ABS , EXP , FACT , GCD , LCM	 , MOD	 , POWER ,  PRODUCT , QUOTIENT ,SIGN , SQRT , SUM
-* abs(-10)
-* exp(3)
-* gcd ( 1,5) ( 15,25)
-* lcm(1,8,12)
-* mod ( 6, 4)
-* power ( 2 , 5) 
-* product(3,6,2,8,5)
-* quotient(5,2)    
-* sign(9.5)
-* sqrt(25)
-* sum(a1:a5)(5,6,7,8)   ( b16,b18)
-* fact(12)
-* factdouble(5)
+### Math
+* ABS , EXP , FACT , GCD , LCM	 , MOD	 , POWER ,  PRODUCT , QUOTIENT ,SIGN , SQRT , SUM
+* abs(-10) , exp(3) ,  gcd ( 1,5) ( 15,25)  ,  lcm(1,8,12) ,  mod ( 6, 4) ,  power ( 2 , 5) 
+* product(3,6,2,8,5) , quotient(5,2)  , sign(9.5) ,  sqrt(25) ,  sum(a1:a5)(5,6,7,8)   ( b16,b18)
+* fact(12) , factdouble(5)
 
-### Rounding : CEILING ,  COMBIN , EVEN , FLOOR , INT , MROUND , ODD , ROUND , ROUNDDOWN , ROUNDUP , TRUNC
-* arabic("iv")
-* base (12,2)
-* ceiling ( a2, 0.1) 
-* combin(6,1)
-* decimal("100",2)
-* even(23)
-* int ( 1009)
-* mround(a2 , 0.5) 
-* odd(22)
-* round(a1,1) -1 , -5 
-* rounddown(a1,1)
-* roundup( a2 , 2)
-* trunc (a1,2) 
+### Rounding : 
+* CEILING ,  COMBIN , EVEN , FLOOR , INT , MROUND , ODD , ROUND , ROUNDDOWN , ROUNDUP , TRUNC
+* arabic("iv") , base (12,2) , combin(6,1) , decimal("100",2) , 
+* even(23) , odd(22) , int ( 1009) , ceiling ( a2, 0.1)  , trunc(a1,2)
+* mround(a2 , 0.5) , round(a1,1) -1 , -5  , rounddown(a1,1) , roundup( a2 , 2)
 
-### Mather Operators : LN , LOG	, LOG10	 , PI ,ROMAN ,RAND , RANDBETWEEN , MDETERM ,MINVERSE ,MMULT ,MULTINOMIAL
-* ln(100)
-* log10(100)
-* log(64,2) 
-* rand() * 100
-* randbetween(10,20)
+### Operators
+*  LN , LOG , LOG10 , PI ,ROMAN ,RAND , RANDBETWEEN , MDETERM ,MINVERSE ,MMULT ,MULTINOMIAL
+* ln(100) , log10(100) , log(64,2)  ,  rand() * 100 ,  randbetween(10,20)
 
 ### Text : CHAR , CLEAN , CODE , CONCATENATE , DOLLAR , EXACT  , FIND , FIXED , LEFT , LEN , LOWER , MID , PROPER , REPLACE , REPT , RIGHT, SEARCH ,  SUBSTITUTE , T , TEXT , TRIM ,UPPER , VALUE
-* char(65)
-* code(a1) 65 
-* code("2")
-* exact(a1,b1)
-* len (a1) 
-* clean( a2)
-* lower(a1)
-* upper(a1)
-* proper(a1)
-* find("T", a1) , find("t", a2)  ,  find("i", a4 , 4)
+* char(65) , code(a1) 65  , code("2") , exact(a1,b1) ,  len (a1)  , clean( a2) ,  lower(a1) , upper(a1) , proper(a1) , 
+*  find("T", a1) , find("t", a2)  ,  find("i", a4 , 4)
 * search("T", a1) ,  search("t", a2) ,  , search("i", a3) , search("i", a4,4)
-* left ( a1 ) , left (a2,4) , left( a3 , find (" ") , a3-1)
-* mid(a1,7,1) ,  mid(a2,4,7) ,  mid(a3,3,1)
-* right(a1) ,  right(a2,4) , right(a3, )
-* concatenate(a2 , " " , b2)
-* replace(a1,7,3,"X")
-* substitute(a1,"a","X") ,  substitute(a4,"5","6") , substitute(a3,"John","Jane")
-* trim( a3) 
-* t(a1), rept("ha",9) 
+* left ( a1 ) , left (a2,4) , left( a3 , find (" ") , a3-1) | mid(a1,7,1) ,  mid(a2,4,7) ,  mid(a3,3,1) |  right(a1) ,  right(a2,4) , right(a3, )
+* concatenate(a2 , " " , b2) ,  replace(a1,7,3,"X") , substitute(a1,"a","X") ,  substitute(a4,"5","6") , substitute(a3,"John","Jane")
+* trim( a3) , t(a1), rept("ha",9) 
 * text ( a2, "dd/mmm/yyyy') ,  text ( a4, "mm dd yyy") ,  text ( a5, "hh:mm") ,  text ( a6, "0.00") ,  text ( a7, "0.0%") , text ( a9, "$#,####0")
 * value("50") , numbervalue("1000") ,  numbervalue("5%")
-
-
 
