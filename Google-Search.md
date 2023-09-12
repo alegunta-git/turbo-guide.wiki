@@ -6,6 +6,12 @@
 |Stemming    | electronics + distributing market research , ohio car buyer statistics 2019 ( NOT : statistics ) |
 |Synonyms    | "inbound marketing" ~professional  ,  "direct marketing" ~strategies , algebra ~references       |
 |            | ~behaviroal health , Synonyms market research data ~grocery                                     | 
+| *           | top * companies to work for in 2022 | 
+| " "          | "digital marketing news"   "search Marketing guides" ,  "power user guide"    , "direct sales" training |
+|              | "market research” consultants “country”|NOT:market research  , "winter jackers for women" |
+| +            | dance classes in bangalore / btm ,  dance classes +jazz , science books +children |
+
+
 
 
 ### Vertical Search Engine
