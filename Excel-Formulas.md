@@ -78,6 +78,10 @@
 * text ( a2, "dd/mmm/yyyy') ,  text ( a4, "mm dd yyy") ,  text ( a5, "hh:mm") ,  text ( a6, "0.00") ,  text ( a7, "0.0%") , text ( a9, "$#,####0")
 * value("50") , numbervalue("1000") ,  numbervalue("5%")
 
+### Time
+* TIME,NOW , Timelvalue , HOUR,Minute,SECOND
+* now() ,  today() ,  time( 5 , 44 , 3 )  ,  timevalue("2:23 am")
+* hour("12:45:10") ,  minute("12:45:10") , second("12:45:10")
 
 ### Regression
 * INTERCEPT , SLOPE , STEYX
@@ -114,7 +118,6 @@
 ### Conversion
 * convert(20.2, "mi","yd") , bind2dec("10") ,  erf(0,1.5) ,  acos(-1) ,  asin(-1)
 * degrees(acos(1/sqrt(2)),  degrees(1) ,  radians(50) , pi()
-
 
 
 
