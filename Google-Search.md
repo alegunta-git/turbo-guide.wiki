@@ -16,6 +16,46 @@
 |             | business plan $2000000..$5000000 , link building services 450..1000 |
 |related      | related:amazon.com |
 |intitle      | intitle:self help books ,  intitle login password  ,  intitle index of mp3 ,  marketing blogs intitle:inbound , paleo diet intitle:resources inurl:resources |
+|allintitle      | allintitle: best thai food in chicago /  inbound marketing campaign / healthy snacks / science projects |
+| inurl          |inurl:resources | ranking websites |startups inurl:guestpost |
+|allinurl  | allinURL:seo competitor research |
+|allintext | allintext:inbound marketing conferences 2019 |
+|filetype | filetype:pdf web talent marketing  , filetype:xls "super bowl winners" , tax forms filetype:pdf |
+|filetype | technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf , marketing ebook filetype:pdf site:neilpatel.com |
+|Maths  |  978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) |
+|Maths  |  978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) |
+|Calculator | tip calculator - Google Search , mortgage calculator , tip for $500 |
+|Custom Search Engine |  Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  |
+| Images | images - bathroom redesign ideas , images - cat gifs , images "wild animals" |
+| Conversion | 	kg in pound , usd in inr , r_sun m_sun ln9 log 9 . m_earth ,  speed of sound , gravitational constant  |
+|             | convert 5:30 AM GMT to IST”   “convert 1m to cm” , 5.8 feet in m , |
+|Misc       | Education icon , google search hacks reel ,  google search hacks instagram , solve rhombus |
+|           | employment rate usa , videos tab - outlook tips , all tab - outlook tricks , blogging statistics |
+|Shopping   | bathroom redesign ideas    , samsung phone 15000..20000  ,  google pixel 3 review , "circular knitting needles" |
+|           | ifb customer service number , (best | worst) office suite , new york times best sellers , favorite * book |
+|           | “solar powered air conditioner,”  intitle:2022 laptops for students  ,  macbook pro store:amazon.com |
+|Site Opr   |"google search operators" site:kinsta.com , site:makeuseof.com  productivity tips ,  site:filesmoody.com "laptop for students" |
+||site:org OR site:edu "single-payer healthcare" , how to get abc site:quora.com |
+||site:org college admissions , site:nytimes.com college admissions  ,  site:gov immigration statistics.|
+||bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com|
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
 
 
  
