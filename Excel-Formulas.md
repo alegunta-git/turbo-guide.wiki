@@ -236,6 +236,6 @@
 * [Real Stats ](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
 * [2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
 * [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
-
-
-
+* [Excel YT](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+* [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
+* [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
