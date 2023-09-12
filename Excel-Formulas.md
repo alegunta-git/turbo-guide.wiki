@@ -239,3 +239,6 @@
 * [Excel YT](https://www.youtube.com/watch?v=9iQj0Lix7UM)
 * [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
 * [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
+* [Excel Fn Easy Excel](https://www.excel-easy.com/functions.html)
+* [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
+
