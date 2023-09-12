@@ -71,8 +71,7 @@
 --           |  ---          |
 |Linked In Hashtags | #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer |
 | | site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups |
-| Xray search queries |  "software engineer"  (philadelhia|pa) (intitle:"resume for" OR intitle:"resume of") |
-|                     |  abc jobs site:glassdoor.com ,  resume tips intext:summary ,  resume phone twitter
+| Xray search queries |  "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") /abc jobs site:glassdoor.com ,  resume tips intext:summary ,  resume phone twitter |
 |Interview Questions | site:glassdoor.com Java Developer interview questions , oracle sql queries OR Examples for interviews |
 
 
