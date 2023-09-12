@@ -52,6 +52,7 @@ Search   operator | What   it does | Example
 | Infographic |pizza  intitle:infographic inurl:infographic ,  gdpr intitle:infographic OR inurl:infographic  |
 | Image Search - Pinterest | infographics  , paris france , architecture , historical photos , art nouveau  |
 | Image Search - Instagram | site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript |
+
  |
 
 
