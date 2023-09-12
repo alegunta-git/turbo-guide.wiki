@@ -74,6 +74,27 @@
 | Xray search queries |  "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") /abc jobs site:glassdoor.com ,  resume tips intext:summary ,  resume phone twitter |
 |Interview Questions | site:glassdoor.com Java Developer interview questions , oracle sql queries OR Examples for interviews |
 
+### Developer
+|Topic       | Example      |
+--           |  ---          |
+|News |  angular 2 announcement 2013..2015 ,  frontend conferences location:DE |
+|src code | linux command line history examples / bash examples OR programs /filetype:ppt algorithms |
+|Tutorials | "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy |
+|intitle|  intitle:learn regular expression regex , related:nginx.com ,  inurl:unspalsh.com "keyboard" , allurl:javascript patterns |
+|after | react hooks after 2020 , most starred github project after:2018 before:2019 |
+|site | site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
+||site:livecodestream.dev machine learning ,  site:makeuseof.com python |
+|Guide | "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,) |
+|Misc | vim editor * and replace examples , Angular or React , data binding syntax -angularjs ,#100daysofcode |
+||vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do * in python |
+
+
+
+
+
+
+
+
 
 
 
