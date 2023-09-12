@@ -19,4 +19,10 @@
 
 ### Links 
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
-* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/
+* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
+* [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+
+
+
+
