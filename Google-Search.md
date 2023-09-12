@@ -25,8 +25,9 @@
 | Infographic |pizza  intitle:infographic inurl:infographic ,  gdpr intitle:infographic OR inurl:infographic  |
 | Image Search - Pinterest | infographics  , paris france , architecture , historical photos , art nouveau  |
 | Image Search - Instagram | site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript |
+|Social media search - Twitter |Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments |
+|Social media search - Twitter |shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows #bananas ,  bananas@twitter  @jsavitt |
 
- |
 
 
 
