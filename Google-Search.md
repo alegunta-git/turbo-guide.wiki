@@ -89,8 +89,15 @@
 |TV Shows  | parks and recreation episodes  , Lyrics , songs by creed ,“avatar songs”  , books by Tom clancy , Full schedules for favorite TV Shows |
 |Health  | “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti |
 |Recipes | naan recipes site:.in |
-|How to queries | outlook tips  /  outlook tricks  , “how to paint a room " |
-| | “I have a flat tire” could be replaced by “repair a flat tire.” “My head hurts” could be replaced by “headache relief.”|
+|How to queries | outlook tips / outlook tricks,“how to paint a room "/ “repair a flat tire.” / "headache relief.”|
+|Trip Planner | Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, airfare and hotel price  comparisons |
+|Travel | paris destination guide filetype:pdf , "best family vacations" , top things to do in london |
+| | vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels |
+ 
+
+
+
+
 
 
 
