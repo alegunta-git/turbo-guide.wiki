@@ -58,6 +58,22 @@
 * text ( a2, "dd/mmm/yyyy') ,  text ( a4, "mm dd yyy") ,  text ( a5, "hh:mm") ,  text ( a6, "0.00") ,  text ( a7, "0.0%") , text ( a9, "$#,####0")
 * value("50") , numbervalue("1000") ,  numbervalue("5%")
 
+
+### Regression
+* INTERCEPT , SLOPE , STEYX
+* intercept( g2:g7 , f2:f7 ) known y , known x
+* slope( g2:g7 , f2:f7 ) known y , known x
+* steyx( g2:g7 , f2:f7 ) known y , known x
+
+### Trends
+* FORECAST , GROWTH ,TREND , LINEST ,LOGEST
+* forecast ( 7 , g2:g7 , f2:f7)  known x's , known y's    y * a + bx 
+* {growth(b2:b5, a2:a5 , a8:a10)}
+* {Trend(b2:b5 , a2 : a5 , a8 : a10)}
+* linest(b2:b10 , a2:a10 , true , true) 
+* logest(b2:b10 , a2:a10 , true , true) 
+
+
 ### Transformation 
 * CORREL ,  FISHER , FISHERINV ,  PEARSON , RSQ , STANDARDIZE
 
