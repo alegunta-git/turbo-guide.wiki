@@ -228,3 +228,8 @@
 | Shift F3         | ins functiona box  |
 | Shift F4         | Find next          |
 | Shift Space      | Current row        |
+
+
+### Links
+[Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
+
