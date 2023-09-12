@@ -15,14 +15,14 @@
 |Range        | business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 |
 |             | business plan $2000000..$5000000 , link building services 450..1000 |
 |related      | related:amazon.com |
-|intitle      | intitle:self help books ,  intitle login password  ,  intitle index of mp3 ,  marketing blogs intitle:inbound , paleo diet intitle:resources inurl:resources |
+|intitle      | intitle:self help books ,  intitle login password  ,  intitle index of mp3 |
+| | marketing blogs intitle:inbound , paleo diet intitle:resources inurl:resources |
 |allintitle      | allintitle: best thai food in chicago /  inbound marketing campaign / healthy snacks / science projects |
 | inurl          |inurl:resources | ranking websites |startups inurl:guestpost |
 |allinurl  | allinURL:seo competitor research |
 |allintext | allintext:inbound marketing conferences 2019 |
 |filetype | filetype:pdf web talent marketing  , filetype:xls "super bowl winners" , tax forms filetype:pdf |
 |filetype | technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf , marketing ebook filetype:pdf site:neilpatel.com |
-|Maths  |  978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) |
 |Maths  |  978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) |
 |Calculator | tip calculator - Google Search , mortgage calculator , tip for $500 |
 |Custom Search Engine |  Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  |
@@ -46,16 +46,15 @@
 --           |  ---          |
 |Using Google sites | G Maps : travel , buildings , floor plans , G News : Customize Topics , Locations , Sources |
 |                   | G Finance , G Books , G Scholar :  Journals , Patents , Conf Papers , G Patents , G Translate |
-| Google Images | Sales funnel png , customer relationship management , introduction to accounting book             |
-| |blue wildflowers henry coe image collection|
+| Google Images | Sales funnel png , customer relationship management , introduction to accounting book , blue wildflowers henry coe image collection|
 | Infographic |pizza  intitle:infographic inurl:infographic ,  gdpr intitle:infographic OR inurl:infographic  |
 | Image Search - Pinterest | infographics  , paris france , architecture , historical photos , art nouveau  |
 | Image Search - Instagram | site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript |
 |Social media search - Twitter |Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments |
 |Social media search - Twitter |shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows #bananas ,  bananas@twitter  @jsavitt |
 | Video Search - Youtube | Filters , Playlists , Shorts , #youtubetipsandtricks ,  allintitle : "beautiful places" |
-|   | google hacks , this year ,short / math tricks , long /  python programming , short  |
-|   | learn german , channel /  paper tricks , playlist , 1940s passenger trains , cat chasing mouse , latest songs , movies trailers , tom hanks ,movie |
+|   | google hacks , this year ,short / math tricks , long /  python programming , short , cat chasing mouse , latest songs ,  |
+|   | learn german , channel /  paper tricks , playlist , 1940s passenger trains ,  movies trailers , tom hanks ,movie |
 |News    | top stories <Place> , Latest news  , headlines today |
 |Movies    | movies near me , star wars release date , titanic casts /budget / characters / director |
 |TV Shows  | parks and recreation episodes  , Lyrics , songs by creed ,“avatar songs”  , books by Tom clancy , Full schedules for favorite TV Shows |
@@ -79,33 +78,61 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### G Search Tutorial 
 
 |Topic       | Example      |
 --           |  ---          |
 |Word Order  | Who / a who /  the who , blue sky or sky blue, #hashtag  @dmrusell         |
-|SERP        | suggestions as you type , Oranges - related searches                       |
-|            | sagittarria : web images videos news shopping , resume : web , images , related searches | 
-|            | title URL link , automatic import licenses ( people also ask) , argentina automatic import license |
-|            | reviews "space.com" , who owns zagat |
+|SERP        | suggestions as you type , Oranges - related searches , sagittarria : web images videos news shopping |
+|            | resume : web , images , related searches / title URL link ,reviews "space.com" , who owns zagat |
+|            | automatic import licenses ( people also ask) , argentina automatic import license |
+|operators   | “tesla coil” OR “jacobs ladder” , salsa -dancing -tomatoes , tesla coil -circuits , "cold * recovery"   “major league baseball names” |
+|Google Tab Search | ferrets | ferrets pictures | ferrests videos | ferrets news , single result - title , url , snippet , links into site |
+|Videos | videos : how do i replace my bike chain , how to make a pizza , cats - click on tabs for videos images  |
+| Domain  | domain glossary , medicine|fish|education|wildflower database |
+| Conversion | [ 11% of 256.10 ]  [ 2 USD in Euros ]  [ 32C in F ] [ 400 yards in miles ] 9AM in Mountain View what time in London |
+| Google Books  | google books - the sherlock homes |
+| Google Maps |  google maps , satellite view , google my maps , jewelery | 
+| Google Translate |  google translate river dolphin eng to brazil |
+| Google Scholar |  "machine intelligence" g scholar , "machine intelligence" conference |
+| Google News | fugu laws , timerange , japan news range check  , presidents 1800.1900 , creative * writing |
+| Define |  define remittance define hdmi define pwned define gis , high technology industries ,   milk carton recycling pa |
+| GK | how long is the ganges river in km , diameter of earth , how many cat breeds are there - carousel |
+|    | r_jupiter ,  population of japan , capital of Mongolia , area of a circle , gravitational constant , m_earth |
+| Tutorial | [ summary ] [ tutorial ] [ quadratic equation tutorial ] [ sailing tutorial ] [ Google talks OR lectures ] [ model airplanes how-to ] |
+|| “machine intelligence” overview filetype:ppt  site:.stanford.edu /  site:.gov |
+|| “machine intelligence” tutorial | review | overview  ,  bay area resource for teachers , howard university lectures.|
+|Filetype | california condor filetype:pdf , list of birds filetype:dat OR filetype:csv site:.edu |
+|| filetype:ppt high school geometry tutorial , filetype:py regression  , filetype:py regression site:github.com |
+|Site | tesla coil site:stanford.edu  ,  mariculture site:.gov , "artificial intelligence" site:edu syllabus textbooks |
+||site:stanford.edu “coral bleaching” intext:geophysics , [ site:apple.com iphone 4 scratches ] |
+||polymorphism site:stackoverflow.com ,  site:stackoverflow.com python print carriage return |
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+ 
+ 
+
+ 
 
 
 
