@@ -157,5 +157,19 @@
 * convert(20.2, "mi","yd") , bind2dec("10") ,  erf(0,1.5) ,  acos(-1) ,  asin(-1)
 * degrees(acos(1/sqrt(2)),  degrees(1) ,  radians(50) , pi()
 
-
-
+### Probability
+* BETAINV,BETADIST,BINOMDIST,CHIDIST,CHIINV,CRITBINOM,EXPONDIST,FDIST,FINV,FREQUENCY,FTEST,GAMMADIST,GAMMAINV,GAMMALN,
+* HYPGEOMDIST,LOGINV,LOGNORMDIST,NEGBINOMDIST,NORMDIST,NORMINV,NORMSDIST,NORMSINV,POISSON,PROB,SKEW,TDIST,TINV,TTEST,WEIBULL,ZTEST
+* beta.inv( 0.2 , 4 , 5 , 0, 1 )  ,  betadist( 0.4 , 4 , 5 , true , 0 , 1 ) 
+* binom.dist( 50 , 100 , 0.5 , false) ,  binom.inv ( 100 , 0.5 , 20% ) ,  binomdist( 10 , 100 , 0.5 , false)
+* chidist ( 0.5 , 1 ) ,  chiinv( 2.5 , 1 ) ,  chitest(0.5 ,1 ) 
+* correl( a2:a21 , b2:b21) ,   critbinom ( 100 , 0.5 , 20%) ,  
+* expon.dist ( 0.5 , 1 , false) ,  f.dist ( 1, 2 , 5 , false) ,  f.test ( a2:a21 , b2:b21) ,  
+* finv ( 0.9 , 2 ,5 )  ,  fisher ( 0.9) ,   fisherinv( -0.2)
+* gamma ( 0.1) ,  gamma.dist ( 6 ,3 , 2 , false) ,   gamma.inv ( 0.5 ,3 , 2 ) ,  kurt ( a1:a5) ,  loginv ( 0.3 , 2 , 0.2) 
+* negbinomdist ( 6 , 12 , 0.5 ) ,  negbinomdist(6,12,0.5,false) 
+* norm.inv( 0.6 , 5 , 2) ,  norm.s.dist ( 0.5 , false) ,  norm.s.inv ( 0.25) ,  normdist ( 50 , 40 , 20 , false)
+* poisson ( 20 , 25 , false) ,  prob ( a2:a9 , b2:b9 , 3.5) ,  rsq ( a2:a9 , b2:b9) ,  skew ( a1:a15) ,  standard ( 5.5 , 5 , 2)
+* t.dist ( 1, 10 , 1) ,  t.dist ( 1, 10 , true) ,  t.dist.2t( 1,10) ,  t.dist.rt ( 1,10) 
+*  t.inv ( 0.25 , 10) ,  t.test ( a1:a12 , b1:b12 , 2, 1 ) ,  weibull( 1,3,1,false) 
+* z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
