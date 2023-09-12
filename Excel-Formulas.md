@@ -17,6 +17,14 @@
 * xirr( c4:c8 , d4:d8 , 0.1 )  c4c8 - investment , d4d8 - dates , -10000 , 200 , 400 , 01 Jan to Apr
 
 
+### Depreciation
+* DB , DDB, SLN , SYD
+* sln ( 10000 , 1000 , 5)
+* syd ( 10000 , 1000 , 5 , 1 )
+* ddb ( 10000 , 1000 , 5 ,1 )
+* db ( 10000 , 5000 , 5,1 ,12)
+* vdb ( 10000 , 5000 , 5*12 , 6,12 , 2 , true)
+
 ### Logical
 * AND , OR , IF, NOT , TRUE , FALSE
 * and ( a1 > 0 , a1 < b1 )  , or ( a1 > 0 , a1 < b1) 
