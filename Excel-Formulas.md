@@ -58,3 +58,6 @@
 * text ( a2, "dd/mmm/yyyy') ,  text ( a4, "mm dd yyy") ,  text ( a5, "hh:mm") ,  text ( a6, "0.00") ,  text ( a7, "0.0%") , text ( a9, "$#,####0")
 * value("50") , numbervalue("1000") ,  numbervalue("5%")
 
+### Transformation 
+* CORREL ,  FISHER , FISHERINV ,  PEARSON , RSQ
+
