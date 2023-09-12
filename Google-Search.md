@@ -40,34 +40,6 @@
 ||bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com|
  
 
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
 ### Vertical Search Engine
 
 |Topic       | Example      |
@@ -94,6 +66,15 @@
 |Travel | paris destination guide filetype:pdf , "best family vacations" , top things to do in london |
 | | vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels |
  
+
+### Job Search 
+|Topic       | Example      |
+--           |  ---          |
+|Linked In Hashtags | #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer |
+| | site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups |
+| Xray search queries |  "software engineer"  (philadelhia|pa) (intitle:"resume for" OR intitle:"resume of") |
+|                     |  abc jobs site:glassdoor.com ,  resume tips intext:summary ,  resume phone twitter
+|Interview Questions | site:glassdoor.com Java Developer interview questions , oracle sql queries OR Examples for interviews |
 
 
 
@@ -128,7 +109,7 @@
 
 
 
-### Google Search
+### Misc
 * Check content google news , web ,  images , shopping , videos ,  open links in new tabs ,  Ctrl F , click home tab ,Duplicate Tab , Pin Tab ,
 * Voice Search  ,  Reverse Image  ,  G Lens , “Wildcard” Suggestions  Autocomplete  ,  Custom Search Engine , Manager Search Engines and site Search
 * Use 10 minutes timer ,  Time range ( 24 hrs , days) ,  food joints 110033 
