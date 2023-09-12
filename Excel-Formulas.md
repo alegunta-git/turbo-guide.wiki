@@ -59,5 +59,5 @@
 * value("50") , numbervalue("1000") ,  numbervalue("5%")
 
 ### Transformation 
-* CORREL ,  FISHER , FISHERINV ,  PEARSON , RSQ
+* CORREL ,  FISHER , FISHERINV ,  PEARSON , RSQ , STANDARDIZE
 
