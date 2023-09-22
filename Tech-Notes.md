@@ -1,23 +1,15 @@
 
-### SDLC 
-* PM : WBS, Estimations
-* Requirements : Req Patterns/Documents / User Stories Dev 
-* Development : 
-* Testing : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing
-* Test Automation : Selenium , Playwright , SOAP/Postman
-
-### Agile 
-* SM , PO , Team , Sprints , Velocity , Timeboxing , Release Plan ,MVP , MMF ,
-* Sprint Planning , Sprint Review , Sprint Demo , Daily Standup , Estimation(Story Points),Capacity
-* Backlog (Product/Sprint) refinement , Epics , User Stories (INVEST) ,User Story Mapping , Acceptance Criteria 
-* Burn down chart , TDD , BDD , FDD Scrum Board , DoD , DOR ,Dependency , Impediment ,
-* Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , , Personas ,Spike
 
 ### Design 
-* Design(FE:UI/Web/Mobile Patterns ), GOF ,Cloud/EAI Patterns , API Design , BE design(Query tuning , OLTP/DW Schema)
-* System Design : Load Balancing , Caching , Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
+* FE:UI/Web/Mobile Patterns 
+* BE design (Query tuning , OLTP/DW Schema)
+* GOF ,Cloud/EAI Patterns 
+* API Design 
 
-### Tech Startup 
+### System Design
+Load Balancing , 
+Caching , 
+Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
 
 
 ### Software Components
@@ -39,6 +31,21 @@
 * Networking : HTTPS , TCPIP
 * Adv Tech : Big Data , Machine Learning , NLP , Computer Vision 
 * Big Data :  Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  
+
+### Agile 
+* SM , PO , Team , Sprints , Velocity , Timeboxing , Release Plan ,MVP , MMF ,
+* Sprint Planning , Sprint Review , Sprint Demo , Daily Standup , Estimation(Story Points),Capacity
+* Backlog (Product/Sprint) refinement , Epics , User Stories (INVEST) ,User Story Mapping , Acceptance Criteria 
+* Burn down chart , TDD , BDD , FDD Scrum Board , DoD , DOR ,Dependency , Impediment ,
+* Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , , Personas ,Spike
+
+### SDLC 
+* PM : WBS, Estimations
+* Requirements : Req Patterns/Documents / User Stories Dev 
+* Development : 
+* Testing : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing
+* Test Automation : Selenium , Playwright , SOAP/Postman
+
 
 ### Software Applications
 * MS Office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio
