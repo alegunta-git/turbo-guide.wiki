@@ -54,17 +54,8 @@
 City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Tricks, Pets & animals , Travel Vlogging  , Yoga  ,Car & bike News/Reviews Book Review  ,Comedy,DIY Crafts Viral Challenges ,Dance tutorials,Digital Marketing & Blogging ,Drawing & sketching tutorials ,Educational channel  ,Fashion & Style Tips  ,Gaming Videos  ,Haircare & Hairstyle Ideas  ,Helpful Software & Apps  ,How to Create Videos  ,Life Hacks  Kitchen Hacks  ,Lifestyle Advice,Makeup & Beauty Health & Fitness Tips ,Motivational & Inspirational Videos ,Music instrument tutorials ,Sports  ,Tech & Gadget Reviews  ,Top X Lists  ,Trailer and Movie Reactions ,Unboxing  ,World or Local News 
 
 ### 12 Lists
-*  List of projects  ( In Progress ,Planning w/ timelines) 
-*  Monthly task list ( repetitive, time box taks)
-*  To-do list
-*  Important event/dates list ( Contract renewal , Trg , Conf in gcal)
-*  List of accounts and passwords ( Portals, software , app accounts)
-*  List of important links ( Websites , portals , ref docs)
-*  List of important people and contact details
-*  List of goals
-*  List of training and learnings
-*  List of holidays or vacations
-*  List of motivation quotes 
-*  List of ideas ( meetings , discussion , brainstorm session)
-
-
+*  List of projects  ( In Progress ,Planning w/ timelines) , Important event/dates list ( Contract renewal , Trg , Conf in gcal)
+*  List of goals ,ideas ( meetings , discussion , brainstorm session) 
+*  Monthly task list ( repetitive, time box taks) ,  To-do list
+*  List of accounts and passwords ( Portals, app accounts) , imp links ( Websites , portals , ref docs) , imp people and contact details
+*  List of training and learnings , holidays or vacations , motivation quotes 
