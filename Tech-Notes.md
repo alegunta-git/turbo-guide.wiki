@@ -1,17 +1,21 @@
 
 ### SDLC 
-* PM : WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE
-* Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide
-* Development : Coding Guidelines , code reviews 
-* Testing : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing
-* Test Automation : Selenium , Playwright , SOAP/Postman
-
+| Focus Area      | Topic                                                                    |
+|-----------------|--------------------------------------------------------------------------|
+| PM              | WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           |
+| Requirements    | Req Patterns , Document Reqs , Data modeling , User Stories , User Guide |
+| Dev             | Coding Guidelines , code reviews                                         |
+| Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
+| Test Automation | Selenium , Playwright , SOAP/Postman                                     |
 
 ### Design 
-* Front End:UI/Web/Mobile Patterns 
-* Back end : DB Design ( OLTP/DW) , Query tuning 
-* Code : GOF Patterns , Cloud , EAI , Devops 
-* API Design ( specs)
+| Focus Area  | Topic                                |
+|-------------|--------------------------------------|
+| Front End   | UI / Web / Mobile Patterns           |
+| Back End    | DB Design ( OLTP/DW) , Query tuning  |
+| Coding      | GOF Patterns , Devops                |
+| Integration | Cloud  Native , EAI , API            |
+| API Design  | Specification                        |
 
 ### System Design
 * Load Balancing 
@@ -21,7 +25,6 @@
 * Data Partition , NOSQL , Indexes
 * CAP , Redundancy & Replication , 
 * Long-Polling vs WebSockets vs Server-Sent Events
-
 
 
 ### Software Components
@@ -84,22 +87,18 @@ News aggregation (Google reader, StumbleUpon, or Feedburner), virtual worlds (Ka
 
 ### DSA Core
 * Arrays , Strings
-* Linked List - Single and Double Linked List( Insertion , Deletion and Traversal)
-* Trees ( Tree , Binary Tree , binary search tree , Red Black Tree )
-** Tree Traversals ( memorize inorder , preorder , postorder , level order) , BFS , DFS ( code recursively and own ), prefix-tree searches
+* Linked List - Single & Double LL ( Insertion , Deletion and Traversal)
+* Trees ( Binary, binary search tree , Red Black ) , Traversal (mem inorder/preorder/postorder) BFS , DFS (recursive , normal ), prefix-tree searches
 * Directed / Undirected / Weighted Graphs
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
 * Sorting Algorithms ( comparison and non-comparison sorting)
-* Heap
-* Tries
+* Heap ,  Tries
 * Stack , Queue , Hash Table ( collision mitigation ) ,  Linked Hash Map
 * code interview problems 20-25 min ( organize thoughts , validate approach w/ interviewer ) 
 * Behavioral - 3 Good , 3 Bad ( What you learned , what you will try differently next time)
 
 Programming Interviews
-* Cracking The Coding Interview: 150 Programming Questions And Solutions
-* DSA (Narasimha K)
-* CLRS Algorithms
+* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
 * MIT : CLRS videos , Sicp , dsa narendra garg , 
 
