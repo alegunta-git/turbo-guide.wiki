@@ -15,12 +15,12 @@
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 
 ### Chrome Custom Search Engine
+* Youtube  video search https://www.youtube.com/results/search_query=
 * SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
 * Twitter   https://twitter.com/search?q=%s
-* Youtube  video search https://www.youtube.com/results/search_query=
-
 * [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 
 ### Chrome extension
 * [Chrome YT](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
