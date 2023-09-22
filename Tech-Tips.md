@@ -10,20 +10,22 @@
 * Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads 
 * Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
 * !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
-
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 
 ### Chrome Custom Search Engine
 * SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
 * Twitter   https://twitter.com/search?q=%s
 * Youtube  video search https://www.youtube.com/results/search_query=
 
-### Links 
-* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
-* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
 * [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+
+### Chrome extension
 * [Chrome YT](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
+* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
+* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
 
-
-
-
+### Google Search
+* [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google
