@@ -6,7 +6,7 @@
 | Requirements    | Req Patterns , Document Reqs , Data modeling , User Stories , User Guide |
 | Dev             | Coding Guidelines , code reviews                                         |
 | Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
-| Test Automation | Selenium , Playwright , SOAP/Postman                                     |
+| T    Automation | Selenium , Playwright , SOAP/Postman                                     |
 | Agile           | Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup |
 | Agile           | Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  |
 | Agile           | Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  |
