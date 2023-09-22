@@ -1,10 +1,13 @@
 
 ## Database
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+* [UI Patterns](https://ui-patterns.com/patterns)
 
 ## System Design
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+
 
 ## Dev
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
