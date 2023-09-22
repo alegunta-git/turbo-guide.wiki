@@ -118,3 +118,8 @@ Textbooks
 * IIT ; dsa narendra garg v , discrete math v
 * ADM skienna , pgm - mycoding school , discrete math
 
+
+### Programmer Sites
+GitHub , Stack Overflow  ,StackExchange ,Quora , Reddit programming , Medium, Hackernews  ,
+Udemy , Pluralsight , MIT open courseware  ,Codecademy ,Course era  ,Freecodecamp ,Kaggle ,
+geeks for geeks , Leetcode  ,Glassdoor  ,Linkedin  ,Indeed, Dev.to  ,DevDocs.IO  The Interaction Design Foundation Community 
