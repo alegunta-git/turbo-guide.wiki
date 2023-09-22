@@ -1,20 +1,19 @@
 
-## System Design Primer 
-* [Donne Martin](https://github.com/donnemartin/system-design-primer)
+## Requirements	
+* [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 
-## Philip Greenspun Notes
+## System Design
+* [Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 
-## github dev sites
+## PDM
+* [Open PDM](https://github.com/ProductHired/open-product-management)
+
+## Dev
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 
-## github pdm sites
-* [Open PDM](https://github.com/ProductHired/open-product-management)
-
-## Requirements	
-* [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 
 ## White Papers
 * Software Abstractions MIT Press Daniel Jackson
