@@ -8,7 +8,7 @@
 | Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
 | Test Automation | Selenium , Playwright , SOAP/Postman                                     |
 | Agile           | Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup |
-| Agile           | Backlog (Prd/Sprt) grooming / Estimation(Points),Capacity , Veolcity , Epics , UStories (INVEST)/AC ,US Mapping  |
+| Agile           | Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  |
 
 
 ### Design 
