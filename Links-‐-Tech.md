@@ -8,6 +8,9 @@
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 
+## Database
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+
 
 ## White Papers
 * Software Abstractions MIT Press Daniel Jackson
