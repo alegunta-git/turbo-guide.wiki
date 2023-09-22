@@ -21,6 +21,8 @@
 * [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
+
 
 ### Chrome extension
 * [Chrome YT](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
@@ -30,3 +32,13 @@
 ### Google Search
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
+
+
+### Google SERP
+* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
+* [10 queries](https://learn.g2.com/types-of-search-queries)
+* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
+
+### Google Search Operators
+* [G Opr1](https://seosandwitch.com/google-search-operators/)
+* [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
