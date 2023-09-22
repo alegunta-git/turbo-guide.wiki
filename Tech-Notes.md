@@ -60,3 +60,61 @@ Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Con
 * G Finance , G News , G maps , Translate , Books , Blogger , Scholar
 * Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics
 * Operating System : Windows 10 / 11
+
+### Programming
+DRY : Don't Repeat Yourself , KISS : Keep it Simple , Stupid
+YAGNI : [You aren't gonna need it - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382) SOLID [Link](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
+Remember the axiom: "good coders code, great coders reuse."
+[List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
+
+### Mobile Apps 
+Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
+
+### Social Data Mining
+social networking (Facebook or LinkedIn), social search (Google, Bing, or Ask.com), microblogging (Twitter),  
+Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+photo sharing (Flickr, Photobucket, or Picasa), video sharing (YouTube,  MetaCafe), livecasting (Ustream or Justin.TV),
+News aggregation (Google reader, StumbleUpon, or Feedburner), virtual worlds (Kaneva), social gaming (World ofWarcraft),
+
+
+
+### DSA Core
+* Arrays
+* Stack
+* Queue
+* Hash Table ( collision mitigation )
+* Linked List - Single and Double Linked List( Insertion , Deletion and Traversal)
+* Trees ( Tree , Binary Tree , binary search tree , Red Black Tree )
+* Tries
+* Directed / Undirected / Weighted Graphs
+* Heap
+* Linked Hash Map
+* Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
+* Sorting Algorithms ( comparison and non-comparison sorting)
+* Tree Traversals ( memorize inorder , preorder , postorder , level order)
+* All the prefix-tree searches
+* Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
+Approach
+- code interview problems 20-25 min
+- organize your thoughts and figure out the solution
+- validate w/ interview approach is a good one
+Behavioural - 3 Good , 3 Bad ( What you learned , what you will try differently next time)
+
+Programming Interviews
+1.	Cracking The Coding Interview: 150 Programming Questions And Solutions
+2.	The Google Resume:
+3.	Programming Interviews Exposed
+4.	Algorithms For Interviews
+5.	Algorithm Design Manual
+6.	CLRS Algorithms
+7.	Design Patterns
+8.	Fav Prog Lang effectiveSeries - Java C++ Python
+
+Textbooks
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34
+* OS : 1-15
+* Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* MIT : CLRS videos , Sicp ,
+* IIT ; dsa narendra garg v , discrete math v
+* ADM skienna , pgm - mycoding school , discrete math
+
