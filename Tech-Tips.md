@@ -28,4 +28,5 @@
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
 
 ### Google Search
-* [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google
+* [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
