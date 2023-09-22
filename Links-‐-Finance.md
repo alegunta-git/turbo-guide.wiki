@@ -1,6 +1,7 @@
 * [TTD](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
 ### Calc
+* [Fin Calc](https://cleartax.in/s/future-value-calculator)
 
 
 ### Blog
