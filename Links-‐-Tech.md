@@ -1,13 +1,7 @@
 
-## Requirements	
-* [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-
 ## System Design
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-
-## PDM
-* [Open PDM](https://github.com/ProductHired/open-product-management)
 
 ## Dev
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
