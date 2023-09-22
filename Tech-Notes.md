@@ -9,6 +9,8 @@
 | Test Automation | Selenium , Playwright , SOAP/Postman                                     |
 | Agile           | Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup |
 | Agile           | Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  |
+| Agile           | Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  |
+| Agile           |  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike |
 
 
 ### Design 
@@ -30,7 +32,7 @@
 * Long-Polling vs WebSockets vs Server-Sent Events
 
 
-### Software Components
+### Tech Stack
 | Tech        | Components |
 | ----------- | ----------- |
 | Programming | Java , Python , Javascript/NodeJS, Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
@@ -40,22 +42,21 @@
 | Back  End   | Oracle , MYSQL , NOSQL,Hibernate |
 | API         | Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)  |
 | Mobile      |  IOS, Android |
-| Devops      | JIRA , TFS , Build : Maven , Junit , Jenkins , Git(hub), Deployment : Docker/Kubernetes/Chef, Ansible |
-| Big Data    | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
-| Adv Tech    | Big Data , Machine Learning , NLP , Computer Vision |
 | OS          | windows , macos , unix , linux |
 | Networking  | HTTPS , TCPIP |
 
-* Tech Domains ecommerce : magento | CRM : Salesforce | EAI : Mulesoft)
-* Microservices:
-* Messaging  : AMPQ , Kafka
-* Search : Elastic Search  ,  Solr , Lucene
-* Cloud : AWS , Azure , GCP 
+### Tech Adv Stack
+| Tech        | Components |
+| ----------- | ----------- |
+| Devops      | JIRA , TFS , Maven , Junit , Jenkins , Github , Docker/Kubernetes ,Chef/Ansible |
+| Cloud       | AWS , Azure , GCP |
+| Domain      | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft)|
+| Search      | Elastic Search  ,  Solr , Lucene |
+| Microservices| Spring Bot |
+| Messaging   | AMPQ , Kafka |
+| Adv         | Big Data , Machine Learning , NLP , Computer Vision  |
+| Big Data    | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
 
-### Agile 
-* Backlog (Product/Sprint) grooming / Estimation(Story Points),Capacity , Veolcity , Epics , UStories (INVEST)/AC ,US Mapping
-* Burn down chart , TDD , BDD , FDD , Scrum Board , DoD , DOR ,Dependency , Impediment ,
-* Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , , Personas ,Spike
 
 ### Software Applications
 * MS Office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio
