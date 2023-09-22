@@ -7,6 +7,9 @@
 | Dev             | Coding Guidelines , code reviews                                         |
 | Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
 | Test Automation | Selenium , Playwright , SOAP/Postman                                     |
+| Agile           | * Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup|
+| Agile           |* Backlog (Prd/Sprt) grooming / Estimation(Points),Capacity , Veolcity , Epics , UStories (INVEST)/AC ,US Mapping  |
+
 
 ### Design 
 | Focus Area  | Topic                                |
@@ -50,12 +53,9 @@
 * Cloud : AWS , Azure , GCP 
 
 ### Agile 
-* SM , PO , Team , Sprints , Velocity , Timeboxing , Release Plan ,MVP , MMF ,
-* Sprint Planning , Sprint Review , Sprint Demo , Daily Standup , Estimation(Story Points),Capacity
-* Backlog (Product/Sprint) refinement , Epics , User Stories (INVEST) ,User Story Mapping , Acceptance Criteria 
-* Burn down chart , TDD , BDD , FDD Scrum Board , DoD , DOR ,Dependency , Impediment ,
+* Backlog (Product/Sprint) grooming / Estimation(Story Points),Capacity , Veolcity , Epics , UStories (INVEST)/AC ,US Mapping
+* Burn down chart , TDD , BDD , FDD , Scrum Board , DoD , DOR ,Dependency , Impediment ,
 * Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , , Personas ,Spike
-
 
 ### Software Applications
 * MS Office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio
