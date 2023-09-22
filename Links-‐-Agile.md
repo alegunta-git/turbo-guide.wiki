@@ -1,0 +1,6 @@
+abc
+## Requirements	
+* [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+
+## PDM
+* [Open PDM](https://github.com/ProductHired/open-product-management)
