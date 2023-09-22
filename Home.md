@@ -1,4 +1,4 @@
-Welcome to the turbo-guide wiki!
+Welcome to the turbo-guide wiki!  READING LIST
 
 ### Requirements
 * Reqs Patterns (In Progress , make pdf notes )
