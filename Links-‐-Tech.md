@@ -1,15 +1,23 @@
 
+## Database
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+
 ## System Design
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 
-## Dev
+## Interview
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [Front End Interview handbook](https://www.frontendinterviewhandbook.com/
+
+## Dev
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 
-## Database
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+## Devops
+* [Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+
 
 
 ## Dev Manager
