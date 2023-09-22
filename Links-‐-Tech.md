@@ -12,6 +12,9 @@
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 
 
+## Dev Manager
+* [Blog](https://www.managersclub.com/rich-archbold/)
+
 ## White Papers
 * Software Abstractions MIT Press Daniel Jackson
 * Google : [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
