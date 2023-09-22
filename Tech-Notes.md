@@ -1,15 +1,26 @@
 
+### SDLC 
+* PM : WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE
+* Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide
+* Development : Coding Guidelines , code reviews 
+* Testing : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing
+* Test Automation : Selenium , Playwright , SOAP/Postman
+
 
 ### Design 
-* FE:UI/Web/Mobile Patterns 
-* BE design (Query tuning , OLTP/DW Schema)
-* GOF ,Cloud/EAI Patterns 
-* API Design 
+* Front End:UI/Web/Mobile Patterns 
+* Back end : DB Design ( OLTP/DW) , Query tuning 
+* Code : GOF Patterns , Cloud , EAI , Devops 
+* API Design ( specs)
 
 ### System Design
-Load Balancing , 
-Caching , 
-Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events
+* Load Balancing 
+* Proxies 
+* Caching
+* Consistency hashing 
+* Data Partition , NOSQL , Indexes
+* CAP , Redundancy & Replication , 
+* Long-Polling vs WebSockets vs Server-Sent Events
 
 
 ### Software Components
@@ -39,13 +50,6 @@ Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Con
 * Burn down chart , TDD , BDD , FDD Scrum Board , DoD , DOR ,Dependency , Impediment ,
 * Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , , Personas ,Spike
 
-### SDLC 
-* PM : WBS, Estimations
-* Requirements : Req Patterns/Documents / User Stories Dev 
-* Development : 
-* Testing : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing
-* Test Automation : Selenium , Playwright , SOAP/Postman
-
 
 ### Software Applications
 * MS Office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio
@@ -62,10 +66,9 @@ Data Partition , Indexes , Proxies , Redundancy & Replication , CAP , NOSQL ,Con
 * Operating System : Windows 10 / 11
 
 ### Programming
-DRY : Don't Repeat Yourself , KISS : Keep it Simple , Stupid
-YAGNI : [You aren't gonna need it - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382) SOLID [Link](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
-Remember the axiom: "good coders code, great coders reuse."
-[List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
+* DRY , KISS , SOLID , YAGNI 
+* Remember the axiom: "good coders code, great coders reuse."
+* [List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
 
 ### Mobile Apps 
 Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
@@ -76,48 +79,26 @@ Instant messaging (Google Talk, Skype, or Yahoo! messenger),
 photo sharing (Flickr, Photobucket, or Picasa), video sharing (YouTube,  MetaCafe), livecasting (Ustream or Justin.TV),
 News aggregation (Google reader, StumbleUpon, or Feedburner), virtual worlds (Kaneva), social gaming (World ofWarcraft),
 
-
-
 ### DSA Core
-* Arrays
-* Stack
-* Queue
-* Hash Table ( collision mitigation )
+* Arrays , Strings
 * Linked List - Single and Double Linked List( Insertion , Deletion and Traversal)
 * Trees ( Tree , Binary Tree , binary search tree , Red Black Tree )
-* Tries
+** Tree Traversals ( memorize inorder , preorder , postorder , level order) , BFS , DFS ( code recursively and own ), prefix-tree searches
 * Directed / Undirected / Weighted Graphs
-* Heap
-* Linked Hash Map
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
 * Sorting Algorithms ( comparison and non-comparison sorting)
-* Tree Traversals ( memorize inorder , preorder , postorder , level order)
-* All the prefix-tree searches
-* Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
-Approach
-- code interview problems 20-25 min
-- organize your thoughts and figure out the solution
-- validate w/ interview approach is a good one
-Behavioural - 3 Good , 3 Bad ( What you learned , what you will try differently next time)
+* Heap
+* Tries
+* Stack , Queue , Hash Table ( collision mitigation ) ,  Linked Hash Map
+* code interview problems 20-25 min ( organize thoughts , validate approach w/ interviewer ) 
+* Behavioral - 3 Good , 3 Bad ( What you learned , what you will try differently next time)
 
 Programming Interviews
-1.	Cracking The Coding Interview: 150 Programming Questions And Solutions
-2.	The Google Resume:
-3.	Programming Interviews Exposed
-4.	Algorithms For Interviews
-5.	Algorithm Design Manual
-6.	CLRS Algorithms
-7.	Design Patterns
-8.	Fav Prog Lang effectiveSeries - Java C++ Python
-
-Textbooks
-* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34
-* OS : 1-15
-* Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
-* MIT : CLRS videos , Sicp ,
-* IIT ; dsa narendra garg v , discrete math v
-* ADM skienna , pgm - mycoding school , discrete math
-
+* Cracking The Coding Interview: 150 Programming Questions And Solutions
+* DSA (Narasimha K)
+* CLRS Algorithms
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* MIT : CLRS videos , Sicp , dsa narendra garg , 
 
 ### Programmer Sites
 GitHub , Stack Overflow  ,StackExchange ,Quora , Reddit programming , Medium, Hackernews  ,
