@@ -1,6 +1,6 @@
 
 ## PDM Functional
-* Press Release
+* [Press Release](https://press.aboutamazon.com/press-release-archive)
 * FAQ
 * Product Specification
 * Roadmap
