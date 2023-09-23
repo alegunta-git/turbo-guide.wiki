@@ -1,0 +1,29 @@
+## IAS
+* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+
+## Requirements	
+* [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+
+## Test
+* [onecore Test cases](https://onecore.net/archives)
+
+## PDM
+* [Open PDM](https://github.com/ProductHired/open-product-management)
+* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
+
+## Database
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+* [UI Patterns](https://ui-patterns.com/patterns)
+
+## Dev
+* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
+
+## Devops
+* [Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+
+
+## Dev Manager
+* [Blog](https://www.managersclub.com/rich-archbold/)
+* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+
