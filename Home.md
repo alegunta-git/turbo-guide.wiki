@@ -2,6 +2,7 @@ Welcome to the turbo-guide wiki!  READING LIST
 
 ### BSA/Requirements
 * Reqs Patterns ( WIP ,make notes)
+* Test cases
 * Sample Reqs
 * YT reqs pl
 * Use Case ( WIP ,make notes)
