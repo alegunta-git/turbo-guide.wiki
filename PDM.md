@@ -26,6 +26,10 @@
 * Ecommerce tools
 
 
+## PDM
+* [Open PDM](https://github.com/ProductHired/open-product-management)
+* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
+
 ## Case Interview
 
 ### Formulas
