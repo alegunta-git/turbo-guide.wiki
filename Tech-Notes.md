@@ -64,6 +64,8 @@
 * Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics
 * Operating System : Windows 10 / 11
 
+
+
 ### Programming
 * DRY , KISS , SOLID , YAGNI 
 * Remember the axiom: "good coders code, great coders reuse."
@@ -71,6 +73,25 @@
 
 ### Mobile Apps 
 Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
+
+| Category          | Examples                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------|
+| Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
+| Teams Interaction | WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     |
+| Jobs              | Linkedin , Indeed Job search                                                                                           |
+| Streaming         | Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              |
+| Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player                                            |
+| Shopping          | Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart                                      |
+| Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
+| Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
+| MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
+| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
+| Samsung           | Internet                                                                                                               |
+| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
+| QA                | Reddit , Quora                                                                                                         |
+| News              | G News , Dailyhunt , newsbreak                                                                                         |
+| Others            | Truecaller , Jiocinema , Playit                                                                                        |
+
 
 ### Social Data Mining
 social networking (Facebook or LinkedIn), social search (Google, Bing, or Ask.com), microblogging (Twitter),  
