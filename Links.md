@@ -42,3 +42,17 @@
 * [G Opr1](https://seosandwitch.com/google-search-operators/)
 * [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
 
+### Chrome Custom Search Engine
+* Youtube  video search https://www.youtube.com/results/search_query=
+* SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
+* Twitter   https://twitter.com/search?q=%s
+* [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
+
+
+### Chrome extension
+* [Chrome YT](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
+* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
+* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
