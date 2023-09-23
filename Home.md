@@ -23,6 +23,8 @@ Welcome to the turbo-guide wiki!  READING LIST
 ### Domains
 * _Magento  Guide_
 * AWS Cloud
+  * AWS whitepapers
+  * AWS Certification , gh links
 * SD Vol1 (WIP diagram notes)
 * SD Vol2 
 * Designing Data intensive applications
