@@ -14,3 +14,8 @@ Welcome to the turbo-guide wiki!  READING LIST
 ### Dev
 * Naming things* 
 * DSA - hubbard
+
+
+| Topic        | Reading List                                                                                         |
+|--------------|------------------------------------------------------------------------------------------------------|
+| Requirements | - Reqs Patterns (In Progress , make pdf notes ) |
