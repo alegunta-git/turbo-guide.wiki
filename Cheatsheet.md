@@ -16,9 +16,6 @@
 * [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
 
 
-## PDM
-* [Open PDM](https://github.com/ProductHired/open-product-management)
-* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
 
 ## Dev
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
