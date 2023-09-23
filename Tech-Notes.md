@@ -88,7 +88,7 @@ Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram,
 | Travel            | Redbus ,porter  |
 | MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
 | Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
-| Samsung           | Internet                                                                                                               |
+| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
 | Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
 | QA                | Reddit , Quora                                                                                                         |
 | News              | G News , Dailyhunt , newsbreak                                                                                         |
