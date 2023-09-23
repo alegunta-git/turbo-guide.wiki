@@ -5,6 +5,8 @@
 * Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
 * BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 * Notetaking  ( Evernote , onenote , joplin md , apple notes)
+* @school - syllabus - read text book - attend class - do homework - revise notes - test prep - exams - marks ( memorization)
+
 
 ### Lists
 * Top economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
