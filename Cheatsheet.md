@@ -58,3 +58,9 @@
 * [Chrome YT](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
+
+
+### macair
+* [gestures](https://support.apple.com/en-in/HT204895)
+* [keyboard sc](https://support.apple.com/en-in/HT201236)
+
