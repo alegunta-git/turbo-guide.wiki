@@ -1,3 +1,44 @@
+## Notes
+* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+* key to delete worksheet in excel : ‘ALT’ + ‘E’, ‘L’ key. ‘Alt’ + ‘H’, ‘D’, ‘S’.
+
+
+## Formulas List
+| Category | Examples                                                                                  |
+|----------|-------------------------------------------------------------------------------------------|
+| Maths    | Mod , Abs , Int , Subtotal , Sum , Sumproduct , Randbetween , Round , Roundup , Rounddown |
+| Logical  | IF  , AND , OR , NOT , True , False , Cell , IsError , IsBlank , IsText , IsNumber        |
+| Text     | Len , Text , Value , Find , Replace , Trim , Left , Mid , Right                           |
+| Dates    | Today , Weekday , Workday ,  Datevalue , Eomonth , Edate , Days360 , year    ,  Month     |
+| Lookup   | Lookup , HLookup , Vlookup , Choose , Match , Index , Offset , Indirect                   |
+
+ 
+## Excel Finance Functions
+* PV  FV RATE NPER
+* NPV XNPV 
+* PMT PPMT IPMT ISPMT 
+* CUMIPMT CUMPRINC
+* IRR XIRR MIRR 
+* FVSCHEDULE 
+* DB DDB VDB SLN SYD
+* NOMINAL EFFECT
+
+## Excel Finance Modelling
+* Cell ref ($) , index() with 2 match , vl with true , indirect w/ cell 
+* SC , if and or not iferror , edate eomonth , 
+* form buttons , gridlines . grouping , data validation 
+* Income stmt , bal sheet cash flow , ratio analysis , 
+* debt to service coverage , int coverage , 
+* profitability , turnover , terminal value , 
+* npv irr , cost of finance , revenue and cost drivers , operating income and costs 
+* amortization and depreciation schedule , 
+* debt schedules repayment , 
+* working capital schedule 
+* equity debt drawdown fast modeling std
+
+
+
+
 ### Investment
 * PMT , PPMT , PV, FV , RATE , NPER , NPV , XNPV, XIRR
 * PMT   (10% , 3 , 1000)   -402.11
@@ -245,3 +286,45 @@
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
 
+
+## Excel Topics
+* Formulae , Chart , Dashboard , Statistics *  , Finance Modeling *
+* Split windows - freeze panes
+* sort and filter
+* toggling relative and absolute reference
+* fill down , fill right 
+* paste special 
+* auditing features
+* goal seek add in 
+* solver addin 
+* scenarios 
+* pivot tables 
+* protecting cells , sheets
+* editing multiple worksheet
+* autofilter command
+* group , ungroup 
+* moving around ctrl , shift and arrow keys
+* Named ranges , Find and replace tips  
+* Conditional Formatting  - row level , formula , vl , Custom Formatting (error blank cell value duplciate icon sets )
+* adv pivot table - grp options ( yearly , qtrly , date wise , no slab wise ) , % option ( % of total , % of col , % of row ) , slicer , dashboard , sorting , filtering , formatting , sum avg count percentage , tricks - slicer , 100s of report 
+* Data cleaning : left , right , mid , value , search , substitute , upper lower proper trim len 
+* MS word find and replace digits and letters 
+* What if analysis  - goal seek , data tables , scenarios 
+* Data Forms ,  External Data 
+* Macros - Selection techniques , looping , worksheets , file object 
+* MIS report , 
+* text to columns 
+* Logical - AND OR Not IF AND OR ,IFERROR ,ISnumber is text iserror 
+* Dates - edate , eomonth , text() , text to cols , date cleaning date day month year 
+* Time saver tricks , SC - range naviagtion , show formula , remove duplicates , grouping , gridlines , horizontal sorting , 
+* GO TO Spl - data cleaning , ctrl enter , fill blank 
+* find and replace - wildcard ? and * , $ lock cell ref , flash fill , sparklines ,
+* data validation - drop down , sub total 
+* locating sample code snippets from google for macros - index of links , split worksheet , convert nos to words , merge workbooks , extract file name 
+* max min countblank , hide and unhide cols and rows , freeze panes , sum max min past 
+* fin modeling - offset choose indirect sumproduct small large round form controls , cell protection
+* Lookup , HLookup , VLookup - is error , col func , match func , w/ true param  , get vl from left side array tbl 
+* VL , VL w TRUE (Slabs) , VL vs IF , VL w MATCH 2d , index and 2 match - rev lookup , SUMIFS criteria - text number date , COUNTIFS 
+* Index and match , Indirect ,  Choose  , 
+* Offset - dynamic data list .
+* dependent drown list 
