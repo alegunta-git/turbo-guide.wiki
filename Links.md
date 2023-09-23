@@ -28,3 +28,17 @@
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 
+### Google Search
+* [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+
+
+### Google SERP
+* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
+* [10 queries](https://learn.g2.com/types-of-search-queries)
+* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
+
+### Google Search Operators
+* [G Opr1](https://seosandwitch.com/google-search-operators/)
+* [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
+
