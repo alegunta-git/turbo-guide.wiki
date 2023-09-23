@@ -80,17 +80,19 @@ Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram,
 | Teams Interaction | WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     |
 | Jobs              | Linkedin , Indeed Job search                                                                                           |
 | Streaming         | Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              |
-| Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player                                            |
-| Shopping          | Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart                                      |
+| Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player , Gaana ,                                  |
+| Shopping          | Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart ,                                    |
+| Shopping          | Myntra , Bigbasket , quikr                                                                                                   |
 | Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
 | Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
+| Travel            | Redbus ,porter  |
 | MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
 | Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
 | Samsung           | Internet                                                                                                               |
 | Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
 | QA                | Reddit , Quora                                                                                                         |
 | News              | G News , Dailyhunt , newsbreak                                                                                         |
-| Others            | Truecaller , Jiocinema , Playit                                                                                        |
+| Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
 
 
 ### Social Data Mining
