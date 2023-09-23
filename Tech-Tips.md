@@ -1,9 +1,26 @@
 ## Chrome   
-* Use Manage Search Engine to launch web apps 
+* Use Manage Search Engine to launch web apps ( yt , gc ,gn)
 * Print custom Pages (40 page doct , h/l imp print and merge pdf ) 
 * Cast Tabs 
 * Open New tab w/ Ctrl Click , Use Linkclump 
 * YT ads - Use brave browser 
+
+## Windows   
+* Use the Windows Virtual Desktop ( Ctrl Windows D )
+* Master shortcut keys for MS Office and Google Suite products
+* Use windows breadcrumb address bar and use arrows to navigate sub folders
+* F4 address bar
+* use the options  w  f for new folder | Alt F N for duplicate window
+* Use sites  www.pricewatch.com
+
+## MS Office 
+* Use QAT toolbar in xls word and ppt ( 20% of ops done repeatedly)
+* Use macros(xls) , Templates(word) , canned responses(outlook)
+* Visualize Data w/  Dashboard and Line graphs
+* Onenote  Simple Notes and Ideas
+
+## Adobe reader
+
 
 
 ## DDG Bangs
