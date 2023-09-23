@@ -44,6 +44,13 @@
 * Tracking And Managing A Project : Baseline , Scheduled and actual Values
 * Viewing And Reporting Project Information :  Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
 
+## MS Outlook
+* Basics : Email a/c , QAT , Ribbon 
+* Email Messages : Format message , auto correct ,attach files , reading pane ,  preview email  , default font 
+* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
+* calendar : views , appointments , recurrence , event  ,  categories , schedule meeting , tasks , notes , voting email 
+* Other Items : multiple sorting ,  find message , filter message , message rules , categories , holiday , add timezone , busy options , signatures
+
 
 ## Windows SC Keys
 * Ctrl Shift N                 New Folder  , 
