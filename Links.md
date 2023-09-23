@@ -17,6 +17,7 @@
 
 ## Dev
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
+* [Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
 
 ## Devops
 * [Awesome Devops](https://github.com/wmariuss/awesome-devops)
