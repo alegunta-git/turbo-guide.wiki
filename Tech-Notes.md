@@ -22,14 +22,6 @@
 | Integration | Cloud  Native , EAI , API            |
 | API Design  | Specification                        |
 
-### System Design
-* Load Balancing 
-* Proxies 
-* Caching
-* Consistency hashing 
-* Data Partition , NOSQL , Indexes
-* CAP , Redundancy & Replication , 
-* Long-Polling vs WebSockets vs Server-Sent Events
 
 
 ### Tech Stack
