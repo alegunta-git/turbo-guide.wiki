@@ -10,7 +10,11 @@
 * code interview problems 20-25 min ( organize thoughts , validate approach w/ interviewer ) 
 * Behavioral - 3 Good , 3 Bad ( What you learned , what you will try differently next time)
 
-Programming Interviews
+### Programming Interviews
 * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
 * MIT : CLRS videos , Sicp , dsa narendra garg , 
+
+### Distributed Systems
+* [DP](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+
