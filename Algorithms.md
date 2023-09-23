@@ -1,36 +1,18 @@
-## Linear Data Structures
+## Data Structures
+### Linear DS
 * Stack , Queue 
 * Arrays
 * Strings
 * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
 * Hash Table ( collision mitigation ) ,  Linked Hash Map
 
-## Non Linear Data Structures
+### Non Linear DS
 * Trees ( binary search tree , Red Black ) 
 * Traversal (memorize inorder/preorder/postorder) , BFS , DFS (recursive , normal ) , prefix-tree searches
 * Directed / Weighted Graphs
 * Heap ,  Tries
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
 * Sorting Algorithms ( comparison and non-comparison sorting)
-
-## OO Design
-* Design a Library Management System 
-* Design a Hotel Management System 
-* Design a Restaurant Management system 
-* Design a Parking Lot 
-* Design an ATM 
-* Design Chess 
-* Design Blackjack and a Deck of Cards 
-* Design a Movie Ticket Booking System 
-* Design an Airline Management System 
-* Design an Online Stock Brokerage System 
-* Design a Car Rental System 
-* Design LinkedIn 
-* Design Cricinfo 
-* Design Stack Overflow 
-* Design Amazon - Online Shopping System 
-* Design Facebook - a social network 
-
 
 ## System Design
 ### Topics
@@ -68,6 +50,25 @@
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 * [High Scalability](http://highscalability.com/all-time-favorites/)
 * [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+
+## OO Design
+* Design a Library Management System 
+* Design a Hotel Management System 
+* Design a Restaurant Management system 
+* Design a Parking Lot 
+* Design an ATM 
+* Design Chess 
+* Design Blackjack and a Deck of Cards 
+* Design a Movie Ticket Booking System 
+* Design an Airline Management System 
+* Design an Online Stock Brokerage System 
+* Design a Car Rental System 
+* Design LinkedIn 
+* Design Cricinfo 
+* Design Stack Overflow 
+* Design Amazon - Online Shopping System 
+* Design Facebook - a social network 
+
 
 ## Alogirthms
 ### Search Alogirthms
@@ -108,6 +109,12 @@
 * Random forest algorithm 
 * Dimensionality reduction algorithms 
 * Gradient boosting algorithm and AdaBoosting algorithm 
+### Recommender Systems
+* Collaborative filterting
+* content based filterting
+* matrix factorization
+* ranking and learning to rank
+
 
 
 ### Programming Interviews
