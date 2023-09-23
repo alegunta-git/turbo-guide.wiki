@@ -1,7 +1,7 @@
 ### DSA Core
 * Arrays , Strings
 * Linked List - Single & Double LL ( Insertion , Deletion and Traversal)
-* Trees ( Binary, binary search tree , Red Black ) , Traversal (mem inorder/preorder/postorder) BFS , DFS (recursive , normal ), prefix-tree searches
+* Trees ( binary search tree , Red Black ) , Traversal (mem inorder/preorder/postorder) BFS , DFS (recursive , normal ), prefix-tree searches
 * Directed / Undirected / Weighted Graphs
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
 * Sorting Algorithms ( comparison and non-comparison sorting)
