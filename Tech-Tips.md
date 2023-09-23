@@ -5,6 +5,19 @@
 * Open New tab w/ Ctrl Click , Use Linkclump 
 * YT ads - Use brave browser 
 
+## DDG Bangs
+* news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
+* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
+* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
+* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
+* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads 
+* Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
+* !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+
+
 ## Windows   
 * Use the Windows Virtual Desktop ( Ctrl Windows D )
 * Master shortcut keys for MS Office and Google Suite products
@@ -18,22 +31,37 @@
 * Visualize Data w/  Dashboard and Line graphs
 * Onenote  Simple Notes and Ideas
 
-## Adobe reader
+## MS Powerpoint 
+* [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
+* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
+* Quick Access Toolbar (Align) 
+* Control M = New Slide
+* Format painter 
+* Eyedropper - Color Picker
+* Cropping to Shape
+* Photos Layout resize 
+* Insert table from ms word 
+* Smart art diagrams
+* Break the Picture into Shapes 
+* Create Shapes - Hold Shift Key ,  
+* Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag
+* St Line - Hold Shift Key and drag
+* Edit Shape Points
+* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup
+* Distribute Horizontally Vertically
+* Align Middle Top Bottom 
+* Guides , Gridlines and Rulers
+* Layouts - pictures , title slide , tables , chart , 
+* Views - Normal , Sorter , outline , notes , slide show 
+* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
+* Custom Design Templates - slide masters title master , logo , custom bullet points
+* Drawing objects , scale and rotate objects autoshapes 
+* Create your own smart art TOC Heading 
+* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
 
+## MS Word
 
-
-## DDG Bangs
-* news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
-* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
-* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
-* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
-* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads 
-* Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
-* !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-
+## MS Excel
 
 ## MS project
 * Basic project schedule , 
@@ -51,6 +79,7 @@
 * calendar : views , appointments , recurrence , event  ,  categories , schedule meeting , tasks , notes , voting email 
 * Other Items : multiple sorting ,  find message , filter message , message rules , categories , holiday , add timezone , busy options , signatures
 
+## Adobe reader
 
 ## Windows SC Keys
 * Ctrl Shift N                 New Folder  , 
