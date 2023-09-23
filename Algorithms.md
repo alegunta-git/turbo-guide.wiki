@@ -1,8 +1,8 @@
 ## Linear Data Structures
+* Stack , Queue 
 * Arrays
 * Strings
 * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
-* Stack , Queue 
 * Hash Table ( collision mitigation ) ,  Linked Hash Map
 
 ## Non Linear Data Structures
@@ -11,12 +11,103 @@
 * Directed / Weighted Graphs
 * Heap ,  Tries
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
-
 * Sorting Algorithms ( comparison and non-comparison sorting)
+
+## OO Design
+* Design a Library Management System 
+* Design a Hotel Management System 
+* Design a Restaurant Management system 
+* Design a Parking Lot 
+* Design an ATM 
+* Design Chess 
+* Design Blackjack and a Deck of Cards 
+* Design a Movie Ticket Booking System 
+* Design an Airline Management System 
+* Design an Online Stock Brokerage System 
+* Design a Car Rental System 
+* Design LinkedIn 
+* Design Cricinfo 
+* Design Stack Overflow 
+* Design Amazon - Online Shopping System 
+* Design Facebook - a social network 
+
+
+## System Design
+### Topics
+* Load Balancing 
+* Caching 
+* Data Partition 
+* Indexes 
+* Proxies 
+* Redundancy & Replication 
+* SQL vs NOSQL 
+* CAP theorem 
+* Consistency hashing 
+* Long-Polling vs WebSockets vs Server-Sent Events 
+
+### SD Scenarios
+* Designing a URL Shortening service like TinyURL 
+* Designing Pastebin 
+* Designing Instagram 
+* Designing Dropbox 
+* Designing Facebook Messenger 
+* Designing Twitter 
+* Designing Youtube or Netflix 
+* Designing Typeahead Suggestion 
+* Designing an API Rate Limiter 
+* Designing Twitter Search 
+* Designing a Web Crawler 
+* Designing Facebook’s Newsfeed 
+* Designing Yelp or Nearby Friends 
+* Designing Uber backend 
+* Design Ticketmaster  
+
+
+### SD Links
+* [Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 
 ## Alogirthms
 ### Search Alogirthms
-
+* Linear search 
+* Binary search Algorithm 
+* Sublist Search 
+* Fibonacci Search 
+* BFS 
+* DFS 
+### Sort Alogirthms
+* Bubble Sort 
+* QuickSort 
+* Merge Sort 
+* Insertion Sort 
+* Selection Sort 
+* Heapsort 
+* Shell Sort 
+* Radix Sort 
+### Data mining Alogirthms
+* C4.5 
+* K-means 
+* SVM Support Vector machines 
+* Apriori 
+* EM 
+* PageRank 
+* AdaBoost 
+* kNN- K Nearest Neighbor 
+* Naive Bayes 
+* CART - Classification and Regression Trees 
+### Machine Learning Alogirthms
+* Linear regression  
+* Logistic regression 
+* Decision tree 
+* SVM algorithm 
+* Naive Bayes algorithm 
+* KNN algorithm 
+* K-means 
+* Random forest algorithm 
+* Dimensionality reduction algorithms 
+* Gradient boosting algorithm and AdaBoosting algorithm 
 
 
 ### Programming Interviews
@@ -34,25 +125,8 @@
 * [Android interview](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
 * [backend interview](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
 
-## System Design Topics
-* Load Balancing 
-* Proxies 
-* Caching
-* Consistency hashing 
-* Data Partition 
-* Indexes 
-* NOSQL
-* CAP 
-* Redundancy & Replication , 
-* Long-Polling vs WebSockets vs Server-Sent Events
 
-### System Design Links
-* [Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-
-### White Papers
+### SD White Papers
 * Software Abstractions MIT Press Daniel Jackson
 * Google : [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
 * Google : [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
