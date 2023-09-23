@@ -284,7 +284,7 @@
 * [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
 * [Fin Modeling books](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
-
+* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
 
 
 ## Excel Topics
