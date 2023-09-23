@@ -1,24 +1,65 @@
 Welcome to the turbo-guide wiki!  READING LIST
 
-### Requirements
-| Topic        | Reading List                                                                                         |
-|--------------|------------------------------------------------------------------------------------------------------|
-| Requirements | Reqs Patterns (In Progress , make pdf notes ) |
-|  | User Case (pdf notes) |
-|  | *DFD Diagram* |
-|  | *User Stories* |
+### BSA/Requirements
+* Reqs Patterns ( WIP ,make notes)
+* Sample Reqs
+* YT reqs pl
+* Use Case ( WIP ,make notes)
+* _User Stories_
+* _DFD diagrams_
+
+### PM
+* Rita , PMBOK 
+* WBS
+* Estimation
+* PM qs
 
 ### DSA
-| Topic        | Reading List                                                                                         |
-|--------------|------------------------------------------------------------------------------------------------------|
-|DSA | *Naming Things* |
-|  | WIP DSA Hubbard |
-|  | WIP YT DSA IIT |
+* Naming Things
+* DSA Hubbard
+* YT DSA IIT
 
-### System Design
-| Topic        | Reading List                                                                                         |
-|--------------|------------------------------------------------------------------------------------------------------|
-|System Design | SD Vol1 - make diagram notes |
-|  | SD Vol2 |
-|  | Designing Data intensive applications |
-|  | Understand Dist systems|
+### Domains
+* _Magento  Guide_
+* AWS Cloud
+* SD Vol1 (WIP diagram notes)
+* SD Vol2 
+* Designing Data intensive applications
+* Understand Dist systems
+
+### Agile
+* CSM
+* CSPO
+
+### JIRA
+* basics
+* JQL 
+* Admin 
+
+### Devops
+* Github
+* Jenkins
+* Docker
+
+### Essay
+* Ans Scripts toppers
+* Editorial analysis
+* Case in Point
+
+### PPT
+* Mckinsey deck
+* Minto Pyramid
+
+### Excel
+* Formulas core
+* Fin Modeling
+
+### P Fin
+* Formulas core
+* ETQ Qs
+* Online calc 
+* Monika H
+* MF
+* Trackers
+
+
