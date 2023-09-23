@@ -9,9 +9,8 @@
 * Use the Windows Virtual Desktop ( Ctrl Windows D )
 * Master shortcut keys for MS Office and Google Suite products
 * Use windows breadcrumb address bar and use arrows to navigate sub folders
-* F4 address bar
-* use the options  w  f for new folder | Alt F N for duplicate window
 * Use sites  www.pricewatch.com
+* %Windir%  , %homepath%  ,   %appdata%  ,  %programfiles% , taskmgr , 
 
 ## MS Office 
 * Use QAT toolbar in xls word and ppt ( 20% of ops done repeatedly)
@@ -36,3 +35,11 @@
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 
 
+## MS project
+* Basic project schedule , 
+* Creating Tasks :  Manual , Automatic , Linking
+* Creating Resources : Duration , Work and Units , Overallocation
+* Choosing a View
+* Review Critical Path 
+* Tracking And Managing A Project : Baseline , Scheduled and actual Values
+* Viewing And Reporting Project Information :  Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
