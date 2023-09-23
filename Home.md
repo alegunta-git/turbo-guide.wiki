@@ -2,12 +2,15 @@ Welcome to the turbo-guide wiki!  READING LIST
 
 ### BSA/Requirements
 * Reqs Patterns ( WIP ,make notes)
-* Test cases
 * Sample Reqs
 * YT reqs pl
 * Use Case ( WIP ,make notes)
 * _User Stories_
 * _DFD diagrams_
+
+### Testing
+* Test cases
+* PRCL Test Cases
 
 ### PM
 * Rita , PMBOK 
