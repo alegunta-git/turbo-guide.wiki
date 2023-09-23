@@ -110,8 +110,8 @@
 * Dimensionality reduction algorithms 
 * Gradient boosting algorithm and AdaBoosting algorithm 
 ### Recommender Systems
-* Collaborative filterting
-* content based filterting
+* Collaborative filtering
+* content based filtering
 * matrix factorization
 * ranking and learning to rank
 
