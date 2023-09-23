@@ -61,7 +61,7 @@
 
 ## MS Word
 * Word Object Model :  Application - Document - Selection - Range - Bookmark
-* Remove digits in ms word :  Find what box type ([0-9]) - More >> Wilds Cards
+* *Remove digits in ms word :  Find what box type ([0-9]) - More >> Wilds Cards*
 * Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
 * Create a basic document  , Styles( APA style , Chicago Style )
 * Clear All Formatting 
@@ -85,9 +85,9 @@
 * Prepare Newsletter , Brochure
 * TOC , citation , cover page , table of figures , split window , outline view , forms 
 * Merge multiple documents
-* ** Adv Find and replace , go to , navigation pane , Text , Digits , Regex **
-* ** Templates - text replacement , create templates **
-* ** quick parts - blocks , auto text **
+* **Adv Find and replace , go to , navigation pane , Text , Digits , Regex**
+* **Templates - text replacement , create templates**
+* **quick parts - blocks , auto text**
 * Table - breaking across the pages (*turn off properties)
 * Table - distribute rows and columns 
 * Table autofit to contents ,Text to table 
