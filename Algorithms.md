@@ -115,7 +115,7 @@
 * matrix factorization
 * ranking and learning to rank
 
-
+[Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 
 ### Programming Interviews
 * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
