@@ -6,7 +6,7 @@
 
 ### Blog
 * [GMR Blog](https://getmoneyrich.com/start-here/)
-
+* [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
 
 ### Tax
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
