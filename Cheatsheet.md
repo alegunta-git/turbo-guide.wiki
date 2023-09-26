@@ -12,14 +12,19 @@
 ## Test
 * [onecore Test cases](https://onecore.net/archives)
 
+## Agile
+* [awesomeagile](https://github.com/lorabv/awesome-agile)
+
 ## Tech
 * [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
-
 
 
 ## Dev
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 * [Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
+* [Big o Algo](https://www.bigocheatsheet.com/)
+* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+
 
 ## Devops
 * [Awesome Devops](https://github.com/wmariuss/awesome-devops)
