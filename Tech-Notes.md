@@ -47,8 +47,7 @@
 ### Software Applications
 | Software         | List of tools                                                          |
 |------------------|------------------------------------------------------------------------|
-| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio     |                                                              | Operating System | Windows 10 , 11                                                     |
-| Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP |
+| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio       |                                                              | Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP |
 | Browser          | Chrome , Chromedev , Edge , Firefox                                  |
 | Search           | Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  |
 | Image            | GIMP , IrfanView , Greenshot                                                             |
@@ -58,6 +57,7 @@
 | Google Others    | G Finance , G News , G maps , Translate , Books , Blogger , Scholar                         |
 | Google Others    | Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics |
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
+| Operating System | Windows 10 , 11                                    |
 
 
 
@@ -67,7 +67,7 @@
 * [List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
 
 ### Mobile Apps 
-* Most Used Apps :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
+Most Used Apps:  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
 | Category          | Examples                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------|
 | Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
