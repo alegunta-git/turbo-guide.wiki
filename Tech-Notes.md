@@ -18,19 +18,18 @@
 | Agile           | Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike |
 
 
-
 ### Tech Stack
-| Tech        | Components |
-| ----------- | ----------- |
-| Programming | Java , Python , Javascript/NodeJS, Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
-| Front End   | HTML5 , CSS , Jquery , Bootstrap,AngularJS,CSS3, D3/Express , React        |
-| Web Framework   | React , Angular , NodeJS ,  Ruby on Rails  , Django ,Struts    |
-| Web Server      | Apache , Tomcat  |
-| Back  End   | Oracle , MYSQL , NOSQL,Hibernate |
-| API         | Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)  |
-| Mobile      |  IOS, Android |
-| OS          | windows , macos , unix , linux |
-| Networking  | HTTPS , TCPIP |
+| Tech             | Components  |
+| ---------------- | ----------- |
+| Programming      | Java , Python , Javascript/NodeJS, Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
+| Front End        | HTML5 , CSS , Jquery , Bootstrap,AngularJS,CSS3, D3/Express , React                  |
+| Web Framework    | React , Angular , NodeJS ,  Ruby on Rails  , Django ,Struts                          |
+| Web Server       | Apache , Tomcat                                                                      |
+| Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
+| API              | Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)    |
+| Mobile           |  IOS, Android                                                                        |
+| OS               | windows , macos , unix , linux                                                       |
+| Networking       | HTTPS , TCPIP                                                                        |
 
 ### Tech Adv Stack
 | Tech        | Components |
@@ -46,18 +45,19 @@
 
 
 ### Software Applications
-* MS Office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio
-* Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP
-* Image : GIMP , IrfanView , Greenshot 
-* ebook Reader : Adobe Reader , Digital edition , Apple Books
-* Browser : Chrome , Chromedev , Edge , Firefox 
-* Search : Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search
-* Chrome Extensions : Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys
-* Cloud Utils : ilovepdf , iloveimg , Evernote
-* G Search , Chrome , Youtube |  G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos
-* G Finance , G News , G maps , Translate , Books , Blogger , Scholar
-* Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics
-* Operating System : Windows 10 / 11
+| Software         | List of tools                                                          |
+|------------------|------------------------------------------------------------------------|
+| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio     |                                                              | Operating System | Windows 10 , 11                                                     |
+| Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP |
+| Browser          | Chrome , Chromedev , Edge , Firefox                                  |
+| Search           | Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  |
+| Image            | GIMP , IrfanView , Greenshot                                                             |
+| Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
+| Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
+| Google core      |  G Search , Chrome , Youtube |  G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
+| Google Others    | G Finance , G News , G maps , Translate , Books , Blogger , Scholar                         |
+| Google Others    | Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics |
+| ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
 
 
 
@@ -67,8 +67,7 @@
 * [List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
 
 ### Mobile Apps 
-Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
-
+* Most Used Apps :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
 | Category          | Examples                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------|
 | Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
@@ -90,16 +89,6 @@ Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram,
 | Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
 
 
-### Social Data Mining
-* social networking (Facebook or LinkedIn)
-* social search (Google, Bing, or Ask.com)
-* microblogging (Twitter),  
-* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
-* photo sharing (Flickr, Photobucket, or Picasa), 
-* video sharing (YouTube,  MetaCafe), 
-* livecasting (Ustream or Justin.TV),
-* News aggregation (Google reader, StumbleUpon, or Feedburner), 
-* social gaming (World ofWarcraft),
 
 ### Programmer Sites
 * GitHub , Stack Overflow  ,StackExchange  Leetcode , geeks for geeks , Medium(blogs) , Reddit Programming
@@ -107,3 +96,9 @@ Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram,
 * Quora , Hackernews  ,Dev.to  ,DevDocs.IO  The Interaction Design Foundation Community 
 * Freecodecamp ,Kaggle , ,Udemy , Pluralsight , MIT open courseware  ,Codecademy ,Course era  
    
+
+### Social Data Mining
+* social networking (Facebook or LinkedIn), social search (Google, Bing, or Ask.com)
+* microblogging (Twitter),  Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa),  video sharing (YouTube,  MetaCafe),  livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner),  social gaming (World ofWarcraft),
