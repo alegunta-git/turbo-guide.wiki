@@ -47,18 +47,17 @@
 ### Software Applications
 | Software         | List of tools                                                          |
 |------------------|------------------------------------------------------------------------|
-| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio       |                                                              | Browser          | Chrome , Chromedev , Edge , Firefox                                    |
+| Browser          | Chrome , Chromedev , Edge , Firefox                                    |
 | Search           | Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  |
-| Image            | GIMP , IrfanView , Greenshot                                                             |
-| Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
+| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio        |                                                              | Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
 | Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
 | Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       |
 | Google core      |  G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
 | Google Others    | G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       |
 | Google Others    | Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics |
+| Image            | GIMP , IrfanView , Greenshot                                                             |
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
 | Operating System | Windows 10 , 11                                    |
-
 
 ### Programming
 * DRY , KISS , SOLID , YAGNI 
