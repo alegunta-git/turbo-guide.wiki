@@ -49,12 +49,12 @@
 |------------------|------------------------------------------------------------------------|
 | Browser          | Chrome , Chromedev , Edge , Firefox                                    |
 | Search           | Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  |
-| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio        |                                                              | Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
-| Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
+| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio        |                                                              | Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
 | Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       |
 | Google core      |  G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
 | Google Others    | G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       |
 | Google Others    | Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics |
+| Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
 | Image            | GIMP , IrfanView , Greenshot                                                             |
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
 | Operating System | Windows 10 , 11                                    |
