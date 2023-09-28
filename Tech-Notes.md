@@ -4,23 +4,18 @@
 |-----------------|--------------------------------------------------------------------------|
 | PM              | WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           |
 | Requirements    | Req Patterns , Document Reqs , Data modeling , User Stories , User Guide |
-| Dev             | Coding Guidelines , code reviews                                         |
+| Dev             | Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews                       |
+| Front End   | UI / Web / Mobile Patterns           |
+| Back End    | DB Design ( OLTP/DW) , Query tuning  |
+| Coding      | GOF Patterns , Devops                |
+| Integration | Cloud  Native , EAI , API            |
+| API Design  | Specification                        |
 | Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
 | T    Automation | Selenium , Playwright , SOAP/Postman                                     |
 | Agile           | Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup |
 | Agile           | Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  |
 | Agile           | Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  |
 | Agile           | Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike |
-
-
-### Design 
-| Focus Area  | Topic                                |
-|-------------|--------------------------------------|
-| Front End   | UI / Web / Mobile Patterns           |
-| Back End    | DB Design ( OLTP/DW) , Query tuning  |
-| Coding      | GOF Patterns , Devops                |
-| Integration | Cloud  Native , EAI , API            |
-| API Design  | Specification                        |
 
 
 
@@ -96,13 +91,19 @@ Most Used :  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram,
 
 
 ### Social Data Mining
-social networking (Facebook or LinkedIn), social search (Google, Bing, or Ask.com), microblogging (Twitter),  
-Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
-photo sharing (Flickr, Photobucket, or Picasa), video sharing (YouTube,  MetaCafe), livecasting (Ustream or Justin.TV),
-News aggregation (Google reader, StumbleUpon, or Feedburner), virtual worlds (Kaneva), social gaming (World ofWarcraft),
-
+* social networking (Facebook or LinkedIn)
+* social search (Google, Bing, or Ask.com)
+* microblogging (Twitter),  
+* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa), 
+* video sharing (YouTube,  MetaCafe), 
+* livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner), 
+* social gaming (World ofWarcraft),
 
 ### Programmer Sites
-GitHub , Stack Overflow  ,StackExchange ,Quora , Reddit programming , Medium, Hackernews  ,
-Udemy , Pluralsight , MIT open courseware  ,Codecademy ,Course era  ,Freecodecamp ,Kaggle ,
-geeks for geeks , Leetcode  ,Glassdoor  ,Linkedin  ,Indeed, Dev.to  ,DevDocs.IO  The Interaction Design Foundation Community 
+* GitHub , Stack Overflow  ,StackExchange  Leetcode , geeks for geeks , Medium(blogs) , Reddit Programming
+* Glassdoor  ,Linkedin  ,Indeed
+* Quora , Hackernews  ,Dev.to  ,DevDocs.IO  The Interaction Design Foundation Community 
+* Freecodecamp ,Kaggle , ,Udemy , Pluralsight , MIT open courseware  ,Codecademy ,Course era  
+   
