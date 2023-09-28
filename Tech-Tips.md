@@ -18,6 +18,10 @@
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 
 
+## Google Drive
+* Ctrl + C, Ctrl + Shift + V move files
+* open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
+
 ## Windows   
 * Use the Windows Virtual Desktop ( Ctrl Windows D )
 * Master shortcut keys for MS Office and Google Suite products
