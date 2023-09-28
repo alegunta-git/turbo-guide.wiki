@@ -53,7 +53,7 @@
 | Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
 | Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
 | Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       |
-| Google core      |  G Search , Chrome , Youtube |  G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
+| Google core      |  G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
 | Google Others    | G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       |
 | Google Others    | Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics |
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
