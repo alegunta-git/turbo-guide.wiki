@@ -1,0 +1,100 @@
+## Windows   
+* Use Windows Virtual Desktop ( Ctrl Windows D )
+* Master shortcut keys for MS Office , G Suite products
+* Use windows breadcrumb address bar , arrows to navigate sub folders
+* Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
+* Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
+* Visualize Data w/  Dashboard and Line graphs
+* Use sites  www.pricewatch.com
+* %Windir%  , %homepath%  ,   %appdata%  ,  %programfiles% , taskmgr , 
+
+## MS Powerpoint 
+* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
+* Quick Access Toolbar (Align) , Guides , Gridlines and Rulers
+* Views - Normal , Sorter , outline , notes , slide show 
+* Control M = New Slide , Right Click Layout , Photos Layout resize , Layouts - pictures , title slide , tables , chart , 
+* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
+* Custom Design Templates - slide masters title master , logo , custom bullet points
+* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes ,  Ctrl G Simple Grouping  , Ctrl Shift G Ungroup
+* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
+* Align Middle Top Bottom , Distribute Horizontally Vertically
+* Smart art diagrams , Insert table from ms word , Create your own smart art TOC Heading 
+* Format painter , Eyedropper - Color Picker
+* Drawing objects , scale and rotate objects autoshapes 
+* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
+* [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
+
+## MS Word
+* Word Object Model :  Application - Document - Selection - Range - Bookmark
+* *Remove digits in ms word :  Find what box type ([0-9]) - More >> Wilds Cards*
+* Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
+* Create a basic document  , Styles( APA style , Chicago Style )
+* Clear All Formatting 
+* Case - upper and lower 
+* Bullets , Indents , Multi Level List  , Sorting 
+* Paragraph  spacing 
+* Page breaks , Delete page break
+* Borders - Page and Table , Books 
+* Select , Copy and Paste Text in word document - word , para , page 
+* Highlighting Tips
+* 3 column format 
+* proofing - spelling grammar , readability stats , word count 
+* Arrange All , Windows , Reading Pane , Outline view 
+* Basics - Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
+* Editing Text - Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
+* page appearance - page break , modify doc & layout , page border color , watermark  , header footer 
+* Format text and para - tab stops , para alignment , para indent , line and para spacing , list bullets multilevels , borders & shading , styles A , clear formatting , find and replace formats 
+* Text flow control - selection and col breaks 
+* Random text , Find and replace power tips , macros , Templates , Indexes , 
+* Insert Object , text from file , Symbols captions , hyperlinks ,
+* Prepare Newsletter , Brochure
+* TOC , citation , cover page , table of figures , split window , outline view , forms 
+* Merge multiple documents
+* **Adv Find and replace , go to , navigation pane , Text , Digits , Regex**
+* **Templates - text replacement , create templates**
+* **quick parts - blocks , auto text**
+* Table - breaking across the pages (*turn off properties)
+* Table - distribute rows and columns 
+* Table autofit to contents ,Text to table 
+* Fill shape , outline , color , Formatting 
+* Navigation Pane - move text
+* custom graphics - add text boxes , draw shapes , adv shapes a b , word art 
+* pictures - crop and resize image , adjust image setttings , text wrapping , screen capture 
+
+## MS Outlook
+* Basics : Email account , QAT , Ribbon 
+* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files , default font 
+* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
+* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
+* Other Items : multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
+
+## MS project
+* Basic project schedule , 
+* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
+* Tracking And Managing A Project : Baseline , Scheduled and actual Values , Review Critical Path
+* Choosing a View
+* View And Report Project Information :  Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
+
+## Windows SC Keys
+* Ctrl Shift N                 New Folder  , 
+* Alt + F + N                 Duplicate Window
+* Alt + D , Ctrl C          Copy Current Path
+* Alt Up Arrow     Jump 1 Folder
+* F2        Rename ,   F3        Search ,  F4 / Alt +D        Address Bar
+* Shift + F10                Context Menu
+* Alt + Tab                     Switch Pgm
+* Ctrl + Esc                    Start Menu
+* Ctrl + Esc + Shift        Task Mgr
+* Win + Ctrl + D        New VD
+* Win + A        Action Center        
+* Win + C        Cortana        
+* Win + D        Desktop        
+* Win + E        Explorer        
+* Win + I         Setting        
+* Win + L         Lock        
+* Win + R        Run        
+* Win + T        Cycle Apps TaskBar        
+* Win + U        Access Centre        
+* Win + X        Quick Launch        
+* Win + Tab     Task V/w
+
