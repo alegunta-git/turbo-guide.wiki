@@ -26,40 +26,23 @@
 
 ## MS Word
 * Word Object Model :  Application - Document - Selection - Range - Bookmark
-* *Remove digits in ms word :  Find what box type ([0-9]) - More >> Wilds Cards*
-* Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
-* Create a basic document  , Styles( APA style , Chicago Style )
-* Clear All Formatting 
-* Case - upper and lower 
-* Bullets , Indents , Multi Level List  , Sorting 
-* Paragraph  spacing 
-* Page breaks , Delete page break
-* Borders - Page and Table , Books 
-* Select , Copy and Paste Text in word document - word , para , page 
-* Highlighting Tips
-* 3 column format 
-* proofing - spelling grammar , readability stats , word count 
-* Arrange All , Windows , Reading Pane , Outline view 
 * Basics - Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
-* Editing Text - Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
-* page appearance - page break , modify doc & layout , page border color , watermark  , header footer 
-* Format text and para - tab stops , para alignment , para indent , line and para spacing , list bullets multilevels , borders & shading , styles A , clear formatting , find and replace formats 
-* Text flow control - selection and col breaks 
-* Random text , Find and replace power tips , macros , Templates , Indexes , 
-* Insert Object , text from file , Symbols captions , hyperlinks ,
-* Prepare Newsletter , Brochure
-* TOC , citation , cover page , table of figures , split window , outline view , forms 
-* Merge multiple documents
-* **Adv Find and replace , go to , navigation pane , Text , Digits , Regex**
-* **Templates - text replacement , create templates**
-* **quick parts - blocks , auto text**
-* Table - breaking across the pages (*turn off properties)
-* Table - distribute rows and columns 
-* Table autofit to contents ,Text to table 
-* Fill shape , outline , color , Formatting 
-* Navigation Pane - move text
-* custom graphics - add text boxes , draw shapes , adv shapes a b , word art 
+* Select , Copy and Paste Text in word document - word , para , page ,  Highlighting Tips , Clear All Formatting , 3 column format 
+* Edit Text - Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
+* Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower 
+* Format text and para - line and para spacing , list bullets multilevels , borders & shading , styles A , clear formatting , find and replace formats 
+* Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
+* Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
+* page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer 
+* Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
+* custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
 * pictures - crop and resize image , adjust image setttings , text wrapping , screen capture 
+* Random text , Find and replace power tips , macros , Templates , Indexes , 
+* Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
+* **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
+* **Templates - text replacement , create templates , quick parts - blocks , auto text**
+* Prepare Newsletter , Brochure , Forms ,  Merge multiple documents
+* Styles(APA , Chicago) , Borders - Page and Table , Books , proofing - spelling grammar , readability stats , word count 
 
 ## MS Outlook
 * Basics : Email account , QAT , Ribbon 
