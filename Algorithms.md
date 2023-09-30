@@ -126,6 +126,7 @@
 
 ### Interview Links
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [JS interview](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
