@@ -11,6 +11,25 @@
 ## Press Release
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 
+## User Interface Patterns
+* [UI Patterns](https://ui-patterns.com/patterns)
+
+## DB Design
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+
+## Requirements	
+* [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+
+## Test
+* [onecore Test cases](https://onecore.net/archives)
+
+## Agile
+* [awesomeagile](https://github.com/lorabv/awesome-agile)
+
+## IAS
+* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
+
 ## Blogs
 * [Open PDM](https://github.com/ProductHired/open-product-management)
 * [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
