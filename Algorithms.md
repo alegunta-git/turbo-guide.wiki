@@ -154,3 +154,4 @@
 * [Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [Programming Books](https://www.fromdev.com/2013/10/Best-Python-Books.html)
