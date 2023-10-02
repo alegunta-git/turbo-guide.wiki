@@ -1,3 +1,7 @@
+## macair
+* [gestures](https://support.apple.com/en-in/HT204895)
+* [keyboard sc](https://support.apple.com/en-in/HT201236)
+
 ## Windows   
 * Use Windows Virtual Desktop ( Ctrl Windows D )
 * Master shortcut keys for MS Office , G Suite products
