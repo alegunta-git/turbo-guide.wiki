@@ -48,10 +48,10 @@
 * open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
 
 ## Help Tutorials
-[G Keep]( https://support.google.com/keep/?hl=en#topic=6262468)
-[G Drive](https://support.google.com/drive/?hl=en#topic=14940)
-[G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
-[G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
+*[G Keep]( https://support.google.com/keep/?hl=en#topic=6262468)
+*[G Drive](https://support.google.com/drive/?hl=en#topic=14940)
+*[G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
+*[G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
 
 ## Adobe reader
 * File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text , Compress File , Password Protect ,  Request e-sign , Share File , Close File , Properties , Print, Exit Application
