@@ -12,7 +12,7 @@
 * Heap ,  Tries
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
 
-## Search Alogirthms
+## Search Algorithms
 * Linear search 
 * Binary search
 * Sublist Search 
@@ -21,7 +21,7 @@
 * DFS 
 
 ## Sort Algorithms
-* Bubble Sort 
+* Bubble Sort
 * Quick Sort 
 * Insertion Sort 
 * Selection Sort 
@@ -30,7 +30,6 @@
 * Shell Sort 
 * Radix Sort 
 * Sorting Algorithms ( comparison and non-comparison sorting)
-
 * [Big o Algo](https://www.bigocheatsheet.com/)
 * [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
 
