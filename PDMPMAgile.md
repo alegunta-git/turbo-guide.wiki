@@ -25,6 +25,7 @@
 
 ## Agile
 * [awesomeagile](https://github.com/lorabv/awesome-agile)
+* [PO](https://www.andycleff.com/2021/10/resources-for-product-owners/)
 
 ## IAS
 * [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
