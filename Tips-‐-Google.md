@@ -18,27 +18,8 @@
 * YT ads - Use brave browser 
 
 
-## Google Drive
-* Ctrl + C, Ctrl + Shift + V move files
-* open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
-
-
-
-## Adobe reader
-* File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text , Compress File , Password Protect ,  Request e-sign , Share File , Close File , Properties , Print, Exit Application
-* Edit : Undo,Redo , Cut , Copy , Paste , Delete , Select All , Deselect All , Copy File to Clipboard , Take a Snapshot , Edit a PDF , Add Text  , Delete Pages ,  Rotate Pages , Redact Text and Images , Find  , Advanced Search , Check Spelling , Protection , Accessibility , Preferences  (Ctrl K)
-* View : Rotate View , Page Navigation(First , Next , last , Previous , Goto) , Previous View , Next View , Page Display , Zoom , Tools , Display Theme , Display size , Read Mode , Full Screen Mode , Read out loud
-* Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
-* Window :  New Window , Cascade Tile  , Minimize All Windows
-* Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
-
-
-
-### Google Search
+### Google Search , SERP
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-
-### Google SERP
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
 * [10 queries](https://learn.g2.com/types-of-search-queries)
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
@@ -48,16 +29,34 @@
 * [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
 
 ### Chrome Custom Search Engine
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
 * Youtube  video search https://www.youtube.com/results/search_query=
 * SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
 * Twitter   https://twitter.com/search?q=%s
-* [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
-* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
-* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
-* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
-
 
 ### Chrome extension
 * [Chrome YT](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+
+## Google Drive
+* Ctrl + C, Ctrl + Shift + V move files
+* open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
+
+## Help Tutorials
+[G Keep]( https://support.google.com/keep/?hl=en#topic=6262468)
+[G Drive](https://support.google.com/drive/?hl=en#topic=14940)
+[G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
+[G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
+
+## Adobe reader
+* File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text , Compress File , Password Protect ,  Request e-sign , Share File , Close File , Properties , Print, Exit Application
+* Edit : Undo,Redo , Cut , Copy , Paste , Delete , Select All , Deselect All , Copy File to Clipboard , Take a Snapshot , Edit a PDF , Add Text  , Delete Pages ,  Rotate Pages , Redact Text and Images , Find  , Advanced Search , Check Spelling , Protection , Accessibility , Preferences  (Ctrl K)
+* View : Rotate View , Page Navigation(First , Next , last , Previous , Goto) , Previous View , Next View , Page Display , Zoom , Tools , Display Theme , Display size , Read Mode , Full Screen Mode , Read out loud
+* Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
+* Window :  New Window , Cascade Tile  , Minimize All Windows
+* Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
