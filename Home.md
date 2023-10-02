@@ -8,7 +8,7 @@ Welcome to the turbo-guide wiki!  [ READING LIST]
 | G Search   | dr russell deck , ddg bangs                                                   |
 | BSA        | use case , user story , dfd diagram , Reqs patterns ,LATCH                    |
 | Excel      |                                                                               |
-| Domain     | AWS cert , AWS papers , Magento guide , g Whitepaper                          |
+| Domain     | AWS cert , AWS papers , Magento guide , g Whitepaper , SD2                    |
 | IAS        | atlas maps , geo , economy                                                    |
 | Tools/Tips | chrome tips , ppt tips ,                                                      |
 | Devops     | docker in action ,jira 6 , ansible 1, github 5 , jenkins 2 , maven 2          |
