@@ -4,7 +4,7 @@
 |-----------------|--------------------------------------------------------------------------|
 | PM              | WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           |
 | Requirements    | Req Patterns , Document Reqs , Data modeling , User Stories , User Guide |
-| Dev             | Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews                       |
+| Dev             | Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews      |
 | Front End   | UI / Web / Mobile Patterns           |
 | Back End    | DB Design ( OLTP/DW) , Query tuning  |
 | Coding      | GOF Patterns , Devops                |
@@ -18,30 +18,31 @@
 | Agile           | Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike |
 
 
-## Tech Stack
+## Core Stack
 | Tech             | Components  |
 | ---------------- | ----------- |
 | Programming      | Java , Python , Javascript/NodeJS, Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
 | Front End        | HTML5 , CSS , Jquery , Bootstrap,AngularJS,CSS3, D3/Express , React                  |
 | Web Framework    | React , Angular , NodeJS ,  Ruby on Rails  , Django ,Struts                          |
 | Web Server       | Apache , Tomcat                                                                      |
-| Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
 | API              | Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)    |
-| Mobile           |  IOS, Android                                                                        |
-| OS               | windows , macos , unix , linux                                                       |
-| Networking       | HTTPS , TCPIP                                                                        |
+| Mobile           | IOS, Android                                                                         |
+| Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
+| Devops           | JIRA , TFS , Maven , Junit , Jenkins , Github , Docker/Kubernetes ,Chef/Ansible      |
 
-## Tech Adv Stack
+## Advanced Stack
 | Tech        | Components |
 | ----------- | ----------- |
-| Devops      | JIRA , TFS , Maven , Junit , Jenkins , Github , Docker/Kubernetes ,Chef/Ansible |
 | Cloud       | AWS , Azure , GCP |
-| Domain      | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft)|
+| Networking       | HTTPS , TCPIP                                                                        |
+| OS               | windows , macos , unix , linux                                                       |
 | Search      | Elastic Search  ,  Solr , Lucene |
 | Microservices| Spring Bot |
 | Messaging   | AMPQ , Kafka |
+| Domain      | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft)|
 | Adv         | Big Data , Machine Learning , NLP , Computer Vision  |
 | Big Data    | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
+
 
 ## Top Websites
 | Category     | Sites                                             |
@@ -55,7 +56,6 @@
 | Jobs         | Linkedin , openAI                                 |
 
 
-
 ## Software Applications
 | Software         | List of tools                                                          |
 |------------------|------------------------------------------------------------------------|
@@ -63,9 +63,9 @@
 | Search           | Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  |
 | MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio        |                                                              | Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
 | Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       |
-| Google core      |  G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
+| Google core      | G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
 | Google Others    | G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       |
-| Google Others    | Docs , Sheets , Slides , SEO : Adwords / Shopping / G Analytics |
+| Google Others    | Docs , Sheets , Slides , Adwords / Shopping / G Analytics |
 | Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
 | Image            | GIMP , IrfanView , Greenshot                                                             |
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
