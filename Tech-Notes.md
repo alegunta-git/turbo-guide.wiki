@@ -1,5 +1,5 @@
 
-### SDLC 
+## SDLC 
 | Focus Area      | Topic                                                                    |
 |-----------------|--------------------------------------------------------------------------|
 | PM              | WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           |
@@ -18,7 +18,7 @@
 | Agile           | Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike |
 
 
-### Tech Stack
+## Tech Stack
 | Tech             | Components  |
 | ---------------- | ----------- |
 | Programming      | Java , Python , Javascript/NodeJS, Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
@@ -31,7 +31,7 @@
 | OS               | windows , macos , unix , linux                                                       |
 | Networking       | HTTPS , TCPIP                                                                        |
 
-### Tech Adv Stack
+## Tech Adv Stack
 | Tech        | Components |
 | ----------- | ----------- |
 | Devops      | JIRA , TFS , Maven , Junit , Jenkins , Github , Docker/Kubernetes ,Chef/Ansible |
@@ -43,8 +43,20 @@
 | Adv         | Big Data , Machine Learning , NLP , Computer Vision  |
 | Big Data    | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
 
+## Top Websites
+| Category     | Sites                                             |
+|--------------|---------------------------------------------------|
+| Search       | Google Search , baidu                             |
+| Social       | Facebook , whatsapp , Tiktok , Telegram , Twitter |
+| Video/Image  | Youtube , Instagram , Pinterest , Netflix , IMDB  |
+| Shopping     | Amazon ,Walmart , Paypal , aliexpress , Etsy      |
+| QA , Portals | Wikipedia , Quora , Yahoo , Reddit                |
+| News         | CNN , BBC , ESPN , Weather                        |
+| Jobs         | Linkedin , openAI                                 |
 
-### Software Applications
+
+
+## Software Applications
 | Software         | List of tools                                                          |
 |------------------|------------------------------------------------------------------------|
 | Browser          | Chrome , Chromedev , Edge , Firefox                                    |
@@ -59,12 +71,8 @@
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
 | Operating System | Windows 10 , 11                                    |
 
-### Programming
-* DRY , KISS , SOLID , YAGNI 
-* Remember the axiom: "good coders code, great coders reuse."
-* [List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
 
-### Mobile Apps 
+## Mobile Apps 
 Most Used Apps:  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
 | Category          | Examples                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------|
@@ -87,16 +95,21 @@ Most Used Apps:  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instag
 | Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
 
 
-
-### Programmer Sites
+## Programmer Sites
 * GitHub , Stack Overflow  ,StackExchange  Leetcode , geeks for geeks , Medium(blogs) , Reddit Programming
 * Glassdoor  ,Linkedin  ,Indeed
 * Quora , Hackernews  ,Dev.to  ,DevDocs.IO  The Interaction Design Foundation Community 
 * Freecodecamp ,Kaggle , ,Udemy , Pluralsight , MIT open courseware  ,Codecademy ,Course era  
    
 
-### Social Data Mining
+## Social Data Mining
 * social networking (Facebook or LinkedIn), social search (Google, Bing, or Ask.com)
 * microblogging (Twitter),  Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
 * photo sharing (Flickr, Photobucket, or Picasa),  video sharing (YouTube,  MetaCafe),  livecasting (Ustream or Justin.TV),
 * News aggregation (Google reader, StumbleUpon, or Feedburner),  social gaming (World ofWarcraft),
+
+
+## Programming
+* DRY , KISS , SOLID , YAGNI 
+* Remember the axiom: "good coders code, great coders reuse."
+* [List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
