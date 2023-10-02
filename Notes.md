@@ -14,7 +14,7 @@ Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
 
 ## Lists
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population : India(1.4b),China(1.4b),USA(339m) , Indonesia(277m),Pak(2440m),Nigeria(223m),Brazil(216m),Bangladesh(172),Russia(144),Mexico(128)
+* Population : India(1.4b),China(1.4b),USA(339m),Indonesia(277),Pak(244),Nigeria(223),Brazil(216),Bangladesh(172),Russia(144),Mexico(128)
 * Area  : TBD
 
 
