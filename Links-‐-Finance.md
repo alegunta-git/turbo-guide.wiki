@@ -1,19 +1,19 @@
 * [TTD](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
-### Calc
+## Tools
 * [Fin Calc](https://cleartax.in/s/future-value-calculator)
+* [Screener](https://www.screener.in/)
+* MFUonline 
 
-
-### Blog
+## Blog
 * [GMR Blog](https://getmoneyrich.com/start-here/)
 * [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
 
-### Tax
+## Tax
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
 
 
-### MF
-* MFUonline 
+## MF
 * [MF Value Res](https://www.valueresearchonline.com/funds/best-mutual-funds/)
 * [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
 * [MF glossary](https://cafemutual.com/glossary)
