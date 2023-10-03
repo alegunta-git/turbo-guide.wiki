@@ -10,7 +10,7 @@ Welcome to the turbo-guide wiki!  [ READING LIST]
 | Excel      |                                                                               |
 | Domain     | AWS cert , AWS papers , Magento guide , g Whitepaper , SD2                    |
 | IAS        | atlas maps , geo , economy                                                    |
-| Tools/Tips | chrome tips , ppt tips ,                                                      |
+| Tools/Tips | chrome tips , ppt tips , docs for dev                                         |
 | Devops     | docker in action ,jira 6 , ansible 1, github 5 , jenkins 2 , maven 2          |
 | DB         | db schema                                                                     |
 | Tech       | http 2 , html 3 , json 1 , api 5 , mongo 2  , react 2  , redis 1 , android 3  |
