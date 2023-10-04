@@ -138,6 +138,17 @@
 * [Awesome Devops](https://github.com/wmariuss/awesome-devops)
 * [Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
 
+## SQL
+* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
+* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
+* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
+* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+
+
+## SRE
+* [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
+* [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
 
 ## SD White Papers
 * Software Abstractions MIT Press Daniel Jackson
@@ -159,3 +170,4 @@
 
 ## ebooks
 * [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
+
