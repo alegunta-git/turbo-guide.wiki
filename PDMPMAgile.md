@@ -8,17 +8,14 @@
 * SQL ,  Python
 * Notepad++ ,  Chromedev ,  G Analytics ,  Ecommerce tools
 
-## Press Release
-* [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
-
 ## UX UI
+* [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
 * [Google dev SG](https://developers.google.com/style)
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 * [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
-
 
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
@@ -31,12 +28,12 @@
 * [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+
+## Testing
 * [onecore Test case Archives](https://onecore.net/archives)
 * [Art of Testing](https://artoftesting.com/ecommerce)
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 * [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 
 
 ## Agile
@@ -59,6 +56,19 @@
 * [Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+
+## PM
+* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
+* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [PM 101](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
+* [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
+* [T10 Prj Failure(https://stafiz.com/10-reasons-for-project-management-failure/)
+* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
+* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
+* [PM Prj why](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
+* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
+* [10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
 
 ## Interview Qs
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
