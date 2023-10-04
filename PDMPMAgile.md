@@ -17,7 +17,8 @@
 * [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [g search wireframe](https://www.google.co.in/search?hl=en&tbm=isch&q=wireframe+website&chips=q:wireframe+website,g_1:simple:qNiCvvlJ8v4%3D&usg=AI4_-kSRQGEja16O4YTQmRsPzGhk3jQTdQ&sa=X&ved=0ahUKEwitmoDc59ThAhULpY8KHUxgDYIQ4lYIKCgB&biw=1422&bih=642&dpr=1.35)
-
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* [Open srcguide](https://opensource.guide/how-to-contribute/#why-contribute-to-open-source)
 
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
