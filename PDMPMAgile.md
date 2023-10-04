@@ -45,6 +45,7 @@
 ## IAS
 * [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 
 ## Blogs
 * [Open PDM](https://github.com/ProductHired/open-product-management)
