@@ -63,16 +63,17 @@
 
 ## PM
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [PM 101](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
 * [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
 * [T10 Prj Failure(https://stafiz.com/10-reasons-for-project-management-failure/)
+* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
+* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
+* [PM 101](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
 * [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
 * [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
 * [PM Prj why](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
 * [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
-* [10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 
 ## Interview Qs
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
