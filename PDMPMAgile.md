@@ -11,20 +11,24 @@
 ## Press Release
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 
-## User Interface Patterns
+## UX UI
 * [UI Patterns](https://ui-patterns.com/patterns)
-
-## Style guide
+* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
 * [Google dev SG](https://developers.google.com/style)
+* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+
 
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 
-## Requirements	
-* [Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-
-## Test
+## SDLC
+* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
 * [onecore Test cases](https://onecore.net/archives)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
+* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 
 ## Agile
 * [awesomeagile](https://github.com/lorabv/awesome-agile)
@@ -37,6 +41,8 @@
 ## Blogs
 * [Open PDM](https://github.com/ProductHired/open-product-management)
 * [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
+* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+
 
 ## Case Interview
 * [Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
