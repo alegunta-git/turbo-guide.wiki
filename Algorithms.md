@@ -33,7 +33,7 @@
 * [Big o Algo](https://www.bigocheatsheet.com/)
 * [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
 * [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
-
+* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
 
 ## Programming Interviews
 * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
@@ -49,6 +49,8 @@
 * [JS interview](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
 * [Android interview](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
 * [backend interview](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
 
 ## System Design
 * Topics : Load Balancing , Caching , Data Partition  , Indexes  , Proxies ,  Redundancy & Replication  , SQL vs NOSQL , CAP theorem , Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events 
@@ -113,7 +115,9 @@
 * [Parse API](https://docs.parseplatform.org/rest/guide/)
 * [Stripe API](https://stripe.com/docs/api/customers)
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
-
+* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
+* [Twiiter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
 ## OO Design
 * Design an ATM 
@@ -167,6 +171,9 @@
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 * [Programming Books](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+
 
 ## ebooks
 * [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
