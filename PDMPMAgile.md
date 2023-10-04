@@ -51,6 +51,8 @@
 * [Open PDM](https://github.com/ProductHired/open-product-management)
 * [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
 * [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
 
 
 ## Case Interview
@@ -64,6 +66,9 @@
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
 * [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 * [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+
 
 
 
