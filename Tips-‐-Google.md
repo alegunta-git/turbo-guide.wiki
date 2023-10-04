@@ -24,6 +24,7 @@
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
 * [10 queries](https://learn.g2.com/types-of-search-queries)
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
+* [G guide](https://www.googleguide.com/category/query-input/)
 
 ### Google Search Operators
 * [G Opr1](https://seosandwitch.com/google-search-operators/)
