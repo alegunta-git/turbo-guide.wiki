@@ -124,3 +124,6 @@
 * [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
 * [PSPO](https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
 * [Scrum crazy](https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/)
+
+AWS
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
