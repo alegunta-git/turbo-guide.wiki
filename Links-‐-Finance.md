@@ -1,5 +1,8 @@
 * [TTD](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
+## Quotes
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+
 ## Tools
 * [Fin Calc](https://cleartax.in/s/future-value-calculator)
 * [Screener](https://www.screener.in/)
