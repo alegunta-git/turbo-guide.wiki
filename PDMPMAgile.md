@@ -56,6 +56,7 @@
 * [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
 
 ## PM
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
