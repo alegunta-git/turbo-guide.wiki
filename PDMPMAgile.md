@@ -21,6 +21,15 @@
 
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [excel short cut](https://www.myonlinetraininghub.com/excel-shortcuts)
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [Google blogs](https://blog.google/)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
 
 ## SDLC
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
