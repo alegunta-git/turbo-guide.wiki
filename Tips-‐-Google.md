@@ -17,13 +17,16 @@
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 
+## Excel SC   
+* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+
 ## Chrome   
 * Use Manage Search Engine to launch web apps ( yt , gc ,gn)
 * Print custom Pages (40 page doct , h/l imp print and merge pdf ) 
 * Cast Tabs 
 * Open New tab w/ Ctrl Click , Use Linkclump 
 * YT ads - Use brave browser 
-* [Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 
 
 ### Google Search , SERP
