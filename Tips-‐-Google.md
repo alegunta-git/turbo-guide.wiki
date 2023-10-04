@@ -21,13 +21,14 @@
 * [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 
 ## Chrome   
-* Use Manage Search Engine to launch web apps ( yt , gc ,gn)
+* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
 * Print custom Pages (40 page doct , h/l imp print and merge pdf ) 
 * Cast Tabs 
-* Open New tab w/ Ctrl Click , Use Linkclump 
+* [Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
+* [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
 * YT ads - Use brave browser 
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-
+* [YT Chrome Tutorial](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
 
 ### Google Search , SERP
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
@@ -55,6 +56,7 @@
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll ,  Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
 
 ## Google Drive
 * Ctrl + C, Ctrl + Shift + V move files
@@ -73,3 +75,116 @@
 * Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
 * Window :  New Window , Cascade Tile  , Minimize All Windows
 * Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
+
+## Chrome
+* Address Bar : Use Icons on Menu Bar for copy paste
+* New Tab , New Window , Incognito Window 
+* Right Click Tab ( New Tab to the right , Add tab to reading list , new group 
+* Move tab to new window )
+* Reload , 
+* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
+* Pin , Mute Site
+* Close , Close other tabs  , Close tabs to the right
+* History
+* Downloads
+* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar
+* Bookmark Manager , Import Bookmarks and Settings , Mobile bookmarks)
+* Zoom :Make Text Smaller , larger , Full Screen
+* Print
+* Cast  : Looking for devices
+* Find : More Tools
+* Edit : Cut , Copy, Paste
+* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Languages , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
+
+
+## Youtube
+Shift + N        Next        
+Shift + P        Prev        
+f                     full screen
+t                     theater mode
+m                   mute
+0/Home        Beginning
+End                End
+1...2...3         10%...20%..30%        l        10 sec
+slider 
+
+## Google keep
+# delete 
+c compose note 
+i compose list
+
+## Google Drive
+o             open file        
+n              rename
+c             create menu
+shift + p     new presentation
+shift + s     new spreadsheet
+shift + f     new folder
+
+
+
+## Google calendar
+p/n or k/j        prev/next        
+c        create event
+q        quick add event
+e        event details
+del         delete event
+t        today        
+d        day v/w        
+w        week v/w
+m        month v/w         
+/        focus srch box
+
+## Google mail
+g + i        inbox        
+g + s        starred        
+g + l        labels                
+s        star msg
+#        del select mesg                
+v        move msg
+c        compose msg
+l        label msg
+ 
+
+##Chrome
+Ctrl E / Ctrl K        	Search Query
+Alt + F        		Wrench
+Ctrl + L        		Address bar        
+F11        		Full Screen
+Alt + left Click       	Download
+Ctrl + W        		Close tab        
+Ctrl Shift Del        	clear browsing data
+Ctrl + T        		New Tab        
+Ctrl 1..8        		Switch Tab
+Ctrl Shift T        	Reopen tab
+Ctrl + PageUpDwn   Navigation        
+Ctrl + N        		New window        
+Ctrl 0        		zoom normal
+Ctrl + U         		Src code web page
+Ctrl Shift I         	Devtools
+Ctrl + P        		Print file        
+Ctrl Shift J        	javascript
+Ctrl + H        		History        
+Ctrl + J        		Download                
+Ctrl + D        		book mark the page                
+Ctrl + Shift + D        bookmark all page
+Ctrl + Shift + O        bookmark mgr     
+
+
+
+## How to Copy All The Titles And URLs From YouTube Channel 
+First code used in video: var scroll = setInterval(function(){ window.scrollBy(0, 1000)}, 1000);
+Second Code used in video: window.clearInterval(scroll); console.clear(); urls = $$('a'); urls.forEach(function(v,i,a){if (v.id=="video-title"){console.log('\t'+v.title+'\t'+v.href+'\t')}});
+
+## Extracting all URLs on a Web Page with Chrome Developer Tools
+urls = $$('a'); 
+for (url in urls) {
+    console.log ( urls[url].href );
+} 
+$x("//p[a]")
+$x("//p")
+
+
+
+
+
