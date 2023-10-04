@@ -58,6 +58,7 @@
 * [Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 
 ## PM
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
@@ -81,8 +82,7 @@
 * [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
 * [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
 
-## G Search
-* [intitle books](https://www.google.co.in/search?q=intitle%3Aindex.of%3Fpdf+++java+complete+reference&oq=intitle%3Aindex.of%3Fpdf+++java+complete+reference&gs_l=serp.3...4954.9405.0.9575.26.19.0.0.0.0.253.2209.0j12j2.14.0....0...1.1.64.serp..12.0.0.TLjC2mEzSLc)
+
 
 
 
