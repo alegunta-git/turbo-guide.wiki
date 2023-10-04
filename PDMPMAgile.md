@@ -1,3 +1,5 @@
+* []()
+
 ## PDM Functional
 * Press Release , FAQ , Product Specification , Roadmap
 * UX , IA , UI Patterns , DB models
@@ -26,9 +28,13 @@
 ## SDLC
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [onecore Test cases](https://onecore.net/archives)
+* [onecore Test case Archives](https://onecore.net/archives)
+* [Art of Testing](https://artoftesting.com/ecommerce)
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
 * [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
+
 
 ## Agile
 * [awesomeagile](https://github.com/lorabv/awesome-agile)
