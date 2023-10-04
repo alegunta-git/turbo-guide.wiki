@@ -14,6 +14,9 @@
 ## User Interface Patterns
 * [UI Patterns](https://ui-patterns.com/patterns)
 
+## Style guide
+* [Google dev SG](https://developers.google.com/style)
+
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 
