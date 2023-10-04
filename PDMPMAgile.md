@@ -1,5 +1,3 @@
-* []()
-
 ## PDM Functional
 * Press Release , FAQ , Product Specification , Roadmap
 * UX , IA , UI Patterns , DB models
@@ -59,3 +57,15 @@
 * [Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+
+## Interview Qs
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+
+
+
+
+
