@@ -71,6 +71,7 @@
 * Designing Youtube or Netflix 
 * Designing Uber backend 
 * Design Ticketmaster  
+* [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
 
 ## SD Links
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
