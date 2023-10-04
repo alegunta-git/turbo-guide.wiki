@@ -156,3 +156,6 @@
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 * [Programming Books](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+
+## ebooks
+* [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
