@@ -17,12 +17,9 @@ Welcome to the turbo-guide wiki!  [ READING LIST]
 
 
 ## YT 
-* edureka  ai
-* iit dsa videos
-* github search 
-* jim rohn 2h 
-* kantan coding 
-* mrunal prep
-* gcf ms word 
-* pdf tech tips 
-* personal Tutor geography , mass communication
+* dev : kantan coding , newb(git,docker,cmd ,seo) , gh search , WIP dsa 
+* ml : edureka  ai , 
+* tools : gcf ms word , pdf tech tips , g srch(slfp) , 
+* edu: personal Tutor geography , mass communication
+* ias : mrunal prep , 
+* misc :jim rohn 2h
