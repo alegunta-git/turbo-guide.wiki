@@ -28,6 +28,7 @@
 ### Google Search Operators
 * [G Opr1](https://seosandwitch.com/google-search-operators/)
 * [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
+* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
 
 ### Chrome Custom Search Engine
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
