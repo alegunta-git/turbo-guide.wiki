@@ -16,6 +16,7 @@
 * Cast Tabs 
 * Open New tab w/ Ctrl Click , Use Linkclump 
 * YT ads - Use brave browser 
+* [Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 
 
 ### Google Search , SERP
