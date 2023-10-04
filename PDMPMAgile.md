@@ -64,7 +64,7 @@
 ## PM
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 * [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
-* [T10 Prj Failure(https://stafiz.com/10-reasons-for-project-management-failure/)
+* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
 * [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
 * [10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
 * [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
