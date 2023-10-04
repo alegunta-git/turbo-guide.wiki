@@ -16,6 +16,8 @@
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 * [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* [g search wireframe](https://www.google.co.in/search?hl=en&tbm=isch&q=wireframe+website&chips=q:wireframe+website,g_1:simple:qNiCvvlJ8v4%3D&usg=AI4_-kSRQGEja16O4YTQmRsPzGhk3jQTdQ&sa=X&ved=0ahUKEwitmoDc59ThAhULpY8KHUxgDYIQ4lYIKCgB&biw=1422&bih=642&dpr=1.35)
+
 
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
@@ -78,6 +80,10 @@
 * [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
 * [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
 * [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+
+## G Search
+* [intitle books](https://www.google.co.in/search?q=intitle%3Aindex.of%3Fpdf+++java+complete+reference&oq=intitle%3Aindex.of%3Fpdf+++java+complete+reference&gs_l=serp.3...4954.9405.0.9575.26.19.0.0.0.0.253.2209.0j12j2.14.0....0...1.1.64.serp..12.0.0.TLjC2mEzSLc)
+
 
 
 
