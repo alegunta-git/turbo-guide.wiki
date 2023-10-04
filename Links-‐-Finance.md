@@ -4,11 +4,13 @@
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 
 ## Tools
-* [Fin Calc](https://cleartax.in/s/future-value-calculator)
 * [Screener](https://www.screener.in/)
 * MFUonline 
-* [Loan Calc](http://emicalculator.net/loan-calculator/#)
 * [ICICI Calc](https://www.icicidirect.com/calculators)
+* [Fin Tools PFIn](https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP)
+* [Loan Calc](http://emicalculator.net/loan-calculator/#)
+* [Fin Calc](https://cleartax.in/s/future-value-calculator)
+* [Fin Calc US](https://www.calculator.net/finance-calculator.html)
 * [MC MF](https://www.moneycontrol.com/mutual-funds/find-fund/)
 * [G Search Sensex M](https://www.google.com/search?q=sensex+monthly+chart&newwindow=1&safe=active&sxsrf=ALeKk02JeEKqN-yfBDHUwYvcAzwiow9Pbw%3A1623392795532&ei=GwLDYP2BIJWI4-EP7_un2A8&oq=sensex+month&gs_lcp=Cgdnd3Mtd2l6EAMYADICCAA6BwgAEEcQsAM6BwgAELEDEAo6CAgAELEDEIMBOgUIABCxAzoFCAAQkQI6CwgAELEDEIMBEJECUPdYWItpYIt0aAJwAngAgAGwAYgB1guSAQQwLjExmAEAoAEBqgEHZ3dzLXdpesgBCMABAQ&sclient=gws-wiz)
 
