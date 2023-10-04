@@ -138,3 +138,6 @@
 
 AWS
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+
+Style guide
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
