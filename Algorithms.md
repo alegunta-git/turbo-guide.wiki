@@ -8,6 +8,7 @@
 * Strings
 * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
 * Hash Table ( collision mitigation ) ,  Linked Hash Map
+* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
 
 ## Data Structures NonLinear
 * Trees ( binary search tree , Red Black ) 
@@ -55,6 +56,7 @@
 * [backend interview](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
 * [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
 
 ## System Design
 * Topics : Load Balancing , Caching , Data Partition  , Indexes  , Proxies ,  Redundancy & Replication  , SQL vs NOSQL , CAP theorem , Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events 
@@ -178,8 +180,19 @@
 * [Programming Books](https://www.fromdev.com/2013/10/Best-Python-Books.html)
 * [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
 * [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
-
+* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [CSE syllabus](https://www.cs.washington.edu/education/courses)
 
 ## ebooks
 * [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
+* [Unix Programming](http://www.catb.org/~esr/writings/taoup/html/)
+
+## CheatSheet
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [HTML](https://htmlcheatsheet.com/)
+* [CSS](https://htmlcheatsheet.com/css/)
+* [JS](https://htmlcheatsheet.com/js/)
+
+
 
