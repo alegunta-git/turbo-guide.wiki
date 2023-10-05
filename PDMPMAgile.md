@@ -10,6 +10,11 @@
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 * [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+* [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 
 ## PDM Technical
 * HTML and CSS , HTTP , JSON ,  REST ,  API Design
