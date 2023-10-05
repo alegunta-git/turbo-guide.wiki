@@ -22,15 +22,14 @@
 
 ## Chrome   
 * Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
-* Print custom Pages (40 page doct , h/l imp print and merge pdf ) 
+* Print custom Pages ( highlight imp points , print custom range papers , jpg to pdf , merge pdf ) 
 * Cast Tabs 
 * [Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
 * [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
-* YT ads - Use brave browser 
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
 * [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
+* YT ads - Use brave browser 
 
 ### Google Search , SERP
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
@@ -38,6 +37,9 @@
 * [10 queries](https://learn.g2.com/types-of-search-queries)
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
 * [G guide](https://www.googleguide.com/category/query-input/)
+* [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+
 
 ### Google Search Operators
 * [G Opr1](https://seosandwitch.com/google-search-operators/)
@@ -54,29 +56,35 @@
 * Twitter   https://twitter.com/search?q=%s
 
 ### Chrome extension
-* [Chrome YT](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
+* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll ,  Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll ,  Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
 
-## Google Drive
+## G Drive
+* [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
 * Ctrl + C, Ctrl + Shift + V move files
 * open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
 
-## Help Tutorials
-* [G Keep]( https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
+## G Keep
+* [G Keep](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Keep Tutorial](https://www.androidcentral.com/google-keep)
+
+## G Calendar
 * [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
+
+## G Mail
 * [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
 
-## Adobe reader
-* File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text , Compress File , Password Protect ,  Request e-sign , Share File , Close File , Properties , Print, Exit Application
-* Edit : Undo,Redo , Cut , Copy , Paste , Delete , Select All , Deselect All , Copy File to Clipboard , Take a Snapshot , Edit a PDF , Add Text  , Delete Pages ,  Rotate Pages , Redact Text and Images , Find  , Advanced Search , Check Spelling , Protection , Accessibility , Preferences  (Ctrl K)
-* View : Rotate View , Page Navigation(First , Next , last , Previous , Goto) , Previous View , Next View , Page Display , Zoom , Tools , Display Theme , Display size , Read Mode , Full Screen Mode , Read out loud
-* Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
-* Window :  New Window , Cascade Tile  , Minimize All Windows
-* Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
+## Whatsapp
+* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
+
+## NP++
+* [new lines to comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+
 
 ## Chrome
 * Address Bar : Use Icons on Menu Bar for copy paste
@@ -97,6 +105,14 @@
 * Find : More Tools
 * Edit : Cut , Copy, Paste
 * Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Languages , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
+
+## Adobe reader
+* File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text , Compress File , Password Protect ,  Request e-sign , Share File , Close File , Properties , Print, Exit Application
+* Edit : Undo,Redo , Cut , Copy , Paste , Delete , Select All , Deselect All , Copy File to Clipboard , Take a Snapshot , Edit a PDF , Add Text  , Delete Pages ,  Rotate Pages , Redact Text and Images , Find  , Advanced Search , Check Spelling , Protection , Accessibility , Preferences  (Ctrl K)
+* View : Rotate View , Page Navigation(First , Next , last , Previous , Goto) , Previous View , Next View , Page Display , Zoom , Tools , Display Theme , Display size , Read Mode , Full Screen Mode , Read out loud
+* Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
+* Window :  New Window , Cascade Tile  , Minimize All Windows
+* Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
 
 
 ## Youtube
@@ -171,8 +187,6 @@ Ctrl + J        		Download
 Ctrl + D        		book mark the page                
 Ctrl + Shift + D        bookmark all page
 Ctrl + Shift + O        bookmark mgr     
-
-
 
 ## How to Copy All The Titles And URLs From YouTube Channel 
 First code used in video: var scroll = setInterval(function(){ window.scrollBy(0, 1000)}, 1000);
