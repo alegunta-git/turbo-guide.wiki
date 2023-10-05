@@ -75,16 +75,20 @@
 * [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
 * Ctrl + C, Ctrl + Shift + V move files
 * open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
+* o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
+
 
 ## G Keep
 * [G Keep](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
+* c compose note , i compose list
 
 ## G Calendar
 * [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
 
 ## G Mail
 * [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
+* s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
 
 ## Youtube
 * [Download YT](https://davidwalsh.name/download-youtube-videos)
@@ -137,21 +141,6 @@ End                End
 1...2...3         10%...20%..30%        l        10 sec
 slider 
 
-## Google keep
-# delete 
-c compose note 
-i compose list
-
-## Google Drive
-o             open file        
-n              rename
-c             create menu
-shift + p     new presentation
-shift + s     new spreadsheet
-shift + f     new folder
-
-
-
 ## Google calendar
 p/n or k/j        prev/next        
 c        create event
@@ -163,17 +152,6 @@ d        day v/w
 w        week v/w
 m        month v/w         
 /        focus srch box
-
-## Google mail
-g + i        inbox        
-g + s        starred        
-g + l        labels                
-s        star msg
-#        del select mesg                
-v        move msg
-c        compose msg
-l        label msg
- 
 
 ##Chrome
 Ctrl E / Ctrl K        	Search Query
