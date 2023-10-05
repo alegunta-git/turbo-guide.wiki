@@ -82,3 +82,5 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 * [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
 * [asia maps](https://www.infoplease.com/atlas/asia)
+* [effective reading](https://jamesclear.com/reading-comprehension-strategies)
+* [guidebooks](https://guidebooks.google.com/home)
