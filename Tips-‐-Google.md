@@ -28,7 +28,9 @@
 * [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
 * YT ads - Use brave browser 
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [YT Chrome Tutorial](https://www.youtube.com/watch?v=iHqJ4ZLett8&list=WL&index=18)
+
+* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
 ### Google Search , SERP
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
