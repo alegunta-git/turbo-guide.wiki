@@ -193,6 +193,9 @@
 * [HTML](https://htmlcheatsheet.com/)
 * [CSS](https://htmlcheatsheet.com/css/)
 * [JS](https://htmlcheatsheet.com/js/)
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+
 
 
 
