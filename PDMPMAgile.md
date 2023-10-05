@@ -2,6 +2,14 @@
 * Press Release , FAQ , Product Specification , Roadmap
 * UX , IA , UI Patterns , DB models
 * U Journey , U Persona , Wireframes
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+* [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
+* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
 
 ## PDM Technical
 * HTML and CSS , HTTP , JSON ,  REST ,  API Design
