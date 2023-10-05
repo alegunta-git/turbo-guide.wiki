@@ -86,6 +86,10 @@
 ## G Mail
 * [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
 
+## Youtube
+* [Download YT](https://davidwalsh.name/download-youtube-videos)
+* [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
+
 ## Whatsapp
 * [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
 
@@ -195,10 +199,6 @@ Ctrl + D        		book mark the page
 Ctrl + Shift + D        bookmark all page
 Ctrl + Shift + O        bookmark mgr     
 
-## How to Copy All The Titles And URLs From YouTube Channel 
-First code used in video: var scroll = setInterval(function(){ window.scrollBy(0, 1000)}, 1000);
-Second Code used in video: window.clearInterval(scroll); console.clear(); urls = $$('a'); urls.forEach(function(v,i,a){if (v.id=="video-title"){console.log('\t'+v.title+'\t'+v.href+'\t')}});
-
 ## Extracting all URLs on a Web Page with Chrome Developer Tools
 urls = $$('a'); 
 for (url in urls) {
@@ -206,7 +206,6 @@ for (url in urls) {
 } 
 $x("//p[a]")
 $x("//p")
-
 
 
 
