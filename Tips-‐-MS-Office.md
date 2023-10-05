@@ -48,6 +48,12 @@
 * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents
 * Styles(APA , Chicago) , Borders - Page and Table , Books , proofing - spelling grammar , readability stats , word count 
 
+
+## Images
+* [jpgtoword](https://startup-info.cdn.ampproject.org/v/s/startup.info/free-methods-to-convert-jpg-to-word/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16957867170505&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fstartup.info%2Ffree-methods-to-convert-jpg-to-word%2F)
+
+
+
 ## MS Outlook
 * Basics : Email account , QAT , Ribbon 
 * Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files , default font 
