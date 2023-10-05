@@ -46,6 +46,7 @@ Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
 * Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * IR : Orgzn , Conf , Summits , Reports , APEC  
+* To learn : swayam.gov.in , epathshala.nic.in , coursera,khanacademy.org , udemy , google digital unlocked , linkedinlearning , skillshare , codecademy.com , udacity , futurelearn.com , skillzcafe, pluralsight , edx , harvard , apple itunes , byju , unacademy
 
 ## Webseries
 * Action , Adventure , Experimental Fantasy , Horror , Martial Arts,Superhero,Thriller,Crime Drama , Dark Fantasy
@@ -79,4 +80,5 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [inotes](https://www.clearias.com/ias-study-materials/)
 * [inotes2](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
 * [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
-* [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) ( swayam.gov.in , epathshala.nic.in , coursera,khanacademy.org , udemy , google digital unlocked , linkedinlearning , skillshare , codecademy.com , udacity , futurelearn.com , skillzcafe, pluralsight , edx , harvard , apple itunes , byju , unacademy(
+* [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
+* [asia maps](https://www.infoplease.com/atlas/asia)
