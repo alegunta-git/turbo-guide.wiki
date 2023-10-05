@@ -42,6 +42,13 @@
 
 
 ### Google Search Operators
+* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
+* [seo syllabus](https://swatilathia.wordpress.com/)
+* [seo mango](https://mangools.com/blog/seopedia/)
+* [g adv oper](https://mangools.com/blog/google-advanced-search-operators/amp/)
+* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
+* [seosherpa](https://seosherpa.com/search-operators/)
+* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
 * [G Opr1](https://seosandwitch.com/google-search-operators/)
 * [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
 * [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
