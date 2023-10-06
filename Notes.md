@@ -117,4 +117,13 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
 * [5s](https://www.5stoday.com/what-is-5s/)
 * [GTD outlook](https://dynamicit.wordpress.com/2010/06/18/gtd-with-outlook-2010-and-onenote-2010-processing-and-organizing-your-onenote-inbox/)
+* [mac sc](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
+* [np macro](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
+* [np tricks](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
+* [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
+* [300excel](https://excelchamps.com/guides/tips/)
+* [excel tips](https://www.teachexcel.com/excel-tutorial/#9)
+
+
 
