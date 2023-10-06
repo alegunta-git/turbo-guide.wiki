@@ -84,3 +84,14 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [asia maps](https://www.infoplease.com/atlas/asia)
 * [effective reading](https://jamesclear.com/reading-comprehension-strategies)
 * [guidebooks](https://guidebooks.google.com/home)
+
+
+## Cooking
+* [Sambhra recipe](https://www.indianhealthyrecipes.com/andhra-sambar-recipe-how-to-make-south-indian-sambar/)
+* [Chutney](https://www.indianhealthyrecipes.com/coriander-coconut-chutney/)
+* [roti](https://www.cookwithmanali.com/roti-recipe/)
+* [upma](https://www.tarladalal.com/upma--quick-upma-recipe-breakfast-upma-38658r)
+* [bhindi](https://www.vegrecipesofindia.com/bhindi-masala-gravy-recipe/)
+
+## Travel
+* [Travel tips](https://www.beontheroad.com/p/travel-tips.html)
