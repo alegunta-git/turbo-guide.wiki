@@ -110,4 +110,7 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
 * [Job portals](https://www.keka.com/best-job-portals-in-india)
 * [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+* [HouseCleaning](http://www.flylady.net/d/getting-started/flying-lessons/routines/)
+* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
