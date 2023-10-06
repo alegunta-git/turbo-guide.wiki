@@ -95,3 +95,13 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 
 ## Travel
 * [Travel tips](https://www.beontheroad.com/p/travel-tips.html)
+
+
+##Others
+* [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
+* [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
+* [India 30](https://www.tourmyindia.com/blog/top-places-in-india-that-every-tourist-must-visit/)
+* [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
+* [Job portals](https://www.keka.com/best-job-portals-in-india)
+* [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+
