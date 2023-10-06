@@ -95,7 +95,13 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 
 ## Travel
 * [Travel tips](https://www.beontheroad.com/p/travel-tips.html)
-
+* [Life in USA](https://www.lifeintheusa.com/)
+* [Japan](https://www.japan-zone.com/new/accommodation.shtml)
+* [USA travel guide](https://www.fodors.com/world/north-america/usa)
+* [India agenda](https://soultravelindia.com/best-places-to-visit-india-month/)
+* [Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
+* [Guj](https://www.indovacations.net/Gujarat-tour-Package/Best_Gujarat_Tour.htm)
+* [vlog](https://thewanderingcore.com/places-to-see-in-gujarat-itinerary/)
 
 ##Others
 * [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
