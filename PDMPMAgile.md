@@ -75,11 +75,24 @@
 
 
 ## Case Interview
-* [Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 * [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Guesstimates](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
+
+
+
+
 
 ## PM
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
