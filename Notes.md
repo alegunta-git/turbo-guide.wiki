@@ -113,4 +113,8 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [HouseCleaning](http://www.flylady.net/d/getting-started/flying-lessons/routines/)
 * [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+* [motor cycle checklist](https://www.team-bhp.com/forum/motorbikes/180937-my-pdi-checklist-gearless-scooters.html)
+* [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
+* [5s](https://www.5stoday.com/what-is-5s/)
+* [GTD outlook](https://dynamicit.wordpress.com/2010/06/18/gtd-with-outlook-2010-and-onenote-2010-processing-and-organizing-your-onenote-inbox/)
 
