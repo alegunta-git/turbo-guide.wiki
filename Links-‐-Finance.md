@@ -1,7 +1,9 @@
 * [TTD](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
-## Quotes
+## Quotes and Formulas
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [10 Fin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
+* [Fin Formulas index](https://financeformulas.net/index.html)
 
 ## Tools
 * [Screener](https://www.screener.in/)
