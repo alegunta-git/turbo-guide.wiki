@@ -1,6 +1,8 @@
 ## Skills
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
 ## Data Structures Linear
 * Stack , Queue 
