@@ -91,7 +91,7 @@
 * [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
 * [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
 
-
+## Topics
 **Programming Interviews**
 * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
@@ -99,30 +99,33 @@
 * code interview problems 20-25 min ( organize thoughts , validate approach w/ interviewer ) 
 * Behavioral - 3 Good , 3 Bad ( What you learned , what you will try differently next time)
 
-## Topics
 * **Data Structures Linear**
 * Arrays
 * Strings
 * Stack 
 * Queue 
 * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
-* Hash Table ( collision mitigation ) ,  Linked Hash Map
+* Hash Table ( collision mitigation ) , Linked Hash Map
+
 * **Data Structures NonLinear**
 * Trees ( binary search tree , Red Black ) , Traversal (memorize inorder/preorder/postorder) , BFS , DFS , prefix-tree searches
 * Directed / Weighted Graphs
 * Heap 
 * Tries
+
 * **Search Algorithms**
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
 * Linear search 
 * Binary search
 * Sublist Search , Fibonacci Search 
 * BFS , DFS 
+
 * **Sorting Algorithms**
 * Bubble Sort , Quick Sort , Insertion Sort  ,  Selection Sort 
 * Merge Sort ,  Heapsort 
 * Shell Sort ,  Radix Sort 
 * Sorting Algorithms ( comparison and non-comparison sorting)
+
 * **Data mining Alogirthms**
 * Apriori 
 * AdaBoost 
@@ -134,6 +137,7 @@
 * Naive Bayes 
 * PageRank 
 * SVM Support Vector machines 
+
 * **Machine Learning Algorithms**
 * Linear regression  
 * Logistic regression 
@@ -141,6 +145,7 @@
 * Random forest algorithm 
 * Dimensionality reduction algorithms 
 * Gradient boosting algorithm and AdaBoosting algorithm 
+
 * **Recommender Systems**
 * Collaborative filtering
 * Content based filtering
