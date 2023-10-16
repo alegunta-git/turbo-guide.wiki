@@ -4,43 +4,6 @@
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
-## Data Structures Linear
-* Stack , Queue 
-* Arrays
-* Strings
-* Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
-* Hash Table ( collision mitigation ) ,  Linked Hash Map
-* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
-
-## Data Structures NonLinear
-* Trees ( binary search tree , Red Black ) 
-* Traversal (memorize inorder/preorder/postorder) , BFS , DFS , prefix-tree searches
-* Directed / Weighted Graphs
-* Heap ,  Tries
-* Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
-
-## Search Algorithms
-* Linear search 
-* Binary search
-* Sublist Search 
-* Fibonacci Search 
-* BFS 
-* DFS 
-
-## Sort Algorithms
-* Bubble Sort
-* Quick Sort 
-* Insertion Sort 
-* Selection Sort 
-* Merge Sort 
-* Heapsort 
-* Shell Sort 
-* Radix Sort 
-* Sorting Algorithms ( comparison and non-comparison sorting)
-* [Big o Algo](https://www.bigocheatsheet.com/)
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
-* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
 
 ## Programming Interviews
 * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
@@ -60,25 +23,12 @@
 * [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
 
-## System Design
-* Topics : Load Balancing , Caching , Data Partition  , Indexes  , Proxies ,  Redundancy & Replication  , SQL vs NOSQL , CAP theorem , Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events 
 
-## System Design
-* Designing Pastebin 
-* Designing a URL Shortening service like TinyURL 
-* Designing Typeahead Suggestion 
-* Designing an API Rate Limiter 
-* Designing Instagram 
-* Designing Dropbox 
-* Designing Facebook Messenger 
-* Designing Facebook’s Newsfeed 
-* Designing Yelp or Nearby Friends 
-* Designing Twitter 
-* Designing Twitter Search 
-* Designing a Web Crawler 
-* Designing Youtube or Netflix 
-* Designing Uber backend 
-* Design Ticketmaster  
+
+
+
+
+
 * [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
 
 ## SD Links
@@ -128,23 +78,7 @@
 * [Twiiter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
-## OO Design
-* Design an ATM 
-* Design Blackjack and a Deck of Cards 
-* Design a Library Management System 
-* Design a Hotel Management System 
-* Design a Restaurant Management system 
-* Design a Parking Lot 
-* Design Chess 
-* Design a Movie Ticket Booking System 
-* Design an Airline Management System 
-* Design an Online Stock Brokerage System 
-* Design a Car Rental System 
-* Design LinkedIn 
-* Design Cricinfo 
-* Design Stack Overflow 
-* Design Amazon - Online Shopping System 
-* Design Facebook - a social network 
+
 
 
 ## Devops
@@ -197,7 +131,78 @@
 * [JS](https://htmlcheatsheet.com/js/)
 * [Google Java](https://google.github.io/styleguide/javaguide.html)
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
+* [Big o Algo](https://www.bigocheatsheet.com/)
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
 
 
 
+## Topics
+Data Structures Linear
+* Stack , Queue 
+* Arrays
+* Strings
+* Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
+* Hash Table ( collision mitigation ) ,  Linked Hash Map
 
+## Data Structures NonLinear
+* Trees ( binary search tree , Red Black ) 
+* Traversal (memorize inorder/preorder/postorder) , BFS , DFS , prefix-tree searches
+* Directed / Weighted Graphs
+* Heap ,  Tries
+* Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
+
+## Search Algorithms
+* Linear search 
+* Binary search
+* Sublist Search 
+* Fibonacci Search 
+* BFS 
+* DFS 
+
+## Sorting Algorithms
+* Bubble Sort , Quick Sort , Insertion Sort  ,  Selection Sort 
+* Merge Sort ,  Heapsort 
+* Shell Sort ,  Radix Sort 
+* Sorting Algorithms ( comparison and non-comparison sorting)
+
+
+
+**System Design**
+* Topics : Load Balancing , Caching , Data Partition  , Indexes  , Proxies ,  Redundancy & Replication  , SQL vs NOSQL , CAP theorem , Consistency hashing , Long-Polling vs WebSockets vs Server-Sent Events 
+* Designing Pastebin 
+* Designing a URL Shortening service like TinyURL 
+* Designing Typeahead Suggestion 
+* Designing an API Rate Limiter 
+* Designing Instagram 
+* Designing Dropbox 
+* Designing Facebook Messenger 
+* Designing Facebook’s Newsfeed 
+* Designing Yelp or Nearby Friends 
+* Designing Twitter 
+* Designing Twitter Search 
+* Designing a Web Crawler 
+* Designing Youtube or Netflix 
+* Designing Uber backend 
+* Design Ticketmaster  
+
+
+**OO Design**
+* Design an ATM 
+* Design Blackjack and a Deck of Cards 
+* Design a Library Management System 
+* Design a Hotel Management System 
+* Design a Restaurant Management system 
+* Design a Parking Lot 
+* Design Chess 
+* Design a Movie Ticket Booking System 
+* Design an Airline Management System 
+* Design an Online Stock Brokerage System 
+* Design a Car Rental System 
+* Design LinkedIn 
+* Design Cricinfo 
+* Design Stack Overflow 
+* Design Amazon - Online Shopping System 
+* Design Facebook - a social network 
