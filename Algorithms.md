@@ -170,20 +170,49 @@
 > * Design Amazon - Online Shopping System 
 > * Design Facebook - a social network 
 
-* **System Design**
-* Load Balancing , Caching , Data Partition  , Indexes  , Proxies ,  Redundancy & Replication  , SQL vs NOSQL , CAP theorem , Consistency hashing
-* Long-Polling vs WebSockets vs Server-Sent Events 
+
+## System Design
+* **Functional**
+* Databases : SQL(relational),NOSQL , In-memory DB , Sharding , Redundancy , Replication , Indexes
+* Microservices Vs Monoliths
+* API Design 
+* Rate Limiting ( Throttling users and services , preventing DDOS)
+* Data Partitioning ( Consistent hashing)
+* Caching (Caching Strategies , Tools like redis/memcached)
+* Message Queues ( MB Kafka , RabbitMQ for async processing)
+* Monitoring and Logging (System Health , Metrics , Alerting)
+* Security (OAuth , Encryption)
+* Connecting Protocols ( TCP , UDP , HTTPS , Websockets)
+* Load Balancing
+* Proxies
+
+* **Non-Functional**
+* Scalability
+* Consistency vs Availability (CAP theorem)
+* Concurrency ( Concurrent Processing , Multithreading , Synchronization)
+* Reliability ( Data replication , Single Point of Failure , System Failover) 
+* Cost Optimization
+
+* **User Facing Products**
+* Social Media Platforms ( Twitter , FB , Instagram , Post updates , Follow users , Timeline generation , Twitter search)
+* URL Shortener ( Bitly , Generating short URLs, Handling redirects ,Analytics)
+
+
+* **Technical products**
+* Distributed File Storage Service ( S3 , Data Sharding , Replication , Fault Tolerance)
+* Rate Limiter
+* Job Scheduler ( Prioritize and distribute jobs to workers)
+* Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
+* Logging Service ( High throughput , Low latency , Easily Searchable)
+
+
+
 * Designing Pastebin 
-* Designing a URL Shortening service like TinyURL 
 * Designing Typeahead Suggestion 
-* Designing an API Rate Limiter 
-* Designing Instagram 
 * Designing Dropbox 
 * Designing Facebook Messenger 
 * Designing Facebook’s Newsfeed 
 * Designing Yelp or Nearby Friends 
-* Designing Twitter 
-* Designing Twitter Search 
 * Designing a Web Crawler 
 * Designing Youtube or Netflix 
 * Designing Uber backend 
