@@ -173,48 +173,46 @@
 
 ## System Design
 * **Functional**
-* Databases : SQL(relational),NOSQL , In-memory DB , Sharding , Redundancy , Replication , Indexes
-* Microservices Vs Monoliths
-* API Design 
-* Rate Limiting ( Throttling users and services , preventing DDOS)
-* Data Partitioning ( Consistent hashing)
-* Caching (Caching Strategies , Tools like redis/memcached)
-* Message Queues ( MB Kafka , RabbitMQ for async processing)
-* Monitoring and Logging (System Health , Metrics , Alerting)
-* Security (OAuth , Encryption)
-* Connecting Protocols ( TCP , UDP , HTTPS , Websockets)
-* Load Balancing
-* Proxies
+> * Databases : SQL(relational),NOSQL , In-memory DB , Sharding , Redundancy , Replication , Indexes
+> * Microservices Vs Monoliths
+> * API Design 
+> * Rate Limiting ( Throttling users and services , preventing DDOS)
+> * Data Partitioning ( Consistent hashing)
+> * Caching (Caching Strategies , Tools like redis/memcached)
+> * Message Queues ( MB Kafka , RabbitMQ for async processing)
+> * Monitoring and Logging (System Health , Metrics , Alerting)
+> * Security (OAuth , Encryption)
+> * Connecting Protocols ( TCP , UDP , HTTPS , Websockets)
+> * Load Balancing
+> * Proxies
 
 * **Non-Functional**
-* Scalability
-* Consistency vs Availability (CAP theorem)
-* Concurrency ( Concurrent Processing , Multithreading , Synchronization)
-* Reliability ( Data replication , Single Point of Failure , System Failover) 
-* Cost Optimization
+> * Scalability
+> * Consistency vs Availability (CAP theorem)
+> * Concurrency ( Concurrent Processing , Multithreading , Synchronization)
+> * Reliability ( Data replication , Single Point of Failure , System Failover) 
+> * Cost Optimization
 
 * **User Facing Products**
-* Social Media Platforms ( Twitter , FB , Instagram , Post updates , Follow users , Timeline generation , Twitter search)
-* URL Shortener ( Bitly , Generating short URLs, Handling redirects ,Analytics)
-
+> * Social Media Platforms ( Twitter , FB , Instagram , Post updates , Follow users , Timeline generation , Twitter search)
+> * URL Shortener ( Bitly , Generating short URLs, Handling redirects ,Analytics)
+> * Video Streaming Service ( Netflix/Amazon prime/Hotstar, Video uploads , video Views , Live Streaming , Recommendation Engine)
+> * E-commerce Website ( Amazon/Flipkart , Product Search , User Authentication , Online Payment processing , Flash Sale)
+> * Web Crawler ( URL Queue Management , HTML parsing , Data Storage)
+> * Search Engine( Crawling , Indexing , Query Serving)
+> * Chat Application(WA/FB Messenger , Real time messaging , Online indicators , Group Chats) 
+> * Ride sharing Service ( Ola/Uber , Ride matching , Tracking , Fare estimation)
+> * Gaming Platforms ( Handling multiple players , Real time updates , game state management) 
+> * Email Service ( Sending Emails , Receiving emails , Storage of emails , searching emails )
+> * Reservation / booking system ( Reliability)
+> * Designing Pastebin 
+> * Designing Typeahead Suggestion 
+> * Designing Facebook’s Newsfeed 
+> * Designing Yelp or Nearby Friends 
 
 * **Technical products**
-* Distributed File Storage Service ( S3 , Data Sharding , Replication , Fault Tolerance)
-* Rate Limiter
-* Job Scheduler ( Prioritize and distribute jobs to workers)
-* Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
-* Logging Service ( High throughput , Low latency , Easily Searchable)
-
-
-
-* Designing Pastebin 
-* Designing Typeahead Suggestion 
-* Designing Dropbox 
-* Designing Facebook Messenger 
-* Designing Facebook’s Newsfeed 
-* Designing Yelp or Nearby Friends 
-* Designing a Web Crawler 
-* Designing Youtube or Netflix 
-* Designing Uber backend 
-* Design Ticketmaster  
-
+> * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
+> * Rate Limiter
+> * Job Scheduler ( Prioritize and distribute jobs to workers)
+> * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
+> * Logging Service ( High throughput , Low latency , Easily Searchable)
