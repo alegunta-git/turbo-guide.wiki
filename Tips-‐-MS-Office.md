@@ -16,27 +16,30 @@
 
 ## Shortcut Keys
 **Windows**
-* Ctrl Shift N                 New Folder  , 
-* Alt + F + N                 Duplicate Window
-* Alt + D , Ctrl C          Copy Current Path
-* Alt Up Arrow     Jump 1 Folder
-* F2        Rename ,   F3        Search ,  F4 / Alt +D        Address Bar
-* Shift + F10                Context Menu
-* Alt + Tab                     Switch Pgm
-* Ctrl + Esc                    Start Menu
-* Ctrl + Esc + Shift        Task Mgr
-* Win + Ctrl + D        New VD
-* Win + A        Action Center        
-* Win + C        Cortana        
-* Win + D        Desktop        
-* Win + E        Explorer        
-* Win + I         Setting        
-* Win + L         Lock        
-* Win + R        Run        
-* Win + T        Cycle Apps TaskBar        
-* Win + U        Access Centre        
-* Win + X        Quick Launch        
-* Win + Tab     Task V/w
+| Key                             | Notes                                                                   |
+|---------------------------------|-------------------------------------------------------------------------|
+| Ctrl Shift N                    | New Folder                                                              |
+| Alt + F + N                     | Duplicate Window                                                        |
+|Alt + D , Ctrl C                 | Copy Current Path                                                       |
+| Alt Up Arrow                    | Jump 1 Folder                                                           |
+|                                 | F2        Rename ,   F3        Search ,  F4 / Alt +D        Address Bar |
+|Shift + F10                      | Context Menu                                                            |
+|Alt + Tab                        | Switch Pgm                                                              |
+|Ctrl + Esc                       | Start Menu                                                              |
+|Ctrl + Esc + Shift               | Task Mgr                                                                |
+|Win + Ctrl + D                   |  New VD                                                                 |
+|Win + A                          | Action Center                                                           |
+|Win + C                          |  Cortana                                                                |
+|Win + D                          | Desktop                                                                 |
+|Win + E                          | Explorer                                                                |
+|Win + I                          | Setting                                                                 |
+|Win + L                          | Lock                                                                    |
+|Win + R                          | Run                                                                     |
+|Win + T                          | Cycle Apps TaskBar                                                      |
+|Win + U                          | Access Centre                                                           |
+|Win + X                          | Quick Launch                                                            |
+|Win + Tab                        | Task V/w                                                                |
+
 
 **Excel**
 | Key              | Notes              |
