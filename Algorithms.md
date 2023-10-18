@@ -1,27 +1,44 @@
-## Skills
+## Skills 
+**Roadmap**
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
 ## Links
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+**Handbook**
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
+
+**Coding**
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+
+**FEBE**
 * [JS interview](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
 * [Android interview](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
 * [backend interview](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
 
-## Design
-* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+**DSA**
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
+* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
+* [Big o Algo](https://www.bigocheatsheet.com/)
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
+* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+
+**System Design**
 * [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
+
+**Scalability**
 * [High Scalability](http://highscalability.com/all-time-favorites/)
 * [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+
+**Machine Learning**
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 
 ## API Design
 * Popular API : Facebook , Amazon WebServices 
@@ -37,37 +54,18 @@
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
 ## SQL
+* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-
-## Devops
-* [Awesome Devops](https://github.com/wmariuss/awesome-devops)
-* [Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
-
-## SRE
-* [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
-* [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
-
-## SD White Papers
-* Software Abstractions MIT Press Daniel Jackson
-* Google : [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* Google : [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* Google : [ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* Google : [sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* Facebook : [Thrift] (https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* Facebook : [Hive] (https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* Facebook : [Tao] (https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-* Quora : Webnode , Livenode
 
 ## Dev
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 * [Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [Programming Books](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
 * [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
 * [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
 * [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
@@ -85,11 +83,6 @@
 * [JS](https://htmlcheatsheet.com/js/)
 * [Google Java](https://google.github.io/styleguide/javaguide.html)
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
-* [Big o Algo](https://www.bigocheatsheet.com/)
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
-* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
 
 ## Topics
 **Programming Interviews**
