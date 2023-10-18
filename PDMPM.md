@@ -1,7 +1,4 @@
 
-* [excel short cut](https://www.myonlinetraininghub.com/excel-shortcuts)
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-
 
 ## PDM Functional
 * Press Release , FAQ , Product Specification , Roadmap
@@ -11,6 +8,8 @@
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 
 **Prd Backlog**
 * [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
@@ -99,6 +98,7 @@
 * [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 * [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
 * [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
+* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
 
 
 ## Interview Qs
