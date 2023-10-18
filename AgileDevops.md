@@ -1,4 +1,11 @@
+**Links**
+* [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
+* [Scrum guide](https://www.visual-paradigm.com/scrum/)
+* [Agile Metrics](https://www.sealights.io/software-development-metrics/10-powerful-agile-metrics-and-1-missing-metric/)
+* [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
+
 **Agile Blogs**
+* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
 * [XP123](https://xp123.com/articles/)
 * [free res](https://www.volkerdon.com/pages/free-resources)
 * [awesomeagile](https://github.com/lorabv/awesome-agile)
