@@ -3,7 +3,11 @@
 * [Code Search](https://searchcode.com/)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [intitle:index.of?pdf java complete reference
-* [Book Sumamries](https://www.google.com/search?safe=active&sxsrf=ALeKk02awajome8LkrGZP_NS-lnhSJ8Dfg%3A1594441185202&ei=4T0JX8LyC4uwrQGasouYBQ&q=book+summaries++%22good+to+great%22&oq=book+summaries++%22good+to+great%22&gs_lcp=CgZwc3ktYWIQAzIGCAAQBRAeMgYIABAFEB4yBggAEAgQHjoHCAAQRxCwA1COE1j9HmCxMGgBcAB4AIABf4gB_AGSAQMwLjKYAQCgAQGqAQdnd3Mtd2l6&sclient=psy-ab&ved=0ahUKEwiC59WjrMTqAhULWCsKHRrZAlMQ4dUDCAw&uact=5)
+* [Book Summaries](https://www.google.com/search?safe=active&sxsrf=ALeKk02awajome8LkrGZP_NS-lnhSJ8Dfg%3A1594441185202&ei=4T0JX8LyC4uwrQGasouYBQ&q=book+summaries++%22good+to+great%22&oq=book+summaries++%22good+to+great%22&gs_lcp=CgZwc3ktYWIQAzIGCAAQBRAeMgYIABAFEB4yBggAEAgQHjoHCAAQRxCwA1COE1j9HmCxMGgBcAB4AIABf4gB_AGSAQMwLjKYAQCgAQGqAQdnd3Mtd2l6&sclient=psy-ab&ved=0ahUKEwiC59WjrMTqAhULWCsKHRrZAlMQ4dUDCAw&uact=5)
+
+## Excel SC   
+* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+
 
 ## DDG Bangs
 * news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
@@ -17,19 +21,78 @@
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 
-## Excel SC   
-* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 
 ## Chrome   
 * Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
 * Print custom Pages ( highlight imp points , print custom range papers , jpg to pdf , merge pdf ) 
 * Cast Tabs 
+* Address Bar : Use Icons on Menu Bar for copy paste
+* New Tab , New Window , Incognito Window 
+* Right Click Tab ( New Tab to the right , Add tab to reading list , new group 
+* Move tab to new window )
+* Reload , 
+* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
+* Pin , Mute Site
+* Close , Close other tabs  , Close tabs to the right
+* History
+* Downloads
+* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar
+* Bookmark Manager , Import Bookmarks and Settings , Mobile bookmarks)
+* Zoom :Make Text Smaller , larger , Full Screen
+* Print
+* Cast  : Looking for devices
+* Find : More Tools
+* Edit : Cut , Copy, Paste
+* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Languages , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
 * [Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
 * [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
 * [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 * YT ads - Use brave browser 
+
+## G Core Apps
+
+## G Keep
+* [G Keep](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Keep Tutorial](https://www.androidcentral.com/google-keep)
+* c compose note , i compose list
+
+G Drive
+* [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
+* Ctrl + C, Ctrl + Shift + V move files
+* open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
+* o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
+
+## G Calendar
+* [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
+
+## G Mail
+* [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
+* s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
+
+## Youtube
+* [Download YT](https://davidwalsh.name/download-youtube-videos)
+* [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
+
+
+## Utils
+**Whatsapp**
+* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
+
+**NP++**
+* [new lines to comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+
+
+**Adobe reader**
+* File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text , Compress File , Password Protect ,  Request e-sign , Share File , Close File , Properties , Print, Exit Application
+* Edit : Undo,Redo , Cut , Copy , Paste , Delete , Select All , Deselect All , Copy File to Clipboard , Take a Snapshot , Edit a PDF , Add Text  , Delete Pages ,  Rotate Pages , Redact Text and Images , Find  , Advanced Search , Check Spelling , Protection , Accessibility , Preferences  (Ctrl K)
+* View : Rotate View , Page Navigation(First , Next , last , Previous , Goto) , Previous View , Next View , Page Display , Zoom , Tools , Display Theme , Display size , Read Mode , Full Screen Mode , Read out loud
+* Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
+* Window :  New Window , Cascade Tile  , Minimize All Windows
+* Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
+
+
 
 ### Google Search , SERP
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
@@ -71,66 +134,9 @@
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
 
-## G Drive
-* [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
-* Ctrl + C, Ctrl + Shift + V move files
-* open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
-* o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
 
-
-## G Keep
-* [G Keep](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Keep Tutorial](https://www.androidcentral.com/google-keep)
-* c compose note , i compose list
-
-## G Calendar
-* [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
-
-## G Mail
-* [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
-* s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
-
-## Youtube
-* [Download YT](https://davidwalsh.name/download-youtube-videos)
-* [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
-
-## Whatsapp
-* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
-
-## NP++
-* [new lines to comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
-
-
-## Chrome
-* Address Bar : Use Icons on Menu Bar for copy paste
-* New Tab , New Window , Incognito Window 
-* Right Click Tab ( New Tab to the right , Add tab to reading list , new group 
-* Move tab to new window )
-* Reload , 
-* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
-* Pin , Mute Site
-* Close , Close other tabs  , Close tabs to the right
-* History
-* Downloads
-* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar
-* Bookmark Manager , Import Bookmarks and Settings , Mobile bookmarks)
-* Zoom :Make Text Smaller , larger , Full Screen
-* Print
-* Cast  : Looking for devices
-* Find : More Tools
-* Edit : Cut , Copy, Paste
-* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Languages , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
-
-## Adobe reader
-* File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text , Compress File , Password Protect ,  Request e-sign , Share File , Close File , Properties , Print, Exit Application
-* Edit : Undo,Redo , Cut , Copy , Paste , Delete , Select All , Deselect All , Copy File to Clipboard , Take a Snapshot , Edit a PDF , Add Text  , Delete Pages ,  Rotate Pages , Redact Text and Images , Find  , Advanced Search , Check Spelling , Protection , Accessibility , Preferences  (Ctrl K)
-* View : Rotate View , Page Navigation(First , Next , last , Previous , Goto) , Previous View , Next View , Page Display , Zoom , Tools , Display Theme , Display size , Read Mode , Full Screen Mode , Read out loud
-* Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
-* Window :  New Window , Cascade Tile  , Minimize All Windows
-* Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
-
-
-## Youtube
+## Shortcut Keys
+**Youtube**
 Shift + N        Next        
 Shift + P        Prev        
 f                     full screen
