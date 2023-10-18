@@ -1,4 +1,5 @@
-**SDLC**
+## SDLC
+**PM**
 | Focus Area      | Topic                                                                    |
 |-----------------|--------------------------------------------------------------------------|
 | PM              | WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           |
@@ -24,8 +25,7 @@
 | Integration | Cloud  Native , EAI , API            |
 | API Design  | Specification                        |
 
-
-
+## Tech Stack
 **Core Stack**
 | Tech             | Components  |
 | ---------------- | ----------- |
