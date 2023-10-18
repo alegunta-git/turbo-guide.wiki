@@ -54,7 +54,7 @@
 * [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 
-## Topics
+## Data Structures and Algorithms
 **Programming Interviews**
 > * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 > * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
