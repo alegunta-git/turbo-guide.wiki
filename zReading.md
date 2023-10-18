@@ -1,10 +1,9 @@
-
-
-
 ## Backlog
-
-
-
+* Reqs patterns
+* Acing SD
+* How to solve Algo
+* SD Vol1 
+* SD Vol2
 
 ## Reading
 * _Dev and SysDesign_
@@ -33,3 +32,17 @@
 * ias : mrunal prep
 * edu : personal Tutor ,  geography ,   mass communication
 * misc : jim rohn
+
+
+## LIST
+* PM : PMP Rita 
+* Reqs : Req patterns 
+* Desgin:
+* Coding :
+* QA:
+* Devops:
+* Fin : NISM
+
+
+ 
+
