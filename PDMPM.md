@@ -12,7 +12,7 @@
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
 * [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 
@@ -33,6 +33,8 @@
 * [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
 * [Open srcguide](https://opensource.guide/how-to-contribute/#why-contribute-to-open-source)
 
+Style guide
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
 
 ## API Design
@@ -54,8 +56,6 @@
 * [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-
-
 
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
@@ -98,21 +98,7 @@
 * [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
 
 
-## Case Interview
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Guesstimates](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
+
 
 
 
@@ -131,29 +117,39 @@
 * [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 
 ## Interview Qs
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+**JS**
 * [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
 * [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+
+**Dev**
+* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+
+**PM**
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+
+**Agile**
 * [Agile Interview](https://mindmajix.com/agile-interview-questions)
 * [Agile 2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
 
+**Soft Skills**
+* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 
-## Book Summaries
-* [Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
-* [Scrum guide](https://www.visual-paradigm.com/scrum/)
-* [Agile Metrics](https://www.sealights.io/software-development-metrics/10-powerful-agile-metrics-and-1-missing-metric/)
-* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
-* [Phn Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
-* [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+## Case Interview
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Guesstimates](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
 
-
-
-Style guide
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
