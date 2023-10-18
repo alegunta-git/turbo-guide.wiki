@@ -1,17 +1,25 @@
-
-## SDLC 
+**SDLC**
 | Focus Area      | Topic                                                                    |
 |-----------------|--------------------------------------------------------------------------|
 | PM              | WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           |
 | Requirements    | Req Patterns , Document Reqs , Data modeling , User Stories , User Guide |
+| Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
+| T    Automation | Selenium , Playwright , SOAP/Postman                                     |
+
+**Design**
+| Focus Area      | Topic                                                                    |
+|-----------------|--------------------------------------------------------------------------|
 | Dev             | Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews      |
 | Front End   | UI / Web / Mobile Patterns           |
 | Back End    | DB Design ( OLTP/DW) , Query tuning  |
 | Coding      | GOF Patterns , Devops                |
 | Integration | Cloud  Native , EAI , API            |
 | API Design  | Specification                        |
-| Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
-| T    Automation | Selenium , Playwright , SOAP/Postman                                     |
+
+
+**Agile**
+| Focus Area      | Topic                                                                    |
+|-----------------|--------------------------------------------------------------------------|
 | Agile           | Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup |
 | Agile           | Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  |
 | Agile           | Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  |
@@ -71,43 +79,48 @@
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
 | Operating System | Windows 10 , 11                                    |
 
-
-## Mobile Apps 
-Most Used Apps:  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify.
+**Mobile Apps**
+* Most Used Apps:  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 | Category          | Examples                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------|
 | Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
 | Teams Interaction | WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     |
 | Jobs              | Linkedin , Indeed Job search                                                                                           |
+| MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
 | Streaming         | Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              |
 | Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player , Gaana ,                                  |
 | Shopping          | Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart ,                                    |
 | Shopping          | Myntra , Bigbasket , quikr                                                                                                   |
-| Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
-| Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
-| Travel            | Redbus ,porter  |
-| MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
-| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
-| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
-| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
 | QA                | Reddit , Quora                                                                                                         |
 | News              | G News , Dailyhunt , newsbreak                                                                                         |
 | Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
+| Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
+| Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
+| Travel            | Redbus ,porter  |
+| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
+| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
+| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
 
 
-## Programmer Sites
-* GitHub , Stack Overflow  ,StackExchange  Leetcode , geeks for geeks , Medium(blogs) , Reddit Programming
-* Glassdoor  ,Linkedin  ,Indeed
-* Quora , Hackernews  ,Dev.to  ,DevDocs.IO  The Interaction Design Foundation Community 
-* Freecodecamp ,Kaggle , ,Udemy , Pluralsight , MIT open courseware  ,Codecademy ,Course era  
-   
+**Programmer Sites**
+* Good sites : GitHub , Stack Overflow  ,StackExchange  Reddit Programming
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO , The Interaction Design Foundation Community 
+* Interview Prep : Leetcode , geeks for geeks , 
+* Job Search : Glassdoor  ,Linkedin  ,Indeed
+* QA and News : Quora , Hackernews    
+* Training : Freecodecamp , Codecademy , 
+* MOCS : Udemy , Pluralsight , MIT open courseware  Course era  
+* Niche : Kaggle
 
-## Social Data Mining
-* social networking (Facebook or LinkedIn), social search (Google, Bing, or Ask.com)
-* microblogging (Twitter),  Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
-* photo sharing (Flickr, Photobucket, or Picasa),  video sharing (YouTube,  MetaCafe),  livecasting (Ustream or Justin.TV),
-* News aggregation (Google reader, StumbleUpon, or Feedburner),  social gaming (World ofWarcraft),
-
+**Social Data Mining**
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* microblogging (Twitter)
+* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* social gaming (World ofWarcraft),
 
 ## Programming
 * DRY , KISS , SOLID , YAGNI 
