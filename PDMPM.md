@@ -67,9 +67,11 @@
 ## SDLC
 **Domain**
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 
+**Machine Learning**
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 
 **BSA**
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
