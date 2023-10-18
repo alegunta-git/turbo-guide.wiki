@@ -130,7 +130,7 @@
 * [np macro](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
 * [np tricks](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
 
-** MS Project**
+**MS Project**
 * [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
 
 **Adobe reader**
