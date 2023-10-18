@@ -1,15 +1,19 @@
-
-
 ## PDM Functional
-* Press Release , FAQ , Product Specification , Roadmap
-* UX , IA , UI Patterns , DB models
-* U Journey , U Persona , Wireframes
+* Press Release
+* FAQ
+* Product Specification
+* Roadmap
+* UX , IA
+* UI Patterns , DB models
+* U Journey , U Persona
+* Wireframes
 
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Google blogs](https://blog.google/)
 
 **Prd Backlog**
 * [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
@@ -24,14 +28,21 @@
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [UI Patterns](https://ui-patterns.com/patterns)
 
+**DB Design**
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+
 **Style guide**
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 * [Google dev SG](https://developers.google.com/style)
 
 ## PDM Technical
-* HTML and CSS , HTTP , JSON ,  REST ,  API Design
-* SQL ,  Python
-* Notepad++ ,  Chromedev ,  G Analytics ,  Ecommerce tools
+* HTML and CSS 
+* HTTP , JSON ,  REST ,  API Design
+* SQL
+* Python
+* Notepad++ , 
+* Chromedev ,  G Analytics ,  Ecommerce tools
 
 **API Design**
 * Popular API : Facebook , Amazon WebServices 
@@ -52,16 +63,10 @@
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 
-**DB Design**
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
-
 **Chrome Dev**
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
-
-
 
 
 ## SDLC
@@ -150,7 +155,6 @@
 
 **Guesstimation**
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [Guesstimates](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 
 **Deck**
 * [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
@@ -164,11 +168,4 @@
 * [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
 * [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
 * [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
-* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
-* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
-* [Open srcguide](https://opensource.guide/how-to-contribute/#why-contribute-to-open-source)
 * [Open PDM](https://github.com/ProductHired/open-product-management)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-* [Google blogs](https://blog.google/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
