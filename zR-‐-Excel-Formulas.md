@@ -198,27 +198,28 @@
 * z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
 
 ### Links
-Basics
+**Basics**
 * [Excel YT](https://www.youtube.com/watch?v=9iQj0Lix7UM)
 * [300excel](https://excelchamps.com/guides/tips/)
 * [excel tips](https://www.teachexcel.com/excel-tutorial/#9)
 * [excel short cut](https://www.myonlinetraininghub.com/excel-shortcuts)
-Tips
+**Tips**
 * [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
 * [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
 * [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
-Functions
+**Functions**
 * [Excel Jet 350 Functions](https://exceljet.net/functions)
 * [Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
 * [Excel Fn Easy Excel](https://www.excel-easy.com/functions.html)
-Stats
+**Stats**
 * [Excel Stats Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)* 
 * [2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
 * [Real Stats ](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
 * [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
-Fin modeling
+**Fin modeling**
 * [Fin Modeling books](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
 * [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
+move to case 
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
 
