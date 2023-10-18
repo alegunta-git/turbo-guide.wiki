@@ -96,15 +96,19 @@
 * [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 
 **Youtube**
-Shift + N        Next        
-Shift + P        Prev        
-f                     full screen
-t                     theater mode
-m                   mute
-0/Home        Beginning
-End                End
-1...2...3         10%...20%..30%        l        10 sec
-slider 
+| Key        | Notes                   |
+|------------|-------------------------|
+| slider     |                         |
+| 1...2...3  | 10%...20%..30%          |
+| l          | 10 sec (Customize this) |
+| 0/Home     | Beginning               |
+| End        | End                     |
+| Shift + N  | Next                    |
+| Shift + P  | Prev                    |
+| f          | full screen             |
+| t          | theater mode            |
+| m          | mute                    |
+
 
 **Google calendar**
 p/n or k/j        prev/next        
