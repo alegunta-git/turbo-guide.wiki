@@ -4,6 +4,19 @@
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
+**11 Essential Skills Software Dev**
+* Data Structure and Algorithm
+* Database (SQL)
+* OOP Lang ( C++ Java )
+* Scripting (Python)
+* Text editor (VIM ,NP++)
+* Version Control (Git , github)
+* IDE ( VS Code , IntellijIDEA)
+* Cloud ( AWS , GCP , Azure)
+* Containers ( Docker and Kubernetes) 
+* Unix(Linux)
+* Networking basics
+
 ## Links
 **Handbook**
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
@@ -40,41 +53,6 @@
 **Machine Learning**
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 
-## API Design
-* Popular API : Facebook , Amazon WebServices 
-* [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
-* [REST API](https://www.restapitutorial.com/)
-* [Tutorial](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [Parse API](https://docs.parseplatform.org/rest/guide/)
-* [Stripe API](https://stripe.com/docs/api/customers)
-* [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
-* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
-* [Twiiter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-
-## SQL
-* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
-* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-
-## Dev
-* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
-* [Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [Blog](https://www.managersclub.com/rich-archbold/)
-* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
-* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
-* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [CSE syllabus](https://www.cs.washington.edu/education/courses)
-
-## ebooks
-* [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
-* [Unix Programming](http://www.catb.org/~esr/writings/taoup/html/)
 
 ## CheatSheet
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
