@@ -1,9 +1,8 @@
-## macair
+## MAC Apple 
 * [gestures](https://support.apple.com/en-in/HT204895)
 * [mac sc1](https://support.apple.com/en-in/HT201236)
 * [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
 * [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
-* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 
 ## Windows   
 * Use Windows Virtual Desktop ( Ctrl Windows D )
@@ -14,15 +13,6 @@
 * Visualize Data w/  Dashboard and Line graphs
 * Use sites  www.pricewatch.com
 * %Windir%  , %homepath%  ,   %appdata%  ,  %programfiles% , taskmgr , 
-
-
-
-## Images
-* [jpgtoword](https://startup-info.cdn.ampproject.org/v/s/startup.info/free-methods-to-convert-jpg-to-word/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16957867170505&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fstartup.info%2Ffree-methods-to-convert-jpg-to-word%2F)
-
-
-
-
 
 ## Shortcut Keys
 **Windows**
@@ -103,8 +93,8 @@
 | Shift Space      | Current row        |
 * Excel Object Model   :   xls Application - Workbook - Worksheet - Range
 * key to delete worksheet in excel : ‘ALT’ + ‘E’, ‘L’ key. ‘Alt’ + ‘H’, ‘D’, ‘S’.
+* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 
-## Shortcut Keys
 **Youtube**
 Shift + N        Next        
 Shift + P        Prev        
@@ -116,7 +106,7 @@ End                End
 1...2...3         10%...20%..30%        l        10 sec
 slider 
 
-## Google calendar
+**Google calendar**
 p/n or k/j        prev/next        
 c        create event
 q        quick add event
@@ -128,7 +118,7 @@ w        week v/w
 m        month v/w         
 /        focus srch box
 
-##Chrome
+**Chrome**
 Ctrl E / Ctrl K        	Search Query
 Alt + F        		Wrench
 Ctrl + L        		Address bar        
@@ -153,10 +143,8 @@ Ctrl + Shift + D        bookmark all page
 Ctrl + Shift + O        bookmark mgr     
 
 
-
-
-
-## MS Powerpoint 
+## Tools Topics
+**MS Powerpoint** 
 * Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
 * Quick Access Toolbar (Align) , Guides , Gridlines and Rulers
 * Views - Normal , Sorter , outline , notes , slide show 
@@ -172,7 +160,7 @@ Ctrl + Shift + O        bookmark mgr
 * Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
 * [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
 
-## MS Word
+**MS Word**
 * Word Object Model :  Application - Document - Selection - Range - Bookmark
 * Basics - Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
 * Select , Copy and Paste Text in word document - word , para , page ,  Highlighting Tips , Clear All Formatting , 3 column format 
@@ -192,7 +180,7 @@ Ctrl + Shift + O        bookmark mgr
 * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents
 * Styles(APA , Chicago) , Borders - Page and Table , Books , proofing - spelling grammar , readability stats , word count 
 
-## Excel Topics
+**MS Excel**
 * Formulae , Chart , Dashboard , Statistics *  , Finance Modeling *
 * Split windows - freeze panes
 * sort and filter
@@ -234,15 +222,14 @@ Ctrl + Shift + O        bookmark mgr
 * Offset - dynamic data list .
 * dependent drown list 
 
-
-## MS Outlook
+**MS Outlook**
 * Basics : Email account , QAT , Ribbon 
 * Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files , default font 
 * organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
 * calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
 * Other Items : multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
 
-## MS project
+**MS project**
 * Basic project schedule , 
 * Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
 * Tracking And Managing A Project : Baseline , Scheduled and actual Values , Review Critical Path
