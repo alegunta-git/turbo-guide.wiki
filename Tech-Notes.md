@@ -4,55 +4,55 @@
 | PM              | WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           |
 | Requirements    | Req Patterns , Document Reqs , Data modeling , User Stories , User Guide |
 | Test            | Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     |
-| T    Automation | Selenium , Playwright , SOAP/Postman                                     |
-
-**Design**
-| Focus Area      | Topic                                                                    |
-|-----------------|--------------------------------------------------------------------------|
-| Dev             | Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews      |
-| Front End   | UI / Web / Mobile Patterns           |
-| Back End    | DB Design ( OLTP/DW) , Query tuning  |
-| Coding      | GOF Patterns , Devops                |
-| Integration | Cloud  Native , EAI , API            |
-| API Design  | Specification                        |
-
+| Test Automation | Selenium , Playwright , SOAP/Postman                                     |
 
 **Agile**
 | Focus Area      | Topic                                                                    |
 |-----------------|--------------------------------------------------------------------------|
-| Agile           | Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup |
-| Agile           | Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  |
-| Agile           | Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  |
-| Agile           | Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike |
+| Planning           | Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup |
+| Sprint           | Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  |
+| Tools           | Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  |
+| Misc           | Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike |
+
+**Design**
+| Focus Area      | Topic                                                                    |
+|-----------------|--------------------------------------------------------------------------|
+| Dev         | Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews(PR)|
+| Coding      | GOF Patterns , Devops                |
+| Front End   | UI / Web / Mobile Patterns           |
+| Back End    | DB Design ( OLTP/DW) , Query tuning  |
+| Integration | Cloud  Native , EAI , API            |
+| API Design  | Specification                        |
 
 
-## Core Stack
+
+**Core Stack**
 | Tech             | Components  |
 | ---------------- | ----------- |
 | Programming      | Java , Python , Javascript/NodeJS, Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
 | Front End        | HTML5 , CSS , Jquery , Bootstrap,AngularJS,CSS3, D3/Express , React                  |
 | Web Framework    | React , Angular , NodeJS ,  Ruby on Rails  , Django ,Struts                          |
 | Web Server       | Apache , Tomcat                                                                      |
+| Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
 | API              | Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)    |
 | Mobile           | IOS, Android                                                                         |
-| Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
 | Devops           | JIRA , TFS , Maven , Junit , Jenkins , Github , Docker/Kubernetes ,Chef/Ansible      |
 
-## Advanced Stack
+**Advanced Stack**
 | Tech        | Components |
 | ----------- | ----------- |
+| Adv Tech      | Big Data , Machine Learning , NLP , Computer Vision  |
+| Big Data    | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
+| Domain      | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
 | Cloud       | AWS , Azure , GCP |
+| Search      | Elastic Search  ,  Solr , Lucene |
+| Messaging   | AMPQ , Kafka |
+| Microservices| Spring Bot |
 | Networking       | HTTPS , TCPIP                                                                        |
 | OS               | windows , macos , unix , linux                                                       |
-| Search      | Elastic Search  ,  Solr , Lucene |
-| Microservices| Spring Bot |
-| Messaging   | AMPQ , Kafka |
-| Domain      | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft)|
-| Adv         | Big Data , Machine Learning , NLP , Computer Vision  |
-| Big Data    | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
 
-
-## Top Websites
+## List Applications
+**Top Websites**
 | Category     | Sites                                             |
 |--------------|---------------------------------------------------|
 | Search       | Google Search , baidu                             |
@@ -63,29 +63,31 @@
 | News         | CNN , BBC , ESPN , Weather                        |
 | Jobs         | Linkedin , openAI                                 |
 
-
-## Software Applications
+**Web Apps**
 | Software         | List of tools                                                          |
 |------------------|------------------------------------------------------------------------|
 | Browser          | Chrome , Chromedev , Edge , Firefox                                    |
 | Search           | Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  |
-| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio        |                                                              | Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
-| Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       |
 | Google core      | G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos |
 | Google Others    | G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       |
 | Google Others    | Docs , Sheets , Slides , Adwords / Shopping / G Analytics |
 | Chrome extension | Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys |
+| Cloud Utils      | ilovepdf , iloveimg , Evernote                                                             |
+
+**Windows Apps**
+| Software         | List of tools                                                          |
+|------------------|------------------------------------------------------------------------|
+| Windows Utils    | File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       |
 | Image            | GIMP , IrfanView , Greenshot                                                             |
 | ebook Reader     | Adobe Reader , Digital edition , Apple Books       |
+| MS office        | Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio        |                                                              
 | Operating System | Windows 10 , 11                                    |
 
-**Mobile Apps**
-* Most Used Apps:  WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+**Mobile Apps1**
 | Category          | Examples                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------|
 | Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
 | Teams Interaction | WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     |
-| Jobs              | Linkedin , Indeed Job search                                                                                           |
 | MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
 | Streaming         | Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              |
 | Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player , Gaana ,                                  |
@@ -93,14 +95,25 @@
 | Shopping          | Myntra , Bigbasket , quikr                                                                                                   |
 | QA                | Reddit , Quora                                                                                                         |
 | News              | G News , Dailyhunt , newsbreak                                                                                         |
+| Jobs              | Linkedin , Indeed Job search                                                                                           |
+
+**Mobile Apps2**
+| Category          | Examples                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------|
+| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
+| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
+| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
 | Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
 | Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
 | Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
 | Travel            | Redbus ,porter  |
-| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
-| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
-| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
 
+Most Used Apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+
+**Programming**
+* Remember the axiom: "good coders code, great coders reuse."
+* DRY , KISS , SOLID , YAGNI 
+* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 
 **Programmer Sites**
 * Good sites : GitHub , Stack Overflow  ,StackExchange  Reddit Programming
@@ -122,7 +135,16 @@
 * News aggregation (Google reader, StumbleUpon, or Feedburner)
 * social gaming (World ofWarcraft),
 
-## Programming
-* DRY , KISS , SOLID , YAGNI 
-* Remember the axiom: "good coders code, great coders reuse."
-* [List of software development philosophies - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/6247695810910733382)
+
+**11 Essential Skills Software Dev**
+* Data Structure and Algorithm
+* Database (SQL)
+* OOP Lang ( C++ Java )
+* Scripting (Python)
+* Text editor (VIM ,NP++)
+* Version Control (Git , github)
+* IDE ( VS Code , IntellijIDEA)
+* Cloud ( AWS , GCP , Azure)
+* Containers ( Docker and Kubernetes) 
+* Unix(Linux)
+* Networking basics
