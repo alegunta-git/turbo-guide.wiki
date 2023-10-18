@@ -21,12 +21,16 @@
 **Handbook**
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
 
 **Coding**
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 * [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
 
 **FEBE**
 * [JS interview](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
