@@ -62,11 +62,3 @@
 * Facebook : [Hive] (https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * Facebook : [Tao] (https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * Quora : Webnode , Livenode
-
-**AWS**
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-
-Movethis
-* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-
-
