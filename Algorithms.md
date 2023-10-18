@@ -54,18 +54,6 @@
 * [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 
-**Machine Learning**
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-
-
-## CheatSheet
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-* [HTML](https://htmlcheatsheet.com/)
-* [CSS](https://htmlcheatsheet.com/css/)
-* [JS](https://htmlcheatsheet.com/js/)
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-
 ## Topics
 **Programming Interviews**
 > * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
