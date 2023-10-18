@@ -1,9 +1,9 @@
 ## Backlog
 * Reqs patterns
 * Acing SD
-* How to solve Algo
 * SD Vol1 
 * SD Vol2
+* How to solve Algo
 
 ## Reading
 * _Dev and SysDesign_
