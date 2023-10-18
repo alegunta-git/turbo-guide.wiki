@@ -148,12 +148,5 @@ Most Used Apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instag
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 
-**syllabus**
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [CSE syllabus](https://www.cs.washington.edu/education/courses)
-
-**ebooks**
-* [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
-* [Unix Programming](http://www.catb.org/~esr/writings/taoup/html/)
 
 
