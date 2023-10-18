@@ -77,7 +77,8 @@ Move this
 * Choosing a View
 * View And Report Project Information :  Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
 
-## Windows SC Keys
+## Shortcut Keys
+**Windows**
 * Ctrl Shift N                 New Folder  , 
 * Alt + F + N                 Duplicate Window
 * Alt + D , Ctrl C          Copy Current Path
@@ -100,3 +101,58 @@ Move this
 * Win + X        Quick Launch        
 * Win + Tab     Task V/w
 
+**Excel**
+| Key              | Notes              |
+| ---------------- | ------------------ |
+| Ctrl + Home      | Beg of w/sheet     |
+| Alt =            | Autosum            |
+| Alt arrowdonw    | filter             |
+| Alt Enter        | new line           |
+| Alt F11          | vba editor         |
+| Alt F8           | macro dialog box   |
+| Alt H DS         | delete w/sheet     |
+| Alt H FS         | Font Size          |
+| Alt H IS         | insert w/sheet     |
+| Alt H MM         | merge cells        |
+| Alt H o          | format w/sheet     |
+| Alt H OM         | move w/sheet       |
+| Alt H OR         | rename w/sheet     |
+| Alt H W          | Wrap text          |
+| Alt N V          | insert pvt tbl     |
+| Alt W C          | freeze first col   |
+| Alt W FF         | view freeze pane   |
+| Alt W R          | freeze first row   |
+| Alt W S          | split w/sheet posn |
+| Ctrl '           | Duplicate formula  |
+| Ctrl -           | Delete row/col     |
+| Ctrl [           | precendets         |
+| Ctrl ]           | dependents         |
+| Ctrl + End       | End of w/sheet     |
+| Ctrl 1           | Format cells       |
+| Ctrl A           | Select All         |
+| Ctrl A formula   | Edit formula       |
+| Ctrl Alt V       | Paste spl menu     |
+| Ctrl Alt V V     | Paste values       |
+| Ctrl Alt V W     | Col Width          |
+| Ctrl D           | Fill Down          |
+| Ctrl Enter       | comlete cell entry |
+| Ctrl F3          | define name        |
+| Ctrl H           | Find and replace   |
+| Ctrl R           | Fill Right         |
+| Ctrl S           | Save file          |
+| Ctrl Shift Arrow | Selection          |
+| Ctrl ShifT End   | Extend Selection   |
+| Ctrl Shift F3    | create names lbl   |
+| Ctrl Shift L     | Autofilter Off     |
+| Ctrl Space       | Current Col        |
+| Ctrl T           | table              |
+| f2               | edit cell          |
+| F4               | abs reference      |
+| Shift F10        | context menu       |
+| Shift F10 m      | delete comment     |
+| Shift F2         | edit cell comment  |
+| Shift F3         | ins functiona box  |
+| Shift F4         | Find next          |
+| Shift Space      | Current row        |
+* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+* key to delete worksheet in excel : ‘ALT’ + ‘E’, ‘L’ key. ‘Alt’ + ‘H’, ‘D’, ‘S’.
