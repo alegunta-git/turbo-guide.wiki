@@ -50,6 +50,18 @@
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * IR : Orgzn , Conf , Summits , Reports , APEC  
 
+**IAS**
+* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
+* [inotes](https://www.clearias.com/ias-study-materials/)
+* [inotes2](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
+* [asia maps](https://www.infoplease.com/atlas/asia)
+* [guidebooks](https://guidebooks.google.com/home)
+
+
 **Webseries**
 * Action , Adventure , Experimental Fantasy , Horror , Martial Arts,Superhero,Thriller,Crime Drama , Dark Fantasy
 * Childrens / Tweens ,Comedy ,Documentary ,Science ,LGBT ,Legal ,Romance ,Sci Fi , Nonfiction
@@ -91,13 +103,6 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
-**IAS**
-* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
-* [inotes](https://www.clearias.com/ias-study-materials/)
-* [inotes2](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
-* [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
-* [asia maps](https://www.infoplease.com/atlas/asia)
-* [guidebooks](https://guidebooks.google.com/home)
 
 ## Travel
 **India**
@@ -124,18 +129,3 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
 * [HouseCleaning](http://www.flylady.net/d/getting-started/flying-lessons/routines/)
 * [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
-
-**JS**
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-
-
-Move this 
-* [mac sc](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
-* [np macro](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
-* [np tricks](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
-* [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
-* [300excel](https://excelchamps.com/guides/tips/)
-* [excel tips](https://www.teachexcel.com/excel-tutorial/#9)
-
