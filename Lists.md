@@ -27,7 +27,7 @@
 ## Study
 **LIG**
 * LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance Car Driving
-* Study : Speed reading , SQ3R Note taking ( cornell , mind map , short hand , outline ) , 2 by 2 grid , T10 Dia  Vedic maths , percentage
+* Study : Speed rdg , SQ3R  , Notes( cornell , mind map , short hand , outline ), 2by2 grid,T10 Dia  Vedic maths , percentage
 * School - syllabus - read text book - attend class - do homework - revise notes - test prep - exams - marks ( memorization)
 
 **Tech**
