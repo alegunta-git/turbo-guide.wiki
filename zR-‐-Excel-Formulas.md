@@ -1,9 +1,5 @@
-## Notes
-* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
-* key to delete worksheet in excel : ‘ALT’ + ‘E’, ‘L’ key. ‘Alt’ + ‘H’, ‘D’, ‘S’.
-
-
 ## Formulas List
+**Basic Formulas**
 | Category | Examples                                                                                  |
 |----------|-------------------------------------------------------------------------------------------|
 | Maths    | Mod , Abs , Int , Subtotal , Sum , Sumproduct , Randbetween , Round , Roundup , Rounddown |
@@ -12,8 +8,7 @@
 | Dates    | Today , Weekday , Workday ,  Datevalue , Eomonth , Edate , Days360 , year    ,  Month     |
 | Lookup   | Lookup , HLookup , Vlookup , Choose , Match , Index , Offset , Indirect                   |
 
- 
-## Excel Finance Functions
+**Finance Functions**
 * PV  FV RATE NPER
 * NPV XNPV 
 * PMT PPMT IPMT ISPMT 
@@ -23,7 +18,7 @@
 * DB DDB VDB SLN SYD
 * NOMINAL EFFECT
 
-## Excel Finance Modelling
+**Finance Modelling**
 * Cell ref ($) , index() with 2 match , vl with true , indirect w/ cell 
 * SC , if and or not iferror , edate eomonth , 
 * form buttons , gridlines . grouping , data validation 
@@ -35,9 +30,6 @@
 * debt schedules repayment , 
 * working capital schedule 
 * equity debt drawdown fast modeling std
-
-
-
 
 ### Investment
 * PMT , PPMT , PV, FV , RATE , NPER , NPV , XNPV, XIRR
@@ -57,9 +49,6 @@
 * rate ( 24 , -800 , 0 , 20000 , 1)
 * xirr( c4:c8 , d4:d8 , 0.1 )  c4c8 - investment , d4d8 - dates , -10000 , 200 , 400 , 01 Jan to Apr
 
-
-
-
 ### Interest
 * FV, IPMT,ISPMT, IRR , MIRR, NOMINAL,EFFECT , CUMIPMT,CUMPRINC ,FVSCHEDULE	
 * fv ( 10% , 3 , 1 , -100 ) 3 nper , 1 pmt
@@ -75,8 +64,6 @@
 * CUMIPMT ( 5%/12 , 60 , 50000 , 1 , 12 , 0 ) * CUMIPMT ( 5%/12 , 60 , 50000 , 13,24 ,0)
 * CUMPRINC ( 5%/12 , 60 , 50000 , 1 ,12 , 0)  13.24 , 25 TO 36
 * fvschedule ( c1 , c2:c4)  100 principal , rate percent
-
-
 
 ### Depreciation
 * DB , DDB, SLN , SYD
@@ -127,8 +114,6 @@
 * max ( a1: a5) , min( a1: a5) , percentile(a1:a6 , 0.2) , percentrank ( a1:a9 , 6.5 , 7.5) ,  quartile ( a1:a7 , 0)   2  ,  
 * rank( 5 , a1:a7 , 1) ,  rank( 9 , a1:a7 ) ,  large ( a1:a5 , 3) ,  small ( a1:a5 , 2)
 
-
-
 ### Time
 * TIME,NOW , Timelvalue , HOUR,Minute,SECOND
 * now() ,  today() ,  time( 5 , 44 , 3 )  ,  timevalue("2:23 am")
@@ -171,10 +156,8 @@
 * linest(b2:b10 , a2:a10 , true , true) 
 * logest(b2:b10 , a2:a10 , true , true) 
 
-
 ### Transformation 
 * CORREL ,  FISHER , FISHERINV ,  PEARSON , RSQ , STANDARDIZE
-
 
 ### Variance
 * VAR, VARP ,  VARA , VARPA
@@ -186,7 +169,6 @@
 * confidence.norm ( 0.05 , 0.07 , 100) ,  covar ( a2:a9 , b2:b9) ,  devsq ( a1:a6 )
 * geomean( a1:a5) ,  harmean( a1:a5) ,  median( a1:a7 , 12)
 * stdev ( b2:b100 , d3:d100  , f3:f100) ,  stdev.p (-do- ) ,  stdeva (a1:a4) ,  trimmean(a1:a10, 15%)
-
 
 ### Summation
 * sumif(a2:a9 , "Feb" , c2:c9 , "North") ,  sumifs ( a2:d13 , a2:a13 , 1 , b2:b13 , " ")
@@ -215,116 +197,28 @@
 *  t.inv ( 0.25 , 10) ,  t.test ( a1:a12 , b1:b12 , 2, 1 ) ,  weibull( 1,3,1,false) 
 * z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
 
-
-### Shortcut Keys
-| Key              | Notes              |
-| ---------------- | ------------------ |
-| Ctrl + Home      | Beg of w/sheet     |
-| Alt =            | Autosum            |
-| Alt arrowdonw    | filter             |
-| Alt Enter        | new line           |
-| Alt F11          | vba editor         |
-| Alt F8           | macro dialog box   |
-| Alt H DS         | delete w/sheet     |
-| Alt H FS         | Font Size          |
-| Alt H IS         | insert w/sheet     |
-| Alt H MM         | merge cells        |
-| Alt H o          | format w/sheet     |
-| Alt H OM         | move w/sheet       |
-| Alt H OR         | rename w/sheet     |
-| Alt H W          | Wrap text          |
-| Alt N V          | insert pvt tbl     |
-| Alt W C          | freeze first col   |
-| Alt W FF         | view freeze pane   |
-| Alt W R          | freeze first row   |
-| Alt W S          | split w/sheet posn |
-| Ctrl '           | Duplicate formula  |
-| Ctrl -           | Delete row/col     |
-| Ctrl [           | precendets         |
-| Ctrl ]           | dependents         |
-| Ctrl + End       | End of w/sheet     |
-| Ctrl 1           | Format cells       |
-| Ctrl A           | Select All         |
-| Ctrl A formula   | Edit formula       |
-| Ctrl Alt V       | Paste spl menu     |
-| Ctrl Alt V V     | Paste values       |
-| Ctrl Alt V W     | Col Width          |
-| Ctrl D           | Fill Down          |
-| Ctrl Enter       | comlete cell entry |
-| Ctrl F3          | define name        |
-| Ctrl H           | Find and replace   |
-| Ctrl R           | Fill Right         |
-| Ctrl S           | Save file          |
-| Ctrl Shift Arrow | Selection          |
-| Ctrl ShifT End   | Extend Selection   |
-| Ctrl Shift F3    | create names lbl   |
-| Ctrl Shift L     | Autofilter Off     |
-| Ctrl Space       | Current Col        |
-| Ctrl T           | table              |
-| f2               | edit cell          |
-| F4               | abs reference      |
-| Shift F10        | context menu       |
-| Shift F10 m      | delete comment     |
-| Shift F2         | edit cell comment  |
-| Shift F3         | ins functiona box  |
-| Shift F4         | Find next          |
-| Shift Space      | Current row        |
-
 ### Links
-* [Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
-* [Excel Jet 350 Functions](https://exceljet.net/functions)
-* [Excel Stats Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)* 
-* [Real Stats ](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
-* [2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
-* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
+Basics
 * [Excel YT](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+* [300excel](https://excelchamps.com/guides/tips/)
+* [excel tips](https://www.teachexcel.com/excel-tutorial/#9)
+* [excel short cut](https://www.myonlinetraininghub.com/excel-shortcuts)
+Tips
 * [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
+* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
 * [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
+Functions
+* [Excel Jet 350 Functions](https://exceljet.net/functions)
+* [Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
 * [Excel Fn Easy Excel](https://www.excel-easy.com/functions.html)
+Stats
+* [Excel Stats Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)* 
+* [2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Real Stats ](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
 * [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
+Fin modeling
 * [Fin Modeling books](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 * [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
 
-## Excel Topics
-* Formulae , Chart , Dashboard , Statistics *  , Finance Modeling *
-* Split windows - freeze panes
-* sort and filter
-* toggling relative and absolute reference
-* fill down , fill right 
-* paste special 
-* auditing features
-* goal seek add in 
-* solver addin 
-* scenarios 
-* pivot tables 
-* protecting cells , sheets
-* editing multiple worksheet
-* autofilter command
-* group , ungroup 
-* moving around ctrl , shift and arrow keys
-* Named ranges , Find and replace tips  
-* Conditional Formatting  - row level , formula , vl , Custom Formatting (error blank cell value duplciate icon sets )
-* adv pivot table - grp options ( yearly , qtrly , date wise , no slab wise ) , % option ( % of total , % of col , % of row ) , slicer , dashboard , sorting , filtering , formatting , sum avg count percentage , tricks - slicer , 100s of report 
-* Data cleaning : left , right , mid , value , search , substitute , upper lower proper trim len 
-* MS word find and replace digits and letters 
-* What if analysis  - goal seek , data tables , scenarios 
-* Data Forms ,  External Data 
-* Macros - Selection techniques , looping , worksheets , file object 
-* MIS report , 
-* text to columns 
-* Logical - AND OR Not IF AND OR ,IFERROR ,ISnumber is text iserror 
-* Dates - edate , eomonth , text() , text to cols , date cleaning date day month year 
-* Time saver tricks , SC - range naviagtion , show formula , remove duplicates , grouping , gridlines , horizontal sorting , 
-* GO TO Spl - data cleaning , ctrl enter , fill blank 
-* find and replace - wildcard ? and * , $ lock cell ref , flash fill , sparklines ,
-* data validation - drop down , sub total 
-* locating sample code snippets from google for macros - index of links , split worksheet , convert nos to words , merge workbooks , extract file name 
-* max min countblank , hide and unhide cols and rows , freeze panes , sum max min past 
-* fin modeling - offset choose indirect sumproduct small large round form controls , cell protection
-* Lookup , HLookup , VLookup - is error , col func , match func , w/ true param  , get vl from left side array tbl 
-* VL , VL w TRUE (Slabs) , VL vs IF , VL w MATCH 2d , index and 2 match - rev lookup , SUMIFS criteria - text number date , COUNTIFS 
-* Index and match , Indirect ,  Choose  , 
-* Offset - dynamic data list .
-* dependent drown list 
