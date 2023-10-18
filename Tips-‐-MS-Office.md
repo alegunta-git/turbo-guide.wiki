@@ -111,40 +111,41 @@
 
 
 **Google calendar**
-p/n or k/j        prev/next        
-c        create event
-q        quick add event
-e        event details
-del         delete event
-t        today        
-d        day v/w        
-w        week v/w
-m        month v/w         
-/        focus srch box
+| Key          | Notes                            |
+|--------------|----------------------------------|
+| p/n or k/j   | prev/next                        |
+| c            | create event                     |
+| q            | quick add event                  |
+| e            | event details                    |
+| del          | delete event                     |
+| t            | today                            |
+| d , w , m    | day view , week view ,month view |
+| /            | focus srch box                   |
 
 **Chrome**
-Ctrl E / Ctrl K        	Search Query
-Alt + F        		Wrench
-Ctrl + L        		Address bar        
-F11        		Full Screen
-Alt + left Click       	Download
-Ctrl + W        		Close tab        
-Ctrl Shift Del        	clear browsing data
-Ctrl + T        		New Tab        
-Ctrl 1..8        		Switch Tab
-Ctrl Shift T        	Reopen tab
-Ctrl + PageUpDwn   Navigation        
-Ctrl + N        		New window        
-Ctrl 0        		zoom normal
-Ctrl + U         		Src code web page
-Ctrl Shift I         	Devtools
-Ctrl + P        		Print file        
-Ctrl Shift J        	javascript
-Ctrl + H        		History        
-Ctrl + J        		Download                
-Ctrl + D        		book mark the page                
-Ctrl + Shift + D        bookmark all page
-Ctrl + Shift + O        bookmark mgr     
+| Key               | Notes               |
+|-------------------|---------------------|
+| Ctrl E / Ctrl K   | Search Query        |
+| Ctrl + L          | Address bar         |
+| Alt + F           | Wrench              |
+| F11               | Full Screen         |
+| Alt + left Click  | Download            |
+| Ctrl + H          | History             |
+| Ctrl + J          | Download            |
+| Ctrl + P          | Print file          |
+| Ctrl + U          | Src code web page   |
+| Ctrl Shift I      | Devtools            |
+| Ctrl + T          | New Tab             |
+| Ctrl 1..8         | Switch Tab          |
+| Ctrl Shift T      | Reopen tab          |
+| Ctrl + PageUpDwn  | Navigation          |
+| Ctrl + N          | New window          |
+| Ctrl 0            | zoom normal         |
+| Ctrl + D          | book mark the page  |
+| Ctrl + Shift + D  | bookmark all page   |
+| Ctrl + Shift + O  | bookmark mgr        |
+| Ctrl Shift Del    | clear browsing data |
+| Ctrl + W          | Close tab           |
 
 
 ## Tools Topics
