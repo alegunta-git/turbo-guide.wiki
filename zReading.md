@@ -43,6 +43,20 @@
 * Devops:
 * Fin : NISM
 
+## Book Summaries
+* [Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
+* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
+* [Phn Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
 
+**Reading List**
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
  
+**syllabus**
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [CSE syllabus](https://www.cs.washington.edu/education/courses)
+
+**ebooks**
+* [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
+* [Unix Programming](http://www.catb.org/~esr/writings/taoup/html/)
+
 
