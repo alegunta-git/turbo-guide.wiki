@@ -143,10 +143,17 @@ Most Used Apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instag
 * [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
 * [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
 * [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* [Open srcguide](https://opensource.guide/how-to-contribute/#why-contribute-to-open-source)
+* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
+
 
 **blog**
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
 
 
 **CheatSheet**
