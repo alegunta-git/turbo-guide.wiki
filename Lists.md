@@ -5,20 +5,19 @@
 *  List of accounts and passwords ( Portals, app accounts) , links ( Websites , ref docs) , Key people and contact details
 *  List of training and learnings , holidays or vacations , motivation quotes 
 
-## Motivation
-Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
-
-## Archimedes
+**Quotes**
+* Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
 * Give me a lever long enough and a fulcrum on which to place it, and I shall move the world. 
 * Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
 
-## Lists
+**Lists**
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population : India(1.4b),China(1.4b),USA(339m),Indonesia(277),Pak(244),Nigeria(223),Brazil(216),Bangladesh(172),Russia(144),Mexico(128)
 * Area  : TBD
+* Sites to learn : swayam.gov.in , epathshala.nic.in , coursera,khanacademy.org , udemy , google digital unlocked , linkedinlearning , skillshare
+* codecademy.com , udacity , futurelearn.com , skillzcafe, pluralsight , edx , harvard , apple itunes , byju , unacademy
 
-
-## Work , Management
+**Management**
 * Apple : Simplify , Simplify , Simplify , Focus , Relentless in execution , DRI , Reduce Inventory and Suppliers ( 100 to 12)
 * Amazon : 6p Narratives
 * Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
@@ -36,17 +35,15 @@ Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
 * Programmer : Whiteboard (DSA) , O(n) notation , System Design , High Scalability
 * s/c keys : chrome , g search , yt search ( #tags , long & shrt videos , playlist , filters) , g gmail , win explorer , ppt , excel , github , docker 
 
-
-## UPSC CSE
+**UPSC CSE**
 * Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
 * Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB , Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
 * Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
 * History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
 * Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * IR : Orgzn , Conf , Summits , Reports , APEC  
-* To learn : swayam.gov.in , epathshala.nic.in , coursera,khanacademy.org , udemy , google digital unlocked , linkedinlearning , skillshare , codecademy.com , udacity , futurelearn.com , skillzcafe, pluralsight , edx , harvard , apple itunes , byju , unacademy
 
 ## Webseries
 * Action , Adventure , Experimental Fantasy , Horror , Martial Arts,Superhero,Thriller,Crime Drama , Dark Fantasy
@@ -85,36 +82,35 @@ City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Trick
 * [effective reading](https://jamesclear.com/reading-comprehension-strategies)
 * [guidebooks](https://guidebooks.google.com/home)
 
-
-## Cooking
-* [Sambhra recipe](https://www.indianhealthyrecipes.com/andhra-sambar-recipe-how-to-make-south-indian-sambar/)
-* [Chutney](https://www.indianhealthyrecipes.com/coriander-coconut-chutney/)
-* [roti](https://www.cookwithmanali.com/roti-recipe/)
-* [upma](https://www.tarladalal.com/upma--quick-upma-recipe-breakfast-upma-38658r)
-* [bhindi](https://www.vegrecipesofindia.com/bhindi-masala-gravy-recipe/)
-
 ## Travel
-* [Travel tips](https://www.beontheroad.com/p/travel-tips.html)
-* [Life in USA](https://www.lifeintheusa.com/)
-* [Japan](https://www.japan-zone.com/new/accommodation.shtml)
-* [USA travel guide](https://www.fodors.com/world/north-america/usa)
-* [India agenda](https://soultravelindia.com/best-places-to-visit-india-month/)
+**India**
 * [Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
+* [India agenda](https://soultravelindia.com/best-places-to-visit-india-month/)
 * [Guj](https://www.indovacations.net/Gujarat-tour-Package/Best_Gujarat_Tour.htm)
 * [vlog](https://thewanderingcore.com/places-to-see-in-gujarat-itinerary/)
-
-##Others
-* [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
-* [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
 * [India 30](https://www.tourmyindia.com/blog/top-places-in-india-that-every-tourist-must-visit/)
 * [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
+
+**Abroad**
+* [Travel tips](https://www.beontheroad.com/p/travel-tips.html)
+* [Life in USA](https://www.lifeintheusa.com/)
+* [USA travel guide](https://www.fodors.com/world/north-america/usa)
+* [Japan](https://www.japan-zone.com/new/accommodation.shtml)
+
+## Others
+**Yoga**
+* [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
+* [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
+**Vehicle Manitenance**
+* [motor cycle checklist](https://www.team-bhp.com/forum/motorbikes/180937-my-pdi-checklist-gearless-scooters.html)
+* [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
+
+
 * [Job portals](https://www.keka.com/best-job-portals-in-india)
 * [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
 * [HouseCleaning](http://www.flylady.net/d/getting-started/flying-lessons/routines/)
 * [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
-* [motor cycle checklist](https://www.team-bhp.com/forum/motorbikes/180937-my-pdi-checklist-gearless-scooters.html)
-* [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
 * [5s](https://www.5stoday.com/what-is-5s/)
 * [GTD outlook](https://dynamicit.wordpress.com/2010/06/18/gtd-with-outlook-2010-and-onenote-2010-processing-and-organizing-your-onenote-inbox/)
 * [mac sc](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
