@@ -33,6 +33,30 @@
 * [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
 * [Open srcguide](https://opensource.guide/how-to-contribute/#why-contribute-to-open-source)
 
+
+
+## API Design
+* Popular API : Facebook , Amazon WebServices 
+* [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
+* [REST API](https://www.restapitutorial.com/)
+* [Tutorial](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
+* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
+* [Parse API](https://docs.parseplatform.org/rest/guide/)
+* [Stripe API](https://stripe.com/docs/api/customers)
+* [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
+* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
+* [Twiiter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+## SQL
+* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
+* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
+* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
+
+
+
 ## DB Design
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
