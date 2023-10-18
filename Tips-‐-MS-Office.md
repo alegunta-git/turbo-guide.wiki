@@ -9,7 +9,7 @@ Move this
 * [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
 * [300excel](https://excelchamps.com/guides/tips/)
 * [excel tips](https://www.teachexcel.com/excel-tutorial/#9)
-
+* [excel short cut](https://www.myonlinetraininghub.com/excel-shortcuts)
 
 ## Windows   
 * Use Windows Virtual Desktop ( Ctrl Windows D )
