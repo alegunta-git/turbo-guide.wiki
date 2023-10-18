@@ -7,10 +7,23 @@
 
 
 ## Reading
-
-
-
-
+* Dev : naming things
+* Coding Interview : coding patterns , DSA Hubbard ,  
+* SD : Data intensive apps , mastering sd ,ms app arch
+***
+* BSA : ucase , ustory , dfd , , tell stories
+* UI : ui , web , mobile , HF Web design , LATCH
+* DB : db schema
+***
+* TECH :  http 2 , html 3 , json 1 , api 5 , mongo 2 , react 2 , redis 1 , android 3
+* DEVOPS : docker in action ,jira 6 , ansible 1, github 5 , jenkins 2 , maven 2 
+* AWS : AWS cert , AWS papers 
+* DOMAIN : Magento guide , g Whitepaper
+***
+* TOOLS : chrome tips , ppt tips , docs for dev   
+* G SEARCH  :  dr russell deck , ddg bangs   
+* MCK : mck template , mckinsey 4
+* IAS : atlas maps , geo , economy     
 
 ## YT
 * Domain : edureka  ai , ml
