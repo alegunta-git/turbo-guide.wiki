@@ -20,9 +20,11 @@
 **CSM** 
 * [mlapshin](https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/)
 * [Scrum Master Learning path](https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt)
+* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
 
 **CSPO**
 * [PO learning path](https://www.scrum.org/pathway/product-owner-learning-path)
+* [PSPO](https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
 * [PO](https://www.andycleff.com/2021/10/resources-for-product-owners/)
 * [Scrum PO](https://training-course-material.com/training/Scrum_Product_Owner)
 * [QAI CSPO](https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/)
@@ -33,8 +35,6 @@
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
 * [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
 * [SAFE 40 exam](https://umarani.com/how-pass-leading-safe-40-exam)
-* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
-* [PSPO](https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
 * [Scrum crazy](https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/)
 
 
