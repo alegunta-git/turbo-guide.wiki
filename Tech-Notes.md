@@ -149,4 +149,11 @@ Most Used Apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instag
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 
 
+**CheatSheet**
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [HTML](https://htmlcheatsheet.com/)
+* [CSS](https://htmlcheatsheet.com/css/)
+* [JS](https://htmlcheatsheet.com/js/)
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
 
