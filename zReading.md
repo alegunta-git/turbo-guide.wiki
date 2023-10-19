@@ -1,14 +1,11 @@
+# Format as table for reading list 
+
 ## Backlog
 * Reqs patterns
 * Acing SD
 * SD Vol1 
 * SD Vol2
 * How to solve Algo
-
-> aASASSa
-> * aSasAasAS
-> * AsASaaS
-
 
 ## Reading
 * _Dev and SysDesign_
