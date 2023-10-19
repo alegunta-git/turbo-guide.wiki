@@ -67,7 +67,12 @@
 * Childrens / Tweens ,Comedy ,Documentary ,Science ,LGBT ,Legal ,Romance ,Sci Fi , Nonfiction
 
 ## youtube niche
-City Tours Cooking Videos  , Food & Restaurant Reviews  , Gardening Tips & Tricks, Pets & animals , Travel Vlogging  , Yoga  ,Car & bike News/Reviews Book Review  ,Comedy,DIY Crafts Viral Challenges ,Dance tutorials,Digital Marketing & Blogging ,Drawing & sketching tutorials ,Educational channel  ,Fashion & Style Tips  ,Gaming Videos  ,Haircare & Hairstyle Ideas  ,Helpful Software & Apps  ,How to Create Videos  ,Life Hacks  Kitchen Hacks  ,Lifestyle Advice,Makeup & Beauty Health & Fitness Tips ,Motivational & Inspirational Videos ,Music instrument tutorials ,Sports  ,Tech & Gadget Reviews  ,Top X Lists  ,Trailer and Movie Reactions ,Unboxing  ,World or Local News 
+* Travel : City Tours , Travel Vlogging
+* Review : Food & Restaurant Reviews , Tech & Gadget Reviews , Trailer and Movie Reactions , Car & bike News/Reviews Book Review 
+* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
+* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
+* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
+* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
 
 ## Links
 **Grammar**
