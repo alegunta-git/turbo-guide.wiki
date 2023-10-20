@@ -1,15 +1,18 @@
+## LIG
+* Prayer : Sanskrit , Gita
+
+**Consultant**
+* Minto Pyramid , Thinkers toolkit
+* Atlas Maps , Ans scripts , Editorial Analysis ,  Mrunal yt videos (Geo,eco)       
+* PPT : Mckinsey Deck Handson , YT Conslt , PPT ( tips , sc keys)
+* Excel : Excel Formulas , Excel finance Modeling 2  , Stats
+* G Search : Ddg bangs , Dr Russell (g Search) , SEO Basics 
+
 ## Design
-**Web Design**
-* HF Web design ,online design  
-                                   
-**UI Patterns**
-* Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
-
-**DB Design**
-* DB Schema (OLTP and OLAP) , DB models                               
-
-**API**
-* API Docs (online)                                                   
+**Web Design** :  HF Web design ,online design                                 
+**UI Patterns** : Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
+**DB Design** :  DB Schema (OLTP and OLAP) , DB models                               
+**API** : API Docs (online)                                                   
 
 | Topic         | Books                                                                                  |
 |---------------|----------------------------------------------------------------------------------------|
@@ -22,86 +25,21 @@
 | PDM           | Case in Point , Case Interview Secrets                                                 |
 | AWS           | Aws whitepapers , AWS cert books (3)                                                   |
 
-
-
 ## SDLC
-**BSA**
-* Reqs patterns 
-* Live Project reqs
-* User Stories MC
-* Use cases  ( Notes)
-* MSA DFD Diagram
-
-**TEST CASES**
-* Oneorenet TC’s
-* Oneline TC’s
-
-**PM**
-* PMP book Rita
-* Estimation
-* WBS Examples 
-* MS Prj/JIRA
-* PM qs’ glassdoor 
+**BSA** : Reqs patterns , Live Project reqs , User Stories MC , Use cases  ( Notes) , MSA DFD Diagram
+**TEST CASES** : Oneorenet TC’s , Oneline TC’s
+**PM** : PMP book Rita , PM qs’ glassdoor  , Estimation , WBS Examples ,  MS Prj/JIRA
 
 ## Agile
-**Agile** 
-* CSM , CSPO , SAFE
-
-**JIRA**
-* JIRA ( basic, jql , admin)
-
-**Devops**
-* Github , Jenkins  , Docker , Ansible ( playbook) , Maven
-
-
-## TOOLS
-**G Search**
-* Ddg bangs
-* Dr Russell (g Search)
-* SEO Basics 
-
-**PPT**
-* Mckinsey Deck Handson 
-* PPT ( tips , sc keys)
-* YT Conslt
-
-**Excel**
-* Excel Formulas 
-* Excel finance Modeling 2 
-* Stats
-
-**LIG**
-**Prayer**
-* Sanskrit
-* Gita
-
-**Consultant**
-* Minto Pyramid
-* Thinkers toolkit
-
-**IAS**
-* Atlas Maps 
-* Ans scripts , Editorial Analysis
-* Mrunal yt videos (Geo,eco)       
+**Agile** :  CSM , CSPO , SAFE
+**JIRA** : JIRA ( basic, jql , admin)
+**Devops** :  Github , Jenkins  , Docker , Ansible ( playbook) , Maven
 
 ## P Fin
-**Basic**
-* P Fin Formulas 
-* Online Calc , Screener
-
-**PF India**
-* Monika H – Finance  , Mutual Funds 
-* p Fin India 
-* Ramsey
-
-**NISM**
-* Investment adviser
-* RA , M Fund
-
-**Adv**
-* ETW Qs  
-* CFP problems
-* CFP Case Studies
+**Basic**  : P Fin Formulas  ,  Online Calc , Screener
+**PF India** : Monika H – Finance  , Mutual Funds  ,  p Fin India , Ramsey
+**NISM** : Investment adviser , RA , M Fund
+**Adv** :  ETW Qs   ,  CFP problems ,  CFP Case Studies
 
 
 ## YT
