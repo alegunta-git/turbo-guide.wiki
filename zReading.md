@@ -1,7 +1,7 @@
 ## LIG
 * Prayer : Sanskrit , Gita
 
-**Consultant**
+## Consultant
 * Minto Pyramid , Thinkers toolkit
 * Atlas Maps , Ans scripts , Editorial Analysis ,  Mrunal yt videos (Geo,eco)       
 * PPT : Mckinsey Deck Handson , YT Conslt , PPT ( tips , sc keys)
@@ -9,38 +9,35 @@
 * G Search : Ddg bangs , Dr Russell (g Search) , SEO Basics 
 
 ## Design
-**Web Design** :  HF Web design ,online design                                 
-**UI Patterns** : Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
-**DB Design** :  DB Schema (OLTP and OLAP) , DB models                               
-**API** : API Docs (online)                                                   
+* Web Design :  HF Web design ,online design                                 
+* UI Patterns : Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
+* DB Design :  DB Schema (OLTP and OLAP) , DB models                               
+* API : API Docs (online)                                                   
 
-| Topic         | Books                                                                                  |
-|---------------|----------------------------------------------------------------------------------------|
-| DSA           | Naming things , Hubbard Book , How solve Algo Pbm ,K and R C  , Programming Pearls |
-| DSA           | Cracking coding I ( Daily 1) , 40 Algos , Daily Coding                                 |
-| System Design | SD Vol1 , SD Vol2 (Daily 1) ,                                                          |
-| System Design | Acing SD , Design Data Apps ,  U Distributed System                                    |
-| PDM           | PDM Sacred , Decode , Crack PDM  , Solve Prd Design                                    |
-| PDM           | Guesstimation , Formulas , Ind SME , Wharton Deck                                      |
-| PDM           | Case in Point , Case Interview Secrets                                                 |
-| AWS           | Aws whitepapers , AWS cert books (3)                                                   |
+## Interview
+* Dev : Naming things , K and R C , Programming Pearls
+* DSA : Cracking coding I ( Daily 1) , 40 Algos , Daily Coding , Hubbard Book , How solve Algo Pbm 
+* System Design : SD Vol1 , SD Vol2 (Daily 1) ,Acing SD , Design Data Apps ,  U Distributed System
+* AWS :Aws whitepapers , AWS cert books (3)
+* PDM : PDM Sacred , Decode , Crack PDM  , Solve Prd Design
+* Case I : Guesstimation , Formulas , Ind SME , Wharton Deck , Case in Point , Case Interview Secrets
+
 
 ## SDLC
-**BSA** : Reqs patterns , Live Project reqs , User Stories MC , Use cases  ( Notes) , MSA DFD Diagram
-**TEST CASES** : Oneorenet TC’s , Oneline TC’s
-**PM** : PMP book Rita , PM qs’ glassdoor  , Estimation , WBS Examples ,  MS Prj/JIRA
+* BSA : Reqs patterns , Live Project reqs , User Stories MC , Use cases  ( Notes) , MSA DFD Diagram
+* TEST CASES : Oneorenet TC’s , Oneline TC’s
+* PM : PMP book Rita , PM qs’ glassdoor  , Estimation , WBS Examples ,  MS Prj/JIRA
 
 ## Agile
-**Agile** :  CSM , CSPO , SAFE
-**JIRA** : JIRA ( basic, jql , admin)
-**Devops** :  Github , Jenkins  , Docker , Ansible ( playbook) , Maven
+* Agile :  CSM , CSPO , SAFE
+* JIRA : JIRA ( basic, jql , admin)
+* Devops :  Github , Jenkins  , Docker , Ansible ( playbook) , Maven
 
 ## P Fin
-**Basic**  : P Fin Formulas  ,  Online Calc , Screener
-**PF India** : Monika H – Finance  , Mutual Funds  ,  p Fin India , Ramsey
-**NISM** : Investment adviser , RA , M Fund
-**Adv** :  ETW Qs   ,  CFP problems ,  CFP Case Studies
-
+* Basic  : P Fin Formulas  ,  Online Calc , Screener
+* PF India : Monika H – Finance  , Mutual Funds  ,  p Fin India , Ramsey
+* NISM  : Investment adviser , RA , M Fund
+* Adv :  ETW Qs   ,  CFP problems ,  CFP Case Studies
 
 ## YT
 * Domain : edureka  ai , ml
