@@ -1,36 +1,16 @@
-## Reading List
+## Design
+**Web Design**
+* HF Web design ,online design  
+                                   
+**UI Patterns**
+* Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
 
-**LIG**
-| Topic      | Books                                                                     |
-|------------|---------------------------------------------------------------------------|
-| P          | Sanskrit , Gita                                                           |
-| Consultant | Minto Pyramid , Thinkers toolkit |
-| IAS        | Atlas Maps , Ans scripts , Editorial Analysis , Mrunal yt videos (Geo,eco)          |
+**DB Design**
+* DB Schema (OLTP and OLAP) , DB models                               
 
-**SDLC**
-| Topic      | Books                                                                      |
-|------------|----------------------------------------------------------------------------|
-| BSA        | Reqs patterns , User Stories – MC  , Use cases  ( Notes) , MSA DFD Diagram , Live Project reqs |
-| Test cases | Oneorenet TC’s , Oneline TC’s                                              |
-| PM         |WBS Examples  ,Estimation ,MS Prj/JIRA , PM qs’ glassdoor , PMP book Rita     |
+**API**
+* API Docs (online)                                                   
 
-**Agile**
-| Topic  | Books                                                    |
-|--------|----------------------------------------------------------|
-| Agile  | CSM ,  CSPO , SAFE                                       |
-| JIRA   | JIRA ( basic, jql , admin)                               |
-| Devops | Github , Jenkins  , Docker , Ansible ( playbook) , Maven |
-
-
-**Design**
-| Topic       | Books                                                               |
-|-------------|---------------------------------------------------------------------|
-| Web Design  | HF Web design ,online design                                        |
-| UI Patterns | Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns |
-| DB Design   | DB Schema (OLTP and OLAP) , DB models                               |
-| API         | API Docs (online)                                                   |
-
-**Interview**
 | Topic         | Books                                                                                  |
 |---------------|----------------------------------------------------------------------------------------|
 | DSA           | Naming things , Hubbard Book , How solve Algo Pbm ,K and R C  , Programming Pearls |
@@ -42,20 +22,86 @@
 | PDM           | Case in Point , Case Interview Secrets                                                 |
 | AWS           | Aws whitepapers , AWS cert books (3)                                                   |
 
-**Tools**
-| Topic    | Books                                                    |
-|----------|----------------------------------------------------------|
-| G Search | Ddg bangs , Dr Russell (g Search) , SEO Basics           |
-| PPT	     | Mckinsey Deck Handson , PPT ( YT const , tips , sc keys) |
-| Excel    | Excel Formulas , Excel finance Modeling 2 , Stats        |
 
-**P Fin**
-| Topic     | Books                                                    |
-|-----------|----------------------------------------------------------|
-| Basic     | P Fin Formulas , Online Calc , Screener)                 |
-| PF India	 | Monika H – Finance  , Mutual Funds , p Fin India ,Ramsey |
-| NISM      | Investment adviser , RA , M Fund                         |
-| Adv	      | ETW Qs  , CFP problems , CFP Case Studies                |
+
+## SDLC
+**BSA**
+* Reqs patterns 
+* Live Project reqs
+* User Stories MC
+* Use cases  ( Notes)
+* MSA DFD Diagram
+
+**TEST CASES**
+* Oneorenet TC’s
+* Oneline TC’s
+
+**PM**
+* PMP book Rita
+* Estimation
+* WBS Examples 
+* MS Prj/JIRA
+* PM qs’ glassdoor 
+
+## Agile
+**Agile** 
+* CSM , CSPO , SAFE
+
+**JIRA**
+* JIRA ( basic, jql , admin)
+
+**Devops**
+* Github , Jenkins  , Docker , Ansible ( playbook) , Maven
+
+
+## TOOLS
+**G Search**
+* Ddg bangs
+* Dr Russell (g Search)
+* SEO Basics 
+
+**PPT**
+* Mckinsey Deck Handson 
+* PPT ( tips , sc keys)
+* YT Conslt
+
+**Excel**
+* Excel Formulas 
+* Excel finance Modeling 2 
+* Stats
+
+**LIG**
+**Prayer**
+* Sanskrit
+* Gita
+
+**Consultant**
+* Minto Pyramid
+* Thinkers toolkit
+
+**IAS**
+* Atlas Maps 
+* Ans scripts , Editorial Analysis
+* Mrunal yt videos (Geo,eco)       
+
+## P Fin
+**Basic**
+* P Fin Formulas 
+* Online Calc , Screener
+
+**PF India**
+* Monika H – Finance  , Mutual Funds 
+* p Fin India 
+* Ramsey
+
+**NISM**
+* Investment adviser
+* RA , M Fund
+
+**Adv**
+* ETW Qs  
+* CFP problems
+* CFP Case Studies
 
 
 ## YT
