@@ -1,4 +1,6 @@
 * [Book Summaries](https://www.google.com/search?safe=active&sxsrf=ALeKk02awajome8LkrGZP_NS-lnhSJ8Dfg%3A1594441185202&ei=4T0JX8LyC4uwrQGasouYBQ&q=book+summaries++%22good+to+great%22&oq=book+summaries++%22good+to+great%22&gs_lcp=CgZwc3ktYWIQAzIGCAAQBRAeMgYIABAFEB4yBggAEAgQHjoHCAAQRxCwA1COE1j9HmCxMGgBcAB4AIABf4gB_AGSAQMwLjKYAQCgAQGqAQdnd3Mtd2l6&sclient=psy-ab&ved=0ahUKEwiC59WjrMTqAhULWCsKHRrZAlMQ4dUDCAw&uact=5)
+* intitle:index.of?pdf java complete reference
+
 
 ## Search : DDG Bangs
 * news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
@@ -12,7 +14,6 @@
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
-* [intitle:index.of?pdf java complete reference
 * [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
