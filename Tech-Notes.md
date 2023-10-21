@@ -121,9 +121,12 @@ Most Used Apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instag
 * Interview Prep : Leetcode , geeks for geeks , 
 * Job Search : Glassdoor  ,Linkedin  ,Indeed
 * QA and News : Quora , Hackernews    
-* Training : Freecodecamp , Codecademy , 
-* MOCS : Udemy , Pluralsight , MIT open courseware  Course era  
-* Niche : Kaggle
+* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
+* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
+* Niche : Kaggle , google digital unlocked , apple itunes , 
+* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , 
+* [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
+
 
 **Social Data Mining**
 * Social networking (Facebook or LinkedIn)
