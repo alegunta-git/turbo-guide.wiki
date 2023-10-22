@@ -48,26 +48,18 @@
 
 
 ## Chrome   
-* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
-* Print custom Pages ( highlight imp points , print custom range papers , jpg to pdf , merge pdf ) 
 * Address Bar : Use Icons on Menu Bar for copy paste
-* New Tab , New Window , Incognito Window , Reload
-* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window ) , 
-* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
-* Pin , Mute Site
-* Close , Close other tabs  , Close tabs to the right
-* History , Downloads
-* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar
-* Bookmark Manager , Import Bookmarks and Settings , Mobile bookmarks)
+* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
 * Zoom :Make Text Smaller , larger , Full Screen
-* Print
-* Cast  : Looking for devices
-* Find : More Tools
-* Edit : Cut , Copy, Paste
-* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Languages , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
+* Edit : Cut , Copy, Paste / Find : More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
+* Tabs : Pin , Mute Site , Close , Close tabs to the right , New Tab , New Window , Incognito Window , Reload
+* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
+* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
+* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar ) / Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
+* History , Downloads / Cast  : Looking for devices
+* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Lang , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
-
 
 
 ### Google Search
