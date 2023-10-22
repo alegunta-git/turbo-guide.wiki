@@ -56,6 +56,7 @@
 > * MIT : CLRS videos , Sicp , dsa narendra garg
 > * coding interview / SD 50 min , multiple rounds ( frame pbm , organize thoughts , edge cases, validate approach w/ interviewer ) 
 > * Behavioral - 3 Good , 3 Bad ( What have you learned & what will you try differently next time)
+> * LC pbm : Basic (Array20 ,LL10,Tree10 , Str10) , Exp(Array60 , LL40, BT40, Str40 , Graph20) , Start 10 warm up ,Beginner 20 easy , Med 20 med
 
 * **Data Structures Linear**
 > * Arrays / Strings 
