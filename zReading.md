@@ -1,47 +1,53 @@
-## LIG
+**LIG**
 * Prayer : Sanskrit , Gita
 
-## Tools Basic
+**Tools Basic**
+* G Search : Ddg bangs , Dr Russell (g Search) , SEO Basics 
 * PPT : Mckinsey Deck Handson , YT Conslt , PPT ( tips , sc keys)
 * Excel : Excel Formulas , Excel finance Modeling 2  , Stats
-* G Search : Ddg bangs , Dr Russell (g Search) , SEO Basics 
 
-## Tools Adv
+**Tools Adv**
 * JIRA : JIRA ( basic, jql , admin)
 * Devops :  Github , Jenkins  , Docker , Ansible ( playbook) , Maven
 
-## SDLC
+**Study**
+* Atlas Maps , Ans scripts , Editorial Analysis ,  Mrunal yt videos (Geo,eco)       
+* Minto Pyramid , Thinkers toolkit
+
+**SDLC**
 * PM : PMP book Rita , PM qs’ glassdoor  , Estimation , WBS Examples ,  MS Prj/JIRA
 * BSA : Reqs patterns , Live Project reqs , User Stories MC , Use cases  ( Notes) , MSA DFD Diagram
 * TEST CASES : Oneorenet TC’s , Oneline TC’s
 * Agile :  CSM , CSPO , SAFE
 
-## Design
-* Dev : Naming things , K and R C , Programming Pearls
+**Design**
+* FE/UI Patterns : Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
 * Web Design :  HF Web design ,online design                                 
-* UI Patterns : Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
-* DB Design :  DB Schema (OLTP and OLAP) , DB models                               
+* OOAD : Grokking OOAD , DP
+* BE/DB Design :  DB Schema (OLTP and OLAP) , DB models                               
 * API : API Docs (online)                                                   
+
+**Domain**
 * AWS :Aws whitepapers , AWS cert books (3)
 * Domain : Magento (ecomm) , Machine Learning , Text processing , IR 
 
-## Interview
+
+**Coding I and SD**
+* Dev : Naming things , K and R C , Programming Pearls
 * DSA : Hubbard Book , How solve Algo Pbm ,40 Algos ,Cracking coding I ( Daily 1) , Daily Coding
 * System Design : SD Vol1 , SD Vol2 (Daily 1) ,Acing SD , Design Data Apps ,  U Distributed System
-* PDM : PDM Sacred , Decode , Crack PDM  , Solve Prd Design
 
-## Consultant
-* Atlas Maps , Ans scripts , Editorial Analysis ,  Mrunal yt videos (Geo,eco)       
-* Minto Pyramid , Thinkers toolkit
+**PDM**
+* PDM : PDM Sacred , Decode , Crack PDM  , Solve Prd Design
 * Case I : Guesstimation , Formulas , Ind SME , Wharton Deck , Case in Point , Case Interview Secrets
 
-## P Fin
+**P Fin**
 * Basic  : P Fin Formulas  ,  Online Calc , Screener
 * NISM  : Investment adviser , RA , M Fund
 * PF India : Monika H – Finance  , Mutual Funds  ,  p Fin India , Ramsey
 * Adv :  ETW Qs   ,  CFP problems ,  CFP Case Studies
 
-## YT
+**YT**
 * Domain : edureka  ai , ml
 * Dev : kantan coding , newb(git,docker,cmd ,seo) , dsa WIP
 * tools: gcf ms word , pdf tech tips ,  g srch(slfp)
