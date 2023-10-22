@@ -25,6 +25,7 @@
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * YT ads - Use brave browser 
+* YT Search (#tags , long & short videos , playlist , filters) 
 
 ## G Keep
 * [G Keep](https://support.google.com/keep/?hl=en#topic=6262468)
