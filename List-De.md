@@ -116,14 +116,12 @@ Most Used Apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instag
 * [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 
 **Programmer Sites**
-* Good sites : GitHub , Stack Overflow  ,StackExchange  Reddit Programming
-* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO , The Interaction Design Foundation Community 
-* Interview Prep : Leetcode , geeks for geeks , 
-* Job Search : Glassdoor  ,Linkedin  ,Indeed
-* QA and News : Quora , Hackernews    
+* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
 * Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
 * MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
-* Niche : Kaggle , google digital unlocked , apple itunes , 
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
 * Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , 
 * [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
 
