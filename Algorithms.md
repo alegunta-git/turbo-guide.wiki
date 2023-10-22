@@ -24,6 +24,7 @@
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * [Cracking G Coding I](https://www.educative.io/blog/google-coding-interview)
+* [Courses G Docs](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
 
 **Coding**
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
