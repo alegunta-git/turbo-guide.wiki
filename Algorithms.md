@@ -5,17 +5,11 @@
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
 **11 Essential Skills Software Dev**
-* Data Structure and Algorithm
-* Database (SQL)
-* OOP Lang ( C++ Java )
-* Scripting (Python)
-* Text editor (VIM ,NP++)
-* Version Control (Git , github)
-* IDE ( VS Code , IntellijIDEA)
-* Cloud ( AWS , GCP , Azure)
-* Containers ( Docker and Kubernetes) 
-* Unix(Linux)
-* Networking basics
+* Data Structure and Algorithm , Database (SQL)
+* OOP Lang ( C++ Java ) ,  Scripting (Python)
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
+* Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) 
+* Unix(Linux) ,  Networking basics
 
 ## Links
 **Handbook**
@@ -60,61 +54,39 @@
 > * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 > * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
 > * MIT : CLRS videos , Sicp , dsa narendra garg
-> * code interview problems 20-25 min ( organize thoughts , validate approach w/ interviewer ) 
-> * Behavioral - 3 Good , 3 Bad ( What you learned , what you will try differently next time)
+> * coding interview / SD 50 min , multiple rounds ( frame pbm , organize thoughts , edge cases, validate approach w/ interviewer ) 
+> * Behavioral - 3 Good , 3 Bad ( What have you learned & what will you try differently next time)
 
 * **Data Structures Linear**
-> * Arrays
-> * Strings
-> * Stack 
-> * Queue 
-> * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
+> * Arrays / Strings 
 > * Hash Table ( collision mitigation ) , Linked Hash Map
+> * ADT : Stack / Queue 
+> * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
 
 * **Data Structures NonLinear**
-> * Trees ( binary search tree , Red Black ) , Traversal (memorize inorder/preorder/postorder) , BFS , DFS , prefix-tree searches
-> * Directed / Weighted Graphs
-> * Heap 
-> * Tries
+> * Trees ( binary search tree , Red Black ) , Traversal (inorder/preorder/postorder) , Tries (prefix-tree searches )
+> * Directed / Weighted Graphs , Heap 
 
 * **Search Algorithms**
 > * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
-> * Linear search 
-> * Binary search
-> * Sublist Search , Fibonacci Search 
-> * BFS , DFS 
+> * Linear search , Binary search , Sublist Search , Fibonacci Search 
+> * Graph : BFS , DFS 
 
 * **Sorting Algorithms**
-> * Bubble Sort , Quick Sort , Insertion Sort  ,  Selection Sort 
-> * Merge Sort ,  Heapsort 
-> * Shell Sort ,  Radix Sort 
+> * Bubble Sort , Insertion Sort  ,  Selection Sort 
+> * Merge Sort ,  Heapsort , Shell Sort ,  Radix Sort 
 > * Sorting Algorithms ( comparison and non-comparison sorting)
 
 * **Data mining Alogirthms**
-> * Apriori 
-> * AdaBoost 
-> * EM 
-> * C4.5 
-> * CART - Classification and Regression Trees 
-> * K-means 
-> * kNN- K Nearest Neighbor 
-> * Naive Bayes 
-> * PageRank 
-> * SVM Support Vector machines 
+> * Apriori / AdaBoost  /  EM /  C4.5  / CART - Classification and Regression Trees 
+> * K-means /  kNN- K Nearest Neighbor / Naive Bayes / PageRank / SVM Support Vector machines 
 
 * **Machine Learning Algorithms**
-> * Linear regression  
-> * Logistic regression 
-> * Decision tree 
-> * Random forest algorithm 
-> * Dimensionality reduction algorithms 
-> * Gradient boosting algorithm and AdaBoosting algorithm 
+> * Linear regression  / Logistic regression  / Decision tree 
+> * Random forest algorithm  / Dimensionality reduction algorithms / Gradient boosting algorithm and AdaBoosting algorithm 
 
 * **Recommender Systems**
-> * Collaborative filtering
-> * Content based filtering
-> * Matrix factorization
-> * Ranking and learning to rank
+> * Collaborative filtering / Content based filtering / Matrix factorization / Ranking and learning to rank
 
 * **OO Design**
 > * Design an ATM 
@@ -137,18 +109,17 @@
 
 ## System Design
 * **Functional**
+> * Security (OAuth , Encryption)
+> * Load Balancing / Proxies / Reverse Proxy
 > * Databases : SQL(relational),NOSQL , In-memory DB , Sharding , Redundancy , Replication , Indexes
-> * Microservices Vs Monoliths
-> * API Design 
-> * Rate Limiting ( Throttling users and services , preventing DDOS)
 > * Data Partitioning ( Consistent hashing)
 > * Caching (Caching Strategies , Tools like redis/memcached)
+> * Microservices Vs Monoliths
 > * Message Queues ( MB Kafka , RabbitMQ for async processing)
+> * API Design 
+> * Rate Limiting ( Throttling users and services , preventing DDOS)
 > * Monitoring and Logging (System Health , Metrics , Alerting)
-> * Security (OAuth , Encryption)
 > * Connecting Protocols ( TCP , UDP , HTTPS , Websockets)
-> * Load Balancing
-> * Proxies
 
 * **Non-Functional**
 > * Scalability
