@@ -36,7 +36,7 @@
 * Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
 
 **Tools**
-* s/c keys : chrome , g search , yt search ( #tags , long & shrt videos , playlist , filters) , g gmail , win explorer , ppt , excel , github , docker 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 * Notetaking  ( Evernote , onenote , joplin md , apple notes)
 * Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
 
