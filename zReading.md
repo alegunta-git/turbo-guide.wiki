@@ -7,7 +7,7 @@
 * Excel : Excel Formulas , Excel finance Modeling 2  , Stats
 
 **Tools Adv**
-* JIRA : JIRA ( basic, jql , admin)
+* JIRA : JIRA (basic, jql , admin)
 * Devops :  Github , Jenkins  , Docker , Ansible ( playbook) , Maven
 
 **Study**
@@ -20,17 +20,17 @@
 * TEST CASES : Oneorenet TC’s , Oneline TC’s
 * Agile :  CSM , CSPO , SAFE
 
-**Design**
-* FE/UI Patterns : Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
-* Web Design :  HF Web design ,online design                                 
-* OOAD : Grokking OOAD , DP
-* BE/DB Design :  DB Schema (OLTP and OLAP) , DB models                               
-* API : API Docs (online)                                                   
-
 **Domain**
 * AWS :Aws whitepapers , AWS cert books (3)
-* Domain : Magento (ecomm) , Machine Learning , Text processing , IR 
+* Domain : Magento (ecomm) , Mobile , 
+* ProductDomain : IR(Raghavan) , Machine Learning (Tom M , google) , Text processing , IR , Data Mining 
 
+**Design**
+* FE/UI Patterns : Design Interfaces 2e , UI Patterns , Web patterns , Mobile Patterns
+* FE/Web Design :  HF Web design ,online design                                 
+* BE/DB Design :  DB Schema (OLTP and OLAP) , DB models                               
+* API : API Docs (online)                                                   
+* OOAD : Grokking OOAD , DP
 
 **Coding I and SD**
 * Dev : Naming things , K and R C , Programming Pearls
