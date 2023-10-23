@@ -48,17 +48,15 @@
 * [Awesome Devops](https://github.com/wmariuss/awesome-devops)
 * [Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
-
-**SRE**
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 
 **SD White Papers**
 * Software Abstractions MIT Press Daniel Jackson
-* Google : [Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* Google : [BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* Google : [ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* Google : [sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* Facebook : [Thrift] (https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* Facebook : [Hive] (https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* Facebook : [Tao] (https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift] (https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive] (https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao] (https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * Quora : Webnode , Livenode
