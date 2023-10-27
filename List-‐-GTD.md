@@ -6,6 +6,7 @@
 *  List of training and learnings , holidays or vacations , motivation quotes 
 * [5s](https://www.5stoday.com/what-is-5s/)
 * [GTD outlook](https://dynamicit.wordpress.com/2010/06/18/gtd-with-outlook-2010-and-onenote-2010-processing-and-organizing-your-onenote-inbox/)
+* [Mausam](https://mausam.imd.gov.in)
 
 **Quotes**
 * Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
