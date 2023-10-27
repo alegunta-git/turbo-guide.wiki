@@ -54,6 +54,17 @@
 * win keyboard s/c , run cmd , batch resize (imageresizer) , wget , access key files dropbox , voice search , photo ref db , scanner 
 * g adv search , site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
 
+**Webseries**
+* Action , Adventure , Experimental Fantasy , Horror , Martial Arts,Superhero,Thriller,Crime Drama , Dark Fantasy
+* Childrens / Tweens ,Comedy ,Documentary ,Science ,LGBT ,Legal ,Romance ,Sci Fi , Nonfiction
+
+**youtube niche**
+* Travel : City Tours , Travel Vlogging
+* Review : Food & Restaurant Reviews , Tech & Gadget Reviews , Trailer and Movie Reactions , Car & bike News/Reviews Book Review 
+* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
+* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
+* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
+* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
 
 **UPSC CSE**
 * Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
@@ -77,17 +88,6 @@
 * [guidebooks](https://guidebooks.google.com/home)
 
 
-**Webseries**
-* Action , Adventure , Experimental Fantasy , Horror , Martial Arts,Superhero,Thriller,Crime Drama , Dark Fantasy
-* Childrens / Tweens ,Comedy ,Documentary ,Science ,LGBT ,Legal ,Romance ,Sci Fi , Nonfiction
-
-## youtube niche
-* Travel : City Tours , Travel Vlogging
-* Review : Food & Restaurant Reviews , Tech & Gadget Reviews , Trailer and Movie Reactions , Car & bike News/Reviews Book Review 
-* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
-* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
-* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
-* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
 
 ## Links
 **Grammar**
