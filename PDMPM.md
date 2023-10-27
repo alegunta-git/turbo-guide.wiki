@@ -1,12 +1,8 @@
 ## PDM Functional
-* Press Release
-* FAQ
-* Product Specification
-* Roadmap
-* UX , IA
+* Press Release , FAQ , Product Specification , Roadmap
+* UX , IA , Wireframes
 * UI Patterns , DB models
 * U Journey , U Persona
-* Wireframes
 
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
@@ -37,12 +33,9 @@
 * [Google dev SG](https://developers.google.com/style)
 
 ## PDM Technical
-* HTML and CSS 
+* HTML and CSS , SQL , Python
 * HTTP , JSON ,  REST ,  API Design
-* SQL
-* Python
-* Notepad++ , 
-* Chromedev ,  G Analytics ,  Ecommerce tools
+* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 
 **API Design**
 * Popular API : Facebook , Amazon WebServices 
