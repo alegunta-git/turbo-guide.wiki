@@ -22,7 +22,6 @@
 * Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
 * Apple : Simplify , Simplify , Simplify , Focus , Relentless in execution , DRI , Reduce Inventory and Suppliers ( 100 to 12)
 * Amazon : 6p Narratives
-* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 * Metrics - Svc Industry ( Revenue, New & repeat clients,Seniors - sales , salaries,SGA ,overall profitability , Employee - utilization
 
 ## Study
