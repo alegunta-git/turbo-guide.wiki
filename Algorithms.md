@@ -4,13 +4,6 @@
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
-**11 Essential Skills Software Dev**
-* Data Structure and Algorithm , Database (SQL)
-* OOP Lang ( C++ Java ) ,  Scripting (Python)
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) 
-* Unix(Linux) ,  Networking basics
-
 ## Links
 **Handbook**
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
@@ -50,6 +43,13 @@
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 
 ## Data Structures and Algorithms
+**11 Essential Skills Software Dev**
+* Data Structure and Algorithm , Database (SQL)
+* OOP Lang ( C++ Java ) ,  Scripting (Python)
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
+* Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) 
+* Unix(Linux) ,  Networking basics
+
 **Programming Interviews**
 > * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 > * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
