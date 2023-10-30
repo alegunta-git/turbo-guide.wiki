@@ -3,6 +3,8 @@
 * [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
 
 **Scrum**
+* [SM1](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 
 
 **PDM**
