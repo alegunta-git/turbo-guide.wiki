@@ -103,37 +103,6 @@
 
 
 ## Interview Qs
-**JS**
-* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-
-**Dev**
-* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
-
-**PDM**
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
-* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
-
-**PM**
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-
-**BSA**
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-
-**Agile**
-* [Agile Interview](https://mindmajix.com/agile-interview-questions)
-* [Agile 2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-
-**Soft Skills**
-* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-
-**Consulting Interview**
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
 
 ## Case Interview
