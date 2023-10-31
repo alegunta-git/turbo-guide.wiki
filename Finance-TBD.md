@@ -19,6 +19,9 @@
 * [S Reddy Quora](https://www.quora.com/profile/Sreekanth-Reddy-423)
 * [Be Money Aware](https://bemoneyaware.com/income-tax/)
 * [investsmart](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
+* [Uma](https://muckrack.com/uma-shashikant/articles)
+* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
+* [10 pfin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 
 ## Tax
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
@@ -43,6 +46,7 @@
 * **Tools**
 * [Screener](https://www.screener.in/)
 * [Guide screener](https://www.screener.in/guides/creating-screens/)
+* [CL](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
 
 ## Misc
 **EPC**
