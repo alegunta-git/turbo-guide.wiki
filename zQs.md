@@ -1,8 +1,7 @@
-
 **PM**
 * [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
 * [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
 
 **Agile**
@@ -14,15 +13,10 @@
 **BSA**
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
 
-
 **PDM**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
-
-**DSA**
-* [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 
 **DB**
 * [ora sql](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
@@ -32,8 +26,6 @@
 * [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
 * [Job portals](https://www.keka.com/best-job-portals-in-india)
 * [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-
-**Search Profiles**
 * [Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
 
 **Consulting Interview**
