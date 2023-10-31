@@ -22,4 +22,7 @@
 
 **BSA**
 
+**Search Profiles**
+* [Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
+
 
