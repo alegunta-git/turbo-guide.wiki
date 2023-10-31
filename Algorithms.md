@@ -33,10 +33,13 @@
 * [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
 * [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
 * [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+
 
 **System Design**
 * [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 
 **Scalability**
 * [High Scalability](http://highscalability.com/all-time-favorites/)
