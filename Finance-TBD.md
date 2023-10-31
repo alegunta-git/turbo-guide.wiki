@@ -64,3 +64,13 @@
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
 * [stock2](https://www.udemy.com/course/the-beginners-guide-to-the-stock-market/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-YjRUoydXqVlPzJaQZm7TWg&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
 * [fin modeling](https://www.udemy.com/course/financial-modeling-asimplemodel/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-kKShEhK25oQ6i9nYnUTcqQ&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
+
+
+## FinCal Blog
+* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
+* [fin planning p1](https://freefincal.com/financial-planning-is-simple-but-overwhelming-part-1/)
+* [retirement plan](https://freefincal.com/my-retirement-plan-to-handle-the-harsh-realities-of-the-it-industry/)
+* [equity mf](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
+* [fin independence](https://freefincal.com/our-financial-independence-today-is-because-of-our-parents-sweat-and-toil/)
+
+
