@@ -28,7 +28,7 @@
 * [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
 
 ## MF
-*** Trakcers**
+* **Trackers**
 * [MF Value Res](https://www.valueresearchonline.com/funds/best-mutual-funds/)
 * [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
 * [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
@@ -37,7 +37,7 @@
 * [crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
 * [jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
 * [best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
-*** Links**
+* **Links**
 * [MF glossary](https://cafemutual.com/glossary)
 * [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
 * [MF retmt](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
