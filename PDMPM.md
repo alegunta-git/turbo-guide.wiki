@@ -24,6 +24,9 @@
 **UI**
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [UI Patterns](https://ui-patterns.com/patterns)
+* [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
+* [UI and UX design](https://www.codecademy.com/resources/docs/uiux/button)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 
 **DB Design**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
