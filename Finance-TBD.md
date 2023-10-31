@@ -5,18 +5,19 @@
 **Formulas**
 * [10 Fin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [Fin Formulas index](https://financeformulas.net/index.html)
-**Calc**
+* **Calc**
 * [Fin Tools PFIn](https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP)
 * [FV](https://cleartax.in/s/future-value-calculator)
+* [Fin Calc US](https://www.calculator.net/finance-calculator.html)
+* **Loan Calc**
 * [Loan Calc](http://emicalculator.net/loan-calculator/#)
 * [ICICI Calc](https://www.icicidirect.com/calculators)
-* [Fin Calc US](https://www.calculator.net/finance-calculator.html)
+* [groww calc](https://groww.in/calculators)
 
 ## Blog
 * [GetMR Blog](https://getmoneyrich.com/start-here/)
 * [S Reddy Quora](https://www.quora.com/profile/Sreekanth-Reddy-423)
 * [Be Money Aware](https://bemoneyaware.com/income-tax/)
-
 
 ## Tax
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
@@ -32,18 +33,24 @@
 * [MC MF](https://www.moneycontrol.com/mutual-funds/find-fund/)
 * MFUonline 
 
-
 ## Stocks
-Tools
+* **Tools**
 * [Screener](https://www.screener.in/)
+* [Guide screener](https://www.screener.in/guides/creating-screens/)
 
 ## Misc
 **EPC**
 * [UrbanFix](https://urbanfix.co.in/ac-installation-service-bangalore/)
 * [Gapoon Svc](https://www.gapoon.com/bangalore/electrician)
-**House Construction**
+* **House Construction**
 * [Blog House construction](https://houseconstructiontips.com/)
 * [House Plan](https://www.homeplansindia.com/stages-of-house-construction-in-india.html)
-**Quotes**
+* **Quotes**
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 * [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
+
+## Training
+* [Udemy Stock](https://www.udemy.com/course/investing-in-stocks/)
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
+* [stock2](https://www.udemy.com/course/the-beginners-guide-to-the-stock-market/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-YjRUoydXqVlPzJaQZm7TWg&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
+* [fin modeling](https://www.udemy.com/course/financial-modeling-asimplemodel/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-kKShEhK25oQ6i9nYnUTcqQ&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
