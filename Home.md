@@ -21,32 +21,7 @@ Welcome to the turbo-guide wiki!
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
 
 
-**Udemy Popular**
-* Language Learning : English , German
-* Hobbies : Photography , Yoga , Life Coach Training , Reiki , Drawing , Arts & Crafts , Guitar
-* Investing & Trading : Stock Trading , Investing , Forex Trading , Real Estate Investing , Accounting , Financial Modeling & Analysis
-* Management : Leadership , Product Management , Communication Skills
-* Game Development : Unreal Engine , Unity , Game Dev 
-* Graphic Design & Illustration : Graphic Design , Photoshop , Adobe Illustrator ,AutoCAD
-* Video Design : Video Editing , Adobe Premiere
-* 3D & Animation : Blender , 3D Modeling , After Effects
-* Business Analytics & Intelligence : SQL, Microsoft Power BI , Data Analysis , Data Modeling , Business Analysis , Tableau
-* Data Science : Machine Learning , Deep Learning , Artificial Intelligence , Statistics
-* Design : Web Design , user Experience design , DB Design
-* Programming Languages : Python , Java , C# , C++ , Spring Framework , SQL (mysql)
-* Software Development Tools : Docker , Git , Devops, ChatGPT , Excel
-* Software Engineering : Data Structures , Algorithms , Coding Interview , Software Testing
-* Web Development : CSS , Typescript , JavaScript ,Node.Js , React JS , Angular , WordPress , ASP.NET Core , PHP , Django
-* Services Dev : Spring Boot ,Microservices
-* Mobile Development : Google Flutter , iOS Dev , Android Dev , Dart  , React Native
-* Network & Security :Ethical Hacking , Cyber Security
-* Operating Systems & Servers : Linux , Linux Admin
-* Project Management	PMP , Project Management  , PMI PMBOK , CAPM 
-* Search Engine Optimization	SEO , Social Media Marketing , Digital Marketing
-* IT Certifications : CSM , Professional Scrum Master (PSM)
-* IT Certifications : AWS Certified Cloud Practitioner , Developer - Associate , Solutions Architect - Associate
-* IT Certifications : CompTIA A+ , CompTIA Security+ , Information Security , CompTIA Network+
-* IT Certifications : Kubernetes , Cisco CCNA , Microsoft AZ-900
+
 
 
 **LIG**
