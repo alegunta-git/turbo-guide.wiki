@@ -118,6 +118,7 @@
 * [QAI CSPO](https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/)
 * [CSPO2](http://aqqurite.se/material-from-certified-scrum-product-owner-training)
 * [Games PO](https://www.slideshare.net/IsecIndia/at-pune-2014rahul-sudame-innovation-games-for-product-owners)
+* [PO Anti Patterns](https://www.linkedin.com/pulse/product-owner-interview-guide-po-anti-patterns-stefan-wolpers/)
 
 **SAFE** 
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
