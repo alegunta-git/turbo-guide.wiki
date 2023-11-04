@@ -4,6 +4,9 @@
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 * [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+
 
 ## Links
 **Handbook**
