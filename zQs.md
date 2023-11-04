@@ -12,6 +12,7 @@
 
 **BSA**
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+* [bsa blog](https://aoteastudios.com/blog/)
 
 **PDM**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
