@@ -6,8 +6,7 @@ Welcome to the turbo-guide wiki!
 | Prayer - Gita                                                                                      |          |
 | Reqs - Req Patterns                                                                                |          |
 | Conslt - Case in Pt                                                                                |          |
-| Conslt - Mck Deck h.o                                                                              |          |
-| Conslt - xls funcition h.o                                                                         |          |
+| MS ofc  - Mck Deck h.o , xls function                                                                             |          |
 | P Fin - MH basic , MF                                                                              |          |
 | P Fin - NISM                                                                                       |          |
 | P Fin - etw qs                                                                                     |          |
