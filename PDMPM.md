@@ -109,6 +109,7 @@
 * [mlapshin](https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/)
 * [Scrum Master Learning path](https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt)
 * [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
+* [SCrum Training](https://scrumtrainingseries.com/)
 
 **CSPO**
 * [PO learning path](https://www.scrum.org/pathway/product-owner-learning-path)
