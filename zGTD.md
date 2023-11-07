@@ -1,3 +1,5 @@
+* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
+
 **GTD**
 *  Monthly task list ( time box task , To-do list)
 *  List of goals ,ideas ( meetings , discussion , brainstorm session) 
@@ -38,6 +40,5 @@
 
 **Lists**
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population : India(1.4b),China(1.4b),USA(339m),Indonesia(277),Pak(244),Nigeria(223),Brazil(216),Bangladesh(172),Russia(144),Mexico(128)
+* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 * Area  : TBD
-* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
