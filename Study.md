@@ -1,32 +1,3 @@
-**GTD**
-*  Monthly task list ( time box task , To-do list)
-*  List of goals ,ideas ( meetings , discussion , brainstorm session) 
-*  List of projects ( In Progress , w/ timelines) , Important event/dates list ( Contract renewal , Conference(gcal)
-*  List of accounts and passwords ( Portals, app accounts) , links ( Websites , ref docs) , Key people and contact details
-*  List of training and learnings , holidays or vacations , motivation quotes 
-* [5s](https://www.5stoday.com/what-is-5s/)
-* [GTD outlook](https://dynamicit.wordpress.com/2010/06/18/gtd-with-outlook-2010-and-onenote-2010-processing-and-organizing-your-onenote-inbox/)
-* [Mausam](https://mausam.imd.gov.in)
-
-**Quotes**
-* Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
-* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world. 
-* Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
-
-**Lists**
-* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population : India(1.4b),China(1.4b),USA(339m),Indonesia(277),Pak(244),Nigeria(223),Brazil(216),Bangladesh(172),Russia(144),Mexico(128)
-* Area  : TBD
-* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
-
-**Management**
-* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
-* Apple : Simplify , Simplify , Simplify , Focus , Relentless in execution , DRI , Reduce Inventory and Suppliers ( 100 to 12)
-* Amazon : 6p Narratives
-* Metrics - Svc Industry ( Revenue, New & repeat clients,Seniors - sales , salaries,SGA ,overall profitability , Employee - utilization
-
-## Study
-
 **IAS**
 * [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
@@ -38,7 +9,6 @@
 * [asia maps](https://www.infoplease.com/atlas/asia)
 * [guidebooks](https://guidebooks.google.com/home)
 
-## Links
 **Grammar**
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
@@ -72,7 +42,6 @@
 * [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
-
 ## Travel
 **India**
 * [Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
@@ -88,12 +57,11 @@
 * [USA travel guide](https://www.fodors.com/world/north-america/usa)
 * [Japan](https://www.japan-zone.com/new/accommodation.shtml)
 
-## Others
 **Yoga**
 * [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
 * [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
 
-**Vehicle Manitenance**
+**Vehicle Maintenance**
 * [motor cycle checklist](https://www.team-bhp.com/forum/motorbikes/180937-my-pdi-checklist-gearless-scooters.html)
 * [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
 * [HouseCleaning](http://www.flylady.net/d/getting-started/flying-lessons/routines/)
