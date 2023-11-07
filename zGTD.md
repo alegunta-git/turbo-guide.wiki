@@ -1,4 +1,3 @@
-* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 
 **GTD**
 *  Monthly task list ( time box task , To-do list)
