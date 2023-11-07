@@ -1,10 +1,3 @@
-## PDM Functional
-* Press Release , FAQ , Product Specification , Roadmap
-* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
-* UX , IA , Wireframes
-* UI Patterns , DB models
-* U Journey , U Persona
-
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
@@ -36,10 +29,6 @@
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 * [Google dev SG](https://developers.google.com/style)
 
-## PDM Technical
-* HTML and CSS , SQL , Python
-* HTTP , JSON ,  REST ,  API Design
-* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 
 **API Design**
 * Popular API : Facebook , Amazon WebServices 
