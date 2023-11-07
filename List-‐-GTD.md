@@ -26,56 +26,6 @@
 * Metrics - Svc Industry ( Revenue, New & repeat clients,Seniors - sales , salaries,SGA ,overall profitability , Employee - utilization
 
 ## Study
-**LIG**
-* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance Car Driving
-* Study : Speed rdg , SQ3R  , Notes( cornell , mind map , short hand , outline ), 2by2 grid,T10 Dia  Vedic maths , percentage
-* School - syllabus - read text book - attend class - do homework - revise notes - test prep - exams - marks ( memorization)
-
-**Tech**
-* Programmer : Whiteboard (DSA) , O(n) notation , System Design , High Scalability
-* PDM   : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
-* Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
-
-**Tools**
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-* Notetaking  ( Evernote , onenote , joplin md , apple notes)
-* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
-
-**LH Notes**
-* Inbox ( Archived , followup , hold) , inbox zero , batch process email , 1min rule for response
-* craft effective messages (Subj Line FYI , IMP , REQ , Q) , Come to the point and send  , Disposable email address 
-* Master message search , Common Replies (canned response) , quick text , filter low priority msg 
-* Org Data on PC : bak , docs , archive , misc, media , scripts , run prompt lifehacker *.doc , mac spotlight
-* logical naming scheme (files) , purge and archive old files , bookmark tagging , photo albums tag 
-* DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr  book , agenda , goals ) 
-* thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
-* use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo 
-* org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper) ,m whiteboard , nature sounds ,
-* Ctrl + k , lifehacker.com , ff : search bar , Cust search engine (dict , maps, g img  amazon , wiki , yt , thes , twtr , yelp)
-* win keyboard s/c , run cmd , batch resize (imageresizer) , wget , access key files dropbox , voice search , photo ref db , scanner 
-* g adv search , site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
-
-**Webseries**
-* Action , Adventure , Experimental Fantasy , Horror , Martial Arts,Superhero,Thriller,Crime Drama , Dark Fantasy
-* Childrens / Tweens ,Comedy ,Documentary ,Science ,LGBT ,Legal ,Romance ,Sci Fi , Nonfiction
-
-**youtube niche**
-* Travel : City Tours , Travel Vlogging
-* Review : Food & Restaurant Reviews , Tech & Gadget Reviews , Trailer and Movie Reactions , Car & bike News/Reviews Book Review 
-* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
-* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
-* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
-* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
-
-**UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB , Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* IR : Orgzn , Conf , Summits , Reports , APEC  
 
 **IAS**
 * [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
@@ -87,8 +37,6 @@
 * [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 * [asia maps](https://www.infoplease.com/atlas/asia)
 * [guidebooks](https://guidebooks.google.com/home)
-
-
 
 ## Links
 **Grammar**
