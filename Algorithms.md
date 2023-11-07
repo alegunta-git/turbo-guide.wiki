@@ -61,12 +61,6 @@
 * Quora : Webnode , Livenode
 
 ## Data Structures and Algorithms
-**11 Essential Skills Software Dev**
-* Data Structure and Algorithm , Database (SQL)
-* OOP Lang ( C++ Java ) ,  Scripting (Python)
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) 
-* Unix(Linux) ,  Networking basics
 
 **Programming Interviews**
 > * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
