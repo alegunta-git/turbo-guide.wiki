@@ -1,3 +1,6 @@
+* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+
 ## Formulas List
 **Basic Formulas**
 | Category | Examples                                                                                  |
