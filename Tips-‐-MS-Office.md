@@ -1,12 +1,14 @@
-
 **Windows**
+
 | Key                             | Notes                                                                   |
 |---------------------------------|-------------------------------------------------------------------------|
 | Ctrl Shift N                    | New Folder                                                              |
 | Alt + F + N                     | Duplicate Window                                                        |
-|Alt + D , Ctrl C                 | Copy Current Path                                                       |
+| Alt + D , Ctrl C                | Copy Current Path                                                       |
 | Alt Up Arrow                    | Jump 1 Folder                                                           |
-|                                 | F2        Rename ,   F3        Search ,  F4 / Alt +D        Address Bar |
+| F2                              | Rename |
+| F3                              | Search |
+| F4 / Alt +D                     | Address Bar |
 |Shift + F10                      | Context Menu                                                            |
 |Alt + Tab                        | Switch Pgm                                                              |
 |Ctrl + Esc                       | Start Menu                                                              |
@@ -78,9 +80,8 @@
 | Shift F3         | ins functiona box  |
 | Shift F4         | Find next          |
 | Shift Space      | Current row        |
-* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+
 * key to delete worksheet in excel : ‘ALT’ + ‘E’, ‘L’ key. ‘Alt’ + ‘H’, ‘D’, ‘S’.
-* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 
 **Youtube**
 | Key        | Notes                   |
