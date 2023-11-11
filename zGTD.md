@@ -1,7 +1,7 @@
 
 **GTD**
+*  List of goals / Ideas /  Notes (meetings , discussion , brainstorm session) 
 *  Monthly task list ( time box task , To-do list)
-*  List of goals ,ideas ( meetings , discussion , brainstorm session) 
 *  List of projects ( In Progress , w/ timelines) , Important event/dates list ( Contract renewal , Conference(gcal)
 *  List of accounts and passwords ( Portals, app accounts) , links ( Websites , ref docs) , Key people and contact details
 *  List of training and learnings , holidays or vacations , motivation quotes 
