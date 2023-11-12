@@ -1,12 +1,8 @@
 Welcome to the turbo-guide wiki!  
 
-**Reqs** 
-* Reqs - Req Patterns	
-
 **Consultant**
 * Case in Pt  notes
 * Mck Deck
-* MS ppt tips
 * Excel function	
 
 **PFin**
@@ -15,25 +11,19 @@ Welcome to the turbo-guide wiki!
 * NISM	
 * etw qs	
 
-**DSA**
-* DSA  C++ 
-* DSA Java	
-
 **Design**
+* Reqs - Req Patterns	
+* DSA Java	
+* DSA  C++ 
 * Grokking OOAD 
+* sd videos	
 * SD1 
 * SD2	
-* sd videos	
 
 **Devops**
 * Github
 * Jenkins
 * Docker	
 * JIRA Admin
-
-**Domain**
 * AWS sme videos
-* Magento User Guide 
-* IR(Raghavan) 
-* Text processing 
 * Machine Learning (Tom M , google)	
