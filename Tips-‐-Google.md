@@ -254,7 +254,8 @@
 * see p/f balance , browse news p/f , view returns , highlights , compare p/f to assets
 
 **G News**
-* TBD
+save Stories , how news works , personalize news , change settings , notifications
+local news , news widget , digital subscriptions np/content, 
 
 **G maps**
 * TBD
