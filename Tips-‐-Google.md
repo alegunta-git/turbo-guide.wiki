@@ -23,12 +23,10 @@
 * Share : share , email , zip , print , fax , adv security
 * view : navigation/preview/deails pane , layout (details) , sort by , grp by , add col , checkboxes , file name extn , hidden items , options
 
-
 **Windows 11**
 * Use tabs feature
+* Snipit 11 : Text extractor , quick readact ,screen recorder 
 
-**Snipit 11**
-* TBD
 
 **MS Paint**
 * File : New , open , save , save as , print (page setup , preview), from scanner , send in email , set as bg , properties
