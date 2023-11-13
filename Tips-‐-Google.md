@@ -1,6 +1,5 @@
 **To dos**
 - [] check is user guide exists in g gdrive
-- [] Check out items done 
 - [] Schedule practice usage session
 
 ## Operating System
@@ -133,6 +132,12 @@
 * [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
 
 **MS Onenote**
+* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
+* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
+* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
+* Views , page setup , zoom , window , Table 
+* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
+* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
 
 **Evernote**
 
