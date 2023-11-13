@@ -1,3 +1,11 @@
+**To dos**
+- [] 1p tools
+- [] check is user guide exists in g gdrive
+- [] make photos of the tools ( eg photo) 
+- [] Check out items done 
+- [] Schedule practice usage session
+- [] Refactor this page as per tools list
+
 ## Operating System
 **Apple Mac air**
 * [gestures](https://support.apple.com/en-in/HT204895)
