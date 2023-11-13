@@ -58,6 +58,7 @@
 * Window :  New Window , Cascade Tile  , Minimize All Windows
 * Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
 * [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
+* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
 
 
 ## MS office
