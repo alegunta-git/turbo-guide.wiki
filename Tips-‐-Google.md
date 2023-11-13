@@ -1,7 +1,3 @@
-**To dos**
-- [] check is user guide exists in g gdrive
-- [] Schedule practice usage session
-
 ## Operating System
 **Apple Mac air**
 * [gestures](https://support.apple.com/en-in/HT204895)
@@ -253,7 +249,9 @@
 * TBD
 
 **G Finance**
-* TBD
+* create portfolio , custom watch list , rename/delete , playground p/f 
+* 2 step verification , currency , add shares/mf to p/f , add index , remove investment 
+* see p/f balance , browse news p/f , view returns , highlights , compare p/f to assets
 
 **G News**
 * TBD
