@@ -56,6 +56,7 @@
 * Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
 * Window :  New Window , Cascade Tile  , Minimize All Windows
 * Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
+* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
 
 
 ## MS office
@@ -155,6 +156,7 @@
 
 **Firefox**
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+
 ## Search 
 **DDG Bangs**
 * news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
@@ -167,11 +169,13 @@
 * [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+
 **Amazon**
 * [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
-## Youtube
+## Google Suite
+* Youtube
 * [Download YT](https://davidwalsh.name/download-youtube-videos)
 * [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
 * [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
@@ -192,14 +196,11 @@
 * [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
 * s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
 
-
-## G Drive
+**G Drive**
 * [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
 * Ctrl + C, Ctrl + Shift + V move files
 * open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
 * o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
-
-
 
 **Chrome Extensions**
 * List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
@@ -208,14 +209,6 @@
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
 * [Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
 * [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
-
-## Extracting all URLs on a Web Page with Chrome Developer Tools
-`urls = $$('a'); `
-`for (url in urls) {`
-    `console.log ( urls[url].href );`
-`} `
-`$x("//p[a]")`
-`$x("//p")`
 
 ### Google Search
 **G Search Tips**
