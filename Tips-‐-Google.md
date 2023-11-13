@@ -1,7 +1,5 @@
 **To dos**
-- [] Refactor this page as per tools list
 - [] check is user guide exists in g gdrive
-- [] make photos of the tools ( eg photo) 
 - [] Check out items done 
 - [] Schedule practice usage session
 
@@ -154,6 +152,14 @@
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
+**Chrome Extensions**
+* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
+* Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
+* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
+* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
+* [Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
+* [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
+
 **Edge**
 * Address Bar : Use Icons on Menu Bar for copy paste
 
@@ -173,45 +179,61 @@
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 
+**G Search**
+* G Image (drag and drop img) / G Voice ( Click mic) / [G Lens](https://www.theedublogger.com/google-lens-guide/)
+
 **Amazon**
 * [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 ## Google Suite
-* Youtube
-* [Download YT](https://davidwalsh.name/download-youtube-videos)
-* [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
-* [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* YT ads - Use brave browser 
-* YT Search (#tags , long & short videos , playlist , filters) 
+**G Calendar**
+* [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
 
-## G Keep
+**G Keep (notes)**
 * [G Keep](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
 * c compose note , i compose list
 
-## G Calendar
-* [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
-
-## G Mail
+**G Mail**
 * [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
 * s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
 
-**G Drive**
+**G Drive(Storage)**
 * [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
 * Ctrl + C, Ctrl + Shift + V move files
 * open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
 * o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
 
-**Chrome Extensions**
-* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
-* Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
-* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
-* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
-* [Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
-* [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
+**Youtube**
+* [Download YT](https://davidwalsh.name/download-youtube-videos)
+* [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
+* [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
+* YT ads - Use brave browser 
+* YT Search (#tags , long & short videos , playlist , filters) 
+
+**G Blog**
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+
+**G Photos**
+* TBD
+
+**G Docs**
+* TBD
+
+**G Sheets**
+* TBD
+
+**G Finance**
+* TBD
+
+**G News**
+* TBD
+
+**G maps**
+* TBD
+
 
 ### Google Search
 **G Search Tips**
