@@ -184,15 +184,15 @@
 * [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-
-**G Search**
-* G Image (drag and drop img) / G Voice ( Click mic) / [G Lens](https://www.theedublogger.com/google-lens-guide/)
+* G Image (drag and drop img) / G Voice ( Click mic)
+* [G Lens](https://www.theedublogger.com/google-lens-guide/)
 
 **Amazon**
 * [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 ## Google Suite
+
 **G Calendar**
 * [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
 * New calendar , View day/week/month , Print cal ,Search cal , keyboard sc , gc offline 
@@ -260,8 +260,7 @@ local news , news widget , digital subscriptions np/content,
 **G maps**
 * TBD
 
-
-### Google Search
+## Google Search
 **G Search Tips**
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
 * [G guide](https://www.googleguide.com/category/query-input/)
