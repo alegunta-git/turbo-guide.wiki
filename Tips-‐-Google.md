@@ -18,7 +18,7 @@
 ## Utils 
 **File Explorer**
 * File : open new window , open shell , help , search options
-* Home : Pin to quick access , copy , paste , cut , copy path , past sc , move to , copy to , delete , rename , new folder , new item 
+* Home : Pin quick access , copy , paste , cut , copy path , past sc , move to , copy to , delete , rename , new folder/item 
 * Home : open w/ , edit , history , select all , select none , invert selection 
 * Share : share , email , zip , print , fax , adv security
 * view : navigation/preview/deails pane , layout (details) , sort by , grp by , add col , checkboxes , file name extn , hidden items , options
