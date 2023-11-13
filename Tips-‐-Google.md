@@ -36,7 +36,8 @@
 * TBD
 
 **MS Photo**
-* TBD
+* Edit Image , Rotate , Flip , Delete , File info , Start Slideshow , Create video clipchamp, Resize image , print , Copy 
+* Full screen , zoom to size , Crop , Adjustment (Light , color) , Spot fix , Auto enhance , 
 
 **GIMP**
 * TBD
