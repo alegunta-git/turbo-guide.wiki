@@ -211,10 +211,15 @@
 * organize notes : label , color , pin notes , archive notes , version history , set up reminders 
 * search notes , share notes , lists drawings , send keep note to another app , export data 
 
-
-**G Mail**
+**GMail**
 * [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
 * s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
+* sign in , security , privacy , username , read em , org em , find em , fwd em 
+* contact info , chat msg , export data , gm settings , signature , profile pic 
+* vacation reply , offline , labels to org em , layout , accessibility , events 
+* write em , attachments , img , send bulk em, smart compose , read receipt , branded em
+* pin conversation , mark msg read , mute notification , spaces , duet ai 
+
 
 **G Drive(Storage)**
 * [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
