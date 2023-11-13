@@ -1,10 +1,11 @@
-## MAC Apple 
+## Operating System
+**Apple Mac air**
 * [gestures](https://support.apple.com/en-in/HT204895)
 * [mac sc1](https://support.apple.com/en-in/HT201236)
 * [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
 * [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
 
-## Windows   
+**Windows 10**
 * Use Windows Virtual Desktop ( Ctrl Windows D )
 * Master shortcut keys for MS Office , G Suite products
 * Use windows breadcrumb address bar , arrows to navigate sub folders
@@ -14,8 +15,29 @@
 * Use sites  www.pricewatch.com
 * %Windir%  , %homepath%  ,   %appdata%  ,  %programfiles% , taskmgr , 
 
+## Browser   
+**Chrome**
+* Address Bar : Use Icons on Menu Bar for copy paste
+* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
+* Zoom :Make Text Smaller , larger , Full Screen
+* Edit : Cut , Copy, Paste / Find : More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
+* Tabs : Pin , Mute Site , Close , Close tabs to the right , New Tab , New Window , Incognito Window , Reload
+* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
+* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
+* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar ) / Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
+* History , Downloads / Cast  : Looking for devices
+* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Lang , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
-## Search : DDG Bangs
+**Edge**
+* Address Bar : Use Icons on Menu Bar for copy paste
+
+**Firefox**
+* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+
+## Search 
+**DDG Bangs**
 * news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
 * Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
 * !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
@@ -26,10 +48,9 @@
 * [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+**Amazon**
 * [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 
 ## Youtube
 * [Download YT](https://davidwalsh.name/download-youtube-videos)
@@ -60,57 +81,6 @@
 * o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
 
 
-## Chrome   
-* Address Bar : Use Icons on Menu Bar for copy paste
-* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
-* Zoom :Make Text Smaller , larger , Full Screen
-* Edit : Cut , Copy, Paste / Find : More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
-* Tabs : Pin , Mute Site , Close , Close tabs to the right , New Tab , New Window , Incognito Window , Reload
-* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
-* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
-* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar ) / Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
-* History , Downloads / Cast  : Looking for devices
-* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Lang , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
-
-
-### Google Search
-**G Search Tips**
-* [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
-* [G guide](https://www.googleguide.com/category/query-input/)
-* [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
-* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
-* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
-
-
-**SERP**
-* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
-* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
-* [10 queries](https://learn.g2.com/types-of-search-queries)
-* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
-
-**SEO**
-* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
-* [seo syllabus](https://swatilathia.wordpress.com/)
-* [seo mango](https://mangools.com/blog/seopedia/)
-* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
-* [seosherpa](https://seosherpa.com/search-operators/)
-* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
-
-**Operator**
-* [g adv oper](https://mangools.com/blog/google-advanced-search-operators/amp/)
-* [G Opr1](https://seosandwitch.com/google-search-operators/)
-* [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
-
-**Custom search**
-* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
-* [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
-* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
-* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
-* Youtube  video search https://www.youtube.com/results/search_query=
-* SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
-* Twitter   https://twitter.com/search?q=%s
 
 **Chrome Extensions**
 * List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
@@ -148,7 +118,7 @@
 * Window :  New Window , Cascade Tile  , Minimize All Windows
 * Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
 
-## Tools Topics
+## MS office
 **MS Powerpoint** 
 * Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
 * Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
@@ -217,3 +187,40 @@
 * Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
 * Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
 * View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
+
+### Google Search
+**G Search Tips**
+* [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
+* [G guide](https://www.googleguide.com/category/query-input/)
+* [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
+
+**SERP**
+* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
+* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
+* [10 queries](https://learn.g2.com/types-of-search-queries)
+* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
+
+**SEO**
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [seo syllabus](https://swatilathia.wordpress.com/)
+* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
+* [seo mango](https://mangools.com/blog/seopedia/)
+* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
+* [seosherpa](https://seosherpa.com/search-operators/)
+
+**Operator**
+* [g adv oper](https://mangools.com/blog/google-advanced-search-operators/amp/)
+* [G Opr1](https://seosandwitch.com/google-search-operators/)
+* [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
+
+**Custom search**
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
+* Youtube  video search https://www.youtube.com/results/search_query=
+* SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
+* Twitter   https://twitter.com/search?q=%s
