@@ -256,7 +256,12 @@
 * [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 
 **G Photos**
-* TBD
+* Search by people , places , HDR , default gallery , featured memories 
+* Print Store : Photo books , Photo/Canvas prints , pmt info , transfer photos (gd)
+* Share photos & videos , Stop sharing an album , Show photos TV(Chromecast) , Label face group
+* edit photos and videos , discover creations , collages , backup photos (Storage)
+* edit photo albums , suggestion cards , archive , info surroundings , download photos 
+
 
 **G Docs**
 * File : New , open , make a copy , share , email , download , rename , move to trash , version , offline , details , page setup , print
@@ -268,9 +273,8 @@
 * Extensions : Add on , app script 
 * Help : search menus , help , training , updates , privacy policy , terms of svc , kb sc 
 
-
 **G Sheets**
-* TBD
+* NA
 
 **G Finance**
 * create portfolio , custom watch list , rename/delete , playground p/f 
