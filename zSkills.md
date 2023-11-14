@@ -144,7 +144,7 @@
 | ----------- | ----------- |
 | Adv Tech         | Big Data , Machine Learning , NLP , Computer Vision  |
 | Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
-| Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
+| Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) , Machine Learning(Google) |
 | Cloud            | AWS , Azure , GCP |
 | Search           | Elastic Search  ,  Solr , Lucene |
 | Messaging        |AMPQ , Kafka |
