@@ -243,7 +243,13 @@
 * [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
 * [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
 * YT ads - Use brave browser 
-* YT Search (#tags , long & short videos , playlist , filters) 
+* Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) , hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider 
+* play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen 
+* dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri 
+* trending , adv search (filters) , official cards , search glass , mic , explore yt , 
+* Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos 
+* Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
+* Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
 
 **G Blog**
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
