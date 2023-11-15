@@ -1,14 +1,37 @@
-* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
-* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+
+**Essential Skills Software Dev**
+* Data Structure and Algorithm 
+* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java ) ,  
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
+* Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) , Jenkins
+* Unix(Linux) ,  Networking basics
+* Rem axiom: "good coders code, great coders reuse."
+* DRY , KISS , SOLID , YAGNI 
+* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 
 **Design**
+* Programmer : Whiteboard (DSA) , O(n) notation , System Design , High Scalability
 * Dev : Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews(PR)
 * Coding :GOF Patterns , Devops                
 * Front End : UI / Web / Mobile Patterns           
 * Back End : DB Design ( OLTP/DW) , Query tuning  
 * Integration :Cloud  Native , EAI , API            
 * API Design: Specification        
+* PDM   : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
+* Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
 
+
+**PDM Functional**
+* Press Release , FAQ , Product Specification , Roadmap
+* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
+* UX , IA , Wireframes
+* UI Patterns , DB models
+* U Journey , U Persona
+
+**PDM Technical**
+* HTML and CSS , SQL , Python
+* HTTP , JSON ,  REST ,  API Design
+* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 
 **Agile**
 * Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
@@ -22,36 +45,16 @@
 * Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     
 * Test Automation : Selenium , Playwright , SOAP/Postman                                     
 
+**Tools**
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+* Notetaking  ( Evernote , onenote , joplin md , apple notes)
+* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
 
 **Study**
 * LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance Car Driving
 * Study : Speed rdg , SQ3R  , Notes( cornell , mind map , short hand , outline ), 2by2 grid,T10 Dia  Vedic maths , percentage
 * School - syllabus - read text book - attend class - do homework - revise notes - test prep - exams - marks ( memorization)
 
-
-**Tools**
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-* Notetaking  ( Evernote , onenote , joplin md , apple notes)
-* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
-
-
-**Tech**
-* Programmer : Whiteboard (DSA) , O(n) notation , System Design , High Scalability
-* PDM   : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
-* Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
-
-
-**11 Essential Skills Software Dev**
-* Data Structure and Algorithm , Database (SQL)
-* OOP Lang ( C++ Java ) ,  Scripting (Python)
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) 
-* Unix(Linux) ,  Networking basics
-
-**Programming**
-* Remember the axiom: "good coders code, great coders reuse."
-* DRY , KISS , SOLID , YAGNI 
-* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 
 **Programmer Sites**
 * Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
@@ -64,18 +67,6 @@
 * [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
 
 
-**PDM Functional**
-* Press Release , FAQ , Product Specification , Roadmap
-* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
-* UX , IA , Wireframes
-* UI Patterns , DB models
-* U Journey , U Persona
-
-
-**PDM Technical**
-* HTML and CSS , SQL , Python
-* HTTP , JSON ,  REST ,  API Design
-* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 
 **UPSC CSE**
 * Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
@@ -88,16 +79,6 @@
 * IR : Orgzn , Conf , Summits , Reports , APEC  
 
 
-
-
-**youtube niche**
-* Travel : City Tours , Travel Vlogging
-* Review : Food & Restaurant Reviews , Tech & Gadget Reviews , Trailer and Movie Reactions , Car & bike News/Reviews Book Review 
-* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
-* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
-* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
-* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
-
 **Social Data Mining**
 * Social networking (Facebook or LinkedIn)
 * Social search (Google, Bing, or Ask.com)
@@ -107,13 +88,6 @@
 * video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
 * News aggregation (Google reader, StumbleUpon, or Feedburner)
 * social gaming (World ofWarcraft),
-
-**Web Apps**
-* Browser :Chrome , Chromedev , Edge , Firefox                                    
-* Search : Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  
-* Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos 
-* Google Docs : Docs , Sheets , Slides , Adwords / Shopping / G Analytics 
-* Google Others : G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       
 
 **Windows Apps**
 * MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
@@ -125,6 +99,13 @@
 * ebook Reader :Adobe Reader , Digital edition , Apple Books       
 * Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
 * Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
+
+**Web Apps**
+* Browser :Chrome , Chromedev , Edge , Firefox                                    
+* Search : Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  
+* Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos 
+* Google Docs : Docs , Sheets , Slides , Adwords / Shopping / G Analytics 
+* Google Others : G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       
 
 
 **Core Stack**
@@ -142,9 +123,8 @@
 **Advanced Stack**
 | Tech        | Components |
 | ----------- | ----------- |
-| Adv Tech         | Big Data , Machine Learning , NLP , Computer Vision  |
+| Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) , Machine Learning(Google), IR , NLP , Computer Vision |
 | Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
-| Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) , Machine Learning(Google) |
 | Cloud            | AWS , Azure , GCP |
 | Search           | Elastic Search  ,  Solr , Lucene |
 | Messaging        |AMPQ , Kafka |
@@ -188,3 +168,15 @@
 | Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
 | Travel            | Redbus ,porter  |
 
+
+* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
+* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+
+
+**youtube niche**
+* Travel : City Tours , Travel Vlogging
+* Review : Food & Restaurant Reviews , Tech & Gadget Reviews , Trailer and Movie Reactions , Car & bike News/Reviews Book Review 
+* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
+* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
+* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
+* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
