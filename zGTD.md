@@ -9,13 +9,6 @@
 * [GTD outlook](https://dynamicit.wordpress.com/2010/06/18/gtd-with-outlook-2010-and-onenote-2010-processing-and-organizing-your-onenote-inbox/)
 * [Mausam](https://mausam.imd.gov.in)
 
-**Management**
-* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
-* Apple : Simplify , Simplify , Simplify , Focus , Relentless in execution , DRI , Reduce Inventory and Suppliers ( 100 to 12)
-* Amazon : 6p Narratives
-* Metrics - Svc Industry ( Revenue, New & repeat clients,Seniors - sales , salaries,SGA ,overall profitability , Employee - utilization
-
-
 **Life hacker Notes**
 * Inbox ( Archived , followup , hold) , inbox zero , batch process email , 1min rule for response
 * craft effective messages (Subj Line FYI , IMP , REQ , Q) , Come to the point and send  , Disposable email address 
