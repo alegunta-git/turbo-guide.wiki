@@ -1,3 +1,31 @@
+**PM**
+* PM : WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           
+* Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
+* Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     
+* Test Automation : Selenium , Playwright , SOAP/Postman                                     
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+
+**Agile**
+* Certification : CSM , CSPO ,SAFE
+* JIRA : Basics , jql , admin 
+* Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
+* Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
+* Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
+* Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike 
+* Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
+
+**PDM Functional**
+* Press Release , FAQ , Product Specification , Roadmap
+* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
+* UX , IA , Wireframes
+* UI Patterns , DB models
+* U Journey , U Persona
+
+**PDM Technical**
+* HTML and CSS , SQL , Python
+* HTTP , JSON ,  REST ,  API Design
+* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
+* PDM Interview : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
 
 **Essential Skills Software Dev**
 * Data Structure and Algorithm 
@@ -5,9 +33,6 @@
 * Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
 * Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) , Jenkins
 * Unix(Linux) ,  Networking basics
-* Rem axiom: "good coders code, great coders reuse."
-* DRY , KISS , SOLID , YAGNI 
-* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 
 **Design**
 * Programmer : Whiteboard (DSA) , O(n) notation , System Design , High Scalability
@@ -17,28 +42,11 @@
 * Back End : DB Design ( OLTP/DW) , Query tuning  
 * Integration :Cloud  Native , EAI , API            
 * API Design: Specification        
-* PDM   : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
-* Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
-
-**Tools**
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-* Notetaking  ( Evernote , onenote , joplin md , apple notes)
-* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
 
 **Study**
 * LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance Car Driving
 * Study : Speed rdg , SQ3R  , Notes( cornell , mind map , short hand , outline ), 2by2 grid,T10 Dia  Vedic maths , percentage
 * School - syllabus - read text book - attend class - do homework - revise notes - test prep - exams - marks ( memorization)
-
-**UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB , Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* IR : Orgzn , Conf , Summits , Reports , APEC  
 
 **Windows Apps**
 * MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
@@ -50,6 +58,8 @@
 * ebook Reader :Adobe Reader , Digital edition , Apple Books       
 * Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
 * Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
+* Notetaking  ( Evernote , onenote , joplin md , apple notes)
+* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
 
 **Web Apps**
 * Browser :Chrome , Chromedev , Edge , Firefox                                    
@@ -57,7 +67,6 @@
 * Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos 
 * Google Docs : Docs , Sheets , Slides , Adwords / Shopping / G Analytics 
 * Google Others : G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       
-
 
 **Core Stack**
 | Tech             | Components  |
@@ -73,57 +82,18 @@
 | Devops           | JIRA , TFS , Maven , Junit , Jenkins , Github , Docker/Kubernetes ,Chef/Ansible      |
 
 **Advanced Stack**
-| Tech        | Components |
-| ----------- | ----------- |
+| Tech             | Components |
+| ---------------- | ----------- |
 | Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
 | Domain           | Machine Learning(Google), IR , NLP , Computer Vision |
 | Cloud            | AWS , Azure , GCP |
-| Messaging        |AMPQ , Kafka |
-| Microservices    |Spring Bot |
+| Messaging        | AMPQ , Kafka |
+| Microservices    | Spring Bot |
 | Search           | Elastic Search  ,  Solr , Lucene |
 | Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
-| Networking       | HTTPS , TCPIP                                                                        |
-| OS               | windows , macos , unix , linux                                                       |
+| Networking       | HTTPS , TCPIP                                                                |
+| OS               | windows , macos , unix , linux                                               |
 
-**Top Websites**
-| Category     | Sites                                             |
-|--------------|---------------------------------------------------|
-| Search       | Google Search , baidu                             |
-| Social       | Facebook , whatsapp , Tiktok , Telegram , Twitter |
-| Video/Image  | Youtube , Instagram , Pinterest , Netflix , IMDB  |
-| Shopping     | Amazon ,Walmart , Paypal , aliexpress , Etsy      |
-| QA , Portals | Wikipedia , Quora , Yahoo , Reddit                |
-| News         | CNN , BBC , ESPN , Weather                        |
-| Jobs         | Linkedin , openAI                                 |
-
-**Mobile Apps1**
-| Category          | Examples                                                                                                               |
-|-------------------|------------------------------------------------------------------------------------------------------------------------|
-| Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
-| Teams Interaction | WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     |
-| MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
-| Streaming         | Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              |
-| Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player , Gaana ,                                  |
-| Shopping          | Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart ,                                    |
-| Shopping          | Myntra , Bigbasket , quikr                                                                                                   |
-| QA                | Reddit , Quora                                                                                                         |
-| News              | G News , Dailyhunt , newsbreak                                                                                         |
-| Jobs              | Linkedin , Indeed Job search                                                                                           |
-
-**Mobile Apps2**
-| Category          | Examples                                                                                                               |
-|-------------------|------------------------------------------------------------------------------------------------------------------------|
-| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
-| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
-| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
-| Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
-| Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
-| Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
-| Travel            | Redbus ,porter  |
-
-
-* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
-* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
 
 **youtube niche**
@@ -144,33 +114,10 @@
 * News aggregation (Google reader, StumbleUpon, or Feedburner)
 * social gaming (World ofWarcraft),
 
-
-
-**PM**
-* PM : WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           
-* Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
-* Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     
-* Test Automation : Selenium , Playwright , SOAP/Postman                                     
-
-**Agile**
-* Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
-* Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
-* Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
-* Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike 
-
-**PDM Functional**
-* Press Release , FAQ , Product Specification , Roadmap
-* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
-* UX , IA , Wireframes
-* UI Patterns , DB models
-* U Journey , U Persona
-
-**PDM Technical**
-* HTML and CSS , SQL , Python
-* HTTP , JSON ,  REST ,  API Design
-* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
-
 **Programmer Sites**
+* Rem axiom: "good coders code, great coders reuse."
+* DRY , KISS , SOLID , YAGNI 
+* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 * Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
 * Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
 * Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
@@ -180,3 +127,48 @@
 * Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , 
 * [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
 
+
+**UPSC CSE**
+* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB , Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
+* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* IR : Orgzn , Conf , Summits , Reports , APEC  
+
+**Top Websites**
+| Category     | Sites                                             |
+|--------------|---------------------------------------------------|
+| Search       | Google Search , baidu                             |
+| Social       | Facebook , whatsapp , Tiktok , Telegram , Twitter |
+| Video/Image  | Youtube , Instagram , Pinterest , Netflix , IMDB  |
+| Shopping     | Amazon ,Walmart , Paypal , aliexpress , Etsy      |
+| QA , Portals | Wikipedia , Quora , Yahoo , Reddit                |
+| News         | CNN , BBC , ESPN , Weather                        |
+| Jobs         | Linkedin , openAI                                 |
+
+**Mobile Apps**
+| Category          | Examples                                                                                                               |
+|-------------------|------------------------------------------------------------------------------------------------------------------------|
+| Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
+| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
+| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
+| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
+| Teams Interaction | WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     |
+| MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
+| Streaming         | Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              |
+| Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player , Gaana ,                                  |
+| Shopping          | Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart ,                                    |
+| Shopping          | Myntra , Bigbasket , quikr                                                                                                   |
+| QA                | Reddit , Quora                                                                                                         |
+| News              | G News , Dailyhunt , newsbreak                                                                                         |
+| Jobs              | Linkedin , Indeed Job search                                                                                           |
+| Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
+| Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
+| Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
+| Travel            | Redbus ,porter  |
+
+* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
+* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
