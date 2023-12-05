@@ -1,13 +1,5 @@
-**GTD**
-*  List of goals / Ideas /  Notes (meetings , discussion , brainstorm session) 
-*  Monthly task list ( time box task , To-do list)
-*  List of projects ( In Progress , w/ timelines) , Important event/dates list ( Contract renewal , Conference(gcal)
-*  List of accounts and passwords ( Portals, app accounts) , links ( Websites , ref docs) , Key people and contact details
-*  List of training and learnings , holidays or vacations , motivation quotes 
-* [GTD outlook](https://dynamicit.wordpress.com/2010/06/18/gtd-with-outlook-2010-and-onenote-2010-processing-and-organizing-your-onenote-inbox/)
 
-
-## Notes- 101 ways time count
+## Concise Notes- 101 ways time count
 **3 To do lists you should keep on the PC**
 * Daily To do List ( Hourly Schedule)
 * Projects To Do List ( List of projects , timelines , mapped to daily tasks)
