@@ -20,31 +20,6 @@
 * PDM   : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
 * Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
 
-
-**PDM Functional**
-* Press Release , FAQ , Product Specification , Roadmap
-* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
-* UX , IA , Wireframes
-* UI Patterns , DB models
-* U Journey , U Persona
-
-**PDM Technical**
-* HTML and CSS , SQL , Python
-* HTTP , JSON ,  REST ,  API Design
-* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
-
-**Agile**
-* Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
-* Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
-* Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
-* Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike 
-
-**PM**
-* PM : WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           
-* Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
-* Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     
-* Test Automation : Selenium , Playwright , SOAP/Postman                                     
-
 **Tools**
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 * Notetaking  ( Evernote , onenote , joplin md , apple notes)
@@ -55,19 +30,6 @@
 * Study : Speed rdg , SQ3R  , Notes( cornell , mind map , short hand , outline ), 2by2 grid,T10 Dia  Vedic maths , percentage
 * School - syllabus - read text book - attend class - do homework - revise notes - test prep - exams - marks ( memorization)
 
-
-**Programmer Sites**
-* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
-* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
-* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
-* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
-* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
-* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
-* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , 
-* [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
-
-
-
 **UPSC CSE**
 * Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
 * Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB , Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
@@ -77,17 +39,6 @@
 * Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * IR : Orgzn , Conf , Summits , Reports , APEC  
-
-
-**Social Data Mining**
-* Social networking (Facebook or LinkedIn)
-* Social search (Google, Bing, or Ask.com)
-* microblogging (Twitter)
-* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
-* photo sharing (Flickr, Photobucket, or Picasa)
-* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
-* News aggregation (Google reader, StumbleUpon, or Feedburner)
-* social gaming (World ofWarcraft),
 
 **Windows Apps**
 * MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
@@ -111,9 +62,10 @@
 **Core Stack**
 | Tech             | Components  |
 | ---------------- | ----------- |
-| Programming      | Java , Python , Javascript/NodeJS, Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
-| Front End        | HTML5 , CSS , Jquery , Bootstrap,AngularJS,CSS3, D3/Express , React                  |
-| Web Framework    | React , Angular , NodeJS ,  Ruby on Rails  , Django ,Struts                          |
+| Programming      | Java , Python , Javascript/NodeJS,      |
+| Programming      | Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
+| Front End        | HTML5 , CSS , Jquery , Bootstrap, CSS3, D3/Express ,            |
+| Web Framework    | React , Angular JS , NodeJS ,  Ruby on Rails  , Django ,Struts                       |
 | Web Server       | Apache , Tomcat                                                                      |
 | Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
 | API              | Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)    |
@@ -123,12 +75,13 @@
 **Advanced Stack**
 | Tech        | Components |
 | ----------- | ----------- |
-| Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) , Machine Learning(Google), IR , NLP , Computer Vision |
-| Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
+| Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
+| Domain           | Machine Learning(Google), IR , NLP , Computer Vision |
 | Cloud            | AWS , Azure , GCP |
-| Search           | Elastic Search  ,  Solr , Lucene |
 | Messaging        |AMPQ , Kafka |
 | Microservices    |Spring Bot |
+| Search           | Elastic Search  ,  Solr , Lucene |
+| Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
 | Networking       | HTTPS , TCPIP                                                                        |
 | OS               | windows , macos , unix , linux                                                       |
 
@@ -180,3 +133,50 @@
 * Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
 * Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
 * LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
+
+**Social Data Mining**
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* microblogging (Twitter)
+* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* social gaming (World ofWarcraft),
+
+
+
+**PM**
+* PM : WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           
+* Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
+* Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     
+* Test Automation : Selenium , Playwright , SOAP/Postman                                     
+
+**Agile**
+* Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
+* Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
+* Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
+* Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike 
+
+**PDM Functional**
+* Press Release , FAQ , Product Specification , Roadmap
+* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
+* UX , IA , Wireframes
+* UI Patterns , DB models
+* U Journey , U Persona
+
+**PDM Technical**
+* HTML and CSS , SQL , Python
+* HTTP , JSON ,  REST ,  API Design
+* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
+
+**Programmer Sites**
+* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
+* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
+* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , 
+* [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
+
