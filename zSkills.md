@@ -1,11 +1,3 @@
-| PM       | Reqs          | Design          | Coding       | QA              | Devops     |
-|----------|---------------|-----------------|--------------|-----------------|------------|
-| PMP      | Reqs Patterns | FE(UI Patterns) | DSA          | Test Automation | CICD       |
-| CSM/CSPO | Reqs Docs     | BE (DB Design)  | OOAD         | Test Scenarios  | AWS/Azure  |
-| SAFE     |               | Mobile Design   | Sys Design   | Regression T    | Git,Github |
-|          |               | API Spec        | Python , SQL |                 | Jenkins    |
-|          |               |                 | IDE,NP++     |                 | Docker     |
-
 
 **PM**
 * PM : WBS, Estimations , Project Plan , Roadmap , WSR , Certification : PMP/CSM/SAFE           
@@ -187,3 +179,18 @@
 
 * Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+
+| PM       | Reqs          | Design          | Coding       | QA              | Devops     |
+|----------|---------------|-----------------|--------------|-----------------|------------|
+| PMP      | Reqs Patterns | FE(UI Patterns) | DSA          | Test Automation | CICD       |
+| CSM/CSPO | Reqs Docs     | BE (DB Design)  | OOAD         | Test Scenarios  | AWS/Azure  |
+| SAFE     |               | Mobile Design   | Sys Design   | Regression T    | Git,Github |
+|          |               | API Spec        | Python , SQL |                 | Jenkins    |
+|          |               |                 | IDE,NP++     |                 | Docker     |
+
+
+| Chaos             | Predictability      | Scaling                      |
+|-------------------|---------------------|------------------------------|
+| No Planning       | Planning            | Innovation                   |
+| Dive into Action  | Defined SOP process | Use of technology            |
+| Lots of surprises |                     | 3 yr roadmap wrt scalability |
