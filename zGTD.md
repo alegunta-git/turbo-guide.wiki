@@ -92,6 +92,6 @@
 
 **Communication**
 * Explain technical concepts in simple language , talk to people at their level, make sure they get it , Prefer positive to negative statements, 
-* Worrying is futile and impotent 40 – never occur , 30 – cannot change , 12 – health , 10 petty concerns , 8 real problems
+* Worrying is futile 40 – never occur , 30 – cannot change , 12 – health , 10 petty concerns , 8 real problems
 
 
