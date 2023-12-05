@@ -1,22 +1,25 @@
 **PM**
-* PM : WBS, Estimations , Project Plan , Roadmap , WSR , PMP/CSM/SAFE           
+* PM : WBS, Estimations , Project Plan , Roadmap , WSR , Certification : PMP/CSM/SAFE           
 * Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
-* Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing     
-* Test Automation : Selenium , Playwright , SOAP/Postman                                     
+* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+* Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing , Test Automation : Selenium , Playwright , SOAP/Postman      
 
 **Agile**
-* Certification : CSM , CSPO ,SAFE
+* Certification : CSM /CSPO/SAFE/PMP qs
 * JIRA : Basics , jql , admin 
 * Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
 * Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
 * Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
-* Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike 
-* Agile : CSM /CSPO/SAFE/PMP qs , CI and CD cheat sheet, Devops patterns , CloudNative Patterns , Agile glossary , JIRA and JQL 
+* Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike , Agile glossary
+
+**Devops**
+* CI and CD cheat sheet, Devops patterns , CloudNative Patterns , 
+* Integration :Cloud  Native , EAI , API  
+* CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
 
 **PDM Functional**
 * Press Release , FAQ , Product Specification , Roadmap
-* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 * UX , IA , Wireframes
 * UI Patterns , DB models
 * U Journey , U Persona
@@ -29,57 +32,52 @@
 
 **Essential Skills Software Dev**
 * Data Structure and Algorithm 
-* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java ) ,  
+* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
 * Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
 * Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) , Jenkins
 * Unix(Linux) ,  Networking basics
 
-**Design**
+**DSA**
 * Programmer : Whiteboard (DSA) , O(n) notation , System Design , High Scalability
 * Dev : Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews(PR)
-* Coding :GOF Patterns , Devops                
+
+**Design/Patterns**
 * Front End : UI / Web / Mobile Patterns           
 * Back End : DB Design ( OLTP/DW) , Query tuning  
-* Integration :Cloud  Native , EAI , API            
+* Coding :GOF Patterns 
 * API Design: Specification        
 
-**Study**
-* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance Car Driving
-* Study : Speed rdg , SQ3R  , Notes( cornell , mind map , short hand , outline ), 2by2 grid,T10 Dia  Vedic maths , percentage
-* School - syllabus - read text book - attend class - do homework - revise notes - test prep - exams - marks ( memorization)
-
 **Windows Apps**
-* MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
 * Operating System :Windows 10 , 11                                    
+* MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
+* Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       
 
 **Utils Apps**
-* Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       
+* Notetaking  ( Evernote , onenote , joplin md , apple notes)
+* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
 * Image : GIMP , IrfanView , Greenshot                                                             
 * ebook Reader :Adobe Reader , Digital edition , Apple Books       
 * Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
 * Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
-* Notetaking  ( Evernote , onenote , joplin md , apple notes)
-* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
 
 **Web Apps**
 * Browser :Chrome , Chromedev , Edge , Firefox                                    
-* Search : Duck Duck bangs ,Bing Search , G Search / G Image Search / Lens Search / G Voice Search  
-* Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail , G Photos 
-* Google Docs : Docs , Sheets , Slides , Adwords / Shopping / G Analytics 
-* Google Others : G Finance , G News , G maps , Translate , Books , Blogger , Scholar                       
+* Search : Duck Duck bangs ,Bing Search , G Search (G Image Search / Lens Search / G Voice Search )
+* Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail 
+* News : G News , G Finance
+* Utils : G Photos , Docs , Sheets , Slides , Adwords , Shopping , G Analytics , G maps , Translate , Books , Blogger , Scholar                       
 
 **Core Stack**
 | Tech             | Components  |
 | ---------------- | ----------- |
-| Programming      | Java , Python , Javascript/NodeJS,      |
-| Programming      | Ruby on Rails , PHP , Haskell/Erlang, C/C++       |
-| Front End        | HTML5 , CSS , Jquery , Bootstrap, CSS3, D3/Express ,            |
-| Web Framework    | React , Angular JS , NodeJS ,  Ruby on Rails  , Django ,Struts                       |
+| Programming      | Java , Python , Javascript      |
+| Programming      | PHP , Ruby on Rails , Haskell/Erlang, C/C++                     |
+| Front End        | HTML5 , CSS/CSS3 , Jquery , Bootstrap, D3/Express               |
+| Web Framework    | React , Angular JS , NodeJS , Ruby on Rails  , Django ,Struts                        |
 | Web Server       | Apache , Tomcat                                                                      |
 | Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
-| API              | Integration(FB,Twitter, G Maps) , REST API , Docs(Parse ,Stripe, Spotify ,Paypal)    |
+| API              | REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)    |
 | Mobile           | IOS, Android                                                                         |
-| Devops           | JIRA , TFS , Maven , Junit , Jenkins , Github , Docker/Kubernetes ,Chef/Ansible      |
 
 **Advanced Stack**
 | Tech             | Components |
@@ -87,18 +85,18 @@
 | Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
 | Domain           | Machine Learning(Google), IR , NLP , Computer Vision |
 | Cloud            | AWS , Azure , GCP |
-| Messaging        | AMPQ , Kafka |
 | Microservices    | Spring Bot |
+| Messaging        | AMPQ , Kafka |
 | Search           | Elastic Search  ,  Solr , Lucene |
 | Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
 | Networking       | HTTPS , TCPIP                                                                |
 | OS               | windows , macos , unix , linux                                               |
 
 
-
 **youtube niche**
 * Travel : City Tours , Travel Vlogging
-* Review : Food & Restaurant Reviews , Tech & Gadget Reviews , Trailer and Movie Reactions , Car & bike News/Reviews Book Review 
+* Entertainment: Trailer and Movie Reactions 
+* Review : Food & Restaurant Reviews , Tech & Gadget Reviews ,  Car & bike News/Reviews Book Review 
 * Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
 * Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
 * Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
@@ -124,18 +122,26 @@
 * Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
 * MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
 * Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
-* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , 
-* [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
+* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
 
+**Study**
+* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Car Driving
+* Study : Speed reading , SQ3R , Note taking ( cornell , mind map , short hand , outline ) 
+* Study : 2 by 2 grid, T10 Dia , Vedic maths , percentage
+* School - syllabus - read textbook - attend class - do homework - revise notes - test prep - exams  ( memorization) - marks
 
 **UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB , Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey 
+* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB 
+* Economics : Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
+* Polity : Preamble , Rights & Duties , President and Governor, PRI 
+* Polity : Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
 * Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
 * History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech 
+* Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * IR : Orgzn , Conf , Summits , Reports , APEC  
 
 **Top Websites**
@@ -167,8 +173,8 @@
 | Jobs              | Linkedin , Indeed Job search                                                                                           |
 | Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
 | Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
-| Travel            | Ola , Rapido , G Maps , Uber , booking.com , Airbnb , G earth , Where is my Train , inDrive , AutoNavi , FlightRadar24 |
-| Travel            | Redbus ,porter  |
+| Travel            | Ola , Rapido , G Maps , Uber , Where is my Train , FlightRadar24 |
+| Travel            | Redbus ,porter , booking.com , Airbnb , G earth , inDrive , AutoNavi |
 
 * Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
