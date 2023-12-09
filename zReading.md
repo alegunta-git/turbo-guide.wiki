@@ -1,29 +1,3 @@
-
-## Current Reading
-
-**PFin**
-- [ ] MH pfin
-- [ ] MH MF ebk
-- [ ] NISM IA ebk
-- [ ] etw qs paper
-
-**Design**
-- [x] DSA Java	book
-- [ ] Req Patterns ebk	
-- [ ] Grokking OOAD ebk
-- [ ] SD1 book
-- [ ] SD2 book
-
-**Tools**
-- [ ] SQL paper
-- [ ] JSON
-- [ ] API Design 
-- [ ] AWS in action ebk
-- [ ] AWS sme videos yt
-- [ ] Github online
-- [ ] Jenkins online 
-- [ ] JIRA Admin YT 
-
 ## Reading Topics
 
 | reading area | easy/hard | comments                            | duration |
@@ -53,3 +27,9 @@
 * g srch cmds , hyrum s , case i/w notes , SSE , compound effect , win 11 , carl n/p (A+ , college)
 * yt : browser , xls , fn , gd , gk , gn , gc , ch , gf , yt , g sheet , ms paint , docker v/d , yadna mf  
 * tools :  onenote , evernote , rvw templates , g docs , gmaps , easy xls ( basic/data/fn) , gn 
+
+**Dec**
+* SysDesign Vol1* , Ankur W(2) 
+* 
+
+
