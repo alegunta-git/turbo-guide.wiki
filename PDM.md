@@ -1,8 +1,6 @@
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [Google blogs](https://blog.google/)
 
 **Prd Backlog**
@@ -60,3 +58,6 @@
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 
+**AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
