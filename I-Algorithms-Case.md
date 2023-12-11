@@ -1,34 +1,3 @@
-## Skills 
-**Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
-* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
-
-
-## Links
-**Handbook**
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-* [Cracking G Coding I](https://www.educative.io/blog/google-coding-interview)
-* [Courses G Docs](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
-
-**Coding**
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
-* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-
-**FEBE**
-* [JS interview](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [Android interview](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [backend interview](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-
 **DSA**
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
 * [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
@@ -40,7 +9,6 @@
 
 
 ## Data Structures and Algorithms
-
 **Programming Interviews**
 > * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 > * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
@@ -80,7 +48,7 @@
 * **Recommender Systems**
 > * Collaborative filtering / Content based filtering / Matrix factorization / Ranking and learning to rank
 
-* **OO Design**
+## OO Design
 > * Design an ATM 
 > * Design Blackjack and a Deck of Cards 
 > * Design a Library Management System 
