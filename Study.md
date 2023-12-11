@@ -86,6 +86,13 @@
 * IR : Orgzn , Conf , Summits , Reports , APEC  
 
 
-
+**youtube niche**
+* Travel : City Tours , Travel Vlogging
+* Entertainment: Trailer and Movie Reactions 
+* Review : Food & Restaurant Reviews , Tech & Gadget Reviews ,  Car & bike News/Reviews Book Review 
+* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
+* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
+* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
+* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
 
 
