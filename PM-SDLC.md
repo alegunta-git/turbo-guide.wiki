@@ -4,6 +4,14 @@
 * [Art of Testing](https://artoftesting.com/ecommerce)
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 
+**CheatSheet**
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [HTML](https://htmlcheatsheet.com/)
+* [CSS](https://htmlcheatsheet.com/css/)
+* [JS](https://htmlcheatsheet.com/js/)
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+
 **BSA**
 * [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
@@ -53,14 +61,31 @@
 * [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
 
 
+**Programmer Sites**
+* Rem axiom: "good coders code, great coders reuse."
+* DRY , KISS , SOLID , YAGNI 
+* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
+* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
+* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
+* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) ,
 
-**CheatSheet**
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-* [HTML](https://htmlcheatsheet.com/)
-* [CSS](https://htmlcheatsheet.com/css/)
-* [JS](https://htmlcheatsheet.com/js/)
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
+
+**Social Data Mining**
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* microblogging (Twitter)
+* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* social gaming (World ofWarcraft),
+
+
+
 
 
 
