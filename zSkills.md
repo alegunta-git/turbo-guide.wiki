@@ -1,19 +1,60 @@
+format the page , add the skills section (pdf)
 
-
-
-
-| Chaos          | No Planning ,Dive into Action , Lots of surprises             |
+| Key Area       | Implementation Notes                                          |
 |----------------|---------------------------------------------------------------|
+| Chaos          | No Planning ,Dive into Action , Lots of surprises             |
 | Predictability | Planning , Defined SOP proces                                 |
 | Scaling Up     | Innovation , Use of technology , 3 yr roadmap wrt scalability |
+
+| Focus area    | Skills                                                        |
+|---------------|---------------------------------------------------------------|
+| PM            | PMP , CSM/CSPO, SAFE                                          |
+| Reqs          | Reqs Patterns , Reqs Docs                                     |
+| Design        | FE(UI Patterns) , BE (DB Design) ,  Mobile Design ,  API Spec |
+| Coding        | Python , SQL , IDE,NP++                                       |
+| Dev Interview |  DSA , OOAD , SysDesign                                       |
+| QA            | Test Automation , Test Scenarios , Regression T               |
+| Devops        | CICD   , AWS/Azure , Git,Github , Jenkins ,Docker             |
+
+
+**Essential Skills Software Dev**
+* Data Structure and Algorithm 
+* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github), Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+
+**DSA**
+* Programmer : Whiteboard (Data Structures & Algorithms) , O(n) notation , OOAD , Design Patterns
+* System Design , High Scalability
+* Leetcode ,
+
+**Design/Patterns**
+| Topic      | Skills                                              |
+|------------|-----------------------------------------------------|
+| Front End  | UI / Web / Mobile Patterns                          |
+| Back End   | DB Design ( OLTP/DW) , Query tuning                 |
+| Coding     | GOF Patterns , Coding Guidelines , code reviews(PR) |
+| API Design | API Specification                                   |
 
 
 **PM**
 * PM : WBS, Estimations , Project Plan , Roadmap , WSR , Certification : PMP/CSM/SAFE           
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+
+**BSA**
 * Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
 * BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-* Test : Test Plan , Test case/scenarios , Regression , API/Mobile/DB Testing , Test Automation : Selenium , Playwright , SOAP/Postman      
+
+**QA**
+* Test : Test Plan , Test case/scenarios , Regression 
+* API/Mobile/DB Testing 
+* Test Automation : Selenium , Playwright , SOAP/Postman      
+
+**Devops**
+* CI and CD cheat sheet, Devops patterns , Cloud Native Patterns , 
+* Integration :Cloud  Native , EAI , API  
+* CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
 
 **Agile**
 * Certification : CSM /CSPO/SAFE/PMP qs
@@ -22,11 +63,6 @@
 * Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
 * Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
 * Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike , Agile glossary
-
-**Devops**
-* CI and CD cheat sheet, Devops patterns , CloudNative Patterns , 
-* Integration :Cloud  Native , EAI , API  
-* CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
 
 **PDM Functional**
 * Press Release , FAQ , Product Specification , Roadmap
@@ -39,43 +75,6 @@
 * HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 * PDM Interview : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
-
-**Essential Skills Software Dev**
-* Data Structure and Algorithm 
-* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Cloud ( AWS , GCP , Azure) , Containers ( Docker and Kubernetes) , Jenkins
-* Unix(Linux) ,  Networking basics
-
-**DSA**
-* Programmer : Whiteboard (DSA) , O(n) notation , System Design , High Scalability
-* Dev : Data Structures & Algorithms , Leetcode ,Coding Guidelines , code reviews(PR)
-
-**Design/Patterns**
-* Front End : UI / Web / Mobile Patterns           
-* Back End : DB Design ( OLTP/DW) , Query tuning  
-* Coding :GOF Patterns 
-* API Design: Specification        
-
-**Windows Apps**
-* Operating System :Windows 10 , 11                                    
-* MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
-* Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       
-
-**Utils Apps**
-* Notetaking  ( Evernote , onenote , joplin md , apple notes)
-* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
-* Image : GIMP , IrfanView , Greenshot                                                             
-* ebook Reader :Adobe Reader , Digital edition , Apple Books       
-* Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
-* Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
-
-**Web Apps**
-* Browser :Chrome , Chromedev , Edge , Firefox                                    
-* Search : Duck Duck bangs ,Bing Search , G Search (G Image Search / Lens Search / G Voice Search )
-* Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail 
-* News : G News , G Finance
-* Utils : G Photos , Docs , Sheets , Slides , Adwords , Shopping , G Analytics , G maps , Translate , Books , Blogger , Scholar                       
 
 **Core Stack**
 | Tech             | Components  |
@@ -102,57 +101,26 @@
 | Networking       | HTTPS , TCPIP                                                                |
 | OS               | windows , macos , unix , linux                                               |
 
+**Web Apps**
+* Browser :Chrome , Chromedev , Edge , Firefox                                    
+* Search : Duck Duck bangs ,Bing Search , G Search (G Image Search / Lens Search / G Voice Search )
+* Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail 
+* News : G News , G Finance
+* Utils : G Photos , Docs , Sheets , Slides , Adwords , Shopping , G Analytics , G maps , Translate , Books , Blogger , Scholar                       
 
-**youtube niche**
-* Travel : City Tours , Travel Vlogging
-* Entertainment: Trailer and Movie Reactions 
-* Review : Food & Restaurant Reviews , Tech & Gadget Reviews ,  Car & bike News/Reviews Book Review 
-* Tech : How to Create Videos , Educational channel , Drawing & sketching tutorials , Digital Marketing & Blogging , Unboxing 
-* Tips : Fashion & Style Tips , Life Hacks , Top X Lists , World or Local News , Helpful Software & Apps 
-* Hobbies :Gardening Tips & Tricks, Pets&animals,DIY Crafts,Dance tutorials, Gaming V, Music instrument T,Sports,Yoga, Haircare & Hairstyle Ideas
-* LIG : Cooking Videos , Kitchen Hacks , Lifestyle Advice,Makeup & Beauty Health & Fitness Tips , Motivational & Inspirational Videos , Comedy
+**Windows Apps**
+* Operating System :Windows 10 , 11                                    
+* MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
+* Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       
 
-**Social Data Mining**
-* Social networking (Facebook or LinkedIn)
-* Social search (Google, Bing, or Ask.com)
-* microblogging (Twitter)
-* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
-* photo sharing (Flickr, Photobucket, or Picasa)
-* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
-* News aggregation (Google reader, StumbleUpon, or Feedburner)
-* social gaming (World ofWarcraft),
+**Utils Apps**
+* Notetaking  ( Evernote , onenote , joplin md , apple notes)
+* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
+* Image : GIMP , IrfanView , Greenshot                                                             
+* ebook Reader :Adobe Reader , Digital edition , Apple Books       
+* Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
+* Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
 
-**Programmer Sites**
-* Rem axiom: "good coders code, great coders reuse."
-* DRY , KISS , SOLID , YAGNI 
-* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
-* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
-* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
-* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
-* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
-* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
-* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
-* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) , 
-
-**Study**
-* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Car Driving
-* Study : Speed reading , SQ3R , Note taking ( cornell , mind map , short hand , outline ) 
-* Study : 2 by 2 grid, T10 Dia , Vedic maths , percentage
-* School - syllabus - read textbook - attend class - do homework - revise notes - test prep - exams  ( memorization) - marks
-
-**UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey 
-* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB 
-* Economics : Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* Polity : Preamble , Rights & Duties , President and Governor, PRI 
-* Polity : Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech 
-* Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* IR : Orgzn , Conf , Summits , Reports , APEC  
 
 **Top Websites**
 | Category     | Sites                                             |
@@ -188,12 +156,3 @@
 
 * Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
-
-| PM       | Reqs          | Design          | Coding       | QA              | Devops     |
-|----------|---------------|-----------------|--------------|-----------------|------------|
-| PMP      | Reqs Patterns | FE(UI Patterns) | DSA          | Test Automation | CICD       |
-| CSM/CSPO | Reqs Docs     | BE (DB Design)  | OOAD         | Test Scenarios  | AWS/Azure  |
-| SAFE     |               | Mobile Design   | Sys Design   | Regression T    | Git,Github |
-|          |               | API Spec        | Python , SQL |                 | Jenkins    |
-|          |               |                 | IDE,NP++     |                 | Docker     |
-
