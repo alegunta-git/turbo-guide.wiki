@@ -1,4 +1,13 @@
 
+
+
+
+| Chaos          | No Planning ,Dive into Action , Lots of surprises             |
+|----------------|---------------------------------------------------------------|
+| Predictability | Planning , Defined SOP proces                                 |
+| Scaling Up     | Innovation , Use of technology , 3 yr roadmap wrt scalability |
+
+
 **PM**
 * PM : WBS, Estimations , Project Plan , Roadmap , WSR , Certification : PMP/CSM/SAFE           
 * Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
@@ -188,9 +197,3 @@
 |          |               | API Spec        | Python , SQL |                 | Jenkins    |
 |          |               |                 | IDE,NP++     |                 | Docker     |
 
-
-| Chaos             | Predictability      | Scaling                      |
-|-------------------|---------------------|------------------------------|
-| No Planning       | Planning            | Innovation                   |
-| Dive into Action  | Defined SOP process | Use of technology            |
-| Lots of surprises |                     | 3 yr roadmap wrt scalability |
