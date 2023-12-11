@@ -54,7 +54,6 @@
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
 
-## Domain
 **Machine Learning**
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
