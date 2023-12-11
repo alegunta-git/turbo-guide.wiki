@@ -1,4 +1,4 @@
-format the page , add the skills section (pdf)
+TODO : add the skills section (pdf)
 
 | Key Area       | Implementation Notes                                          |
 |----------------|---------------------------------------------------------------|
