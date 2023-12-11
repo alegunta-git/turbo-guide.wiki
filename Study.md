@@ -64,6 +64,27 @@
 * Area  : TBD
 
 
+**Study**
+* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Car Driving
+* Study : Speed reading , SQ3R , Note taking ( cornell , mind map , short hand , outline ) 
+* Study : 2 by 2 grid, T10 Dia , Vedic maths , percentage
+* School - syllabus - read textbook - attend class - do homework - revise notes - test prep - exams  ( memorization) - marks
+
+
+**UPSC CSE**
+* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey 
+* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB 
+* Economics : Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
+* Polity : Preamble , Rights & Duties , President and Governor, PRI 
+* Polity : Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech 
+* Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* IR : Orgzn , Conf , Summits , Reports , APEC  
+
 
 
 
