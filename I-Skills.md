@@ -64,7 +64,15 @@
 
 **Devops**
 * CI and CD cheat sheet 
-* CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
+* ALM : JIRA , TFS
+* SCM : Github , Git
+* Unit Testing  : Junit
+* Build : Maven 
+* CICD : Jenkins
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+
 
 ## PDM
 **PDM Handson**
@@ -89,6 +97,7 @@
 * Mainframe : Mainframe , AS400 
 * Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
 * Ent Apps : ERP , CRM , EAI 
+* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
 
 **Web tech**
 * OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
@@ -96,11 +105,12 @@
 * JSP , Servlets , EJB , JDBC , JMS , RMI 
 
 **DCX**
-* Content : Drupal , PHP , UI Path
-* UX/UI : HTML5 , CSS3 , Javascript , Jquery , NodeJS , React , Angular 
-* Mobile : Android , IOS , Xamarin 
+* UX/UI : HTML5 , CSS3 , Javascript , Jquery , React , Angular , NodeJS ,
+* Content : Drupal , PHP 
+* Mobile : Android , IOS , Xamarin , MFP 
 * e-comm: SAP Hybris , Magento 
 * CRM : CRM(Salesforce) , EAI(mulesoft)
+* RPA : UI Path 
 
 **Domain**
 * Scalability : Sys Design , SRE , High Scalability 
@@ -110,10 +120,11 @@
 **Startup Tech**
 * Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
 * Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
-* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express
+* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
+* Java Frameworks : Struts , Spring , Hibernate
 * Web Server : Apache , Tomcat   
-* DB SQL : Mysql , oracle
-* DB Nosql : mongodb
+* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
+* DB Nosql : mongodb , cassandra
 * Caching : redis , memcache
 * API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
 * Mobile : IOS , Android 
@@ -124,28 +135,37 @@
 * Search : Elasticsearch , Solr , Lucene 
 * Networking : HTTPS , TCPIP
 * OS : windows , macos , unix , linux 
+* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
 
 ## Applications
 **Web Apps**
-* Browser :Chrome , Chromedev , Edge , Firefox                                    
-* Search : Duck Duck bangs ,Bing Search , G Search (G Image Search / Lens Search / G Voice Search )
-* Google core : G Search , Chrome , Youtube , G Calendar , G Keep(Notes) , G Drive (Storage) , Gmail 
+* Browser : Chrome , Edge , Firefox , Chromedev
+* Search : G Search , Duck Duck bangs , Bing(ChatGPT), SEO 
+* Core Apps : Youtube , Chrome ,  G Search(G Image Search / Lens Search / G Voice Search )
+* Core Apps : G Calendar , G Keep(notes), G drive(Storage) , Gmail , 
+* G suite : Docs , Sheets , Slides
 * News : G News , G Finance
-* Utils : G Photos , Docs , Sheets , Slides , Adwords , Shopping , G Analytics , G maps , Translate , Books , Blogger , Scholar                       
+* Utils1 :  Photos ,  G Maps , books , G Analytics 
+* Utils2 : Scholar , Blogger , Adwords , Shopping , Translate , Classroom
+
 
 **Windows Apps**
 * Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
-* Operating System :Windows 10 , 11                                    
-* MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
+* MS office Core : Onenote , Powerpoint , Excel , Word
+* MS office Others : Outlook , Project , Visio
 * Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       
+* Utils : Adobe Reader , greenshot , notepad++
+* Operating System :Windows 10 , 11                                    
+
 
 **Utils Apps**
 * Notetaking  ( Evernote , onenote , joplin md , apple notes)
-* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
 * Image : GIMP , IrfanView , Greenshot                                                             
 * ebook Reader :Adobe Reader , Digital edition , Apple Books       
 * Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
 * Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
+* Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
+
 
 **Top Websites**
 * Search : Google Search , baidu                            
@@ -158,25 +178,24 @@
 
 **Mobile Apps**
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
-| Category          | Examples                                                                                                               |
-|-------------------|------------------------------------------------------------------------------------------------------------------------|
-| Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
-| Google            | Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              |
-| Samsung           | Internet Browser , Gallery , Voicerecorder                                                                             |
-| Microsoft         | MS Teams , Outlook , Lens , Office                                                                                     |
-| Teams Interaction | WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     |
-| MoneyPayment      | Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    |
-| Streaming         | Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              |
-| Music             | Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player , Gaana ,                                  |
-| Shopping          | Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart ,                                    |
-| Shopping          | Myntra , Bigbasket , quikr                                                                                                   |
-| QA                | Reddit , Quora                                                                                                         |
-| News              | G News , Dailyhunt , newsbreak                                                                                         |
-| Jobs              | Linkedin , Indeed Job search                                                                                           |
-| Others            | Truecaller , Jiocinema , Playit , 1mgapp                                                                               |
-| Food              | McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        |
-| Travel            | Ola , Rapido , G Maps , Uber , Where is my Train , FlightRadar24 |
-| Travel            | Redbus ,porter , booking.com , Airbnb , G earth , inDrive , AutoNavi |
+*  Social Apps : TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        
+*  Google : Chrome , Google , Gmail , photos , Drive , Calendar , Docs , Keep , Files                                              
+*  Samsung : Internet Browser , Gallery , Voicerecorder                                                                             
+*  Microsoft :  MS Teams , Outlook , Lens , Office                                                                                     
+*  Teams Interaction : WhatsApp Business , Zoom , Tencent Chat , G Meet , Messenger(FB) ,                                                     
+*  MoneyPayment : Phonepe ,  PayPal , G Pay , Paytm , Alipay ,Airtel Thanks , CashApp                                                    
+*  Streaming : Netflix , Youtube , Disney+ , Amazon Prime , YT kids , HBO , MX , Hotstar                                              
+*  Music  : Spotify , Shazam , YT music , SoundCloud , Amazon Music , Wynk , MP3 player , Gaana ,                                  
+*  Shopping :  Shein , Meesho , Shopee , Amazon , Shopsy , Flipkart , Alibaba , Lazada , Walmart ,                                    
+*  Shopping :  Myntra , Bigbasket , quikr                                                                                                   
+*  QA  :  Reddit , Quora                                                                                                         
+*  News : G News , Dailyhunt , newsbreak                                                                                         
+*  Jobs  :  Linkedin , Indeed Job search                                                                                           
+*  Others : Truecaller , Jiocinema , Playit , 1mgapp                                                                               
+*  Food  :  McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        
+*  Travel : Ola , Rapido , G Maps , Uber , Where is my Train , FlightRadar24 
+*  Travel : Redbus ,porter , booking.com , Airbnb , G earth , inDrive , AutoNavi 
+
 
 **P Fin**
 * Books : P Fin India , P Fin USA , P Fin Formulas
