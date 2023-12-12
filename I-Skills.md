@@ -23,9 +23,9 @@
 * BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 
 **QA**
-* Test : Test Plan , Test case/scenarios , Regression 
-* API/Mobile/DB Testing 
-* Test Automation : Selenium , Playwright , SOAP/Postman      
+* Test Plan , Test Scenarios , Test Cases , Regression 
+* Test Automation : Selenium , Playwright 
+* API (SOAP/Postman) Testing / Mobile /DB Testing 
 
 **CSE**
 * DSA , Design/OOAD , DWBI , Data Mining , AI , ML , Stats , Probability 
@@ -41,6 +41,11 @@
 * OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
 * XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
 * JSP , Servlets , EJB , JDBC , JMS , RMI 
+
+
+**Domain**
+* Scalability : Sys Design , SRE , High Scalability 
+* Prd Domain : Information Retrieval, Search , Machine Learning , NLP
 
 ## Dev
 **Essential Skills Software Dev**
@@ -77,12 +82,10 @@ API Design : API Specification
 * CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
 
 ## PDM
-
-**PDM Functional**
-* Press Release , FAQ , Product Specification , Roadmap
-* UX , IA , Wireframes
-* UI Patterns , DB models
-* U Journey , U Persona
+**PDM Handson**
+* Roadmap , UX , IA , UI Patterns , DB models
+* U Persona ,  U Journey , Wireframes , User Stories
+* Press Release , FAQ , Product Specification 
 
 **PDM Technical**
 * HTML and CSS , SQL , Python
@@ -91,6 +94,20 @@ API Design : API Specification
 * PDM Interview : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
 
 ## Tech Stack
+**Startup Tech**
+* Prog Language : Python , Java , Javascript , NodeJS , PHP , Scala
+* Front End : Ruby on Rails , Django , HTML5 , CSS , Jquery , AngularJS , Bootstrap 
+* DB/Caching : Mysql , oracle , mongodb , redis , memcache
+* API : facebook , twitter , gmaps integration
+* Mobile : IOS , Android 
+* Infra : AWS , Azure , Google Cloud , Heroku ,
+* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
+* Search : Elasticsearch , Solr , Lucene 
+* BigData : Hadoop , Hive , Redshift , Spark , Splunk 
+* Adv Tech : Big Data , ML , NLP , Comp Vision
+
+
+
 
 **Core Stack**
 | Tech             | Components  |
@@ -192,3 +209,19 @@ API Design : API Specification
 * Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
+
+**P Fin**
+* Books : P Fin India , P Fin USA , P Fin Formulas
+* Cert: JAIIB , NCFM(MF,Stocks) , NISM(MF,Advisor) 
+* CFP : IMS Proschool , ETW qs , CFP case studies , yt case studies 
+* Masters : WB , PL , Dr Alexander , Tech A/s 
+* Tax : y/e return calc , IT filing 
+
+**Tools**
+* Search : Dr Russell , G Search operators , tips ,ddg bangs 
+* SEO : keywords , basics 
+* consulting : mckinsey deck , minto pyramid , PST , Story telling
+* Charts : Waterfall , gantt 
+* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
+* Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
+* MS word : styles ,word tips , gdocs tips , ghseets tricks 
