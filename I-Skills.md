@@ -10,14 +10,14 @@
 
 ## SDLC
 **PM**
-* PM : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
+* Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
 * Tools : Project Plan(MS Project) , JIRA
 * Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
 * Certification :  PMP , CSM/CSPO, SAFE         
 * PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 
 **BSA**
-* Requirements : Reqs Elicitation , Document Reqs , Use Case , User Stories , User Guide
+* Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
 * BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
 * BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 
@@ -50,20 +50,20 @@
 * Back End : DB Design ( OLTP/DW) , Query tuning
 * Mobile : Mobile Patterns (IOS and Android)
 * API Design : API Specification
+* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
 
 ## Agile and Devops
 **Agile**
 * Certification : CSM /CSPO/SAFE
 * JIRA : Basics , jql , JIRA admin 
 * Planning : Release Plan , MVP , MMF  
-* Sprint : Backlog (Prd/S) grooming , Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup , 
+* Sprint : Backlog (Prd/S) grooming , Timeboxing Sprints , Sprint Planning / Sprint Review /Demo/ Daily Standup , 
 * Story Points ,Capacity , Velocity , Epics, User Stories (INVEST)/AC , US Mapping  
-* Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
+* Tools : Board , BurnDown chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
 * Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike , Agile glossary
 
 **Devops**
-* CI and CD cheat sheet, Devops patterns , Cloud Native Patterns , 
-* Integration :Cloud  Native , EAI , API  
+* CI and CD cheat sheet 
 * CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
 
 ## PDM
@@ -76,9 +76,14 @@
 * HTML and CSS , SQL , Python
 * HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
-* PDM Interview : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
+* PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
 
 ## Tech Stack
+**Service Interview**
+* People : Skills , competency 
+* Process : CMM , Six Sigma , Quality/SOP documentation
+* Tools : Dev/Test , Dev/QA/Prod Environment
+
 **IT Svc Domain**
 * Misc : Globus , Domain (BSA) , PTFT(QA)
 * Mainframe : Mainframe , AS400 
@@ -90,47 +95,36 @@
 * XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
 * JSP , Servlets , EJB , JDBC , JMS , RMI 
 
-**Service Interview**
-* People : Skills , competency 
-* Process : CMM , Six Sigma , Quality documentation
-* Tools : Dev/Test , Dev/QA/Prod Environment
-
 **DCX**
 * Content : Drupal , PHP , UI Path
 * UX/UI : HTML5 , CSS3 , Javascript , Jquery , NodeJS , React , Angular 
 * Mobile : Android , IOS , Xamarin 
 * e-comm: SAP Hybris , Magento 
-* CRM/EAI : Salesforce , mulesoft
+* CRM : CRM(Salesforce) , EAI(mulesoft)
 
 **Domain**
 * Scalability : Sys Design , SRE , High Scalability 
 * Prd Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
 
 **Startup Tech**
 * Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
-* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery ,  , 
+* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
 * FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express
 * Web Server : Apache , Tomcat   
-* DB SQL : Mysql , oracle , 
+* DB SQL : Mysql , oracle
 * DB Nosql : mongodb
 * Caching : redis , memcache
 * API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
 * Mobile : IOS , Android 
+* Messaging : AMPQ , Kafka
+* Microservices : Spring Bot
 * Cloud : AWS , Azure , Google Cloud , Heroku ,
 * Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
 * Search : Elasticsearch , Solr , Lucene 
-* BigData : Hadoop , Hive , Redshift , Spark , Splunk 
 * Networking : HTTPS , TCPIP
+* OS : windows , macos , unix , linux 
 
-Review and update
-| Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
-| Microservices    | Spring Bot |
-| Messaging        | AMPQ , Kafka |
-| Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
-| OS               | windows , macos , unix , linux                                               |
-
-
-ckean this as per sheet
 ## Applications
 **Web Apps**
 * Browser :Chrome , Chromedev , Edge , Firefox                                    
@@ -140,6 +134,7 @@ ckean this as per sheet
 * Utils : G Photos , Docs , Sheets , Slides , Adwords , Shopping , G Analytics , G maps , Translate , Books , Blogger , Scholar                       
 
 **Windows Apps**
+* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 * Operating System :Windows 10 , 11                                    
 * MS office : Onenote , Excel , Powerpoint , Word , Outlook , Project , Visio                                                                      
 * Windows Utils : File Explorer , MS paint , Snipit , MS Photo , 7 Zip , Notepad, NPP                       
@@ -153,18 +148,16 @@ ckean this as per sheet
 * Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
 
 **Top Websites**
-| Category     | Sites                                             |
-|--------------|---------------------------------------------------|
-| Search       | Google Search , baidu                             |
-| Social       | Facebook , whatsapp , Tiktok , Telegram , Twitter |
-| Video/Image  | Youtube , Instagram , Pinterest , Netflix , IMDB  |
-| Shopping     | Amazon ,Walmart , Paypal , aliexpress , Etsy      |
-| QA , Portals | Wikipedia , Quora , Yahoo , Reddit                |
-| News         | CNN , BBC , ESPN , Weather                        |
-| Jobs         | Linkedin , openAI                                 |
-
+* Search : Google Search , baidu                            
+* Social :  Facebook , whatsapp , Tiktok , Telegram , Twitter
+* Video/Image  : Youtube , Instagram , Pinterest , Netflix , IMDB 
+* Shopping   :  Amazon ,Walmart , Paypal , aliexpress , Etsy     
+* QA , Portals : Wikipedia , Quora , Yahoo , Reddit               
+* News :  CNN , BBC , ESPN , Weather                       
+* Jobs : Linkedin , openAI                                
 
 **Mobile Apps**
+* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 | Category          | Examples                                                                                                               |
 |-------------------|------------------------------------------------------------------------------------------------------------------------|
 | Social Apps       | TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        |
@@ -185,10 +178,6 @@ ckean this as per sheet
 | Travel            | Ola , Rapido , G Maps , Uber , Where is my Train , FlightRadar24 |
 | Travel            | Redbus ,porter , booking.com , Airbnb , G earth , inDrive , AutoNavi |
 
-* Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
-* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
-
-
 **P Fin**
 * Books : P Fin India , P Fin USA , P Fin Formulas
 * Cert: JAIIB , NCFM(MF,Stocks) , NISM(MF,Advisor) 
@@ -199,9 +188,8 @@ ckean this as per sheet
 **Tools**
 * Search : Dr Russell , G Search operators , tips ,ddg bangs 
 * SEO : keywords , basics 
-* consulting : mckinsey deck , minto pyramid , PST , Story telling
-* Charts : Waterfall , gantt 
+* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
 * MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
-* Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
+* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
 * MS word : styles ,word tips , gdocs tips , ghseets tricks 
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
