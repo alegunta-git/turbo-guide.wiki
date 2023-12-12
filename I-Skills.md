@@ -169,12 +169,30 @@
 
 **Top Websites**
 * Search : Google Search , baidu                            
-* Social :  Facebook , whatsapp , Tiktok , Telegram , Twitter
-* Video/Image  : Youtube , Instagram , Pinterest , Netflix , IMDB 
-* Shopping   :  Amazon ,Walmart , Paypal , aliexpress , Etsy     
-* QA , Portals : Wikipedia , Quora , Yahoo , Reddit               
-* News :  CNN , BBC , ESPN , Weather                       
-* Jobs : Linkedin , openAI                                
+* Social Media : Facebooks , Twitter , Tik Tok , WhatsApp(IM) ,Telegram
+* Image Search : Instagram , Pinterest
+* Web Search : Google , Bing , Duck Duck go
+* Video Search : Youtube , Daily Motion
+* Movie Search : IMDB
+* Streaming : Netflix ,  Twitch , Amazon Prime , zoom , Disney plus , 
+* Music : Spotify 
+* ecommerce : Amazon , Walmart ,eBay , CraigList , Target , Best Buy , Ikea , Home Depot , 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes
+* Payment : Paypal , Amazon Pay , Paytm , aliexpress
+* Portal : Yahoo , MSN , Wordpress , Blogspot 
+* QA : Wikipedia , Reddit , Quora ,Stackoverflow
+* News : nytimes , cnn , bbc ,
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl 
+* Jobs : Linked In , Indeed , Naukri
+* Class Room : MIT , Udemy , Courseera
+* Travel : Trip Advisor , Airbnb , Expedia 
+* Maps : G Maps 
+* Weather : 
+* Storage : G Drive , Dropbox , Onedrive
+* Email : Gmail ,Outlook , Omegle
+* Products : Apple , Microsoft , Samsung , Oracle , Github
+
+                          
 
 **Mobile Apps**
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
