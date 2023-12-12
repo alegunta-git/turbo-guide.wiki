@@ -1,46 +1,17 @@
 TODO : add the skills section (pdf)
 
-| Key Area       | Implementation Notes                                          |
-|----------------|---------------------------------------------------------------|
-| Chaos          | No Planning ,Dive into Action , Lots of surprises             |
-| Predictability | Planning , Defined SOP proces                                 |
-| Scaling Up     | Innovation , Use of technology , 3 yr roadmap wrt scalability |
+## Notes
 
-| Focus area    | Skills                                                        |
-|---------------|---------------------------------------------------------------|
-| PM            | PMP , CSM/CSPO, SAFE                                          |
-| Reqs          | Reqs Patterns , Reqs Docs                                     |
-| Design        | FE(UI Patterns) , BE (DB Design) ,  Mobile Design ,  API Spec |
-| Coding        | Python , SQL , IDE,NP++                                       |
-| Dev Interview |  DSA , OOAD , SysDesign                                       |
-| QA            | Test Automation , Test Scenarios , Regression T               |
-| Devops        | CICD   , AWS/Azure , Git,Github , Jenkins ,Docker             |
-
-
-**Essential Skills Software Dev**
-* Data Structure and Algorithm 
-* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) 
-* Version Control (Git , github), Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
-* Unix(Linux) ,  Networking basics
-
-**DSA**
-* Programmer : Whiteboard (Data Structures & Algorithms) , O(n) notation , OOAD , Design Patterns
-* System Design , High Scalability
-* Leetcode ,
-
-**Design/Patterns**
-| Topic      | Skills                                              |
-|------------|-----------------------------------------------------|
-| Front End  | UI / Web / Mobile Patterns                          |
-| Back End   | DB Design ( OLTP/DW) , Query tuning                 |
-| Coding     | GOF Patterns , Coding Guidelines , code reviews(PR) |
-| API Design | API Specification                                   |
+**Process Importance**
+* Chaos          : No Planning ,Dive into Action , Lots of surprises 
+* Predictability : Planning , Defined SOP process
+* Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
 
 ## SDLC
 
 **PM**
-* PM : WBS, Estimations , Project Plan , Roadmap , WSR , Certification : PMP/CSM/SAFE           
+* PM : WBS, Estimations , Project Plan , Roadmap , WSR 
+* Certification :  PMP , CSM/CSPO, SAFE         
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 
 **BSA**
@@ -51,6 +22,31 @@ TODO : add the skills section (pdf)
 * Test : Test Plan , Test case/scenarios , Regression 
 * API/Mobile/DB Testing 
 * Test Automation : Selenium , Playwright , SOAP/Postman      
+
+
+## Dev
+
+**Essential Skills Software Dev**
+* Data Structure and Algorithm 
+* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github), Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+
+**DSA**
+* Programmer : Whiteboard  DSA (Data Structures & Algorithms) , O(n) notation , Leetcode
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+
+**Design/Patterns**
+| Topic      | Skills                                              |
+|------------|-----------------------------------------------------|
+| Front End  | UI and Web Patterns                                 |
+| Back End   | DB Design ( OLTP/DW) , Query tuning                 |
+| Mobile     | Mobile Patterns (IOS and Android)                   |
+| API Design | API Specification                                   |
+| Coding     | GOF Patterns , Coding Guidelines , code reviews(PR) |
+
 
 ## Agile and Devops
 
