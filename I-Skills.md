@@ -37,6 +37,7 @@ TODO : add the skills section (pdf)
 | Coding     | GOF Patterns , Coding Guidelines , code reviews(PR) |
 | API Design | API Specification                                   |
 
+## SDLC
 
 **PM**
 * PM : WBS, Estimations , Project Plan , Roadmap , WSR , Certification : PMP/CSM/SAFE           
@@ -51,10 +52,7 @@ TODO : add the skills section (pdf)
 * API/Mobile/DB Testing 
 * Test Automation : Selenium , Playwright , SOAP/Postman      
 
-**Devops**
-* CI and CD cheat sheet, Devops patterns , Cloud Native Patterns , 
-* Integration :Cloud  Native , EAI , API  
-* CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
+## Agile and Devops
 
 **Agile**
 * Certification : CSM /CSPO/SAFE/PMP qs
@@ -63,6 +61,13 @@ TODO : add the skills section (pdf)
 * Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
 * Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
 * Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike , Agile glossary
+
+**Devops**
+* CI and CD cheat sheet, Devops patterns , Cloud Native Patterns , 
+* Integration :Cloud  Native , EAI , API  
+* CICD Tools : JIRA(ALM) , TFS , Maven , Junit , Jenkins(build), Github , Docker/Kubernetes ,Chef/Ansible   
+
+## PDM
 
 **PDM Functional**
 * Press Release , FAQ , Product Specification , Roadmap
@@ -75,6 +80,8 @@ TODO : add the skills section (pdf)
 * HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 * PDM Interview : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
+
+## Tech Stack
 
 **Core Stack**
 | Tech             | Components  |
@@ -101,6 +108,8 @@ TODO : add the skills section (pdf)
 | Networking       | HTTPS , TCPIP                                                                |
 | OS               | windows , macos , unix , linux                                               |
 
+## Applications
+
 **Web Apps**
 * Browser :Chrome , Chromedev , Edge , Firefox                                    
 * Search : Duck Duck bangs ,Bing Search , G Search (G Image Search / Lens Search / G Voice Search )
@@ -121,7 +130,6 @@ TODO : add the skills section (pdf)
 * Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
 * Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
 
-
 **Top Websites**
 | Category     | Sites                                             |
 |--------------|---------------------------------------------------|
@@ -132,6 +140,7 @@ TODO : add the skills section (pdf)
 | QA , Portals | Wikipedia , Quora , Yahoo , Reddit                |
 | News         | CNN , BBC , ESPN , Weather                        |
 | Jobs         | Linkedin , openAI                                 |
+
 
 **Mobile Apps**
 | Category          | Examples                                                                                                               |
@@ -156,3 +165,4 @@ TODO : add the skills section (pdf)
 
 * Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+
