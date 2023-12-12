@@ -6,11 +6,12 @@
 * Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
 
 **To Learn**
-* Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Prd Roadmap , Fin Modeling
+* Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Product Roadmap , Fin Modeling
 
 ## SDLC
 **PM**
-* PM : WBS, WSR , Estimations , Project Plan(MS Project) , JIRA , RFP , Dashboard , Budget , NPV/IRR 
+* PM : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
+* Tools : Project Plan(MS Project) , JIRA
 * Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
 * Certification :  PMP , CSM/CSPO, SAFE         
 * PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
@@ -25,38 +26,38 @@
 * Test Automation : Selenium , Playwright 
 * API (SOAP/Postman) Testing / Mobile /DB Testing 
 
+## Dev
 **CSE**
-* DSA , Design/OOAD , DWBI , Data Mining , AI , ML , Stats , Probability 
+* DSA , Design/OOAD , DWBI , Data Mining 
+* AI , ML , Stats , Probability 
 * DBMS , OS(unix Internals) , Networking
 
-
-
-## Dev
 **Dev Essential Skills**
 * Data Structure and Algorithm 
 * Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) 
-* Version Control (Git , github), Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
 
 **Dev Interview**
-* Whiteboard  DSA (Data Structures & Algorithms) , O(n) notation , Leetcode
+* DSA : Whiteboard (Data Structures & Algorithms) , O(n) notation , Leetcode
 * OOAD , Design Patterns (GOF)
-* Coding Guidelines , Code review comments(PR)
 * System Design , High Scalability
+* Coding Guidelines , Code review comments(PR)
 
 **Design/Patterns**
-Front End: UI and Web Patterns 
-Back End : DB Design ( OLTP/DW) , Query tuning
-Mobile : Mobile Patterns (IOS and Android)
-API Design : API Specification
+* Front End: UI and Web Patterns 
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
 
 ## Agile and Devops
 **Agile**
 * Certification : CSM /CSPO/SAFE
 * JIRA : Basics , jql , JIRA admin 
-* Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
-* Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
+* Planning : Release Plan , MVP , MMF  
+* Sprint : Backlog (Prd/S) grooming , Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup , 
+* Story Points ,Capacity , Velocity , Epics, User Stories (INVEST)/AC , US Mapping  
 * Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
 * Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike , Agile glossary
 
@@ -96,8 +97,7 @@ API Design : API Specification
 
 **DCX**
 * Content : Drupal , PHP , UI Path
-* UX/UI : HTML5 , CSS3 , Javascript , Jquery 
-* UX/UI : NodeJS , React , Angular 
+* UX/UI : HTML5 , CSS3 , Javascript , Jquery , NodeJS , React , Angular 
 * Mobile : Android , IOS , Xamarin 
 * e-comm: SAP Hybris , Magento 
 * CRM/EAI : Salesforce , mulesoft
@@ -122,13 +122,15 @@ API Design : API Specification
 * BigData : Hadoop , Hive , Redshift , Spark , Splunk 
 * Networking : HTTPS , TCPIP
 
-
+Review and update
 | Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
 | Microservices    | Spring Bot |
 | Messaging        | AMPQ , Kafka |
 | Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
 | OS               | windows , macos , unix , linux                                               |
 
+
+ckean this as per sheet
 ## Applications
 **Web Apps**
 * Browser :Chrome , Chromedev , Edge , Firefox                                    
