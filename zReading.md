@@ -30,9 +30,7 @@
 
 
 
-
 ## Reading Topics
-
 | reading area | easy/hard | comments                            | duration |
 |--------------|-----------|-------------------------------------|----------|
 | utils        | easy      | productivity - windows              | 2d       |
@@ -42,5 +40,30 @@
 | design       | hard      | DSA , OOAD , SD                     | 2 wks    |
 | devops       | hard      | concepts for CICD                   | 2 wks    |
 | PDM          | medium    | hands on tech concepts              | 2 wks    |
+
+
+## List Revision
+* Speed reading
+* Note Taking(Cornell,mindmap)
+* APA Format
+* 26 Case Interview Formulas
+* Guesstimate Qs
+* Excel Functions ( Finance Imp)
+* CFP Investment Planning Formulas
+* CFP  Word Problems
+* Amazon FAQ
+* Amazon Press Release
+* Prd Spec examples
+* UX Examples
+* UI Patterns
+* IA examples
+* Roadmap examples
+* User Journey
+* User Persona
+* User Stories
+* DB Models
+* SQL Queries
+* batch programming cmd
+* Python code snippets
 
 
