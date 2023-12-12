@@ -1,4 +1,5 @@
 ## Notes
+
 **Process Importance**
 * Chaos          : No Planning ,Dive into Action , Lots of surprises 
 * Predictability : Planning , Defined SOP process
@@ -7,14 +8,11 @@
 **To Learn**
 * Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Prd Roadmap , Fin Modeling
 
-
 ## SDLC
 **PM**
-* PM : WBS, WSR , Estimations , Project Plan , MS Project/JIRA
-* PM : RFP , Dashboard , Budget , NPV/IRR 
-* Certification :  PMP , CSM/CSPO, SAFE         
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+* PM : WBS, WSR , Estimations , Project Plan(MS Project) , JIRA , RFP , Dashboard , Budget , NPV/IRR 
 * Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
+* Certification :  PMP , CSM/CSPO, SAFE         
 * PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 
 **BSA**
@@ -31,24 +29,10 @@
 * DSA , Design/OOAD , DWBI , Data Mining , AI , ML , Stats , Probability 
 * DBMS , OS(unix Internals) , Networking
 
-**IT Svc Domain**
-* Misc : Globus , Domain (BSA) , PTFT(QA)
-* Mainframe : Mainframe , AS400 
-* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* Ent Apps : ERP , CRM , EAI 
 
-**Web tech**
-* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI 
-
-
-**Domain**
-* Scalability : Sys Design , SRE , High Scalability 
-* Prd Domain : Information Retrieval, Search , Machine Learning , NLP
 
 ## Dev
-**Essential Skills Software Dev**
+**Dev Essential Skills**
 * Data Structure and Algorithm 
 * Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
 * Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) 
@@ -94,32 +78,21 @@ API Design : API Specification
 * PDM Interview : Product Design Qs, Estimation Qs , Mental Math , Frameworks , Case I/w notes , cheat sheet 
 
 ## Tech Stack
-**Startup Tech**
-* Prog Language : Python , Java , Javascript , NodeJS , PHP , Scala
-* Front End : Ruby on Rails , Django , HTML5 , CSS , Jquery , AngularJS , Bootstrap 
-* DB/Caching : Mysql , oracle , mongodb , redis , memcache
-* API : facebook , twitter , gmaps integration
-* Mobile : IOS , Android 
-* Infra : AWS , Azure , Google Cloud , Heroku ,
-* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
-* Search : Elasticsearch , Solr , Lucene 
-* BigData : Hadoop , Hive , Redshift , Spark , Splunk 
-* Adv Tech : Big Data , ML , NLP , Comp Vision
+**IT Svc Domain**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Mainframe : Mainframe , AS400 
+* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
+* Ent Apps : ERP , CRM , EAI 
 
+**Web tech**
+* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI 
 
-
-
-**Core Stack**
-| Tech             | Components  |
-| ---------------- | ----------- |
-| Programming      | Java , Python , Javascript      |
-| Programming      | PHP , Ruby on Rails , Haskell/Erlang, C/C++                     |
-| Front End        | HTML5 , CSS/CSS3 , Jquery , Bootstrap, D3/Express               |
-| Web Framework    | React , Angular JS , NodeJS , Ruby on Rails  , Django ,Struts                        |
-| Web Server       | Apache , Tomcat                                                                      |
-| Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
-| API              | REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)    |
-| Mobile           | IOS, Android                                                                         |
+**Service Interview**
+* People : Skills , competency 
+* Process : CMM , Six Sigma , Quality documentation
+* Tools : Dev/Test , Dev/QA/Prod Environment
 
 **DCX**
 * Content : Drupal , PHP , UI Path
@@ -129,30 +102,34 @@ API Design : API Specification
 * e-comm: SAP Hybris , Magento 
 * CRM/EAI : Salesforce , mulesoft
 
-**Service Interview**
-* People : Skills , competency 
-* Process : CMM , Six Sigma , Quality documentation
-* Tools : Dev/Test , Dev/QA/Prod Environment
+**Domain**
+* Scalability : Sys Design , SRE , High Scalability 
+* Prd Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+
+**Startup Tech**
+* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
+* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery ,  , 
+* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express
+* Web Server : Apache , Tomcat   
+* DB SQL : Mysql , oracle , 
+* DB Nosql : mongodb
+* Caching : redis , memcache
+* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
+* Mobile : IOS , Android 
+* Cloud : AWS , Azure , Google Cloud , Heroku ,
+* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
+* Search : Elasticsearch , Solr , Lucene 
+* BigData : Hadoop , Hive , Redshift , Spark , Splunk 
+* Networking : HTTPS , TCPIP
 
 
-
-
-
-**Advanced Stack**
-| Tech             | Components |
-| ---------------- | ----------- |
 | Domain           | ecommerce(Magento) , CRM(Salesforce) , EAI(Mulesoft) |
-| Domain           | Machine Learning(Google), IR , NLP , Computer Vision |
-| Cloud            | AWS , Azure , GCP |
 | Microservices    | Spring Bot |
 | Messaging        | AMPQ , Kafka |
-| Search           | Elastic Search  ,  Solr , Lucene |
 | Big Data         | Hadoop , HDFS , Map Reduce , Spark , Storm , Scoop , Hive , HBase , Tableau  |
-| Networking       | HTTPS , TCPIP                                                                |
 | OS               | windows , macos , unix , linux                                               |
 
 ## Applications
-
 **Web Apps**
 * Browser :Chrome , Chromedev , Edge , Firefox                                    
 * Search : Duck Duck bangs ,Bing Search , G Search (G Image Search / Lens Search / G Voice Search )
@@ -225,3 +202,4 @@ API Design : API Specification
 * MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
 * Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
 * MS word : styles ,word tips , gdocs tips , ghseets tricks 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
