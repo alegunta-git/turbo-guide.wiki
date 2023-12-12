@@ -1,21 +1,25 @@
-TODO : add the skills section (pdf)
-
 ## Notes
-
 **Process Importance**
 * Chaos          : No Planning ,Dive into Action , Lots of surprises 
 * Predictability : Planning , Defined SOP process
 * Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
 
-## SDLC
+**To Learn**
+* Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Prd Roadmap , Fin Modeling
 
+
+## SDLC
 **PM**
-* PM : WBS, Estimations , Project Plan , Roadmap , WSR 
+* PM : WBS, WSR , Estimations , Project Plan , MS Project/JIRA
+* PM : RFP , Dashboard , Budget , NPV/IRR 
 * Certification :  PMP , CSM/CSPO, SAFE         
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
+* PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 
 **BSA**
-* Requirements : Req Patterns , Document Reqs , Data modeling , User Stories , User Guide 
+* Requirements : Reqs Elicitation , Document Reqs , Use Case , User Stories , User Guide
+* BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
 * BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 
 **QA**
@@ -23,9 +27,22 @@ TODO : add the skills section (pdf)
 * API/Mobile/DB Testing 
 * Test Automation : Selenium , Playwright , SOAP/Postman      
 
+**CSE**
+* DSA , Design/OOAD , DWBI , Data Mining , AI , ML , Stats , Probability 
+* DBMS , OS(unix Internals) , Networking
+
+**IT Svc Domain**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Mainframe : Mainframe , AS400 
+* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
+* Ent Apps : ERP , CRM , EAI 
+
+**Web tech**
+* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI 
 
 ## Dev
-
 **Essential Skills Software Dev**
 * Data Structure and Algorithm 
 * Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
@@ -33,26 +50,22 @@ TODO : add the skills section (pdf)
 * Version Control (Git , github), Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
 
-**DSA**
-* Programmer : Whiteboard  DSA (Data Structures & Algorithms) , O(n) notation , Leetcode
+**Dev Interview**
+* Whiteboard  DSA (Data Structures & Algorithms) , O(n) notation , Leetcode
 * OOAD , Design Patterns (GOF)
+* Coding Guidelines , Code review comments(PR)
 * System Design , High Scalability
 
 **Design/Patterns**
-| Topic      | Skills                                              |
-|------------|-----------------------------------------------------|
-| Front End  | UI and Web Patterns                                 |
-| Back End   | DB Design ( OLTP/DW) , Query tuning                 |
-| Mobile     | Mobile Patterns (IOS and Android)                   |
-| API Design | API Specification                                   |
-| Coding     | GOF Patterns , Coding Guidelines , code reviews(PR) |
-
+Front End: UI and Web Patterns 
+Back End : DB Design ( OLTP/DW) , Query tuning
+Mobile : Mobile Patterns (IOS and Android)
+API Design : API Specification
 
 ## Agile and Devops
-
 **Agile**
-* Certification : CSM /CSPO/SAFE/PMP qs
-* JIRA : Basics , jql , admin 
+* Certification : CSM /CSPO/SAFE
+* JIRA : Basics , jql , JIRA admin 
 * Planning : Release Plan ,MVP , MMF ,Sprints(Timeboxing) , Sprint Planning / Sprint Review /Demo/ Daily Standup 
 * Sprint : Backlog (Prd/S) grooming / Stry Points ,Capacity , Veolcity , Epics, UStories (INVEST)/AC ,US Mapping  
 * Tools : Board , BD chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
@@ -90,6 +103,23 @@ TODO : add the skills section (pdf)
 | Back  End        | Oracle , MYSQL , NOSQL,Hibernate                                                     |
 | API              | REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)    |
 | Mobile           | IOS, Android                                                                         |
+
+**DCX**
+* Content : Drupal , PHP , UI Path
+* UX/UI : HTML5 , CSS3 , Javascript , Jquery 
+* UX/UI : NodeJS , React , Angular 
+* Mobile : Android , IOS , Xamarin 
+* e-comm: SAP Hybris , Magento 
+* CRM/EAI : Salesforce , mulesoft
+
+**Service Interview**
+* People : Skills , competency 
+* Process : CMM , Six Sigma , Quality documentation
+* Tools : Dev/Test , Dev/QA/Prod Environment
+
+
+
+
 
 **Advanced Stack**
 | Tech             | Components |
