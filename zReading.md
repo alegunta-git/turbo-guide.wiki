@@ -3,10 +3,6 @@
 * [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
 * [Phn Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
 
-
-**Reading List**
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-
 **syllabus**
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
 * [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
@@ -65,5 +61,12 @@
 * SQL Queries
 * batch programming cmd
 * Python code snippets
+
+## Reading List 
+**Agile**
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
+
+
 
 
