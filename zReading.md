@@ -67,6 +67,19 @@
 * [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
 * [21 Devops books](https://www.plutora.com/devops-at-scale/books)
 
+**Dev**
+* [70 books](https://learntocodewith.me/posts/programming-books/)
 
 
+**P Fin**
+* [10 books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
+* [15 books](https://groww.in/blog/books-investing-stock-markets-trading)
+* [Investing](https://groww.in/blog/best-books-investing)
 
+**Amazon**
+* [system design](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_3?keywords=system+design&qid=1695365355&sr=8-3)
+* [aws in action](https://www.amazon.com/Amazon-Services-Action-Third-depth/dp/163343916X/ref=sr_1_1?crid=XP9P2EH4YR7W&keywords=aws+in+action&qid=1702532672&sprefix=aws+in+action%2Caps%2C327&sr=8-1)
+
+**G Search**
+* [Agile](https://www.google.com/search?q=books+on+agile&rlz=1C1CHBF_enIN1078IN1078&oq=books+on+agile&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIICAQQABgWGB4yCAgFEAAYFhgeMggIBhAAGBYYHjIICAcQABgWGB4yCggIEAAYDxgWGB4yCggJEAAYDxgWGB7SAQg0MzMyajBqN6gCALACAA&sourceid=chrome&ie=UTF-8)
+[Business Analyst](https://www.google.com/search?q=books+on+business+analyst&newwindow=1&sca_esv=590804984&rlz=1C1CHBF_enIN1078IN1078&sxsrf=AM9HkKkTxfqNQlY6N7nyxveGED2xziHUbg%3A1702532881521&ei=EZd6ZcquH8W9seMP286juAE&ved=0ahUKEwiK-_ucnY6DAxXFXmwGHVvnCBcQ4dUDCBA&uact=5&oq=books+on+business+analyst&gs_lp=Egxnd3Mtd2l6LXNlcnAiGWJvb2tzIG9uIGJ1c2luZXNzIGFuYWx5c3QyBRAAGIAEMggQABgWGB4YDzIGEAAYFhgeMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGA0jPIVCXA1iqIHACeACQAQCYAXKgAfcNqgEEMTAuOLgBA8gBAPgBAcICChAjGIAEGIoFGCfCAhEQABiABBiKBRiRAhixAxiDAcICCxAAGIAEGIoFGJECwgIIEAAYgAQYsQPCAgoQABiABBgUGIcC4gMEGAEgQYgGAQ&sclient=gws-wiz-serp)
