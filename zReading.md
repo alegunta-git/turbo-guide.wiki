@@ -26,7 +26,7 @@
 
 
 
-## Reading Topics
+## Study Plan
 | reading area | easy/hard | comments                            | duration |
 |--------------|-----------|-------------------------------------|----------|
 | utils        | easy      | productivity - windows              | 2d       |
@@ -37,30 +37,23 @@
 | devops       | hard      | concepts for CICD                   | 2 wks    |
 | PDM          | medium    | hands on tech concepts              | 2 wks    |
 
+**Reading Topics**
+* Consultant , Study 
+* Test cases , PM , BSA , OOAD , DB , API , Web Design , UI Patterns
+* Excel , PPT , G Search
+* Agile cert , JIRA , AWS , devops 
+* Dev , DSA , Coding Ivw ,SD Ivw
+* P Fin basic , bks , ETW , CFP 
+* PDM , PDM ivw , Case ivw 
 
 ## List Revision
-* Speed reading
-* Note Taking(Cornell,mindmap)
-* APA Format
-* 26 Case Interview Formulas
-* Guesstimate Qs
-* Excel Functions ( Finance Imp)
-* CFP Investment Planning Formulas
-* CFP  Word Problems
-* Amazon FAQ
-* Amazon Press Release
-* Prd Spec examples
-* UX Examples
-* UI Patterns
-* IA examples
-* Roadmap examples
-* User Journey
-* User Persona
-* User Stories
-* DB Models
-* SQL Queries
-* batch programming cmd
-* Python code snippets
+* Speed reading , Note Taking(Cornell,mindmap) , APA Format
+* 26 Case I Formulas , Guesstimate Qs , Excel Functions ( Finance Imp)
+* CFP Formulas , CFP  Word Problems
+* Amazon FAQ , Amazon Press Release , Prd Spec examples
+* UX Examples ,  UI Patterns , DB Models , IA examples , Roadmap examples
+* User Journey , User Persona , User Stories
+* SQL Queries , batch programming , Python code snippets
 
 ## Reading List 
 **Agile**
