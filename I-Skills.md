@@ -251,3 +251,4 @@
 * Cisco 
 * JIRA 
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
+* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
