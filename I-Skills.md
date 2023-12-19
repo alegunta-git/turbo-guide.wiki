@@ -13,7 +13,6 @@
 * Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
 * Tools : Project Plan(MS Project) , JIRA
 * Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
-* Certification :  PMP , CSM/CSPO, SAFE         
 * PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 
 **BSA**
@@ -54,7 +53,6 @@
 
 ## Agile and Devops
 **Agile**
-* Certification : CSM /CSPO/SAFE
 * JIRA : Basics , jql , JIRA admin 
 * Planning : Release Plan , MVP , MMF  
 * Sprint : Backlog (Prd/S) grooming , Timeboxing Sprints , Sprint Planning / Sprint Review /Demo/ Daily Standup , 
@@ -230,3 +228,26 @@
 * MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
 * MS word : styles ,word tips , gdocs tips , ghseets tricks 
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+
+## Certification
+**Role Based**
+* PM : PMP 
+* Agile : CSM , CSPO , SAFE 
+* BSA : CBAP
+* Design : Enterprise Architect 
+* Code : DSA 
+* QA : 
+* Devops : 
+* Security : CRISC , CISSP , CISM , CISA 
+* Networking : CompTIA , ITIL , CEH
+
+
+**Vendor**
+* AWS : AWS Cloud Practitioner , AWS Solution Architect 
+* Google GCP Data Engineer , Cloud Architect
+* Oracle : SQL , Java 
+* Microsoft : MCSD , Azure 
+* Salesforce 
+* Cisco 
+* JIRA 
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
