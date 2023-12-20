@@ -1,5 +1,10 @@
-**TTD**
-* [TTD](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
+**P Fin**
+* Books : P Fin India , P Fin USA , P Fin Formulas
+* Cert: JAIIB , NCFM(MF,Stocks) , NISM(MF,Advisor) 
+* CFP : IMS Proschool , ETW qs , CFP case studies , yt case studies 
+* Masters : WB , PL , Dr Alexander , Tech A/s 
+* Tax : y/e return calc , IT filing 
+
 
 **Formulas**
 * [10 Fin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
