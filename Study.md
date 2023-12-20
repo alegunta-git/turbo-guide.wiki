@@ -1,5 +1,5 @@
 
-## Study
+## Study Skills
 * LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Driving
 * Study Techniques , SQ3R , Speed reading , Note taking ( cornell , mind map , short hand , outline ) 
 * 2 by 2 grid, T10 Dia , Vedic maths , percentage
