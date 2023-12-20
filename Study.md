@@ -21,6 +21,11 @@
 * Toolkit : Problem Restatement , Pro-cons-Fixes , Divergent/Convergent , Sorting/Chronologies/Timelines
 * Causal Flow Diagram , The Matrix , Scenario tree , Weighted Ranking, Hypothesis Testing, Probability Tree 
 
+**Process Importance**
+* Chaos          : No Planning ,Dive into Action , Lots of surprises 
+* Predictability : Planning , Defined SOP process
+* Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
+
 **Motivation**
 * Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
 * Repetition does not spoil prayer
