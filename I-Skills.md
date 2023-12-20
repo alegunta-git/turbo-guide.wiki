@@ -1,24 +1,13 @@
-**Process Importance**
-* Chaos          : No Planning ,Dive into Action , Lots of surprises 
-* Predictability : Planning , Defined SOP process
-* Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
-
-**To Learn**
-* Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Product Roadmap , Fin Modeling
+**To Learn:Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Product Roadmap , Fin Modeling**
 
 ## Certification
-**Role Based**
 * PM : PMP 
 * Agile : CSM , CSPO , SAFE 
 * BSA : CBAP
-* Design : Enterprise Architect 
-* Code : DSA 
-* QA : 
+* QA : ISTB
 * Devops : 
 * Security : CRISC , CISSP , CISM , CISA 
 * Networking : CompTIA , ITIL , CEH
-
-**Vendor**
 * AWS : AWS Cloud Practitioner , AWS Solution Architect 
 * Google GCP Data Engineer , Cloud Architect
 * Oracle : SQL , Java 
@@ -28,6 +17,15 @@
 * JIRA 
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
 * [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+
+**Tools**
+* Search : Dr Russell , G Search operators , tips ,ddg bangs 
+* SEO : keywords , basics 
+* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
+* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
+* MS word : styles ,word tips , gdocs tips , ghseets tricks 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 
 
 ## SDLC
@@ -40,12 +38,30 @@
 **BSA**
 * Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
 * BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
+
+**BSA Training**
 * BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
+
 
 **QA**
 * Test Plan , Test Scenarios , Test Cases , Regression 
 * Test Automation : Selenium , Playwright 
 * API (SOAP/Postman) Testing / Mobile /DB Testing 
+
+**IT Service**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Mainframe : Mainframe , AS400 
+* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
+* Ent Apps : ERP , CRM , EAI 
+* People : Skills , competency 
+* Process : CMM , Six Sigma , Quality/SOP documentation
+* Tools : Dev/Test , Dev/QA/Prod Environment
+
+**Domain**
+* Scalability : Sys Design , SRE , High Scalability 
+* Prd Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
+* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
 
 ## Dev
 **CSE**
@@ -93,7 +109,6 @@
 * Container : Docker
 * Orchestration : Kubernetes
 
-
 ## PDM
 **PDM Handson**
 * Roadmap , UX , IA , UI Patterns , DB models
@@ -107,23 +122,6 @@
 * PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
 
 ## Tech Stack
-**Service Interview**
-* People : Skills , competency 
-* Process : CMM , Six Sigma , Quality/SOP documentation
-* Tools : Dev/Test , Dev/QA/Prod Environment
-
-**IT Svc Domain**
-* Misc : Globus , Domain (BSA) , PTFT(QA)
-* Mainframe : Mainframe , AS400 
-* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* Ent Apps : ERP , CRM , EAI 
-* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
-
-**Web tech**
-* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI 
-
 **DCX**
 * UX/UI : HTML5 , CSS3 , Javascript , Jquery , React , Angular , NodeJS ,
 * Content : Drupal , PHP 
@@ -132,10 +130,11 @@
 * CRM : CRM(Salesforce) , EAI(mulesoft)
 * RPA : UI Path 
 
-**Domain**
-* Scalability : Sys Design , SRE , High Scalability 
-* Prd Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
-* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
+**Web tech**
+* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI 
+
 
 **Startup Tech**
 * Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
@@ -232,20 +231,4 @@
 *  Food  :  McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        
 *  Travel : Ola , Rapido , G Maps , Uber , Where is my Train , FlightRadar24 
 *  Travel : Redbus ,porter , booking.com , Airbnb , G earth , inDrive , AutoNavi 
-
-**P Fin**
-* Books : P Fin India , P Fin USA , P Fin Formulas
-* Cert: JAIIB , NCFM(MF,Stocks) , NISM(MF,Advisor) 
-* CFP : IMS Proschool , ETW qs , CFP case studies , yt case studies 
-* Masters : WB , PL , Dr Alexander , Tech A/s 
-* Tax : y/e return calc , IT filing 
-
-**Tools**
-* Search : Dr Russell , G Search operators , tips ,ddg bangs 
-* SEO : keywords , basics 
-* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
-* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
-* MS word : styles ,word tips , gdocs tips , ghseets tricks 
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 
