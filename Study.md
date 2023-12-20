@@ -1,3 +1,34 @@
+## Study
+* Study : Speed reading , SQ3R , Note taking ( cornell , mind map , short hand , outline ) 
+* Study : 2 by 2 grid, T10 Dia , Vedic maths , percentage
+* School - syllabus - read textbook - attend class - do homework - revise notes - test prep - exams  ( memorization) - marks
+* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Driving
+
+## Quotes
+
+**GTD**
+* Apple : Simplify/Simplify/Simplify , Real Estate : Location,Location,Location
+* 5S , PEEP(Place for everything , everything has its own place ) , Time is money , Measure twice , cut once 
+
+**Motivation**
+* Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
+* Repetition does not spoil prayer
+* Reduce Operational Burden
+* WB Rule 1, Rule 2 
+
+**Engineering**
+* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world. 
+* Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
+
+**Lists**
+* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
+* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
+* Area  : TBD
+
+
+
+## Links
+
 **IAS**
 * [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
@@ -43,34 +74,6 @@
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
 
-
-**Business**
-* PEEP  Place for everything , everything has its own place
-* Penny Wise , Pound Foolish
-* Step up the gas pedal , make the best use of time and resources 
-* Measure twice , cut once 
-
-**Motivation**
-* Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
-
-**Engineering**
-* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world. 
-* Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
-
-
-**Lists**
-* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
-* Area  : TBD
-
-
-**Study**
-* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Car Driving
-* Study : Speed reading , SQ3R , Note taking ( cornell , mind map , short hand , outline ) 
-* Study : 2 by 2 grid, T10 Dia , Vedic maths , percentage
-* School - syllabus - read textbook - attend class - do homework - revise notes - test prep - exams  ( memorization) - marks
-
-
 **UPSC CSE**
 * Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey 
 * Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
@@ -84,7 +87,6 @@
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech 
 * Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * IR : Orgzn , Conf , Summits , Reports , APEC  
-
 
 **youtube niche**
 * Travel : City Tours , Travel Vlogging
