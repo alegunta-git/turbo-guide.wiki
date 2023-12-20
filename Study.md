@@ -9,6 +9,9 @@
 **GTD**
 * Apple : Simplify/Simplify/Simplify , Real Estate : Location,Location,Location
 * 5S , PEEP(Place for everything , everything has its own place ) , Time is money , Measure twice , cut once 
+* Problem Solving : 80/20 , Invert , Zipfs Law , Power Curve , Long Tail , 
+* Toolkit : Problem Restatement , Pro-cons-Fixes , Divergent/Convergent , Sorting/Chronologies/Timelines
+* Causal Flow Diagram , The Matrix , Scenario tree , Weighted Ranking, Hypothesis Testing, Probability Tree 
 
 **Motivation**
 * Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
@@ -24,7 +27,6 @@
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 * Area  : TBD
-
 
 
 ## Links
