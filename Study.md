@@ -1,11 +1,19 @@
+
 ## Study
-* Study : Speed reading , SQ3R , Note taking ( cornell , mind map , short hand , outline ) 
-* Study : 2 by 2 grid, T10 Dia , Vedic maths , percentage
-* School - syllabus - read textbook - attend class - do homework - revise notes - test prep - exams  ( memorization) - marks
 * LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Driving
+* Study Techniques , SQ3R , Speed reading , Note taking ( cornell , mind map , short hand , outline ) 
+* 2 by 2 grid, T10 Dia , Vedic maths , percentage
+
+## School/Exam Prep
+* Review syllabus , Topics : Length + weightage , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
+* Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
+* Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
+* Understand concepts(reading/videos) ,  Videos 1.5x repeat , 
+* Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom))
+* Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's 
+* Attempt mocks (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
 
 ## Quotes
-
 **GTD**
 * Apple : Simplify/Simplify/Simplify , Real Estate : Location,Location,Location
 * 5S , PEEP(Place for everything , everything has its own place ) , Time is money , Measure twice , cut once 
