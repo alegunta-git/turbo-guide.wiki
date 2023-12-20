@@ -1,5 +1,3 @@
-## Notes
-
 **Process Importance**
 * Chaos          : No Planning ,Dive into Action , Lots of surprises 
 * Predictability : Planning , Defined SOP process
@@ -7,6 +5,30 @@
 
 **To Learn**
 * Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Product Roadmap , Fin Modeling
+
+## Certification
+**Role Based**
+* PM : PMP 
+* Agile : CSM , CSPO , SAFE 
+* BSA : CBAP
+* Design : Enterprise Architect 
+* Code : DSA 
+* QA : 
+* Devops : 
+* Security : CRISC , CISSP , CISM , CISA 
+* Networking : CompTIA , ITIL , CEH
+
+**Vendor**
+* AWS : AWS Cloud Practitioner , AWS Solution Architect 
+* Google GCP Data Engineer , Cloud Architect
+* Oracle : SQL , Java 
+* Microsoft : MCSD , Azure 
+* Salesforce 
+* Cisco 
+* JIRA 
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+
 
 ## SDLC
 **PM**
@@ -189,8 +211,7 @@
 * Storage : G Drive , Dropbox , Onedrive
 * Email : Gmail ,Outlook , Omegle
 * Products : Apple , Microsoft , Samsung , Oracle , Github
-
-                          
+                         
 
 **Mobile Apps**
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
@@ -212,7 +233,6 @@
 *  Travel : Ola , Rapido , G Maps , Uber , Where is my Train , FlightRadar24 
 *  Travel : Redbus ,porter , booking.com , Airbnb , G earth , inDrive , AutoNavi 
 
-
 **P Fin**
 * Books : P Fin India , P Fin USA , P Fin Formulas
 * Cert: JAIIB , NCFM(MF,Stocks) , NISM(MF,Advisor) 
@@ -229,26 +249,3 @@
 * MS word : styles ,word tips , gdocs tips , ghseets tricks 
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 
-## Certification
-**Role Based**
-* PM : PMP 
-* Agile : CSM , CSPO , SAFE 
-* BSA : CBAP
-* Design : Enterprise Architect 
-* Code : DSA 
-* QA : 
-* Devops : 
-* Security : CRISC , CISSP , CISM , CISA 
-* Networking : CompTIA , ITIL , CEH
-
-
-**Vendor**
-* AWS : AWS Cloud Practitioner , AWS Solution Architect 
-* Google GCP Data Engineer , Cloud Architect
-* Oracle : SQL , Java 
-* Microsoft : MCSD , Azure 
-* Salesforce 
-* Cisco 
-* JIRA 
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
