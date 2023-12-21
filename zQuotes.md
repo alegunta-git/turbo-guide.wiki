@@ -21,9 +21,8 @@
 * BUJO notes 27 TH 9a Checkin@Hotel 3p yoga class 7p Dinner 
 * Real Estate : Location,Location,Location 
 * 5S , PEEP(Place for everything , everything has its own place) , Time is money , Measure twice , cut once 
-* Increase effectiveness , eliminating mundane maintenance activities  
-* Accept Rules or Change ballparks , Goals -> Values -> Action Plans -> Daily Activities (Business/Personal) , activities/phone calls
-* Howard(Starbucks) :read 3 np(ST,WSJ,NYT) ,listen voicemail(sales reslt smry) , calls(challenges/numbers sense) , read flash report
+* Increase effectiveness , eliminating mundane maintenance activities , Accept Rules or Change ballparks , Goals -> Values -> Action Plans -> Daily Activities (Business/Personal) , activities/phone calls
+* Howard(Starbucks) :read 3 np(ST,WSJ,NYT) ,listen voicemail(sales reslt smry) , read flash report , calls(challenges/numbers sense) 
 * 101 ways : 80/20 (efforts) , Use SOP (Dont reinvent wheel,learn from repetition , last time) , Save components , Customer Welcome kit common faq's , * 101 : Use Checklists , look combinations(its all done before) , pocket to do list(write ideas/thoughts) , Filing sys (all aspects) , Dont pack rat
 * 101 : Calendar (Appointments,due dates) , Cork wall (8.5 by 11) , Keep clean desk (min messy area), Put things in same place every time , 
 * 101 : clutter enemy of orgzn & productivity , Top 3/5 things start_of_day , Organize/Store and retrieve data , boilerplate files (Master list)
