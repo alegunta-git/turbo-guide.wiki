@@ -1,6 +1,11 @@
 **TTD**
 * [TTD](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
+
+**Weather**
+* [Mausam](https://mausam.imd.gov.in)
+
+
 **India**
 * [Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
 * [India agenda](https://soultravelindia.com/best-places-to-visit-india-month/)
