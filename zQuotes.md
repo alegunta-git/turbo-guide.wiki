@@ -1,6 +1,7 @@
 **To Learn**
 * C : Issue Tree , Mckinsey Deck , Product Road map , 
 * PM : WBS(Scope,Timeline) ,Fin Modeling
+* manish chokani , louis yamada
 
 **Process Importance**
 * Chaos          : No Planning ,Dive into Action , Lots of surprises 
@@ -34,12 +35,13 @@
 
 **Business**
 * Top Dept goals (yearly) , This quarter priorities , List of action items / Focus areas ( 2 weeks) 
-* Apple : Simplify/Simplify/Simplify , Simplify Target 
+* Google HR :1.Consulting (Structure , H2 solve Biz Problem) 2.HR Experience 3.Analytics(SQL/R)
+* Apple : Simplify/Simplify/Simplify , Simplify Target , 1.Simplify 2.Focus 3.Relentless in execution
 * When in Doubt Minimize/Throw out , Small groups better relationships 
 * Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg) , Launch events(choreograph, backup) , 10x change tech
 * G Lazlo Hierarchy : HR that works , mass Customization , Anticipation , Nirvana 
-* Solve Top 3 initiatives , Prove IT value , Prj(Business owner/ROI) , Find stuff not to do , Cross off Low ROI prj from List , Review skills inventory (15m) , Prj : Enhancements(Prdy/costs) , Frontier(diff competitor) , Lights on , Infra (HW,SW)
-* All Things Distributed : Working backwards , Start Press release (feature/benefits) , Write FAQ , Define Customer Exp(UI,usecase), Write User manual (Concepts , Howto , reference) 
+* CIO : Dont try to solve many problems at same time ,Direct aim Top 3 initiatives , Prove IT value , Prj(Business owner/ROI) , Find stuff not to do , Cross off Low ROI prj from List , Review skills inventory (15m) , Prj : Enhancements(Prdy/costs) , Frontier(diff competitor) , Lights on , Infra (HW,SW)
+* All Things Distributed : Working backwards , Start Press release (feature/benefits) , Write FAQ , Define Customer Exp(UI Mockup ,Web svc usecase/code snippets), Write User manual (Concepts , Howto , reference) 
 * Chris C : Roadmap , Bring ideas to table , Start small , carry learnings , dont be afraid of failure ,cycle time , Dont boil ocean
 
 **Motivation**
