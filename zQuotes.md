@@ -1,15 +1,25 @@
 ## Quotes
-**GTD**
-* Apple : Simplify/Simplify/Simplify , Real Estate : Location,Location,Location
-* 5S , PEEP(Place for everything , everything has its own place ) , Time is money , Measure twice , cut once 
-* Problem Solving : 80/20 , Invert , Zipfs Law , Power Curve , Long Tail , 
-* Toolkit : Problem Restatement , Pro-cons-Fixes , Divergent/Convergent , Sorting/Chronologies/Timelines
-* Causal Flow Diagram , The Matrix , Scenario tree , Weighted Ranking, Hypothesis Testing, Probability Tree 
-
 **Process Importance**
 * Chaos          : No Planning ,Dive into Action , Lots of surprises 
 * Predictability : Planning , Defined SOP process
 * Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
+
+**GTD**
+* 5S , PEEP(Place for everything , everything has its own place) , Time is money , Measure twice , cut once 
+* Real Estate : Location,Location,Location
+* BUJO notes 27 TH 9a Checkin@Hotel 3p yoga class 7p Dinner 
+
+**Business**
+* Apple : Simplify/Simplify/Simplify , Simplify Target , When in Doubt Minimize/Throw out , Small groups better relationships , Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg) , Launch events(choreograph, backup) , 10x change tech
+* Howard(Starbucks) :read 3 np(ST,WSJ,NYT) ,listen voicemail(sales reslt smry) , calls(challenges/numbers sense) , read flash report
+* G Lazlo Hierarchy : HR that works , mass Customization , Anticipation , Nirvana 
+* Solve Top 3 initiatives , Prove IT value , Prj(Business owner/ROI) , Find stuff not to do , Cross off Low ROI prj from List , Review skills inventory (15m) , Prj : Enhancements(Prdy/costs) , Frontier(diff competitor) , Lights on , Infra (HW,SW)
+* All Things Distributed : Working backwards , Start Press release (feature/benefits) , Write FAQ , Define Customer Exp(UI,usecase), Write User manual (Concepts , Howto , reference) 
+* 
+
+**Problem solving**
+* Tools : 80/20 , Invert , Zipfs Law , Power Curve , Long Tail , 
+* Toolkit : Problem Restatement , Pro-cons-Fixes , Divergent/Convergent , Sorting/Chronologies/Timelines , Causal Flow Diagram , The Matrix , Scenario tree , Weighted Ranking, Hypothesis Testing, Probability Tree 
 
 **Motivation**
 * Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
