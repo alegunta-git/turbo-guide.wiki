@@ -1,17 +1,48 @@
+## LIG Skills
+* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Driving
 
 ## Study Skills
-* LIG Skills  : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Driving
 * Study Techniques , SQ3R , Speed reading , Note taking ( cornell , mind map , short hand , outline ) 
-* 2 by 2 grid, T10 Dia , Vedic maths , percentage
+* Dia : 2 by 2 grid, T10 Dia , Vedic maths , percentage
 
-## School/Exam Prep
-* Review syllabus , Topics : Length + weightage , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
+## Speed Reading
+* Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
+* Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
+* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision , look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) , transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
+
+## Exam Prep
+* Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
 * Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
 * Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
 * Understand concepts(reading/videos) ,  Videos 1.5x repeat , 
 * Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom))
 * Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's 
 * Attempt mocks (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
+
+
+**UPSC CSE**
+* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey 
+* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB 
+* Economics : Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
+* Polity : Preamble , Rights & Duties , President and Governor, PRI 
+* Polity : Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* AgriC - Fin , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech 
+* Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* IR : Orgzn , Conf , Summits , Reports , APEC  
+
+**youtube niche**
+* Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
+* Review : Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
+* Tech :  Tech & Gadget , Unboxing , H2 create Videos , Edu channel , Drawing & sketching tut , Digital Marketing & Blogging
+* Tips : Fashion & Style Tips , Life Hacks , Helpful Software & Apps 
+* Hobbies :Gardening , Pets&animals,DIY Crafts,Dance , Music instrument , Hairstyle Ideas , Makeup , Beauty
+* LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
+* Travel : City Tours , Travel Vlogging
+
 
 
 ## Links
@@ -60,27 +91,6 @@
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
 
-**UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey 
-* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , WB 
-* Economics : Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* Polity : Preamble , Rights & Duties , President and Governor, PRI 
-* Polity : Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation , Reports , Indices ,Climate change
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech 
-* Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* IR : Orgzn , Conf , Summits , Reports , APEC  
 
-**youtube niche**
-* Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
-* Review : Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
-* Tech :  Tech & Gadget , Unboxing , H2 create Videos , Edu channel , Drawing & sketching tut , Digital Marketing & Blogging
-* Tips : Fashion & Style Tips , Life Hacks , Helpful Software & Apps 
-* Hobbies :Gardening , Pets&animals,DIY Crafts,Dance , Music instrument , Haircare & Hairstyle Ideas , Makeup , Beauty
-* LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
-* Travel : City Tours , Travel Vlogging , 
 
 
