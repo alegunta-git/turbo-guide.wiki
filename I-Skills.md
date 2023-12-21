@@ -5,6 +5,7 @@
 * Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
 * Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
+* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
 
 **Dev Interview**
 * DSA : Whiteboard Coding , O(n) notation , Leetcode
@@ -30,6 +31,8 @@
 * Code Configuration : Chef , Puppet , Ansible
 * Container : Docker
 * Orchestration : Kubernetes
+* Monitoring : Nagios
+* End to End Tracing : New relic 
 
 ## Agile
 * JIRA : Basics , jql , JIRA admin 
@@ -56,6 +59,8 @@
 * Tools : Project Plan(MS Project) , JIRA
 * Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
 * PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+* IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
 
 **BSA**
 * Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
@@ -108,13 +113,14 @@
 * Misc : Globus , Domain (BSA) , PTFT(QA) | Ent Apps : ERP , CRM , EAI  | Apps : MS Web RDBMS DWBI
 * Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
 * People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
+* UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
 
 **Startup Tech**
 * Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
 * Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
 * FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
 * Java Frameworks : Struts , Spring , Hibernate
-* Web Server : Apache , Tomcat   
+* Web Server : Apache , Tomcat , Nginx 
 * DB SQL : Mysql , oracle , MS SQL server ,SQLlite
 * DB Nosql : mongodb , cassandra
 * Caching : redis , memcache
@@ -124,13 +130,19 @@
 * Microservices : Spring Bot
 * Cloud : AWS , Azure , Google Cloud , Heroku ,
 * Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
-* Search : Elasticsearch , Solr , Lucene 
+* Search : Elasticsearch , Solr , Lucene , ELK , Splunk 
 * BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
 * Networking : HTTPS , TCPIP
 * OS : windows , macos , unix , linux 
 * IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
 
+
 ## Applications
+**Devices**
+* PC : Dell , Lenovo , HP , Acer , ASUS , Mac 
+* Phones: iphone , Samsung , Redmi , Xiomi , Realme 
+
+
 **Web Apps**
 * Browser : Chrome , Edge , Firefox , Chromedev
 * Search : G Search , Duck Duck bangs , Bing(ChatGPT), SEO 
