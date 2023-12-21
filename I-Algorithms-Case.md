@@ -1,3 +1,7 @@
+**AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+
 **DSA**
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
 * [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
