@@ -2,13 +2,12 @@
 * C : Issue Tree , Mckinsey Deck , Product Road map , 
 * PM : WBS(Scope,Timeline) ,Fin Modeling
 
-## Quotes
 **Process Importance**
 * Chaos          : No Planning ,Dive into Action , Lots of surprises 
 * Predictability : Planning , Defined SOP process
 * Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
 
-## Tools GTD
+**Tools GTD**
 * Task List ( w/e , m/e , book/xls) 
 * BLSD , S Wa , Exp , Reading ( Diary) 
 * IE AL (xls) , Inv (xls), Research(onenote) 
