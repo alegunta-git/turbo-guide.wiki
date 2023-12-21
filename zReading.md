@@ -25,7 +25,6 @@
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
 
 
-
 ## Study Plan
 | reading area | easy/hard | comments                            | duration |
 |--------------|-----------|-------------------------------------|----------|
@@ -46,30 +45,19 @@
 * P Fin basic , bks , ETW , CFP 
 * PDM , PDM ivw , Case ivw 
 
-## List Revision
-* Speed reading , Note Taking(Cornell,mindmap) , APA Format
-* 26 Case I Formulas , Guesstimate Qs , Excel Functions ( Finance Imp)
-* CFP Formulas , CFP  Word Problems
-* Amazon FAQ , Amazon Press Release , Prd Spec examples
-* UX Examples ,  UI Patterns , DB Models , IA examples , Roadmap examples
-* User Journey , User Persona , User Stories
-* SQL Queries , batch programming , Python code snippets
-
-## Reading List 
-**Agile**
+**Agile Reading**
 * [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
 * [21 Devops books](https://www.plutora.com/devops-at-scale/books)
 
-**Dev**
+**Dev Reading**
 * [70 books](https://learntocodewith.me/posts/programming-books/)
 
-
-**P Fin**
+**P Fin Reading**
 * [10 books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
 * [15 books](https://groww.in/blog/books-investing-stock-markets-trading)
 * [Investing](https://groww.in/blog/best-books-investing)
 
-**Amazon**
+**Amazon Reading**
 * [system design](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_3?keywords=system+design&qid=1695365355&sr=8-3)
 * [aws in action](https://www.amazon.com/Amazon-Services-Action-Third-depth/dp/163343916X/ref=sr_1_1?crid=XP9P2EH4YR7W&keywords=aws+in+action&qid=1702532672&sprefix=aws+in+action%2Caps%2C327&sr=8-1)
 
