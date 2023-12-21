@@ -11,6 +11,7 @@
 * Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision , look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) , transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
 ## Exam Prep
+* Know Syllabus(80%) , Time Management , Concept Maps , Revision , Cram Formulae/Equations , sticky notes , Do mock exams 
 * Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
 * Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
 * Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
