@@ -1,6 +1,3 @@
-**Weather**
-* [Mausam](https://mausam.imd.gov.in)
-
 
 **Ingredients**
 * TBD
