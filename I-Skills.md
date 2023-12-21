@@ -1,53 +1,56 @@
+## Dev
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
 
-## Certification
-* PM : PMP 
-* Agile : CSM , CSPO , SAFE 
-* BSA : CBAP
-* QA : ISTB
-* Devops : 
-* Security : CRISC , CISSP , CISM , CISA 
-* Networking : CompTIA , ITIL , CEH
-* AWS : AWS Cloud Practitioner , AWS Solution Architect 
-* Google GCP Data Engineer , Cloud Architect
-* Oracle : SQL , Java 
-* Microsoft : MCSD , Azure 
-* Salesforce 
-* Cisco 
-* JIRA 
+**Dev Interview**
+* DSA : Whiteboard Coding , O(n) notation , Leetcode
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+* Coding Guidelines , Code review comments(PR)
+
+**Design/Patterns**
+* Front End: UI and Web Patterns 
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
+* CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
+
+##Devops
+* CI and CD cheat sheet 
+* ALM : JIRA , TFS
+* SCM : Github , Git
+* Unit Testing  : Junit
+* Build : Maven 
+* CICD : Jenkins
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+
+## Agile
+* JIRA : Basics , jql , JIRA admin 
+* Planning : Release Plan , MVP , MMF  , Epics - US Mapping - User Stories (INVEST/Acceptance Criteria) - Tasks , Story Points ,Capacity , Velocity
+* Sprint : Backlog grooming (Product/Sprint) , Sprint Planning / Sprint Review /Demo/ Daily Stand up 
+* Process :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , TDD , BDD , FDD , Scrum Board , Burndown Chart
+* Terms : Mad Sad Glad , Personas ,Spike , Agile glossary , Timeboxing ,  , DoD , DOR ,Dependency , Impediment  
+
+**Domain**
+* Scalability : Sys Design , SRE , High Scalability 
+* Prd Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
+
+**Certification**
+* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
+* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
+* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
+* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
-**Tools**
-* Search : Dr Russell , G Search operators , tips ,ddg bangs 
-* SEO : keywords , basics 
-* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
-* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
-* MS word : styles ,word tips , gdocs tips , ghseets tricks 
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-
-
-**Startup Tech**
-* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
-* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
-* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
-* Java Frameworks : Struts , Spring , Hibernate
-* Web Server : Apache , Tomcat   
-* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
-* DB Nosql : mongodb , cassandra
-* Caching : redis , memcache
-* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
-* Mobile : IOS , Android 
-* Messaging : AMPQ , Kafka
-* Microservices : Spring Bot
-* Cloud : AWS , Azure , Google Cloud , Heroku ,
-* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
-* Search : Elasticsearch , Solr , Lucene 
-* Networking : HTTPS , TCPIP
-* OS : windows , macos , unix , linux 
-* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
-
-## SDLC
+## SDLC 
 **PM**
 * Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
 * Tools : Project Plan(MS Project) , JIRA
@@ -66,57 +69,14 @@
 * Test Automation : Selenium , Playwright 
 * API (SOAP/Postman) Testing / Mobile /DB Testing 
 
-
-**Domain**
-* Scalability : Sys Design , SRE , High Scalability 
-* Prd Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
-* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
-* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
-
-## Dev
-**CSE**
-* DSA , Design/OOAD , DWBI , Data Mining 
-* AI , ML , Stats , Probability 
-* DBMS , OS(unix Internals) , Networking
-
-**Dev Essential Skills**
-* Data Structure and Algorithm 
-* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
-* Unix(Linux) ,  Networking basics
-
-**Dev Interview**
-* DSA : Whiteboard (Data Structures & Algorithms) , O(n) notation , Leetcode
-* OOAD , Design Patterns (GOF)
-* System Design , High Scalability
-* Coding Guidelines , Code review comments(PR)
-
-**Design/Patterns**
-* Front End: UI and Web Patterns 
-* Back End : DB Design ( OLTP/DW) , Query tuning
-* Mobile : Mobile Patterns (IOS and Android)
-* API Design : API Specification
-* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
-
-## Agile
-* JIRA : Basics , jql , JIRA admin 
-* Planning : Release Plan , MVP , MMF  
-* Sprint : Backlog (Prd/S) grooming , Timeboxing Sprints , Sprint Planning / Sprint Review /Demo/ Daily Standup , 
-* Story Points ,Capacity , Velocity , Epics, User Stories (INVEST)/AC , US Mapping  
-* Tools : Board , BurnDown chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
-* Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike , Agile glossary
-
-##Devops
-* CI and CD cheat sheet 
-* ALM : JIRA , TFS
-* SCM : Github , Git
-* Unit Testing  : Junit
-* Build : Maven 
-* CICD : Jenkins
-* Code Configuration : Chef , Puppet , Ansible
-* Container : Docker
-* Orchestration : Kubernetes
+**Tools**
+* Search : Dr Russell , G Search operators , tips ,ddg bangs 
+* SEO : keywords , basics 
+* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
+* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
+* MS word : styles ,word tips , gdocs tips , ghseets tricks 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 
 ## PDM
 **PDM Handson**
@@ -141,17 +101,34 @@
 
 **Web tech**
 * OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI 
+* XML, Webservices , SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI ,Struts , Hibernate, Spring 
 
 **IT Service**
-* Misc : Globus , Domain (BSA) , PTFT(QA)
-* Mainframe : Mainframe , AS400 
-* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* Ent Apps : ERP , CRM , EAI 
-* People : Skills , competency 
-* Process : CMM , Six Sigma , Quality/SOP documentation
-* Tools : Dev/Test , Dev/QA/Prod Environment
+* Misc : Globus , Domain (BSA) , PTFT(QA) | Ent Apps : ERP , CRM , EAI  | Apps : MS Web RDBMS DWBI
+* Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
+* People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
+
+**Startup Tech**
+* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
+* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
+* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
+* Java Frameworks : Struts , Spring , Hibernate
+* Web Server : Apache , Tomcat   
+* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
+* DB Nosql : mongodb , cassandra
+* Caching : redis , memcache
+* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
+* Mobile : IOS , Android 
+* Messaging : AMPQ , Kafka
+* Microservices : Spring Bot
+* Cloud : AWS , Azure , Google Cloud , Heroku ,
+* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
+* Search : Elasticsearch , Solr , Lucene 
+* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
+* Networking : HTTPS , TCPIP
+* OS : windows , macos , unix , linux 
+* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
 
 ## Applications
 **Web Apps**
