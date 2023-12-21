@@ -1,4 +1,3 @@
-**To Learn:Issue Tree , Mckinsey Deck ,  WBS(Scope,Timeline) , Product Roadmap , Fin Modeling**
 
 ## Certification
 * PM : PMP 
@@ -28,6 +27,26 @@
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
 
 
+**Startup Tech**
+* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
+* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
+* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
+* Java Frameworks : Struts , Spring , Hibernate
+* Web Server : Apache , Tomcat   
+* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
+* DB Nosql : mongodb , cassandra
+* Caching : redis , memcache
+* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
+* Mobile : IOS , Android 
+* Messaging : AMPQ , Kafka
+* Microservices : Spring Bot
+* Cloud : AWS , Azure , Google Cloud , Heroku ,
+* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
+* Search : Elasticsearch , Solr , Lucene 
+* Networking : HTTPS , TCPIP
+* OS : windows , macos , unix , linux 
+* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
+
 ## SDLC
 **PM**
 * Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
@@ -42,20 +61,11 @@
 **BSA Training**
 * BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
 
-
 **QA**
 * Test Plan , Test Scenarios , Test Cases , Regression 
 * Test Automation : Selenium , Playwright 
 * API (SOAP/Postman) Testing / Mobile /DB Testing 
 
-**IT Service**
-* Misc : Globus , Domain (BSA) , PTFT(QA)
-* Mainframe : Mainframe , AS400 
-* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* Ent Apps : ERP , CRM , EAI 
-* People : Skills , competency 
-* Process : CMM , Six Sigma , Quality/SOP documentation
-* Tools : Dev/Test , Dev/QA/Prod Environment
 
 **Domain**
 * Scalability : Sys Design , SRE , High Scalability 
@@ -89,8 +99,7 @@
 * API Design : API Specification
 * Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
 
-## Agile and Devops
-**Agile**
+## Agile
 * JIRA : Basics , jql , JIRA admin 
 * Planning : Release Plan , MVP , MMF  
 * Sprint : Backlog (Prd/S) grooming , Timeboxing Sprints , Sprint Planning / Sprint Review /Demo/ Daily Standup , 
@@ -98,7 +107,7 @@
 * Tools : Board , BurnDown chart , TDD , BDD , FDD , DoD , DOR ,Dependency , Impediment  
 * Misc :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , Mad Sad Glad , Personas ,Spike , Agile glossary
 
-**Devops**
+##Devops
 * CI and CD cheat sheet 
 * ALM : JIRA , TFS
 * SCM : Github , Git
@@ -135,26 +144,14 @@
 * XML, Webservices , Struts , Hibernate, Spring , SQL , PLSQL , shell,pl
 * JSP , Servlets , EJB , JDBC , JMS , RMI 
 
-
-**Startup Tech**
-* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
-* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
-* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
-* Java Frameworks : Struts , Spring , Hibernate
-* Web Server : Apache , Tomcat   
-* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
-* DB Nosql : mongodb , cassandra
-* Caching : redis , memcache
-* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
-* Mobile : IOS , Android 
-* Messaging : AMPQ , Kafka
-* Microservices : Spring Bot
-* Cloud : AWS , Azure , Google Cloud , Heroku ,
-* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
-* Search : Elasticsearch , Solr , Lucene 
-* Networking : HTTPS , TCPIP
-* OS : windows , macos , unix , linux 
-* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
+**IT Service**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Mainframe : Mainframe , AS400 
+* Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
+* Ent Apps : ERP , CRM , EAI 
+* People : Skills , competency 
+* Process : CMM , Six Sigma , Quality/SOP documentation
+* Tools : Dev/Test , Dev/QA/Prod Environment
 
 ## Applications
 **Web Apps**
@@ -167,7 +164,6 @@
 * Utils1 :  Photos ,  G Maps , books , G Analytics 
 * Utils2 : Scholar , Blogger , Adwords , Shopping , Translate , Classroom
 
-
 **Windows Apps**
 * Top apps : Adobe acrobat , Chrome , File explorer , Notepad , Photos , word
 * MS office Core : Onenote , Powerpoint , Excel , Word
@@ -176,7 +172,6 @@
 * Utils : Adobe Reader , greenshot , notepad++
 * Operating System :Windows 10 , 11                                    
 
-
 **Utils Apps**
 * Notetaking  ( Evernote , onenote , joplin md , apple notes)
 * Image : GIMP , IrfanView , Greenshot                                                             
@@ -184,7 +179,6 @@
 * Cloud Utils : ilovepdf , iloveimg , Evernote                                                             
 * Chrome extension :Linkclump , AutoCopy , Adblock ,Context Menu search , Copy Tables , GetThemAll , ShortKeys 
 * Learning : google docs , slideshare | Wiki : Wordpress , blogger | Recording : Jing , Camtasia , Snagit
-
 
 **Top Websites**
 * Search : Google Search , baidu                            
