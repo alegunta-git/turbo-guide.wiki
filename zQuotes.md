@@ -1,3 +1,7 @@
+**To Learn**
+* C : Issue Tree , Mckinsey Deck , Product Road map , 
+* PM : WBS(Scope,Timeline) ,Fin Modeling
+
 ## Quotes
 **Process Importance**
 * Chaos          : No Planning ,Dive into Action , Lots of surprises 
