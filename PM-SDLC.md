@@ -52,27 +52,14 @@
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
 
-**Machine Learning**
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-
 **Testing**
 * [onecore Test case Archives](https://onecore.net/archives)
 * [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
 * [Art of Testing](https://artoftesting.com/ecommerce)
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 
-**CheatSheet**
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-* [HTML](https://htmlcheatsheet.com/)
-* [CSS](https://htmlcheatsheet.com/css/)
-* [JS](https://htmlcheatsheet.com/js/)
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-
 **BSA**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
