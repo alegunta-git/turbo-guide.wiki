@@ -172,18 +172,7 @@
 * TOC of books , g books  ,  G scholar , tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
 * Google Advanced Search , this word or phrase : iphone 15 , Site : https://www.theverge.com
 * Dorks  intitle:index.of?pdf  java complete reference
-
-
-
-
-
-
-
-
-
-
-
-
+* Instagram : #shorts + "instagram story ideas"
 
 
 
