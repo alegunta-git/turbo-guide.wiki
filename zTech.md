@@ -13,4 +13,6 @@
 
 **HTML**
 * [html dom](https://www.geeksforgeeks.org/dom-document-object-model/)
-
+* Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
+* Image:src,url,alt,align,ht,wt | Tables:border,cell padding , tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
+* Forms(Form,action,method,input,name,value,size,text area, select , options)
