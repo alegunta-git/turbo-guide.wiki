@@ -20,7 +20,7 @@
 * Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
 * CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
 
-##Devops
+## Devops
 * CI and CD cheat sheet 
 * ALM : JIRA , TFS
 * SCM : Github , Git
