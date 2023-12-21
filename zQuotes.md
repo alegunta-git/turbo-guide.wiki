@@ -8,10 +8,22 @@
 * Predictability : Planning , Defined SOP process
 * Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
 
+## Tools GTD
+* Task List ( w/e , m/e , book/xls) 
+* BLSD , S Wa , Exp , Reading ( Diary) 
+* IE AL (xls) , Inv (xls), Research(onenote) 
+* Reading List ( Bk/xls)  ,  Reading Topics / Skills list (doc) 
+* Bill pmt reminder (gk) , Reminder (gc) , 
+* EPC / Travel log 
+* Checklist 
+
 **GTD**
 * 5S , PEEP(Place for everything , everything has its own place) , Time is money , Measure twice , cut once 
-* Real Estate : Location,Location,Location
+* Real Estate : Location,Location,Location 
 * BUJO notes 27 TH 9a Checkin@Hotel 3p yoga class 7p Dinner 
+* Accept Rules or Change ballparks , Goals -> Values -> Action Plans -> Daily Activities (Business/Personal) , activities/phone calls
+* 168 : sleep(56) , prep(11) , Job(45) , commute ( 8) , meals (7) , balance (40) 
+* Increase effectiveness , eliminating mundane maintenance activities  
 
 **Business**
 * Apple : Simplify/Simplify/Simplify , Simplify Target , When in Doubt Minimize/Throw out , Small groups better relationships , Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg) , Launch events(choreograph, backup) , 10x change tech
@@ -19,7 +31,9 @@
 * G Lazlo Hierarchy : HR that works , mass Customization , Anticipation , Nirvana 
 * Solve Top 3 initiatives , Prove IT value , Prj(Business owner/ROI) , Find stuff not to do , Cross off Low ROI prj from List , Review skills inventory (15m) , Prj : Enhancements(Prdy/costs) , Frontier(diff competitor) , Lights on , Infra (HW,SW)
 * All Things Distributed : Working backwards , Start Press release (feature/benefits) , Write FAQ , Define Customer Exp(UI,usecase), Write User manual (Concepts , Howto , reference) 
-* 
+* Chris C : Roadmap , Bring ideas to table , Start small , carry learnings , dont be afraid of failure ,cycle time , Dont boil ocean
+* Top Dept goals (yearly) , This quarter priorities , List of action items / Focus areas ( 2 weeks) 
+
 
 **Problem solving**
 * Tools : 80/20 , Invert , Zipfs Law , Power Curve , Long Tail , 
