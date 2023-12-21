@@ -3,6 +3,13 @@
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
+**Machine Learning**
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+
+
+
 **Case Maths**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
