@@ -58,3 +58,11 @@
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 * Area  : TBD
+
+
+**Time Management**
+* Focus : Put it in writing , Time log , Est time worth , top 10 values , vision statement
+* Plan : Paper planners , PDAs , Set goals , plan backward , prioritize , Most imp things first , make lists(to-do list , master , checklists)
+* Organize : Place for eveyrthing , manage clutter , Toss/keep/give away/delegate/do/follow up , handle paper once , tickler file , files(action , reference,reading) , records ,keep clean desk
+* Take action : overcome procrastionation , learn say no , be punctual , reduce information overload , minimize interruptions , do one thing at a time ,take risks , hold better meetings , communicate (brevity message)
+* Learn : experiment , reflect , review(weekly,daily), get feedback , measure results
