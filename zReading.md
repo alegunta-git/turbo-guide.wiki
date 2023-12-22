@@ -1,3 +1,23 @@
+**Reading Topics**
+* P Fin basic , ETW , CFP 
+* Study , Consultant , Mckinsey Deck 
+* Excel , PPT , G Search
+* PM , BSA , Test Cases , Devops , Agile cert , JIRA , AWS 
+* DSA , Coding Interview , Design (OOAD , DB , API , Web Design , UI Patterns ) , System Design
+* PDM Functional , PDM Technical , PDM Interview , Case Interview
+
+
+**Study Plan**
+| reading area | easy/hard | comments                            | duration |
+|--------------|-----------|-------------------------------------|----------|
+| utils        | easy      | productivity - windows              | 2d       |
+| g suite      | easy      | productivity - g suite              | 2d       |
+| excel        | med       | business/p fin usage tool           | 5d       |
+| p fin        | hard      | not familiar , planning investments | 2 wks    |
+| design       | hard      | DSA , OOAD , SD                     | 2 wks    |
+| devops       | hard      | concepts for CICD                   | 2 wks    |
+| PDM          | medium    | hands on tech concepts              | 2 wks    |
+
 **Book Summaries**
 * [Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
 * [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
@@ -24,26 +44,6 @@
 * [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
 
-
-## Study Plan
-| reading area | easy/hard | comments                            | duration |
-|--------------|-----------|-------------------------------------|----------|
-| utils        | easy      | productivity - windows              | 2d       |
-| g suite      | easy      | productivity - g suite              | 2d       |
-| excel        | med       | business/p fin usage tool           | 5d       |
-| p fin        | hard      | not familiar , planning investments | 2 wks    |
-| design       | hard      | DSA , OOAD , SD                     | 2 wks    |
-| devops       | hard      | concepts for CICD                   | 2 wks    |
-| PDM          | medium    | hands on tech concepts              | 2 wks    |
-
-**Reading Topics**
-* Consultant , Study 
-* Test cases , PM , BSA , OOAD , DB , API , Web Design , UI Patterns
-* Excel , PPT , G Search
-* Agile cert , JIRA , AWS , devops 
-* Dev , DSA , Coding Ivw ,SD Ivw
-* P Fin basic , bks , ETW , CFP 
-* PDM , PDM ivw , Case ivw 
 
 **Agile Reading**
 * [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
