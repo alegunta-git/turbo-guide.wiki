@@ -10,13 +10,18 @@
 * Feature Road map ,Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
 * Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
 
+**UI Patterns**
+* Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
+* Data i/p o/p: 
+
+
 **Web2.0**
 * Search , Links , Author , Tags , Signals 
 
 **HTML**
 * [html dom](https://www.geeksforgeeks.org/dom-document-object-model/)
 * Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
-* Image:src,url,alt,align,ht,wt | Tables:border,cell padding , tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
+* Img:src,url,alt,align,ht,wt | Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
 * Forms(Form,action,method,input,name,value,size,text area, select , options)
 
 **CheatSheet**
