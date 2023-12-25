@@ -34,6 +34,7 @@
 * [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
 * [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
 * [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
+* [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
 
 **Consulting Interview**
 * [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
