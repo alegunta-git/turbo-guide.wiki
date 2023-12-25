@@ -17,12 +17,6 @@
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
 * [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 
-**Machine Learning**
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
-* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-
-
 **Case Maths**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
@@ -41,13 +35,41 @@
 * [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
 * [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
 
-
 **Consulting Interview**
 * [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 * [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 * [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
+**Machine Learning**
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+
+**System Design**
+* [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+* [Calc Capacity SD](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [latency numbers](https://gist.github.com/jboner/2841832)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+
+**Scalability**
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+* [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+
+**SD White Papers**
+* Software Abstractions MIT Press Daniel Jackson
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+* Quora : Webnode , Livenode
 
 
 ## Data Structures and Algorithms
@@ -108,26 +130,6 @@
 > * Design Amazon - Online Shopping System 
 > * Design Facebook - a social network 
 
-**System Design**
-* [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
-* [Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-
-**Scalability**
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-* [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-
-**SD White Papers**
-* Software Abstractions MIT Press Daniel Jackson
-* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-* Quora : Webnode , Livenode
 
 
 
