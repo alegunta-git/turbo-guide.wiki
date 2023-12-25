@@ -18,7 +18,7 @@
 * [retirement plan](https://freefincal.com/my-retirement-plan-to-handle-the-harsh-realities-of-the-it-industry/)
 * [equity mf](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
 * [fin independence](https://freefincal.com/our-financial-independence-today-is-because-of-our-parents-sweat-and-toil/)
-
+* [MF](https://freefincal.com/my-mf-portfolio-is-worth-six-crores-in-spite-of-multiple-mistakes/)
 
 **Stock Tools**
 * [Screener](https://www.screener.in/)
