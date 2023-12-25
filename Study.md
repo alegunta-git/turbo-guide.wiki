@@ -1,5 +1,6 @@
 ## LIG
-* LIG : Cooking Tips , Cooking Recipes , Device Ops , Device Maintenance , Driving
+* Cooking Tips , Cooking Recipes 
+* Device Ops , Device Maintenance , Driving
 
 ## Study
 * Study Techniques , SQ3R , Speed reading , Note taking ( cornell , mind map , short hand , outline ) 
