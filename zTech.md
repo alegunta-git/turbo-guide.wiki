@@ -38,3 +38,4 @@
 * [Google Java](https://google.github.io/styleguide/javaguide.html)
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [nginx](https://www.nginx.com/resources/glossary/)
