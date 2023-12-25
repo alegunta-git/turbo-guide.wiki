@@ -66,9 +66,6 @@
 * Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
 * BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
 
-**BSA Training**
-* BSA : Payroll processing system / project src code /  documentation / features , Payroll processing system
-
 **QA**
 * Test Plan , Test Scenarios , Test Cases , Regression 
 * Test Automation : Selenium , Playwright 
