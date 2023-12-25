@@ -3,11 +3,24 @@
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
+**DSA Qs**
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
+* [Top Leetcode Patterns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+* [Qs 1](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+
+**DSA**
+* [Big o Algo](https://www.bigocheatsheet.com/)
+* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
+* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
+* [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
+* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+
 **Machine Learning**
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-
 
 
 **Case Maths**
@@ -35,16 +48,6 @@
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 * [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
-
-**DSA**
-* [Top Leetcode Patterns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
-* [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
-* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
-* [Big o Algo](https://www.bigocheatsheet.com/)
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
-* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
-* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 
 
 ## Data Structures and Algorithms
