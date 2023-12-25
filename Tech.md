@@ -17,7 +17,9 @@
 * Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
 
 **BSA Qs**
-* SOW , BRD , JAD , Explain Traceability , Change Management 
+* SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management , What Use case framework , Explain Use cases , User stories and Agile
+* What is change request , How will you handle CR ,  what process modeling , How capture functional reqs , Test Planning/Test Creation / test execution
+* 
 
 
 **UI Patterns**
@@ -65,3 +67,6 @@
 * Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
 * Task : add/delete , create sub task , assign task , change status  
 * User Management : Add user to project  , remove user 
+
+* link to be shifted
+* [Mrunal Budget]{https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv)
