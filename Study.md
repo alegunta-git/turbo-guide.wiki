@@ -8,7 +8,9 @@
 ## Speed Reading
 * Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
 * Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
-* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision , look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) , transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
+* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
+* look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
+* transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
 ## Exam Prep
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
