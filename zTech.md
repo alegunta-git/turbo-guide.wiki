@@ -18,7 +18,8 @@
 
 **UI Patterns**
 * Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
-* Data i/p o/p: 
+* Data i/p o/p: Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder , Radio , Scroll bar , Search box , Slider , Spinner , Textbox
+* Informational : 
 
 
 **Web2.0**
