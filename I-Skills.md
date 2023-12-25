@@ -101,17 +101,6 @@
 * CRM : CRM(Salesforce) , EAI(mulesoft)
 * RPA : UI Path 
 
-**Web tech**
-* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices , SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI ,Struts , Hibernate, Spring 
-
-**IT Service**
-* Misc : Globus , Domain (BSA) , PTFT(QA) | Ent Apps : ERP , CRM , EAI  | Apps : MS Web RDBMS DWBI
-* Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
-* UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
-
 **Startup Tech**
 * Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
 * Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
@@ -133,6 +122,16 @@
 * OS : windows , macos , unix , linux 
 * IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
 
+**Web tech**
+* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices , SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI ,Struts , Hibernate, Spring 
+
+**IT Service**
+* Misc : Globus , Domain (BSA) , PTFT(QA) | Ent Apps : ERP , CRM , EAI  | Apps : MS Web RDBMS DWBI
+* Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
+* People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
+* UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
 
 ## Applications
 **Devices**
