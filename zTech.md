@@ -50,6 +50,14 @@
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
 
-**JIRA**
+**JIRA Links**
 * [JQL](https://cheatography.com/justinbyrne/cheat-sheets/jql-jira-query-language/)
 * [jql functions](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
+
+**JIRA Component**
+Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
+Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
+Implementation : Epics , User Stories , Tasks , Create Filter , 
+Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
+Task : add/delete , create sub task , assign task , change status  
+User Management : Add user to project  , remove user 
