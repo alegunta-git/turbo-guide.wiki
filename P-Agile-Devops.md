@@ -43,6 +43,9 @@
 * [JQL](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
 * [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
 
+**Lean**
+* [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
+
 **Devops**
 * [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
 * [Awesome Devops](https://github.com/wmariuss/awesome-devops)
