@@ -69,4 +69,4 @@
 * User Management : Add user to project  , remove user 
 
 * link to be shifted
-* [Mrunal Budget]{https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv)
+* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv)
