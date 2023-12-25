@@ -118,7 +118,10 @@
 * Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
 * MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
 * Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
-* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) ,
+* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) 
+* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
+* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
+
 
 **Social Data Mining**
 * Social networking (Facebook or LinkedIn)
