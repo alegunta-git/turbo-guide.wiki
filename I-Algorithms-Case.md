@@ -37,6 +37,7 @@
 
 
 **DSA**
+* [Top Leetcode Patterns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
 * [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
 * [Big o Algo](https://www.bigocheatsheet.com/)
