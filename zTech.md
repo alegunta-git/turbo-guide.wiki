@@ -1,3 +1,9 @@
+**Top 20 Coding Patterns**
+* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers , Sliding Window , Merge Intervals
+* Cyclic Sort , In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search , Two Heaps
+* Subsets , Modified Binary Search , Bitwise XOR , Top 'K' Elements , K-way Merge
+* Topological Sort , Trie , Backtracking , Monotonic Stack , 0/1 Knapsack (DP)
+
 **RML/Reqs Patterns/Visual Models**
 * Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
 * People : Org Chart , Process Flow , Use Case , Roles & Permission 
