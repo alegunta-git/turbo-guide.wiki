@@ -5,6 +5,14 @@
 **Weather**
 * [Mausam](https://mausam.imd.gov.in)
 
+**EPC**
+* [UrbanFix](https://urbanfix.co.in/ac-installation-service-bangalore/)
+* [Gapoon Svc](https://www.gapoon.com/bangalore/electrician)
+
+**House Construction**
+* [Blog House construction](https://houseconstructiontips.com/)
+* [House Plan](https://www.homeplansindia.com/stages-of-house-construction-in-india.html)
+
 
 **India**
 * [Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
