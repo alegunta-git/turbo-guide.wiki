@@ -16,6 +16,10 @@
 * Feature Road map ,Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
 * Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
 
+**BSA Qs**
+* SOW , BRD , JAD , Explain Traceability , Change Management 
+
+
 **UI Patterns**
 * Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
 * Data i/p o/p : Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
