@@ -1,12 +1,14 @@
+**RML/Reqs Patterns/Visual Models**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram , Report table
 
-**CheatSheet**
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [HTML](https://htmlcheatsheet.com/)
-* [CSS](https://htmlcheatsheet.com/css/)
-* [JS](https://htmlcheatsheet.com/js/)
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+**22 Visual models BSA**
+* Activity Diagram , Business Domain Model ,  Competitive Comparison Matrix , Data Flow , Data model ,
+* Evaluation Criteria and Recommendation Summary , Feature Brainstorming Mind Map , Feature Matrix , Feature Prioritization and Stakeholder Matrix , 
+* Feature Road map ,Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
+* Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
 
 **Web2.0**
 * Search , Links , Author , Tags , Signals 
@@ -16,3 +18,12 @@
 * Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
 * Image:src,url,alt,align,ht,wt | Tables:border,cell padding , tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
 * Forms(Form,action,method,input,name,value,size,text area, select , options)
+
+**CheatSheet**
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* [HTML](https://htmlcheatsheet.com/)
+* [CSS](https://htmlcheatsheet.com/css/)
+* [JS](https://htmlcheatsheet.com/js/)
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
