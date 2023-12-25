@@ -11,6 +11,7 @@
 * [awesomeagile](https://github.com/lorabv/awesome-agile)
 * [Agile Jottings](https://srinathramakrishnan.wordpress.com/)
 * [AgileJazz](https://agilejazz.blogspot.com/)
+* [Agile coaching](https://www.responsiveagilecoaching.com/)
 
 **User Stories**
 * [User Stories](https://openclassrooms.com/en/courses/4544611-write-agile-documentation-user-stories-acceptance-tests/4821601-follow-an-in-depth-example-of-creating-user-stories)
