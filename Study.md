@@ -11,14 +11,14 @@
 * Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision , look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) , transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
 ## Exam Prep
-* Know Syllabus(80%) , Time Management , Concept Maps , Revision , Cram Formulae/Equations , sticky notes , Do mock exams 
+* Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
 * Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
 * Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
 * Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
-* Understand concepts(reading/videos) ,  Videos 1.5x repeat , 
-* Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom))
-* Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's 
-* Attempt mocks (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
+* Understand concepts(reading/videos) ,  Videos 1.5x repeat , sticky notes
+* Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
+* Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's  
+*  Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
 
 
 **UPSC CSE**
@@ -28,12 +28,19 @@
 * Economics : Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
 * Polity : Preamble , Rights & Duties , President and Governor, PRI 
 * Polity : Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* AgriC - Fin , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
+* Agriculture - Fin , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 * History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
 * Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech 
 * Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * IR : Orgzn , Conf , Summits , Reports , APEC  
+
+**Prep Mistakes**
+* Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
+* Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
+* skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
+* no active learning/not producing output , ignoring/postponing test and post-test analysis , lack of revision
+* learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 
 **youtube niche**
 * Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
@@ -43,7 +50,6 @@
 * Hobbies :Gardening , Pets&animals,DIY Crafts,Dance , Music instrument , Hairstyle Ideas , Makeup , Beauty
 * LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
 * Travel : City Tours , Travel Vlogging
-
 
 
 ## Links
@@ -90,8 +96,5 @@
 * [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
 * [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
-
-
-
 
 
