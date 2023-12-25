@@ -40,3 +40,7 @@
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
+
+**JIRA**
+* [JQL](https://cheatography.com/justinbyrne/cheat-sheets/jql-jira-query-language/)
+* [jql functions](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
