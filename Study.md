@@ -18,8 +18,9 @@
 * Understand concepts(reading/videos) ,  Videos 1.5x repeat , sticky notes
 * Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
 * Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's  
-*  Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
-
+* Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
+* Carry PDF/Audio and Video files in phone for revision
+* 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
 
 **UPSC CSE**
 * Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
