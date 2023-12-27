@@ -1,11 +1,3 @@
-**Reading Topics**
-* P Fin basic , ETW , CFP 
-* Study , Consultant , Mckinsey Deck 
-* Excel , PPT , G Search
-* PM , BSA , Test Cases , Devops , Agile cert , JIRA , AWS 
-* DSA , Coding Interview , Design (OOAD , DB , API , Web Design , UI Patterns ) , System Design
-* PDM Functional , PDM Technical , PDM Interview , Case Interview
-
 
 **Study Plan**
 | reading area | easy/hard | comments                            | duration |
