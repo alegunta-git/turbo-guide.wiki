@@ -1,3 +1,11 @@
+**Skills Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+
 **AWS**
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
