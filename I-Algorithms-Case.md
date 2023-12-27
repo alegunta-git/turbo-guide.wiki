@@ -1,3 +1,14 @@
+**Study Plan**
+| reading area | easy/hard | comments                            | duration |
+|--------------|-----------|-------------------------------------|----------|
+| utils        | easy      | productivity - windows              | 2d       |
+| g suite      | easy      | productivity - g suite              | 2d       |
+| excel        | med       | business/p fin usage tool           | 5d       |
+| p fin        | hard      | not familiar , planning investments | 2 wks    |
+| design       | hard      | DSA , OOAD , SD                     | 2 wks    |
+| devops       | hard      | concepts for CICD                   | 2 wks    |
+| PDM          | medium    | hands on tech concepts              | 2 wks    |
+
 **Skills Roadmap**
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
