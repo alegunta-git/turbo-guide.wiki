@@ -2,11 +2,6 @@
 * Issue Tree , Mckinsey Deck , Product Road map , WBS(Scope,Timeline) ,Fin Modeling
 * manish chokani , louis yamada
 
-**Process Importance**
-* Chaos          : No Planning ,Dive into Action , Lots of surprises 
-* Predictability : Planning , Defined SOP process
-* Scaling Up     : Innovation , Use of technology , 3 yr roadmap wrt scalability
-
 **Time Management**
 * Focus : Put it in writing , Time log , Est time worth , top 10 values , vision statement
 * Plan : Paper planners , PDAs , Set goals , plan backward , prioritize , Most imp things first , make lists(to-do list , master , checklists)
@@ -43,7 +38,8 @@
 **Steve Jobs**
 * Focus , Eliminate excess Product lines and cut extraneous features , let go of control-freak desire , outsourced prd components
 * enforce Apple's suppliers rigorous discipline (2months of inventory = 500m) , new distributor asked to cut inventory 75% 
-* asked MS "need help" , that deal is complicated , what i want is a simple deal , commitment from MS to develop SW ,make an investment ,walk around Palo (Shorts) , "these are the things we care about" ,
+* asked MS "need help" , that deal is complicated , what i want is a simple deal 
+* commitment from MS to develop SW ,make an investment ,walk around Palo (Shorts) , "these are the things we care about" ,
 * Cook - reduced suppliers from 100 to 24 , cut better deals to keep business / relocate 
 * closed 10/19 warehouse , reduced inventory  2mon - 6d - 2d worth , Cut Prd process 4mon to 2 mon (Save money)
 * **Prd Line review : Decide what NOT to do is as imp as what to do (Companies/Products) , No PPT , EA notes **
@@ -77,17 +73,8 @@
 * Ever Tried , Ever Failed , No Matter . Try Again , Fail Again , Fail Better
 * Repetition does not spoil prayer
 
-
 **Lists**
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 * Area  : TBD
 
-**Tools GTD**
-* Task List ( w/e , m/e , book/xls) 
-* BLSD , S Wa , Exp , Reading ( Diary) 
-* IE AL (xls) , Inv (xls), Research(onenote) 
-* Reading List ( Bk/xls)  ,  Reading Topics / Skills list (doc) 
-* Bill pmt reminder (gk) , Reminder (gc) , 
-* EPC / Travel log 
-* Checklist 
