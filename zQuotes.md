@@ -2,20 +2,6 @@
 * Issue Tree , Mckinsey Deck , Product Road map , WBS(Scope,Timeline) ,Fin Modeling
 * manish chokani , louis yamada
 
-**Time Management**
-* Focus : Put it in writing , Time log , Est time worth , top 10 values , vision statement
-* Plan : Paper planners , PDAs , Set goals , plan backward , prioritize , Most imp things first , make lists(to-do list , master , checklists)
-* Organize : Place for eveyrthing , manage clutter , Toss/keep/give away/delegate/do/follow up , handle paper once , tickler file , files(action , reference,reading) , records ,keep clean desk
-* Take action : overcome procrastionation , learn say no , be punctual , reduce information overload , minimize interruptions , do one thing at a time ,take risks , hold better meetings , communicate (brevity message)
-* Learn : experiment , reflect , review(weekly,daily), get feedback , measure results
-
-**101 ways**
-* 80/20 (efforts) , Use SOP (Dont reinvent wheel,learn from repetition , last time) , Save components , Customer Welcome kit common faq's 
-* Use Checklists , look combinations(its all done before) , pocket to do list(write ideas/thoughts) , Filing sys (all aspects) , Dont pack rat
-* Calendar (Appointments,due dates) , Cork wall (8.5 by 11) , Keep clean desk (min messy area), Put things in same place every time , 
-* clutter enemy of organisation & productivity , Top 3/5 things start_of_day , Organize/Store and retrieve data , boilerplate files (Master list)
-* Reduce information input , Dont read - scan/skim , scan periodicals articles , clip articles , purge old files 
-
 **GTD**
 * 168 : sleep(56) , prep(11) , Job(45) , commute ( 8) , meals (7) , balance (40) 
 * BUJO notes 27 TH 9a Checkin@Hotel 3p yoga class 7p Dinner 
@@ -29,24 +15,6 @@
 * Problem Restatement , Pro-cons-Fixes , Divergent/Convergent , Sorting/Chronologies/Timelines 
 * Causal Flow Diagram , The Matrix , Scenario tree , Weighted Ranking, Hypothesis Testing, Probability Tree 
 
-**Apple**
-* Simplify/Simplify/Simplify , Simplify Target 
-* 1.Simplify 2.Focus 3.Relentless in execution
-* When in Doubt Minimize/Throw out , Small groups better relationships 
-* Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg) , Launch events(choreograph, backup) , 10x change tech
-
-**Steve Jobs**
-* Focus , Eliminate excess Product lines and cut extraneous features , let go of control-freak desire , outsourced prd components
-* enforce Apple's suppliers rigorous discipline (2months of inventory = 500m) , new distributor asked to cut inventory 75% 
-* asked MS "need help" , that deal is complicated , what i want is a simple deal 
-* commitment from MS to develop SW ,make an investment ,walk around Palo (Shorts) , "these are the things we care about" ,
-* Cook - reduced suppliers from 100 to 24 , cut better deals to keep business / relocate 
-* closed 10/19 warehouse , reduced inventory  2mon - 6d - 2d worth , Cut Prd process 4mon to 2 mon (Save money)
-* **Prd Line review : Decide what NOT to do is as imp as what to do (Companies/Products) , No PPT , EA notes **
-* justify prj existence , multiple version of prd whims of retailers , which ones tell my friends to buy , cut 70% prd , 4 squared chart (Consumer/Pro)
-* Think profit , deeply understand essence of prd in order to be able to get rid of the parts that are not essential
-* Thing Different ,3h mtg messaging strategy , get back to basics great products,marketing, distribution),pple drifted away from basics 
-* Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
 
 
 **All Things Distributed** 
@@ -77,4 +45,48 @@
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 * Area  : TBD
+
+
+**Time Management**
+* Focus : Put it in writing , Time log , Est time worth , top 10 values , vision statement
+* Plan : Paper planners , PDAs , Set goals , plan backward , prioritize , Most imp things first , make lists(to-do list , master , checklists)
+* Organize : Place for eveyrthing , manage clutter , Toss/keep/give away/delegate/do/follow up , handle paper once , tickler file , files(action , reference,reading) , records ,keep clean desk
+* Take action : overcome procrastionation , learn say no , be punctual , reduce information overload , minimize interruptions , do one thing at a time ,take risks , hold better meetings , communicate (brevity message)
+* Learn : experiment , reflect , review(weekly,daily), get feedback , measure results
+
+**101 ways**
+* 80/20 (efforts) , Use SOP (Dont reinvent wheel,learn from repetition , last time) , Save components , Customer Welcome kit common faq's 
+* Use Checklists , look combinations(its all done before) , pocket to do list(write ideas/thoughts) , Filing sys (all aspects) , Dont pack rat
+* Calendar (Appointments,due dates) , Cork wall (8.5 by 11) , Keep clean desk (min messy area), Put things in same place every time , 
+* clutter enemy of organisation & productivity , Top 3/5 things start_of_day , Organize/Store and retrieve data , boilerplate files (Master list)
+* Reduce information input , Dont read - scan/skim , scan periodicals articles , clip articles , purge old files 
+
+**Apple,SteveJobs**
+* Simplify/Simplify/Simplify | 1.Simplify 2.Focus 3.Relentless in execution
+* When in Doubt Minimize/Throw out , Small groups better relationships 
+* Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg), Launch events(choreograph, backup) , 10x change tech
+* Focus , Eliminate excess Product lines and cut extraneous features , let go of control-freak desire , outsourced components
+* enforce Apple's suppliers rigorous discipline (2 months of inventory = 500m) , new distributor asked to cut inventory 75% 
+* ask MS "need help" , that deal is complicated , what i want is a simple deal 
+* commitment MS to develop SW , make an investment , "these are the things we care about" ,
+* Cook - reduced suppliers from 100 to 24 , cut better deals to keep business / relocate * building solution
+* Closed 10/19 warehouse , reduced inventory  2mon - 6d - 2d worth , Cut Prd process 4mon to 2 mon (Save money)
+* **Prd Line review : Decide what NOT to do is as imp as what to do (Companies/Products) , No PPT , EA notes **
+* justify prj existence , cut 70% prd , 4 squared chart (Consumer/Pro) , Think Profit 
+* Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
+
+**MckinseyWay**
+* Facts friendly , feel free to MECE(thinking) , top 3-5 issues , actionable recommendations
+* Make sure to solve right problem , Dont reinvent the wheel (toolkit/tacit k) , make solution fits client(SWOT) 
+* tailor solutions , business realities(political,lack of resource/inability) ,redefine the problem 
+* 80/20 (data) , where do profits come from , dont boil ocean (work smarter not harder) , fact pack , be selective - priorities 
+* find key drives (most imp impacting business) , min lot of effort w/ min return ,  square law of computation , elevator test , 30 sec ,1p memo
+* pluck low hanging fruit , make chart every day , bullet pts , 3 imp i learnt today , hit singles , dont try to do work for whole team 
+* meet expectations vs credibility , look at big picture , i dont know , dont accept i have no idea , educated guessing 
+* use KM database , connect w/ SME , learn from others success and mistakes , leverage valuable time and dont reinvent wheel 
+* research :annual report , fin(price,revenue,eps) biz unit/prd line , look for outliers/best practice , avg sales last 3y , 2/3 best/worst figures
+* write interview guide (qs , need from ivw , try to achieve) , listen and guide , paraphrase , proper prior preparation , post it ,flipchart ,
+* presentation : Structured , prewire , display data w/ charts , keep simple - one msg/chart waterfall flow - static/active data  , goodlead 
+* good msg : brevity 3-4 pts , thoroughness and structure , engage client process , get buy in , Travel PTM , itinerary , list of names to see 
+
 
