@@ -56,10 +56,6 @@
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
 
-**JIRA Links**
-* [JQL](https://cheatography.com/justinbyrne/cheat-sheets/jql-jira-query-language/)
-* [jql functions](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
-
 **JIRA Component**
 * Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
 * Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
@@ -68,3 +64,9 @@
 * Task : add/delete , create sub task , assign task , change status  
 * User Management : Add user to project  , remove user 
 * [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
+
+**JIRA Links**
+* [jira basics pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
+* [jql1](https://www.youtube.com/watch?v=BcHKXSiOHqw)
+* [jql2](https://www.youtube.com/watch?v=Bbvl9PqCePA)
+* [jira cloud admin](https://www.youtube.com/playlist?list=PLZKxsavPxemZGQG2cqLy5N4vnxF6gjOa6)
