@@ -4,6 +4,17 @@
 * Subsets , Modified Binary Search , Bitwise XOR , Top 'K' Elements , K-way Merge
 * Topological Sort , Trie , Backtracking , Monotonic Stack , 0/1 Knapsack (DP)
 
+**Algorithms**
+* Sorting : Bubble ,  Insertion , Merge , Shell , Selection
+* Search : Linear , Binary , Interpolation
+* Pagerank , Linear Prog (capacity planning) 
+* Graphs : undirected , directed , Social network analysis , NW analysis , BFS , DFS 
+* ML : unsupervised learning , clustering , euclidean/manhattan/cosine/k-means , hierarchial c , Neural network (ANN)
+* ML : Dimensionality reduction , Principal component analysis , Association rules (market basket) , Apriori , FP growth , SVM 
+* ML : Supervised learning , Decision tree , classifiers , logistic regression ,naive Bayes , linear regression , regression tree ,gradient boost 
+* NLP (Sentiment analysis) , recommendation engine(Content,collaborative filtering) , CAP , Streaming , Data compression(huffman) 
+
+
 **RML/Reqs Patterns/Visual Models**
 * Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
 * People : Org Chart , Process Flow , Use Case , Roles & Permission 
@@ -19,8 +30,6 @@
 **BSA Qs**
 * SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management , What Use case framework , Explain Use cases , User stories and Agile
 * What is change request , How will you handle CR ,  what process modeling , How capture functional reqs , Test Planning/Test Creation / test execution
-* 
-
 
 **UI Patterns**
 * Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
