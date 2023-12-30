@@ -36,14 +36,16 @@
 
 ## Agile
 * JIRA : Basics , jql , JIRA admin 
-* Planning : Release Plan , MVP , MMF  , Epics - US Mapping - User Stories (INVEST/Acceptance Criteria) - Tasks , Story Points ,Capacity , Velocity
-* Sprint : Backlog grooming (Product/Sprint) , Sprint Planning / Sprint Review /Demo/ Daily Stand up 
-* Process :  Kanban , Lean , LESS ,SAFE , Technical Debt ,Unit Testing , TDD , BDD , FDD , Scrum Board , Burndown Chart
-* Terms : Mad Sad Glad , Personas ,Spike , Agile glossary , Timeboxing ,  , DoD , DOR ,Dependency , Impediment  
+* Release Planning : Rel Plan , MVP , MMF , US Mapping - Themes - Features - Epics - User Stories - Tasks
+* Grooming : User Stories (INVEST/Acceptance Criteria) ,Backlog grooming (Product/Sprint)
+* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up  , Sprint Retro (www/wci,Mad Sad Glad , radial graph)
+* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
+* Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
+* Process :  Kanban , Lean , LESS ,SAFE  
 
 **Domain**
 * Scalability : Sys Design , SRE , High Scalability 
-* Prd Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
 * Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
 
 **Certification**
