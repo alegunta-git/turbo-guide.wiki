@@ -53,3 +53,4 @@
 * [Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
+* [Devops trg](https://www.devopsschool.com/courses/)
