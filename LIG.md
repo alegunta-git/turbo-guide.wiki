@@ -51,4 +51,6 @@
 * [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
 * [pdf highlight desklamp](https://desklamp.io/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+* [55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
+
 
