@@ -78,8 +78,3 @@
 * User Management : Add user to project  , remove user 
 * [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
 
-**JIRA Links**
-* [jira basics pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
-* [jql1](https://www.youtube.com/watch?v=BcHKXSiOHqw)
-* [jql2](https://www.youtube.com/watch?v=Bbvl9PqCePA)
-* [jira cloud admin](https://www.youtube.com/playlist?list=PLZKxsavPxemZGQG2cqLy5N4vnxF6gjOa6)
