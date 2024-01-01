@@ -31,6 +31,10 @@
 * SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management , What Use case framework , Explain Use cases , User stories and Agile
 * What is change request , How will you handle CR ,  what process modeling , How capture functional reqs , Test Planning/Test Creation / test execution
 
+**Healtcare Domain**
+* GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
+
+
 **UI Patterns**
 * Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
 * Data i/p o/p : Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
