@@ -2,6 +2,14 @@
 * Issue Tree , Mckinsey Deck , Product Road map , WBS(Scope,Timeline) ,Fin Modeling
 * manish chokani , louis yamada
 
+**Key**
+* Simplify , Simplify , Simplify 
+* PEEP , 5S ,GTD , 
+* Minimize non-value add activities , 80/20 
+* Don't boil ocean , Don’t repeat yourself 
+* Don’t search things twice , For doing something 3rd time - automate task
+
+
 **GTD**
 * 168 : sleep(56) , prep(11) , Job(45) , commute ( 8) , meals (7) , balance (40) 
 * BUJO notes 27 TH 9a Checkin@Hotel 3p yoga class 7p Dinner 
