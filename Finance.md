@@ -10,7 +10,7 @@
 * [Fin Formulas index](https://financeformulas.net/index.html)
 * [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
 * [10 pfin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
-
+* [Retirement](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
 
 **FinCal Blog**
 * [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
