@@ -3,6 +3,20 @@
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 * [Google blogs](https://blog.google/)
 
+**Testing**
+* [onecore Test case Archives](https://onecore.net/archives)
+* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [Art of Testing](https://artoftesting.com/ecommerce)
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+
+**BSA**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
+* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+
 **Prd Backlog**
 * [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
@@ -52,19 +66,65 @@
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
 
-**Testing**
-* [onecore Test case Archives](https://onecore.net/archives)
-* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [Art of Testing](https://artoftesting.com/ecommerce)
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 
-**BSA**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
-* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+
+**Links**
+* [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
+* [Scrum guide](https://www.visual-paradigm.com/scrum/)
+* [Agile Metrics](https://www.sealights.io/software-development-metrics/10-powerful-agile-metrics-and-1-missing-metric/)
+* [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
+
+**Agile Blogs**
+* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
+* [XP123](https://xp123.com/articles/)
+* [free res](https://www.volkerdon.com/pages/free-resources)
+* [awesomeagile](https://github.com/lorabv/awesome-agile)
+* [Agile Jottings](https://srinathramakrishnan.wordpress.com/)
+* [AgileJazz](https://agilejazz.blogspot.com/)
+* [Agile coaching](https://www.responsiveagilecoaching.com/)
+
+**User Stories**
+* [User Stories](https://openclassrooms.com/en/courses/4544611-write-agile-documentation-user-stories-acceptance-tests/4821601-follow-an-in-depth-example-of-creating-user-stories)
+* [User Story Mapping](https://www.nngroup.com/articles/user-story-mapping/)
+* [Story mapping2](https://www.myagilepartner.com/blog/index.php/2018/08/19/story-mapping/)
+
+**CSM** 
+* [mlapshin](https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/)
+* [Scrum Master Learning path](https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt)
+* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
+* [SCrum Training](https://scrumtrainingseries.com/)
+
+**CSPO**
+* [PO learning path](https://www.scrum.org/pathway/product-owner-learning-path)
+* [PSPO](https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
+* [PO](https://www.andycleff.com/2021/10/resources-for-product-owners/)
+* [Scrum PO](https://training-course-material.com/training/Scrum_Product_Owner)
+* [QAI CSPO](https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/)
+* [CSPO2](http://aqqurite.se/material-from-certified-scrum-product-owner-training)
+* [Games PO](https://www.slideshare.net/IsecIndia/at-pune-2014rahul-sudame-innovation-games-for-product-owners)
+* [PO Anti Patterns](https://www.linkedin.com/pulse/product-owner-interview-guide-po-anti-patterns-stefan-wolpers/)
+
+**SAFE** 
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* [SAFE 40 exam](https://umarani.com/how-pass-leading-safe-40-exam)
+* [Scrum crazy](https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/)
+
+**JIRA**
+* [JQL](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
+* [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
+
+**Lean**
+* [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
+
+**Devops**
+* [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
+* [Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+* [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
+* [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
+* [Devops trg](https://www.devopsschool.com/courses/)
+
 
 **PM blogs**
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
