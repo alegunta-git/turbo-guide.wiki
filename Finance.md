@@ -5,6 +5,13 @@
 * Masters : WB , PL , Dr Alexander , Tech A/s 
 * Tax : y/e return calc , IT filing 
 
+
+**Lets talk money - monika H**
+* Build effective Cash flow (inflow and outflows) , 3 buckets - income/savings/spending , Budget , mental accounting , calc living costs
+* Banks - Loans (10-18%) Savings (4%) , online banking and investing tools , 3m spending pattern , CC debt 36% , RD % , 
+* Living costs 45-50%  take home income , EMI 25-30% , Savings 15-20% 
+
+
 **Thumb Rules**
 * [10 Fin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [Fin Formulas index](https://financeformulas.net/index.html)
@@ -69,4 +76,11 @@
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 
 
+**P Finance**
+| 1      | 2             | 3  | 4     | 5           | 6                 | 7                   |
+|--------|---------------|----|-------|-------------|-------------------|---------------------|
+| E Fund | Life Ins      | FD | EPF   | Real Estate | Mutual Funds(SIP) | Will                |
+|        | Health Ins    | RD | PPF   | Gold        | ELSS              | Tax planning        |
+|        | 2w and 4w Ins |    | POMIS |             | Stocks /Portfolio | Investment planning |
+|        |               |    | NSC   |             |                   | Estate Planning     |
 
