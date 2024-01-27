@@ -7,7 +7,7 @@
 
 
 **Lets talk money - monika H**
-* Build effective Cash flow (inflow and outflows) , 3 buckets - income/savings/spending , Budget , mental accounting , calc living costs
+* Budget(living costs) , Build eff. Cash flow (inflow and outflows) , 3 buckets - income/savings/spending , mental accounting 
 * Banks - Loans (10-18%) Savings (4%) , online banking and investing tools , 3m spending pattern , CC debt 36% , RD % , 
 * Living costs 45-50%  take home income , EMI 25-30% , Savings 15-20% 
 * Emergency fund ( 6m , Double Income No dependent 3m , Single Income dependent parents 1y m ,ultra short term / conservative hyb MF)
