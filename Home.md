@@ -2,7 +2,7 @@ Welcome to the turbo-guide wiki!
 
 
 **CRF**
-| 1                 | 2             | 3                                     |
+|                   | 2             | 3                                     |
 |-------------------|---------------|---------------------------------------|
 | Career            | R             | Finance ( IE , AL , Inv)              |
 | Home Imp(EPC,PCB) | Health (walk) | Task Management ( Reminder , Tickler) |
