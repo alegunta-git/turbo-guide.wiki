@@ -2,10 +2,12 @@ Welcome to the turbo-guide wiki!
 
 
 **CRF**
-|                   | 2             | 3                                     |
-|-------------------|---------------|---------------------------------------|
-| Career            | R             | Finance ( IE , AL , Inv)              |
-| Home Imp(EPC,PCB) | Health (walk) | Task Management ( Reminder , Tickler) |
+* Career ( JS , Interview) 
+* R ( Travel Plans ) 
+* Finance ( IE , AL , Inv)  
+* Home Imp(EPC,PCB) 
+* Health (walk , BLSD) 
+* Task Management ( Reminder , Tickler) |
 
 
 **P Finance**
