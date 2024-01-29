@@ -1,3 +1,5 @@
+* [JIRA pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
+
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
