@@ -9,15 +9,9 @@
 * GS3 : indian economy , Agriculture , Food ,Infra , Environment , Science and Tech , Internal security
 * GS4 : ethics , moral thinkers, EI , Ethics in governance
 
-**YT Channels**
-*
-
 **YT**
-
 * [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
-
-
-**Study**
+* [yt ind art and culture nitin s](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
+* [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* [peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* 
+
