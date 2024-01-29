@@ -13,36 +13,6 @@
 * look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
 * transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
-## Exam Prep
-* Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
-* Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
-* Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
-* Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
-* Understand concepts(reading/videos) ,  Videos 1.5x repeat , sticky notes
-* Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
-* Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's  
-* Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
-* Carry PDF/Audio and Video files in phone for revision
-* 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
-
-**UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , World Bank ,Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* IR : Orgzn , Conf , Summits , Reports , APEC  
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-
-**Prep Mistakes**
-* Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
-* Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
-* skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
-* no active learning/not producing output , ignoring/postponing test and post-test analysis , lack of revision
-* learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
-* Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
-
 **youtube niche**
 * Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
 * Review : Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
@@ -54,17 +24,6 @@
 
 
 ## Links
-**IAS**
-* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
-* [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
-* [inotes](https://www.clearias.com/ias-study-materials/)
-* [inotes2](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
-* [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
-* [asia maps](https://www.infoplease.com/atlas/asia)
-* [guidebooks](https://guidebooks.google.com/home)
-
 **Grammar**
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
