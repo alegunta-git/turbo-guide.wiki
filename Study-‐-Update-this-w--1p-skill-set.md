@@ -1,10 +1,44 @@
+## Prayer
+* Imp Slokas , Puja Vidhi
+
 ## LIG
 * Cooking Tips , Cooking Recipes 
-* Device Ops , Device Maintenance , Driving
+* Device Ops , Device Maintenance , Driving (2w ,car)
 
-## Study
-* Study Techniques , SQ3R , Speed reading , Note taking ( cornell , mind map , short hand , outline ) 
-* Dia : 2 by 2 grid, T10 Dia , Vedic maths , percentage
+## BASICS
+* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
+* Study Techniques , Speed reading, SQ3R
+* Note taking ( cornell , mind map, short hand , outline )
+* Vedic maths , percentage calcn
+
+## TOOLS
+* Tips and hacks - gmail , chrome , g search
+* youtube search tips #tags long & shrt videos playlist filters).
+* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
+* Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
+* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
+
+## EXCEL
+* xls Formulas, xls macros , 101 tricks , pivot charts , Tips , Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
+* Word - Document Templates , Styles, S/c keys
+
+## PM 
+* WBS ,Project Plan, 
+* Quality : control c, flow c,pareto c, scatter dia . stats formulas
+* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
+* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
+* CICD Tools:maven jenkins github docker kubernetes ansible 
+
+
+## FINANCE
+* CFP cheatsheet , mf and stock picking rules
+* mba stats cheatsheet , mba finance cheatsheet
+* Investment rule of thumb , etw rule of thumb
+
+## PDM Handson
+* Domains - ecommerce, SEO, Search (IR) , ux notes ui patterns , IA Diagram, db models
+* prd roadmap g images , prd spec samples
+* user personas , user journey , user stories , wireframes , amazon press release faq , 6p narrative
 
 ## Speed Reading
 * Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
