@@ -2,6 +2,7 @@
 * [the Hindu editorial analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [upsc answer sheet](https://www.visionias.in/resources/toppers_answers.php)
 * [git](https://github.com/utsingh/upsc)
+* [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
 
 **Topics**
 * GS1 : Art and Heritage , History of India and world , Geography of India and world , Indian society
