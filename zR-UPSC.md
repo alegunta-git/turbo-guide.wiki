@@ -29,3 +29,33 @@
 **Lists**
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
+
+
+**UPSC CSE**
+* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , World Bank ,Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
+* IR : Orgzn , Conf , Summits , Reports , APEC  
+* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+
+**Prep Mistakes**
+* Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
+* Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
+* skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
+* no active learning/not producing output , ignoring/postponing test and post-test analysis , lack of revision
+* learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
+* Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
+
+**IAS**
+* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
+* [inotes](https://www.clearias.com/ias-study-materials/)
+* [inotes2](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
+* [asia maps](https://www.infoplease.com/atlas/asia)
+* [guidebooks](https://guidebooks.google.com/home)
