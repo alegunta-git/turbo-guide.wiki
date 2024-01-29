@@ -16,6 +16,9 @@
 * [bhindi](https://www.vegrecipesofindia.com/bhindi-masala-gravy-recipe/)
 * [yt nisha m](https://www.youtube.com/watch?v=kRjU6rZ0ni4&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
 * [yt shravani](https://www.youtube.com/watch?v=S1aPK4QwfAU&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
+* [yt grocery list](https://www.youtube.com/watch?v=9bCkz-P8mLA&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
+* [yt cook rice](https://www.youtube.com/watch?v=bP0vOcIarKM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
+* [yt tomato c](https://www.youtube.com/watch?v=5WmofqHvGIQ&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=3&pp=gAQBiAQB)
 
 
 **Driving**
