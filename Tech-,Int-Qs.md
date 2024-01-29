@@ -3,6 +3,7 @@
 * Cyclic Sort , In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search , Two Heaps
 * Subsets , Modified Binary Search , Bitwise XOR , Top 'K' Elements , K-way Merge
 * Topological Sort , Trie , Backtracking , Monotonic Stack , 0/1 Knapsack (DP)
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 
 **Algorithms**
 * Sorting : Bubble ,  Insertion , Merge , Shell , Selection
