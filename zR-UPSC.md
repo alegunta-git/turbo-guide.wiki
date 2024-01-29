@@ -30,6 +30,17 @@
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 
+## Exam Prep
+* Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
+* Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
+* Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
+* Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
+* Understand concepts(reading/videos) ,  Videos 1.5x repeat , sticky notes
+* Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
+* Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's  
+* Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
+* Carry PDF/Audio and Video files in phone for revision
+* 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
 
 **UPSC CSE**
 * Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
