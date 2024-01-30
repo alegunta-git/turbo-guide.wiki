@@ -75,6 +75,8 @@
 * [MF glossary](https://cafemutual.com/glossary)
 * [MF retmt](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
 * [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
+* [MF 7 5 3 1](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
+* [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
 
 **Stock Training**
 * [Udemy Stock](https://www.udemy.com/course/investing-in-stocks/)
