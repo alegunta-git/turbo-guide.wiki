@@ -6,38 +6,57 @@
 * Device Ops , Device Maintenance , Driving (2w ,car)
 
 **BASICS**
-* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
 * Study Techniques , Speed reading, SQ3R
+* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
 * Note taking ( cornell , mind map, short hand , outline )
 * Vedic maths , percentage calcn
 
 **TOOLS**
-* Tips and hacks - gmail , chrome , g search
-* youtube search tips #tags long & shrt videos playlist filters).
+* Tips and hacks - gmail , chrome , g search , youtube 
+* youtube search tips #tags ,long & short videos  , playlist filters).
 * Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
 * Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
 * Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
 
-**EXCEL**
-* xls Formulas, xls macros , 101 tricks , pivot charts , Tips , Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
-* Word - Document Templates , Styles, S/c keys
+**MS OFFICE**
+* Excel : xls Formulas, xls macros , 101 tricks , pivot charts , Tips 
+* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
+* Word : Document Templates , Styles, S/c keys
+* PPT : MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+* automation : VBA , VB script , batch , selenium , unix shell 
+
+
+**FINANCE**
+* Cheatsheet CFP , MBA Fin , MBA Stats 
+* MF and stock picking rules
+* Investment rule of thumb , etw rule of thumb
 
 **PM** 
-* WBS ,Project Plan, 
-* Quality : control c, flow c,pareto c, scatter dia . stats formulas
+* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
 * Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
 * Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
 * CICD Tools:maven jenkins github docker kubernetes ansible 
-
-**FINANCE**
-* CFP cheatsheet , mf and stock picking rules
-* mba stats cheatsheet , mba finance cheatsheet
-* Investment rule of thumb , etw rule of thumb
+* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
 
 **PDM Handson**
-* Domains - ecommerce, SEO, Search (IR) , ux notes ui patterns , IA Diagram, db models
+* Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
+* ux notes ui patterns , IA Diagram, db models
 * prd roadmap g images , prd spec samples
 * user personas , user journey , user stories , wireframes , amazon press release faq , 6p narrative
+
+**PDM Tech**
+* Cheat sheet - Agile , JIRA ,JQL , API sample doc , 
+* SQL queries V12 , trick qs , python code snippets , web scraping, R IDE syntax commands 
+* Tools - TE NP++ , Chromedev , ecomm tools 
+* Concepts - HTTP , REST , JSON , API , HTML and CSS
+
+**PDM Ivw**
+* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
+* Prd Design , Estimation , Analytics , AMZ behavioral 
+* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
+* Dev DSA , whiteboarding DSA , o(n) 
+* CAT Exam - RC , DI , Math sc 
+
 
 **Speed Reading**
 * Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
