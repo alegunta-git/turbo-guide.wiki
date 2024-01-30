@@ -1,46 +1,45 @@
 **Prayer**
 * Imp Slokas , Puja Vidhi
 
-## LIG
+**LIG**
 * Cooking Tips , Cooking Recipes 
 * Device Ops , Device Maintenance , Driving (2w ,car)
 
-## BASICS
+**BASICS**
 * 2 by 2 grid, T10 Diagram,T15 MBA diagram,
 * Study Techniques , Speed reading, SQ3R
 * Note taking ( cornell , mind map, short hand , outline )
 * Vedic maths , percentage calcn
 
-## TOOLS
+**TOOLS**
 * Tips and hacks - gmail , chrome , g search
 * youtube search tips #tags long & shrt videos playlist filters).
 * Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
 * Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
 * Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
 
-## EXCEL
+**EXCEL**
 * xls Formulas, xls macros , 101 tricks , pivot charts , Tips , Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
 * Word - Document Templates , Styles, S/c keys
 
-## PM 
+**PM** 
 * WBS ,Project Plan, 
 * Quality : control c, flow c,pareto c, scatter dia . stats formulas
 * Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
 * Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
 * CICD Tools:maven jenkins github docker kubernetes ansible 
 
-
-## FINANCE
+**FINANCE**
 * CFP cheatsheet , mf and stock picking rules
 * mba stats cheatsheet , mba finance cheatsheet
 * Investment rule of thumb , etw rule of thumb
 
-## PDM Handson
+**PDM Handson**
 * Domains - ecommerce, SEO, Search (IR) , ux notes ui patterns , IA Diagram, db models
 * prd roadmap g images , prd spec samples
 * user personas , user journey , user stories , wireframes , amazon press release faq , 6p narrative
 
-## Speed Reading
+**Speed Reading**
 * Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
 * Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
 * Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
@@ -56,40 +55,6 @@
 * LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
 * Travel : City Tours , Travel Vlogging
 
-
-## Links
-**Grammar**
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
-
-**Maths**
-* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [calc speed](https://www.shwetaarora.in/post/how-i-increased-my-calculation-speed-for-dilr)
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
-
-**Reading**
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [book reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* [WB reading](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [effective reading](https://jamesclear.com/reading-comprehension-strategies)
-
-**Notes** 
-* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
-* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
-* [notion](https://nira.com/how-to-use-notion/)
-* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
-* [billgnotes](https://decidingbetter.com/?p=611)
-* [billg review](https://grokable.com/2003/04/post-billg-review/)
-
-**Study hacks**
-* [edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
-* [learning strategies](https://lsc.cornell.edu/notes.html)
-* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
-* [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
-* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
 **Book Summaries**
 * [Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
