@@ -8,20 +8,16 @@
 * [intro jql](https://www.youtube.com/watch?v=BcHKXSiOHqw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=53&pp=gAQBiAQB)
 * [complex queries](https://www.youtube.com/watch?v=Bbvl9PqCePA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=54&pp=gAQBiAQB)
 
+## ppt
+* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 
 
-## How To's
-* [Navigate US cutter site](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* [use netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
-* [use twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
-* [use wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
-* [use Pinterest ](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* [search movies amz prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [use whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
-* [reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+## mac
+* [mac tut -kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
 
 ## windows
@@ -36,6 +32,9 @@
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * [websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+* [export chrome bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+
 
 ## yt
 * [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
@@ -66,6 +65,19 @@
 * [amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 * [amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 
 
+## How To's
+* [Navigate US cutter site](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* [use netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
+* [use twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
+* [use wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
+* [use Pinterest ](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+* [search movies amz prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [use whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
+* [reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
 
