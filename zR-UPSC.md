@@ -41,7 +41,11 @@
 * learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 * Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
 
+**Lists**
+* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
+* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 
+## links upsc
 **Geography**
 * [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [asia maps](https://www.infoplease.com/atlas/asia)
@@ -56,13 +60,9 @@
 
 **IR**
 
-
 **Art and Culture**
 * [yt ind art and culture nitin s](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
 
-**CAT**
-* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
-* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 
 **Tips**
 * [upsc 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
@@ -85,6 +85,40 @@
 * [med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
 * [books clear ias](https://www.clearias.com/ias-books/)
 
-**Lists**
-* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
+
+## Links study
+**Grammar**
+* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+
+**Reading**
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [book reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* [WB reading](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* [effective reading](https://jamesclear.com/reading-comprehension-strategies)
+
+**Notes** 
+* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
+* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
+* [notion](https://nira.com/how-to-use-notion/)
+* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
+* [billgnotes](https://decidingbetter.com/?p=611)
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+
+**Study hacks**
+* [edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
+* [learning strategies](https://lsc.cornell.edu/notes.html)
+* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
+* [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+
+
+**CAT**
+* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
+* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [calc speed](https://www.shwetaarora.in/post/how-i-increased-my-calculation-speed-for-dilr)
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
