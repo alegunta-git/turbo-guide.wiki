@@ -1,4 +1,4 @@
-## Prayer
+**Prayer**
 * Imp Slokas , Puja Vidhi
 
 ## LIG
