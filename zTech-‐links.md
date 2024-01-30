@@ -30,7 +30,13 @@
 * [copy text from browser to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 * [navigate win address bar](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
 * [win address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
+* [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 
+## PDM Tech
+* [http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 
 
 
