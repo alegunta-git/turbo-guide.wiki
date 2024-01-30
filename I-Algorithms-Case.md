@@ -103,11 +103,9 @@
 > * Logging Service ( High throughput , Low latency , Easily Searchable)
 
 
-
 **Skills Roadmap**
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 * [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
 * [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
@@ -117,44 +115,20 @@
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
-**DSA Qs**
+**Coding Patterns**
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 * [Top Leetcode Patterns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
 * [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
 * [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
 * [Qs 1](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 
-**DSA**
+**Algos**
 * [Big o Algo](https://www.bigocheatsheet.com/)
 * [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
 * [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
-* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 
-**Case Maths**
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-
-**Guesstimation**
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-
-**Mck Deck**
-* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
-* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
-* [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
-
-**Consulting Interview**
-* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-* [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
 **Machine Learning**
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
