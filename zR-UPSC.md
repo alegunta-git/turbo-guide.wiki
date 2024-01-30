@@ -2,6 +2,9 @@
 * [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [git](https://github.com/utsingh/upsc)
+* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 
 **Topics**
 * GS1 : Art and Heritage , History of India and world , Geography of India and world , Indian society
@@ -115,10 +118,3 @@
 * [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
-
-**CAT**
-* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
-* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [calc speed](https://www.shwetaarora.in/post/how-i-increased-my-calculation-speed-for-dilr)
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
