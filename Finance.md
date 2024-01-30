@@ -78,6 +78,7 @@
 * [MF 7 5 3 1](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
 * [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
 
+
 **Stock Training**
 * [Udemy Stock](https://www.udemy.com/course/investing-in-stocks/)
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
@@ -85,6 +86,6 @@
 * [fin modeling](https://www.udemy.com/course/financial-modeling-asimplemodel/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-kKShEhK25oQ6i9nYnUTcqQ&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
 * [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-
+* [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
 
 
