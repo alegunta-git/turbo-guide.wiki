@@ -1,8 +1,7 @@
 **Links**
-* [the Hindu editorial analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [upsc answer sheet](https://www.visionias.in/resources/toppers_answers.php)
+* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [git](https://github.com/utsingh/upsc)
-* [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
 
 **Topics**
 * GS1 : Art and Heritage , History of India and world , Geography of India and world , Indian society
@@ -10,6 +9,16 @@
 * GS3 : indian economy , Agriculture , Food ,Infra , Environment , Science and Tech , Internal security
 * GS4 : ethics , moral thinkers, EI , Ethics in governance
 
+
+**UPSC CSE**
+* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , World Bank ,Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
+* IR : Orgzn , Conf , Summits , Reports , APEC  
+* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
 
 **Exam Prep**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
@@ -23,15 +32,6 @@
 * Carry PDF/Audio and Video files in phone for revision
 * 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
 
-**UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , World Bank ,Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* IR : Orgzn , Conf , Summits , Reports , APEC  
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
 
 **Prep Mistakes**
 * Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
@@ -41,33 +41,45 @@
 * learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 * Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
 
-**IAS**
-* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
-* [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
-* [inotes](https://www.clearias.com/ias-study-materials/)
-* [inotes2](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
-* [inotes3](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
+
+**Geography**
+* [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [asia maps](https://www.infoplease.com/atlas/asia)
+* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
+
+**Economics**
+* [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
+
+
+**Polity**
+* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
+
+**IR**
+
+
+**Art and Culture**
+* [yt ind art and culture nitin s](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
+
+**CAT**
+* [RC](https://www.shwetaarora.in/post/the-secret-behind-iim-students-comprehension-abilities)
+* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+
+**Study material**
+* [upsc 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+* [yt mrunal study](https://www.youtube.com/watch?v=_GHgJiZ3N-8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
+* [IAS SM](https://www.clearias.com/ias-study-materials/)
+* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 * [guidebooks](https://guidebooks.google.com/home)
 
-**YT**
-* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
-* [yt ind art and culture nitin s](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
-* [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* [upsc 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
-* [yt mrunal study](https://www.youtube.com/watch?v=_GHgJiZ3N-8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
 
 **Study**
-* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
 * [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
 * [yt notes fin subjects](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
-* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
 * [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
-
+* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 
 **Lists**
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
