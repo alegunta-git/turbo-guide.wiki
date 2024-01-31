@@ -54,18 +54,14 @@
 * [asia maps](https://www.infoplease.com/atlas/asia)
 * [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
 
-**Economics**
+**Misc**
 * [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
-
-
-**Polity**
+* [mapping1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
 * [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
-
-**IR**
-
-**Art and Culture**
+* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
 * [yt ind art and culture nitin s](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
-
+* [yt s and t](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
+* [yt I and R](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
 
 **Tips**
 * [upsc 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
