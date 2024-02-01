@@ -6,22 +6,21 @@
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 
-**Topics**
-* GS1 : Art and Heritage , History of India and world , Geography of India and world , Indian society
-* GS2 : Constitution , polity , Governance , International relations 
-* GS3 : indian economy , Agriculture , Food ,Infra , Environment , Science and Tech , Internal security
-* GS4 : ethics , moral thinkers, EI , Ethics in governance
-
-
 **UPSC CSE**
-* Geo : National Park , Wild Life reserve, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Economics : Banking schemes , CRR SLR MPC ,WTO , IMF , World Bank ,Balance of Payment Govt schemes - vision , Sectors of economy - trend , GDP
-* IR : Orgzn , Conf , Summits , Reports , APEC  
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Polity : Preamble , Rights & Duties , President and Governor, PRI , Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
+* GS1 :  Art and Heritage ,Indian society | History of India and world  ( Ancient , Medieval , modern) | Geography of India and world
+* GS2 :  Constitution |  Polity , Governance |  International relations 
+* GS3 :  Indian economy |  Infrastructure , Disaster Management | Agriculture , Food , Environment | Science and Tech , Internal security
+* GS4 : Ethics , moral thinkers, EI , Ethics in governance
+
+**Topics**
 * History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
 * Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
+* IR : Organization , Conference , Summits , Reports , APEC  
+* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank ,BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
+* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
 **Exam Prep**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
