@@ -2,11 +2,6 @@
 * Prayer: Imp Slokas , Puja Vidhi
 * [Srivani](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
-**Books**
-* [crossword](https://www.crossword.in/collections/books)
-* [goodreads](https://www.goodreads.com/)
-* [udemy](https://www.udemy.com/)
-
 
 **Cooking**
 * [doc organization tips](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=11&pp=gAQBiAQB)
@@ -26,8 +21,6 @@
 * [Car Left and right](https://www.youtube.com/watch?v=pm-XV0JkYU4&list=WL&index=3&pp=gAQBiAQB)
 * [Hand signals](https://www.youtube.com/watch?v=rx5MfkfSYQQ&list=WL&index=4&pp=gAQBiAQB)
 * [Driving license test](https://www.youtube.com/watch?v=i0h0h0Vvk4I&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=10&pp=gAQBiAQB)
-* 
-
 
 **Vehicle Maintenance**
 * [motor cycle checklist](https://www.team-bhp.com/forum/motorbikes/180937-my-pdi-checklist-gearless-scooters.html)
@@ -43,8 +36,7 @@
 * [Mausam](https://mausam.imd.gov.in)
 * [UrbanFix](https://urbanfix.co.in/ac-installation-service-bangalore/)
 * [Gapoon Svc](https://www.gapoon.com/bangalore/electrician)
-* [skilltrain - plumbing](https://www.youtube.com/watch?v=-YCp-msm3oM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=9&pp=gAQBiAQB)
-
+* [yt skilltrain - plumbing](https://www.youtube.com/watch?v=-YCp-msm3oM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=9&pp=gAQBiAQB)
 
 **India**
 * [Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
