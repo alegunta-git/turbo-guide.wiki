@@ -1,47 +1,5 @@
-* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
-
-
-## Dev
-**Dev Essential Skills**
-* Data Structure and Algorithm 
-* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
-* Unix(Linux) ,  Networking basics
-* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
-
-**Dev Interview**
-* DSA : Whiteboard Coding , O(n) notation , Leetcode
-* OOAD , Design Patterns (GOF)
-* System Design , High Scalability
-* Coding Guidelines , Code review comments(PR)
-
-**Top 20 Coding Patterns**
-* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers , Sliding Window , Merge Intervals
-* Cyclic Sort , In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search , Two Heaps
-* Subsets , Modified Binary Search , Bitwise XOR , Top 'K' Elements , K-way Merge
-* Topological Sort , Trie , Backtracking , Monotonic Stack , 0/1 Knapsack (DP)
-* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
-
-**Algorithms**
-* Sorting : Bubble ,  Insertion , Merge , Shell , Selection
-* Search : Linear , Binary , Interpolation
-* Pagerank , Linear Prog (capacity planning) 
-* Graphs : undirected , directed , Social network analysis , NW analysis , BFS , DFS 
-* ML : unsupervised learning , clustering , euclidean/manhattan/cosine/k-means , hierarchial c , Neural network (ANN)
-* ML : Dimensionality reduction , Principal component analysis , Association rules (market basket) , Apriori , FP growth , SVM 
-* ML : Supervised learning , Decision tree , classifiers , logistic regression ,naive Bayes , linear regression , regression tree ,gradient boost 
-* NLP (Sentiment analysis) , recommendation engine(Content,collaborative filtering) , CAP , Streaming , Data compression(huffman) 
-
-**Design/Patterns**
-* Front End: UI and Web Patterns 
-* Back End : DB Design ( OLTP/DW) , Query tuning
-* Mobile : Mobile Patterns (IOS and Android)
-* API Design : API Specification
-* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
-* CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
-
 ## PDM
+
 **PDM Handson**
 * Roadmap , UX , IA , UI Patterns , DB models
 * U Persona ,  U Journey , Wireframes , User Stories
@@ -53,95 +11,17 @@
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 * PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
 
-## SDLC 
+## Agile
+**Agile Concepts**
+* JIRA : Basics , jql , JIRA admin 
+* Release Planning : Rel Plan , MVP , MMF , US Mapping - Themes - Features - Epics - User Stories - Tasks
+* Grooming : User Stories (INVEST/Acceptance Criteria) ,Backlog grooming (Product/Sprint)
+* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up  , Sprint Retro (www/wci,Mad Sad Glad , radial graph)
+* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
+* Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
+* Process :  Kanban , Lean , LESS ,SAFE  
 
-**PM**
-* Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
-* Tools : Project Plan(MS Project) , JIRA
-* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
-* PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
-* IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
-* Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
-
-**Certification**
-* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
-* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
-* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
-* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-
-**BSA**
-* Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
-* BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
-
-**RML/Reqs Patterns/Visual Models**
-* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
-* People : Org Chart , Process Flow , Use Case , Roles & Permission 
-* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
-* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram , Report table
-
-**22 Visual models BSA**
-* Activity Diagram , Business Domain Model ,  Competitive Comparison Matrix , Data Flow , Data model ,
-* Evaluation Criteria and Recommendation Summary , Feature Brainstorming Mind Map , Feature Matrix , Feature Prioritization and Stakeholder Matrix , 
-* Feature Road map ,Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
-* Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
-
-**BSA Qs**
-* SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management , What Use case framework , Explain Use cases , User stories and Agile
-* What is change request , How will you handle CR ,  what process modeling , How capture functional reqs , Test Planning/Test Creation / test execution
-
-**Healtcare Domain**
-* GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
-
-**Domain**
-* Scalability : Sys Design , SRE , High Scalability 
-* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
-* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
-
-
-**QA**
-* Test Plan , Test Scenarios , Test Cases , Regression 
-* Test Automation : Selenium , Playwright 
-* API (SOAP/Postman) Testing / Mobile /DB Testing 
-
-## Tools
-**G Suite and MS office**
-* Search : Dr Russell , G Search operators , tips ,ddg bangs 
-* SEO : keywords , basics 
-* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
-* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
-* MS word : styles ,word tips , gdocs tips , ghseets tricks 
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-
-**JIRA Component**
-* Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
-* Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
-* Implementation : Epics , User Stories , Tasks , Create Filter , 
-* Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
-* Task : add/delete , create sub task , assign task , change status  
-* User Management : Add user to project  , remove user 
-
-**UI Patterns**
-* Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
-* Data i/p o/p : Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
-* Radio , Scroll bar , Search box , Slider , Spinner , Textbox
-* Informational : Icon , Info bar , Label , Loading screen , Progress Indicator , Progress bar , Splash screen , Throbber 
-* Sidebar , Status Bar , Toast , Tool tip 
-* Container : Accordion , Disclosure widget , Frame , Field , Menu Bar , Panel , Popover , Ribbon , Tab , Toolbar , Window , Work space
-* Navigational : Address bar , bread crumb , hyperlink , Navigation bar , Pager , Tree view 
-* Special Windows : Alert Dialog box , Dialog box , File dialog , Inspector window , Modal Window , Palette window 
-* Related : File viewer , Layout manager , Look and feel , Mouse over , WIMP 
-
-**Web2.0**
-* Search , Links , Author , Tags , Signals 
-
-**HTML**
-* Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
-* Img:src,url,alt,align,ht,wt | Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
-* Forms(Form,action,method,input,name,value,size,text area, select , options)
-
-## Devops
+**Devops**
 * CI and CD cheat sheet 
 * ALM : JIRA , TFS
 * SCM : Github , Git
@@ -154,97 +34,73 @@
 * Monitoring : Nagios
 * End to End Tracing : New relic 
 
-## Agile
-* JIRA : Basics , jql , JIRA admin 
-* Release Planning : Rel Plan , MVP , MMF , US Mapping - Themes - Features - Epics - User Stories - Tasks
-* Grooming : User Stories (INVEST/Acceptance Criteria) ,Backlog grooming (Product/Sprint)
-* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up  , Sprint Retro (www/wci,Mad Sad Glad , radial graph)
-* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
-* Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
-* Process :  Kanban , Lean , LESS ,SAFE  
+## Dev
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
 
+**Design/Patterns**
+* Front End: UI and Web Patterns 
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
+* CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
 
-## Tech Stack
-**DCX**
-* UX/UI : HTML5 , CSS3 , Javascript , Jquery , React , Angular , NodeJS ,
-* Content : Drupal , PHP 
-* Mobile : Android , IOS , Xamarin , MFP 
-* e-comm: SAP Hybris , Magento 
-* CRM : CRM(Salesforce) , EAI(mulesoft)
-* RPA : UI Path 
+**Dev Interview**
+* DSA : Whiteboard Coding , O(n) notation , Leetcode
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+* Coding Guidelines , Code review comments(PR)
 
-**Startup Tech**
-* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
-* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
-* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
-* Java Frameworks : Struts , Spring , Hibernate
-* Web Server : Apache , Tomcat , Nginx 
-* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
-* DB Nosql : mongodb , cassandra
-* Caching : redis , memcache
-* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
-* Mobile : IOS , Android 
-* Messaging : AMPQ , Kafka
-* Microservices : Spring Bot
-* Cloud : AWS , Azure , Google Cloud , Heroku ,
-* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
-* Search : Elasticsearch , Solr , Lucene , ELK , Splunk 
-* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
-* Networking : HTTPS , TCPIP
-* OS : windows , macos , unix , linux 
-* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
-
-**Web tech**
-* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices , SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI ,Struts , Hibernate, Spring 
-
-**IT Service**
-* Misc : Globus , Domain (BSA) , PTFT(QA) | Ent Apps : ERP , CRM , EAI  | Apps : MS Web RDBMS DWBI
-* Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
-* UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
-
-
-## DSA Interview
 **Programming Interviews**
-> * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
-> * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
-> * MIT : CLRS videos , Sicp , dsa narendra garg
-> * coding interview / SD 50 min , multiple rounds ( frame pbm , organize thoughts , edge cases, validate approach w/ interviewer ) 
-> * Behavioral - 3 Good , 3 Bad ( What have you learned & what will you try differently next time)
-> * LC pbm : Basic (Array20 ,LL10,Tree10 , Str10) , Exp(Array60 , LL40, BT40, Str40 , Graph20) , Start 10 warm up ,Beginner 20 easy , Med 20 med
+* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* MIT : CLRS videos , Sicp , dsa narendra garg
+* coding interview / SD 50 min , multiple rounds ( frame pbm , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral - 3 Good , 3 Bad ( What have you learned & what will you try differently next time)
+* LC pbm : Basic (Array20 ,LL10,Tree10 , Str10) , Exp(Array60 , LL40, BT40, Str40 , Graph20) , Start 10 warm up ,Beginner 20 easy , Med 20 med
 
-* **Data Structures Linear**
-> * Arrays / Strings 
-> * Hash Table ( collision mitigation ) , Linked Hash Map
-> * ADT : Stack / Queue 
-> * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
+**Top 20 Coding Patterns**
+* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers , Sliding Window , Merge Intervals
+* Cyclic Sort , In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search , Two Heaps
+* Subsets , Modified Binary Search , Bitwise XOR , Top 'K' Elements , K-way Merge
+* Topological Sort , Trie , Backtracking , Monotonic Stack , 0/1 Knapsack (DP)
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 
-* **Data Structures NonLinear**
-> * Trees ( binary search tree , Red Black ) , Traversal (inorder/preorder/postorder) , Tries (prefix-tree searches )
-> * Directed / Weighted Graphs , Heap 
+**Linear Data Structures**
+* Arrays / Strings | ADT : Stack , Queue | Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
+* Hash Table ( collision mitigation ) , Linked Hash Map
 
-* **Search Algorithms**
-> * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
-> * Linear search , Binary search , Sublist Search , Fibonacci Search 
-> * Graph : BFS , DFS 
+** Non-Linear Data Structures**
+* Trees ( binary search tree , Red Black ) , Traversal (inorder/preorder/postorder) , Tries (prefix-tree searches )
+* Directed / Weighted Graphs , Heap 
 
-* **Sorting Algorithms**
-> * Bubble Sort , Insertion Sort  ,  Selection Sort 
-> * Merge Sort ,  Heapsort , Shell Sort ,  Radix Sort 
-> * Sorting Algorithms ( comparison and non-comparison sorting)
+**Algorithms**
+* Sorting : Bubble ,  Insertion , Merge , Shell , Selection , Heapsort , Radix Sort , Sorting Algorithms ( comparison and non-comparison sorting)
+* Search : Linear , Binary , Interpolation , Sublist Search , Fibonacci Search
+* Graphs : undirected , directed , Social network analysis , NW analysis , BFS , DFS 
+* Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
+* Pagerank , Linear Prog (capacity planning) 
+ 
+**Data mining Alogirthms**
+* Apriori / AdaBoost  /  EM /  C4.5  / CART - Classification and Regression Trees 
+* K-means /  kNN- K Nearest Neighbor / Naive Bayes / PageRank / SVM Support Vector machines 
 
-* **Data mining Alogirthms**
-> * Apriori / AdaBoost  /  EM /  C4.5  / CART - Classification and Regression Trees 
-> * K-means /  kNN- K Nearest Neighbor / Naive Bayes / PageRank / SVM Support Vector machines 
+**Machine Learning Algorithms**
+* Linear regression  / Logistic regression  / Decision tree 
+* Random forest algorithm  / Dimensionality reduction algorithms / Gradient boosting algorithm and AdaBoosting algorithm 
+* unsupervised learning , clustering , euclidean/manhattan/cosine/k-means , hierarchial c , Neural network (ANN)
+* Dimensionality reduction , Principal component analysis , Association rules (market basket) , Apriori , FP growth , SVM 
+* Supervised learning , Decision tree , classifiers , logistic regression ,naive Bayes , linear regression , regression tree ,gradient boost 
+* NLP (Sentiment analysis) , recommendation engine(Content,collaborative filtering) , CAP , Streaming , Data compression(huffman) 
 
-* **Machine Learning Algorithms**
-> * Linear regression  / Logistic regression  / Decision tree 
-> * Random forest algorithm  / Dimensionality reduction algorithms / Gradient boosting algorithm and AdaBoosting algorithm 
-
-* **Recommender Systems**
-> * Collaborative filtering / Content based filtering / Matrix factorization / Ranking and learning to rank
+**Recommender Systems**
+* Collaborative filtering / Content based filtering / Matrix factorization / Ranking and learning to rank
 
 ## OO Design
 > * Design an ATM 
@@ -310,7 +166,131 @@
 > * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 > * Logging Service ( High throughput , Low latency , Easily Searchable)
 
+## SDLC 
+**PM**
+* Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
+* Tools : Project Plan(MS Project) , JIRA
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
+* PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+* IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
 
+**Certification**
+* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
+* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
+* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
+* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+
+**BSA**
+* Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
+* BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
+
+**RML/Reqs Patterns/Visual Models**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram , Report table
+
+**22 Visual models BSA**
+* Activity Diagram , Business Domain Model ,  Competitive Comparison Matrix , Data Flow , Data model ,
+* Evaluation Criteria and Recommendation Summary , Feature Brainstorming Mind Map , Feature Matrix , Feature Prioritization and Stakeholder Matrix , 
+* Feature Road map ,Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
+* Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
+
+**BSA Qs**
+* SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management , What Use case framework , Explain Use cases , User stories and Agile
+* What is change request , How will you handle CR ,  what process modeling , How capture functional reqs , Test Planning/Test Creation / test execution
+
+**Healtcare Domain**
+* GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
+
+**Domain**
+* Scalability : Sys Design , SRE , High Scalability 
+* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
+
+**QA**
+* Test Plan , Test Scenarios , Test Cases , Regression 
+* Test Automation : Selenium , Playwright 
+* API (SOAP/Postman) Testing / Mobile /DB Testing 
+
+**Tools G Suite and MS office**
+* Search : Dr Russell , G Search operators , tips ,ddg bangs 
+* SEO : keywords , basics 
+* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
+* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
+* MS word : styles ,word tips , gdocs tips , ghseets tricks 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+
+**JIRA Component**
+* Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
+* Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
+* Implementation : Epics , User Stories , Tasks , Create Filter , 
+* Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
+* Task : add/delete , create sub task , assign task , change status  
+* User Management : Add user to project  , remove user 
+
+**UI Patterns**
+* Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
+* Data i/p o/p : Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
+* Radio , Scroll bar , Search box , Slider , Spinner , Textbox
+* Informational : Icon , Info bar , Label , Loading screen , Progress Indicator , Progress bar , Splash screen , Throbber 
+* Sidebar , Status Bar , Toast , Tool tip 
+* Container : Accordion , Disclosure widget , Frame , Field , Menu Bar , Panel , Popover , Ribbon , Tab , Toolbar , Window , Work space
+* Navigational : Address bar , bread crumb , hyperlink , Navigation bar , Pager , Tree view 
+* Special Windows : Alert Dialog box , Dialog box , File dialog , Inspector window , Modal Window , Palette window 
+* Related : File viewer , Layout manager , Look and feel , Mouse over , WIMP 
+
+**Web2.0**
+* Search , Links , Author , Tags , Signals 
+
+**HTML**
+* Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
+* Img:src,url,alt,align,ht,wt | Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
+* Forms(Form,action,method,input,name,value,size,text area, select , options)
+
+## Tech Stack
+**Startup Tech**
+* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
+* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
+* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
+* Java Frameworks : Struts , Spring , Hibernate
+* Web Server : Apache , Tomcat , Nginx 
+* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
+* DB Nosql : mongodb , cassandra
+* Caching : redis , memcache
+* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
+* Mobile : IOS , Android 
+* Messaging : AMPQ , Kafka
+* Microservices : Spring Bot
+* Cloud : AWS , Azure , Google Cloud , Heroku ,
+* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
+* Search : Elasticsearch , Solr , Lucene , ELK , Splunk 
+* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
+* Networking : HTTPS , TCPIP
+* OS : windows , macos , unix , linux 
+* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
+
+**DCX**
+* UX/UI : HTML5 , CSS3 , Javascript , Jquery , React , Angular , NodeJS ,
+* Content : Drupal , PHP 
+* Mobile : Android , IOS , Xamarin , MFP 
+* e-comm: SAP Hybris , Magento 
+* CRM : CRM(Salesforce) , EAI(mulesoft)
+* RPA : UI Path 
+
+**Web tech**
+* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices , SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI ,Struts , Hibernate, Spring 
+
+**IT Service**
+* Misc : Globus , Domain (BSA) , PTFT(QA) | Ent Apps : ERP , CRM , EAI  | Apps : MS Web RDBMS DWBI
+* Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
+* People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
+* UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
 
 ## Applications
 **Devices**
@@ -368,7 +348,6 @@
 * Email : Gmail ,Outlook , Omegle
 * Products : Apple , Microsoft , Samsung , Oracle , Github
                          
-
 **Mobile Apps**
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 *  Social Apps : TikTok , Instagram , Facebook , WhatsApp , SnapChat , Telegram,                                                        
@@ -401,7 +380,6 @@
 * [Open srcguide](https://opensource.guide/how-to-contribute/#why-contribute-to-open-source)
 * [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
 
-
 **Programmer Sites**
 * Rem axiom: "good coders code, great coders reuse."
 * DRY , KISS , SOLID , YAGNI 
@@ -416,7 +394,6 @@
 * YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
 * YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
 
-
 **Social Data Mining**
 * Social networking (Facebook or LinkedIn)
 * Social search (Google, Bing, or Ask.com)
@@ -426,5 +403,4 @@
 * video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
 * News aggregation (Google reader, StumbleUpon, or Feedburner)
 * social gaming (World ofWarcraft),
-
 
