@@ -1,21 +1,13 @@
-**Links**
-* [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
-* [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [gitupsc](https://github.com/utsingh/upsc)
-* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
-* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
-
-
-**UPSC CSE**
-* GS1 :  Art and Heritage ,Indian society | History of India and world  ( Ancient , Medieval , modern) | Geography of India and world
-* GS2 :  Constitution |  Polity , Governance |  International relations 
-* GS3 :  Indian economy |  Infrastructure , Disaster Management | Agriculture , Food , Environment | Science and Tech , Internal security
+## UPSC CSE
+**Subjects**
+* GS1 : Art and Heritage , Indian society , History of India and world (Ancient, Medieval , modern)  , Geography of India and world
+* GS2 : Constitution , Polity , Governance , International relations
+* GS3 : Indian economy , Internal security , Science and Tech , Infrastructure , Disaster Management , Agriculture , Food , Environment
 * GS4 : Ethics , moral thinkers, EI , Ethics in governance
 
 **Topics**
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
 * Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
 * Geo : NPark , Wild Life R, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
 * Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
 * IR : Organization , Conference , Summits , Reports , APEC  
@@ -23,43 +15,58 @@
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
+## Links
+**Core**
+* [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* [fast math skills](https://managementconsulted.com/fast-math/)
+* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
 
+Art 
+* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
+* [yt ind a&c nitins](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
 
-## links upsc
+History
+* TBD
+
 **Geography**
-* [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [asia maps](https://www.infoplease.com/atlas/asia)
+* [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
 
-**Misc**
-* [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
-* [mapping1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
+Polity
 * [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
-* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
-* [yt ind art and culture nitin s](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
-* [yt s and t](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
+
+IR
+* [yt mapping1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
 * [yt I and R](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
 
-**Tips**
-* [upsc 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+Economy
+* [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
+* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv)
+
+Science
+* [yt s&t](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
+
+**Notes**
 * [IAS SM](https://www.clearias.com/ias-study-materials/)
+* [gitupsc](https://github.com/utsingh/upsc)
 * [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
 * [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 * [guidebooks](https://guidebooks.google.com/home)
 
-**Study**
-* [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
-* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [yt notes fin subjects](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
-* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
-* [fast math skills](https://managementconsulted.com/fast-math/)
+## Study Prep
+**Speed Reading**
+* Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
+* Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
+* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
+* look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
+* transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
-
-
-**Exam Prep**
+**Exam Prep Tips**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
 * Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
 * Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
@@ -71,25 +78,13 @@
 * Carry PDF/Audio and Video files in phone for revision
 * 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
 
-
-**Prep Mistakes**
+**UPSC Prep Mistakes**
 * Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
 * Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
 * skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
 * no active learning/not producing output , ignoring/postponing test and post-test analysis , lack of revision
 * learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 * Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
-
-**Lists**
-* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
-
-**Speed Reading**
-* Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
-* Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
-* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
-* look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
-* transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
 **youtube niche**
 * Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
@@ -100,3 +95,6 @@
 * LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
 * Travel : City Tours , Travel Vlogging
 
+**Lists**
+* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
+* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
