@@ -1,6 +1,5 @@
 * [JIRA pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
 
-
 ## Case IPrep
 **Case Maths**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
@@ -221,7 +220,6 @@
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
 
 
-
 **Links**
 * [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
 * [Scrum guide](https://www.visual-paradigm.com/scrum/)
@@ -307,48 +305,5 @@
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 * [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
 * [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-
-
-**Dev Sites**
-* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
-* [Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
-* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
-* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
-* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
-* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
-* [Open srcguide](https://opensource.guide/how-to-contribute/#why-contribute-to-open-source)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-
-
-**Programmer Sites**
-* Rem axiom: "good coders code, great coders reuse."
-* DRY , KISS , SOLID , YAGNI 
-* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
-* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
-* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
-* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
-* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
-* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
-* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
-* Sites to learn : [swayam.gov.in](http://swayam.gov.in/), [epathshala.nic.in](http://epathshala.nic.in/) , [codecademy.com](http://codecademy.com/) , [futurelearn.com](http://futurelearn.com/) 
-* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
-* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
-
-
-**Social Data Mining**
-* Social networking (Facebook or LinkedIn)
-* Social search (Google, Bing, or Ask.com)
-* microblogging (Twitter)
-* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
-* photo sharing (Flickr, Photobucket, or Picasa)
-* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
-* News aggregation (Google reader, StumbleUpon, or Feedburner)
-* social gaming (World ofWarcraft),
-
-
-
-
 
 
