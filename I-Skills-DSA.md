@@ -67,7 +67,6 @@
 * Concepts - HTTP , REST , JSON , API , HTML and CSS
 
 
-
 ## Agile
 **Agile Concepts**
 * JIRA : Basics , jql , JIRA admin 
@@ -133,7 +132,7 @@
 * Arrays / Strings | ADT : Stack , Queue | Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
 * Hash Table ( collision mitigation ) , Linked Hash Map
 
-** Non-Linear Data Structures**
+**Non-Linear Data Structures**
 * Trees ( binary search tree , Red Black ) , Traversal (inorder/preorder/postorder) , Tries (prefix-tree searches )
 * Directed / Weighted Graphs , Heap 
 
