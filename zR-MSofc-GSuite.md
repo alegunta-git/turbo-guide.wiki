@@ -1,72 +1,84 @@
+## Amazon
+* [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+
+
+## Search 
+**DDG Bangs**
+* news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
+* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
+* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
+* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
+* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads 
+* Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
+* !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* G Image (drag and drop img) / G Voice ( Click mic)
+* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
+* [yt Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
+* [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
+* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+
 ## JIRA
-* [jira dashboard](https://www.youtube.com/watch?v=2f8zV_TQPmM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=50&pp=gAQBiAQB)
-* [bsa write user stories](https://www.youtube.com/watch?v=ealMOH3DVDo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=51&pp=gAQBiAQB)
-* [define agile remove user jira](https://www.youtube.com/watch?v=Gf8vUQQQNA0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=47&pp=gAQBiAQB)
-* [jira cloud admin](https://www.youtube.com/watch?v=WScAjiGdz48&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=55&pp=gAQBiAQB)
+**JQL
 * [jql elements of query](https://www.youtube.com/watch?v=v0kqoCTzGNI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=48&pp=gAQBiAQB)
 * [jql complex queries](https://www.youtube.com/watch?v=SbLP7PWy-PE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=49&t=1s&pp=gAQBiAQB)
 * [intro jql](https://www.youtube.com/watch?v=BcHKXSiOHqw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=53&pp=gAQBiAQB)
 * [complex queries](https://www.youtube.com/watch?v=Bbvl9PqCePA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=54&pp=gAQBiAQB)
+* [JIRA pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
+
+**Others**
+* [bsa write user stories](https://www.youtube.com/watch?v=ealMOH3DVDo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=51&pp=gAQBiAQB)
+* [jira dashboard](https://www.youtube.com/watch?v=2f8zV_TQPmM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=50&pp=gAQBiAQB)
+* [define agile remove user jira](https://www.youtube.com/watch?v=Gf8vUQQQNA0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=47&pp=gAQBiAQB)
+* [jira cloud admin](https://www.youtube.com/watch?v=WScAjiGdz48&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=55&pp=gAQBiAQB)
 
 ## ppt
 * [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 
-
-## mac
+## OS
+**mac**
 * [mac tut -kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
 * [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
 * [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 * [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
-
-## windows
+**windows**
 * [win drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
 * [win address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
 * [navigate win address bar](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
 * [copy text from browser to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 
 ## browser
+**G Search**
 * [search google rt click](https://www.youtube.com/watch?v=pZzkAVGTT50&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=27&pp=gAQBiAQB)
-* [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * [websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
 * [export chrome bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+**Bangs**
 * [ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 
+**Firefox**
+* [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 
 ## yt
-* [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 * [yt dist learning](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=20&pp=gAQBiAQB)
 * [yt controls](https://www.youtube.com/watch?v=ixlrN1_XvRc&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=21&pp=gAQBiAQB)
-* [cp titles urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
 * [yt fast fwd](https://www.youtube.com/watch?v=rq71XqaUh7k&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=23&pp=gAQBiAQB)
 * [yt pl](https://www.youtube.com/watch?v=lnyZv9Vslts&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=19&pp=gAQBiAQB)
+* [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-
-## PDM Tech
-* [http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
-* [art of api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-
+* [cp titles urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
+* [yt download videos](https://davidwalsh.name/download-youtube-videos)
+* [yt Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
+* [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
 
 ## How To's
 * [Navigate US cutter site](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
@@ -80,7 +92,6 @@
 * [reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
-
 
 
 ## Google Search
@@ -124,7 +135,6 @@
 ## Mobile - Android/IOS
 **Whatsapp**
 * [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
-
 
 ## Operating System
 **Apple Mac air**
@@ -296,38 +306,10 @@
 * Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
-* [Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
-* [Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
-
-**Edge**
-* Address Bar : Use Icons on Menu Bar for copy paste
-
-**Firefox**
-* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
-
-## Search 
-**DDG Bangs**
-* news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
-* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
-* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
-* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
-* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads 
-* Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
-* !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-* G Image (drag and drop img) / G Voice ( Click mic)
-* [G Lens](https://www.theedublogger.com/google-lens-guide/)
-
-**Amazon**
-* [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 ## Google Suite
-
 **G Calendar**
-* [G Calendar](https://support.google.com/calendar/?hl=en#topic=10509740)
+* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
 * New calendar , View day/week/month , Print cal ,Search cal , keyboard sc , gc offline 
 * Share cal , subscribe , transfer events , see availability , switch accounts , color labels track entries
 * create events gc/gm , respond event invitations , manage invitations , del event 
@@ -337,7 +319,7 @@
 * sync apple cal , import events to gcal , gprd side/side , repeating tasks 
 
 **G Keep (notes)**
-* [G Keep](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
 * c compose note , i compose list
 * Chrome extn ,settings , create and edit note , make list , take img notes , save a drawing 
@@ -345,7 +327,7 @@
 * search notes , share notes , lists drawings , send keep note to another app , export data 
 
 **GMail**
-* [G Mail](https://support.google.com/mail/?hl=en#topic=7065107)
+* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
 * s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
 * sign in , security , privacy , username , read em , org em , find em , fwd em 
 * contact info , chat msg , export data , gm settings , signature , profile pic 
@@ -355,7 +337,7 @@
 
 
 **G Drive(Storage)**
-* [G Drive](https://support.google.com/drive/?hl=en#topic=14940)
+* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
 * Ctrl + C, Ctrl + Shift + V move files
 * open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
 * o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
@@ -367,11 +349,9 @@
 
 
 **Youtube**
-* [Download YT](https://davidwalsh.name/download-youtube-videos)
-* [Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
-* [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
 * YT ads - Use brave browser 
-* Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) , hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider 
+* Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) , 
+* hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider 
 * play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen 
 * dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri 
 * trending , adv search (filters) , official cards , search glass , mic , explore yt , 
@@ -379,9 +359,6 @@
 * Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
 * Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
 
-**G Blog**
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 
 **G Photos**
 * Search by people , places , HDR , default gallery , featured memories 
