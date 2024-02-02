@@ -4,6 +4,8 @@
 * [gitupsc](https://github.com/utsingh/upsc)
 * [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
+
 
 **UPSC CSE**
 * GS1 :  Art and Heritage ,Indian society | History of India and world  ( Ancient , Medieval , modern) | Geography of India and world
@@ -21,30 +23,7 @@
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
-**Exam Prep**
-* Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
-* Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
-* Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
-* Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
-* Understand concepts(reading/videos) ,  Videos 1.5x repeat , sticky notes
-* Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
-* Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's  
-* Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
-* Carry PDF/Audio and Video files in phone for revision
-* 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
 
-
-**Prep Mistakes**
-* Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
-* Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
-* skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
-* no active learning/not producing output , ignoring/postponing test and post-test analysis , lack of revision
-* learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
-* Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
-
-**Lists**
-* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 
 ## links upsc
 **Geography**
@@ -79,62 +58,31 @@
 * [fast math skills](https://managementconsulted.com/fast-math/)
 
 
-**LIG**
-* Cooking Tips , Cooking Recipes 
-* Device Ops , Device Maintenance , Driving (2w ,car)
 
-**BASICS**
-* Study Techniques , Speed reading, SQ3R
-* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
-* Note taking ( cornell , mind map, short hand , outline )
-* Vedic maths , percentage calcn
-
-**TOOLS**
-* Tips and hacks - gmail , chrome , g search , youtube 
-* youtube search tips #tags ,long & short videos  , playlist filters).
-* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
-* Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
-* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
-
-**MS OFFICE**
-* Excel : xls Formulas, xls macros , 101 tricks , pivot charts , Tips 
-* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
-* Word : Document Templates , Styles, S/c keys
-* PPT : MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
-* automation : VBA , VB script , batch , selenium , unix shell 
+**Exam Prep**
+* Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
+* Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
+* Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
+* Calendar - Study/Misc , M(16)P(20)C(28), 64.3 = 192d (7m) , Revise 2 subjects AM PM , Practice own(time table) ,
+* Understand concepts(reading/videos) ,  Videos 1.5x repeat , sticky notes
+* Revision - Notes1(rough) , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
+* Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's  
+* Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
+* Carry PDF/Audio and Video files in phone for revision
+* 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
 
 
-**FINANCE**
-* Cheatsheet CFP , MBA Fin , MBA Stats 
-* MF and stock picking rules
-* Investment rule of thumb , etw rule of thumb
+**Prep Mistakes**
+* Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
+* Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
+* skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
+* no active learning/not producing output , ignoring/postponing test and post-test analysis , lack of revision
+* learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
+* Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
 
-**PM** 
-* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
-* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
-* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
-* CICD Tools:maven jenkins github docker kubernetes ansible 
-* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
-
-**PDM Handson**
-* Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
-* ux notes ui patterns , IA Diagram, db models
-* prd roadmap g images , prd spec samples
-* user personas , user journey , user stories , wireframes , amazon press release faq , 6p narrative
-
-**PDM Tech**
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc , 
-* SQL queries V12 , trick qs , python code snippets , web scraping, R IDE syntax commands 
-* Tools - TE NP++ , Chromedev , ecomm tools 
-* Concepts - HTTP , REST , JSON , API , HTML and CSS
-
-**PDM Ivw**
-* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
-* Prd Design , Estimation , Analytics , AMZ behavioral 
-* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
-* Dev DSA , whiteboarding DSA , o(n) 
-* CAT Exam - RC , DI , Math sc 
-
+**Lists**
+* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
+* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 
 **Speed Reading**
 * Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
