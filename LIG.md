@@ -1,5 +1,6 @@
-**Links**
-* [TTD](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
+**TTD**
+* Prayer: Imp Slokas , Puja Vidhi
+* [Srivani](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
 **Books**
 * [crossword](https://www.crossword.in/collections/books)
