@@ -38,11 +38,19 @@
 
 
 ## Study
-**Grammar**
+**Word Roots**
 * [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
 * [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
+
+**yt Study**
+* [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [yt notes fin subjects](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
+* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 
 **Reading**
 * [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
