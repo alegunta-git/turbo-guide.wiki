@@ -1,4 +1,26 @@
-* [JIRA pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
+TBD : Clean up the links as per PDM topics 
+
+## PDM Tech
+* [http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
+* [art of api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 
 ## Case IPrep
 **Case Maths**
