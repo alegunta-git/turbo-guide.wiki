@@ -1,60 +1,29 @@
-**Top 20 Coding Patterns**
-* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers , Sliding Window , Merge Intervals
-* Cyclic Sort , In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search , Two Heaps
-* Subsets , Modified Binary Search , Bitwise XOR , Top 'K' Elements , K-way Merge
-* Topological Sort , Trie , Backtracking , Monotonic Stack , 0/1 Knapsack (DP)
-* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
+## Case IPrep
+**Case Maths**
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 
-**Algorithms**
-* Sorting : Bubble ,  Insertion , Merge , Shell , Selection
-* Search : Linear , Binary , Interpolation
-* Pagerank , Linear Prog (capacity planning) 
-* Graphs : undirected , directed , Social network analysis , NW analysis , BFS , DFS 
-* ML : unsupervised learning , clustering , euclidean/manhattan/cosine/k-means , hierarchial c , Neural network (ANN)
-* ML : Dimensionality reduction , Principal component analysis , Association rules (market basket) , Apriori , FP growth , SVM 
-* ML : Supervised learning , Decision tree , classifiers , logistic regression ,naive Bayes , linear regression , regression tree ,gradient boost 
-* NLP (Sentiment analysis) , recommendation engine(Content,collaborative filtering) , CAP , Streaming , Data compression(huffman) 
+**Guesstimation**
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 
+**Mck Deck**
+* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
+* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
+* [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
-**RML/Reqs Patterns/Visual Models**
-* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
-* People : Org Chart , Process Flow , Use Case , Roles & Permission 
-* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
-* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram , Report table
-
-**22 Visual models BSA**
-* Activity Diagram , Business Domain Model ,  Competitive Comparison Matrix , Data Flow , Data model ,
-* Evaluation Criteria and Recommendation Summary , Feature Brainstorming Mind Map , Feature Matrix , Feature Prioritization and Stakeholder Matrix , 
-* Feature Road map ,Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
-* Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
-
-**BSA Qs**
-* SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management , What Use case framework , Explain Use cases , User stories and Agile
-* What is change request , How will you handle CR ,  what process modeling , How capture functional reqs , Test Planning/Test Creation / test execution
-
-**Healtcare Domain**
-* GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
-
-
-**UI Patterns**
-* Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
-* Data i/p o/p : Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
-* Radio , Scroll bar , Search box , Slider , Spinner , Textbox
-* Informational : Icon , Info bar , Label , Loading screen , Progress Indicator , Progress bar , Splash screen , Throbber 
-* Sidebar , Status Bar , Toast , Tool tip 
-* Container : Accordion , Disclosure widget , Frame , Field , Menu Bar , Panel , Popover , Ribbon , Tab , Toolbar , Window , Work space
-* Navigational : Address bar , bread crumb , hyperlink , Navigation bar , Pager , Tree view 
-* Special Windows : Alert Dialog box , Dialog box , File dialog , Inspector window , Modal Window , Palette window 
-* Related : File viewer , Layout manager , Look and feel , Mouse over , WIMP 
-
-**Web2.0**
-* Search , Links , Author , Tags , Signals 
-
-**HTML**
-* Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
-* Img:src,url,alt,align,ht,wt | Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
-* Forms(Form,action,method,input,name,value,size,text area, select , options)
-
+**Consulting Interview**
+* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 **Language**
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
@@ -70,15 +39,62 @@
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
 
-**JIRA Component**
-* Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
-* Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
-* Implementation : Epics , User Stories , Tasks , Create Filter , 
-* Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
-* Task : add/delete , create sub task , assign task , change status  
-* User Management : Add user to project  , remove user 
-* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
+**Skills Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
 
+**AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+
+**Coding Patterns**
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
+* [Top Leetcode Patterns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+* [Qs 1](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+
+**Algos**
+* [Big o Algo](https://www.bigocheatsheet.com/)
+* [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
+* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
+* [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
+
+
+**Machine Learning**
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+
+**System Design**
+* [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+* [Calc Capacity SD](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [latency numbers](https://gist.github.com/jboner/2841832)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+
+**Scalability**
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+* [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+
+**SD White Papers**
+* Software Abstractions MIT Press Daniel Jackson
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+* Quora : Webnode , Livenode
 
 **PM**
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
@@ -123,7 +139,6 @@
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
 * [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-
 
 **Jobs**
 * [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
