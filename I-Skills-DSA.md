@@ -1,5 +1,4 @@
 ## PDM
-
 **PDM Handson**
 * Roadmap , UX , IA , UI Patterns , DB models
 * U Persona ,  U Journey , Wireframes , User Stories
@@ -10,6 +9,64 @@
 * HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 * PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
+
+## Reading Topics/Skills
+**LIG**
+* Cooking Tips , Cooking Recipes 
+* Device Ops , Device Maintenance , Driving (2w ,car)
+
+**FINANCE**
+* Cheatsheet CFP , MBA Fin , MBA Stats 
+* MF and stock picking rules
+* Investment rule of thumb , etw rule of thumb
+
+**BASICS**
+* Study Techniques , Speed reading, SQ3R
+* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
+* Note taking ( cornell , mind map, short hand , outline )
+* Vedic maths , percentage calcn
+
+**TOOLS**
+* Tips and hacks - gmail , chrome , g search , youtube 
+* youtube search tips #tags ,long & short videos  , playlist filters).
+* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
+* Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
+* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
+
+**MS OFFICE**
+* Excel : xls Formulas, xls macros , 101 tricks , pivot charts , Tips 
+* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
+* Word : Document Templates , Styles, S/c keys
+* PPT : MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+* automation : VBA , VB script , batch , selenium , unix shell 
+
+**PM** 
+* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
+* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
+* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
+* CICD Tools:maven jenkins github docker kubernetes ansible 
+* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+
+**PDM Ivw**
+* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
+* Prd Design , Estimation , Analytics , AMZ behavioral 
+* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
+* Dev DSA , whiteboarding DSA , o(n) 
+* CAT Exam - RC , DI , Math sc 
+
+**PDM Handson**
+* Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
+* ux notes ui patterns , IA Diagram, db models
+* prd roadmap g images , prd spec samples
+* user personas , user journey , user stories , wireframes , amazon press release faq , 6p narrative
+
+**PDM Tech**
+* Cheat sheet - Agile , JIRA ,JQL , API sample doc , 
+* SQL queries V12 , trick qs , python code snippets , web scraping, R IDE syntax commands 
+* Tools - TE NP++ , Chromedev , ecomm tools 
+* Concepts - HTTP , REST , JSON , API , HTML and CSS
+
+
 
 ## Agile
 **Agile Concepts**
