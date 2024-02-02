@@ -1,9 +1,8 @@
 **Links**
 * [Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [git](https://github.com/utsingh/upsc)
+* [gitupsc](https://github.com/utsingh/upsc)
 * [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 
 **UPSC CSE**
@@ -64,7 +63,6 @@
 
 **Tips**
 * [upsc 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt mrunal study](https://www.youtube.com/watch?v=_GHgJiZ3N-8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
 * [IAS SM](https://www.clearias.com/ias-study-materials/)
 * [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
 * [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
@@ -79,10 +77,6 @@
 * [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
 * [fast math skills](https://managementconsulted.com/fast-math/)
-* [books1](https://unacademy.com/content/upsc/notification/upsc-books/)
-* [med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
-* [books clear ias](https://www.clearias.com/ias-books/)
-
 
 
 **LIG**
@@ -157,34 +151,4 @@
 * Hobbies :Gardening , Pets&animals,DIY Crafts,Dance , Music instrument , Hairstyle Ideas , Makeup , Beauty
 * LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
 * Travel : City Tours , Travel Vlogging
-
-
-## Links study
-**Grammar**
-* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
-
-**Reading**
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [book reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* [WB reading](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [effective reading](https://jamesclear.com/reading-comprehension-strategies)
-
-**Notes** 
-* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
-* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
-* [notion](https://nira.com/how-to-use-notion/)
-* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
-* [billgnotes](https://decidingbetter.com/?p=611)
-* [billg review](https://grokable.com/2003/04/post-billg-review/)
-
-**Study hacks**
-* [edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
-* [learning strategies](https://lsc.cornell.edu/notes.html)
-* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
-* [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
-* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 
