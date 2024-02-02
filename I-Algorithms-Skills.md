@@ -1,3 +1,21 @@
+* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
+
+
+## Dev
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
+* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
+
+**Dev Interview**
+* DSA : Whiteboard Coding , O(n) notation , Leetcode
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+* Coding Guidelines , Code review comments(PR)
+
 **Top 20 Coding Patterns**
 * Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers , Sliding Window , Merge Intervals
 * Cyclic Sort , In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search , Two Heaps
@@ -15,14 +33,46 @@
 * ML : Supervised learning , Decision tree , classifiers , logistic regression ,naive Bayes , linear regression , regression tree ,gradient boost 
 * NLP (Sentiment analysis) , recommendation engine(Content,collaborative filtering) , CAP , Streaming , Data compression(huffman) 
 
-**JIRA Component**
-* Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
-* Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
-* Implementation : Epics , User Stories , Tasks , Create Filter , 
-* Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
-* Task : add/delete , create sub task , assign task , change status  
-* User Management : Add user to project  , remove user 
-* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv) , link to be shifted
+**Design/Patterns**
+* Front End: UI and Web Patterns 
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
+* CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
+
+## PDM
+**PDM Handson**
+* Roadmap , UX , IA , UI Patterns , DB models
+* U Persona ,  U Journey , Wireframes , User Stories
+* Press Release , FAQ , Product Specification 
+
+**PDM Technical**
+* HTML and CSS , SQL , Python
+* HTTP , JSON ,  REST ,  API Design
+* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
+* PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
+
+## SDLC 
+
+**PM**
+* Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
+* Tools : Project Plan(MS Project) , JIRA
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
+* PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+* IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
+
+**Certification**
+* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
+* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
+* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
+* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+
+**BSA**
+* Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
+* BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
 
 **RML/Reqs Patterns/Visual Models**
 * Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
@@ -43,6 +93,34 @@
 **Healtcare Domain**
 * GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
 
+**Domain**
+* Scalability : Sys Design , SRE , High Scalability 
+* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
+
+
+**QA**
+* Test Plan , Test Scenarios , Test Cases , Regression 
+* Test Automation : Selenium , Playwright 
+* API (SOAP/Postman) Testing / Mobile /DB Testing 
+
+## Tools
+**G Suite and MS office**
+* Search : Dr Russell , G Search operators , tips ,ddg bangs 
+* SEO : keywords , basics 
+* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
+* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
+* MS word : styles ,word tips , gdocs tips , ghseets tricks 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+
+**JIRA Component**
+* Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
+* Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
+* Implementation : Epics , User Stories , Tasks , Create Filter , 
+* Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
+* Task : add/delete , create sub task , assign task , change status  
+* User Management : Add user to project  , remove user 
 
 **UI Patterns**
 * Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
@@ -62,30 +140,6 @@
 * Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
 * Img:src,url,alt,align,ht,wt | Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
 * Forms(Form,action,method,input,name,value,size,text area, select , options)
-
-
-## Dev
-**Dev Essential Skills**
-* Data Structure and Algorithm 
-* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
-* Unix(Linux) ,  Networking basics
-* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
-
-**Dev Interview**
-* DSA : Whiteboard Coding , O(n) notation , Leetcode
-* OOAD , Design Patterns (GOF)
-* System Design , High Scalability
-* Coding Guidelines , Code review comments(PR)
-
-**Design/Patterns**
-* Front End: UI and Web Patterns 
-* Back End : DB Design ( OLTP/DW) , Query tuning
-* Mobile : Mobile Patterns (IOS and Android)
-* API Design : API Specification
-* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
-* CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
 
 ## Devops
 * CI and CD cheat sheet 
@@ -109,56 +163,6 @@
 * Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
 * Process :  Kanban , Lean , LESS ,SAFE  
 
-**Domain**
-* Scalability : Sys Design , SRE , High Scalability 
-* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
-* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
-
-**Certification**
-* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
-* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
-* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
-* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-
-## SDLC 
-**PM**
-* Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
-* Tools : Project Plan(MS Project) , JIRA
-* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
-* PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
-* IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
-* Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
-
-**BSA**
-* Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
-* BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
-
-**QA**
-* Test Plan , Test Scenarios , Test Cases , Regression 
-* Test Automation : Selenium , Playwright 
-* API (SOAP/Postman) Testing / Mobile /DB Testing 
-
-**Tools**
-* Search : Dr Russell , G Search operators , tips ,ddg bangs 
-* SEO : keywords , basics 
-* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
-* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
-* MS word : styles ,word tips , gdocs tips , ghseets tricks 
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-
-## PDM
-**PDM Handson**
-* Roadmap , UX , IA , UI Patterns , DB models
-* U Persona ,  U Journey , Wireframes , User Stories
-* Press Release , FAQ , Product Specification 
-
-**PDM Technical**
-* HTML and CSS , SQL , Python
-* HTTP , JSON ,  REST ,  API Design
-* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
-* PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
 
 ## Tech Stack
 **DCX**
@@ -201,15 +205,8 @@
 * People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
 * UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
 
-## Applications
-**Devices**
-* PC : Dell , Lenovo , HP , Acer , ASUS , Mac 
-* Phones: iphone , Samsung , Redmi , Xiomi , Realme 
 
-
-
-
-## Data Structures and Algorithms
+## DSA Interview
 **Programming Interviews**
 > * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
 > * CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
@@ -314,6 +311,11 @@
 > * Logging Service ( High throughput , Low latency , Easily Searchable)
 
 
+
+## Applications
+**Devices**
+* PC : Dell , Lenovo , HP , Acer , ASUS , Mac 
+* Phones: iphone , Samsung , Redmi , Xiomi , Realme 
 
 **Web Apps**
 * Browser : Chrome , Edge , Firefox , Chromedev
