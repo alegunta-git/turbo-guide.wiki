@@ -39,6 +39,7 @@ History
 
 Polity
 * [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
+* [mmap polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
 
 IR
 * [yt mapping1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
