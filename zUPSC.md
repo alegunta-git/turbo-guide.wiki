@@ -53,6 +53,7 @@ Science
 * [yt s&t](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
 
 **Notes**
+* [LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * [IAS SM](https://www.clearias.com/ias-study-materials/)
 * [gitupsc](https://github.com/utsingh/upsc)
 * [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
