@@ -1,11 +1,8 @@
 Welcome to the turbo-guide wiki!  
 
 ## UPSC Basics
-
-| book name               | date | comments   |
-|-------------------------|------|------------|
-| GS3 Economy - yt pl 80+ |      | This week  |
-| GS2 Polity - yt pl      |      | This week  |
+* GS3 Economy - yt pl 80+
+* GS2 Polity - yt pl
 
 ## PFinance
 P Fin
@@ -41,17 +38,6 @@ Reqs
 PM
 * Rita PM
 * PM qs
-
-
-
-
-
-
-
-
-
-
-
 
 
 
