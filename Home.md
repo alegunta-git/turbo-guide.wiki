@@ -5,7 +5,7 @@ Welcome to the turbo-guide wiki!
 * GS2 Polity - yt pl
 
 ## PFinance
-P Fin
+P Fin : 
 * Monika H
 * AWS fin maraton
 
