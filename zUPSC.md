@@ -48,6 +48,7 @@
 **Economy**
 * [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
 * [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv)
+* [3 main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
 
 **Science**
 * [yt s&t](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
