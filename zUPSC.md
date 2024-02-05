@@ -16,7 +16,7 @@
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
 ## Links
-**Core**
+**Papers**
 * [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
@@ -25,11 +25,11 @@
 * [fast math skills](https://managementconsulted.com/fast-math/)
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
 
-Art 
+**Art** 
 * [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
 * [yt ind a&c nitins](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
 
-History
+**History**
 * TBD
 
 **Geography**
@@ -37,20 +37,23 @@ History
 * [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
 
-Polity
+**Polity**
 * [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
 * [mmap polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
 
-IR
+**IR**
 * [yt mapping1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
 * [yt I and R](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
 
-Economy
+**Economy**
 * [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
 * [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv)
 
-Science
+**Science**
 * [yt s&t](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
+
+**DM**
+* [yt DM](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
 
 **Notes**
 * [LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
