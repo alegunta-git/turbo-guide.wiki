@@ -9,10 +9,17 @@ Welcome to the turbo-guide wiki!
 | GS2 Polity - yt pl      |      | This week  |
 
 ## PFinance
-
-
+* AWS - Fin Marathon
+* MH - P fin
+* MF - Monika 
+* MF - Dhirendra
+* NCFM 
+* NISM MF
+* NISM RA
+* NISM IA(2)
 
 ## SDLC
+
 
 
 
