@@ -1,12 +1,21 @@
 Welcome to the turbo-guide wiki!  
 
 ## UPSC Basics
-| book name                   | src                  | status    | date        | comments |
-|-----------------------------|----------------------|-----------|-------------|----------|
-| GS1 Geo world               | mrunal yt pl         | Scheduled | 2/2 , 2/3   |          |
-| GS3 Economy                 | murnal yt pl         | TBD       | 2/3 , 2/4   |          |
-| GS2 Polity                  | yt pl                | TBD       |             |          |
-| GS3 Environment             | book                 | TBD       |             |          |
-| GS3 Disaster Management     | yt pl                |           |             |          |
+
+| book name               | date | comments   |
+|-------------------------|------|------------|
+| GS3 Environment - bk    | 2/5  |            |
+| GS3 Economy - yt pl 80+ |      | This week  |
+| GS2 Polity - yt pl      |      | This week  |
 
 ## PFinance
+
+
+
+## SDLC
+
+
+
+## Tech
+
+
