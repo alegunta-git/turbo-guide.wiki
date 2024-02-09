@@ -1,8 +1,9 @@
 Welcome to the turbo-guide wiki!  
 
-## UPSC Basics
-* GS3 Economy - yt pl 80+ 
-* GS2 Polity - yt pl
+## R1 UPSC
+* yt (art and c , history , polity , Geo , eco , int security , ir , dm ) - Done
+* Core : Polity(Lakshmiknath) , IR (Pavneet) , Eco(Maps) - Done
+* prep : upsc files , pavneet - Done
 
 ## PFinance
 * P Fin : Monika H ,  AWS fin maraton
