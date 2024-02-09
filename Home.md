@@ -23,7 +23,10 @@ _Topics_
 _Topics_
 * G Search : Dr Russell , SEO basics , G Search operator 
 * PPT : PPT bible , tips sc , mck deck , minto pyramid 
-* Excel : formulas 2016 , Fin modeling 2 , Quality ,Stats
+* Excel : formulas 2016 , Fin modeling , Quality ,Stats
+
+_Reading_
+* Excel : fin m1 , fin m2 , inside out , data a/s 
 
 ## R6 Agile and Devops
 _Topics_
@@ -50,6 +53,5 @@ _Topics_
 * JIRA : jira pl , jql , admin 
 * SQL : cert guide , 2 mocks
 * np++ yt pl
-* excel : fin m1 , fin m2 , inside out , data a/s 
 
 
