@@ -1,9 +1,9 @@
-
 ## I Handbook
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 
 ## PM
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
@@ -23,39 +23,41 @@
 * [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 * [200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
 
-
-**Dev I**
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+## Dev
+**Qs**
+* [Cracking G Coding I](https://www.educative.io/blog/google-coding-interview)
 * [JS interview](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
 * [Android interview](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
 * [backend interview](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* [Cracking G Coding I](https://www.educative.io/blog/google-coding-interview)
 * [Courses G Docs](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+* [Qs 1](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
 
-
-**Coding Patterns**
+**Leetcode Patterns**
+* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 * [Top Leetcode Patterns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
 * [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
 * [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
-* [Qs 1](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
-* [Prog Interview links Reddit](https://www.reddit.com/r/cscareerquestions/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 
 **Algos**
+* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
 * [Big o Algo](https://www.bigocheatsheet.com/)
 * [Algo cheatsheet](https://algs4.cs.princeton.edu/cheatsheet/)
-* [Wiki DS List](https://en.wikipedia.org/wiki/List_of_data_structures)
 * [Algo Techie Delightqs](https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/)
+* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
 
 **Machine Learning**
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 
-**System Design**
-* [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+## System Design
+**concepts**
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
 * [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 * [Calc Capacity SD](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
 * [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
@@ -67,8 +69,9 @@
 * [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 * [Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 
-**SD White Papers**
+**White Papers**
 * Software Abstractions MIT Press Daniel Jackson
+* Quora : Webnode , Livenode
 * [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
 * [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
 * [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
@@ -76,7 +79,6 @@
 * [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-* Quora : Webnode , Livenode
 
 ## Tech CheatSheet
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
@@ -88,7 +90,6 @@
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
-
 
 ## Case I
 **Case Maths**
@@ -115,13 +116,11 @@
 * [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
+
 ## JS
 **Skills Roadmap**
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
-* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
 
 **blogs**
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
