@@ -14,23 +14,16 @@ Welcome to the turbo-guide wiki!
 |             | UX , UI Patterns , IA , U Persona , U Journey                         |
 |             |  DB models , Wireframes                                               |
 
-
-## R4 BSA and PM
-_Topics_
-* BSA : Reqs , Use Case , User stories
-* PM : WBS , Estimation , MS Project
-
-## R5 Tools 
-_Topics_
-* G Search : Dr Russell , SEO basics , G Search operator 
-* PPT : tips sc , mck deck , minto pyramid 
-* Excel : formulas 2016 , Fin modeling , Quality ,Stats
-
-## R6 Agile and Devops
-_Topics_
-* Agile Cert : CSM , CSPO , SAFE | pdf's , yt series
-* JIRA : basics , jql , admin | yt series , online docs
-* Devops : github , maven , jenkins , docker | yt series , online docs
+| Subject    | Topics                                     | 
+|------------|--------------------------------------------|
+| BSA and PM | BSA : Reqs , Use Case , User stories       |
+|            | PM : WBS , Estimation , MS Project         |
+| Agile      | Agile Cert : CSM , CSPO , SAFE             |
+|            | JIRA : basics , jql , admin                |
+|            | Devops : github , maven , jenkins , docker |
+| Tools   | G srch : Dr Russell , SEO basics , G Search operator  |
+|         | PPT : tips sc , mck deck , minto pyramid              |
+|         | xls : formulas 2016 , Fin modeling , Quality ,Stats   |
 
 ## R8 P Finance
 _Topics_
