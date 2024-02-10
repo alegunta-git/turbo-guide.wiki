@@ -1,4 +1,4 @@
-## Notes on Apps and SDLC
+## BSA
 **RML/Reqs Patterns/Visual Models**
 * Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
 * People : Org Chart , Process Flow , Use Case , Roles & Permission 
@@ -18,6 +18,7 @@
 **Healtcare Domain**
 * GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
 
+## Tools
 **JIRA Component**
 * Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
 * Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
@@ -26,6 +27,7 @@
 * Task : add/delete , create sub task , assign task , change status  
 * User Management : Add user to project  , remove user 
 
+## Tech Cheatsheet
 **UI Patterns**
 * Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
 * Data i/p o/p : Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
