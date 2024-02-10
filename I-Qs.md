@@ -1,12 +1,37 @@
+**AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+
+## BSA
+**BSA tools**
+* [bsa blog](https://aoteastudios.com/blog/)
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+
+**Testing**
+* [onecore Test case Archives](https://onecore.net/archives)
+* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [Art of Testing](https://artoftesting.com/ecommerce)
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+
+**Domain**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
+
+
 ## Case Ivw
 **Case Maths**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
 * [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
 * [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 * [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 
@@ -47,10 +72,6 @@
 * [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
 
-**AWS**
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
 
 **PM**
@@ -65,28 +86,9 @@
 * [SM1](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
 * [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 
-**BSA**
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-* [bsa blog](https://aoteastudios.com/blog/)
-
 **sql**
 * [ora sql](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 
-
-## BSA
-**Testing**
-* [onecore Test case Archives](https://onecore.net/archives)
-* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [Art of Testing](https://artoftesting.com/ecommerce)
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-
-**Domain**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
-* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
 
 ## PDM handson
 **Press Release**
@@ -166,18 +168,22 @@
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
 
 ## Agile
-**Imp guide**
+**JIRA**
+* [JQL](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
+* [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
+
+**Key docs**
 * [Scrum guide](https://www.visual-paradigm.com/scrum/)
 * [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
 * [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
 * [Agile Metrics](https://www.sealights.io/software-development-metrics/10-powerful-agile-metrics-and-1-missing-metric/)
 
-**Agile Blogs**
+**Blogs**
+* [Agile Jottings](https://srinathramakrishnan.wordpress.com/)
 * [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
 * [XP123](https://xp123.com/articles/)
 * [free res](https://www.volkerdon.com/pages/free-resources)
 * [awesomeagile](https://github.com/lorabv/awesome-agile)
-* [Agile Jottings](https://srinathramakrishnan.wordpress.com/)
 * [AgileJazz](https://agilejazz.blogspot.com/)
 * [Agile coaching](https://www.responsiveagilecoaching.com/)
 
@@ -217,60 +223,7 @@
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 * [Devops trg](https://www.devopsschool.com/courses/)
 
-**JIRA**
-* [JQL](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
-* [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
 
-## Blogs
-**SME Blogs**
-* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
-* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
-* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
-
-**PDM Blogs**
-* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
-* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
-* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-* [Open PDM](https://github.com/ProductHired/open-product-management)
-
-**Management blog**
-* [Blog](https://www.managersclub.com/rich-archbold/)
-* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-
-**PM blog**
-* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
-* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
-* [PM Prj why](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
-* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
-* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
-* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
-* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
-* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
-* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
-* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-
-**I Prep**
-**Handbook**
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-
-**blog**
-* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-
-**Jobs**
-* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-* [Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
 
 **PDM Qs**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
@@ -331,19 +284,64 @@
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * Quora : Webnode , Livenode
 
-
 ## Tech CheatSheet
-**Language**
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-
-**FE UI**
 * [html dom](https://www.geeksforgeeks.org/dom-document-object-model/)
 * [HTML](https://htmlcheatsheet.com/)
 * [CSS](https://htmlcheatsheet.com/css/)
 * [JS](https://htmlcheatsheet.com/js/)
-
-**Dev/Tools**
 * [Google Java](https://google.github.io/styleguide/javaguide.html)
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
+
+**I Prep**
+**Handbook**
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
+**blog**
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+* [Job portals](https://www.keka.com/best-job-portals-in-india)
+* [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+* [Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
+
+
+
+## Blogs
+**SME Blogs**
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
+
+**PDM Blogs**
+* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
+* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+* [Open PDM](https://github.com/ProductHired/open-product-management)
+
+**Management blog**
+* [Blog](https://www.managersclub.com/rich-archbold/)
+* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+
+**PM blog**
+* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
+* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
+* [PM Prj why](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
+* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
+* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
+* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
+* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
+* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
+* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
+* [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
+* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
