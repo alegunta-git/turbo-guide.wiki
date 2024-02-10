@@ -20,10 +20,13 @@
 * [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+
+**study**
 * [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 * [fast math skills](https://managementconsulted.com/fast-math/)
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 
 **Art** 
 * [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
@@ -59,10 +62,10 @@
 **Notes**
 * [LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * [IAS SM](https://www.clearias.com/ias-study-materials/)
-* [gitupsc](https://github.com/utsingh/upsc)
 * [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
 * [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 * [guidebooks](https://guidebooks.google.com/home)
+* [gitupsc](https://github.com/utsingh/upsc)
 
 ## Study Prep
 **Speed Reading**
