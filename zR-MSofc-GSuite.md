@@ -1,21 +1,7 @@
-## JIRA
-**JQL**
-* [jql elements of query](https://www.youtube.com/watch?v=v0kqoCTzGNI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=48&pp=gAQBiAQB)
-* [jql complex queries](https://www.youtube.com/watch?v=SbLP7PWy-PE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=49&t=1s&pp=gAQBiAQB)
-* [intro jql](https://www.youtube.com/watch?v=BcHKXSiOHqw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=53&pp=gAQBiAQB)
-* [complex queries](https://www.youtube.com/watch?v=Bbvl9PqCePA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=54&pp=gAQBiAQB)
-* [JIRA pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
-
-**Others**
-* [bsa write user stories](https://www.youtube.com/watch?v=ealMOH3DVDo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=51&pp=gAQBiAQB)
-* [jira dashboard](https://www.youtube.com/watch?v=2f8zV_TQPmM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=50&pp=gAQBiAQB)
-* [define agile remove user jira](https://www.youtube.com/watch?v=Gf8vUQQQNA0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=47&pp=gAQBiAQB)
-* [jira cloud admin](https://www.youtube.com/watch?v=WScAjiGdz48&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=55&pp=gAQBiAQB)
-
-## ppt
-* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+## Blogs
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 
 ## Operating System
 **Apple Mac**
