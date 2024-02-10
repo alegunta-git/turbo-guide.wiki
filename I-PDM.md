@@ -1,4 +1,3 @@
-asdasdsd
 **AWS**
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
@@ -23,7 +22,6 @@ asdasdsd
 **Domain**
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
-
 
 
 ## PDM handson
@@ -86,7 +84,8 @@ asdasdsd
 * [JQL](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
 * [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
 
-**Key docs**
+
+**Docs**
 * [Scrum guide](https://www.visual-paradigm.com/scrum/)
 * [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
 * [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
@@ -159,3 +158,34 @@ asdasdsd
 * [amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+
+
+## Blogs
+**SME Blogs**
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
+
+**PDM Blogs**
+* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
+* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+* [Open PDM](https://github.com/ProductHired/open-product-management)
+* [Blog](https://www.managersclub.com/rich-archbold/)
+* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+
+**PM blog**
+* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
+* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
+* [PM Prj why](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
+* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
+* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
+* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
+* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
+* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
+* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
+* [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
+* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
