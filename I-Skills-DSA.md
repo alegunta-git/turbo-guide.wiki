@@ -10,8 +10,15 @@
 * Concepts - HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 * Web scraping, R IDE syntax commands 
-* PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
+
 * Cheat sheet - Agile , JIRA ,JQL , API sample doc , 
+
+**PDM Ivw**
+* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
+* Product Design Qs, Estimation Qs , AMZ behavioral 
+* Case Math , Frameworks , Case I/w notes , cheat sheet 
+* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
+
 
 ## Dev
 **Dev Essential Skills**
@@ -170,6 +177,12 @@
 * End to End Tracing : New relic 
 
 ## SDLC 
+
+**Domain**
+* Scalability : Sys Design , SRE , High Scalability 
+* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
+* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
+
 **PM**
 * Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
 * Tools : Project Plan(MS Project) , JIRA
@@ -183,24 +196,31 @@
 * Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
 * BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
 
-**Domain**
-* Scalability : Sys Design , SRE , High Scalability 
-* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
-* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
-
 **QA**
 * Test Plan , Test Scenarios , Test Cases , Regression 
 * Test Automation : Selenium , Playwright 
 * API (SOAP/Postman) Testing / Mobile /DB Testing 
 
-**Tools G Suite and MS office**
+## Tools
+** G Suite 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker ,  gdocs tips , ghseets tricks 
 * Search : Dr Russell , G Search operators , tips ,ddg bangs 
+* Tips and hacks - gmail , chrome , g search , youtube 
+* youtube search tips #tags ,long & short videos  , playlist filters).
 * SEO : keywords , basics 
+* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
+
+
+** MS office
+* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
 * Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-* MS PPT : ppt tips , sc keys , smart art , ghost deck , pitch/ibank deck layout
-* MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
-* MS word : styles ,word tips , gdocs tips , ghseets tricks 
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
+* MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+* Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
+* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats 
+* Word : Document Templates , Styles, S/c keys , Word tips , 
+* Automation : VBA , VB script , batch , selenium , unix shell 
+
+
 
 
 ## Tech Stack
@@ -261,19 +281,6 @@
 * Note taking ( cornell , mind map, short hand , outline )
 * Vedic maths , percentage calcn
 
-**TOOLS**
-* Tips and hacks - gmail , chrome , g search , youtube 
-* youtube search tips #tags ,long & short videos  , playlist filters).
-* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
-* Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
-* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
-
-**MS OFFICE**
-* Excel : xls Formulas, xls macros , 101 tricks , pivot charts , Tips 
-* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
-* Word : Document Templates , Styles, S/c keys
-* PPT : MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
-* automation : VBA , VB script , batch , selenium , unix shell 
 
 **PM** 
 * WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
@@ -282,13 +289,8 @@
 * CICD Tools:maven jenkins github docker kubernetes ansible 
 * Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
 
-**PDM Ivw**
-* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
-* Prd Design , Estimation , Analytics , AMZ behavioral 
-* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
 * Dev DSA , whiteboarding DSA , o(n) 
 * CAT Exam - RC , DI , Math sc 
-
 
 ## Certification
 * PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
