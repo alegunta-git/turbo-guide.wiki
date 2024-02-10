@@ -10,14 +10,20 @@
 * Concepts - HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 * Web scraping, R IDE syntax commands 
-
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc , 
+* Cheat sheet - Agile , JIRA ,JQL , API sample doc
 
 **PDM Ivw**
-* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
-* Product Design Qs, Estimation Qs , AMZ behavioral 
-* Case Math , Frameworks , Case I/w notes , cheat sheet 
+* Core - lin , gayle , Product Design Qs , Estimation Qs , AMZ behavioral 
+* Case Math , Frameworks , Case I/w notes , V Cheng ,Case in point , Mental math , Frameworks
 * PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
+
+## Design
+* Front End: UI and Web Patterns 
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* API Design : API Specification
+* Mobile : Mobile Patterns (IOS and Android)
+* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
+* CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
 
 
 ## Dev
@@ -28,14 +34,6 @@
 * Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
 * Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
-
-**Design/Patterns**
-* Front End: UI and Web Patterns 
-* Back End : DB Design ( OLTP/DW) , Query tuning
-* Mobile : Mobile Patterns (IOS and Android)
-* API Design : API Specification
-* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
-* CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
 
 **Dev Interview**
 * DSA : Whiteboard Coding , O(n) notation , Leetcode
@@ -185,12 +183,18 @@
 
 **PM**
 * Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
+* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
 * Tools : Project Plan(MS Project) , JIRA
 * Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
+
 * PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 * IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
 * Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
 
+* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
+* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
+* CICD Tools:maven jenkins github docker kubernetes ansible 
+* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
 
 **BSA**
 * Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
@@ -219,8 +223,6 @@
 * Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats 
 * Word : Document Templates , Styles, S/c keys , Word tips , 
 * Automation : VBA , VB script , batch , selenium , unix shell 
-
-
 
 
 ## Tech Stack
@@ -280,17 +282,8 @@
 * 2 by 2 grid, T10 Diagram,T15 MBA diagram,
 * Note taking ( cornell , mind map, short hand , outline )
 * Vedic maths , percentage calcn
-
-
-**PM** 
-* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
-* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
-* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
-* CICD Tools:maven jenkins github docker kubernetes ansible 
-* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
-
-* Dev DSA , whiteboarding DSA , o(n) 
 * CAT Exam - RC , DI , Math sc 
+
 
 ## Certification
 * PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
