@@ -1,13 +1,14 @@
 **TTD**
 * [Srivani](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
-
-## Core Links
+## Links
+* [Mausam](https://mausam.imd.gov.in)
+* [udemy](https://www.udemy.com/)
 * [crossword](https://www.crossword.in/collections/books)
 * [goodreads](https://www.goodreads.com/)
-* [udemy](https://www.udemy.com/)
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [Mausam](https://mausam.imd.gov.in)
+* [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 
 ## Yoga
