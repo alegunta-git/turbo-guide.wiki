@@ -20,6 +20,7 @@
 * [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 
 **study**
 * [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
