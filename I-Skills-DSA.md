@@ -1,7 +1,7 @@
 ## PDM
 **PDM Handson**
 * Prd Roadmap (gi) , UX notes , UI Patterns , IA diagram , DB models
-* User Persona ,  User Journey , Wireframes , User Stories , 
+* User Persona ,  User Journey , Wireframes , User Stories
 * Amazon Press Release , FAQ , Product Specification (samples) , 6p narrative
 * Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
 
@@ -10,12 +10,12 @@
 * Concepts - HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
 * Web scraping, R IDE syntax commands 
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc
 
 **PDM Ivw**
 * Core - lin , gayle , Product Design Qs , Estimation Qs , AMZ behavioral 
-* Case Math , Frameworks , Case I/w notes , V Cheng ,Case in point , Mental math , Frameworks
+* Case Math , Frameworks , Case I/w notes , V Cheng ,Case in point , Mental math 
 * PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
+* Cheat sheet - Agile , JIRA ,JQL , API sample doc
 
 ## Design
 * Front End: UI and Web Patterns 
@@ -41,14 +41,6 @@
 * System Design , High Scalability
 * Coding Guidelines , Code review comments(PR)
 
-**Programming Interviews**
-* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
-* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
-* MIT : CLRS videos , Sicp , dsa narendra garg
-* coding interview / SD 50 min , multiple rounds ( frame pbm , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral - 3 Good , 3 Bad ( What have you learned & what will you try differently next time)
-* LC pbm : Basic (Array20 ,LL10,Tree10 , Str10) , Exp(Array60 , LL40, BT40, Str40 , Graph20) , Start 10 warm up ,Beginner 20 easy , Med 20 med
-
 **Top 20 Coding Patterns**
 * Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers , Sliding Window , Merge Intervals
 * Cyclic Sort , In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search , Two Heaps
@@ -56,24 +48,37 @@
 * Topological Sort , Trie , Backtracking , Monotonic Stack , 0/1 Knapsack (DP)
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 
-**Linear Data Structures**
-* Arrays / Strings | ADT : Stack , Queue | Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
+**Programming Interviews**
+* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 ,  OS : 1-15 ,  Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* MIT : CLRS videos , Sicp , dsa narendra garg
+* Ivw / SD 50 min , multiple rounds ( frame pbm , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral - 3 Good , 3 Bad ( What have you learned & what will you try differently next time)
+* LC pbm : Basic (Array20 ,LL10,Tree10 , Str10) , Exp(Array60 , LL40, BT40, Str40 , Graph20) , Start 10 warm up ,Beginner 20 easy , Med 20 med
+
+
+**Data Structures - Linear**
+* Arrays / Strings 
+* ADT : Stack , Queue 
+* Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
 * Hash Table ( collision mitigation ) , Linked Hash Map
 
-**Non-Linear Data Structures**
-* Trees ( binary search tree , Red Black ) , Traversal (inorder/preorder/postorder) , Tries (prefix-tree searches )
+**Data Structures - Non Linear**
+* Trees ( binary search tree , Red Black ) 
+* Traversal (inorder/preorder/postorder) 
+* Tries (prefix-tree searches )
 * Directed / Weighted Graphs , Heap 
 
 **Algorithms**
-* Sorting : Bubble ,  Insertion , Merge , Shell , Selection , Heapsort , Radix Sort , Sorting Algorithms ( comparison and non-comparison sorting)
+* Sorting : Bubble ,  Insertion , Merge , Shell , Selection , Heapsort , Radix Sort , comparison and non-comparison sorting
 * Search : Linear , Binary , Interpolation , Sublist Search , Fibonacci Search
 * Graphs : undirected , directed , Social network analysis , NW analysis , BFS , DFS 
 * Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
-* Pagerank , Linear Prog (capacity planning) 
  
 **Data mining Alogirthms**
 * Apriori / AdaBoost  /  EM /  C4.5  / CART - Classification and Regression Trees 
 * K-means /  kNN- K Nearest Neighbor / Naive Bayes / PageRank / SVM Support Vector machines 
+* Pagerank , Linear Prog (capacity planning) 
 
 **Machine Learning Algorithms**
 * Linear regression  / Logistic regression  / Decision tree 
@@ -153,13 +158,15 @@
 
 ## Agile
 **Agile Concepts**
-* JIRA : Basics , jql , JIRA admin 
 * Release Planning : Rel Plan , MVP , MMF , US Mapping - Themes - Features - Epics - User Stories - Tasks
 * Grooming : User Stories (INVEST/Acceptance Criteria) ,Backlog grooming (Product/Sprint)
 * Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up  , Sprint Retro (www/wci,Mad Sad Glad , radial graph)
 * Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
 * Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
 * Process :  Kanban , Lean , LESS ,SAFE  
+
+**JIRA**
+* Basics , jql , JIRA admin 
 
 **Devops**
 * CI and CD cheat sheet 
@@ -175,26 +182,27 @@
 * End to End Tracing : New relic 
 
 ## SDLC 
-
 **Domain**
+* IT Service Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing 
+* IT Service Domain : Supply Chain, Retail , Energy , Oil and Gas , Travel 
+* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Computer Vision
 * Scalability : Sys Design , SRE , High Scalability 
-* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Comp Vision
-* Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing ,  Supply Chain, Retail , Energy , Oil and Gas , Travel 
 
 **PM**
-* Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
-* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
+* Concepts : WBS, Weekly Status Report  , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
 * Tools : Project Plan(MS Project) , JIRA
-* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia
-
-* PMP : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
+* People : Skills , competency 
+* Process : CMM , Six Sigma , Quality/SOP documentation 
+* Tools : Dev/Test , Dev/QA/Prod Environment
+* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 * IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
 * Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
-
 * Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
 * Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
 * CICD Tools:maven jenkins github docker kubernetes ansible 
 * Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+
 
 **BSA**
 * Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
@@ -235,12 +243,12 @@
 * DB SQL : Mysql , oracle , MS SQL server ,SQLlite
 * DB Nosql : mongodb , cassandra
 * Caching : redis , memcache
+* Cloud : AWS , Azure , Google Cloud , Heroku ,
+* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
 * API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
 * Mobile : IOS , Android 
 * Messaging : AMPQ , Kafka
 * Microservices : Spring Bot
-* Cloud : AWS , Azure , Google Cloud , Heroku ,
-* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
 * Search : Elasticsearch , Solr , Lucene , ELK , Splunk 
 * BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
 * Networking : HTTPS , TCPIP
@@ -261,11 +269,10 @@
 * JSP , Servlets , EJB , JDBC , JMS , RMI ,Struts , Hibernate, Spring 
 
 **IT Service**
-* Misc : Globus , Domain (BSA) , PTFT(QA) | Ent Apps : ERP , CRM , EAI  | Apps : MS Web RDBMS DWBI
+* Misc : Globus , Domain (BSA) , PTFT(QA) 
+* Apps : MS Web RDBMS DWBI | Ent Apps : ERP , CRM , EAI 
 * Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
 * UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
-
 
 ## Reading Topics
 **LIG**
@@ -281,14 +288,24 @@
 * Study Techniques , Speed reading, SQ3R
 * 2 by 2 grid, T10 Diagram,T15 MBA diagram,
 * Note taking ( cornell , mind map, short hand , outline )
-* Vedic maths , percentage calcn
-* CAT Exam - RC , DI , Math sc 
+* Vedic maths , percentage calculation  , CAT Exam - RC , DI , Math sc 
 
 
 ## Certification
-* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
-* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
-* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
-* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
+
+| Role             | Exam                                             |
+|------------------|--------------------------------------------------|
+| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
+| Business Analyst | CBAP                                             |
+| QA               | ISTB                                             |
+| Design/Architect | TOGAF                                            |
+| Dev              | SQL , Java , MCSD , Salesforce Trail             |
+| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
+| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
+| Devops           |                                                  |
+| JIRA             | JIRA Admin                                       |
+| Security         | CRISC , CISSP , CISM , CISA                      |
+| Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
 
