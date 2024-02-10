@@ -1,94 +1,17 @@
 ## PDM
 **PDM Handson**
-* Roadmap , UX , IA , UI Patterns , DB models
-* U Persona ,  U Journey , Wireframes , User Stories
-* Press Release , FAQ , Product Specification 
+* Prd Roadmap (gi) , UX notes , UI Patterns , IA diagram , DB models
+* User Persona ,  User Journey , Wireframes , User Stories , 
+* Amazon Press Release , FAQ , Product Specification (samples) , 6p narrative
+* Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
 
 **PDM Technical**
-* HTML and CSS , SQL , Python
-* HTTP , JSON ,  REST ,  API Design
+* HTML and CSS , SQL queries V12 , Python code snippets , 
+* Concepts - HTTP , JSON ,  REST ,  API Design
 * Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
+* Web scraping, R IDE syntax commands 
 * PDM Interview : Product Design Qs, Estimation Qs , Case Math , Frameworks , Case I/w notes , cheat sheet 
-
-## Reading Topics/Skills
-**LIG**
-* Cooking Tips , Cooking Recipes 
-* Device Ops , Device Maintenance , Driving (2w ,car)
-
-**FINANCE**
-* Cheatsheet CFP , MBA Fin , MBA Stats 
-* MF and stock picking rules
-* Investment rule of thumb , etw rule of thumb
-
-**BASICS**
-* Study Techniques , Speed reading, SQ3R
-* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
-* Note taking ( cornell , mind map, short hand , outline )
-* Vedic maths , percentage calcn
-
-**TOOLS**
-* Tips and hacks - gmail , chrome , g search , youtube 
-* youtube search tips #tags ,long & short videos  , playlist filters).
-* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
-* Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
-* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
-
-**MS OFFICE**
-* Excel : xls Formulas, xls macros , 101 tricks , pivot charts , Tips 
-* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
-* Word : Document Templates , Styles, S/c keys
-* PPT : MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
-* automation : VBA , VB script , batch , selenium , unix shell 
-
-**PM** 
-* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
-* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
-* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
-* CICD Tools:maven jenkins github docker kubernetes ansible 
-* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
-
-**PDM Ivw**
-* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
-* Prd Design , Estimation , Analytics , AMZ behavioral 
-* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
-* Dev DSA , whiteboarding DSA , o(n) 
-* CAT Exam - RC , DI , Math sc 
-
-**PDM Handson**
-* Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
-* ux notes ui patterns , IA Diagram, db models
-* prd roadmap g images , prd spec samples
-* user personas , user journey , user stories , wireframes , amazon press release faq , 6p narrative
-
-**PDM Tech**
 * Cheat sheet - Agile , JIRA ,JQL , API sample doc , 
-* SQL queries V12 , trick qs , python code snippets , web scraping, R IDE syntax commands 
-* Tools - TE NP++ , Chromedev , ecomm tools 
-* Concepts - HTTP , REST , JSON , API , HTML and CSS
-
-
-## Agile
-**Agile Concepts**
-* JIRA : Basics , jql , JIRA admin 
-* Release Planning : Rel Plan , MVP , MMF , US Mapping - Themes - Features - Epics - User Stories - Tasks
-* Grooming : User Stories (INVEST/Acceptance Criteria) ,Backlog grooming (Product/Sprint)
-* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up  , Sprint Retro (www/wci,Mad Sad Glad , radial graph)
-* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
-* Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
-* Process :  Kanban , Lean , LESS ,SAFE  
-
-**Devops**
-* CI and CD cheat sheet 
-* ALM : JIRA , TFS
-* SCM : Github , Git
-* Unit Testing  : Junit
-* Build : Maven 
-* CICD : Jenkins
-* Code Configuration : Chef , Puppet , Ansible
-* Container : Docker
-* Orchestration : Kubernetes
-* Monitoring : Nagios
-* End to End Tracing : New relic 
 
 ## Dev
 **Dev Essential Skills**
@@ -222,6 +145,30 @@
 > * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 > * Logging Service ( High throughput , Low latency , Easily Searchable)
 
+
+## Agile
+**Agile Concepts**
+* JIRA : Basics , jql , JIRA admin 
+* Release Planning : Rel Plan , MVP , MMF , US Mapping - Themes - Features - Epics - User Stories - Tasks
+* Grooming : User Stories (INVEST/Acceptance Criteria) ,Backlog grooming (Product/Sprint)
+* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up  , Sprint Retro (www/wci,Mad Sad Glad , radial graph)
+* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
+* Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
+* Process :  Kanban , Lean , LESS ,SAFE  
+
+**Devops**
+* CI and CD cheat sheet 
+* ALM : JIRA , TFS
+* SCM : Github , Git
+* Unit Testing  : Junit
+* Build : Maven 
+* CICD : Jenkins
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+* Monitoring : Nagios
+* End to End Tracing : New relic 
+
 ## SDLC 
 **PM**
 * Concepts : WBS, WSR , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
@@ -231,12 +178,6 @@
 * IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
 * Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
 
-**Certification**
-* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
-* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
-* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
-* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
 
 **BSA**
 * Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
@@ -260,7 +201,6 @@
 * MS Excel : Formulas , sc keys , pivot , data analysis , charts , fin modeling , dashboard , 101 tips , quality , stats , macros 
 * MS word : styles ,word tips , gdocs tips , ghseets tricks 
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker 
-
 
 
 ## Tech Stack
@@ -303,4 +243,57 @@
 * Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
 * People : Skills , competency | Process : CMM , Six Sigma , Quality/SOP documentation | Tools : Dev/Test , Dev/QA/Prod Environment
 * UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
+
+
+## Reading Topics
+**LIG**
+* Cooking Tips , Cooking Recipes 
+* Device Ops , Device Maintenance , Driving (2w ,car)
+
+**FINANCE**
+* Cheatsheet CFP , MBA Fin , MBA Stats 
+* MF and stock picking rules
+* Investment rule of thumb , etw rule of thumb
+
+**BASICS**
+* Study Techniques , Speed reading, SQ3R
+* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
+* Note taking ( cornell , mind map, short hand , outline )
+* Vedic maths , percentage calcn
+
+**TOOLS**
+* Tips and hacks - gmail , chrome , g search , youtube 
+* youtube search tips #tags ,long & short videos  , playlist filters).
+* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
+* Google s/c keys -  Chrome Chromedev. G Drive Gmail gcalendar
+* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
+
+**MS OFFICE**
+* Excel : xls Formulas, xls macros , 101 tricks , pivot charts , Tips 
+* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard
+* Word : Document Templates , Styles, S/c keys
+* PPT : MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+* automation : VBA , VB script , batch , selenium , unix shell 
+
+**PM** 
+* WBS ,Project Plan, Quality : control c, flow c,pareto c, scatter dia . stats formulas
+* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
+* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
+* CICD Tools:maven jenkins github docker kubernetes ansible 
+* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+
+**PDM Ivw**
+* Core - lin , gayle , case math , V Cheng ,Case in point , Mental math , Frameworks
+* Prd Design , Estimation , Analytics , AMZ behavioral 
+* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
+* Dev DSA , whiteboarding DSA , o(n) 
+* CAT Exam - RC , DI , Math sc 
+
+
+## Certification
+* PM : PMP |  Agile : CSM , CSPO , SAFE |  BSA : CBAP |  QA : ISTB |  Devops : 
+* Security : CRISC , CISSP , CISM , CISA  |  Networking : CompTIA , ITIL , CEH
+* AWS : AWS Cloud Practitioner , AWS Solution Architect | Google GCP Data Engineer , Cloud Architect | Azure
+* Dev :  SQL , Java , MCSD , Salesforce Trail , Cisco , JIRA 
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
 
