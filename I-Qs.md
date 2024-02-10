@@ -22,79 +22,11 @@
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
 
-
-## Case Ivw
-**Case Maths**
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-
-
-**Mck Deck**
-* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
-* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
-* [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-
-**Consulting Interview**
-* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-* [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-
-## I Prep
-* [pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
-* [pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
-* [algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
-* [hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* [gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
-* [recruiter read cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
-* [use indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
-* [create resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
-* [cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
-* [200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-* [scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
-* [g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-
-
-**Skills Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
-* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
-
-
-
-**PM**
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-* [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
-
-**Agile**
-* [Agile Interview](https://mindmajix.com/agile-interview-questions)
-* [Agile 2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [SM1](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-
-**sql**
-* [ora sql](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-
-
 ## PDM handson
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 * [Google blogs](https://blog.google/)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **Prd Backlog**
 * [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
@@ -106,6 +38,7 @@
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 
 **UI**
+* [web design guidelines](https://designsystem.digital.gov/)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UI and UX design](https://www.codecademy.com/resources/docs/uiux/button)
@@ -113,31 +46,14 @@
 * [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
 
 ## PDM Tech
-**yt links**
-* [http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
-* [art of api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-
-**DB Design**
+**DB Design,sql**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+* [ora sql](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
+* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
+* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
+* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 
 **Style guide**
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
@@ -146,21 +62,15 @@
 **API Design**
 * Popular API : Facebook , Amazon WebServices 
 * [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
+* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
 * [REST API](https://www.restapitutorial.com/)
 * [Tutorial](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
 * [Parse API](https://docs.parseplatform.org/rest/guide/)
 * [Stripe API](https://stripe.com/docs/api/customers)
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
 * [Twiiter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-
-**SQL**
-* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
-* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
-* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 
 **Chrome Dev**
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
@@ -223,7 +133,7 @@
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 * [Devops trg](https://www.devopsschool.com/courses/)
 
-
+## Q Bank
 
 **PDM Qs**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
@@ -302,7 +212,7 @@
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 
-**blog**
+**JS**
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
 * [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
@@ -311,8 +221,6 @@
 * [Job portals](https://www.keka.com/best-job-portals-in-india)
 * [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
 * [Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
-
-
 
 ## Blogs
 **SME Blogs**
@@ -345,3 +253,91 @@
 * [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 * [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
 * [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
+
+
+## Case Ivw
+**Case Maths**
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+
+
+**Mck Deck**
+* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
+* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
+* [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+
+**Consulting Interview**
+* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+
+## I Prep
+* [pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
+* [pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
+* [algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
+* [dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
+* [hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* [gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
+* [recruiter read cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
+* [use indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
+* [create resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
+* [cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
+* [200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+* [scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
+* [g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
+
+
+
+**Skills Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+
+
+
+**PM**
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+* [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
+
+**Agile**
+* [Agile Interview](https://mindmajix.com/agile-interview-questions)
+* [Agile 2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [SM1](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+
+
+**yt links**
+* [http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
+* [art of api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
