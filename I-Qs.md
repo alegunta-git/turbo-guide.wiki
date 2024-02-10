@@ -81,16 +81,7 @@
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 
-## Tech CheatSheet
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [html dom](https://www.geeksforgeeks.org/dom-document-object-model/)
-* [HTML](https://htmlcheatsheet.com/)
-* [CSS](https://htmlcheatsheet.com/css/)
-* [JS](https://htmlcheatsheet.com/js/)
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-* [nginx](https://www.nginx.com/resources/glossary/)
+
 
 ## Case I
 **Case Maths**
