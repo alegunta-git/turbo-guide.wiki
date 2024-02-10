@@ -1,9 +1,28 @@
 
-## Q Bank
-**PDM Qs**
+## I Handbook
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
+## PM
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+* [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
+
+## PDM
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
+
+## Agile
+* [Agile Interview](https://mindmajix.com/agile-interview-questions)
+* [Agile 2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [SM1](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+
 
 **Dev I**
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
@@ -70,26 +89,8 @@
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
 
-**I Prep**
-**Handbook**
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [Front End Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 
-**JS**
-* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-* [Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
-
-
-
-## Case Ivw
+## Case I
 **Case Maths**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
@@ -101,6 +102,11 @@
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 * [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 
+**Consulting Interview**
+* [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 
 **Mck Deck**
 * [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
@@ -109,11 +115,24 @@
 * [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
-**Consulting Interview**
-* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-* [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+## JS
+**Skills Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+
+**blogs**
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+* [Job portals](https://www.keka.com/best-job-portals-in-india)
+* [angel vc](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+* [Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
+
 
 ## yt I Prep
 * [pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
@@ -128,27 +147,3 @@
 * [cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
 * [scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
 * [g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-* [200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-
-
-**Skills Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [List of DSA](https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd)
-* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
-
-**PM**
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-* [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
-
-**Agile**
-* [Agile Interview](https://mindmajix.com/agile-interview-questions)
-* [Agile 2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [SM1](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-
-
-
