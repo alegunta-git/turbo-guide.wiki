@@ -1,50 +1,3 @@
-
-## Search 
-**DDG Bangs**
-* news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
-* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
-* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
-* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
-* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads 
-* Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
-* !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-
-* G Image (drag and drop img) / G Voice ( Click mic)
-* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
-
-
-## Operating System
-**Apple Mac**
-* [gestures](https://support.apple.com/en-in/HT204895)
-* [mac sc1](https://support.apple.com/en-in/HT201236)
-* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
-* [mac tut -kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-
-
-**Windows 10**
-* Use Windows Virtual Desktop ( Ctrl Windows D )
-* Master shortcut keys for MS Office , G Suite products
-* Use windows breadcrumb address bar , arrows to navigate sub folders
-* Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
-* Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
-* Visualize Data w/  Dashboard and Line graphs
-* Use sites  www.pricewatch.com
-* %Windir%  , %homepath%  ,   %appdata%  ,  %programfiles% , taskmgr , 
-* Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder 
-* [win drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
-* [win address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
-* [navigate win address bar](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
-* [copy text from browser to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-
-
 ## JIRA
 **JQL**
 * [jql elements of query](https://www.youtube.com/watch?v=v0kqoCTzGNI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=48&pp=gAQBiAQB)
@@ -64,6 +17,33 @@
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 
+## Operating System
+**Apple Mac**
+* [gestures](https://support.apple.com/en-in/HT204895)
+* [mac sc1](https://support.apple.com/en-in/HT201236)
+* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
+* [mac tut -kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+
+**Windows 10**
+* Use Windows Virtual Desktop ( Ctrl Windows D )
+* Master shortcut keys for MS Office , G Suite products
+* Use windows breadcrumb address bar , arrows to navigate sub folders
+* Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
+* Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
+* Visualize Data w/  Dashboard and Line graphs
+* Use sites  www.pricewatch.com
+* %Windir%  , %homepath%  ,   %appdata%  ,  %programfiles% , taskmgr , 
+* Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder 
+* [win drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
+* [win address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
+* [navigate win address bar](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
+* [copy text from browser to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+
 
 ## browser
 **G Search**
@@ -71,12 +51,26 @@
 * [websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
 * [export chrome bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * [yt Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
 * [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+
+**DDG Bangs**
+* news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
+* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
+* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
+* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
+* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads 
+* Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk), 
+* !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs 
+
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+
 
 ## yt
 * [yt dist learning](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=20&pp=gAQBiAQB)
@@ -102,6 +96,7 @@
 * [reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
 
 
 ## Google Search
@@ -137,12 +132,121 @@
 * [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 * [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
-* Youtube  video search https://www.youtube.com/results/search_query=
-* SO https://www.google.co.in/search?q=site:stackoverflow.com+ %s 
-* Twitter   https://twitter.com/search?q=%s
 
-* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
+## Browser   
+**Chrome**
+* Address Bar : Use Icons on Menu Bar for copy paste
+* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
+* Zoom :Make Text Smaller , larger , Full Screen
+* Edit : Cut , Copy, Paste / Find : More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
+* Tabs : Pin , Mute Site , Close , Close tabs to the right , New Tab , New Window , Incognito Window , Reload
+* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
+* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
+* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar ) / Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
+* History , Downloads / Cast  : Looking for devices
+* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Lang , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
+**Chrome Extensions**
+* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
+* Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
+* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
+* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
+
+## Google Suite
+* G Image (drag and drop img) / G Voice ( Click mic)
+* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
+
+**G Calendar**
+* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
+* New calendar , View day/week/month , Print cal ,Search cal , keyboard sc , gc offline 
+* Share cal , subscribe , transfer events , see availability , switch accounts , color labels track entries
+* create events gc/gm , respond event invitations , manage invitations , del event 
+* add attachments , rooms , video conf , create appointment schedule , email verification appt 
+* gcal appointment slots , event privacy settings , cal settings , gcal notification , working hours 
+* gcl in diff time zone , lang setting , screen reader , how spend time mtg 
+* sync apple cal , import events to gcal , gprd side/side , repeating tasks 
+
+**G Keep (notes)**
+* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Keep Tutorial](https://www.androidcentral.com/google-keep)
+* c compose note , i compose list
+* Chrome extn ,settings , create and edit note , make list , take img notes , save a drawing 
+* organize notes : label , color , pin notes , archive notes , version history , set up reminders 
+* search notes , share notes , lists drawings , send keep note to another app , export data 
+
+**GMail**
+* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
+* s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
+* sign in , security , privacy , username , read em , org em , find em , fwd em 
+* contact info , chat msg , export data , gm settings , signature , profile pic 
+* vacation reply , offline , labels to org em , layout , accessibility , events 
+* write em , attachments , img , send bulk em, smart compose , read receipt , branded em
+* pin conversation , mark msg read , mute notification , spaces , duet ai 
+
+
+**G Drive(Storage)**
+* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
+* Ctrl + C, Ctrl + Shift + V move files
+* open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
+* o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
+* GD files offline , buy more storage , manage files , find/recover file , accessibility , dark theme
+* drive toolbar buttons , drive desktop , upload files and folders , download file , view and open files
+* store and play video , save web content , convert pdf and photos to text , fill pdf forms 
+* find file , org files , delete and restore files , notifications , shortcut , move files , labels to files
+* share files , limit sharing , transfer ownership , share docs visitors , add photos gd to g photos , duet ai , workspace labs 
+
+
+**Youtube**
+* YT ads - Use brave browser 
+* Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) , 
+* hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider 
+* play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen 
+* dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri 
+* trending , adv search (filters) , official cards , search glass , mic , explore yt , 
+* Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos 
+* Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
+* Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
+
+
+**G Photos**
+* Search by people , places , HDR , default gallery , featured memories 
+* Print Store : Photo books , Photo/Canvas prints , pmt info , transfer photos (gd)
+* Share photos & videos , Stop sharing an album , Show photos TV(Chromecast) , Label face group
+* edit photos and videos , discover creations , collages , backup photos (Storage)
+* edit photo albums , suggestion cards , archive , info surroundings , download photos 
+
+**G Docs**
+* File : New , open , make a copy , share , email , download , rename , move to trash , version , offline , details , page setup , print
+* Edit : Undo , redo , cut , copy , paste , paste w/o format , select all , delete , find and replace 
+* View : mode , show print layout , ruler , outline , eq toolbar , non print chars
+* Insert : image , table , drawing , chart , hline , emoji , smart chips , dropdown , footnote , building blocks , dropdown , footnote , watermark , headers and footers , page no's , break , link , comment , bookmark , toc
+* Format : text , para styles , align and indent , spacing , cols , bullets and numbering , headers and footers , page nos , page orientation ,clear formatting , borders and lines 
+* Tools : spelling , word count , review edits , cmp docs , citations , line no , explore , linked obj , dictionary , translate doc , voice typing, notification , preference, accessibility
+* Extensions : Add on , app script 
+* Help : search menus , help , training , updates , privacy policy , terms of svc , kb sc 
+
+**G Sheets**
+* NA
+
+**G Finance**
+* create portfolio , custom watch list , rename/delete , playground p/f 
+* 2 step verification , currency , add shares/mf to p/f , add index , remove investment 
+* see p/f balance , browse news p/f , view returns , highlights , compare p/f to assets
+
+**G News**
+* save Stories , how news works , personalize news , change settings , notifications
+* local news , news widget , digital subscriptions np/content, 
+
+**G maps**
+* Saved , nearby , visited , lists , search (map) ,navigation , filter search results (price , hours , info)
+* Find & book online services (online classes/estimates/appointments/yoga classes) , 
+* hide personal content , see nearby events , Create a list of places , offline maps 
+* Search on Google Maps built into your car (voice), street view , edit place , review , photo , dish
+* scale bar , measure distance , use layers to find places , traffic , terrain , biking 
+* indoor maps , air quality , recommendations , show routes , req ride 
+* shortcut to freq visited places , train and bus departures 
 
 
 ## Utils 
@@ -269,117 +373,3 @@
 * Views , page setup , zoom , window , Table 
 * Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
 * Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
-
-
-## Browser   
-**Chrome**
-* Address Bar : Use Icons on Menu Bar for copy paste
-* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
-* Zoom :Make Text Smaller , larger , Full Screen
-* Edit : Cut , Copy, Paste / Find : More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
-* Tabs : Pin , Mute Site , Close , Close tabs to the right , New Tab , New Window , Incognito Window , Reload
-* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
-* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
-* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar ) / Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
-* History , Downloads / Cast  : Looking for devices
-* Settings ( Autofill , Privacy and Security , Appearance , Search Engine , Default Browser , On Startup , Lang , Downloads , Accessibility , System , Reset and Clean-up , WebStore , Extensions)
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
-
-**Chrome Extensions**
-* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
-* Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
-* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
-* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
-
-## Google Suite
-**G Calendar**
-* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
-* New calendar , View day/week/month , Print cal ,Search cal , keyboard sc , gc offline 
-* Share cal , subscribe , transfer events , see availability , switch accounts , color labels track entries
-* create events gc/gm , respond event invitations , manage invitations , del event 
-* add attachments , rooms , video conf , create appointment schedule , email verification appt 
-* gcal appointment slots , event privacy settings , cal settings , gcal notification , working hours 
-* gcl in diff time zone , lang setting , screen reader , how spend time mtg 
-* sync apple cal , import events to gcal , gprd side/side , repeating tasks 
-
-**G Keep (notes)**
-* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Keep Tutorial](https://www.androidcentral.com/google-keep)
-* c compose note , i compose list
-* Chrome extn ,settings , create and edit note , make list , take img notes , save a drawing 
-* organize notes : label , color , pin notes , archive notes , version history , set up reminders 
-* search notes , share notes , lists drawings , send keep note to another app , export data 
-
-**GMail**
-* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
-* s - star msg , # del select mesg , c - compose msg , l - label msg, g + i    inbox  ,   g + s   starred  , 
-* sign in , security , privacy , username , read em , org em , find em , fwd em 
-* contact info , chat msg , export data , gm settings , signature , profile pic 
-* vacation reply , offline , labels to org em , layout , accessibility , events 
-* write em , attachments , img , send bulk em, smart compose , read receipt , branded em
-* pin conversation , mark msg read , mute notification , spaces , duet ai 
-
-
-**G Drive(Storage)**
-* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
-* Ctrl + C, Ctrl + Shift + V move files
-* open files or folders in a new tab using Ctrl+Enter, so that you can easily view multiple files at once
-* o -  open file | n - rename , c -  create menu | shift + p presentation | shift + f   new folder
-* GD files offline , buy more storage , manage files , find/recover file , accessibility , dark theme
-* drive toolbar buttons , drive desktop , upload files and folders , download file , view and open files
-* store and play video , save web content , convert pdf and photos to text , fill pdf forms 
-* find file , org files , delete and restore files , notifications , shortcut , move files , labels to files
-* share files , limit sharing , transfer ownership , share docs visitors , add photos gd to g photos , duet ai , workspace labs 
-
-
-**Youtube**
-* YT ads - Use brave browser 
-* Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) , 
-* hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider 
-* play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen 
-* dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri 
-* trending , adv search (filters) , official cards , search glass , mic , explore yt , 
-* Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos 
-* Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
-* Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
-
-
-**G Photos**
-* Search by people , places , HDR , default gallery , featured memories 
-* Print Store : Photo books , Photo/Canvas prints , pmt info , transfer photos (gd)
-* Share photos & videos , Stop sharing an album , Show photos TV(Chromecast) , Label face group
-* edit photos and videos , discover creations , collages , backup photos (Storage)
-* edit photo albums , suggestion cards , archive , info surroundings , download photos 
-
-
-**G Docs**
-* File : New , open , make a copy , share , email , download , rename , move to trash , version , offline , details , page setup , print
-* Edit : Undo , redo , cut , copy , paste , paste w/o format , select all , delete , find and replace 
-* View : mode , show print layout , ruler , outline , eq toolbar , non print chars
-* Insert : image , table , drawing , chart , hline , emoji , smart chips , dropdown , footnote , building blocks , dropdown , footnote , watermark , headers and footers , page no's , break , link , comment , bookmark , toc
-* Format : text , para styles , align and indent , spacing , cols , bullets and numbering , headers and footers , page nos , page orientation ,clear formatting , borders and lines 
-* Tools : spelling , word count , review edits , cmp docs , citations , line no , explore , linked obj , dictionary , translate doc , voice typing, notification , preference, accessibility
-* Extensions : Add on , app script 
-* Help : search menus , help , training , updates , privacy policy , terms of svc , kb sc 
-
-**G Sheets**
-* NA
-
-**G Finance**
-* create portfolio , custom watch list , rename/delete , playground p/f 
-* 2 step verification , currency , add shares/mf to p/f , add index , remove investment 
-* see p/f balance , browse news p/f , view returns , highlights , compare p/f to assets
-
-**G News**
-* save Stories , how news works , personalize news , change settings , notifications
-* local news , news widget , digital subscriptions np/content, 
-
-**G maps**
-* Saved , nearby , visited , lists , search (map) ,navigation , filter search results (price , hours , info)
-* Find & book online services (online classes/estimates/appointments/yoga classes) , 
-* hide personal content , see nearby events , Create a list of places , offline maps 
-* Search on Google Maps built into your car (voice), street view , edit place , review , photo , dish
-* scale bar , measure distance , use layers to find places , traffic , terrain , biking 
-* indoor maps , air quality , recommendations , show routes , req ride 
-* shortcut to freq visited places , train and bus departures 
