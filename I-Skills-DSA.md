@@ -214,7 +214,7 @@
 * API (SOAP/Postman) Testing / Mobile /DB Testing 
 
 ## Tools
-** G Suite 
+**G Suite** 
 * s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker ,  gdocs tips , ghseets tricks 
 * Search : Dr Russell , G Search operators , tips ,ddg bangs 
 * Tips and hacks - gmail , chrome , g search , youtube 
@@ -222,8 +222,7 @@
 * SEO : keywords , basics 
 * Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
 
-
-** MS office
+**MS office**
 * Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
 * Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
 * MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
