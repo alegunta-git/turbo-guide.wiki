@@ -58,6 +58,7 @@
 **concepts**
 * [Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [t10 tips sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
 * [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 * [Calc Capacity SD](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
 * [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
