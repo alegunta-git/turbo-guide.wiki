@@ -39,12 +39,16 @@
 * [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 
-**UI**
+**web design**
 * [web design guidelines](https://designsystem.digital.gov/)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [html](https://schoolsofweb.com/category/html-for-beginners/)
+
+**UI**
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UI and UX design](https://www.codecademy.com/resources/docs/uiux/button)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 * [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
 
 ## PDM Tech
