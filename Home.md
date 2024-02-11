@@ -92,10 +92,22 @@ _Ivw_
 
 
 ## P Finance Reading
+_P Finance_
+1. Monika H 
+1. AWS fin maraton
 
-**P Finance**
-* P Fin : Monika H 
-* AWS fin maraton
-* Mutual Fund :  MF - Dhirendra
-* MF MH 
-* Certification : NISM IA(2)
+_MF_
+1. MF - Dhirendra
+1. MF MH 
+
+_Certification_
+1. NISM IA(2)
+
+_ETW_
+1. Qs
+1. Analysis
+1. Learn it
+
+
+
+
