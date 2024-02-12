@@ -1,22 +1,22 @@
 Welcome to the turbo-guide wiki!  
 
 ## Topics List
-| Subject     | Topics                                                                |
-|-------------|-----------------------------------------------------------------------|
-| UPSC        | Ans Scripts , Essays , The Hindu Editorial                            |
-|             | Atlas maps , Syllabus , PYQs                                          |
-|             | Art and C , History , Geography (India ,World) , Polity               |
-|             | IR , Economy, Int Security , Sci and tech , DM , Environment , Ethics |
+_R1 UPSC_
+* The Hindu Editorial  ,Ans Scripts , Essays , 
+* Atlas maps , Syllabus , PYQs
+* Art and C , History , Geography (India ,World) , Polity
+* IR , Economy, Int Security , Sci and tech , DM , Environment , Ethics
 
+_PDM tech_
+* HTML and CSS , SQL , Python
+* HTTP , JSON , REST , API
+* NP++ , Chromedev , G Analytics , ecomm tools
 
-| Subject     | Topics                                                                |
-|-------------|-----------------------------------------------------------------------|
-| PDM tech    | HTML and CSS , SQL , Python                                           |
-|             | HTTP , JSON , REST , API                                              |
-|             | NP++ , Chromedev , G Analytics , ecomm tools                          |
-| PDM Handson | Prd Roadmap , Press release , FAQ , Prd Spec                          |
-|             | UX , UI Patterns , IA , U Persona , U Journey                         |
-|             | DB models , Wireframes                                                |
+_PDM Handson_
+* Prd Roadmap , Press release , FAQ , Prd Spec                         
+* UX , UI Patterns , IA , U Persona , U Journey                        
+* DB models , Wireframes        
+
 
 | Subject    | Topics                                     | 
 |------------|--------------------------------------------|
