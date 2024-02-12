@@ -9,15 +9,36 @@
 
 ## Tech Cheatsheet
 **UI Patterns**
-* Command Input : Button , Context menu , Drop Down list , Hamburger button , Menu 
-* Data i/p o/p : Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
+* Command Input
+* Button , Context menu , Drop Down list , Hamburger button , Menu 
+* Data i/p o/p
+* Checkbox , Color Picker , Combo box , Date picker , Grid view , List box , List builder 
 * Radio , Scroll bar , Search box , Slider , Spinner , Textbox
-* Informational : Icon , Info bar , Label , Loading screen , Progress Indicator , Progress bar , Splash screen , Throbber 
+* Informational
+* Icon , Info bar , Label , Loading screen , Progress Indicator , Progress bar , Splash screen , Throbber 
 * Sidebar , Status Bar , Toast , Tool tip 
-* Container : Accordion , Disclosure widget , Frame , Field , Menu Bar , Panel , Popover , Ribbon , Tab , Toolbar , Window , Work space
-* Navigational : Address bar , bread crumb , hyperlink , Navigation bar , Pager , Tree view 
-* Special Windows : Alert Dialog box , Dialog box , File dialog , Inspector window , Modal Window , Palette window 
-* Related : File viewer , Layout manager , Look and feel , Mouse over , WIMP 
+* Container
+* Accordion , Disclosure widget , Frame , Field , Menu Bar , Panel , Popover , Ribbon , Tab , Toolbar , Window , Work space
+_Navigational_
+* Address bar , bread crumb , hyperlink , Navigation bar , Pager , Tree view 
+_Special Windows_
+* Alert Dialog box , Dialog box , File dialog , Inspector window , Modal Window , Palette window 
+_Others_
+* File viewer , Layout manager , Look and feel , Mouse over , WIMP 
+
+**web Patterns**
+GETTING INPUT
+* Flagging / Reporting , Tagging , Inline (Conversational) Forms , Input Hints , Natural Language Inputs
+* Forgiving Formats , Inline Validation , Wizards / Stepped Forms ,  Completeness Meters , Action Context
+* Keyboard Shortcuts , Drag-and-Drop Actions , Default Values & Autocomplete , Immediate Immersion (or “Lazy Signups”)
+* Social Login , Notifications , Discoverable Controls, Expandable Inputs , Undo
+NAVIGATION
+* Jump to Section , Single-Page Web Apps , Recommendations , Related Content , Next Steps
+* History / Recently Viewed , Featured Content , Infinite Scroll , Walkthroughs & Coach Marks
+* Overflow Menus , Morphing Controls , “Sticky” Fixed Navigation , Vertical Navigation , Popovers
+* Slideouts, Sidebars & Drawers , Links to Everything
+
+SOCIAL
 
 **Web2.0**
 * Search , Links , Author , Tags , Signals 
