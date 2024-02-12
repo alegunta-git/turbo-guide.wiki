@@ -4,15 +4,15 @@ Welcome to the turbo-guide wiki!
 _R1 UPSC_
 * The Hindu Editorial  ,Ans Scripts , Essays , 
 * Atlas maps , Syllabus , PYQs
-* Art and C , History , Geography (India ,World) , Polity
-* IR , Economy, Int Security , Sci and tech , DM , Environment , Ethics
+* Core Subjects : Polity(Laksmikanth/COI) , Economy (Sanjiv) , Geography (India ,World - Majid) , IR ( Pavneet)
+* Art and C , History , Int Security , Sci and tech , DM , Environment , Ethics
 
-_PDM tech_
+_R2 PDM tech_
 * HTML and CSS , SQL , Python
 * HTTP , JSON , REST , API
 * NP++ , Chromedev , G Analytics , ecomm tools
 
-_PDM Handson_
+_R3 PDM Handson_
 * Prd Roadmap , Press release , FAQ , Prd Spec                         
 * UX , UI Patterns , IA , U Persona , U Journey                        
 * DB models , Wireframes        
