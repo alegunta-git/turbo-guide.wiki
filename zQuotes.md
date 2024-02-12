@@ -1,10 +1,9 @@
 
-## Rule of Thumb
-Location , Location , Location
-Event + Response = Outcome
+* RE : Location , Location , Location
+* Apple : Simplify , Simplify , Simplify ( Dont over engineer , Break complex problem to doable chunks , Too much complexity -> reduce efficiency)
+* Event + Response = Outcome
+* Plan B 
+* 5S 
 
-
-## Problem Solving
-Simplify , Dont over engineer , Break complex problem to doable chunks
 
 
