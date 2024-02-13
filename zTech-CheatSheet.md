@@ -58,3 +58,5 @@
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [nginx](https://www.nginx.com/resources/glossary/)
+* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+* [bootstrap docs](https://getbootstrap.com/docs/4.0/components/buttons/)
