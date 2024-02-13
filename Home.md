@@ -97,11 +97,28 @@ _MF_
 1. MF - Dhirendra
 1. MF MH 
 
+_blogs_
+1. Fincal pdf
+
 _Certification_
 1. NISM IA(2)
 
+_basics_
+1. prasanna c
+1. IMS material 
+
+_xls problem set_
+1. xls fin
+1. rungta
+1. tvm
+1. nism
+1. case study 3
+1. m sinha 
+1. all the math
+
 _ETW_
 1. Qs
-1. Analysis
-1. Learn it
+1. Learn it / Rule of thumb
+1. Uma S
+1. Dhirendra
 
