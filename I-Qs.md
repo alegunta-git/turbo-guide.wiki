@@ -4,6 +4,7 @@
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [economist chart of day](https://www.economist.com/graphic-detail)
 
 ## PM
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
