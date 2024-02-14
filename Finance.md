@@ -1,18 +1,15 @@
+
 **P Finance**
-| EF     | Insurance     |Debt| Debt  | Others      | MF/Equity         |Plans                |
-|--------|---------------|----|-------|-------------|-------------------|---------------------|
-| E Fund | Life Ins      | FD | EPF   | Real Estate | Mutual Funds(SIP) | Will                |
-|        | Health Ins    | RD | PPF   | Gold        | ELSS              | Tax planning        |
-|        | 2w and 4w Ins |    | POMIS |             | Stocks /Portfolio | Investment planning |
-|        |               |    | NSC   |             |                   | Estate Planning     |
+**Core Items**
+* E Fund ( 3 to 6 month living expenses) 
+* Insurance : Life / Health / 2w and 4w 
+* Debt : FD and RD 
+* Debt : EPF , PPF, POMIS , NSC 
+* Others : Real Estate and Gold 
+* Mutual Fund : MF(SIP) , ELSS ,Stocks / Portfolio
+* Plans : Will , Tax , Investment , Estate
 
 
-**P Fin**
-* Books : P Fin India , P Fin USA , P Fin Formulas
-* Cert: JAIIB , NCFM(MF,Stocks) , NISM(MF,Advisor) 
-* CFP : IMS Proschool , ETW qs , CFP case studies , yt case studies 
-* Masters : WB , PL , Dr Alexander , Tech A/s 
-* Tax : y/e return calc , IT filing 
 
 **Lets talk money - monika H**
 * Budget(living costs) , Build eff. Cash flow (inflow and outflows) , 3 buckets - income/savings/spending , mental accounting 
