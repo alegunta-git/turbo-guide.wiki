@@ -1,7 +1,6 @@
 ## Blogs
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 
 ## Operating System
 **Apple Mac**
@@ -58,6 +57,7 @@
 
 
 ## yt
+* [yt training guide](https://www.slideshare.net/George406752/youtube-training-guidepdf)
 * [yt dist learning](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=20&pp=gAQBiAQB)
 * [yt controls](https://www.youtube.com/watch?v=ixlrN1_XvRc&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=21&pp=gAQBiAQB)
 * [yt fast fwd](https://www.youtube.com/watch?v=rq71XqaUh7k&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=23&pp=gAQBiAQB)
@@ -293,6 +293,11 @@
 * Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
 * [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
 * Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
+* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [read web pages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=WL&index=5&pp=gAQBiAQB)
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
+
 
 **MS Word**
 * Word Object Model :  Application - Document - Selection - Range - Bookmark
