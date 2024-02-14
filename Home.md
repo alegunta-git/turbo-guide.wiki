@@ -39,18 +39,18 @@ _R7 Interviews_
 
 _R8 P finance_
 * IT returns : Income tax calc                          
-* JAIIB : basics , advanced                        
+* ETW : ETW , P Fin IN , P Fin US , Qs                     
 * NISM : Investment adviser , Research Analyst , Mutual Fund
+* JAIIB : basics , advanced                        
 * NCFM : MF , Stock , Concepts                              
 * CFP : basics , revision , advanced , case study          
-* ETW : ETW , P Fin IN , P Fin US , Qs                     
 
 ## Reading
 _UPSC_
-1. NCERT 6-12 
-1. Core : Polity(Lakshmiknath) , IR (Pavneet) , Eco(Mind maps)
 1. Prep : upsc files , pavneet
 1. yt (art and c , history , polity , Geo , eco , int security , ir , dm )
+1. Core : Polity(Lakshmiknath) , IR (Pavneet) , Eco(Mind maps)
+1. NCERT 6-12 
 
 _PDM Tech_
 1. w3 HTML and CSS
@@ -59,14 +59,13 @@ _PDM Tech_
 1. API Docs
 
 _PDM HO_
-1. Amazon Press Release , FAQ
-1. UI Patterns ( web and mobile) 
-1. DB models 
+1. UI Patterns ( web and mobile) , DB models 
 1. IA , wireframes 
+1. Amazon Press Release , FAQ
 
 _BSA and PM_
-1. Reqs : req patterns , tell stories , use case
-1. PM : Rita PM , PM qs
+1. Req patterns , tell stories , use case
+1. Rita PM , PM qs
 
 _Tools_
 1. G Search
@@ -79,13 +78,13 @@ _Agile_
 1. Devops yt pl 
 
 _Ivw_
-1. Case I : Formulas , Wharton deck , I SME , M Consentino
-1. PDM I : Lin , Gayle , Prd Design , Guesstimation
-1. Cloud AWS ( Cloud Pr , SA )
-1. Magento user guide 
 1. DSA ( Crack Coding Interview , t20 patterns )
 1. Design : grokking OOAD , API docs
 1. Sys Design (Vol1 , Vol2)
+1. Cloud AWS ( Cloud Pr , SA )
+1. Magento user guide 
+1. Case I : Formulas , Wharton deck , I SME , M Consentino
+1. PDM I : Lin , Gayle , Prd Design , Guesstimation
 
 
 ## P Finance Reading
@@ -97,15 +96,11 @@ _MF_
 1. MF - Dhirendra
 1. MF MH 
 
-_blogs_
-1. Fincal pdf
-
-_Certification_
-1. NISM IA(2)
-
 _basics_
 1. prasanna c
 1. IMS material 
+1. Fincal pdf
+1. NISM IA(2)
 
 _xls problem set_
 1. xls fin
