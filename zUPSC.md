@@ -29,6 +29,8 @@
 * [fast math skills](https://managementconsulted.com/fast-math/)
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+* [diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
 
 **Art** 
 * [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
