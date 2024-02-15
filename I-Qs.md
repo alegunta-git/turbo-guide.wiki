@@ -139,3 +139,4 @@
 * [cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
 * [scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
 * [g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
+* [g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
