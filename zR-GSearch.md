@@ -1,51 +1,47 @@
 
-### Search Operator Examples
+## Search Operator Examples
+* related:amazon.com 
+* Custom Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  
+* 978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) 
+* tip calculator , mortgage calculator , tip for 00 
+* business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 ,  business plan 000000..000000 
+* electronics + distributing market research
+* "inbound marketing" ~professional  ,        algebra ~references , ~behaviroal health
+* top * companies to work for in 2022  
+* "digital marketing news"   "search Marketing guides" ,  "power user guide"    , "direct sales" training 
+* ohio car buyer statistics 2019 ( NOT : statistics ) 
+* intitle:self help books ,  intitle login password  ,  intitle index of mp3  ,  paleo diet intitle:resources inurl:resources 
+* allintitle: best thai food in chicago 
+* inurl:resources  ranking websites startups inurl:guestpost 
+* allinURL:seo competitor research 
+* allintext:inbound marketing conferences 2019 
+* dance classes +jazz , science books +children , "winter jackers for women" ,  travel andaman OR mauritius , dance classes in bangalore
+* digital marketing OR content marketing  , (baseball OR soccer) athletes  ,
+* inbound marketing campaign / healthy snacks / science projects 
+* filetype:xls "super bowl winners" , tax forms filetype:pdf ,  technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf
+* images - bathroom redesign ideas , images - cat gifs , images "wild animals" , Education icon 
+* google search hacks reel ,  google search hacks instagram , solve rhombus 
+* kg in pound , usd in inr , speed of sound , gravitational constant  
+* r_sun m_sun ln9 log 9 . m_earth ,  convert 5:30 AM GMT to IST”   “convert 1m to cm” , 5.8 feet in m , 
+* employment rate usa , blogging statistics 
+* videos tab - outlook tips , all tab - outlook tricks ,
+* "google search operators" site:kinsta.com , site:makeuseof.com  productivity tips ,  site:filesmoody.com "laptop for students"  , how to get abc site:quora.com 
+* site:nytimes.com college admissions  ,  site:gov immigration statistics.
+* bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com
 
-|Topic       | Example      |
---           |  ---          |
-|Stemming    | electronics + distributing market research , ohio car buyer statistics 2019 ( NOT : statistics ) |
-|Synonyms    | "inbound marketing" ~professional  ,  "direct marketing" ~strategies , algebra ~references       |
-|            | ~behaviroal health , Synonyms market research data ~grocery                                     | 
-| *           | top * companies to work for in 2022 | 
-| " "          | "digital marketing news"   "search Marketing guides" ,  "power user guide"    , "direct sales" training |
-|              | "market research” consultants “country”|NOT:market research  , "winter jackers for women" |
-| +            | dance classes in bangalore / btm ,  dance classes +jazz , science books +children |
-| -            | music downloads -torrents , using flash -photography |
-|OR           | digital marketing OR content marketing  , (baseball OR soccer) athletes  , travel andaman OR mauritius |
-|Range        | business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 |
-|             | business plan $2000000..$5000000 , link building services 450..1000 |
-|related      | related:amazon.com |
-|intitle      | intitle:self help books ,  intitle login password  ,  intitle index of mp3 |
-| | marketing blogs intitle:inbound , paleo diet intitle:resources inurl:resources |
-|allintitle      | allintitle: best thai food in chicago /  inbound marketing campaign / healthy snacks / science projects |
-| inurl          |inurl:resources | ranking websites |startups inurl:guestpost |
-|allinurl  | allinURL:seo competitor research |
-|allintext | allintext:inbound marketing conferences 2019 |
-|filetype | filetype:pdf web talent marketing  , filetype:xls "super bowl winners" , tax forms filetype:pdf |
-|filetype | technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf , marketing ebook filetype:pdf site:neilpatel.com |
-|Maths  |  978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) |
-|Calculator | tip calculator - Google Search , mortgage calculator , tip for $500 |
-|Custom Search Engine |  Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  |
-| Images | images - bathroom redesign ideas , images - cat gifs , images "wild animals" |
-| Conversion | 	kg in pound , usd in inr , r_sun m_sun ln9 log 9 . m_earth ,  speed of sound , gravitational constant  |
-|             | convert 5:30 AM GMT to IST”   “convert 1m to cm” , 5.8 feet in m , |
-|Misc       | Education icon , google search hacks reel ,  google search hacks instagram , solve rhombus |
-|           | employment rate usa , videos tab - outlook tips , all tab - outlook tricks , blogging statistics |
-|Shopping   | bathroom redesign ideas    , samsung phone 15000..20000  ,  google pixel 3 review , "circular knitting needles" |
-|           | ifb customer service number , (best | worst) office suite , new york times best sellers , favorite * book |
-|           | “solar powered air conditioner,”  intitle:2022 laptops for students  ,  macbook pro store:amazon.com |
-|Site Opr   |"google search operators" site:kinsta.com , site:makeuseof.com  productivity tips ,  site:filesmoody.com "laptop for students" |
-||site:org OR site:edu "single-payer healthcare" , how to get abc site:quora.com |
-||site:org college admissions , site:nytimes.com college admissions  ,  site:gov immigration statistics.|
-||bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com|
- 
+## Shopping
+* bathroom redesign ideas  ,  google pixel 3 review
+* samsung phone 15000..20000  ,  "circular knitting needles" 
+* ifb customer service number , 
+* new york times best sellers , favorite * book 
+* “solar powered air conditioner,”  
+* intitle:2022 laptops for students  ,  macbook pro store:amazon.com 
+
 
 ### Vertical Search Engine
 
 |Topic       | Example      |
 --           |  ---          |
-|Using Google sites | G Maps : travel , buildings , floor plans , G News : Customize Topics , Locations , Sources |
-|                   | G Finance , G Books , G Scholar :  Journals , Patents , Conf Papers , G Patents , G Translate |
 | Google Images | Sales funnel png , customer relationship management , introduction to accounting book , blue wildflowers henry coe image collection|
 | Infographic |pizza  intitle:infographic inurl:infographic ,  gdpr intitle:infographic OR inurl:infographic  |
 | Image Search - Pinterest | infographics  , paris france , architecture , historical photos , art nouveau  |
@@ -64,38 +60,57 @@
 |Trip Planner | Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, airfare and hotel price  comparisons |
 |Travel | paris destination guide filetype:pdf , "best family vacations" , top things to do in london |
 | | vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels |
- 
-
-### Job Search 
-|Topic       | Example      |
---           |  ---          |
-|Linked In Hashtags | #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer |
-| | site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups |
-| Xray search queries |  "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") /abc jobs site:glassdoor.com ,  resume tips intext:summary ,  resume phone twitter |
-|Interview Questions | site:glassdoor.com Java Developer interview questions , oracle sql queries OR Examples for interviews |
-
-### Developer
-|Topic       | Example      |
---           |  ---          |
-|News |  angular 2 announcement 2013..2015 ,  frontend conferences location:DE |
-|src code | linux command line history examples / bash examples OR programs /filetype:ppt algorithms |
-|Tutorials | "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy |
-|intitle|  intitle:learn regular expression regex , related:nginx.com ,  inurl:unspalsh.com "keyboard" , allurl:javascript patterns |
-|after | react hooks after 2020 , most starred github project after:2018 before:2019 |
-|site | site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
-||site:livecodestream.dev machine learning ,  site:makeuseof.com python |
-|Guide | "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,) |
-|Misc | vim editor * and replace examples , Angular or React , data binding syntax -angularjs ,#100daysofcode |
-||vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do * in python |
 
 
+## Google Sites
+* G Search Tabs - Web , Images , Videos ,Shopping , News
+* G Dorks  intitle:index.of?pdf  java complete reference
+* Google Advanced Search , this word or phrase : iphone 15 , Site : https://www.theverge.com 
+* G News : Customize Topics , Locations , Sources 
+* G Finance
+* G Maps : travel , buildings , floor plans , 
+* G Books : google books - the sherlock homes , TOC of books 
+* G Scholar :  Journals , Patents , Conf Papers 
+* Tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
+* G Patents 
+* G Translate
+* Reverse Image Searhc
+* G Lens
+* Voice Search
+* inurl , intitle : Where terms appear (anywhere , title , text , links , URL ) of the page
+* Domain glossary , Domain dictionary , fish database , domain diagram , domain infograhpic w/ site search , context terms 
+* define term , childhood * obesity ,  site:wikipedia.org 
+* youtube videos  ,images "electric motor" motorcycle diagram
+* open links in new tabs ,  Ctrl F , click home tab ,Duplicate Tab , Pin Tab ,
+* Use 10 minutes timer ,  Time range ( 24 hrs , days) , Food joints 110033 
+* Reddit , social network 
+* Major conferences meetup
+* blogs , QA site math , finance , music 
+* Shopping - brand names, retailers 
+* Instagram : #shorts + "instagram story ideas"
 
 
+## Job Search 
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
+* Interview Questions , oracle sql queries OR Examples for interviews
+* abc jobs site:glassdoor.com | site:glassdoor.com Java Developer interview questions 
+* resume tips intext:summary
+* site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups
 
-
-
-
-
+## Developer 
+* News : angular 2 announcement 2013..2015 ,  frontend conferences location:DE
+* src code : linux command line history examples , bash examples OR programs , filetype:ppt algorithms
+* Tutorials : "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy
+* intitle:learn regular expression regex 
+* related:nginx.com 
+* inurl:unspalsh.com "keyboard" , allurl:javascript patterns |
+* react hooks after 2020 , most starred github project after:2018 before:2019 |
+* site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
+* site:livecodestream.dev machine learning ,  site:makeuseof.com python 
+* "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
+* vim editor * and replace examples , Angular or React , data binding syntax -angularjs , #100daysofcode
+* vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do * in python
 
 
 ### G Search Tutorial 
@@ -111,7 +126,7 @@
 |Videos | videos : how do i replace my bike chain , how to make a pizza , cats - click on tabs for videos images  |
 | Domain  | domain glossary , medicine|fish|education|wildflower database |
 | Conversion | [ 11% of 256.10 ]  [ 2 USD in Euros ]  [ 32C in F ] [ 400 yards in miles ] 9AM in Mountain View what time in London |
-| Google Books  | google books - the sherlock homes |
+| Google Books  | |
 | Google Maps |  google maps , satellite view , google my maps , jewelery | 
 | Google Translate |  google translate river dolphin eng to brazil |
 | Google Scholar |  "machine intelligence" g scholar , "machine intelligence" conference |
@@ -130,250 +145,5 @@
 | G Images | football field ( filter : blue) , Tesla : Face , Photo , clip art , fossils - Image (Filter image results by color ) : Tools - Color |
 ||introduction to accounting book  ,  [ planetary gear diagram ] [ bicycle parts] [ bicycle diagram ] ,  resume |
 ||images : cichlid evolution , machine intelligence diagram , sailing tutorial ,ship sails diagram |
-
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
- 
- 
-
- 
-
-
-
-### Misc
-* Check content google news , web ,  images , shopping , videos ,  open links in new tabs ,  Ctrl F , click home tab ,Duplicate Tab , Pin Tab ,
-* Voice Search  ,  Reverse Image  ,  G Lens , “Wildcard” Suggestions  Autocomplete  ,  Custom Search Engine , Manager Search Engines and site Search
-* Use 10 minutes timer ,  Time range ( 24 hrs , days) ,  food joints 110033 
-* Where terms appear (anywhere , title , text , links , URL ) of the page
-* Domain glossary , Domain dictionary , define term , childhood * obesity ,  site:wikipedia.org domain database  Category
-* domain diagram , domain infograhpic w/ site search ,  youtube videos , context terms , images "electric motor" motorcycle diagram
-* Reddit , social network , major conferences meetup, blogs , QA site math , finance , music ,  shopping - brand names, retailers 
-* TOC of books , g books  ,  G scholar , tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
-* Google Advanced Search , this word or phrase : iphone 15 , Site : https://www.theverge.com
-* Dorks  intitle:index.of?pdf  java complete reference
-* Instagram : #shorts + "instagram story ideas"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
