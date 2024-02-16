@@ -38,6 +38,7 @@
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
 * [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+* [ux wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
 
 **web design**
 * [web design guidelines](https://designsystem.digital.gov/)
