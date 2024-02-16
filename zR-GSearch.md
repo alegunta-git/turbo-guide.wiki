@@ -37,29 +37,32 @@
 * “solar powered air conditioner,”  
 * intitle:2022 laptops for students  ,  macbook pro store:amazon.com 
 
+## Image Search
+* gdpr intitle:infographic OR inurl:infographic
+* Google Images : Sales funnel png , customer relationship management , introduction to accounting book , blue wildflowers henry coe image collection
+* Pinterest : infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram : site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript 
 
-### Vertical Search Engine
+## Social media search
+* Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows #bananas ,  bananas@twitter  @jsavitt
 
-|Topic       | Example      |
---           |  ---          |
-| Google Images | Sales funnel png , customer relationship management , introduction to accounting book , blue wildflowers henry coe image collection|
-| Infographic |pizza  intitle:infographic inurl:infographic ,  gdpr intitle:infographic OR inurl:infographic  |
-| Image Search - Pinterest | infographics  , paris france , architecture , historical photos , art nouveau  |
-| Image Search - Instagram | site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript |
-|Social media search - Twitter |Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments |
-|Social media search - Twitter |shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows #bananas ,  bananas@twitter  @jsavitt |
-| Video Search - Youtube | Filters , Playlists , Shorts , #youtubetipsandtricks ,  allintitle : "beautiful places" |
-|   | google hacks , this year ,short / math tricks , long /  python programming , short , cat chasing mouse , latest songs ,  |
-|   | learn german , channel /  paper tricks , playlist , 1940s passenger trains ,  movies trailers , tom hanks ,movie |
-|News    | top stories <Place> , Latest news  , headlines today |
-|Movies    | movies near me , star wars release date , titanic casts /budget / characters / director |
-|TV Shows  | parks and recreation episodes  , Lyrics , songs by creed ,“avatar songs”  , books by Tom clancy , Full schedules for favorite TV Shows |
-|Health  | “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti |
-|Recipes | naan recipes site:.in |
-|How to queries | outlook tips / outlook tricks,“how to paint a room "/ “repair a flat tire.” / "headache relief.”|
-|Trip Planner | Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, airfare and hotel price  comparisons |
-|Travel | paris destination guide filetype:pdf , "best family vacations" , top things to do in london |
-| | vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels |
+## Video Search
+* Youtube : Filters , Playlists , Shorts , #youtubetipsandtricks ,  allintitle : "beautiful places"
+* google hacks , this year ,short / math tricks , long /  python programming , short , cat chasing mouse , latest songs
+* learn german , channel /  paper tricks , playlist , 1940s passenger trains ,  movies trailers , tom hanks ,movie 
+* parks and recreation episodes  , Lyrics , songs by creed ,“avatar songs”  , Full schedules for favorite TV Shows
+* movies near me , star wars release date , titanic casts /budget / characters / director
+
+## Others
+* News : top stories <Place> , Latest news  , headlines today
+* Health : “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti 
+* Recipes : naan recipes site:.in
+* How to queries : outlook tips / outlook tricks,“how to paint a room "/ “repair a flat tire.” / "headache relief.”
+* Trip Planner : Add "destination" or "vacation" (such as "Europe" or "Bangkok") , 
+* itineraries, weather reports, airfare and hotel price  comparisons 
+* paris destination guide filetype:pdf , "best family vacations" , top things to do in london
+* vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels
 
 
 ## Google Sites
