@@ -2,6 +2,8 @@
 * Sales funnel png , customer relationship management , blue wildflowers henry coe image collection , 
 * gdpr intitle:infographic OR inurl:infographic
 * Reverse Image Search 
+* bathroom redesign ideas , cat gifs , "wild animals" , Education icon 
+* cichlid evolution , machine intelligence diagram , sailing tutorial ,ship sails diagram
 
 ## Pinterest Search
 * Infographics  , paris france , architecture , historical photos , art nouveau 
@@ -9,6 +11,7 @@
 ## Instagram Search
 * site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript 
 * #shorts + "instagram story ideas"
+* google search hacks reel ,  google search hacks instagram , 
 
 ## Social media search
 * Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
@@ -58,6 +61,7 @@
 * Options for diff media : resume (books , web , images , related searches)
 * sagittarria : web images videos news shopping
 * videos search : how do i replace my bike chain , how to make a pizza , cats - click on tabs for videos images
+* how to repair flat tyre , how to paint a room 
 * Reading SERP : Type automatic import licenses ( people also ask) , argentina automatic import license
 * Lateral Browsing : Click command on links 
 * Single Result: Title , URL and Snippet , links into site
@@ -84,57 +88,65 @@
 
 **Part3**
 * Tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
-
+* medical malpractice site:AMA.com
+* define cold , "cold * recovery" , cold glossary , cold database , fish/education/wildflower database
+* [ “machine intelligence” tutorial ] , [ “machine intelligence” review ] , [ “machine intelligence” overview ]
+* “machine intelligence” overview filetype:ppt site:.gov/site:.stanford.edu
+* "artificial intelligence" site:edu syllabus 
+* "machine intelligence" conference
+* cichlid evolution - images , videos , Search for communities; find conference; read proceedings
+* <domain> diagram , machine intelligence diagram 
+* gi : blue wildflowers henry coe image collection/album
+* site:apple.com iphone 4 scratches , field trip forms site:jls.pausd.org
+* polymorphism site:stackoverflow.com , site:stackoverflow.com python print carriage return
+* Do a search that includes context words like
+tutorial, background, how-to in it.
+* filetype:ppt high school geometry tutorial
+* filetype:py regression , filetype:py regression site:github.com
+* milk carton recycling pa
+* bay area resource for teachers
+* hawaii , flights 
+* [ tutorial ] [ lesson ] [ history ] [ summary ]
+* Easter Island statues background ,quadratic equation tutorial, model airplanes how-to
+* cia .gov , wikipedia , reference , about , yt 
+* Google talks OR lectures , nasa new horizons 
+* fugu laws , timerange , japan news range check , presidents 1800.1900 , creative * writing
+* [ major league baseball names ] vs. [ “major league baseball names” ]
 
 ## Search Operator Examples
-* related:amazon.com 
+* related:amazon.com , 
 * Custom Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  
-* 978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) 
-* tip calculator , mortgage calculator , tip for 00 
+* 978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) ,  tip calculator , mortgage calculator 
 * business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 ,  business plan 000000..000000 
-* electronics + distributing market research
-* "inbound marketing" ~professional  ,        algebra ~references , ~behaviroal health
-* top * companies to work for in 2022  
-* "digital marketing news"   "search Marketing guides" ,  "power user guide"    , "direct sales" training 
-* ohio car buyer statistics 2019 ( NOT : statistics ) 
-* intitle:self help books ,  intitle login password  ,  intitle index of mp3  ,  paleo diet intitle:resources inurl:resources 
-* allintitle: best thai food in chicago 
-* inurl:resources  ranking websites startups inurl:guestpost 
-* allinURL:seo competitor research 
-* allintext:inbound marketing conferences 2019 
-* dance classes +jazz , science books +children , "winter jackers for women" ,  travel andaman OR mauritius , dance classes in bangalore
 * digital marketing OR content marketing  , (baseball OR soccer) athletes  ,
-* inbound marketing campaign / healthy snacks / science projects 
+* electronics + distributing market research
+* "inbound marketing" ~professional  , algebra ~references , top * companies to work for in 2022  
+* "digital marketing news"   "search Marketing guides" ,  "power user guide" , "direct sales" training 
+* intitle:self help books ,  intitle login password  ,  intitle index of mp3  ,  paleo diet intitle:resources inurl:resources 
+* allintitle: best thai food in chicago , inurl:ranking websites , allinURL:seo competitor research  , allintext:inbound marketing conferences 2019 
 * filetype:xls "super bowl winners" , tax forms filetype:pdf ,  technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf
-* images - bathroom redesign ideas , images - cat gifs , images "wild animals" , Education icon 
-* google search hacks reel ,  google search hacks instagram , 
-* kg in pound , usd in inr , speed of sound , gravitational constant  
-* r_sun m_sun ln9 log 9 . m_earth ,  convert 5:30 AM GMT to IST”   “convert 1m to cm” , 5.8 feet in m , 
-* employment rate usa , blogging statistics 
-* videos tab - outlook tips , all tab - outlook tricks ,
-* "google search operators" site:kinsta.com , site:makeuseof.com  productivity tips ,  site:filesmoody.com "laptop for students"  , how to get abc site:quora.com 
+* "google search operators" site:kinsta.com , site:makeuseof.com  productivity tips , "laptop for students" , how to get abc site:quora.com 
 * site:nytimes.com college admissions  ,  site:gov immigration statistics.
-* bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com
+
 
 ## Others
 * News : top stories <Place> , Latest news  , headlines today
-* Health : “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti 
-* Recipes : naan recipes site:.in
-* How to queries : outlook tips / outlook tricks,“how to paint a room "/ “repair a flat tire.” / "headache relief.”
-* Trip Planner : Add "destination" or "vacation" (such as "Europe" or "Bangkok") , 
-* itineraries, weather reports, airfare and hotel price  comparisons 
-* paris destination guide filetype:pdf , "best family vacations" , top things to do in london
-* vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels
-* inurl , intitle : Where terms appear (anywhere , title , text , links , URL ) of the page
-* Domain glossary , Domain dictionary , fish database , domain diagram , domain infograhpic w/ site search , context terms 
-* define term , childhood * obesity ,  site:wikipedia.org 
-* youtube videos  ,images "electric motor" motorcycle diagram
-click home tab ,Duplicate Tab , Pin Tab ,
-* Use 10 minutes timer ,  Time range ( 24 hrs , days) , Food joints 110033 
-* Reddit , social network 
-* Major conferences meetup
+* Reddit , social network , Major conferences meetup
 * blogs , QA site math , finance , music 
 * Shopping - brand names, retailers 
+* Health : “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti 
+* Recipes : naan recipes site:.in
+* Trip Planner : Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, airfare and hotel price comparisons 
+* paris destination guide filetype:pdf , "best family vacations" , top things to do in london
+* vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels
+* click home tab ,Duplicate Tab , Pin Tab ,
+* Use 10 minutes timer ,  Time range ( 24 hrs , days) , Food joints 110033 
+* employment rate usa , blogging statistics 
+* ohio car buyer statistics 2019 ( NOT : statistics ) 
+* dance classes +jazz , science books +children , "winter jackers for women" ,  travel andaman OR mauritius , dance classes in bangalore
+* inbound marketing campaign / healthy snacks / science projects 
+* r_sun m_sun ln9 log 9 . m_earth ,  convert 5:30 AM GMT to IST”   “convert 1m to cm” , 5.8 feet in m , 
+* bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com
 
 ## Job Search 
 * Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer
@@ -143,17 +155,16 @@ click home tab ,Duplicate Tab , Pin Tab ,
 * abc jobs site:glassdoor.com | site:glassdoor.com Java Developer interview questions 
 * resume tips intext:summary
 * site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups
+* outlook tips/ tricks ( Videos / ALL)
 
 ## Developer 
 * News : angular 2 announcement 2013..2015 ,  frontend conferences location:DE
+* react hooks after 2020 , most starred github project after:2018 before:2019 |
 * src code : linux command line history examples , bash examples OR programs , filetype:ppt algorithms
 * Tutorials : "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy
-* intitle:learn regular expression regex 
-* related:nginx.com 
-* inurl:unspalsh.com "keyboard" , allurl:javascript patterns |
-* react hooks after 2020 , most starred github project after:2018 before:2019 |
-* site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
-* site:livecodestream.dev machine learning ,  site:makeuseof.com python 
 * "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
 * vim editor * and replace examples , Angular or React , data binding syntax -angularjs , #100daysofcode
+* intitle:learn regular expression regex  , related:nginx.com , allurl:javascript patterns
+* site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
+* site:livecodestream.dev machine learning ,  site:makeuseof.com python 
 * vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do * in python
