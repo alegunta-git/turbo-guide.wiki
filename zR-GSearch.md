@@ -168,3 +168,31 @@ tutorial, background, how-to in it.
 * site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
 * site:livecodestream.dev machine learning ,  site:makeuseof.com python 
 * vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do * in python
+
+
+## Keyword Search 
+Keyword + "top 10 resources"/"top resources" 
+Keyword + "top 10 sites/"top sites" 
+Keyword + "top 10 websites"/"top websites" 
+Keyword + "top 10 articles"/ "top articles" 
+Keyword + "top 10 tools"/"top tools" 
+Keyword + "top 10 web resources"/"top web resources" 
+Keyword + "top 10 internet resources"/"top internet resources' 
+Keyword + "recommended resources"/"suggested resources"
+Keyword + "useful resources"/"interesting resources" 
+Keyword + "favorite resources" 
+Keyword + "recommended sites"/"suggested sites" 
+Keyword + "useful sites"/"interesting sites" 
+Keyword + "recommended websites"/"suggested websites" 
+Keyword + "useful websites"/"interesting websites" 
+Keyword + "useful tools"/"interesting tools" 
+"list of + Keyword + sites" 
+Keyword + "news"/"industry news" 
+Keyword + "whitepapers" 
+Keyword + "videos" 
+Keyword + "podcasts" 
+Keyword + "research" 
+Keyword + site:.edu 
+Keyword + site:.info 
+Keyword + filetype:doc/docx/xls/ppt/pdf 
+Keyword + inurl:links/resources 
