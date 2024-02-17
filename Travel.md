@@ -1,11 +1,8 @@
 
 ## India
-* Gujarat
 * [Guj](https://www.indovacations.net/Gujarat-tour-Package/Best_Gujarat_Tour.htm)
 * [vlog](https://thewanderingcore.com/places-to-see-in-gujarat-itinerary/)
-* Rajasthan
 * [YT Udaipur](https://www.youtube.com/watch?v=L2sMbBtOpA4)
-* Kerala
 * [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
 
 
