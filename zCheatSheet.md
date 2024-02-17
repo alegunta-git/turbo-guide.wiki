@@ -1,11 +1,27 @@
-## Tools
-**JIRA Component**
-* Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
-* Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
-* Implementation : Epics , User Stories , Tasks , Create Filter , 
-* Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
-* Task : add/delete , create sub task , assign task , change status  
-* User Management : Add user to project  , remove user 
+## BSA
+**RML/Reqs Patterns/Visual Models**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram , Report table
+
+**22 Visual models BSA**
+* Activity Diagram , Business Domain Model , Data Flow , Data model ,
+* Evaluation Criteria and Recommendation Summary ,  Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix , Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
+* Scope Model , Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context , Use Case , UI Wireframe
+
+**BSA Qs**
+* SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management 
+* Use case framework , Explain Use cases , User stories and Agile
+* What is change request , How will you handle CR ,  what process modeling 
+* How capture functional reqs , Test Planning/Test Creation / test execution
+
+**Healtcare Domain**
+* GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
+
 
 ## Tech Cheatsheet
 **UI Patterns**
@@ -39,14 +55,24 @@
 * Interactive Content Layers , Maps As Backgrounds ,  Group Friends & Content , Grids , Cards
 * Hidden Information , Empty States , Direct Manipulation of Content & Data , Draggable Objects
 
-**Web2.0**
-* Search , Links , Author , Tags , Signals 
 
 **HTML**
-* Text : Formatting , Section , List(ol,ul,dt) | Links:<a>,href , name , target | Block(div,hr,p) | inline(span,a,img)
-* Img:src,url,alt,align,ht,wt | Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
+* Text :  Formatting , Section , List(ol,ul,dt) , Block(div,hr,p) , inline(span,a,img)
+* Links:<a>,href , name , target 
+* Img:src,url,alt,align,ht,wt 
+* Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
 * Forms(Form,action,method,input,name,value,size,text area, select , options)
+* Web2.0 : Search , Links , Author , Tags , Signals 
 
+
+## Tools
+**JIRA Component**
+* Dashboard : add column scrumboard , JIRA Workflow , jira shortcuts , burndown chart , display due date on board
+* Project : Create Project , Create Sprint , Close sprint , Do Scrum , view previous sprint 
+* Implementation : Epics , User Stories , Tasks , Create Filter , 
+* Issue : Add story points to issue , Change issue type , create custom issue type , bulk change , mention jira issues in comment
+* Task : add/delete , create sub task , assign task , change status  
+* User Management : Add user to project  , remove user 
 
 ## CheatSheet
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
@@ -60,3 +86,5 @@
 * [nginx](https://www.nginx.com/resources/glossary/)
 * [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
 * [bootstrap docs](https://getbootstrap.com/docs/4.0/components/buttons/)
+
+
