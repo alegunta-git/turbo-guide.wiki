@@ -29,30 +29,6 @@
 * “solar powered air conditioner,”  
 * intitle:2022 laptops for students  ,  macbook pro store:amazon.com 
 
-
-
-
-## Others
-* News : top stories <Place> , Latest news  , headlines today
-* Health : “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti 
-* Recipes : naan recipes site:.in
-* How to queries : outlook tips / outlook tricks,“how to paint a room "/ “repair a flat tire.” / "headache relief.”
-* Trip Planner : Add "destination" or "vacation" (such as "Europe" or "Bangkok") , 
-* itineraries, weather reports, airfare and hotel price  comparisons 
-* paris destination guide filetype:pdf , "best family vacations" , top things to do in london
-* vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels
-* inurl , intitle : Where terms appear (anywhere , title , text , links , URL ) of the page
-* Domain glossary , Domain dictionary , fish database , domain diagram , domain infograhpic w/ site search , context terms 
-* define term , childhood * obesity ,  site:wikipedia.org 
-* youtube videos  ,images "electric motor" motorcycle diagram
-click home tab ,Duplicate Tab , Pin Tab ,
-* Use 10 minutes timer ,  Time range ( 24 hrs , days) , Food joints 110033 
-* Reddit , social network 
-* Major conferences meetup
-* blogs , QA site math , finance , music 
-* Shopping - brand names, retailers 
-
-
 ## Google Sites
 * G Search Tabs - Web , Images , Videos ,Shopping , News
 * G Dorks  intitle:index.of?pdf  java complete reference
@@ -66,30 +42,6 @@ click home tab ,Duplicate Tab , Pin Tab ,
 * G Translate
 * G Lens
 * Voice Search
-
-
-## Job Search 
-* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer
-* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
-* Interview Questions , oracle sql queries OR Examples for interviews
-* abc jobs site:glassdoor.com | site:glassdoor.com Java Developer interview questions 
-* resume tips intext:summary
-* site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups
-
-## Developer 
-* News : angular 2 announcement 2013..2015 ,  frontend conferences location:DE
-* src code : linux command line history examples , bash examples OR programs , filetype:ppt algorithms
-* Tutorials : "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy
-* intitle:learn regular expression regex 
-* related:nginx.com 
-* inurl:unspalsh.com "keyboard" , allurl:javascript patterns |
-* react hooks after 2020 , most starred github project after:2018 before:2019 |
-* site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
-* site:livecodestream.dev machine learning ,  site:makeuseof.com python 
-* "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
-* vim editor * and replace examples , Angular or React , data binding syntax -angularjs , #100daysofcode
-* vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do * in python
-
 
 ## G Search Tutorial 
 **Part1**
@@ -134,7 +86,6 @@ click home tab ,Duplicate Tab , Pin Tab ,
 * Tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
 
 
-
 ## Search Operator Examples
 * related:amazon.com 
 * Custom Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  
@@ -164,3 +115,45 @@ click home tab ,Duplicate Tab , Pin Tab ,
 * "google search operators" site:kinsta.com , site:makeuseof.com  productivity tips ,  site:filesmoody.com "laptop for students"  , how to get abc site:quora.com 
 * site:nytimes.com college admissions  ,  site:gov immigration statistics.
 * bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com
+
+## Others
+* News : top stories <Place> , Latest news  , headlines today
+* Health : “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti 
+* Recipes : naan recipes site:.in
+* How to queries : outlook tips / outlook tricks,“how to paint a room "/ “repair a flat tire.” / "headache relief.”
+* Trip Planner : Add "destination" or "vacation" (such as "Europe" or "Bangkok") , 
+* itineraries, weather reports, airfare and hotel price  comparisons 
+* paris destination guide filetype:pdf , "best family vacations" , top things to do in london
+* vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels
+* inurl , intitle : Where terms appear (anywhere , title , text , links , URL ) of the page
+* Domain glossary , Domain dictionary , fish database , domain diagram , domain infograhpic w/ site search , context terms 
+* define term , childhood * obesity ,  site:wikipedia.org 
+* youtube videos  ,images "electric motor" motorcycle diagram
+click home tab ,Duplicate Tab , Pin Tab ,
+* Use 10 minutes timer ,  Time range ( 24 hrs , days) , Food joints 110033 
+* Reddit , social network 
+* Major conferences meetup
+* blogs , QA site math , finance , music 
+* Shopping - brand names, retailers 
+
+## Job Search 
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
+* Interview Questions , oracle sql queries OR Examples for interviews
+* abc jobs site:glassdoor.com | site:glassdoor.com Java Developer interview questions 
+* resume tips intext:summary
+* site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups
+
+## Developer 
+* News : angular 2 announcement 2013..2015 ,  frontend conferences location:DE
+* src code : linux command line history examples , bash examples OR programs , filetype:ppt algorithms
+* Tutorials : "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy
+* intitle:learn regular expression regex 
+* related:nginx.com 
+* inurl:unspalsh.com "keyboard" , allurl:javascript patterns |
+* react hooks after 2020 , most starred github project after:2018 before:2019 |
+* site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
+* site:livecodestream.dev machine learning ,  site:makeuseof.com python 
+* "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
+* vim editor * and replace examples , Angular or React , data binding syntax -angularjs , #100daysofcode
+* vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do * in python
