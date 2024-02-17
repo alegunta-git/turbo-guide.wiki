@@ -1,24 +1,3 @@
-## BSA
-**RML/Reqs Patterns/Visual Models**
-* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
-* People : Org Chart , Process Flow , Use Case , Roles & Permission 
-* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
-* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram , Report table
-
-**22 Visual models BSA**
-* Activity Diagram , Business Domain Model ,  Competitive Comparison Matrix , Data Flow , Data model ,
-* Evaluation Criteria and Recommendation Summary , Feature Brainstorming Mind Map , Feature Matrix , Feature Prioritization and Stakeholder Matrix , 
-* Feature Road map ,Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
-* Scope Model , Stakeholder Map , SWOT Analysis , System Architecture , System Context , Use Case , UI Wireframe
-
-**BSA Qs**
-* SOW , BRD , JAD , Explain Prototyping /Traceability/Change Management , What Use case framework , Explain Use cases , User stories and Agile
-* What is change request , How will you handle CR ,  what process modeling , How capture functional reqs , Test Planning/Test Creation / test execution
-
-**Healtcare Domain**
-* GMP ,GCP , GLP , GMP , Regulatory Influences : Gclp cap/clia iso15189 Nys hgrac eu ctr ivdr 
-
-
 ## Applications
 **Devices**
 * PC : Dell , Lenovo , HP , Acer , ASUS , Mac 
