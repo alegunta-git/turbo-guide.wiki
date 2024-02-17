@@ -112,25 +112,6 @@
 * [CSE syllabus](https://www.cs.washington.edu/education/courses)
 
 
-## Travel 
-**India**
-* [YT visa2explre Udaipur](https://www.youtube.com/watch?v=L2sMbBtOpA4)
-* [Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
-* [India agenda](https://soultravelindia.com/best-places-to-visit-india-month/)
-* [Guj](https://www.indovacations.net/Gujarat-tour-Package/Best_Gujarat_Tour.htm)
-* [vlog](https://thewanderingcore.com/places-to-see-in-gujarat-itinerary/)
-* [India 30](https://www.tourmyindia.com/blog/top-places-in-india-that-every-tourist-must-visit/)
-* [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
-* [beginner guide to boarding](https://www.youtube.com/watch?v=4e8MROIlEnU&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=8&pp=gAQBiAQB)
-
-**Abroad**
-* [Travel tips](https://www.beontheroad.com/p/travel-tips.html)
-* [Life in USA](https://www.lifeintheusa.com/)
-* [USA travel guide](https://www.fodors.com/world/north-america/usa)
-* [USA vlog](https://www.youtube.com/watch?v=ljoO7CSGb8k&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=7&pp=gAQBiAQB)
-* [Japan](https://www.japan-zone.com/new/accommodation.shtml)
-* [Japan vlog](https://www.youtube.com/watch?v=FhDS4oP-HoM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=6&pp=gAQBiAQB)
-* [Italy trip](https://www.contiki.com/en-sg/tours/simply-italy?gclid=Cj0KCQjw-pyqBhDmARIsAKd9XIOmBMYIrsqsEvPrTNW3X2r9mVHmCwvYtRVdRggM-Af7E_FsSv0CPc8aAoCgEALw_wcB&gclsrc=aw.ds)
 
 ## Others
 * [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
