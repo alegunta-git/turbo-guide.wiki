@@ -1,47 +1,14 @@
-
-## Search Operator Examples
-* related:amazon.com 
-* Custom Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  
-* 978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) 
-* tip calculator , mortgage calculator , tip for 00 
-* business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 ,  business plan 000000..000000 
-* electronics + distributing market research
-* "inbound marketing" ~professional  ,        algebra ~references , ~behaviroal health
-* top * companies to work for in 2022  
-* "digital marketing news"   "search Marketing guides" ,  "power user guide"    , "direct sales" training 
-* ohio car buyer statistics 2019 ( NOT : statistics ) 
-* intitle:self help books ,  intitle login password  ,  intitle index of mp3  ,  paleo diet intitle:resources inurl:resources 
-* allintitle: best thai food in chicago 
-* inurl:resources  ranking websites startups inurl:guestpost 
-* allinURL:seo competitor research 
-* allintext:inbound marketing conferences 2019 
-* dance classes +jazz , science books +children , "winter jackers for women" ,  travel andaman OR mauritius , dance classes in bangalore
-* digital marketing OR content marketing  , (baseball OR soccer) athletes  ,
-* inbound marketing campaign / healthy snacks / science projects 
-* filetype:xls "super bowl winners" , tax forms filetype:pdf ,  technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf
-* images - bathroom redesign ideas , images - cat gifs , images "wild animals" , Education icon 
-* google search hacks reel ,  google search hacks instagram , solve rhombus 
-* kg in pound , usd in inr , speed of sound , gravitational constant  
-* r_sun m_sun ln9 log 9 . m_earth ,  convert 5:30 AM GMT to IST”   “convert 1m to cm” , 5.8 feet in m , 
-* employment rate usa , blogging statistics 
-* videos tab - outlook tips , all tab - outlook tricks ,
-* "google search operators" site:kinsta.com , site:makeuseof.com  productivity tips ,  site:filesmoody.com "laptop for students"  , how to get abc site:quora.com 
-* site:nytimes.com college admissions  ,  site:gov immigration statistics.
-* bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com
-
-## Shopping
-* bathroom redesign ideas  ,  google pixel 3 review
-* samsung phone 15000..20000  ,  "circular knitting needles" 
-* ifb customer service number , 
-* new york times best sellers , favorite * book 
-* “solar powered air conditioner,”  
-* intitle:2022 laptops for students  ,  macbook pro store:amazon.com 
-
-## Image Search
+## Google Image Search
+* Sales funnel png , customer relationship management , blue wildflowers henry coe image collection , 
 * gdpr intitle:infographic OR inurl:infographic
-* Google Images : Sales funnel png , customer relationship management , introduction to accounting book , blue wildflowers henry coe image collection
-* Pinterest : infographics  , paris france , architecture , historical photos , art nouveau 
-* Instagram : site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript 
+* Reverse Image Search 
+
+## Pinterest Search
+* Infographics  , paris france , architecture , historical photos , art nouveau 
+
+## Instagram Search
+* site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript 
+* #shorts + "instagram story ideas"
 
 ## Social media search
 * Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
@@ -54,6 +21,17 @@
 * parks and recreation episodes  , Lyrics , songs by creed ,“avatar songs”  , Full schedules for favorite TV Shows
 * movies near me , star wars release date , titanic casts /budget / characters / director
 
+## Shopping
+* bathroom redesign ideas  ,  google pixel 3 review
+* samsung phone 15000..20000  ,  "circular knitting needles" 
+* ifb customer service number , 
+* new york times best sellers , favorite * book 
+* “solar powered air conditioner,”  
+* intitle:2022 laptops for students  ,  macbook pro store:amazon.com 
+
+
+
+
 ## Others
 * News : top stories <Place> , Latest news  , headlines today
 * Health : “headache relief”  , list of essential oils for colds  ,  nutrition orange  , calories banana , cheeseburger vs spaghetti 
@@ -63,6 +41,16 @@
 * itineraries, weather reports, airfare and hotel price  comparisons 
 * paris destination guide filetype:pdf , "best family vacations" , top things to do in london
 * vacation package "usa"  discount or deal -cruise , new york map  / population / weather , Chicago attractions / events / hotels
+* inurl , intitle : Where terms appear (anywhere , title , text , links , URL ) of the page
+* Domain glossary , Domain dictionary , fish database , domain diagram , domain infograhpic w/ site search , context terms 
+* define term , childhood * obesity ,  site:wikipedia.org 
+* youtube videos  ,images "electric motor" motorcycle diagram
+click home tab ,Duplicate Tab , Pin Tab ,
+* Use 10 minutes timer ,  Time range ( 24 hrs , days) , Food joints 110033 
+* Reddit , social network 
+* Major conferences meetup
+* blogs , QA site math , finance , music 
+* Shopping - brand names, retailers 
 
 
 ## Google Sites
@@ -74,23 +62,10 @@
 * G Maps : travel , buildings , floor plans , 
 * G Books : google books - the sherlock homes , TOC of books 
 * G Scholar :  Journals , Patents , Conf Papers 
-* Tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
 * G Patents 
 * G Translate
-* Reverse Image Searhc
 * G Lens
 * Voice Search
-* inurl , intitle : Where terms appear (anywhere , title , text , links , URL ) of the page
-* Domain glossary , Domain dictionary , fish database , domain diagram , domain infograhpic w/ site search , context terms 
-* define term , childhood * obesity ,  site:wikipedia.org 
-* youtube videos  ,images "electric motor" motorcycle diagram
-* open links in new tabs ,  Ctrl F , click home tab ,Duplicate Tab , Pin Tab ,
-* Use 10 minutes timer ,  Time range ( 24 hrs , days) , Food joints 110033 
-* Reddit , social network 
-* Major conferences meetup
-* blogs , QA site math , finance , music 
-* Shopping - brand names, retailers 
-* Instagram : #shorts + "instagram story ideas"
 
 
 ## Job Search 
@@ -118,42 +93,74 @@
 
 ## G Search Tutorial 
 **Part1**
-gi : fossils , filter by color , check for topics at top level 
-gi : tesla 
-gi : football field , filter by blue color 
-gi : tesla coil
-gi : introduction to accounting book
-Queries: short, to the point, important words , old city san francisco bay
-QA : how long is the mississippi river in km , diameter of earth 
-Word Order Matters : [who] , [a who] , [the who] , blue sky , sky blue
-#hashtag @dmrusell
-Find Text web page Ctrl F 
-Sagittaria , suggestions as you type 
-Monitor incremental results orange,oranges,oranges book , "related searches"
-Define remittance , hdmi , pwned , gis 
-Options for diff media : resume (books , web , images , related searches)
-sagittarria : web images videos news shopping
-videos search : how do i replace my bike chain , how to make a pizza , cats - click on tabs for videos images
-Reading SERP : Type automatic import licenses ( people also ask) 
-Lateral Browsing : Click command on links 
-Single Result: Title , URL and Snippet , links into site
-Image Carousel : how many cat breeds are there
-Cats - Images , videos , google patents , g scholar
-site operator : tesla coild | tesla coil site:stanford.edu (filter results) |  mariculture site:.gov
-lewis and clark expedition filetype:kml | 
-california condor filetype:pdf 
-list of birds filetype:dat OR filetype:csv
-salsa recipe -dancing -tomatoes , tesla coil -circuits
-“tesla coil” OR “jacobs ladder”
-site:stanford.edu “coral bleaching” intext:geophysics 
+* gi Tesla : Face , Photo , clip art , fossils - Image (Filter image results by color ) : Tools - Color
+* gi : football field , filter by blue color | tesla coil | introduction to accounting book
+* Queries: short, to the point, important words , old city san francisco bay
+* QA : how long is the mississippi river in km , diameter of earth 
+* Word Order Matters : [who] , [a who] , [the who] , blue sky , sky blue
+* #hashtag @dmrusell
+* Find Text web page Ctrl F 
+* Sagittaria , suggestions as you type 
+* Monitor incremental results orange,oranges,oranges book , "related searches"
+* Define remittance , hdmi , pwned , gis 
+* Options for diff media : resume (books , web , images , related searches)
+* sagittarria : web images videos news shopping
+* videos search : how do i replace my bike chain , how to make a pizza , cats - click on tabs for videos images
+* Reading SERP : Type automatic import licenses ( people also ask) , argentina automatic import license
+* Lateral Browsing : Click command on links 
+* Single Result: Title , URL and Snippet , links into site
+* Image Carousel : how many cat breeds are there
+* Cats - Images , videos , google patents , g scholar
+* site operator : tesla coild | tesla coil site:stanford.edu (filter results) |  mariculture site:.gov
+* lewis and clark expedition filetype:kml | 
+* california condor filetype:pdf 
+* list of birds filetype:dat OR filetype:csv
+* salsa recipe -dancing -tomatoes , tesla coil -circuits
+* “tesla coil” OR “jacobs ladder”
+* site:stanford.edu “coral bleaching” intext:geophysics 
+
+**Part2**
+* Circumference of the earth? , How many countries are there? ,  What is the longest river?
+* g books: the complete book of sherlock homes 
+* "zagat.com" , who owns zagat.com , daniel m russell , reviews "space.com" 
+* gi [ planetary gear diagram ] [ bicycle parts] [ bicycle diagram ] 
+* weather delhi , [ 11% of 256.10 ] [ 2 USD in Euros ] [ 32C in F ] [ 400 yards in miles ] 9AM in Mountain View what time in London
+* capital of Mongolia , time in Singapore , UA 2 , 4+5/3
+* area of a circle ,solve rhombus , gravitational constant , m_earth , r_jupiter , population of japan
+* google translate river dolphin eng to brazil
+
+
+**Part3**
+* Tutorials and lessons [domain] tutorial , lesson , seminar , training , lecture
 
 
 
-
-
-
-
-
-
-
-
+## Search Operator Examples
+* related:amazon.com 
+* Custom Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  
+* 978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) 
+* tip calculator , mortgage calculator , tip for 00 
+* business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 ,  business plan 000000..000000 
+* electronics + distributing market research
+* "inbound marketing" ~professional  ,        algebra ~references , ~behaviroal health
+* top * companies to work for in 2022  
+* "digital marketing news"   "search Marketing guides" ,  "power user guide"    , "direct sales" training 
+* ohio car buyer statistics 2019 ( NOT : statistics ) 
+* intitle:self help books ,  intitle login password  ,  intitle index of mp3  ,  paleo diet intitle:resources inurl:resources 
+* allintitle: best thai food in chicago 
+* inurl:resources  ranking websites startups inurl:guestpost 
+* allinURL:seo competitor research 
+* allintext:inbound marketing conferences 2019 
+* dance classes +jazz , science books +children , "winter jackers for women" ,  travel andaman OR mauritius , dance classes in bangalore
+* digital marketing OR content marketing  , (baseball OR soccer) athletes  ,
+* inbound marketing campaign / healthy snacks / science projects 
+* filetype:xls "super bowl winners" , tax forms filetype:pdf ,  technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf
+* images - bathroom redesign ideas , images - cat gifs , images "wild animals" , Education icon 
+* google search hacks reel ,  google search hacks instagram , 
+* kg in pound , usd in inr , speed of sound , gravitational constant  
+* r_sun m_sun ln9 log 9 . m_earth ,  convert 5:30 AM GMT to IST”   “convert 1m to cm” , 5.8 feet in m , 
+* employment rate usa , blogging statistics 
+* videos tab - outlook tips , all tab - outlook tricks ,
+* "google search operators" site:kinsta.com , site:makeuseof.com  productivity tips ,  site:filesmoody.com "laptop for students"  , how to get abc site:quora.com 
+* site:nytimes.com college admissions  ,  site:gov immigration statistics.
+* bikes site:.in  ,  einstein site:.edu , "fairy tales" site:www.appuseries.com
