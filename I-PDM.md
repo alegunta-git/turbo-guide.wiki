@@ -44,7 +44,10 @@
 * [web design guidelines](https://designsystem.digital.gov/)
 * [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 * [web style guide](https://webstyleguide.com/wsg3/index.html)
+
+**html**
 * [html](https://schoolsofweb.com/category/html-for-beginners/)
+* [html tags*](https://www.tutorialstonight.com/html-tags-list-with-examples)
 
 **UI**
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
