@@ -81,6 +81,7 @@
 * User Management : Add user to project  , remove user 
 
 ## CheatSheet
+* [ui patterns list](https://design.mindsphere.io/patterns/button.html)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 * [html dom](https://www.geeksforgeeks.org/dom-document-object-model/)
 * [HTML](https://htmlcheatsheet.com/)
