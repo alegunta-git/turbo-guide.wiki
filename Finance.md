@@ -1,22 +1,9 @@
-
-**P Finance**
-**Core Items**
-* E Fund ( 3 to 6 month living expenses) 
-* Insurance : Life / Health / 2w and 4w 
+**Investments**
 * Debt : FD and RD 
 * Debt : EPF , PPF, POMIS , NSC 
 * Others : Real Estate and Gold 
 * Mutual Fund : MF(SIP) , ELSS ,Stocks / Portfolio
 * Plans : Will , Tax , Investment , Estate
-
-
-
-**Lets talk money - monika H**
-* Budget(living costs) , Build eff. Cash flow (inflow and outflows) , 3 buckets - income/savings/spending , mental accounting 
-* Banks - Loans (10-18%) Savings (4%) , online banking and investing tools , 3m spending pattern , CC debt 36% , RD % , 
-* Living costs 45-50%  take home income , EMI 25-30% , Savings 15-20% 
-* Emergency fund ( 6m , Double Income No dependent 3m , Single Income dependent parents 1y m ,ultra short term / conservative hyb MF)
-
 
 **Thumb Rules**
 * [10 Fin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
