@@ -223,15 +223,10 @@ tutorial, background, how-to in it.
 * Keyword + "top 10 websites"/"top websites" 
 * Keyword + "top 10 articles"/ "top articles" 
 * Keyword + "top 10 tools"/"top tools" 
-* Keyword + "top 10 web resources"/"top web resources" 
-* Keyword + "top 10 internet resources"/"top internet resources' 
-* Keyword + "recommended resources"/"suggested resources"
+* Keyword + "recommended resources"/"suggested resources"/"favorite resources"
 * Keyword + "useful resources"/"interesting resources" 
-* Keyword + "favorite resources" 
 * Keyword + "recommended sites"/"suggested sites" 
 * Keyword + "useful sites"/"interesting sites" 
-* Keyword + "recommended websites"/"suggested websites" 
-* Keyword + "useful websites"/"interesting websites" 
 * Keyword + "useful tools"/"interesting tools" 
 * "list of + Keyword + sites" 
 * Keyword + "news"/"industry news" 
@@ -239,7 +234,15 @@ tutorial, background, how-to in it.
 * Keyword + "videos" 
 * Keyword + "podcasts" 
 * Keyword + "research" 
-* Keyword + site:.edu 
-* Keyword + site:.info 
+* Keyword + site:.edu , Keyword + site:.info 
 * Keyword + filetype:doc/docx/xls/ppt/pdf 
 * Keyword + inurl:links/resources 
+* seo top 10 resources/ seo top resources
+* seo recommended resources/"seo suggested resources"
+* search marketing useful sites / search marketing interesting sites
+* Content Marketing "guide"
+* list of seo sites
+* social media marketing news 
+* 
+
+
