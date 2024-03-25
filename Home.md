@@ -11,13 +11,12 @@ BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
 * Magento user guide 
 * DSA ( Crack Coding Interview , t20 patterns )
 
-## Done
 * P Finance : AWS fin maraton ,  IMS material , NISM IA(2) , xls fin , MF MH , MF - Dhirendra
 * Tech : Devops yt pl  , Sys Design (Vol1 , Vol2)
 * PDM : UI Patterns ( web and mobile) , DB models 
 * SQL : cert guide , 2 mocks
 
-
+## R1 UPSC
 | R1        | Book                                       | Date | Status | Comments |
 |-----------|--------------------------------------------|------|--------|----------|
 | Basics    | NCERT 6-10                                 | Dec  | Done   |          |
@@ -28,6 +27,8 @@ BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
 |           | Int Security , DM                          | Jan  | Done   |          |
 |           | Environment PM IAS                         | Jan  | Done   |          |
 |           | Eco Mind map                               |      | TBD    |          |
+
+
 
 
 ## P Finance
