@@ -38,12 +38,14 @@ BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
 | MF       | Dhirendra       | Mar    | Done     |            |
 | MF       | Monika H        |        |          |            |
 
+
 |          | Book            | Date   | Status   | Comments   |
 | -------- | --------------- | ------ | -------- | ---------- |
-| Cert     | NCFM 6          |        |          |            |
-| Cert     | NISM MF 2       |        |          |            |
-| Cert     | NISM RA 2       |        |          |            |
-| Cert     | NISM IA 2 Old   |        |          |            |
+| Cert     | NCFM 6          | Dec    | Done     |            |
+| Cert     | NISM MF 2       | Dec    | Done     |            |
+| Cert     | NISM RA 2       | Dec    | Done     |            |
+| Cert     | NISM IA 2 Old   |        |          | TBD         |
+
 
 |       | Book            | Date | Status | Comments |
 |-------|-----------------|------|--------|----------|
@@ -56,4 +58,11 @@ BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
 | xls   | Case 3          |      |        |          |
 
 
+|     | Book       | Date | Status | Comments |
+|-----|------------|------|--------|----------|
+| ETW | Learn it   |      |        |          |
+| ETW | Qs         |      |        |          |
+| ETW | UmaS       |      |        |          |
+| ETW | Dhirendra  |      |        |          |
+| ETW | MF         |      |        |          |
 
