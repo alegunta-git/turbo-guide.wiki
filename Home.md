@@ -1,20 +1,6 @@
 Welcome to the turbo-guide wiki!  
 
 * To learn : Issue tree - mck deck - WBS - Roadmap - Fin modelling
-BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
-* PM : WBS , Prcl Estimation 
-* API Docs
-* Google Search : Dr Russell , SEO basics 
-* Excel : fin m1 , fin m2 , inside out , data a/s 
-* PPT bible , Mck deck pdf
-* JIRA yt pl 
-* Magento user guide 
-* DSA ( Crack Coding Interview , t20 patterns )
-
-* P Finance : AWS fin maraton ,  IMS material , NISM IA(2) , xls fin , MF MH , MF - Dhirendra
-* Tech : Devops yt pl  , Sys Design (Vol1 , Vol2)
-* PDM : UI Patterns ( web and mobile) , DB models 
-* SQL : cert guide , 2 mocks
 
 ## R1 UPSC
 | R1        | Book                                       | Date | Status | Comments |
@@ -28,6 +14,30 @@ BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
 |           | Environment PM IAS                         | Jan  | Done   |          |
 |           | Eco Mind map                               |      | TBD    |          |
 
+## R2 PDM Tech
+|      | Book       | Date | Status | Comments |
+|------|------------|------|--------|----------|
+| NP++ | yt pl      |      |        |          |
+| SQL  | cert guide | Feb  | Done   |          |
+|      | mocks 2    | Feb  | Done   |          |
+
+## R3 PDM Handson
+* UI Patterns ( web and mobile) 
+* DB models 
+* IA 
+* Press release
+
+## R4 BSA
+* Reqs Patterns - core items practice
+* Tell Stories 
+* Use Case : Grokking ooad 
+* User Stories : mountain goat 
+
+## R4 PM
+* WBS , Estimation
+* Anti Patterns
+* 300 qs 
+* Tech PM qs
 
 
 
