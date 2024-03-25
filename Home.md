@@ -11,11 +11,21 @@ Welcome to the turbo-guide wiki!
 * Magento user guide 
 * DSA ( Crack Coding Interview , t20 patterns )
 
+
+| R1        | Book                                       | Date | Status | Comments |
+|-----------|--------------------------------------------|------|--------|----------|
+|           | NCERT 6-10                                 | Dec  | Done   |          |
+| Core      | Polity(Laksmikanth/COI) , Economy (Sanjiv) | Jan  | Done   |          |
+|           | Geography (India ,World - Majid)           | Jan  | Done   |          |
+|           | IR ( Pavneet)                              |      |        |          |
+| yt videos | Art and C , Sci and tech                   | Jan  | Done   |          |
+|           | Int Security , DM                          | Jan  | Done   |          |
+|           | Environment PM IAS                         | Jan  | Done   |          |
+|           | Eco Mind map                               |      | TBD    |          |
+
+
 ## Done
-* UPSC : Core Subjects : Polity(Laksmikanth/COI) , Economy (Sanjiv) , Geography (India ,World - Majid) , IR ( Pavneet)
-* UPSC : Art and C , Int Security , Sci and tech , DM , Environment
 * P Finance : AWS fin maraton ,  IMS material , NISM IA(2) , xls fin , MF MH , MF - Dhirendra
 * Tech : Devops yt pl  , Sys Design (Vol1 , Vol2)
 * PDM : UI Patterns ( web and mobile) , DB models 
 * SQL : cert guide , 2 mocks
-
