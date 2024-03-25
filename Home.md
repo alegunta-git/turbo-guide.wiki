@@ -14,7 +14,7 @@ Welcome to the turbo-guide wiki!
 
 | R1        | Book                                       | Date | Status | Comments |
 |-----------|--------------------------------------------|------|--------|----------|
-|           | NCERT 6-10                                 | Dec  | Done   |          |
+| Basics    | NCERT 6-10                                 | Dec  | Done   |          |
 | Core      | Polity(Laksmikanth/COI) , Economy (Sanjiv) | Jan  | Done   |          |
 |           | Geography (India ,World - Majid)           | Jan  | Done   |          |
 |           | IR ( Pavneet)                              |      |        |          |
