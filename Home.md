@@ -1,7 +1,7 @@
 Welcome to the turbo-guide wiki!  
 
-## Wish List
-* BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
+* To learn : Issue tree - mck deck - WBS - Roadmap - Fin modelling
+BSA : Reqs Patterns , Grokking ooad use case , user stories , tell stories
 * PM : WBS , Prcl Estimation 
 * API Docs
 * Google Search : Dr Russell , SEO basics 
@@ -10,6 +10,12 @@ Welcome to the turbo-guide wiki!
 * JIRA yt pl 
 * Magento user guide 
 * DSA ( Crack Coding Interview , t20 patterns )
+
+## Done
+* P Finance : AWS fin maraton ,  IMS material , NISM IA(2) , xls fin , MF MH , MF - Dhirendra
+* Tech : Devops yt pl  , Sys Design (Vol1 , Vol2)
+* PDM : UI Patterns ( web and mobile) , DB models 
+* SQL : cert guide , 2 mocks
 
 
 | R1        | Book                                       | Date | Status | Comments |
@@ -24,8 +30,30 @@ Welcome to the turbo-guide wiki!
 |           | Eco Mind map                               |      | TBD    |          |
 
 
-## Done
-* P Finance : AWS fin maraton ,  IMS material , NISM IA(2) , xls fin , MF MH , MF - Dhirendra
-* Tech : Devops yt pl  , Sys Design (Vol1 , Vol2)
-* PDM : UI Patterns ( web and mobile) , DB models 
-* SQL : cert guide , 2 mocks
+## P Finance
+|          | Book            | Date   | Status   | Comments   |
+|----------|-----------------|--------|----------|------------|
+| Basics   | Monika H        | Feb    | Done     |            |
+| Basics   | Fin Marathon    | Feb    | Done     |            |
+| MF       | Dhirendra       | Mar    | Done     |            |
+| MF       | Monika H        |        |          |            |
+
+|          | Book            | Date   | Status   | Comments   |
+| -------- | --------------- | ------ | -------- | ---------- |
+| Cert     | NCFM 6          |        |          |            |
+| Cert     | NISM MF 2       |        |          |            |
+| Cert     | NISM RA 2       |        |          |            |
+| Cert     | NISM IA 2 Old   |        |          |            |
+
+|       | Book            | Date | Status | Comments |
+|-------|-----------------|------|--------|----------|
+| P Fin | Prasanna        |      |        |          |
+| P Fin | IMS             |      |        |          |
+| xls   | xls fin         |      |        |          |
+| xls   | Rungta /TVM set |      |        |          |
+| xls   | NISM pbm        |      |        |          |
+| xls   | Madhu           |      |        |          |
+| xls   | Case 3          |      |        |          |
+
+
+
