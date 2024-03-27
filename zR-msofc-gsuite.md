@@ -72,16 +72,21 @@
 
 ## Browser   
 **Chrome**
-* Address Bar : Use Icons on Menu Bar for copy paste
-* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
 * Zoom :Make Text Smaller , larger , Full Screen
 * Edit : Cut , Copy, Paste / Find : More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
+* Tabs : New Tab , New Window , Incognito Window , Reload
 * Tabs : Pin , Mute Site , Close , Close tabs to the right , New Tab , New Window , Incognito Window , Reload
+
 * Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
 * Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
 * Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar ) / Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
 * History , Downloads / Cast  : Looking for devices
-* Settings(Autofill , Privacy & Security ,Appearance ,SearchE, Default Browser , OnStartup,Lang, Downloads ,Accessibility , System , Reset and Clean-up , WebStore , Extensions)
+* Settings : Autofill , Privacy & Security , Appearance ,SearchEngine 
+* Search : Default Browser , OnStartup, Lang, Downloads ,Accessibility 
+* Search : System , Reset and Clean-up , WebStore , Extensions)
+* Address Bar : Use Icons on Menu Bar for copy paste
+* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
+
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
