@@ -1,15 +1,19 @@
 ## BSA
 **RML/Reqs Patterns/Visual Models**
-* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* Objectives : Business Objectives , Objective Chain , KPI 
+* Objectives : Feature Tree , Reqs Mapping Matrix 
 * People : Org Chart , Process Flow , Use Case , Roles & Permission 
-* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Systems : Ecosystem , System Flow , UI Flow , Display-Action-Response 
+* Systems : Decision Table , Decision Tree , System Interface
 * Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram , Report table
 
 **22 Visual models BSA**
 * Activity Diagram , Business Domain Model , Data Flow , Data model ,
 * Evaluation Criteria and Recommendation Summary ,  Competitive Comparison Matrix
-* Feature Brainstorming Mind Map , Feature Matrix , Feature Prioritization and Stakeholder Matrix , Feature Road map 
-* Navigation Map , org Chart , Performance Report , Process Flow ,  Process Improvement Progress Report 
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Navigation Map , org Chart , Performance Report 
+* Process Flow ,  Process Improvement Progress Report 
 * Scope Model , Stakeholder Map , SWOT Analysis 
 * System Architecture , System Context , Use Case , UI Wireframe
 
