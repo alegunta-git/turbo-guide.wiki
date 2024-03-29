@@ -2,7 +2,7 @@ Welcome to the turbo-guide wiki!
 
 ## R2 PDM Tech
 * NP++ - yt pl 
-* SQL - Cert guide , Done (Feb)
+* _SQL - Cert guide , Done (Feb)_
 * SQL - 2 mocks , Done (Feb)
 
 ## R3 PDM Handson
