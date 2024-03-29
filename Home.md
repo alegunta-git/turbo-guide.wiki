@@ -2,16 +2,8 @@ Welcome to the turbo-guide wiki!
 
 ## R2 PDM Tech
 * NP++ - yt pl 
-* _SQL - Cert guide , Done (Feb)_
-* SQL - 2 mocks , Done (Feb)
-
-## R3 PDM Handson
-* Design - FE ( UI Patterns web and mobile) , Revision
-* Design - BE - DB models 
-* Design - OOAD (Case study booch)
-* Design - API spec
-* Design - DP 
-* Design - mobile (IOS , Android)
+* _SQL - Cert guide , Feb 1d_
+* _SQL - 2 mocks , Feb 2d_
 
 ## R4 BSA
 * Reqs Patterns - core items practice
@@ -22,7 +14,8 @@ Welcome to the turbo-guide wiki!
 * WBS
 * Roadmap
 * Estimation 
-* MS Project , Planview
+* MS Project 
+* Planview
 
 ## R5 Tools Search
 * Google Search - Dr Russell , Revision
@@ -44,6 +37,14 @@ Welcome to the turbo-guide wiki!
 * DSA : Crack Coding Interview 
 * DSA : t20 patterns
 
+
+* Design - FE ( UI Patterns web and mobile) , Revision
+* Design - BE - DB models 
+* Design - OOAD (Case study booch)
+* Design - API spec
+* Design - DP 
+* Design - mobile (IOS , Android)
+
 ## P Finance 
 ### Basics
 * Monika H , Done(feb)
@@ -52,8 +53,8 @@ Welcome to the turbo-guide wiki!
 * Monika , TBD
 
 ### Cert
-* NCFM 6 , Done (Dec)
-* NISM MF 2 , RA 2 , Done (Dec)
+* NCFM 6 , Dec wk
+* _NISM MF 2 , RA 2 , Dec 3d_
 * NISM IA Old 2 bks , TBD
 
 ### ETW
