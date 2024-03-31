@@ -30,18 +30,18 @@ _R6 Agile Design_
 * Design - BE (DB models)
 * Design - API spec
 
-### P Finance
+_R8 P Finance_
 * Basics : Monika , TBD
 * Cert : NISM IA Old 2 bks , TBD
 
-_ETW_
+_R8 ETW_
 * Qs
 * MF
 * UmaS
 * Dhirendra
 * Learn it
 
-### Problem Set
+_R8 Problem Set_
 * xls fin                     
 * Rungta /TVM set             
 * Prasanna                    
