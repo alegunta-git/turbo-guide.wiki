@@ -1,5 +1,7 @@
 Welcome to the turbo-guide wiki!  
 
+Design patterns : p88
+
 ## Backlog Reading
 _R2 PDM Tools_
 * NP++ - yt pl 
