@@ -164,6 +164,7 @@
 *  Food  :  McDonalds , Ubereats , DoorDash , Starbucks , Grab , Zomato, Swiggy , Foodpanda                                        
 *  Travel : Ola , Rapido , G Maps , Uber , Where is my Train , FlightRadar24 
 *  Travel : Redbus ,porter , booking.com , Airbnb , G earth , inDrive , AutoNavi 
+* Easy Telugu typing
 
 **Programmer Sites**
 * Rem axiom: "good coders code, great coders reuse."
