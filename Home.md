@@ -6,6 +6,7 @@ _R2 PDM Tools_
 
 _R4 BSA_
 * User Stories - mountain goat 
+* Test scenarios
 
 _R4 PM_
 * WBS
@@ -29,25 +30,22 @@ _R6 Agile Design_
 * Design - BE (DB models)
 * Design - API spec
 
-_P Finance_ 
-### Basics
-* Monika , TBD
+### P Finance
+* Basics : Monika , TBD
+* Cert : NISM IA Old 2 bks , TBD
 
-### Cert
-* NISM IA Old 2 bks , TBD
-
-### ETW
-* Learn it
+_ETW_
 * Qs
+* MF
 * UmaS
 * Dhirendra
-* MF
+* Learn it
 
 ### Problem Set
-* Prasanna                    
-* IMS                         
 * xls fin                     
 * Rungta /TVM set             
+* Prasanna                    
+* IMS                         
 * NISM pbm                    
 * Madhu                       
 * Case 3           
@@ -71,8 +69,9 @@ _R2 PDM Tools_
 * SQL - 2 mocks , Feb 2d
 
 _R4 BSA_
-* Reqs Patterns , Mar 2d , Prac End of Chapter pbms
-* Use Case - Grokking ooad , Mar 2d , Prac Use Case
+* Reqs Patterns , Mar 2d , TBD : eoc pbm set
+* Tell Stories
+* Use Case - Grk ooad , Mar 2d , TBD : Use Case
 
 _R5 Tools Search_
 * Google Search - Dr Russell , Feb 1 wk , rvsn
@@ -94,7 +93,7 @@ _R8 P Fin basics_
 _R8 P Fin Cert_
 * NCFM 6 , Dec 1wk
 * NISM MF 2 , Dec 2d 
-* NISM  RA 2 , Dec 3d
+* NISM RA 2 , Dec 3d
 
 _Misc_
 * Eat that frog
