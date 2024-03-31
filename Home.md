@@ -64,6 +64,7 @@ _R1 UPSC_
 * yt videos ,  Int Security , DM , Jan 2d
 * yt videos ,Environment PM IAS  , Jan 2d 
 * yt videos , Eco Mind map ,TBD
+* upsc prep : upsc files , pavneet , common mistakes , r prasad
 
 _R2 PDM Tools_
 * SQL - Cert guide , Feb 1d
