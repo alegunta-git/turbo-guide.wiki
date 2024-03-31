@@ -1,51 +1,37 @@
 Welcome to the turbo-guide wiki!  
 
-## R2 PDM Tech
+## Backlog Reading
+_R2 PDM Tools_
 * NP++ - yt pl 
-* _SQL - Cert guide , Feb 1d_
-* _SQL - 2 mocks , Feb 2d_
 
-## R4 BSA
-* Reqs Patterns - core items practice
-* Use Case - Grokking ooad , Revision
+_R4 BSA_
 * User Stories - mountain goat 
 
-## R4 PM
+_R4 PM_
 * WBS
-* Roadmap
 * Estimation 
 * MS Project 
 * Planview
 
-## R5 Tools Search
-* Google Search - Dr Russell , Revision
-* Google Search - SEO basics 
+_R5 Tools Search_
 * yt PPT sc , consultant deck
-* Mckinsey deck , Issue Tree
+* Mckinsey deck
 * Minto pyramid
 * Excel - basics - 60 fx
-* Excel - Fin modelling , m1 , m2 
-* Excel - inside out , data a/s 
+* Excel - Fin m1 , m2 
+* Excel - data a/s 
 
-## R6 Agile , Domain
+
+_R6 Agile Design_
 * JIRA : basics , jql , admin
-* Devops : github , maven , jenkins , docker 
 * Domain : Magento UG 
 * Domain : Cloud AWS 
-* System Design Vol1 , Dec 
-* System Design Vol2 , Jan
 * DSA : Crack Coding Interview 
-* DSA : t20 patterns
-
-
-* Design - FE ( UI Patterns web and mobile) , Revision
-* Design - BE - DB models 
-* Design - OOAD (Case study booch)
+* Design - BE (DB models)
 * Design - API spec
-* Design - DP 
-* Design - mobile (IOS , Android)
 
 ## P Finance 
+
 ### Basics
 * Monika H , Done(feb)
 * Fin Marathon , Done(feb)
@@ -73,15 +59,37 @@ Welcome to the turbo-guide wiki!
 * Madhu                       
 * Case 3           
 
-## R1 UPSC
-| R1        | Book                                       | Date | Status | Comments |
-|-----------|--------------------------------------------|------|--------|----------|
-| Basics    | NCERT 6-10                                 | Dec  | Done   |          |
-| Core      | Polity(Laksmikanth/COI) , Economy (Sanjiv) | Jan  | Done   |          |
-|           | Geography (India ,World - Majid)           | Jan  | Done   |          |
-|           | IR ( Pavneet)                              |      |        |          |
-| yt videos | Art and C , Sci and tech                   | Jan  | Done   |          |
-|           | Int Security , DM                          | Jan  | Done   |          |
-|           | Environment PM IAS                         | Jan  | Done   |          |
-|           | Eco Mind map                               |      | TBD    |          |
+## Completed Items
+_R1 UPSC_
+Basics , NCERT 6-10 ,  Dec 2022        
+Core , Polity(Laksmikanth/COI) , Feb 1 wk 
+Core , Economy (Sanjiv)  , Jan  3d   
+Core ,  Geography (India ,World - Majid) ,  Jan 2d 
+Core ,  IR ( Pavneet)                                    
+yt videos , Art and C , Jan , 1d
+yt videos ,Sci and tech , Jan , 1d
+yt videos ,  Int Security , DM , Jan 2d
+yt videos ,Environment PM IAS  , Jan 2d 
+yt videos , Eco Mind map ,TBD
 
+_R2 PDM Tools_
+* SQL - Cert guide , Feb 1d
+* SQL - 2 mocks , Feb 2d
+
+_R4 BSA_
+* Reqs Patterns , Mar 2d , Prac End of Chapter pbms
+* Use Case - Grokking ooad , Mar 2d , Prac Use Case
+
+_R5 Tools Search_
+* Google Search - Dr Russell , Feb 1 wk , rvsn
+* Excel - inside out , Mar 1d 
+
+_R6 Agile Design_
+* Devops : github , maven , jenkins , docker , YT , Dec 2 wk 
+* System Design Vol1 , Dec , 2wk
+* System Design Vol2 , Jan , 2wk
+* Design - FE (UI Patterns) , Mar , 2d
+* Design - OOAD (Case study booch , Gof)
+* Design - mobile (IOS , Android) - NA
+
+_Misc_
