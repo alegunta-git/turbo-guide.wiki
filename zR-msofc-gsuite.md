@@ -17,29 +17,33 @@
 
 ## Browser   
 **Chrome**
-* Zoom :Make Text Smaller , larger , Full Screen
-* Edit : Cut , Copy, Paste / Find : More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
-* Tabs : New Tab , New Window , Incognito Window , Reload
-* Tabs : Pin , Mute Site , Close , Close tabs to the right , New Tab , New Window , Incognito Window , Reload
-
-* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
-* Duplicate ( Alt+D Alt+Enter  Alt, then hit D and Enter in quick succession )
-* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar ) / Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
-* History , Downloads / Cast  : Looking for devices
-* Settings : Autofill , Privacy & Security , Appearance ,SearchEngine 
-* Search : Default Browser , OnStartup, Lang, Downloads ,Accessibility 
-* Search : System , Reset and Clean-up , WebStore , Extensions)
 * Address Bar : Use Icons on Menu Bar for copy paste
-* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn)
-
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
+* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn), Edit Search Engines
+* Back , Forward, Reload , Save as, Print , Cast , Translate to English , View Page source (Ctrl U) , Inspect
+* Undo , Cut , Copy, Copy URL ,  Paste , Paste and Go , Delete , Select All 
+* Open link (New tab , new win , incog win) , Send link to devices , Save link as , Copy link address , Inspect (CSI)
+* Open image in new tab , Save image as , Copy img , Copy img address , Create QR Code , search img w/ G Lens 
+* Tabs : New Tab , New Window , Incognito Window  |  Pin , Mute Site , Close , Close tabs to right
+* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
+* Duplicate ( Alt+D Alt+Enter  in quick succession )
+* Right click : Copy link to highlight , Search Google for , print , inspect
+* Open All (NW,IW) , Rename , Add Page , Add Folder ,Bookmark Manager , Show Apps , Show Bookmarks bar 
+* Find , Zoom :Make Text Smaller , larger , Full Screen
+* History , Downloads , Cast  : Looking for devices
+* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar )
+* Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
+* More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
+* Settings : Autofill , Privacy & Security , Appearance ,SearchEngine , Default Browser , OnStartup, Lang, Downloads 
+* Settings : Accessibility , System , Reset and Clean-up , WebStore , Extensions
+* Guest profile , password Manager , Dev tools
 
 **Chrome Extensions**
 * List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
 * Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
 * [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
 ## Google Suite
 * G Image (drag and drop img) / G Voice ( Click mic)
