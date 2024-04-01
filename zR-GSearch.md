@@ -11,6 +11,15 @@
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 * [ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 
+**SERP**
+* Web Results : Organic Results , Featured Snippets , Sitelinks
+* Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
+* Vertical Integrations : Local Search Results , Images , News , Videos , Flights , Hotels , 
+* Vertical Integrations : Holiday Packages , Jobs , Events , Recipes , Podcasts
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Related Searches , People Also Ask , Search by Photos , People Also Search For , Knowledge Graph ,Questions and Answers
+* Other results : Movies , Twitter , Route Planner , Sport Results , Map , Stocks & Exchange Rates , Flight Info 
+
 ## Google Search
 **G Search Tips**
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
