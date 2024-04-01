@@ -14,6 +14,15 @@
 * [navigate win address bar](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
 * [copy text from browser to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 
+## Notepad
+* File :   New , New Window  , Open..., Save , Page Setup.., Print... , Exit
+* Edit : Undo , Cut Copy Paste Delete , Search with Bing , Find.. 
+* Edit :  Find Next  , Find Previous , Replace.. , Go To.., Select All , Time/Date
+* Format : Word Wrap , Font
+* View :  Zoom , Zoom In  , Zoom Out , Restore Zoom , Status Bar
+* Help : View Help , Send Feedback , About
+
+
 
 ## Browser   
 **Chrome**
