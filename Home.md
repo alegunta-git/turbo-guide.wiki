@@ -3,21 +3,16 @@ Welcome to the turbo-guide wiki!
 Design patterns : p88
 
 ## Backlog Reading
-_R2 PDM Tools_
-* NP++ - yt pl 
-
-_R4 BSA_
-* User Stories - mountain goat 
-* Test scenarios
+* R2 PDM :NP++ - yt pl 
+* R4 BSA : User Stories - mountain goat 
+* R4 BSA : Test scenarios
 
 _R4 PM_
 * WBS
-* Estimation 
 * MS Project 
 * Planview
 
 _R5 Tools Search_
-* yt PPT , consultant deck
 * Mckinsey deck
 * Minto pyramid
 * Excel - basics - 60 fx
