@@ -4,15 +4,10 @@ Welcome to the turbo-guide wiki!
 _R7 Design_
 | Topic                | Books                                     | Revision                       | Duration   | Comments |
 |----------------------|-------------------------------------------|--------------------------------|------------|----------|
-| Design - FE          | Design Interfaces                         | UI/Web Patterns                | Jan - 1 wk |          |
 | Design - BE          | Rod S , Gavin P                           | DB models                      | WIP        |          |
 | Design - API         | Online API                                | API Spec                       | TBD        |          |
-| Design - mobile      |                                           | IOS , Android UI , guuidelines | NA         |          |
 | Data Str ,Algorithms | CTC 6e                                    | Cheat Sheet                    |            |          |
-| SD                   | System Design Vol1                        | Diagrams                       | Dec , 2wk  |          |
-| SD                   | System Design Vol2                        | Diagrams                       | Jan , 2wk  |          |
 | Design - OOAD        | Case study booch                          |                                |            |          |
-| Design - DP          | GOF                                       | Cheat Sheet                    | Apr 1d     |          |
 
 _R4 BSA and PM_
 | Topic              | Books             | Revision      | Duration | Comments        |
