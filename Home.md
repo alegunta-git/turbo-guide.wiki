@@ -3,11 +3,9 @@ Welcome to the turbo-guide wiki!
 Design patterns : p88
 
 ## Backlog Reading
-* R2 PDM :NP++ - yt pl 
+change this stuff to table 
 * R4 BSA : User Stories - mountain goat 
 * R4 BSA : Test scenarios
-
-_R4 PM_
 * WBS
 * MS Project 
 * Planview
@@ -18,14 +16,12 @@ _R5 Tools Search_
 * Excel - basics - 60 fx
 * Excel - Fin m1 , m2 
 * Excel - data a/s 
+* R2 PDM :NP++ - yt pl 
 
 _R6 Agile Design_
 * JIRA : basics , jql , admin
 * Domain : Magento UG 
 * Domain : Cloud AWS  , 2 bks qs TBD
-* DSA : Crack Coding Interview 
-* Design - BE (DB models)
-* Design - API spec
 
 _R8 P Finance_
 * Basics : Monika , TBD
@@ -39,7 +35,7 @@ _R8 ETW_
 * Learn it
 
 _R8 Problem Set_
-* xls fin                     
+* xls fin ,                 
 * Rungta /TVM set             
 * Prasanna                    
 * IMS                         
@@ -76,21 +72,14 @@ _R5 Tools Search_
 
 _R6 Agile Design_
 * Devops : github , maven , jenkins , docker , YT , Dec 2 wk 
-* System Design Vol1 , Dec , 2wk
-* System Design Vol2 , Jan , 2wk
-* Design - FE (UI Patterns) , Mar , 2d
-* Design - OOAD (Case study booch , Gof)
-* Design - mobile (IOS , Android) - NA
 
 _R8 P Fin basics_
-* Monika H , Feb , 2d 
-* Fin Marathon , Feb , 2d
-* Dhirendra , Mar , 5d
-
-_R8 P Fin Cert_
-* NCFM 6 , Dec 1wk
-* NISM MF 2 , Dec 2d 
-* NISM RA 2 , Dec 3d
+* Basics : Monika H , Feb , 2d 
+* Basics : Fin Marathon , Feb , 2d
+* MF : Dhirendra , Mar , 5d
+* Cert : NCFM 6 , Dec 1wk
+* Cert : NISM MF 2 , Dec 2d 
+* Cert : NISM RA 2 , Dec 3d
 
 _Misc_
 * Eat that frog
