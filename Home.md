@@ -37,43 +37,6 @@ _R5 Tools Search_
 * R2 PDM :NP++ - yt pl 
 
 
-## Done
-_R1 UPSC_
-* Basics , NCERT 6-10 ,  Dec 2022        
-* Core , Polity(Laksmikanth/COI) , Feb 1 wk 
-* Core , Economy (Sanjiv)  , Jan  3d   
-* Core ,  Geography (India ,World - Majid) ,  Jan 2d 
-* Core ,  IR ( Pavneet)                                    
-* yt videos , Art and C , Jan , 1d
-* yt videos ,Sci and tech , Jan , 1d
-* yt videos , Int Security , DM , Jan 2d
-* yt videos ,Environment PM IAS  , Jan 2d 
-* yt videos , Eco Mind map ,TBD
-* upsc prep : upsc files , pavneet , common mistakes , r prasad
-
-_R2 PDM Tools_
-* SQL - Cert guide , Feb 1d
-* SQL - 2 mocks , Feb 2d
-
-
-_R5 Tools Search_
-* Google Search - Dr Russell , Feb 1 wk , rvsn
-* Excel - inside out , Mar 1d 
-
-_R6 Agile Design_
-* Devops : github , maven , jenkins , docker , YT , Dec 2 wk 
-
-_R8 P Fin basics_
-* Basics : Monika H , Feb , 2d 
-* Basics : Fin Marathon , Feb , 2d
-* MF : Dhirendra , Mar , 5d
-* Cert : NCFM 6 , Dec 1wk
-* Cert : NISM MF 2 , Dec 2d 
-* Cert : NISM RA 2 , Dec 3d
-
-_Misc_
-* Eat that frog
-
 ## Later
 _R6 Agile_
 * JIRA : basics , jql , admin
