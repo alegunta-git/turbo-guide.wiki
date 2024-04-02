@@ -12,7 +12,7 @@ _R7 Design_
 | SD                   | System Design Vol1                        | Diagrams                       | Dec , 2wk  |          |
 | SD                   | System Design Vol2                        | Diagrams                       | Jan , 2wk  |          |
 | Design - OOAD        | Case study booch                          |                                |            |          |
-| Design - DP          | GOF  p88                                  | Cheat Sheet                    | TBD        |          |
+| Design - DP          | GOF                                       | Cheat Sheet                    | Apr 1d     |          |
 
 _R4 BSA and PM_
 | Topic              | Books             | Revision      | Duration | Comments        |
