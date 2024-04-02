@@ -1,13 +1,10 @@
 Welcome to the turbo-guide wiki!  
 
-Design patterns : p88
-
 ## Now
-
 _R7 Design_
 | Topic                | Books                                     | Revision                       | Duration   | Comments |
 |----------------------|-------------------------------------------|--------------------------------|------------|----------|
-| Design - FE          | UI/Web/Mobile Patterns ,Design Interfaces | UI Patterns                    | Jan - 1 wk |          |
+| Design - FE          | Design Interfaces                         | UI/Web Patterns                | Jan - 1 wk |          |
 | Design - BE          | Rod S , Gavin P                           | DB models                      | WIP        |          |
 | Design - API         | Online API                                | API Spec                       |            |          |
 | Design - mobile      | NA                                        | IOS , Android UI , guuidelines |            |          |
@@ -15,8 +12,8 @@ _R7 Design_
 | SD                   | System Design Vol1                        | Diagrams                       | Dec , 2wk  |          |
 | SD                   | System Design Vol2                        | Diagrams                       | Jan , 2wk  |          |
 | Design - OOAD        | Case study booch                          |                                |            |          |
-| Design - DP          | GOF                                       | Cheat Sheet                    |            |          |
-|                      |                                           |                                |            |          |
+| Design - DP          | GOF  p88                                  | Cheat Sheet                    |            |          |
+
 
 _R4 BSA and PM_
 | Topic              | Books             | Revision      | Duration | Comments        |
