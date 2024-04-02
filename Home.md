@@ -6,14 +6,13 @@ _R7 Design_
 |----------------------|-------------------------------------------|--------------------------------|------------|----------|
 | Design - FE          | Design Interfaces                         | UI/Web Patterns                | Jan - 1 wk |          |
 | Design - BE          | Rod S , Gavin P                           | DB models                      | WIP        |          |
-| Design - API         | Online API                                | API Spec                       |            |          |
-| Design - mobile      | NA                                        | IOS , Android UI , guuidelines |            |          |
+| Design - API         | Online API                                | API Spec                       | TBD        |          |
+| Design - mobile      |                                           | IOS , Android UI , guuidelines | NA         |          |
 | Data Str ,Algorithms | CTC 6e                                    | Cheat Sheet                    |            |          |
 | SD                   | System Design Vol1                        | Diagrams                       | Dec , 2wk  |          |
 | SD                   | System Design Vol2                        | Diagrams                       | Jan , 2wk  |          |
 | Design - OOAD        | Case study booch                          |                                |            |          |
-| Design - DP          | GOF  p88                                  | Cheat Sheet                    |            |          |
-
+| Design - DP          | GOF  p88                                  | Cheat Sheet                    | TBD        |          |
 
 _R4 BSA and PM_
 | Topic              | Books             | Revision      | Duration | Comments        |
@@ -74,7 +73,6 @@ _R8 P Fin basics_
 
 _Misc_
 * Eat that frog
-
 
 ## Later
 _R6 Agile_
