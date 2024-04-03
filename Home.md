@@ -4,7 +4,6 @@ Welcome to the turbo-guide wiki!
 _R7 Design_
 | Topic                | Books                                     | Revision                       | Duration   | Comments |
 |----------------------|-------------------------------------------|--------------------------------|------------|----------|
-| Design - BE          | Rod S , Gavin P                           | DB models                      | WIP        |          |
 | Design - API         | Online API                                | API Spec                       | TBD        |          |
 | Data Str ,Algorithms | CTC 6e                                    | Cheat Sheet                    |            |          |
 
