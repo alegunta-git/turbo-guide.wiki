@@ -13,7 +13,6 @@ _R4 BSA and PM_
 | Topic              | Books             | Revision      | Duration | Comments        |
 |--------------------|-------------------|---------------|----------|-----------------|
 | BSA - Reqs         | Reqs Patterns     | eoc pbm set   | Mar 2d   | TBD             |
-| BSA - Reqs         | Tell Stories      |               |          |                 |
 | BSA - Use case     | Grk ooad          | Use case      | Mar 2d   | TBD Cheat Sheet |
 | BSA - user Stories | US mountain goat  | User stories  |          |                 |
 | Test scenarios     |                   | online tc's   |          |                 |
