@@ -17,9 +17,6 @@ _R4 BSA and PM_
 | BSA - Use case     | Grk ooad          | Use case      | Mar 2d   | TBD Cheat Sheet |
 | BSA - user Stories | US mountain goat  | User stories  |          |                 |
 | Test scenarios     |                   | online tc's   |          |                 |
-| PM WBS             |                   |               |          |                 |
-| PM Estimation      |                   |               |          |                 |
-| Tools - MS Project |                   |               |          |                 |
 | Tools - Planview   |                   |               |          |                 |
 
 
