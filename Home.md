@@ -7,7 +7,6 @@ _R7 Design_
 | Design - BE          | Rod S , Gavin P                           | DB models                      | WIP        |          |
 | Design - API         | Online API                                | API Spec                       | TBD        |          |
 | Data Str ,Algorithms | CTC 6e                                    | Cheat Sheet                    |            |          |
-| Design - OOAD        | Case study booch                          |                                |            |          |
 
 _R4 BSA and PM_
 | Topic              | Books             | Revision      | Duration | Comments        |
