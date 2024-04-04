@@ -4,7 +4,6 @@
 * cheat sheet ,  checklist , top 10 , buyers guide , alternatives for 
 * right way , hacks for , anatomy of , trends about , questions to ask
 * key benefits , pros and cons , list of resources for , Things we learned from 
-==some story==
 
 **DDG Bangs**
 * news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
