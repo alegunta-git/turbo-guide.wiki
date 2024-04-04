@@ -1,4 +1,12 @@
 **DDG Bangs**
+* beginners/experts guide , 101 basics , fundamentals , best advice , recommendations
+* videos about ,blogs to read , troubleshoot , quick tips , fast facts
+* cheat sheet ,  checklist , top 10 , buyers guide , alternatives for 
+* right way , hacks for , anatomy of , trends about , questions to ask
+* key benefits , pros and cons , list of resources for , Things we learned from 
+==some story==
+
+**DDG Bangs**
 * news ios 15 , windows cheatsheet , password 8  , 5 para lorem , video easy recipes ,  life quotes
 * Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
 * !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
