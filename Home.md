@@ -21,11 +21,11 @@ _R5 Tools Search_
 * Excel - basics - 60 fx
 * Excel - data a/s 
 * R2 PDM :NP++ - yt pl 
-* Tools - Planview
 
 ## Later
 _R6 Agile_
 * JIRA : basics , jql , admin
+* Tools - Planview
 * Domain : Magento UG 
 
 _R8 P Finance_
