@@ -13,23 +13,20 @@ _R4 BSA and PM_
 | BSA - Reqs         | Reqs Patterns     | eoc pbm set   | Mar 2d   | TBD             |
 | BSA - Use case     | Grk ooad          | Use case      | Mar 2d   | TBD Cheat Sheet |
 | BSA - user Stories | US mountain goat  | User stories  |          |                 |
-| Tools - Planview   |                   |               |          |                 |
 
 
 _R5 Tools Search_
 * Mckinsey deck
 * Minto pyramid
 * Excel - basics - 60 fx
-* Excel - Fin m1 , m2 
 * Excel - data a/s 
 * R2 PDM :NP++ - yt pl 
-
+* Tools - Planview
 
 ## Later
 _R6 Agile_
 * JIRA : basics , jql , admin
 * Domain : Magento UG 
-* Domain : Cloud AWS  , 2 bks qs TBD
 
 _R8 P Finance_
 * MF : Monika , TBD
