@@ -40,7 +40,6 @@ _R8 ETW_
 * Learn it
 
 _R8 Problem Set_
-* xls fin ,                 
 * Rungta /TVM set             
 * Prasanna                    
 * IMS                         
