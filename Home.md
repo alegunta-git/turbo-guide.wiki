@@ -5,18 +5,17 @@ _R7 Design_
 * Design API ( API spec)
 * Data Str ,Algorithms ( CTC 6e)
 
-
 _R4 BSA and PM_
-| BSA - Reqs         | Reqs Patterns     | eoc pbm set   | Mar 2d   | TBD             |
-| BSA - Use case     | Grk ooad          | Use case      | Mar 2d   | TBD Cheat Sheet |
-| BSA - user Stories | US mountain goat  | User stories  |          |                 |
+* BSA RML Patterns ( eoc pbm set) , Mar 2d
+* BSA Use case grok ooad ( Mar 2d , Cheat Sheet)
+* BSA User stories ( Mgoat ) 
 
 _R5 Tools Search_
-* Mckinsey deck
-* Minto pyramid
 * Excel - basics - 60 fx
 * Excel - data a/s 
 * R2 PDM :NP++ - yt pl 
+* Minto pyramid
+* Mckinsey deck
 
 ## Later
 _R6 Agile_
