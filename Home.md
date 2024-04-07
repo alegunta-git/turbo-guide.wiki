@@ -2,18 +2,14 @@ Welcome to the turbo-guide wiki!
 
 ## Now
 _R7 Design_
-| Topic                | Books                                     | Revision                       | Duration   | Comments |
-|----------------------|-------------------------------------------|--------------------------------|------------|----------|
-| Design - API         | Online API                                | API Spec                       | TBD        |          |
-| Data Str ,Algorithms | CTC 6e                                    | Cheat Sheet                    |            |          |
+* Design API ( API spec)
+* Data Str ,Algorithms ( CTC 6e)
+
 
 _R4 BSA and PM_
-| Topic              | Books             | Revision      | Duration | Comments        |
-|--------------------|-------------------|---------------|----------|-----------------|
 | BSA - Reqs         | Reqs Patterns     | eoc pbm set   | Mar 2d   | TBD             |
 | BSA - Use case     | Grk ooad          | Use case      | Mar 2d   | TBD Cheat Sheet |
 | BSA - user Stories | US mountain goat  | User stories  |          |                 |
-
 
 _R5 Tools Search_
 * Mckinsey deck
@@ -31,6 +27,12 @@ _R6 Agile_
 _R8 P Finance_
 * MF : Monika , TBD
 * Cert : NISM IA Old 2 bks , TBD
+* Rungta /TVM set             
+* Prasanna                    
+* IMS                         
+* NISM pbm                    
+* Madhu                       
+* Case 3           
 
 _R8 ETW_
 * Qs
@@ -38,11 +40,3 @@ _R8 ETW_
 * UmaS
 * Dhirendra
 * Learn it
-
-_R8 Problem Set_
-* Rungta /TVM set             
-* Prasanna                    
-* IMS                         
-* NISM pbm                    
-* Madhu                       
-* Case 3           
