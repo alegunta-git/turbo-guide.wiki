@@ -1,5 +1,18 @@
 Welcome to the turbo-guide wiki!  
 
+## W/e Review
+_Quarterly Priorities , List of action items for 2 weeks_
+* Task List : w/e , gk /xls
+* Diary : BLSD , slp wak , Exp , Rdg , Task AM/PM , Action items
+* IE AL
+* Reading list , wiki/doc
+* Reading list , doc 
+* Prayer , pdf/img
+* Bill Pmt reminder , gk 
+* Calendar Reminder , gc
+* I tracker , etw score card
+* EPC Log , xls 
+
 ## Now
 _R7 Design_
 * Design API ( API spec)
