@@ -2,12 +2,12 @@ Welcome to the turbo-guide wiki!
 
 ## W/e Review
 _Quarterly Priorities , List of action items for 2 weeks_
-* Task List : w/e , gk /xls
-* Diary : BLSD , slp wak , Exp , Rdg , Task AM/PM , Action items
+* Task List : w/e , gk /xls ,Task AM/PM
+* Diary : BLSD , Exp , Rdg , Action items
 * Reading list , wiki/doc
-* Bill Pmt reminder , gk 
-* Calendar Reminder , gc
 * EPC Log , xls 
+* Bill Payment , gk 
+* Calendar Reminder , gc
 
 ## Now
 _R7 Design_
