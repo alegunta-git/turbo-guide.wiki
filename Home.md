@@ -1,19 +1,6 @@
 Welcome to the turbo-guide wiki!  
 
-## W/e Review
-_Quarterly Priorities , List of action items for 2 weeks_
-* Task List : w/e , gk /xls ,Task AM/PM
-* Diary : BLSD , Exp , Rdg , Action items
-* Reading list , wiki/doc
-* EPC Log , xls 
-* Bill Payment , gk 
-* Calendar Reminder , gc
-
 ## Now
-_R7 Design_
-* Design API ( API spec)
-* Data Str ,Algorithms ( CTC 6e)
-
 _R4 BSA and PM_
 * BSA RML Patterns ( eoc pbm set) , Mar 2d
 * BSA Use case grok ooad ( Mar 2d , Cheat Sheet)
@@ -23,8 +10,11 @@ _R5 Tools Search_
 * Excel - basics - 60 fx
 * Excel - data a/s 
 * R2 PDM :NP++ - yt pl 
-* Minto pyramid
 * Mckinsey deck
+
+_R7 Design_
+* Data Str ,Algorithms ( CTC 6e)
+* Design API ( API spec)
 
 ## Later
 _R6 Agile_
@@ -33,11 +23,10 @@ _R6 Agile_
 * Domain : Magento UG 
 
 _R8 P Finance_
-* MF : Monika , TBD
-* Cert : NISM IA Old 2 bks , TBD
+* Cert : NISM IA Old 2 bks
+* MF : Monika 
 * Rungta /TVM set             
 * Prasanna                    
-* IMS                         
 * NISM pbm                    
 * Madhu                       
 * Case 3           
@@ -47,4 +36,11 @@ _R8 ETW_
 * MF
 * UmaS
 * Dhirendra
-* Learn it
+
+## W/e Review
+* Diary : BLSD , Exp , Rdg , Action items
+* Task List : w/e , gk /xls 
+* Reading list , wiki/doc
+* Bill Payment , gk 
+* Calendar Reminder , gc
+* EPC Log , xls 
