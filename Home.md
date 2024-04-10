@@ -1,7 +1,7 @@
 Welcome to the turbo-guide wiki!  
 
 ## Now
-_R4 BSA and PM_
+_R4 BSA_
 * BSA RML Patterns ( eoc pbm set) , Mar 2d
 * BSA Use case grok ooad ( Mar 2d , Cheat Sheet)
 * BSA User stories ( Mgoat ) 
@@ -38,9 +38,13 @@ _R8 ETW_
 * Dhirendra
 
 ## W/e Review
-* Diary : BLSD , Exp , Rdg , Action items
-* Task List : w/e , gk /xls 
-* Reading list , wiki/doc
-* Bill Payment , gk 
-* Calendar Reminder , gc
-* EPC Log , xls 
+| Task                            | When        | Tool     |
+|---------------------------------|-------------|----------|
+| BLSD , Exp , Rdg , Action items | Daily       | Diary    |
+| Task List                       | Daily       | gk /xls  |
+| Reading list                    | need basis  | wiki/doc |
+| Bill Payment                    | need basis  | gk       |
+| Calendar Reminder               | need basis  | gc       |
+| EPC Log                         | need basis  | xls      |
+
+
