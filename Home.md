@@ -2,7 +2,6 @@ Welcome to the turbo-guide wiki!
 
 ## Now
 _R4 BSA_
-* BSA RML Patterns ( eoc pbm set) , Mar 2d
 * BSA Use case grok ooad ( Mar 2d , Cheat Sheet)
 * BSA User stories ( Mgoat ) 
 
