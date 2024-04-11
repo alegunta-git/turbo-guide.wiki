@@ -35,3 +35,8 @@ _R8 ETW_
 | Calendar Reminder               | need basis  | gc       |
 | EPC Log                         | need basis  | xls      |
 
+## Schedule
+![reading schedule](https://github.com/alegunta-git/turbo-guide/blob/master/schedule.jpg)
+
+## Backlog
+![reading backlog](https://github.com/alegunta-git/turbo-guide/blob/master/readingR17.jpg)
