@@ -36,7 +36,6 @@ _R8 ETW_
 | EPC Log                         | need basis  | xls      |
 
 ## Schedule
-
+![schedule](https://drive.google.com/file/d/194FqkNmqBSICL1qW3L16XzWnz3zee7Jp/view?usp=drive_link)
 
 ## Backlog
-![reading backlog](https://github.com/alegunta-git/turbo-guide/blob/master/readingR17.jpg)
