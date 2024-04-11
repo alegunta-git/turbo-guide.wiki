@@ -37,3 +37,15 @@ _R8 ETW_
 
 ## Gantt
 
+| Topic         | Aug | Dec | Jan | Feb | Mar | Apr | May | June |
+|---------------|-----|-----|-----|-----|-----|-----|-----|------|
+| R-1 IAS       |     | Y   | Y   | Y   |     |     |     |      |
+| R-2 PDM Tech  |     |     |     |     | Y   |     |     |      |
+| R-2 PDM h/o   |     |     |     |     |     |     |     |      |
+| R-4 BSA       |     |     |     |     |     |     |     |      |
+| R-5 Tools     |     |     |     |     |     |     |     |      |
+| R-6 Agile     |     |     |     |     |     |     |     |      |
+| R-7 Design    |     |     |     |     |     |     |     |      |
+| R-7 Interview |     |     |     |     |     |     |     |      |
+
+
