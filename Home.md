@@ -1,14 +1,12 @@
 Welcome to the turbo-guide wiki!  
 
 ## Now
-_R4 BSA_
-* BSA User stories ( Mgoat ) 
+_R2 PDM_
+* NP++ - yt pl 
 
 _R5 Tools Search_
 * Excel - basics - 60 fx
 * Excel - data a/s 
-* R2 PDM :NP++ - yt pl 
-* Mckinsey deck
 
 _R7 Design_
 * Data Str ,Algorithms ( CTC 6e)
@@ -45,4 +43,5 @@ _R8 ETW_
 | Calendar Reminder               | need basis  | gc       |
 | EPC Log                         | need basis  | xls      |
 
+## Gantt
 
