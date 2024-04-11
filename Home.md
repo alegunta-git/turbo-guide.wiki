@@ -36,5 +36,7 @@ _R8 ETW_
 | EPC Log                         | need basis  | xls      |
 
 ## Schedule
+![](https://github.com/alegunta-git/turbo-guide/blob/master/schedule.png)
 
 ## Backlog
+![](https://github.com/alegunta-git/turbo-guide/blob/master/readingR17.jpg)
