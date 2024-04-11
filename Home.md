@@ -1,23 +1,15 @@
 Welcome to the turbo-guide wiki!  
 
 ## Now
-_R2 PDM_
-* NP++ - yt pl 
-
-_R5 Tools Search_
-* Excel - basics - 60 fx
-* Excel - data a/s 
-
-_R7 Design_
-* Data Str ,Algorithms ( CTC 6e)
-* Design API ( API spec)
+* R2 NP++ - yt pl , 2d
+* R5 Excel - basics - 60 fx , 2d
+* R5 Excel - data a/s , 2d
+* R6 JIRA : basics , jql , admin , 2d 
+* R6 Domain : Magento UG 4d 
+* R7 Data Str ,Algorithms ( CTC 6e) , 5d
+* R7 Design API ( API spec) , 5d
 
 ## Later
-_R6 Agile_
-* JIRA : basics , jql , admin
-* Tools - Planview
-* Domain : Magento UG 
-
 _R8 P Finance_
 * Cert : NISM IA Old 2 bks
 * MF : Monika 
