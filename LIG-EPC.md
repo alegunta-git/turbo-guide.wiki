@@ -7,15 +7,6 @@
 * [Amazon India](https://www.amazon.in/)
 * [Amazon USA](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_3?keywords=system+design&qid=1695365355&sr=8-3)
 
-**BookShop**
-* [crossword](https://www.crossword.in/collections/books)
-* [goodreads](https://www.goodreads.com/)
-* intitle:index.of?pdf java complete reference
-
-**Training**
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [udemy](https://www.udemy.com/)
-
 
 **Yoga**
 * [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
@@ -41,7 +32,6 @@
 * [Gapoon Svc](https://www.gapoon.com/bangalore/electrician)
 * [yt skilltrain - plumbing](https://www.youtube.com/watch?v=-YCp-msm3oM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=9&pp=gAQBiAQB)
 * [dress well](https://www.youtube.com/watch?v=R9BP1loyA7Y&list=PLmMyXRtEtJEbpcDHcySTAefGOFKPA_e_z&index=4&pp=gAQBiAQB)
-
 
 
 ## India
