@@ -156,122 +156,9 @@
 > * Logging Service ( High throughput , Low latency , Easily Searchable)
 
 
-## Agile
-**Agile Concepts**
-* Release Planning : Rel Plan , MVP , MMF , US Mapping - Themes - Features - Epics - User Stories - Tasks
-* Grooming : User Stories (INVEST/Acceptance Criteria) ,Backlog grooming (Product/Sprint)
-* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up  , Sprint Retro (www/wci,Mad Sad Glad , radial graph)
-* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
-* Terms : Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD ,
-* Process :  Kanban , Lean , LESS ,SAFE  
-
-**JIRA**
-* Basics , jql , JIRA admin 
-
-**Devops**
-* CI and CD cheat sheet 
-* ALM : JIRA , TFS
-* SCM : Github , Git
-* Unit Testing  : Junit
-* Build : Maven 
-* CICD : Jenkins
-* Code Configuration : Chef , Puppet , Ansible
-* Container : Docker
-* Orchestration : Kubernetes
-* Monitoring : Nagios
-* End to End Tracing : New relic 
-
-## SDLC 
-**Domain**
-* IT Service Domain : BFSI , Insurance , Healthcare , Telecom , Manufacturing 
-* IT Service Domain : Supply Chain, Retail , Energy , Oil and Gas , Travel 
-* Product Domain : Information Retrieval, Search , Machine Learning , NLP , Big Data , Computer Vision
-* Scalability : Sys Design , SRE , High Scalability 
-
-**PM**
-* Concepts : WBS, Weekly Status Report  , Estimations ,  RFP , Dashboard , Budget , NPV/IRR 
-* Tools : Project Plan(MS Project) , JIRA
-* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
-* People : Skills , competency 
-* Process : CMM , Six Sigma , Quality/SOP documentation 
-* Tools : Dev/Test , Dev/QA/Prod Environment
-* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
-* IT Project : Business Prj , IT (OS/DB) , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
-* Sponsor , Stakeholders , Team , Budgets , Schedule , Changes , Scope , Plans , Objectives , Risk , Issues , Quality , Communication 
-* Agile : CSM Qs, CSPO qs, SAFE Qs PMP qs
-* Devops: DASA, AWS,CI and CD cheat sheet/ patterns , Devops patterns
-* CICD Tools:maven jenkins github docker kubernetes ansible 
-* Digital Marketing : G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
 
 
-**BSA**
-* Requirements : Requirements Elicitation/Workshop , Document Reqs , Use Case , User Stories , User Guide
-* BABOK , Diagrams , Req Patterns , Interfaces , Data modeling 
 
-**QA**
-* Test Plan , Test Scenarios , Test Cases , Regression 
-* Test Automation : Selenium , Playwright 
-* API (SOAP/Postman) Testing / Mobile /DB Testing 
-
-## Tools
-**G Suite** 
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker ,  gdocs tips , ghseets tricks 
-* Search : Dr Russell , G Search operators , tips ,ddg bangs 
-* Tips and hacks - gmail , chrome , g search , youtube 
-* youtube search tips #tags ,long & short videos  , playlist filters).
-* SEO : keywords , basics 
-* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
-
-**MS office**
-* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
-* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-* MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
-* Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
-* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats 
-* Word : Document Templates , Styles, S/c keys , Word tips , 
-* Automation : VBA , VB script , batch , selenium , unix shell 
-
-
-## Tech Stack
-**Startup Tech**
-* Prog Language : Python , Java , PHP , Scala , Haskell/Erlang, C/C++   
-* Front End : Javascript , NodeJS  , HTML5 , CSS/CSS3 , Jquery 
-* FE Frameworks : Ruby on Rails , Django , Bootstrap , AngularJS , React , D3/Express , LAMP , MERN 
-* Java Frameworks : Struts , Spring , Hibernate
-* Web Server : Apache , Tomcat , Nginx 
-* DB SQL : Mysql , oracle , MS SQL server ,SQLlite
-* DB Nosql : mongodb , cassandra
-* Caching : redis , memcache
-* Cloud : AWS , Azure , Google Cloud , Heroku ,
-* Devops : Docker , Kubernetes , Chef , Puppet , Ansible 
-* API : REST API , Docs(Parse ,Stripe, Spotify ,Paypal) , Integration(FB,Twitter, G Maps)
-* Mobile : IOS , Android 
-* Messaging : AMPQ , Kafka
-* Microservices : Spring Bot
-* Search : Elasticsearch , Solr , Lucene , ELK , Splunk 
-* BigData : Hadoop ,HDFS , Map Reduce ,  Hive , Redshift , Spark , Splunk , Storm  , Scoop , HBase , Tableau
-* Networking : HTTPS , TCPIP
-* OS : windows , macos , unix , linux 
-* IMP Whitepapers : MapReduce , ProtocolBuffers , BigTable , Thrift , Hadoop ,REST API
-
-**DCX**
-* UX/UI : HTML5 , CSS3 , Javascript , Jquery , React , Angular , NodeJS ,
-* Content : Drupal , PHP 
-* Mobile : Android , IOS , Xamarin , MFP 
-* e-comm: SAP Hybris , Magento 
-* CRM : CRM(Salesforce) , EAI(mulesoft)
-* RPA : UI Path 
-
-**Web tech**
-* OOAD/UML , RDBMS/ER , Core java , HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices , SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI ,Struts , Hibernate, Spring 
-
-**IT Service**
-* Misc : Globus , Domain (BSA) , PTFT(QA) 
-* Apps : MS Web RDBMS DWBI | Ent Apps : ERP , CRM , EAI 
-* Mainframe : Mainframe , AS400 | Sys : Open Sys , Telecom , RTOS/Embedded , PDM 
-* UI , UX , Full Stack , Network , Security , Mobile , BSA , IT PM , Cloud Architect , Data science , CMS  
 
 ## Reading Topics
 **LIG**
@@ -290,21 +177,5 @@
 * Vedic maths , percentage calculation  , CAT Exam - RC , DI , Math sc 
 
 
-## Certification
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-
-| Role             | Exam                                             |
-|------------------|--------------------------------------------------|
-| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
-| Business Analyst | CBAP                                             |
-| QA               | ISTB                                             |
-| Design/Architect | TOGAF                                            |
-| Dev              | SQL , Java , MCSD , Salesforce Trail             |
-| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
-| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
-| Devops           |                                                  |
-| JIRA             | JIRA Admin                                       |
-| Security         | CRISC , CISSP , CISM , CISA                      |
-| Networking       | CompTIA , ITIL , CEH , Cisco                     |
 
 
