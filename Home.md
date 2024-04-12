@@ -8,10 +8,7 @@ Welcome to the turbo-guide wiki!
 * R7 Data Str ,Algorithms ( CTC 6e) , 3d
 * R8 Cert : NISM IA Old 2 bks
 * R7 Design API ( API spec) , 5d
-
-## Wishlist
 * API postman
-* API concepts 
 
 ## Backlog
 ![](https://github.com/alegunta-git/turbo-guide/blob/master/readingR17.jpg)
