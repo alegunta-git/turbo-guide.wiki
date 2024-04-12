@@ -1,11 +1,32 @@
+## PDM
+**PDM Handson**
+* Prd Roadmap (gi) , UX notes , UI Patterns , IA diagram , DB models
+* User Persona ,  User Journey , Wireframes , User Stories
+* Amazon Press Release , FAQ , Product Specification (samples) , 6p narrative
+* Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
+
+**PDM Technical**
+* HTML and CSS , SQL queries V12 , Python code snippets , 
+* Concepts - HTTP , JSON ,  REST ,  API Design
+* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
+* Web scraping, R IDE syntax commands 
+
+**PDM Ivw**
+* Core - lin , gayle , Product Design Qs , Estimation Qs , AMZ behavioral 
+* Case Math , Frameworks , Case I/w notes , V Cheng ,Case in point , Mental math 
+* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
+* Cheat sheet - Agile , JIRA ,JQL , API sample doc
+
 **AWS**
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
+**Chrome Dev**
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
 
-
-## PDM handson
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [Google blogs](https://blog.google/)
@@ -36,7 +57,6 @@
 * [UI and UX design](https://www.codecademy.com/resources/docs/uiux/button)
 * [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
 
-## PDM Tech
 **DB Design,sql**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
@@ -45,10 +65,6 @@
 * [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-
-**Style guide**
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
-* [Google dev SG](https://developers.google.com/style)
 
 **API Design**
 * Popular API : Facebook , Amazon WebServices 
@@ -63,10 +79,9 @@
 * [Twiiter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
-**Chrome Dev**
-* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
-* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+**Style guide**
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+* [Google dev SG](https://developers.google.com/style)
 
 
 **yt links**
@@ -91,7 +106,6 @@
 * [git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 
-
 ## Blogs
 **SME Blogs**
 * [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
@@ -107,5 +121,4 @@
 * [Blog](https://www.managersclub.com/rich-archbold/)
 * [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 * [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-
 
