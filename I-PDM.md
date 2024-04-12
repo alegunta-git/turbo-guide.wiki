@@ -4,25 +4,6 @@
 * [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
 
-## BSA
-**BSA tools**
-* [bsa blog](https://aoteastudios.com/blog/)
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
-
-**Testing**
-* [onecore Test case Archives](https://onecore.net/archives)
-* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [Art of Testing](https://artoftesting.com/ecommerce)
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-
-**Domain**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
-
 
 ## PDM handson
 **Press Release**
