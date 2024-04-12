@@ -1,4 +1,22 @@
 
+## Tools
+**G Suite** 
+* s/c keys : chrome , g search , yt search , g gmail , win explorer , ppt , excel , github , docker ,  gdocs tips , ghseets tricks 
+* Search : Dr Russell , G Search operators , tips ,ddg bangs 
+* Tips and hacks - gmail , chrome , g search , youtube 
+* youtube search tips #tags ,long & short videos  , playlist filters).
+* SEO : keywords , basics 
+* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
+
+**MS office**
+* Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
+* Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+* MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+* Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
+* Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats 
+* Word : Document Templates , Styles, S/c keys , Word tips , 
+* Automation : VBA , VB script , batch , selenium , unix shell 
+
 ## Windows 10
 * Use Windows Virtual Desktop ( Ctrl Windows D )
 * Master shortcut keys for MS Office , G Suite products
@@ -13,15 +31,6 @@
 * [win address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
 * [navigate win address bar](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
 * [copy text from browser to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-
-## Notepad
-* File :   New , New Window  , Open..., Save , Page Setup.., Print... , Exit
-* Edit : Undo , Cut Copy Paste Delete , Search with Bing , Find.. 
-* Edit :  Find Next  , Find Previous , Replace.. , Go To.., Select All , Time/Date
-* Format : Word Wrap , Font
-* View :  Zoom , Zoom In  , Zoom Out , Restore Zoom , Status Bar
-* Help : View Help , Send Feedback , About
-
 
 
 ## Browser   
@@ -166,6 +175,18 @@
 * Home : fill , size , color 1 , color 2 , colors , edit colors , edit w/ paint 3d 
 * View  :  zoom in , zoom out , 100% , rulers , gridlines , status bar , full screen ,thumbnail 
 
+## Notepad
+* File :   New , New Window  , Open..., Save , Page Setup.., Print... , Exit
+* Edit : Undo , Cut Copy Paste Delete , Search with Bing , Find.. 
+* Edit :  Find Next  , Find Previous , Replace.. , Go To.., Select All , Time/Date
+* Format : Word Wrap , Font
+* View :  Zoom , Zoom In  , Zoom Out , Restore Zoom , Status Bar
+* Help : View Help , Send Feedback , About
+
+**NotePad++**
+* [new lines to comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+* [np macro](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
+* [np tricks](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
 
 **MS Photo**
 * Edit Image , Rotate , Flip , Delete , File info , Start Slideshow , Create video clipchamp, Resize image , print , Copy 
@@ -173,11 +194,6 @@
 
 **GIMP**
 * TBD
-
-**NotePad++**
-* [new lines to comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
-* [np macro](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
-* [np tricks](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
 
 **Adobe reader**
 * File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text 
