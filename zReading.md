@@ -1,17 +1,7 @@
 
 **Links**
-* [crossword](https://www.crossword.in/collections/books)
-* [goodreads](https://www.goodreads.com/)
-* [G books](https://books.google.com/)
-* [udemy](https://www.udemy.com/)
 * intitle:index.of?pdf java complete reference
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-
-**Shopping**
-* [Amazon India](https://www.amazon.in/)
-* [Amazon India](https://www.amazon.com/b?node=283155)
-
-**Off the shelf**
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
 
 **syllabus**
