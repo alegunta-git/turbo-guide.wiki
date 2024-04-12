@@ -15,8 +15,6 @@
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
-
-
 ## Study Prep
 **Speed Reading**
 * Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
@@ -59,70 +57,6 @@
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 
 
-**Word Roots**
-* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-
-**yt Study**
-* [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
-* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [yt notes fin subjects](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
-* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-
-**Reading**
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [book reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* [effective reading](https://jamesclear.com/reading-comprehension-strategies)
-* [WB500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-
-**Notes** 
-* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
-* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
-* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
-* [notion](https://nira.com/how-to-use-notion/)
-* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
-* [billgnotes](https://decidingbetter.com/?p=611)
-* [billg review](https://grokable.com/2003/04/post-billg-review/)
-
-**Study hacks**
-* [edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
-* [learning strategies](https://lsc.cornell.edu/notes.html)
-* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
-* [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
-* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
-
-## Reading
-**Book Summaries**
-* [Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [Phn Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
-
-**ebooks**
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [pydocs](https://docs.python.org/3/tutorial/index.html)
-* [Unix Programming](http://www.catb.org/~esr/writings/taoup/html/)
-* [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
-
-**Sugg Reading**
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [70 books](https://learntocodewith.me/posts/programming-books/)
-* [10 books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [Investing](https://groww.in/blog/best-books-investing)
-* [med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
-* [cias](https://www.clearias.com/ias-books/)
-* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
-
-**syllabus**
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [CSE syllabus](https://www.cs.washington.edu/education/courses)
-
 ## upsc prep Links
 **Papers**
 * [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
@@ -136,9 +70,9 @@
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 * [fast math skills](https://managementconsulted.com/fast-math/)
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
-* [diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
+* [upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 
 **Art** 
 * [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
