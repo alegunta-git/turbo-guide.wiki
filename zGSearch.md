@@ -235,30 +235,16 @@ tutorial, background, how-to in it.
 
 
 ## Keyword Search 
-* Keyword + "top 10 resources"/"top resources" /"top 10 sites/"top sites" / "top 10 websites"/"top websites" 
-* Keyword + "top 10 articles"/ "top articles" / "top 10 tools"/"top tools" 
-* Keyword + "recommended resources"/"suggested resources"/"favorite resources"
-* Keyword + "useful resources"/"interesting resources" 
-* Keyword + "recommended sites"/"suggested sites" 
-* Keyword + "useful sites"/"interesting sites" / "useful tools"/"interesting tools" 
-* Keyword + "news"/"industry news" 
+* Keyword + "top 10 resources"/"top 10 websites"/"top articles"/"top tools"/"recommended resources"
 * Keyword + "whitepapers" , "videos"  , "podcasts" 
-* Keyword + site:.edu , Keyword + site:.info 
 * Keyword + filetype:doc/docx/xls/ppt/pdf 
 * Site:abc.com search phrase
-* related:www.moz.com
 * intitle:inbound marketing
 * allintitle:inbound marketing campaign
-* inurl , allinurl:ranking websites
 * "Search Marketing Guides"
-* Digital Marketing OR Content Marketing
 * CRM + “top 10 resources”/”top resources”
 * Digital marketing + “recommended resources”/”suggested resources”
 * git + “useful sites”/”interesting sites”
 * “list of + SEO + sites”
 * react + “news”/”industry news”
-* domain  + “whitepapers”, videos , podcasts
-* Search Engine Marketing + intitle:tools , widgets , infographics
 * lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
-* Blogging + site:quora.com
-
