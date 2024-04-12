@@ -66,3 +66,18 @@
 * [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
 * [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 
+## Reading Topics
+**LIG**
+* Cooking Tips , Cooking Recipes 
+* Device Ops , Device Maintenance , Driving (2w ,car)
+
+**FINANCE**
+* Cheatsheet CFP , MBA Fin , MBA Stats 
+* MF and stock picking rules
+* Investment rule of thumb , etw rule of thumb
+
+**BASICS**
+* Study Techniques , Speed reading, SQ3R
+* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
+* Note taking ( cornell , mind map, short hand , outline )
+* Vedic maths , percentage calculation  , CAT Exam - RC , DI , Math sc 
