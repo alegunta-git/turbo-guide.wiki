@@ -1,23 +1,6 @@
-## PDM
-**PDM Handson**
-* Prd Roadmap (gi) , UX notes , UI Patterns , IA diagram , DB models
-* User Persona ,  User Journey , Wireframes , User Stories
-* Amazon Press Release , FAQ , Product Specification (samples) , 6p narrative
-* Domains - ecommerce, SEO, Search (IR) , Google and Amazon whitepapers , CRM , Healthcare , Manufacturing 
 
-**PDM Technical**
-* HTML and CSS , SQL queries V12 , Python code snippets , 
-* Concepts - HTTP , JSON ,  REST ,  API Design
-* Notepad++ , Chromedev ,  G Analytics ,  Ecommerce tools
-* Web scraping, R IDE syntax commands 
-
-**PDM Ivw**
-* Core - lin , gayle , Product Design Qs , Estimation Qs , AMZ behavioral 
-* Case Math , Frameworks , Case I/w notes , V Cheng ,Case in point , Mental math 
-* PDM i/w cheat sheet , DSA revision , sys design , SRE , high scalability 
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc
-
-## Design
+## Dev
+**Design**
 * Front End: UI and Web Patterns 
 * Back End : DB Design ( OLTP/DW) , Query tuning
 * API Design : API Specification
@@ -25,8 +8,6 @@
 * Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
 * CSE : DSA , Design/OOAD , DBMS , OS(unix Internals) , DWBI , Data Mining , AI , ML , Stats , Probability , Networking
 
-
-## Dev
 **Dev Essential Skills**
 * Data Structure and Algorithm 
 * Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
@@ -55,7 +36,6 @@
 * Ivw / SD 50 min , multiple rounds ( frame pbm , organize thoughts , edge cases, validate approach w/ interviewer ) 
 * Behavioral - 3 Good , 3 Bad ( What have you learned & what will you try differently next time)
 * LC pbm : Basic (Array20 ,LL10,Tree10 , Str10) , Exp(Array60 , LL40, BT40, Str40 , Graph20) , Start 10 warm up ,Beginner 20 easy , Med 20 med
-
 
 **Data Structures - Linear**
 * Arrays / Strings 
@@ -154,28 +134,4 @@
 > * Job Scheduler ( Prioritize and distribute jobs to workers)
 > * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 > * Logging Service ( High throughput , Low latency , Easily Searchable)
-
-
-
-
-
-
-## Reading Topics
-**LIG**
-* Cooking Tips , Cooking Recipes 
-* Device Ops , Device Maintenance , Driving (2w ,car)
-
-**FINANCE**
-* Cheatsheet CFP , MBA Fin , MBA Stats 
-* MF and stock picking rules
-* Investment rule of thumb , etw rule of thumb
-
-**BASICS**
-* Study Techniques , Speed reading, SQ3R
-* 2 by 2 grid, T10 Diagram,T15 MBA diagram,
-* Note taking ( cornell , mind map, short hand , outline )
-* Vedic maths , percentage calculation  , CAT Exam - RC , DI , Math sc 
-
-
-
 
