@@ -14,4 +14,4 @@ Welcome to the turbo-guide wiki!
 ![r17](https://github.com/alegunta-git/turbo-guide/blob/master/r17%20reading.jpg)
 
 ## R8 PFin
-![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/readingR17.jpg)
+![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
