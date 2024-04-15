@@ -26,6 +26,7 @@
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
 
 **Press Release**
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
