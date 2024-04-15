@@ -297,6 +297,7 @@
 
 
 **Apple Mac**
+* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
 * [gestures](https://support.apple.com/en-in/HT204895)
 * [mac sc1](https://support.apple.com/en-in/HT201236)
 * [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
