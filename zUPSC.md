@@ -85,6 +85,7 @@
 * [asia maps](https://www.infoplease.com/atlas/asia)
 * [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
+* [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
 
 **Polity**
 * [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
