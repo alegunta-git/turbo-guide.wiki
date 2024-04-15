@@ -10,9 +10,8 @@ Welcome to the turbo-guide wiki!
 * R7 Design API ( API spec) , 5d
 * R6 JIRA : admin , 2d 
 
-
 ## R17 Reading
-![r17](https://github.com/alegunta-git/turbo-guide/blob/master/r17%20reading.jpg)
+![r17](https://github.com/alegunta-git/turbo-guide/blob/master/r17%2015apr.jpg)
 
 ## R8 PFin
 ![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
