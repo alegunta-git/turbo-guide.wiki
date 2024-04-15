@@ -26,6 +26,8 @@
 * [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
+**yt**
+* [text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
 
 ## Formulas List
 **Basic Formulas**
