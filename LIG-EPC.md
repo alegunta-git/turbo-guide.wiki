@@ -16,7 +16,8 @@
 * [yt tomato c](https://www.youtube.com/watch?v=5WmofqHvGIQ&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=3&pp=gAQBiAQB)
 
 **GTD**
-* [doc organization tips](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=11&pp=gAQBiAQB)
+* [yt doc org tips](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=11&pp=gAQBiAQB)
+* [yt Productivity](https://youtu.be/eOUcRYHukwk?si=ky4fzKPUOHjN3QU1)
 
 **Yoga**
 * [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
