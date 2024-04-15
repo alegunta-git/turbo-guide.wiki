@@ -65,6 +65,7 @@
 * [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
+* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
 
 **API Design**
 * Popular API : Facebook , Amazon WebServices 
