@@ -22,3 +22,6 @@
 * [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
+**yt deck**
+* [deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
+
