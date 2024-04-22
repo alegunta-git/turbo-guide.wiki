@@ -1,5 +1,3 @@
-**TTD**
-* [TTD Srivani](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
 
 **C Recipes**
 * [Chutney](https://www.indianhealthyrecipes.com/coriander-coconut-chutney/)
