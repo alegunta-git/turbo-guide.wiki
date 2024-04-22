@@ -2,12 +2,11 @@ Welcome to the turbo-guide wiki!
 
 ## Now
 * R5 Excel - basics - 60 fx , 2d
-* R5 Excel - data a/s , 2d
-* R8 Cert : NISM IA Old 2 bks
+* R7 Data Str ,Algorithms ( CTC 6e) , 3d
 
 ## Next
-* R7 Data Str ,Algorithms ( CTC 6e) , 3d
 * R7 Design API ( API spec) , 5d
+* R8 Cert : NISM IA Old 2 bks
 
 
 ## R8 PFin
