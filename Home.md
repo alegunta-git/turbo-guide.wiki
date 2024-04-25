@@ -5,7 +5,6 @@ Welcome to the turbo-guide wiki!
 
 ## Next
 * R7 Design API ( API spec) , 5d
-* Tiago 
 
 ## R8 PFin
 ![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
