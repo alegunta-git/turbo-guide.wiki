@@ -16,6 +16,7 @@
 **GTD**
 * [yt doc org tips](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=11&pp=gAQBiAQB)
 * [yt Productivity](https://youtu.be/eOUcRYHukwk?si=ky4fzKPUOHjN3QU1)
+* [japanese concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
 
 **Yoga**
 * [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
