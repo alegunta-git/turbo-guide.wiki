@@ -2,6 +2,7 @@ Welcome to the turbo-guide wiki!
 
 ## Now
 * R8 Cert : NISM IA Old 2 bks
+* Mar The Hindu editorial 
 
 ## Next
 * R7 Design API ( API spec) , 5d
