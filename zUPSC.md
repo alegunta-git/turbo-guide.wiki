@@ -15,14 +15,6 @@
 * Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
-## Study Prep
-**Speed Reading**
-* Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
-* Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
-* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
-* look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
-* transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
-
 **Exam Prep Tips**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
 * Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
@@ -43,6 +35,14 @@
 * learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 * Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
 
+## Study Prep
+**Speed Reading**
+* Myth : Linear(!read sequence) , Word-word(sentence,para) , laborious task(auto racing) , All parts equal value(Fast fwd , filler material ignore) 
+* Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
+* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
+* look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
+* transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
+
 **youtube niche**
 * Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
 * Review : Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
@@ -56,23 +56,24 @@
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 
-
 ## upsc prep Links
-**Papers**
+
+**Key items**
 * [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
 * [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
+* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
+
+**APA**
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+
+
+**News Papers**
 * [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 * [insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
-**study**
-* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
-* [fast math skills](https://managementconsulted.com/fast-math/)
-* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
-* [upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 
 **Art** 
 * [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
@@ -106,12 +107,72 @@
 **DM**
 * [yt DM](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
 
-**Notes**
-* [LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
-* [IAS SM](https://www.clearias.com/ias-study-materials/)
+
+**Study Material**
+* [git upsc](https://github.com/utsingh/upsc)
 * [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [IAS SM](https://www.clearias.com/ias-study-materials/)
 * [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 * [guidebooks](https://guidebooks.google.com/home)
-* [gitupsc](https://github.com/utsingh/upsc)
+
+**yt**
+* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
+* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+
+**maths**
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* [fast math skills](https://managementconsulted.com/fast-math/)
+
+**CBSE**
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+
+**Study Tips**
+* [learning strategies](https://lsc.cornell.edu/notes.html)
+* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
+* [free courses impact](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+* [edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
 
 
+**Vedas**
+* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
+
+**Word Roots**
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+
+**Reading**
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [book reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* [effective reading](https://jamesclear.com/reading-comprehension-strategies)
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+
+**Notes** 
+* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
+* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
+* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
+* [notion](https://nira.com/how-to-use-notion/)
+* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
+* [billgnotes](https://decidingbetter.com/?p=611)
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+
+**yt Study**
+* [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [yt notes fin subjects](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
+* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+
+
+**Booklist**
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
+* [70 books](https://learntocodewith.me/posts/programming-books/)
+* [10 books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
+* [15 books](https://groww.in/blog/books-investing-stock-markets-trading)
+* [Investing](https://groww.in/blog/best-books-investing)
+* [med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
+* [cias](https://www.clearias.com/ias-books/)
