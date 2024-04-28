@@ -135,3 +135,23 @@
 > * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 > * Logging Service ( High throughput , Low latency , Easily Searchable)
 
+
+## Certification
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+
+| Role             | Exam                                             |
+|------------------|--------------------------------------------------|
+| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
+| Business Analyst | CBAP                                             |
+| QA               | ISTB                                             |
+| Design/Architect | TOGAF                                            |
+| Dev              | SQL , Java , MCSD , Salesforce Trail             |
+| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
+| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
+| Devops           |                                                  |
+| JIRA             | JIRA Admin                                       |
+| Security         | CRISC , CISSP , CISM , CISA                      |
+| Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
+
+
