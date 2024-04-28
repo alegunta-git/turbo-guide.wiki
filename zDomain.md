@@ -50,3 +50,44 @@
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 * [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+
+**ddg bangs**
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+
+
+**G Search Tips**
+* [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
+* [G guide](https://www.googleguide.com/category/query-input/)
+* [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
+
+**SERP**
+* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
+* [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
+* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
+* [10 queries](https://learn.g2.com/types-of-search-queries)
+* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
+
+**SEO**
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [seo syllabus](https://swatilathia.wordpress.com/)
+* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
+* [seo mango](https://mangools.com/blog/seopedia/)
+* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
+* [seosherpa](https://seosherpa.com/search-operators/)
+
+**Operator**
+* [g adv oper](https://mangools.com/blog/google-advanced-search-operators/amp/)
+* [G Opr1](https://seosandwitch.com/google-search-operators/)
+* [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
+
+**Custom search**
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* [Chrome Search Item Wiki](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
