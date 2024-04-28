@@ -1,16 +1,10 @@
 Welcome to the turbo-guide wiki!  
 
-**wi cleanup**
-* pdm links
-* g search mv to docs
-* ms ofc utils
-
-**ideas** 
+**Tasks**
+* wi ms ofc utils
 * sayings ofc managers
 * laptop summary sheet
-
-**pc**
-* sb photos
+* pc sb photos
 
 **Now Reading**
 * Mar The Hindu editorial 
