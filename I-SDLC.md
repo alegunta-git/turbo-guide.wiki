@@ -15,6 +15,23 @@
 * [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
 * [Art of Testing](https://artoftesting.com/ecommerce)
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+
+**PM blog**
+* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
+* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
+* [PM Prj why](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
+* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
+* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
+* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
+* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
+* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
+* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
+* [Lesson Learned](https://blog.iil.com/devops-simulation-phoenix-project/)
+* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
+
+
+
 **Agile Docs**
 * [Scrum guide](https://www.visual-paradigm.com/scrum/)
 * [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
