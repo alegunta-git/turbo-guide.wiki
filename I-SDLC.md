@@ -1,10 +1,27 @@
+**Domain**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
+
+**BSA tools**
+* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* [bsa blog](https://aoteastudios.com/blog/)
+* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+
+**Testing**
+* [onecore Test case Archives](https://onecore.net/archives)
+* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [Art of Testing](https://artoftesting.com/ecommerce)
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 **Agile Docs**
 * [Scrum guide](https://www.visual-paradigm.com/scrum/)
-* [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
 * [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
 * [Agile Metrics](https://www.sealights.io/software-development-metrics/10-powerful-agile-metrics-and-1-missing-metric/)
+* [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
 
-**Blogs**
+**Agile Blogs**
 * [Agile Jottings](https://srinathramakrishnan.wordpress.com/)
 * [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
 * [XP123](https://xp123.com/articles/)
@@ -26,10 +43,10 @@
 
 **CSPO**
 * [PO learning path](https://www.scrum.org/pathway/product-owner-learning-path)
-* [PSPO](https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
-* [PO](https://www.andycleff.com/2021/10/resources-for-product-owners/)
 * [Scrum PO](https://training-course-material.com/training/Scrum_Product_Owner)
 * [QAI CSPO](https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/)
+* [PSPO](https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
+* [PO](https://www.andycleff.com/2021/10/resources-for-product-owners/)
 * [CSPO2](http://aqqurite.se/material-from-certified-scrum-product-owner-training)
 * [Games PO](https://www.slideshare.net/IsecIndia/at-pune-2014rahul-sudame-innovation-games-for-product-owners)
 * [PO Anti Patterns](https://www.linkedin.com/pulse/product-owner-interview-guide-po-anti-patterns-stefan-wolpers/)
@@ -49,17 +66,18 @@
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 * [Devops trg](https://www.devopsschool.com/courses/)
 
+
+**JIRA**
+* [define agile remove user jira](https://www.youtube.com/watch?v=Gf8vUQQQNA0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=47&pp=gAQBiAQB)
+* [JIRA pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
+* [jira dashboard](https://www.youtube.com/watch?v=2f8zV_TQPmM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=50&pp=gAQBiAQB)
+* [jira cloud admin](https://www.youtube.com/watch?v=WScAjiGdz48&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=55&pp=gAQBiAQB)
+* [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
+* [bsa write user stories](https://www.youtube.com/watch?v=ealMOH3DVDo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=51&pp=gAQBiAQB)
+
 **JQL**
 * [JQL](https://support.atlassian.com/jira-software-cloud/docs/jql-functions/)
 * [jql elements of query](https://www.youtube.com/watch?v=v0kqoCTzGNI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=48&pp=gAQBiAQB)
 * [jql complex queries](https://www.youtube.com/watch?v=SbLP7PWy-PE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=49&t=1s&pp=gAQBiAQB)
 * [intro jql](https://www.youtube.com/watch?v=BcHKXSiOHqw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=53&pp=gAQBiAQB)
 * [complex queries](https://www.youtube.com/watch?v=Bbvl9PqCePA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=54&pp=gAQBiAQB)
-* [JIRA pl](https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu)
-
-**Others**
-* [bsa write user stories](https://www.youtube.com/watch?v=ealMOH3DVDo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=51&pp=gAQBiAQB)
-* [jira dashboard](https://www.youtube.com/watch?v=2f8zV_TQPmM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=50&pp=gAQBiAQB)
-* [define agile remove user jira](https://www.youtube.com/watch?v=Gf8vUQQQNA0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=47&pp=gAQBiAQB)
-* [jira cloud admin](https://www.youtube.com/watch?v=WScAjiGdz48&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=55&pp=gAQBiAQB)
-* [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
