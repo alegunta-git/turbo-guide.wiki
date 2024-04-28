@@ -1,7 +1,3 @@
-## Blogs
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-
 
 ## Tech Cheatsheet
 **UI Patterns**
