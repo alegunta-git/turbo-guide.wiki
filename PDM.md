@@ -33,6 +33,7 @@
 
 **API Design**
 * Popular API : Facebook , Amazon WebServices 
+* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
 * [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
 * [REST API](https://www.restapitutorial.com/)
 * [Tutorial](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
@@ -42,16 +43,6 @@
 * [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
-
-**AWS**
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [AWS devops](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-
-**Whitepapers**
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
 
 **Chrome Dev**
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
