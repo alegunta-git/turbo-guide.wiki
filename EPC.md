@@ -29,3 +29,5 @@
 **Yoga**
 * [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
 * [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
+* [OMed](https://www.youtube.com/watch?v=MLmLr0KW3f0&list=PLmMyXRtEtJEbk1k9YhlP1QfnGJ2AhLK_-&index=11)
+
