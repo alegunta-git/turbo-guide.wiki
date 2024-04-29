@@ -175,4 +175,7 @@
 * [15 books](https://groww.in/blog/books-investing-stock-markets-trading)
 * [Investing](https://groww.in/blog/best-books-investing)
 * [med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
-* [cias](https://www.clearias.com/ias-books/)
+* [clear ias books](https://www.clearias.com/ias-books/)
+* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+
+
