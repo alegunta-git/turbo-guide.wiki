@@ -1,3 +1,7 @@
+## R8 PFin
+![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
+
+
 **Investments**
 * Debt : FD and RD 
 * Debt : EPF , PPF, POMIS , NSC 
