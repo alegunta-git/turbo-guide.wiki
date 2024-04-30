@@ -104,6 +104,7 @@
 * Views , page setup , zoom , window , Table 
 * Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
 * Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
+* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
 
 **MS Outlook**
 * Basics : Email account , QAT , Ribbon 
