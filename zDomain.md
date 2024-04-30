@@ -8,7 +8,7 @@
 * [xls function](https://excelx.com/formulas-functions/)
 
 **DB Design**
-* [DB design w/ UML](https://web.csulb.edu/coleges/coe/cecs/(dbdesign/dbdesign.php?page-intro.html)
+* [DB design UML](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php)
 
 **IOS**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
