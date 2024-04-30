@@ -38,6 +38,7 @@
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
 * [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
 * [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
+* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 
 **ddg bangs**
 * [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
@@ -51,6 +52,7 @@
 * [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
 * [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
+
 
 **SERP**
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
