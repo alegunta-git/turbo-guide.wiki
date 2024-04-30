@@ -4,6 +4,7 @@
 * [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
 * [Google blogs](https://blog.google/)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+* [yelp support topics](https://biz.yelp.com/support-center)
 
 
 **Prd Backlog**
