@@ -2,6 +2,16 @@
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
 
+**cmds**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [xls function](https://excelx.com/formulas-functions/)
+
+**DB Design**
+* [DB design w/ UML](https://web.csulb.edu/coleges/coe/cecs/(dbdesign/dbdesign.php?page-intro.html)
+
+**IOS**
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
 
 **Scalability**
 * [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
