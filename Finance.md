@@ -44,7 +44,7 @@
 * [retirement plan](https://freefincal.com/my-retirement-plan-to-handle-the-harsh-realities-of-the-it-industry/)
 * [MF portfolio](https://freefincal.com/my-mf-portfolio-is-worth-six-crores-in-spite-of-multiple-mistakes/)
 * [equity mf](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
-
+* [share details w/ family](https://freefincal.com/i-finally-managed-to-share-all-financial-details-with-my-wife/)
 
 **MF**
 * [MF glossary](https://cafemutual.com/glossary)
