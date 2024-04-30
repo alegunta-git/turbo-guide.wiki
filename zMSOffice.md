@@ -27,58 +27,6 @@
 * [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
 * [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
 
-**G Search**
-* [websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
-* [search google rt click](https://www.youtube.com/watch?v=pZzkAVGTT50&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=27&pp=gAQBiAQB)
-* [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
-* [custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
-* [export chrome bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* [yt Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
-* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
-
-## yt
-* [yt training guide](https://www.slideshare.net/George406752/youtube-training-guidepdf)
-* [yt dist learning](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=20&pp=gAQBiAQB)
-* [yt controls](https://www.youtube.com/watch?v=ixlrN1_XvRc&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=21&pp=gAQBiAQB)
-* [yt fast fwd](https://www.youtube.com/watch?v=rq71XqaUh7k&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=23&pp=gAQBiAQB)
-* [yt pl](https://www.youtube.com/watch?v=lnyZv9Vslts&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=19&pp=gAQBiAQB)
-* [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-* [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* [cp titles urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
-* [yt download videos](https://davidwalsh.name/download-youtube-videos)
-* [yt Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
-* [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
-
-## How To's
-* [Navigate US cutter site](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* [use netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
-* [use twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
-* [use wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
-* [use Pinterest ](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* [search movies amz prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [use whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
-* [reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
-* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
-
-**Chrome Extensions**
-* List : Linkclump , Video Adblocker , Adblock Plus , AutoCopy ,  Copy All URLs , Copy Tables , GetThemAll 
-* Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
-* [Seo chrome extension](https://ahrefs.com/blog/seo-chrome-extensions/)
-* [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
-* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
-* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
-* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Keep Tutorial](https://www.androidcentral.com/google-keep)
-* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
-* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
-
 
 ## MS office
 **MS Powerpoint** 
@@ -144,6 +92,14 @@
 > * fin modeling - offset choose indirect sumproduct small large round form controls , cell protection
 > * locate sample code snippets from google (macros) - index of links , split worksheet , convert nos to words , merge workbooks , extract file name 
 
+**MS Onenote**
+* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
+* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
+* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
+* Views , page setup , zoom , window , Table 
+* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
+* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
+
 **MS Outlook**
 * Basics : Email account , QAT , Ribbon 
 * Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
@@ -157,10 +113,16 @@
 * View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
 * [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
 
-**MS Onenote**
-* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
-* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
-* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
-* Views , page setup , zoom , window , Table 
-* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
-* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
+## How To's
+* [Navigate US cutter site](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* [use netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
+* [use twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
+* [use wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
+* [use Pinterest ](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+* [search movies amz prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [use whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
+* [reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
