@@ -9,6 +9,11 @@
 * Mutual Fund : MF(SIP) , ELSS ,Stocks / Portfolio
 * Plans : Will , Tax , Investment , Estate
 
+
+**Letters to Shareholders**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+
 **Fin Formulas**
 * [Fin Formulas index](https://financeformulas.net/index.html)
 
