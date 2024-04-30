@@ -33,6 +33,7 @@
 **Machine Learning**
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 
 **Data Mining**
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
