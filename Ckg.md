@@ -1,5 +1,5 @@
 ## Cooking
-** Recipes**
+**Recipes**
 * [yt cook rice](https://www.youtube.com/watch?v=bP0vOcIarKM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
 * [roti](https://www.cookwithmanali.com/roti-recipe/)
 * [Bhindi gravy](https://www.vegrecipesofindia.com/bhindi-masala-gravy-recipe/)
