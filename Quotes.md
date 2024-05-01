@@ -1,16 +1,19 @@
 **Declutter/GTD/Productivity Tips**
 * Repetition does not spoil prayer
-* GTD, Bujo , Tiago BASB
-* Be selective w/ Book reading , look for key points /summaries/diagrams , !read e2e , Backlog - MUST/Reference/Information
+* GTD, Bujo (Diary) , Tiago BASB , 3 MIT , Monthly/Weekly/Daily Todos ,
 * Goals -> Values -> Action Plans -> Daily Activities (Business/Personal) , Phone calls
-* GTD , Bujo Diary , 3 MIT, Monthly/Weekly/Daily Todos ,
-* 5S , PEEP(Place for everything , everything has its own place) , Reduce Clutter (Konmari)
 * Real est : Location , Location , Location
+* PEEP(Place for everything , everything has its own place) 
 * Don’t search things twice , For doing something 3rd time - automate task
+* Be selective w/ Book reading , look for key points /summaries/diagrams , !read e2e , Backlog - MUST/Reference/Information
 
 **Japanese ways of working**
 * Measure twice , cut once 
 * Kaizen , Wabi sabi ,
+* 5S Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
+* Lean Thinking 
+* (Konmari)Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First. Tidy by Category, Not by Location.,  Ask Yourself If It Sparks Joy
+* Clothes , Books ,Paper , Komono , Sentimental items 
 
 **Chinese Proverbs**
 * Talk does NOT cook rice
