@@ -48,3 +48,23 @@
 
 **Formulas**
 * Event + Response = Outcome
+
+**To learn**
+* Consultant : Issue Tree , Mckinsey Deck, Finance Modeling
+* PM : WBS , scope, , Schedule 
+* PDM : Roadmap , FAQ
+
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
+
+**Task Categories**
+* Errands ,  daily Work , Maintenance Tasks , Bill Payment reminder  , Tickler(CF), Travel Plans
