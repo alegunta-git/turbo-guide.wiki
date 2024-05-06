@@ -26,6 +26,7 @@
 * [use twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
 * [use whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
 * [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
+* [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
 
 ## QA
 * [use wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
