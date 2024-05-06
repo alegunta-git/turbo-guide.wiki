@@ -60,10 +60,13 @@
 * Awesome screenshot , ShortKeys ,  Print Friendly & PDF ,  PDF Mergy ,  Kindle Cloud Reader ,  ePubreader , R-Fiddle
 
 
-Google Suite
+## Google Suite
 * G Keep
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
+* [gk research](https://youtu.be/rnxoPlhdnYs?si=MraYctsXLQAyb_w1)
+* [gk pro](https://youtu.be/-HZkasJcbGA?si=V39ES1cwVJaZzNbh)
+* [gk master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
 
 * G Calendar
 * [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
