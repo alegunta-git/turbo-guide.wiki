@@ -43,14 +43,6 @@
 * look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
 * transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
-**youtube niche**
-* Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
-* Review : Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
-* Tech :  Tech & Gadget , Unboxing , H2 create Videos , Edu channel , Drawing & sketching tut , Digital Marketing & Blogging
-* Tips : Fashion & Style Tips , Life Hacks , Helpful Software & Apps 
-* Hobbies :Gardening , Pets&animals,DIY Crafts,Dance , Music instrument , Hairstyle Ideas , Makeup , Beauty
-* LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
-* Travel : City Tours , Travel Vlogging
 
 **Lists**
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
