@@ -20,12 +20,15 @@
 * [YT Udaipur](https://www.youtube.com/watch?v=L2sMbBtOpA4)
 * [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
 
-**World**
-* USA
+**USA**
 * [Life in USA](https://www.lifeintheusa.com/)
 * [USA travel guide](https://www.fodors.com/world/north-america/usa)
 * [USA vlog](https://www.youtube.com/watch?v=ljoO7CSGb8k&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=7&pp=gAQBiAQB)
-* Japan
+
+**Europe**
+* [Watch This Europe vlog](https://youtu.be/-usPqFg5huk?si=C3wE8dwPN0WcaQBX)
+
+**Japan**
 * [Japan](https://www.japan-zone.com/new/accommodation.shtml)
 * [Japan vlog](https://www.youtube.com/watch?v=FhDS4oP-HoM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=6&pp=gAQBiAQB)
 * Europe
