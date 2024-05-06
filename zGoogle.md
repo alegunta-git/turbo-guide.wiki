@@ -64,29 +64,29 @@
 
 
 ## Google Suite
-* G Keep
+**G Keep**
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
 * [gk research](https://youtu.be/rnxoPlhdnYs?si=MraYctsXLQAyb_w1)
 * [gk pro](https://youtu.be/-HZkasJcbGA?si=V39ES1cwVJaZzNbh)
 * [gk master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
 
-* G Calendar
+**G Calendar**
 * [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
 
-* G Drive
+**G Drive**
 * [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
 
-* G Mail
+**G Mail**
 * [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
 
-* G Lens
+**G Lens**
 * [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
 
-* G Merchant
+**G Merchant**
 * [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 
-**youtube**
+## youtube
 * [yt training guide](https://www.slideshare.net/George406752/youtube-training-guidepdf)
 * [YT ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
 * [yt Transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
