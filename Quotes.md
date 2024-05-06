@@ -1,3 +1,8 @@
+**Key**
+* Dont TRY All or NONE approach , find middle path ,keep moving 
+* Aim for the smallest next step , dont boil ocean
+* Dont REINVENT WHEEL (OPM,OPK) 
+
 **Declutter/GTD/Productivity Tips**
 * Repetition does not spoil prayer
 * GTD, Bujo (Diary) , Tiago BASB , 3 MIT , Monthly/Weekly/Daily Todos ,
@@ -20,7 +25,7 @@
 * journey of thousand miles begins with a single step
 
 **Consultant**
-* Dont REINVENT WHEEL (OPM,OPK) , Dont Boil Ocean , 80/20 Data 
+* ,  80/20 Data 
 * Pro-cons-Fixes , Sorting/Chronologies/Timelines , Causal Flow Diagram , The Matrix , Scenario/Probability tree
 
 **Management**
