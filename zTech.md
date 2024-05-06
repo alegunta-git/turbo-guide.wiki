@@ -1,7 +1,3 @@
-
-
-
-
 ## UI
 **UI patterns**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
@@ -13,6 +9,8 @@
 * [UI and UX design](https://www.codecademy.com/resources/docs/uiux/button)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 
 **UI case study**
 * [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
@@ -49,12 +47,18 @@
 
 
 ## API
+**http**
+* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
+
 **API Concepts**
 * Popular API : Facebook , Amazon WebServices 
 * [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
 * [REST API](https://www.restapitutorial.com/)
 * [Tutorial](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
+* [yt art of api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+
 
 **API List**
 * [Parse API](https://docs.parseplatform.org/rest/guide/)
@@ -68,6 +72,15 @@
 **html**
 * [html](https://schoolsofweb.com/category/html-for-beginners/)
 * [html tags*](https://www.tutorialstonight.com/html-tags-list-with-examples)
+
+**css**
+* [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
+
+**javascript**
+* [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 
 
 ## CheatSheet
@@ -84,26 +97,30 @@
 * [bootstrap docs](https://getbootstrap.com/docs/4.0/components/buttons/)
 
 
+**xls**
+* [xls function](https://excelx.com/formulas-functions/)
+
 ## Tools
 **unix**
 * [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 
-**xls**
-* [xls function](https://excelx.com/formulas-functions/)
-
 **Chrome Dev**
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
+* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+**github**
+* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 
 
+## Blogs
 **SME Blogs**
 * [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
 * [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
 * [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
-
 
 **Dev Sites**
 * [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
