@@ -6,15 +6,13 @@
 **UI patterns**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
 * [UI Patterns](https://ui-patterns.com/patterns)
-
-**UX**
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
-* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
-
 
 **UI components**
+* [yt Navigate US cutter site](https://www.youtuppibe.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [UI and UX design](https://www.codecademy.com/resources/docs/uiux/button)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 
 **UI case study**
 * [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
