@@ -98,3 +98,13 @@
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
 * [yt copy urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
 * [yt download videos](https://davidwalsh.name/download-youtube-videos)
+
+
+**youtube niche**
+* Entertainment: Trailer and Movie Reactions , Gaming V , Motivational & Inspirational Videos , Comedy , World or Local News 
+* Review : Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
+* Tech :  Tech & Gadget , Unboxing , H2 create Videos , Edu channel , Drawing & sketching tut , Digital Marketing & Blogging
+* Tips : Fashion & Style Tips , Life Hacks , Helpful Software & Apps 
+* Hobbies :Gardening , Pets&animals,DIY Crafts,Dance , Music instrument , Hairstyle Ideas , Makeup , Beauty
+* LIG : Cooking , Kitchen Hacks , Lifestyle Adv , Health , Fitness Tips , Sports,Yoga,
+* Travel : City Tours , Travel Vlogging
