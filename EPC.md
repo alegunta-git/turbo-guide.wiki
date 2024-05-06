@@ -6,6 +6,7 @@
 
 
 **Productivity Gurus**
+* [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
 * [japanese concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
 * Hyrum Smith
 * Charles Givens
