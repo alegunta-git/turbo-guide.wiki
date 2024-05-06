@@ -1,3 +1,25 @@
+## PDM Links
+**Press Release**
+* [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
+* [Google blogs](https://blog.google/)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
+**Prd Backlog**
+* [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
+* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+
+**PDM Blogs**
+* [Open PDM](https://github.com/ProductHired/open-product-management)
+* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
+* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [Blog](https://www.managersclub.com/rich-archbold/)
+* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+
+## BSA 
+
 **Domain**
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
