@@ -5,6 +5,9 @@
 * [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 
+**G advanced**
+* [g news adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+
 **SERP**
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
 * [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
