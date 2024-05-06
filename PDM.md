@@ -1,25 +1,3 @@
-## PDM Links
-
-**Press Release**
-* [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
-* [Google blogs](https://blog.google/)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-* [yelp support topics](https://biz.yelp.com/support-center)
-
-**Prd Backlog**
-* [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-
-
-**PDM Blogs**
-* [Open PDM](https://github.com/ProductHired/open-product-management)
-* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
-* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
-* [Blog](https://www.managersclub.com/rich-archbold/)
-* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-
 **yt links**
 * [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
