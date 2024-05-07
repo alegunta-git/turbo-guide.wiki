@@ -38,6 +38,7 @@
 **FinCal Blog**
 * [fin independence](https://freefincal.com/our-financial-independence-today-is-because-of-our-parents-sweat-and-toil/)
 * [fin planning p1](https://freefincal.com/financial-planning-is-simple-but-overwhelming-part-1/)
+* [asset allocation](https://freefincal.com/how-a-couple-reached-their-desired-asset-allocation-after-starting-late/)
 * [retirement plan](https://freefincal.com/my-retirement-plan-to-handle-the-harsh-realities-of-the-it-industry/)
 * [MF portfolio](https://freefincal.com/my-mf-portfolio-is-worth-six-crores-in-spite-of-multiple-mistakes/)
 * [equity mf](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
