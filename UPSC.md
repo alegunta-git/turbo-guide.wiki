@@ -1,23 +1,4 @@
-## UPSC CSE
-**Subjects**
-* GS1 : Art and Heritage , Indian society , History of India and world (Ancient, Medieval , modern)  
-* GS1 : Geography of India and world
-* GS2 : Constitution , Polity , Governance , International relations
-* GS3 : Indian economy , Internal security , Science and Tech ,
-* GS3 : Infrastructure , Disaster Management , Agriculture , Food , Environment
-* GS4 : Ethics , moral thinkers, EI , Ethics in governance
-
-**Topics**
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature , federalism , Const bodies(CAG ,ECI , Niti) 
-* IR : Organization , Conference , Summits , Reports , APEC  
-* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank ,BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
-* Science and tech : IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
-
-**Exam Prep Tips**
+**Prep Tips**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
 * Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
 * Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
@@ -29,7 +10,7 @@
 * Carry PDF/Audio and Video files in phone for revision
 * 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
 
-**UPSC Prep Mistakes**
+**Prep Mistakes**
 * Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
 * Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
 * skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
@@ -41,32 +22,42 @@
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 
-## upsc prep Links
+## Links
+**Topics**
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature 
+* Polity : federalism , Const bodies(CAG ,ECI , Niti) 
+* IR : Organization , Conference , Summits , Reports , APEC  
+* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank ,BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
+* Science and tech : IOT , AI , ML , blockchain , big data , biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
-**Key items**
-* [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
-* [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
-* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
-
+**Subjects**
+* GS1 : Art and Heritage , History of India and world (Ancient, Medieval , modern)  , World History , Indian society 
+* GS1 : Geography of India and world
+* GS2 : Constitution , Polity , Governance , Social Justice , International relations
+* GS3 : Indian economy , Agriculture & Food , Environment & Biodiversity , Science and Technology
+* GS3 : Infrastructure , Disaster Management , Internal security 
+* GS4 : Ethics , Integrity , moral thinkers, EI ,Probity in governance 
 
 **News Papers**
+* [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 * [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
+**Answer writing**
+* [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
 
 **Art** 
 * [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
-* [yt ind a&c nitins](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
-
-**History**
-* TBD
+* [yt indian a&c](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
 
 **Geography**
 * [asia maps](https://www.infoplease.com/atlas/asia)
-* [yt peninsular rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
 * [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
 
@@ -80,7 +71,6 @@
 
 **Economy**
 * [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
-* [Mrunal Budget](https://www.youtube.com/playlist?list=PLAMBum9_RkuOeHdtr8dm0n7qAvPJkaXsv)
 * [3 main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
 
 **Science**
@@ -89,20 +79,21 @@
 **DM**
 * [yt DM](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
 
-
-**Study Material**
-* [git upsc](https://github.com/utsingh/upsc)
-* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
-* [IAS SM](https://www.clearias.com/ias-study-materials/)
-* [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
-* [guidebooks](https://guidebooks.google.com/home)
-
-**yt**
-* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
+**prep tips**
+* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 
+**Study Material**
+* [guidebooks](https://guidebooks.google.com/home)
+* [IAS SM](https://www.clearias.com/ias-study-materials/)
+* [git upsc](https://github.com/utsingh/upsc)
+* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 
-
+**prep Sites**
+* [insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
 
