@@ -1,11 +1,10 @@
-// update this with table 
 **Investments**
-* Debt : FD and RD 
-* Debt : EPF , PPF, POMIS , NSC 
-* Others : Real Estate and Gold 
-* Mutual Fund : MF(SIP) , ELSS ,Stocks / Portfolio
-* Plans : Will , Tax , Investment , Estate
-
+| EF     | Insurance        | Debt | Debt  | Others      | MF/Equity | Plans        |
+|--------|------------------|------|-------|-------------|-----------|--------------|
+| E Fund | Life Insurance   | FD   | EPF   | Real Estate | SIP       | Tax Planning |
+|        | Health Insurance | RD   | PPF   | Gold        | ELSS      | Inv Planning |
+|        | 2w/4w Insurance  |      | POMIS |             | Stocks    | Est Planning |
+|        |                  |      | NSC   |             |           | Will         |
 
 **Letters to Shareholders**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
