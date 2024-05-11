@@ -6,6 +6,11 @@
 |        | 2w/4w Insurance  |      | POMIS |             | Stocks    | Est Planning |
 |        |                  |      | NSC   |             |           | Will         |
 
+
+**R8 PFin**
+![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
+
+
 **Letters to Shareholders**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
