@@ -39,6 +39,7 @@
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 
 **PM blog**
+* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
 * [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
 * [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
 * [PM Prj why](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
