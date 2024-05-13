@@ -2,36 +2,36 @@ Welcome to the turbo-guide wiki!
 
 ## R8 PFinance
 **pfin basics**
-- [ ] Monika pfin , feb
-- [ ] Fin Marathon , feb
+* _Monika pfin , feb_
+* _Fin Marathon , feb_
 
 **MF**
-- [ ] Dhirendra MF
-- [ ] Monika MF
+* Dhirendra MF
+* Monika MF
 
 **Cert**
-- [ ] NCFM 6
-- [ ] NISM MF 2
-- [ ] NISM RA 2
-- [ ] NISM IA 1
-- [ ] NISM IA 2
+* _NCFM 6_
+* _NISM MF 2_
+* _NISM RA 2_
+* NISM IA 1
+* NISM IA 2
 
 **basics**
-- [ ] Prasanna
-- [ ] IMS
+* Prasanna
+* IMS
 
 **pbm set**
-- [ ] learn online fin calc
-- [ ] xls fin functions
-- [ ] Rungta
-- [ ] NISM 
-- [ ] M Sinha
-- [ ] Case 3
+*  learn online fin calc
+*  xls fin functions
+*  Rungta
+*  NISM 
+*  M Sinha
+*  Case 3
 
 **etw**
-- [ ] learn it 
-- [ ] uma
-- [ ] dhirendra
-- [ ] qs IMP
-- [ ] MF
+* learn it 
+* uma
+* dhirendra
+* qs IMP
+* MF
 
