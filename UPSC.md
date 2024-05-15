@@ -100,4 +100,9 @@
 * [insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
+**Lists**
+* [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
+* [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
 
+**Finance**
+* [India Top 100 Companies](https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1)
