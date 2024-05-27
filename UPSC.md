@@ -1,10 +1,16 @@
+**Vedas**
+* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
+
+
 ## Subjects
 **Key**
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
 * [PYQ](https://upsc.gov.in/examinations/previous-question-papers)
 * [NP Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [Toppers Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 
 
 **Subjects**
@@ -25,55 +31,6 @@
 * Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank ,BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
 * Science and tech : IOT , AI , ML , blockchain , big data , biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
-
-
-**Links**
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-
-
-**Reference**
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
-* [asia maps](https://www.infoplease.com/atlas/asia)
-* [eco mind map](https://igcseaid.com/mind-maps/economics-0455/)
-
-**Study Material**
-* [guidebooks](https://guidebooks.google.com/home)
-* [IAS SM](https://www.clearias.com/ias-study-materials/)
-* [git upsc](https://github.com/utsingh/upsc)
-* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
-* [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
-* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
-
-
-## YT Session
-* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
-* [yt indian a&c](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
-* [yt rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
-* [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
-* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
-* [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
-* [yt IR1(https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
-* [yt IR2(https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
-* [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
-* [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
-* [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
-
-**prep tips**
-* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
-* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
-* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
-
-
-**Data Points**
-* [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
-* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
-* [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
-* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* [India Top 100 Companies](https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1)
-
 
 **Study Tips**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
@@ -99,3 +56,109 @@
 * Pavneet , Gamla , 71 to 51 , 
 * Quora : abhinash mishra , bhavesh mishra
 * IAS : Saurabh Gaur 
+
+
+**Links**
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+
+**Study Plan**
+* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
+* [clear ias books](https://www.clearias.com/ias-books/)
+* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
+
+**Reference**
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
+* [asia maps](https://www.infoplease.com/atlas/asia)
+* [eco mind map](https://igcseaid.com/mind-maps/economics-0455/)
+
+**Topper Notes**
+* [git upsc](https://github.com/utsingh/upsc)
+* [guidebooks](https://guidebooks.google.com/home)
+* [IAS SM](https://www.clearias.com/ias-study-materials/)
+* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [Sociology notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
+
+## YT Session
+* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
+* [yt indian a&c](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
+* [yt rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
+* [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
+* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
+* [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
+* [yt IR1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
+* [yt IR2](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
+* [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
+* [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
+* [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
+
+
+**Data Points**
+* [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
+* [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
+* [India Top 100 Companies](https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1)
+* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
+* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
+
+
+## Study
+**Notes Speed Reading**
+* Myth : Linear(!read sequence) , Word2w (sentence,para) , task(auto racing) , All parts equal value(Fast fwd ,ignore filler material) 
+* Read : eliminate distractions , rdg purpose , quick pre-read(Front,back,toc,dia) , read key chapter(get core ideas) 
+* Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
+* look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
+* transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
+
+**Reading**
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+
+**Writing**
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+
+**maths**
+* [fast math skills](https://managementconsulted.com/fast-math/)
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+
+**CBSE**
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+
+**Tips**
+* [learning strategies](https://lsc.cornell.edu/notes.html)
+* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
+* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
+
+**BASB Tools**
+* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
+* [notion](https://nira.com/how-to-use-notion/)
+
+**Note Taking** 
+* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
+* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
+* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
+* [billgnotes](https://decidingbetter.com/?p=611)
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+* [yt notes fin subj](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
+* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+
+**Booklist**
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
+* [70 dev books](https://learntocodewith.me/posts/programming-books/)
+* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
+* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
+* [bk Investing](https://groww.in/blog/best-books-investing)
+* [upsc med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
+* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
