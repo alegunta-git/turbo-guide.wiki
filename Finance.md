@@ -1,15 +1,43 @@
-**Investments**
-| EF     | Insurance        | Debt | Debt  | Others      | MF/Equity | Plans        |
-|--------|------------------|------|-------|-------------|-----------|--------------|
-| E Fund | Life Insurance   | FD   | EPF   | Real Estate | SIP       | Tax Planning |
-|        | Health Insurance | RD   | PPF   | Gold        | ELSS      | Inv Planning |
-|        | 2w/4w Insurance  |      | POMIS |             | Stocks    | Est Planning |
-|        |                  |      | NSC   |             |           | Will         |
+**Fin Trackers**
+* [money control](https://www.moneycontrol.com/stocksmarketsindia/)
+* [G finance](https://www.google.com/finance/?hl=en)
+* [Screener](https://www.screener.in/)
+
+**Adv Search**
+* [G Advanced](https://www.google.com/advanced_search)
+
+**News**
+* [Akashavani News Apple Podcasts](https://podcasts.apple.com/in/podcast/akashavani-sanskrit-news/id1535957202)
+* [Mausam](https://mausam.imd.gov.in)
+
+**Amazon**
+* [Amazon India](https://www.amazon.in/)
+* [Amazon USA](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_3?keywords=system+design&qid=1695365355&sr=8-3)
+* [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 
-**R8 PFin**
-![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
 
+**SME**
+* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* manish chokani
+* louis yamada
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [billg](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
+* [howard s](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
+
+**Jobs**
+* [jobs](https://www.itjobswatch.co.uk/)
+
+**Fin Calculator/Trackers**
+* [ICICI Calc](https://www.icicidirect.com/calculators)
+* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
+* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
+* [crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
+* [jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
+* [best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
 
 **Letters to Shareholders**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
@@ -81,5 +109,18 @@
 * [stock2](https://www.udemy.com/course/the-beginners-guide-to-the-stock-market/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-YjRUoydXqVlPzJaQZm7TWg&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
 * [fin modeling](https://www.udemy.com/course/financial-modeling-asimplemodel/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-kKShEhK25oQ6i9nYnUTcqQ&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
 * [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
+
+
+**Investments**
+| EF     | Insurance        | Debt | Debt  | Others      | MF/Equity | Plans        |
+|--------|------------------|------|-------|-------------|-----------|--------------|
+| E Fund | Life Insurance   | FD   | EPF   | Real Estate | SIP       | Tax Planning |
+|        | Health Insurance | RD   | PPF   | Gold        | ELSS      | Inv Planning |
+|        | 2w/4w Insurance  |      | POMIS |             | Stocks    | Est Planning |
+|        |                  |      | NSC   |             |           | Will         |
+
+
+**R8 PFin**
+![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
 
 
