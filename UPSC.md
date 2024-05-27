@@ -5,6 +5,7 @@
 * [PYQ](https://upsc.gov.in/examinations/previous-question-papers)
 * [NP Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [ARC reports](https://darpg.gov.in/arc-reports)
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 * [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 
@@ -58,6 +59,16 @@
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 * [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
 * [summary of reports](https://www.drishtiias.com/summary-of-important-reports)
+* [CCRT](https://ccrtindia.gov.in/resources/visual-arts/)
+* [Geo Amit Sengupta](https://www.youtube.com/@amitsengupta01/playlists) Read Class 11 Phy Geo
+* [Polity - PRS](https://prsindia.org/)
+* [studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
+* [eco - mrunal pl](https://www.youtube.com/@TheMrunalPatel/playlists)
+* [president of india speeches](https://presidentofindia.nic.in/speeches)
+* [vision ias current affairs](https://www.insightsonindia.com/current-affairs-upsc/)
+* [gk today](https://www.gktoday.in/)
+* [law commission of india](https://lawcommissionofindia.nic.in/)
+* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
 
 **Study Plan**
 * [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
