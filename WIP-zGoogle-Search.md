@@ -31,12 +31,12 @@
 * filetype:py regression site:github.com
 * list of birds filetype:csv 
 
-TUTORIAL
-domain tutorial (sailing) | domain dictionary
-domain glossary ( project management / agile ) | domain database (fish/education)
-model airplanes how-to , diy 
-bay area resource for teachers
-define term , *-search , "childhood * obesity"
+**Tutorial and edu**
+* domain tutorial (sailing) | domain dictionary
+* domain glossary ( project management / agile ) | domain database (fish/education)
+* model airplanes how-to , diy 
+* bay area resource for teachers
+* define term , *-search , "childhood * obesity"
 
 **Misc**
 * how long is the ganges river in km
@@ -51,7 +51,11 @@ define term , *-search , "childhood * obesity"
 * Top 10 payroll processing systems
 
 
-Sites
-* [G Scholar](https://scholar.google.com/)
-* [G Books](https://books.google.co.in/)  , toc related books by author 
-* Q&A Sites   (quora / reddit / blogs / facebook groups / stack exchange)
+**Sites**
+* G Scholar 
+* G Books , Toc related books by author 
+* G Finance (Market data)
+* Q&A Sites   (quora / reddit / facebook groups)
+* Dev ( Stack overflow , Stack exchange)
+* Blogs ( blog search)
+* Movies (IMDB)
