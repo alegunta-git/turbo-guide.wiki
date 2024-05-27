@@ -1,9 +1,3 @@
-TD move this to domain
-**Scalability**
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-
-
 ## Dev Skills
 **Dev Essential Skills**
 * Data Structure and Algorithm 
