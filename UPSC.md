@@ -3,6 +3,7 @@
 * [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
 
 
+
 ## Subjects
 **Key**
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
@@ -162,3 +163,34 @@
 * [bk Investing](https://groww.in/blog/best-books-investing)
 * [upsc med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
 * [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+
+
+
+**Book Search**
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+* [G books](https://books.google.com/)
+* intitle:index.of?pdf java complete reference
+
+**Book Summaries**
+* [IMP Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
+* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
+* [Phn Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
+
+**Training**
+* [udemy](https://www.udemy.com/)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+
+**syllabus**
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+
+**docs**
+* [pydocs](https://docs.python.org/3/tutorial/index.html)
+* [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+
+**Software**
+* [alt software](https://alternative.me/)
+
+
