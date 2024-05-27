@@ -1,5 +1,5 @@
 Welcome to the turbo-guide wiki!
-## May and June pFin Reading List
+## R8 PFin Reading List
 | category      | book         | status | dates |
 |---------------|--------------|--------|-------|
 | basics        | monika       | done   | feb   |
