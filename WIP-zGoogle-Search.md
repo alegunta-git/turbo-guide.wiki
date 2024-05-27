@@ -46,11 +46,6 @@
 * "The Shawshank Redemption" + review + movie
 * "machine Intelligence" conference
 
-**BSA**
-* Payroll processing systems
-* Top 10 payroll processing systems
-
-
 **Sites**
 * G Scholar 
 * G Books , Toc related books by author 
@@ -59,3 +54,15 @@
 * Dev ( Stack overflow , Stack exchange)
 * Blogs ( blog search)
 * Movies (IMDB)
+
+
+**BSA**
+* Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems ,  payroll processing features
+* agile types of projects , requirement  risks
+* jad / alpha testing / ab testing 
+* anti fraud system for banks
+* mobile banking , mobile banking products , oss
+* customer registration form 
+* java ui / mainframe systems screen /meta data/web service example / wireframe tutorial
+* aml comliance /anti money laundering /credit appraisal / aml system requirements /aml functionality /aml transaction monitoring
+* healthcare regulations in us
