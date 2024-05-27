@@ -56,6 +56,8 @@
 
 **Links**
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
+* [summary of reports](https://www.drishtiias.com/summary-of-important-reports)
 
 **Study Plan**
 * [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
