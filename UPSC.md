@@ -6,6 +6,7 @@
 * [NP Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * [ARC reports](https://darpg.gov.in/arc-reports)
+* [pib press releases](https://pib.gov.in/allRel.aspx)
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 * [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 
@@ -69,6 +70,8 @@
 * [gk today](https://www.gktoday.in/)
 * [law commission of india](https://lawcommissionofindia.nic.in/)
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
+* [vikaspedia](https://vikaspedia.in/InDG)
+* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
 
 **Study Plan**
 * [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
