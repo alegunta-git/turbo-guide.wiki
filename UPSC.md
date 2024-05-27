@@ -127,8 +127,10 @@
 **CBSE**
 * [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
 * [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [Board of Intermediate Education, AP](https://bieap.apcfss.in/)
 
 **Tips**
+* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
 * [learning strategies](https://lsc.cornell.edu/notes.html)
 * [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
 * [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
