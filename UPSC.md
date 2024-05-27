@@ -1,8 +1,3 @@
-**Vedas**
-* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
-
-
 
 ## Subjects
 **Key**
