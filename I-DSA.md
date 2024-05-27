@@ -1,3 +1,9 @@
+TD move this to domain
+**Scalability**
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+
+
 ## Dev Skills
 **Dev Essential Skills**
 * Data Structure and Algorithm 
@@ -48,11 +54,8 @@
 * OS : 1-15 
 * DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
 * Video :  CLRS videos , Sicp , dsa narendra garg
-* Interview Pattern (50 min)
-  * Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral
-   * 3 Good , 3 Bad
-   * What have you learned & what will you try differently next time)
+* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
 
 ## Data Structures and Algorithms 
 **Linear Data Structures**
@@ -101,12 +104,16 @@
 * Linear Prog (capacity planning) 
 
 **Machine Learning Algorithms**
-* Linear regression  / Logistic regression  / Decision tree 
-* Random forest algorithm  / Dimensionality reduction algorithms / Gradient boosting algorithm and AdaBoosting algorithm 
-* unsupervised learning , clustering , euclidean/manhattan/cosine/k-means , hierarchial c , Neural network (ANN)
-* Dimensionality reduction , Principal component analysis , Association rules (market basket) , Apriori , FP growth , SVM 
-* Supervised learning , Decision tree , classifiers , logistic regression ,naive Bayes , linear regression , regression tree ,gradient boost 
-* NLP (Sentiment analysis) , recommendation engine(Content,collaborative filtering) , CAP , Streaming , Data compression(huffman) 
+* Linear regression  / Logistic regression 
+* Decision tree , classifiers
+* Random forest algorithm  / Dimensionality reduction algorithms 
+* Gradient boosting algorithm and AdaBoosting algorithm  , Apriori
+* unsupervised learning ,  Supervised learning , clustering , euclidean/manhattan/cosine/k-means 
+* hierarchial c , Neural network (ANN)
+* PAC Principal component analysis , Association rules (market basket) 
+* SVM , NLP (Sentiment analysis) , 
+* Streaming , Data compression(huffman) 
+* [google ml course](https://developers.google.com/machine-learning)
 
 **Recommender Systems**
 * Collaborative filtering
@@ -131,22 +138,8 @@
 > * Design Stack Overflow 
 > * Design Amazon - Online Shopping System 
 > * Design Facebook - a social network 
+* [gh grk ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
 
-
-**System Design**
-* [Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [System Design prep res](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
-* [t10 tips sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
-* [t10 sysdesign](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-* [Calc Capacity SD](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
-* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
-* [latency numbers](https://gist.github.com/jboner/2841832)
-* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
-
-**Scalability**
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 
 
 ## System Design
@@ -193,6 +186,17 @@
 * Logging Service ( High throughput , Low latency , Easily Searchable)
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
+
+**System Design**
+* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
+* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [Latency numbers](https://gist.github.com/jboner/2841832)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 
 
 ## Skills
