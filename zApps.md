@@ -1,3 +1,4 @@
+* [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 
 ## Productivity Tips
 * Browser : Ctrl K(Search) | windows cmd glass(Search) | Blog 101 titles(Search content)
