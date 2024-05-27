@@ -1,4 +1,81 @@
-**Prep Tips**
+## Subjects
+**Key**
+* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* [PYQ](https://upsc.gov.in/examinations/previous-question-papers)
+* [NP Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [Toppers Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+
+
+**Subjects**
+* GS1 : Art and Heritage , History of India and world (Ancient, Medieval , modern)  , World History , Indian society 
+* GS1 : Geography of India and world
+* GS2 : Constitution , Polity , Governance , Social Justice , International relations
+* GS3 : Indian economy , Agriculture & Food , Environment & Biodiversity , Science and Technology
+* GS3 : Infrastructure , Disaster Management , Internal security 
+* GS4 : Ethics , Integrity , moral thinkers, EI ,Probity in governance 
+
+**Topics**
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature 
+* Polity : federalism , Const bodies(CAG ,ECI , Niti) 
+* IR : Organization , Conference , Summits , Reports , APEC  
+* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank ,BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
+* Science and tech : IOT , AI , ML , blockchain , big data , biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
+
+
+**Links**
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+
+
+**Reference**
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
+* [asia maps](https://www.infoplease.com/atlas/asia)
+* [eco mind map](https://igcseaid.com/mind-maps/economics-0455/)
+
+**Study Material**
+* [guidebooks](https://guidebooks.google.com/home)
+* [IAS SM](https://www.clearias.com/ias-study-materials/)
+* [git upsc](https://github.com/utsingh/upsc)
+* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
+* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
+
+
+## YT Session
+* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
+* [yt indian a&c](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
+* [yt rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
+* [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
+* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
+* [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
+* [yt IR1(https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
+* [yt IR2(https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
+* [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
+* [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
+* [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
+
+**prep tips**
+* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
+* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
+
+
+**Data Points**
+* [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
+* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
+* [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
+* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
+* [India Top 100 Companies](https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1)
+
+
+**Study Tips**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
 * Review syllabus , Topics : Length + weight age , Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
 * Get study material (textbooks, Coaching material , Old Q papers , internet) ,Attend Classes(HW,CW)
@@ -18,91 +95,7 @@
 * learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 * Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
 
-**Prep Mistakes**
+**SME**
 * Pavneet , Gamla , 71 to 51 , 
 * Quora : abhinash mishra , bhavesh mishra
-
-**Lists**
-* Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
-* Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
-
-## Links
-**Topics**
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature 
-* Polity : federalism , Const bodies(CAG ,ECI , Niti) 
-* IR : Organization , Conference , Summits , Reports , APEC  
-* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank ,BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
-* Science and tech : IOT , AI , ML , blockchain , big data , biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
-
-**Subjects**
-* GS1 : Art and Heritage , History of India and world (Ancient, Medieval , modern)  , World History , Indian society 
-* GS1 : Geography of India and world
-* GS2 : Constitution , Polity , Governance , Social Justice , International relations
-* GS3 : Indian economy , Agriculture & Food , Environment & Biodiversity , Science and Technology
-* GS3 : Infrastructure , Disaster Management , Internal security 
-* GS4 : Ethics , Integrity , moral thinkers, EI ,Probity in governance 
-
-**News Papers**
-* [Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [How to read Hindu NP](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-
-**Answer writing**
-* [UPSC Answer Booklet](http://www.visionias.in/resources/toppers_answers.php)
-* [upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
-
-**Art** 
-* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
-* [yt indian a&c](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
-
-**Geography**
-* [asia maps](https://www.infoplease.com/atlas/asia)
-* [yt rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
-* [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
-
-**Polity**
-* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
-* [mmap polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
-
-**IR**
-* [yt mapping1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
-* [yt I and R](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
-
-**Economy**
-* [mind map eco](https://igcseaid.com/mind-maps/economics-0455/)
-* [3 main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
-
-**Science**
-* [yt s&t](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
-
-**DM**
-* [yt DM](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
-
-**prep tips**
-* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
-* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
-* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
-
-**Study Material**
-* [guidebooks](https://guidebooks.google.com/home)
-* [IAS SM](https://www.clearias.com/ias-study-materials/)
-* [git upsc](https://github.com/utsingh/upsc)
-* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
-* [Soclgy notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
-
-**prep Sites**
-* [insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
-
-**Lists**
-* [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
-* [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
-
-**Finance**
-* [India Top 100 Companies](https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1)
+* IAS : Saurabh Gaur 
