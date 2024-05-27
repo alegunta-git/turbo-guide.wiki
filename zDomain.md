@@ -1,3 +1,27 @@
+## Scalability
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+
+## Database
+* [DB design UML](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php)
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+
+## Web design
+* [web design guidelines](https://designsystem.digital.gov/)
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+
+## Calc
+* [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+
+## Unix
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
+
+## Enterprise Apps
+* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
+
 ## UI
 **UI patterns**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
@@ -12,26 +36,13 @@
 * [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 * [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 
-
 **wireframe**
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 * [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
 
-**web design**
-* [web design guidelines](https://designsystem.digital.gov/)
-* [web style guide](https://webstyleguide.com/wsg3/index.html)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
-
 **Style guide**
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 * [Google dev SG](https://developers.google.com/style)
-
-
-## Database
-**DB Design**
-* [DB design UML](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php)
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 
 **oracle sql**
 * [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
@@ -99,10 +110,6 @@
 * [xls function](https://excelx.com/formulas-functions/)
 
 ## Tools
-**unix**
-* [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 
 **Chrome Dev**
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
