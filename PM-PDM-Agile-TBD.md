@@ -1,4 +1,3 @@
-
 ## BSA 
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
@@ -36,7 +35,6 @@
 
 ## Agile
 **Agile Docs**
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
 * [Scrum guide](https://www.visual-paradigm.com/scrum/)
 * [GSA Tech guide](https://tech.gsa.gov/guides/#agile+api+design+development+devsecops+team)
 * [Agile Metrics](https://www.sealights.io/software-development-metrics/10-powerful-agile-metrics-and-1-missing-metric/)
@@ -106,20 +104,4 @@
 * [How to pass SAFE 40 exam](https://umarani.com/how-pass-leading-safe-40-exam)
 * [Scrum crazy](https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/)
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
-
-
-## PDM Product Manager
-**Press Release**
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [Google PR](https://blog.google/)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-
-FAQ
-* [yelp support topics](https://biz.yelp.com/support-center)
-
-**Prd Backlog**
-* [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-* [gh Open PDM](https://github.com/ProductHired/open-product-management)
-
 
