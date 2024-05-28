@@ -41,12 +41,19 @@
 * G Analytics
 * e-comm tools
 
+**TEditor NotePad++**
+* [new lines to comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+* [np macro](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
+* [np tricks](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
+* [yt bookmark](https://youtu.be/g3sOIqs1Ifw?si=i5dv8yN89IYqR0hH)
+* [yt space removal](https://youtu.be/y3rNhoHQCQU?si=ZLDeGf8_mwsjdD71)
+
 **http**
 * [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
 * [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 
+**json**
 * [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-
 
 **API Concepts**
 * Popular API : Facebook , Amazon WebServices 
@@ -99,6 +106,11 @@
 **Apps**
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 
+**Python**
+* [pydocs](https://docs.python.org/3/tutorial/index.html)
+
+**Oradoc**
+* [Oracle 9i](https://docs.oracle.com/cd/B10501_01/index.htm)
 
 **PDM Qs**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
