@@ -40,23 +40,12 @@
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 * [economist chart of day](https://www.economist.com/graphic-detail)
 
-## PM
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-* [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
 
-## PDM
+PDM
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
-## Agile
-* [Agile Interview](https://mindmajix.com/agile-interview-questions)
-* [Agile 2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [SM1](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [SM2](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-* [200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
 
 ## Dev
 **Technical skills**
