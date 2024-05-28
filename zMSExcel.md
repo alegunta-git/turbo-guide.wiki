@@ -1,4 +1,6 @@
 ## Formulas
+* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+
 **Basic Formulas**
 | Category | Examples                                                                                  |
 |----------|-------------------------------------------------------------------------------------------|
@@ -10,6 +12,32 @@
 | Finance  | PV  FV RATE NPER  , NPV XNPV  IRR XIRR MIRR                                               |
 | Finance  | PMT PPMT IPMT ISPMT CUMIPMT CUMPRINC                                             |
 | Finance  | DB DDB VDB SLN SYD NOMINAL EFFECT FVSCHEDULE                                             |
+
+## Links
+**Basics**
+* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
+* [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
+* [xls tips300](https://excelchamps.com/guides/tips/)
+
+**Functions**
+* [xlsJet 350](https://exceljet.net/functions)
+* [xls fn](https://www.excelfunctions.net/excel-functions-list.html)
+* [xls easy fn](https://www.excel-easy.com/functions.html)
+* [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
+* [xls Stats fn](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
+* [xls Stats fn2](https://bettersolutions.com/excel/functions/statistical-category.htm) 
+
+**Topics**
+* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
+* [wsj 2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
+* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
+* [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
+* [yt xls](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+* [yt text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+* [bks FinModeling](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
 
 
 ## Investment
@@ -178,54 +206,6 @@
 *  t.inv ( 0.25 , 10) ,  t.test ( a1:a12 , b1:b12 , 2, 1 ) ,  weibull( 1,3,1,false) 
 * z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
 
-## Links
-**Basics**
-* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
-* [Excel Shortcut Keys](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
-* [Excel YT](https://www.youtube.com/watch?v=9iQj0Lix7UM)
-* [300excel](https://excelchamps.com/guides/tips/)
-* [excel tips](https://www.teachexcel.com/excel-tutorial/#9)
-* [excel short cut](https://www.myonlinetraininghub.com/excel-shortcuts)
-* [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
-* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
-* [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
-
-**Functions**
-* [Excel Jet 350 Functions](https://exceljet.net/functions)
-* [Excel Functions](https://www.excelfunctions.net/excel-functions-list.html)
-* [Excel Fn Easy Excel](https://www.excel-easy.com/functions.html)
-
-**Stats**
-* [Excel Stats Functions](https://bettersolutions.com/excel/functions/statistical-category.htm) 
-* [2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
-* [Real Stats ](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
-* [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
-
-**Fin modeling**
-* [Fin Modeling books](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
-* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
-
-**yt**
-* [text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
-
-
-
-**Finance Modelling**
-* Cell ref ($) , index() with 2 match , vl with true , indirect w/ cell 
-* SC , if and or not iferror , edate eomonth , 
-* form buttons , gridlines . grouping , data validation 
-* Income stmt , bal sheet cash flow , ratio analysis , 
-* debt to service coverage , int coverage , 
-* profitability , turnover , terminal value , 
-* npv irr , cost of finance , revenue and cost drivers , operating income and costs 
-* amortization and depreciation schedule , 
-* debt schedules repayment , 
-* working capital schedule 
-* equity debt drawdown fast modeling std
-
-
-
 
 **MS Excel**
 * Formulas , Chart , Dashboard , Statistics , Finance Modeling
@@ -252,4 +232,17 @@
 > * Macros - Selection techniques , looping , worksheets , file object 
 > * fin modeling - offset choose indirect sumproduct small large round form controls , cell protection
 > * locate sample code snippets from google (macros) - index of links , split worksheet , convert nos to words , merge workbooks , extract file name 
+
+**Finance Modelling**
+* Cell ref ($) , index() with 2 match , vl with true , indirect w/ cell 
+* SC , if and or not iferror , edate eomonth , 
+* form buttons , gridlines . grouping , data validation 
+* Income stmt , bal sheet cash flow , ratio analysis , 
+* debt to service coverage , int coverage , 
+* profitability , turnover , terminal value , 
+* npv irr , cost of finance , revenue and cost drivers , operating income and costs 
+* amortization and depreciation schedule , 
+* debt schedules repayment , 
+* working capital schedule 
+* equity debt drawdown fast modeling std
 
