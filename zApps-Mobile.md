@@ -1,5 +1,5 @@
 **Most Used Mobile apps**
-*WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+* WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
 **Browser**
 * Chrome
