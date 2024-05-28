@@ -1,3 +1,14 @@
+**IMP**
+* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
+* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+
+**Leetcode Patterns**
+* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
+* [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
+* [10 Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+
 ## Dev Skills
 **Dev Essential Skills**
 * Data Structure and Algorithm 
@@ -181,6 +192,20 @@
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 
+**Scaler**
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+
+**Dev Int Qs**
+* [Prog Interview links Reddit](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+* [G Intvw](https://www.educative.io/blog/google-coding-interview)
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+
+
 **System Design**
 * [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
@@ -192,10 +217,58 @@
 * [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
 * [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 
+## Case Interview
+**Case Maths**
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+
+**Consulting Interview**
+* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 
 ## Skills
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+
+## I Handbook
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [PDM int handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
+**Intvw Prep blogs**
+* [Job portals](https://www.keka.com/best-job-portals-in-india)
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+
+## yt
+* [yt Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
+* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
+* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
+* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
+* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
+* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
+* [yt recruiter cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
+* [yt indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
+* [yt C resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
+* [yt cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
+* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
+* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
+
 
 
 ## Certification
