@@ -57,25 +57,6 @@
 **Mobile IOS**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
 
-**API http**
-* [HTTP](https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf)
-* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-
-**API Concepts**
-* Popular API : Facebook , Amazon WebServices 
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [REST API tutorial](https://www.restapitutorial.com/)
-* [doc apis](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-
-**API List**
-* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
-* [Parse API](https://docs.parseplatform.org/rest/guide/)
-* [Stripe API](https://stripe.com/docs/api/customers)
-* [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
-* [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
-
 
 ## DESIGN
 **DB Design**
@@ -112,59 +93,20 @@
 
 **UI components**
 * [ui patterns list](https://design.mindsphere.io/patterns/button.html)
-* [UI and UX design](https://www.codecademy.com/resources/docs/uiux/button)
+* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [yt US cutter site](https://www.youtuppibe.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 * [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 * [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 
-* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
-
-## TECH
-**HTML**
-* [html](https://schoolsofweb.com/category/html-for-beginners/)
-* [html tags*](https://www.tutorialstonight.com/html-tags-list-with-examples)
-* [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [html dom](https://www.geeksforgeeks.org/dom-document-object-model/)
-* [HTML](https://htmlcheatsheet.com/)
-
-**CSS**
-* [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
-* [CSS](https://htmlcheatsheet.com/css/)
-* [bootstrap docs](https://getbootstrap.com/docs/4.0/components/buttons/)
-
-**javascript**
-* [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [JS](https://htmlcheatsheet.com/js/)
-
-**Regex**
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-
-**dev testing**
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
+## CSE 
+**Unix**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
 ## Tools
 **github**
 * [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
-* [xls function](https://excelx.com/formulas-functions/)
-
-**Chrome Browser**
-* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
-
-**Chrome Dev**
-* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
-* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-
-
-## CSE 
-**Unix**
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
