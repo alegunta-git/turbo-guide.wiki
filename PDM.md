@@ -7,7 +7,7 @@
 * Wireframes , User Persona , User Journey 
 * User Stories
 * UI Patterns , DB models 
-* Mobile(IOS,Android),APIs
+
 
 **PDM Tech**
 * NP++(Text editor)
