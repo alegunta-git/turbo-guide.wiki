@@ -121,7 +121,11 @@
 **Image Editing MS paint**
 * [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
 * [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
+* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
 
 **PDF Adobe reader**
 * [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
 * [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
+
+**yt plr**
+* [Social Nw](https://www.youtube.com/@howtechweb/playlists)
