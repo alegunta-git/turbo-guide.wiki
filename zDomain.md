@@ -154,22 +154,3 @@
 * [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 
-## Blogs
-**SME Blogs**
-* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
-* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
-
-**Dev Sites**
-* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
-* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
-* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
-* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
-* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
-* [pdf highlight desklamp](https://desklamp.io/)
-* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
-* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
