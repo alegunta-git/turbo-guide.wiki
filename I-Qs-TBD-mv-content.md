@@ -1,6 +1,7 @@
 **IMP**
-* [gfg Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
-* [gfg top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
+* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
+* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
+
 * [gdr scrum master](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
 * [gdr PM](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5#ip=1)
 
@@ -17,20 +18,9 @@
 * [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 
 **Consulting Interview**
-* [Consulting Case](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 * [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 * [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-
-**Mck Deck**
-* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
-* [Deck Examples](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [Mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
-* [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-
-**yt deck**
-* [deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
 
 ## I Handbook
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
@@ -38,7 +28,6 @@
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * [PDM interview handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [economist chart of day](https://www.economist.com/graphic-detail)
 
 ## Dev
 **Technical skills**
