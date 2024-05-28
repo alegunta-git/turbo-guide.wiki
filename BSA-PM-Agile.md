@@ -1,4 +1,5 @@
 ## BSA 
+* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
