@@ -194,6 +194,7 @@
 
 **Scaler**
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
+* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
 
 **Dev Int Qs**
 * [Prog Interview links Reddit](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
@@ -204,7 +205,6 @@
 * [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
 * [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
 * [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-
 
 **System Design**
 * [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
