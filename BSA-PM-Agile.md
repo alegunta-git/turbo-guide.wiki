@@ -105,3 +105,17 @@
 * [Scrum crazy](https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/)
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
+## Qs 
+**Agile**
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+
+**PM**
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+* [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
+
