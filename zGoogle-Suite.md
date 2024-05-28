@@ -85,7 +85,7 @@
 * [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
 * [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
 * [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
-
+* [G Seo](https://developers.google.com/search/docs)
 
 **Chrome Extensions**
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
