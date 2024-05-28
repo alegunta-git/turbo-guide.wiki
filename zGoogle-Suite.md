@@ -1,6 +1,4 @@
-
 ## SERP
-**SERP**
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
 * [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
@@ -55,7 +53,7 @@
 * [yt transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
 * [yt controls](https://www.youtube.com/watch?v=ixlrN1_XvRc&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=21&pp=gAQBiAQB)
 * [yt fast fwd](https://www.youtube.com/watch?v=rq71XqaUh7k&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=23&pp=gAQBiAQB)
-* [yt playlist] (https://www.youtube.com/watch?v=lnyZv9Vslts&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=19&pp=gAQBiAQB)
+* [yt playlist](https://www.youtube.com/watch?v=lnyZv9Vslts&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=19&pp=gAQBiAQB)
 * [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
 * [yt copy urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
