@@ -7,7 +7,9 @@
 
 ## MOOC
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-
+* [udemy](https://www.udemy.com/)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
 
 ## Blogs
 **PDM Blogs**
