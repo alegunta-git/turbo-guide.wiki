@@ -1,10 +1,31 @@
-## PM Project Manager
+## Glossary
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
 
+
+## BSA 
+* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [bsa blog](https://aoteastudios.com/blog/)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+
+
+## Testing
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [Art of Testing](https://artoftesting.com/ecommerce)
+* [onecore Test case Archives](https://onecore.net/archives)
+
+## PM Project Manager
 **PMP Exam**
 * [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
 * PMBOK , PM Question Bank
 * [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
 
 **WBS Estimation Plan**
 * [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
@@ -20,56 +41,6 @@
 * [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 * [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
 * [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-
-## BSA
-**Testing**
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-* [ecommtesting](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [Art of Testing](https://artoftesting.com/ecommerce)
-* [onecore Test case Archives](https://onecore.net/archives)
-
-
-
-## Agile
-
-
-## Devops
-
-
-
-## PDM Product Manager
-**Press Release**
-* [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
-* [Google blogs](https://blog.google/)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-* [yelp support topics](https://biz.yelp.com/support-center)
-
-**Prd Backlog**
-* [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-
-**PDM Blogs**
-* [Open PDM](https://github.com/ProductHired/open-product-management)
-* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
-* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
-* [Blog](https://www.managersclub.com/rich-archbold/)
-* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-
-## BSA 
-**Domain**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [Glossary](https://www.inboundlogistics.com/logistics-glossary/)
-
-**BSA tools**
-* [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* [bsa blog](https://aoteastudios.com/blog/)
-* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-
 
 ## Agile
 **Agile Docs**
@@ -140,10 +111,27 @@
 * [PO Anti Patterns](https://www.linkedin.com/pulse/product-owner-interview-guide-po-anti-patterns-stefan-wolpers/)
 
 **SAFE** 
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
 * [How to pass SAFE 40 exam](https://umarani.com/how-pass-leading-safe-40-exam)
 * [Scrum crazy](https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/)
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
 
+## PDM Product Manager
+**Press Release**
+* [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
+* [Google blogs](https://blog.google/)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
+**Prd Backlog**
+* [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
+* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+
+**PDM Blogs**
+* [Open PDM](https://github.com/ProductHired/open-product-management)
+* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
+* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [Blog](https://www.managersclub.com/rich-archbold/)
+* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
