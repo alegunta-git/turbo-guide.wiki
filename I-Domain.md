@@ -57,8 +57,32 @@
 **Mobile IOS**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
 
+## FE DESIGN
+**UI patterns**
+* [UI Patterns](https://ui-patterns.com/patterns)
+* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
 
-## DESIGN
+**UI components**
+* [ui patterns list](https://design.mindsphere.io/patterns/button.html)
+* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
+* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* [yt US cutter site](https://www.youtuppibe.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+
+
+**Web design**
+* [web design guidelines](https://designsystem.digital.gov/)
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+
+**wireframe**
+* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
+
+
+## BE DESIGN
 **DB Design**
 * [DB design UML](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php)
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
@@ -74,31 +98,9 @@
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 
-**Web design**
-* [web design guidelines](https://designsystem.digital.gov/)
-* [web style guide](https://webstyleguide.com/wsg3/index.html)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
-
-**UI patterns**
-* [UI Patterns](https://ui-patterns.com/patterns)
-* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
-
-**wireframe**
-* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
-* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
-
 **Style guide**
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 * [Google dev SG](https://developers.google.com/style)
-
-**UI components**
-* [ui patterns list](https://design.mindsphere.io/patterns/button.html)
-* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
-* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
-* [yt US cutter site](https://www.youtuppibe.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 
 ## CSE 
 **Unix**
