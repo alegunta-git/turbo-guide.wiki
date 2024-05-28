@@ -1,5 +1,6 @@
 ## Glossary
 * [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
 * [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
 * [logistics](https://www.inboundlogistics.com/logistics-glossary/)
