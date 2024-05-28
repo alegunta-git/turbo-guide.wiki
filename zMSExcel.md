@@ -22,6 +22,7 @@
 
 **Functions**
 * [xlsJet 350](https://exceljet.net/functions)
+* [xls function](https://excelx.com/formulas-functions/)
 * [xls fn](https://www.excelfunctions.net/excel-functions-list.html)
 * [xls easy fn](https://www.excel-easy.com/functions.html)
 * [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
