@@ -1,3 +1,4 @@
+* List topics to learn ,update wi
 **Core**
 * [yt Rice](https://www.youtube.com/watch?v=bP0vOcIarKM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
 * [roti](https://www.cookwithmanali.com/roti-recipe/)
