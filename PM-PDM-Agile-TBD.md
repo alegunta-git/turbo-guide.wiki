@@ -1,14 +1,6 @@
-## Glossary
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-
 
 ## BSA 
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [bsa blog](https://aoteastudios.com/blog/)
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
@@ -118,20 +110,16 @@
 
 ## PDM Product Manager
 **Press Release**
-* [Amazon Press Release](https://press.aboutamazon.com/press-release-archive)
-* [Google blogs](https://blog.google/)
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [Google PR](https://blog.google/)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
+FAQ
 * [yelp support topics](https://biz.yelp.com/support-center)
 
 **Prd Backlog**
 * [Matrix](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
 
-**PDM Blogs**
-* [Open PDM](https://github.com/ProductHired/open-product-management)
-* [Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-* [Blog Dept PDM](https://www.departmentofproduct.com/blog/)
-* [Blog Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
-* [Blog](https://www.managersclub.com/rich-archbold/)
-* [Manager I Guide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+
