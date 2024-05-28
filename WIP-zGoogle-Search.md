@@ -1,6 +1,7 @@
 **To Dos**
-1. g power search 
-1. 2p notes
+* yt search
+* g power search 
+* 2p notes
 
 **CUSTOM SEARCH ENGINES/PSE**
 * w (wikipedia) firefly ( add w as keyword to search)
