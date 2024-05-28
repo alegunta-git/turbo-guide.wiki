@@ -17,6 +17,18 @@
 * Digital notes : store hours , to visit , store hours , home inventory ( s no) 
 * browser extension
 
+
+## PPT/Mckinsey Deck
+* [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [review mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
+* [30 mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
+* [Deck Examples](https://www.theanalystacademy.com/consulting-presentations/)
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+
+
+
 ## Windows
 * [yt Address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
 * [yt Address bar2](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
