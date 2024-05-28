@@ -110,3 +110,36 @@
 * [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
 
+
+## IT ARCHITECTURE
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| Prog Lang        | Javascript , NodeJS ,PHP Java , Python Ruby , C C++ Haskell/Erlang, Scala   |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery Javascript , NodeJS                               |
+| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap ,Angular JS                |
+|                  | React  LAMP , MERN                                                          |
+| Java Frameworks  | Spring , Struts , Hibernate                                                 |
+| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
+| Messaging        | AMPQ , Kafka                                                                |
+| Caching          | Redis , memcache                                                            |
+| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
+| Database NOSQL   | mongodb , Cassandra                                                         |
+| Networking       | HTTPS , TCPIP                                                               |
+| Operating System | Windows , macOS ,  Unix , Linux                                             |
+| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
+|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
+| Mobile           | IOS , Android                                                               |
+| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
+| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
+| Microservices    | Spring Bot                                                                  |
+| Adv Tech         | Big Data  , Machine Learning  NLP Computer Vision                           |
+| IMP White Papers | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+| Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
+|                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
+
+
