@@ -1,5 +1,8 @@
-**MS Windows Applications**
+**Devices**
+* PC : Dell , HP , Lenovo , Acer , ASUS , Mac 
+* Phones: iphone , Samsung , Redmi ,  Realme 
 
+**MS Windows Applications**
 | Category       | Tools                                                            |
 |----------------|------------------------------------------------------------------|
 | MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
