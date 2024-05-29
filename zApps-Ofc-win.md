@@ -1,3 +1,15 @@
+**MS Windows Applications**
+
+| Category       | Tools                                                            |
+|----------------|------------------------------------------------------------------|
+| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
+| Others	        | Outlook , Project , Visio                                        |
+| Utils          | **File Explorer** , **MS Paint**                                 |
+|                | Snipit , MS Photo , Notepad , 7 Zip                              |
+|                | **Adobe Reader** , greenshot , notepad++                         |
+| OS	            | Windows 10 , Windows 11                                          |
+| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
+
 ## Productivity Tips
 * Browser : Ctrl K(Search) | windows cmd glass(Search) | Blog 101 titles(Search content)
 * CSE : amz , dict , gm , gi , lh , thes , t , wi , yt ( chrome : use Custome search engines / ddg : use bangs (!gi image)
