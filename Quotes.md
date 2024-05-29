@@ -4,6 +4,8 @@
 * Dont REINVENT WHEEL (OPM,OPK) 
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * PEEP(Place for everything , everything has its own place) 
+* SteveJobs :'Good artists copy, great artists steal.' 
+
 
 **Book reading**
 * (1)!read e2e (2)Backlog - MUST/Reference/Information (3) look for key points /summaries/diagrams
