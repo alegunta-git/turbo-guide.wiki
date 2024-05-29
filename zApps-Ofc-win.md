@@ -115,6 +115,17 @@
 * TBD
 
 ## Win Utils
+| Category      | Tools                                                                 |
+|---------------|-----------------------------------------------------------------------|
+| Notetaking    | Evernote , onenote , BSAB : Notion , obsidian                         |
+|               | joplin md , apple notes , g keep                                      |
+| Images        | GIMP , IrfanView , Greenshot                                          |
+| Pdf/img tools | ilovepdf , iloveimg                                                   |
+| pdf Reader    | Adobe Reader , Apple Books                                            |
+| epub Reader   | Readera , Digital edition                                             |
+| Learning      | Notes(google docs) ,ppt(slideshare) , Wiki : Wordpress , blogger , gh |
+|               | Recording : Jing , Camtasia , Snagit                                  |
+
 **Notetaking Evernote**
 * [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
 
