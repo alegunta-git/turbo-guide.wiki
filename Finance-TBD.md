@@ -1,4 +1,15 @@
 
+**Fin Calc**
+* [ICICI Calc](https://www.icicidirect.com/calculators)
+* [Fin calc IN](https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP)
+* [FV calc](https://cleartax.in/s/future-value-calculator)
+
+**Fin Sites**
+* [G finance](https://www.google.com/finance/?hl=en)
+* [Screener](https://www.screener.in/)
+* [money control](https://www.moneycontrol.com/stocksmarketsindia/)
+* [it jobs](https://www.itjobswatch.co.uk/)
+
 **SME**
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
 * manish chokani
