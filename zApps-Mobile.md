@@ -1,5 +1,7 @@
 **Most Used Mobile apps**
 * WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+* [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [gh md syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 **Browser**
 * Chrome
@@ -37,20 +39,30 @@
 
 **MS Office**
 * MS Teams
-* Outlook
+* Outlook(ofc) , 2FA
 * Lens
-* Office  
 
 **Payment/Bills**
 * Paytm
 * PhonePe
 * AmazonPay
 * GooglePay
+
+**Apartment**
 * MyGate
 
 **IM**
-* WhatsApp 
+* WhatsApp
+* [use whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
+* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
+* [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
+* WhatsApp Business
 * Telegram
+* [use twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
+* Zoom
+* G Meet
+* FB Messenger
+
 
 **Social Apps**
 * TikTok
@@ -58,40 +70,77 @@
 * Facebook
 * SnapChat
 
+**Images**
+* Pinterest
+* [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+* Instagram
+
 **QA**
+* Wikipedia
+* [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
 * Reddit
+* [yt Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * Quora                                                                                                         
+
+**Streaming**
+* Youtube , YT kids , Netflix , Disney+Hotstar  , Jiocinema , Amazon Prime , MX ,                                             
+* [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
+* [yt Amz Primemovies](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 
 **News**
 * G News
 * Dailyhunt
 * newsbreak                                                                                         
 
+**Music**
+* Spotify , Gaana , Wynk , YT music , SoundCloud , Amazon Music ,  MP3 player , Shazam 
+
+**Jobs**
+* Naukri
+* Linkedin
+* Indeed
+
+**Meals**
+* Zomato , Swiggy
+* McDonalds , Ubereats , DoorDash , Starbucks , Grab , Foodpanda                                        
 
 
-* [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
-* [gh md syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+**Grocery Shopping**
+* Amazon , BigBasket
+* Blinkit , Supr , DailyNinja
 
-## Social Media
-* [use twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
-* [use whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
-* [WA features](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
-* [Whatsapp ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
+**Shopping**
+* Amazon , Flipart , Myntra , Meesho , Shopee , , Shopsy ,  Alibaba , Lazada , Walmart ,                                    
+* [yt buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 
-## QA
-* [use wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
-* [use Pinterest ](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* [Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+**Travel** 
+*  Ola , Rapido , Uber , Where is my Train , 
+* G Maps , G earth , AutoNavi  , Airbnb
+* FlightRadar24 , Redbus ,porter , booking.com , inDrive 
 
-## Shopping
-* [buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 
-## Streaming Apps
-* [Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
-* [Amz Prime movies](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+**EPC**
+* Urbanclap
 
-## Others
+**Mobile**
+* Jio
+* Airtel
+
+**Travel**
+* Ola
+* Uber
+* Rapido
+
+**Medication/Online Checkup**
+* 1mgapp 
+* Practo
+
+**Others**
+* Truecaller
+* ES File Explorer
+* Litphoto
+* ReadEra
+* VLC
 * [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
-
 
