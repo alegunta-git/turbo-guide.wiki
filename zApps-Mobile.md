@@ -109,7 +109,11 @@
 * [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
 * Reddit
 * [yt Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* Quora                                                                                                         
+* Quora
+* StackOverflow
+* Medium
+* Slideshare                                                                                                          
+
 
 **Streaming**
 * Youtube , YT kids , Netflix , Disney+Hotstar  , Jiocinema , Amazon Prime , MX ,                                             
@@ -166,10 +170,47 @@
 
 **Others**
 * Truecaller
+* JustDial
+* AllRecipes
 * ES File Explorer
 * Litphoto
 * ReadEra
 * VLC
 * [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+
+## Govt Apps
+* Passport
+* HR Workways
+*  IT Return Filing
+*  Tax Site
+
+## Web Apps
+| Category      | Websites                                                     |
+|---------------|--------------------------------------------------------------|
+| Social Media  | Facebook , Twitter , Tik Tok                                 |
+| Image Search  | Instagram , Pinterest                                        |
+| Video Search  | Youtube                                                      |
+| Web Search	   | Google , Bing , Duck Duck go                              |
+| Movie Search	 | IMDB                                                        |
+| ecommerce     | Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,      |
+|               | Best Buy , Ikea , Home Depot ,                               |
+|               | Zara , Costco , nike , etsy , starbucks , lowes              |
+| Portal        | Yahoo , MSN , Wordpress , Blogspot                           |
+| News          | G news , g fin ,  nytimes , cnn , bbc                        |
+|               | Eenadu , toi , economic times ,abn                           |
+| Sports        | espn cric , nba , premier league , formula 1 , ipl ,  nfl    |
+| Jobs          | Linked In , Indeed , Naukri                                  |
+| Finance	      | Zerodha , moneycontrol , valueresearch ,fin yahoo , screener |
+| Edu           | MIT , Udemy , Coursera , Stanford                            |
+|               | Citehr , ScrumAlliance , Github wiki pages                   |
+| Travel        | MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus             |
+| 	             | Airbnb , Expedia                                             |
+| Maps          | G Maps                                                       |
+| Storage       | G Drive , Dropbox , Onedrive                                 |
+| Email         | Gmail ,Outlook , Omegle                                      |
+| Products      | Apple , Microsoft , Samsung , Oracle                         |
+
+
+
 
