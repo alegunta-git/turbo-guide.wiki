@@ -66,7 +66,7 @@
 * [studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
 * [eco - mrunal pl](https://www.youtube.com/@TheMrunalPatel/playlists)
 * [president of india speeches](https://presidentofindia.nic.in/speeches)
-* [vision ias current affairs](https://www.insightsonindia.com/current-affairs-upsc/)
+* [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
 * [gk today](https://www.gktoday.in/)
 * [law commission of india](https://lawcommissionofindia.nic.in/)
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
