@@ -4,7 +4,12 @@
 * Dont REINVENT WHEEL (OPM,OPK) 
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * PEEP(Place for everything , everything has its own place) 
-* Be selective w/ Book reading : (1)!read e2e (2)Backlog - MUST/Reference/Information (3) look for key points /summaries/diagrams
+
+**Book reading**
+* (1)!read e2e (2)Backlog - MUST/Reference/Information (3) look for key points /summaries/diagrams
+* Quit More Books ,  Choose Books You Can Use Instantly , Create Searchable Notes , reading tracker 
+* Evernote( Audiobook , kindle hl ebook , clippings , book summaries , print) , Read It Twice
+* Combine Knowledge Trees , Write short summary (main ideas ,key takeaways)
 
 **GTD**
 * GTD, Bujo (Diary) , Tiago BASB , 3 MIT , Monthly/Weekly/Daily Todos ,
