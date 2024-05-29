@@ -90,8 +90,8 @@
 **Chrome Extensions**
 * [Chrome extension](https://www.blurbpoint.com/seo-chrome-extensions/)
 * [Seo  extension](https://ahrefs.com/blog/seo-chrome-extensions/)
-* [vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 * [yt Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
+* [yt ContextMenuSearch](https://youtu.be/Phr5sxyjj6k?si=AKudrx9H4gZee6jh)
 * Video Adblocker , Adblock Plus
 * AutoCopy
 * Copy All URLs , Copy Tables 
@@ -100,6 +100,7 @@
 * ShortKeys 
 * Print Friendly & PDF 
 * R-Fiddle
+* [yt vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
 **SEO**
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
