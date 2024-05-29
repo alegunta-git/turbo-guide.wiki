@@ -1,3 +1,26 @@
+**Core Apps**
+| Core Apps  | List of tools                                                             |
+|------------|---------------------------------------------------------------------------|
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice)                                          |
+| 	     | Duck Duck bangs , Bing(ChatGPT), SEO                                      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| G suite    | Docs , Sheets , Slides                                                    |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics                                    |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
+
+
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| G Search   | SEO Queries , Custom Search Engines                     |
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| G Cal      | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     |                                                         |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| Good Reads | Reading List                                            |
 ## SERP
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
