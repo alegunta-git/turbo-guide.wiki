@@ -184,16 +184,6 @@
 * "The Shawshank Redemption" + review + movie
 * "machine Intelligence" conference
 
-**Sites**
-* G Scholar 
-* G Books , Toc related books by author 
-* G Finance (Market data)
-* Q&A Sites   (quora / reddit / facebook groups)
-* Dev ( Stack overflow , Stack exchange)
-* Blogs ( blog search)
-* Movies (IMDB)
-
-
 **BSA**
 * Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems ,  payroll processing features
 * agile types of projects , requirement  risks
@@ -204,3 +194,102 @@
 * java ui / mainframe systems screen /meta data/web service example / wireframe tutorial
 * aml comliance /anti money laundering /credit appraisal / aml system requirements /aml functionality /aml transaction monitoring
 * healthcare regulations in us
+
+**SERP**
+* Web Results : Organic Results , Featured Snippets , Sitelinks
+* Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
+* Vertical Integrations : Local Search Results , Images , News , Videos , Flights , Hotels , 
+* Vertical Integrations : Holiday Packages , Jobs , Events , Recipes , Podcasts
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Related Searches , People Also Ask , Search by Photos , People Also Search For , Knowledge Graph ,Questions and Answers
+* Other results : Movies , Twitter , Route Planner , Sport Results , Map , Stocks & Exchange Rates , Flight Info 
+
+
+**Google Image Search**
+* Sales funnel png , customer relationship management , blue wildflowers henry coe image collection , 
+* gdpr intitle:infographic OR inurl:infographic
+* Reverse Image Search 
+* bathroom redesign ideas , cat gifs , "wild animals" , Education icon 
+* cichlid evolution , machine intelligence diagram , sailing tutorial ,ship sails diagram
+
+**Video Search**
+* Youtube : Filters , Playlists , Shorts , #youtubetipsandtricks ,  allintitle : "beautiful places"
+* google hacks , this year ,short / math tricks , long /  python programming , short , cat chasing mouse , latest songs
+* learn german , channel /  paper tricks , playlist , 1940s passenger trains ,  movies trailers , tom hanks ,movie 
+* parks and recreation episodes  , Lyrics , songs by creed ,“avatar songs”  , Full schedules for favorite TV Shows
+* movies near me , star wars release date , titanic casts /budget / characters / director
+
+**Keyword Search**
+* Keyword + "top 10 resources"/"top 10 websites"/"top articles"/"top tools"/"recommended resources"
+* Keyword + "whitepapers" , "videos"  , "podcasts" 
+* Keyword + filetype:doc/docx/xls/ppt/pdf 
+* Site:abc.com search phrase
+* intitle:inbound marketing
+* allintitle:inbound marketing campaign
+* "Search Marketing Guides"
+* CRM + “top 10 resources”/”top resources”
+* Digital marketing + “recommended resources”/”suggested resources”
+* git + “useful sites”/”interesting sites”
+* “list of + SEO + sites”
+* react + “news”/”industry news”
+* lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
+
+
+**Shopping**
+* bathroom redesign ideas  ,  google pixel 3 review
+* samsung phone 15000..20000  ,  "circular knitting needles" 
+* ifb customer service number , 
+* new york times best sellers , favorite book 
+* “solar powered air conditioner,”  
+* intitle:2022 laptops for students  ,  macbook pro store:amazon.com 
+
+**Pinterest Search**
+* Infographics  , paris france , architecture , historical photos , art nouveau 
+
+**Instagram Search**
+* site:instagram.com ,  #libraries  #stars , #illuminatedmansuscript #illuminatedmanuscript 
+* #shorts + "instagram story ideas"
+* google search hacks reel ,  google search hacks instagram , 
+
+**Social media search**
+* Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows #bananas ,  bananas@twitter  @jsavitt
+
+**Search Operator Examples**
+* related:amazon.com , 
+* Custom Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  
+* 978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) ,  tip calculator , mortgage calculator 
+* business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 ,  business plan 000000..000000 
+* digital marketing OR content marketing  , (baseball OR soccer) athletes  ,
+* electronics + distributing market research
+* "inbound marketing" ~professional  , algebra ~references , top companies to work for in 2022  
+* "digital marketing news"   "search Marketing guides" ,  "power user guide" , "direct sales" training 
+* intitle:self help books ,  intitle login password  ,  intitle index of mp3  ,  paleo diet intitle:resources inurl:resources 
+* allintitle: best thai food in chicago , inurl:ranking websites , allinURL:seo competitor research  , allintext:inbound marketing conferences 2019 
+* filetype:xls "super bowl winners" , tax forms filetype:pdf ,  technology trend report 2018 filetype:pdf ,  consulting case interview filetype:pdf
+* "google search operators" site:kinsta.com , site:makeuseof.com  productivity tips , "laptop for students" , how to get abc site:quora.com 
+* site:nytimes.com college admissions  ,  site:gov immigration statistics.
+
+**Job Search** 
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
+* Interview Questions , oracle sql queries OR Examples for interviews
+* abc jobs site:glassdoor.com | site:glassdoor.com Java Developer interview questions 
+* resume tips intext:summary
+* site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups
+* outlook tips/ tricks ( Videos / ALL)
+
+**Developer** 
+* News : angular 2 announcement 2013..2015 ,  frontend conferences location:DE
+* react hooks after 2020 , most starred github project after:2018 before:2019 |
+* src code : linux command line history examples , bash examples OR programs , filetype:ppt algorithms
+* Tutorials : "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy
+* "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
+* vim editor and replace examples , Angular or React , data binding syntax -angularjs , #100daysofcode
+* intitle:learn regular expression regex  , related:nginx.com , allurl:javascript patterns
+* site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
+* site:livecodestream.dev machine learning ,  site:makeuseof.com python 
+* vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do in python
+
+
+
