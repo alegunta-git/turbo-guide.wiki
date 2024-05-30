@@ -61,6 +61,8 @@
 * Video :  CLRS videos , Sicp , dsa narendra garg
 * Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
 * Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
 
 ## Data Structures and Algorithms 
 **Linear Data Structures**
