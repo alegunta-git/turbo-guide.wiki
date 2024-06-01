@@ -14,6 +14,9 @@
 ## Blogs
 **SME**
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
+* [ryan commonplace book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/?amp=1)
+* [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
 * manish chokani
 * louis yamada
 * Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
