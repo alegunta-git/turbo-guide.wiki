@@ -106,4 +106,13 @@
 **R8 PFin**
 ![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
 
-
+**Ratios**
+* Benjamin Franklin says: "An investment in knowledge pays the best interest".
+* Savings Ratio = Savings / Gross Income , FG : targeting a 20% savings rate,
+* 50/30/20 : monthly income is Rs. 50,000, saving 10000
+* Debt to income ratio : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30%
+* Maintain a debt-to-income ratio below 30% (considered favourable by lenders difficult to get a loan DTI > 40%.
+* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
+* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
+* 100 – age equity investment rule
+* 10X life insurance rule , 10 time annual income 
