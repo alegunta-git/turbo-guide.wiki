@@ -23,6 +23,3 @@ Welcome to the turbo-guide wiki!
 * [edu scrum alliance](https://www.scrumalliance.org)
 * [edu scrum org](https://www.scrum.org/)
 * [csv to column](https://convert.town/comma-separated-list-to-column)
-
-## Int Q's
-* [101 behavioral qs(https://cleverism.com/102-behavioral-interview-questions-including-answers/)
