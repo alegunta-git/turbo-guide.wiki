@@ -34,12 +34,14 @@ T20 web sites
 | G Mail     |                                                         |
 | G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
 | Good Reads | Reading List                                            |
+
 ## SERP
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
 * [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
 * [10 queries](https://learn.g2.com/types-of-search-queries)
 * [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
+* [22 places content](https://www.searchenginejournal.com/content-marketing/places-to-share/)
 
 ## CSE
 **ddg bangs**
