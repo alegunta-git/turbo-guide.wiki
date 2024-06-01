@@ -4,6 +4,7 @@
 * Svc Domain : ecomm(Magento) , CRM(Salesforce) , CMS(PHP), Cloud(AWS),Mobile(IOS,Android),APIs
 
 ## Machine Learning
+* [google ml course](https://developers.google.com/machine-learning)
 * [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
@@ -106,13 +107,9 @@
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 * [Google dev SG](https://developers.google.com/style)
 
-## CSE 
-**Unix**
+## Others
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
-
-## Tools
-**github**
 * [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
 
