@@ -5,6 +5,7 @@
 **Virtual Assitant**
 * [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
 * [5 apps](https://www.zdnet.com/home-and-office/the-5-tech-gadgets-i-never-hike-without/)
+* [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
 
 ## Productivity Tips
 * Browser : Ctrl K(Search) | windows cmd glass(Search) | Blog 101 titles(Search content)
