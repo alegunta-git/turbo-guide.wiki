@@ -1,3 +1,7 @@
+**Letters to Shareholders**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [zerodha varsity](https://zerodha.com/varsity/)
 
 **Fin Calc**
 * [ICICI Calc](https://www.icicidirect.com/calculators)
@@ -9,7 +13,6 @@
 * [Screener](https://www.screener.in/)
 * [money control](https://www.moneycontrol.com/stocksmarketsindia/)
 
-
 **Fin Calculator/Trackers**
 * [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
 * [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
@@ -17,9 +20,6 @@
 * [jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
 * [best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
 
-**Letters to Shareholders**
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 
 **Fin Formulas**
 * [Fin Formulas index](https://financeformulas.net/index.html)
