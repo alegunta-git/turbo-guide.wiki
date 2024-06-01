@@ -64,13 +64,14 @@
 * [vlog Guj](https://thewanderingcore.com/places-to-see-in-gujarat-itinerary/)
 * [YT Udaipur](https://www.youtube.com/watch?v=L2sMbBtOpA4)
 * [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
+* [2d chikmagalur](https://chikmagalurtourism.org.in/2-days-chikmagalur-top-places-to-visit)
 
 **USA**
 * [Life in USA](https://www.lifeintheusa.com/)
 * [USA travel guide](https://www.fodors.com/world/north-america/usa)
 * [USA vlog](https://www.youtube.com/watch?v=ljoO7CSGb8k&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=7&pp=gAQBiAQB)
 
-**Europe**
+**Europe**)
 * [Watch This Europe vlog](https://youtu.be/-usPqFg5huk?si=C3wE8dwPN0WcaQBX)
 * [Italy trip](https://www.contiki.com/en-sg/tours/simply-italy?gclid=Cj0KCQjw-pyqBhDmARIsAKd9XIOmBMYIrsqsEvPrTNW3X2r9mVHmCwvYtRVdRggM-Af7E_FsSv0CPc8aAoCgEALw_wcB&gclsrc=aw.ds)
 
