@@ -1,5 +1,6 @@
 ## Formulas
 * Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+* [imp xls fx](https://taxguru.in/finance/excel-formulas-shortcuts-bank-reconciliation-emi-calculation-pivot-tables.html)
 
 **Basic Formulas**
 | Category | Examples                                                                                  |
