@@ -48,14 +48,18 @@
 * [Be Money Aware](https://bemoneyaware.com/income-tax/)
 * [GMR MF 7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
 
-**FinCal Blog**
-* [fin independence](https://freefincal.com/our-financial-independence-today-is-because-of-our-parents-sweat-and-toil/)
-* [fin planning p1](https://freefincal.com/financial-planning-is-simple-but-overwhelming-part-1/)
+**blog FinCal**
+* [fin ind parents toil](https://freefincal.com/our-financial-independence-today-is-because-of-our-parents-sweat-and-toil/)
+* [fin planning 1](https://freefincal.com/financial-planning-is-simple-but-overwhelming-part-1/)
+* [mm checklist](https://freefincal.com/a-money-management-checklist-for-young-earners/)
 * [asset allocation](https://freefincal.com/how-a-couple-reached-their-desired-asset-allocation-after-starting-late/)
 * [retirement plan](https://freefincal.com/my-retirement-plan-to-handle-the-harsh-realities-of-the-it-industry/)
-* [MF portfolio](https://freefincal.com/my-mf-portfolio-is-worth-six-crores-in-spite-of-multiple-mistakes/)
-* [equity mf](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
 * [share details w/ family](https://freefincal.com/i-finally-managed-to-share-all-financial-details-with-my-wife/)
+* [MF pf mistkes](https://freefincal.com/my-mf-portfolio-is-worth-six-crores-in-spite-of-multiple-mistakes/)
+* [mf 42/260](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
+* [mf screener](https://freefincal.com/equity-mutual-fund-screener-april-2024-shortlist-consistent-performers/)
+* [networth](https://freefincal.com/how-i-learnt-to-keep-it-simple-and-build-a-net-worth-19-times-my-annual-expenses/)
+
 
 **MF**
 * [MF glossary](https://cafemutual.com/glossary)
