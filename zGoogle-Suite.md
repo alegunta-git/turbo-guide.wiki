@@ -1,3 +1,16 @@
+T20 web sites
+* Search : Google
+* Video : Youtube
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* IM : Whatsapp , Telegram
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* Jobs :  Linkedin
+* Social : Facebook , Twitter , Tiktok 
+* Tools :  Openai , Ms 365 sharepoint outlook , Discord
+
+
+
 **Core Apps**
 | Core Apps  | List of tools                                                             |
 |------------|---------------------------------------------------------------------------|
