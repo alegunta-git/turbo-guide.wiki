@@ -34,6 +34,7 @@
 ## Service Domain
 **ecomm Magento**
 * Magento User guide
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
 
 **CRM(Salesforce)**
 * TBD
@@ -76,6 +77,7 @@
 * [web design guidelines](https://designsystem.digital.gov/)
 * [web style guide](https://webstyleguide.com/wsg3/index.html)
 * [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+* [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
 
 **wireframe**
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
