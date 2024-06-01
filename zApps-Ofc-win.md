@@ -54,6 +54,9 @@
 * [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
+**mac apps**
+* [culture code things](https://culturedcode.com/things/features/)
+* [apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 
 ## MS Office
 **MS Onenote**
