@@ -34,9 +34,7 @@
 
 ## Apple MacAir
 **Basics**
-* [gestures](https://support.apple.com/en-in/HT204895)
-* [mac sc1](https://support.apple.com/en-in/HT201236)
-* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
 * [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
 * [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
 * [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
@@ -46,6 +44,9 @@
 **mac Tips**
 * [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [gestures](https://support.apple.com/en-in/HT204895)
+* [mac sc1](https://support.apple.com/en-in/HT201236)
+* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
 
 **mac apps**
 * [culture code things](https://culturedcode.com/things/features/)
