@@ -72,6 +72,7 @@ T20 web sites
 ## G Suite
 **Chrome Browser**
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [rt click Chrome](https://www.webnots.com/11-ways-to-use-right-click-context-menu-in-google-chrome/)
 * [yt export bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 * [yt right click](https://www.youtube.com/watch?v=pZzkAVGTT50&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=27&pp=gAQBiAQB)
 * [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
