@@ -21,3 +21,4 @@ Welcome to the turbo-guide wiki!
 * [u hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
 * [edu scrum alliance](https://www.scrumalliance.org)
 * [edu scrum org](https://www.scrum.org/)
+* [csv to column](https://convert.town/comma-separated-list-to-column)
