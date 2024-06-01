@@ -120,7 +120,6 @@
 * PAC Principal component analysis , Association rules (market basket) 
 * SVM , NLP (Sentiment analysis) , 
 * Streaming , Data compression(huffman) 
-* [google ml course](https://developers.google.com/machine-learning)
 
 **Recommender Systems**
 * Collaborative filtering
