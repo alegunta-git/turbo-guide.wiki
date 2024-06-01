@@ -12,6 +12,7 @@
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 * [Data visualization geeks(https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
+
 ## PRD DOMAIN
 **IR**
 * [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
@@ -52,11 +53,11 @@
 * [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 * [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 
-**Mobile Android**
-* [yt pub appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-
-**Mobile IOS**
+**Mobile**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
+
 
 ## FE DESIGN
 **UI patterns**
