@@ -21,6 +21,7 @@
 * Kondo Mari method
 * [yt doc org tips](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=11&pp=gAQBiAQB)
 * [HouseCleaning](http://www.flylady.net/d/getting-started/flying-lessons/routines/)
+* [yt simplify space](https://www.youtube.com/@SimplifyYourSpace/playlists)
 
 **Productivity**
 * [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
