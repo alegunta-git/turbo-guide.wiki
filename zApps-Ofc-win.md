@@ -53,6 +53,12 @@
 * [culture code things](https://culturedcode.com/things/features/)
 * [apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 
+
+## Ent Apps
+* [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
+* [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
+* [Mantra mfs 110 driver installation](https://youtu.be/EXKtL3ZDMvU?si=8EDEV_4dt6-CDVYK)
+
 ## MS Office
 **MS Onenote**
 * Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
