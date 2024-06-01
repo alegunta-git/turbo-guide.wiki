@@ -1,6 +1,7 @@
 
 * [calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 * [gh md syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) , 
 
 **News**
 * [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
