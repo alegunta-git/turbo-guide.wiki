@@ -12,6 +12,17 @@
 * [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
 
 ## Blogs
+**SME**
+* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* manish chokani
+* louis yamada
+* Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [billg](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
+* [howard s](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
+
 **PDM Blogs**
 * [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
 * [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
