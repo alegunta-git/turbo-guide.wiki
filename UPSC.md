@@ -1,15 +1,17 @@
 
 ## Subjects
-**Key**
-* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
-* [PYQ](https://upsc.gov.in/examinations/previous-question-papers)
-* [NP Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-* [ARC reports](https://darpg.gov.in/arc-reports)
-* [pib press releases](https://pib.gov.in/allRel.aspx)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
-* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 
+**newspaper**
+* [pib press releases](https://pib.gov.in/allRel.aspx)
+* [The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+
+**syllabus**
+* [ARC reports](https://darpg.gov.in/arc-reports)
+* [UPSC PYQ](https://upsc.gov.in/examinations/previous-question-papers)
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
+* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
 
 **Subjects**
 * GS1 : Art and Heritage , History of India and world (Ancient, Medieval , modern)  , World History , Indian society 
