@@ -9,3 +9,14 @@ Welcome to the turbo-guide wiki!
 | certification | nism ia 2    | wip    |       |
 | ETW           | learn IT     |        |       |
 |               | Qs           |        |       |
+
+## Utils
+* gold price today
+* bse sensex today
+* book summary good to great
+* [j naukri](https://www.naukri.com/)
+* [j linkedin](https://www.linkedin.com/login)
+* [u irctc](https://www.irctc.co.in/nget/train-search)
+* [u hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
+* [edu scrum alliance](https://www.scrumalliance.org)
+* [edu scrum org]https://www.scrum.org/
