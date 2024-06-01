@@ -2,16 +2,8 @@
 * PC : Dell , HP , Lenovo , Acer , ASUS , Mac 
 * Phones: iphone , Samsung , Redmi ,  Realme 
 
-**MS Windows Applications**
-| Category       | Tools                                                            |
-|----------------|------------------------------------------------------------------|
-| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
-| Others	        | Outlook , Project , Visio                                        |
-| Utils          | **File Explorer** , **MS Paint**                                 |
-|                | Snipit , MS Photo , Notepad , 7 Zip                              |
-|                | **Adobe Reader** , greenshot , notepad++                         |
-| OS	            | Windows 10 , Windows 11                                          |
-| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
+**Virtual Assitant**
+* [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
 
 ## Productivity Tips
 * Browser : Ctrl K(Search) | windows cmd glass(Search) | Blog 101 titles(Search content)
@@ -146,3 +138,14 @@
 
 **yt plr**
 * [Social Nw](https://www.youtube.com/@howtechweb/playlists)
+
+**MS Windows Applications**
+| Category       | Tools                                                            |
+|----------------|------------------------------------------------------------------|
+| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
+| Others	        | Outlook , Project , Visio                                        |
+| Utils          | **File Explorer** , **MS Paint**                                 |
+|                | Snipit , MS Photo , Notepad , 7 Zip                              |
+|                | **Adobe Reader** , greenshot , notepad++                         |
+| OS	            | Windows 10 , Windows 11                                          |
+| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
