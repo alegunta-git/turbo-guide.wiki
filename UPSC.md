@@ -24,13 +24,17 @@
 **Topics**
 * Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
 * History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey , Pollution ,Minerals and Industry , Ocean , hills and mountains 
+* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey 
+* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
 * Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature 
 * Polity : federalism , Const bodies(CAG ,ECI , Niti) 
 * IR : Organization , Conference , Summits , Reports , APEC  
-* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank ,BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
-* Science and tech : IOT , AI , ML , blockchain , big data , biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change , Rivers , Lakes, Soil , Vegetation , Reports , Indices 
+* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank 
+* Economics : BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
+* Science and tech : IOT , AI , ML , blockchain , big data , biotech , 
+* Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
+* Agriculture : Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
 **Study Tips**
 * Know Syllabus(80%) , Time Management , Concept Maps , Cram Formulae/Equations ,
@@ -42,15 +46,18 @@
 * Formulate qs, mindmaps , notes/underline , sample problem , re-read , active recall , star tough q's  
 * Do mock exams (2/3hr slot) , review mistakes , identify weak areas/mistakes/complex topics
 * Carry PDF/Audio and Video files in phone for revision
-* 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes) , Read a single resource 10 times rather than 10 res only 1 time
+* 1-1-1  (Read 1 newspaper , 1 online res and 1 credible textbook/notes)
+* Read a single resource 10 times rather than 10 res only 1 time
 
 **Prep Mistakes**
-* Starting late , Wasting attempts casually , Not referring to syllabus/Prev year q papers ,
-* Reading excessive resources/running after more concepts , too much time on newspaper , unorganized notes prep,
+* Starting late , Wasting attempts casually ,  ,
+* Reading excessive resources/running after more concepts ,Not referring to syllabus/Prev year q papers
+* too much time on newspaper , unorganized notes prep,
 * skip writing practice , learning w/o connecting dots , not analyzing mistakes , not planning prep in phases ,
 * no active learning/not producing output , ignoring/postponing test and post-test analysis , lack of revision
 * learning = time * focus , achievement = skills * efforts , Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
-* Approach : Weekly Time table(topics/week),Notes,Test(sun), Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
+* Approach : Weekly Time table(topics/week),Notes,Test(sun)
+* Prev Qs (topic wise), Daily News pdf , Mon Current Affairs ,Expert videos(GS topics)
 
 **SME**
 * Pavneet , Gamla , 71 to 51 , 
@@ -59,19 +66,19 @@
 
 
 **Links**
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
-* [summary of reports](https://www.drishtiias.com/summary-of-important-reports)
-* [CCRT](https://ccrtindia.gov.in/resources/visual-arts/)
-* [Geo Amit Sengupta](https://www.youtube.com/@amitsengupta01/playlists) Read Class 11 Phy Geo
-* [Polity - PRS](https://prsindia.org/)
-* [studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
-* [eco - mrunal pl](https://www.youtube.com/@TheMrunalPatel/playlists)
-* [president of india speeches](https://presidentofindia.nic.in/speeches)
 * [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
+* [president of india speeches](https://presidentofindia.nic.in/speeches)
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
+* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
+* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
+* [yt Geo Amit Sengupta](https://www.youtube.com/@amitsengupta01/playlists) Read Class 11 Phy Geo
+* [CCRT](https://ccrtindia.gov.in/resources/visual-arts/)
+* [Polity - PRS](https://prsindia.org/)
+* [yt studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
+* [yt eco - mrunal pl](https://www.youtube.com/@TheMrunalPatel/playlists)
 * [gk today](https://www.gktoday.in/)
 * [law commission of india](https://lawcommissionofindia.nic.in/)
-* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
 * [vikaspedia](https://vikaspedia.in/InDG)
 * [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
 
@@ -117,7 +124,6 @@
 * Population: India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244),Nigr(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
 * Economies : America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 , UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 
-
 ## Study
 **Notes Speed Reading**
 * Myth : Linear(!read sequence) , Word2w (sentence,para) , task(auto racing) , All parts equal value(Fast fwd ,ignore filler material) 
@@ -156,10 +162,6 @@
 * [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
 * [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
 
-**BASB Tools**
-* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
-* [notion](https://nira.com/how-to-use-notion/)
-
 **Note Taking** 
 * [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
 * [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
@@ -167,5 +169,8 @@
 * [billgnotes](https://decidingbetter.com/?p=611)
 * [billg review](https://grokable.com/2003/04/post-billg-review/)
 * [yt notes fin subj](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
-* [Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 
+**Notion**
+* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
+* [notion](https://nira.com/how-to-use-notion/)
