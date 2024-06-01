@@ -12,6 +12,7 @@
 * [G finance](https://www.google.com/finance/?hl=en)
 * [Screener](https://www.screener.in/)
 * [money control](https://www.moneycontrol.com/stocksmarketsindia/)
+* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
 
 **Fin Calculator/Trackers**
 * [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
