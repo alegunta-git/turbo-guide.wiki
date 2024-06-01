@@ -12,8 +12,7 @@
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
-
-**Data Mining**
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 
 **Scalability**
@@ -59,6 +58,7 @@
 
 ## FE DESIGN
 **UI patterns**
+* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
 
