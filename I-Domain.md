@@ -3,17 +3,18 @@
 * Scalability : Sys Design , SRE , High Scalability
 * Svc Domain : ecomm(Magento) , CRM(Salesforce) , CMS(PHP), Cloud(AWS),Mobile(IOS,Android),APIs
 
-## PRD DOMAIN
-**IR**
-* [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
-
-**Machine Learning**
+## Machine Learning
 * [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [Data visualization geeks(https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+## PRD DOMAIN
+**IR**
+* [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
 
 **Scalability**
 * [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
