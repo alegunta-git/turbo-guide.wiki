@@ -18,6 +18,7 @@
 * [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
 * PMBOK , PM Question Bank
 * [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
 
 **WBS Estimation Plan**
 * [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
