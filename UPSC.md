@@ -170,7 +170,10 @@
 * [billg review](https://grokable.com/2003/04/post-billg-review/)
 * [yt notes fin subj](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)
 * [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt take notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+* [yt become smart](https://www.youtube.com/watch?v=C5OJJD3Eytk&list=WL&index=3)
 
 **Notion**
 * [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
 * [notion](https://nira.com/how-to-use-notion/)
+* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
