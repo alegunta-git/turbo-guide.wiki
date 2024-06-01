@@ -1,29 +1,3 @@
-T20 web sites
-* Search : Google
-* Video : Youtube
-* QA : Wikipedia , Quora , Yahoo, ,Reddit
-* IM : Whatsapp , Telegram
-* Images : Instagram , Pinterest
-* Shopping : Amazon , Ebay
-* Jobs :  Linkedin
-* Social : Facebook , Twitter , Tiktok 
-* Tools :  Openai , Ms 365 sharepoint outlook , Discord
-
-
-
-**Core Apps**
-| Core Apps  | List of tools                                                             |
-|------------|---------------------------------------------------------------------------|
-| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
-| Search     | G Search (Images , Lens , voice)                                          |
-| 	     | Duck Duck bangs , Bing(ChatGPT), SEO                                      |
-| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
-| G suite    | Docs , Sheets , Slides                                                    |
-| News       | Google News , G Finance                                                   |
-| Utils1     | Photos ,  G Maps , books , G Analytics                                    |
-| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
-
-
 **Google Tools**
 | Tool       | Work items                                              |
 |------------|---------------------------------------------------------|
@@ -78,6 +52,8 @@ T20 web sites
 * [yt export bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 * [yt right click](https://www.youtube.com/watch?v=pZzkAVGTT50&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=27&pp=gAQBiAQB)
 * [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
+* [yt export bkmrk txt](https://www.youtube.com/watch?v=pAB0sDpL-ls&list=WL&index=18)
+* [yt export bkmrk gmail](https://www.youtube.com/watch?v=yLJTARAfN1o&list=WL&index=18&pp=gAQBiAQB)
 
 **Firefox Browser**
 * [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
@@ -97,6 +73,7 @@ T20 web sites
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
 * [yt copy urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
 * [yt download videos](https://davidwalsh.name/download-youtube-videos)
+* [yt link clipper](https://www.youtube.com/watch?v=ei5K0py4UBQ&list=WL&index=11)
 
 ## Google Suite
 * G Keep
@@ -106,9 +83,8 @@ T20 web sites
 * G Lens
 * G Merchant
 * G News
-
-**G News**
-* [g news adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* [yt g Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
 
 
 **G Keep**
@@ -116,6 +92,10 @@ T20 web sites
 * [gk research](https://youtu.be/rnxoPlhdnYs?si=MraYctsXLQAyb_w1)
 * [gk pro](https://youtu.be/-HZkasJcbGA?si=V39ES1cwVJaZzNbh)
 * [gk master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
+* [yt gk and gdocs](https://www.youtube.com/watch?v=1evS6m-W5ow&list=WL&index=4)
+* [yt extract img from keep](https://www.youtube.com/watch?v=5DmTR1SCGgc&list=WL&index=15&pp=gAQBiAQB)
+* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+
 
 **Help Docs**
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
@@ -306,6 +286,31 @@ T20 web sites
 * site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
 * site:livecodestream.dev machine learning ,  site:makeuseof.com python 
 * vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do in python
+
+
+**T20 web sites**
+* Search : Google
+* Video : Youtube
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* IM : Whatsapp , Telegram
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* Jobs :  Linkedin
+* Social : Facebook , Twitter , Tiktok 
+* Tools :  Openai , Ms 365 sharepoint outlook , Discord
+
+
+**Core Apps**
+| Core Apps  | List of tools                                                             |
+|------------|---------------------------------------------------------------------------|
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice)                                          |
+| 	     | Duck Duck bangs , Bing(ChatGPT), SEO                                      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| G suite    | Docs , Sheets , Slides                                                    |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics                                    |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
 
 
 
