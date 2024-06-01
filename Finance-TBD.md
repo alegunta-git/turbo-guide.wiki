@@ -8,7 +8,6 @@
 * [G finance](https://www.google.com/finance/?hl=en)
 * [Screener](https://www.screener.in/)
 * [money control](https://www.moneycontrol.com/stocksmarketsindia/)
-* [it jobs](https://www.itjobswatch.co.uk/)
 
 **SME**
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
@@ -44,6 +43,9 @@
 * [10 pfin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
 * [Retirement](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
+
+
+
 
 
 **Blog**
