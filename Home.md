@@ -1,14 +1,4 @@
 Welcome to the turbo-guide wiki!
-## R8 PFin Reading List
-| category      | book         | status | dates |
-|---------------|--------------|--------|-------|
-| m fund 3x     | monika       |        |       |
-| basics        | prasanna     |        |       |
-|               | ims          |        |       |
-| certification | nism ia 2    | wip    |       |
-| certification | nism ia 2    | wip    |       |
-| ETW           | learn IT     |        |       |
-|               | Qs           |        |       |
 
 **News**
 * gold price today
@@ -41,13 +31,17 @@ Welcome to the turbo-guide wiki!
 * [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
-## Utils
+**Utils**
 * [it jobs](https://www.itjobswatch.co.uk/)
 * [j naukri](https://www.naukri.com/)
 * [j linkedin](https://www.linkedin.com/login)
-* [u irctc](https://www.irctc.co.in/nget/train-search)
-* [u hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
 * [edu scrum alliance](https://www.scrumalliance.org)
 * [edu scrum org](https://www.scrum.org/)
-* [csv to column](https://convert.town/comma-separated-list-to-column)
+
+**gov**
 * [gov voter](https://electoralsearch.eci.gov.in/)
+* [irctc](https://www.irctc.co.in/nget/train-search)
+* [hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
+
+**tools**
+* [csv to column](https://convert.town/comma-separated-list-to-column)
