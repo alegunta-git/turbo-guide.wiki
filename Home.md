@@ -10,6 +10,31 @@ Welcome to the turbo-guide wiki!
 * [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
 * [Akashavani Apple Podcasts](https://podcasts.apple.com/in/podcast/akashavani-sanskrit-news/id1535957202)
 
+
+**Fin Sites**
+* [G finance](https://www.google.com/finance/?hl=en)
+* [Screener](https://www.screener.in/)
+* [money control](https://www.moneycontrol.com/stocksmarketsindia/)
+* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
+
+
+**Fin Calc**
+* [ICICI Calc](https://www.icicidirect.com/calculators)
+* [Fin calc IN](https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP)
+* [FV calc](https://cleartax.in/s/future-value-calculator)
+* [Fin calc US](https://www.calculator.net/finance-calculator.html)
+* [Fin calc US2](https://www.calculator.net/sitemap.html)
+* [Loan Calc](http://emicalculator.net/loan-calculator/#)
+* [groww calc](https://groww.in/calculators)
+
+**MF Trackers**
+* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
+* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
+* [MF crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
+* [MF jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
+* [MF best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
+
+
 **G Suite**
 * [G Advanced](https://www.google.com/advanced_search)
 * [G Scholar](https://scholar.google.com/)
