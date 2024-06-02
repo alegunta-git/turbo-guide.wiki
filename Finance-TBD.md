@@ -1,3 +1,20 @@
+
+**Investments**
+* E Fund : E Fund
+* Insurance : Life Insurance , Health Ins ,2w / 4w Ins
+* Debt : FD , RD 
+* Debt : EPF , PPF , POMIS , NSC
+* Others : real estate , gold
+* MF/Equity : SIP , ELSS ,Stocks
+* Plans : Tax Planning , Inv Planning  , Est Planning  , Will         
+
+**Topics**
+* Income tax
+* JAIIB (basics ,adv)
+* NISM (IA , RA , MF)
+* ETW : qs , P Fin India , P Fin USA
+* NCFM and CFP - on hold
+
 **R8 PFin Reading**
 * ims 
 * monika mf
@@ -5,111 +22,6 @@
 * nisma ia2
 * etw learn it 
 * etw qs
-
-**Investments**
-| EF     | Insurance        | Debt | Debt  | Others      | MF/Equity | Plans        |
-|--------|------------------|------|-------|-------------|-----------|--------------|
-| E Fund | Life Insurance   | FD   | EPF   | Real Estate | SIP       | Tax Planning |
-|        | Health Insurance | RD   | PPF   | Gold        | ELSS      | Inv Planning |
-|        | 2w/4w Insurance  |      | POMIS |             | Stocks    | Est Planning |
-|        |                  |      | NSC   |             |           | Will         |
-
-
-**Learning**
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [zerodha varsity](https://zerodha.com/varsity/)
-
-**Fin Calc**
-* [ICICI Calc](https://www.icicidirect.com/calculators)
-* [Fin calc IN](https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP)
-* [FV calc](https://cleartax.in/s/future-value-calculator)
-
-**Fin Sites**
-* [G finance](https://www.google.com/finance/?hl=en)
-* [Screener](https://www.screener.in/)
-* [money control](https://www.moneycontrol.com/stocksmarketsindia/)
-* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
-
-**Fin Calculator/Trackers**
-* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
-* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
-* [crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
-* [jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
-* [best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
-
-
-**Fin Formulas**
-* [Fin Formulas index](https://financeformulas.net/index.html)
-
-**Behavioral Finance**
-* [Mental Models Farnham ](https://fs.blog/mental-models/)
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-
-**Fin ThumbRules**
-* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
-* [10 pfin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
-* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
-* [Retirement](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
-
-
-
-
-
-**Blog**
-* [GetMoneyRich](https://getmoneyrich.com/start-here/)
-* [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
-* [Uma](https://muckrack.com/uma-shashikant/articles)
-
-**Be Money Aware**
-* [funds 2022](https://bemoneyaware.com/top-mutual-funds/)
-* [Be Money Aware](https://bemoneyaware.com/income-tax/)
-* [GMR MF 7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
-
-**blog FinCal**
-* [fin ind parents toil](https://freefincal.com/our-financial-independence-today-is-because-of-our-parents-sweat-and-toil/)
-* [fin planning 1](https://freefincal.com/financial-planning-is-simple-but-overwhelming-part-1/)
-* [mm checklist](https://freefincal.com/a-money-management-checklist-for-young-earners/)
-* [asset allocation](https://freefincal.com/how-a-couple-reached-their-desired-asset-allocation-after-starting-late/)
-* [retirement plan](https://freefincal.com/my-retirement-plan-to-handle-the-harsh-realities-of-the-it-industry/)
-* [share details w/ family](https://freefincal.com/i-finally-managed-to-share-all-financial-details-with-my-wife/)
-* [MF pf mistkes](https://freefincal.com/my-mf-portfolio-is-worth-six-crores-in-spite-of-multiple-mistakes/)
-* [mf 42/260](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
-* [mf screener](https://freefincal.com/equity-mutual-fund-screener-april-2024-shortlist-consistent-performers/)
-* [networth](https://freefincal.com/how-i-learnt-to-keep-it-simple-and-build-a-net-worth-19-times-my-annual-expenses/)
-
-
-**MF**
-* [MF glossary](https://cafemutual.com/glossary)
-* [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
-* [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
-* [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
-* [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
-
-
-**Tax**
-* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
-* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
-* [investsmart](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
-
-**Stocks**
-* [Guide screener](https://www.screener.in/guides/creating-screens/)
-* [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
-* [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
-
-
-**Calculator**
-* [Fin calc US](https://www.calculator.net/finance-calculator.html)
-* [Fin calc US2](https://www.calculator.net/sitemap.html)
-* [Loan Calc](http://emicalculator.net/loan-calculator/#)
-* [groww calc](https://groww.in/calculators)
-
-**Training**
-* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
-* [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
-
-
-
 
 **Ratios**
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
@@ -121,3 +33,58 @@
 * 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 * 100 – age equity investment rule
 * 10X life insurance rule , 10 time annual income 
+
+**Learning**
+* [Fin Formulas index](https://financeformulas.net/index.html)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Mental Models Farnham ](https://fs.blog/mental-models/)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [zerodha varsity](https://zerodha.com/varsity/)
+
+**Fin ThumbRules**
+* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
+* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
+* [10 pfin](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
+* [investsmart](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
+* [top mf 2022](https://bemoneyaware.com/top-mutual-funds/)
+
+**Tax**
+* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
+* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
+
+**Blog**
+* [Uma](https://muckrack.com/uma-shashikant/articles)
+* [GetMoneyRich](https://getmoneyrich.com/start-here/)
+* [GMR MF7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
+* [bma incometax](https://bemoneyaware.com/income-tax/)
+* [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
+
+**blog FinCal**
+* [mm checklist](https://freefincal.com/a-money-management-checklist-for-young-earners/)
+* [fin ind parents toil](https://freefincal.com/our-financial-independence-today-is-because-of-our-parents-sweat-and-toil/)
+* [fin planning 1](https://freefincal.com/financial-planning-is-simple-but-overwhelming-part-1/)
+* [asset allocation](https://freefincal.com/how-a-couple-reached-their-desired-asset-allocation-after-starting-late/)
+* [retirement plan](https://freefincal.com/my-retirement-plan-to-handle-the-harsh-realities-of-the-it-industry/)
+* [share details w/ family](https://freefincal.com/i-finally-managed-to-share-all-financial-details-with-my-wife/)
+* [MF pf mistkes](https://freefincal.com/my-mf-portfolio-is-worth-six-crores-in-spite-of-multiple-mistakes/)
+* [mf 42/260](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
+* [mf screener](https://freefincal.com/equity-mutual-fund-screener-april-2024-shortlist-consistent-performers/)
+* [networth](https://freefincal.com/how-i-learnt-to-keep-it-simple-and-build-a-net-worth-19-times-my-annual-expenses/)
+
+**Stocks**
+* [Guide screener](https://www.screener.in/guides/creating-screens/)
+* [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
+* [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
+
+
+**Stories**
+* [Retirement](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
+* [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
+* [MF glossary](https://cafemutual.com/glossary)
+* [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
+* [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
+* [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
+* [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
+
