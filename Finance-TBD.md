@@ -1,4 +1,21 @@
-**Letters to Shareholders**
+**R8 PFin Reading**
+* ims 
+* monika mf
+* nisma ia1 
+* nisma ia2
+* etw learn it 
+* etw qs
+
+**Investments**
+| EF     | Insurance        | Debt | Debt  | Others      | MF/Equity | Plans        |
+|--------|------------------|------|-------|-------------|-----------|--------------|
+| E Fund | Life Insurance   | FD   | EPF   | Real Estate | SIP       | Tax Planning |
+|        | Health Insurance | RD   | PPF   | Gold        | ELSS      | Inv Planning |
+|        | 2w/4w Insurance  |      | POMIS |             | Stocks    | Est Planning |
+|        |                  |      | NSC   |             |           | Will         |
+
+
+**Learning**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 * [zerodha varsity](https://zerodha.com/varsity/)
@@ -89,23 +106,10 @@
 
 **Training**
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
-* [Udemy Stock](https://www.udemy.com/course/investing-in-stocks/)
-* [stock2](https://www.udemy.com/course/the-beginners-guide-to-the-stock-market/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-YjRUoydXqVlPzJaQZm7TWg&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
-* [fin modeling](https://www.udemy.com/course/financial-modeling-asimplemodel/?ranMID=39197&ranEAID=*750MWDu5HQ&ranSiteID=.750MWDu5HQ-kKShEhK25oQ6i9nYnUTcqQ&LSNPUBID=*750MWDu5HQ&utm_source=aff-campaign&utm_medium=udemyads)
 * [100rs](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
 
 
-**Investments**
-| EF     | Insurance        | Debt | Debt  | Others      | MF/Equity | Plans        |
-|--------|------------------|------|-------|-------------|-----------|--------------|
-| E Fund | Life Insurance   | FD   | EPF   | Real Estate | SIP       | Tax Planning |
-|        | Health Insurance | RD   | PPF   | Gold        | ELSS      | Inv Planning |
-|        | 2w/4w Insurance  |      | POMIS |             | Stocks    | Est Planning |
-|        |                  |      | NSC   |             |           | Will         |
 
-
-**R8 PFin**
-![pfin](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
 
 **Ratios**
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
