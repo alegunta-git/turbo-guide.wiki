@@ -1,15 +1,13 @@
-**Google Tools**
-| Tool       | Work items                                              |
-|------------|---------------------------------------------------------|
-| G Search   | SEO Queries , Custom Search Engines                     |
-| Chrome     | Chrome URLs , Settings , History , Experiments          |
-| G Cal      | EPC Reminders                                           |
-| G Keep     | Short List of Tasks  , Reminders                        |
-| G Mail     |                                                         |
-| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
-| Good Reads | Reading List                                            |
 
 ## SERP
+**SERP**
+* Web Results : Organic Results , Featured Snippets , Sitelinks
+* Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
+* Vertical Integrations : Local Search Results , Images , News , Videos , Flights , Hotels , 
+* Vertical Integrations : Holiday Packages , Jobs , Events , Recipes , Podcasts
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Related Searches , People Also Ask , Search by Photos , People Also Search For , Knowledge Graph ,Questions and Answers
+* Other results : Movies , Twitter , Route Planner , Sport Results , Map , Stocks & Exchange Rates , Flight Info 
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
 * [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
@@ -17,7 +15,7 @@
 * [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
 * [22 places content](https://www.searchenginejournal.com/content-marketing/places-to-share/)
 
-## CSE
+## Custom search engine
 **ddg bangs**
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 * [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
@@ -25,7 +23,7 @@
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
 
-**Custom search**
+**CSE**
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
 * [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
@@ -84,8 +82,7 @@
 * G Merchant
 * G News
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
-* [yt g Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
-
+* [yt G Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
 
 **G Keep**
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
@@ -95,7 +92,6 @@
 * [yt gk and gdocs](https://www.youtube.com/watch?v=1evS6m-W5ow&list=WL&index=4)
 * [yt extract img from keep](https://www.youtube.com/watch?v=5DmTR1SCGgc&list=WL&index=15&pp=gAQBiAQB)
 * [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
-
 
 **Help Docs**
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
@@ -144,9 +140,10 @@
 * how many cat breeds are there
 
 **Images**
-* domain diagram / domain infographic
-* planetary gear diagram | "electric motor" motorcycle diagram  | cichlid evolution | yt cichlid ...(autocomplete..)
-* bicycle parts , bicycle diagram , parts of web page , Anatomy of a Landing Page
+* domain infographic
+* domain diagram ( planetary gear diagram | "electric motor" motorcycle diagram  | cichlid evolution | yt cichlid ...(autocomplete..))
+* bicycle parts , bicycle diagram 
+* parts of web page , Anatomy of a Landing Page
 
 **SITE SEARCH**  
 * NOTE : ddg !so term , !lh term OR type in G Advanced Page
@@ -156,7 +153,6 @@
 * site:AMA.com medical malpractice
 * "artificial intelligence" site:edu syllabus
 
-
 **FILETYPE**
 * filetype:xls checkbook / excel budget template
 * filetype:pdf  search cheat sheet
@@ -165,17 +161,19 @@
 * list of birds filetype:csv 
 
 **Tutorial and edu**
-* domain tutorial (sailing) | domain dictionary
-* domain glossary ( project management / agile ) | domain database (fish/education)
+* domain tutorial (sailing)
+* domain dictionary
+* domain glossary ( project management / agile ) 
+* domain database (fish/education)
 * model airplanes how-to , diy 
 * bay area resource for teachers
 * define term , *-search , "childhood * obesity"
 
-**Misc**
+**GK**
 * how long is the ganges river in km
 * calc  , conversion , area of circle , time conversion , festivals
 
-**G Search operators**
+**Movies**
 * "The Shawshank Redemption" + review + movie
 * "machine Intelligence" conference
 
@@ -189,16 +187,6 @@
 * java ui / mainframe systems screen /meta data/web service example / wireframe tutorial
 * aml comliance /anti money laundering /credit appraisal / aml system requirements /aml functionality /aml transaction monitoring
 * healthcare regulations in us
-
-**SERP**
-* Web Results : Organic Results , Featured Snippets , Sitelinks
-* Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
-* Vertical Integrations : Local Search Results , Images , News , Videos , Flights , Hotels , 
-* Vertical Integrations : Holiday Packages , Jobs , Events , Recipes , Podcasts
-* Knowledge Panel :  Container , Reviews , Streaming
-* Other results : Related Searches , People Also Ask , Search by Photos , People Also Search For , Knowledge Graph ,Questions and Answers
-* Other results : Movies , Twitter , Route Planner , Sport Results , Map , Stocks & Exchange Rates , Flight Info 
-
 
 **Google Image Search**
 * Sales funnel png , customer relationship management , blue wildflowers henry coe image collection , 
@@ -251,9 +239,6 @@
 * Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows #bananas ,  bananas@twitter  @jsavitt
 
 **Search Operator Examples**
-* related:amazon.com , 
-* Custom Search Eng‌ine : Zapier site Search , Keyword : zss , URL with %S query : site:zapier.com/blog  
-* 978+456 ,   978-456 ,  978*456 ,  978/456  , 50% of 100  , 2^10  ,  sqrt(1521) ,  tip calculator , mortgage calculator 
 * business plan 2008..2011 , seo news 2021..2022 , laptop rs30000..40000 ,  business plan 000000..000000 
 * digital marketing OR content marketing  , (baseball OR soccer) athletes  ,
 * electronics + distributing market research
@@ -287,18 +272,6 @@
 * vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do in python
 
 
-**T20 web sites**
-* Search : Google
-* Video : Youtube
-* QA : Wikipedia , Quora , Yahoo, ,Reddit
-* IM : Whatsapp , Telegram
-* Images : Instagram , Pinterest
-* Shopping : Amazon , Ebay
-* Jobs :  Linkedin
-* Social : Facebook , Twitter , Tiktok 
-* Tools :  Openai , Ms 365 sharepoint outlook , Discord
-
-
 **Core Apps**
 | Core Apps  | List of tools                                                             |
 |------------|---------------------------------------------------------------------------|
@@ -311,5 +284,26 @@
 | Utils1     | Photos ,  G Maps , books , G Analytics                                    |
 | Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
 
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| G Search   | SEO Queries , Custom Search Engines                     |
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| G Cal      | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     |                                                         |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| Good Reads | Reading List                                            |
+
+**T20 web sites**
+* Search : Google
+* Video : Youtube
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* IM : Whatsapp , Telegram
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* Jobs :  Linkedin
+* Social : Facebook , Twitter , Tiktok 
+* Tools :  Openai , Ms 365 sharepoint outlook , Discord
 
 
