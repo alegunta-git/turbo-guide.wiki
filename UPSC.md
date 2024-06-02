@@ -153,6 +153,7 @@
 * [fast math skills](https://managementconsulted.com/fast-math/)
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 * [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 
 **CBSE**
 * [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
