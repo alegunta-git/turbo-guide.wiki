@@ -3,6 +3,7 @@ Welcome to the turbo-guide wiki!
 **check out**
 * gold price today
 * bse sensex today
+* Task(gkeep , notes) | reading (rdg list , notes) | ofc work(90d OKR's) | p fin(task , rdg , calc)
 
 **News**
 * [Mausam](https://mausam.imd.gov.in)
