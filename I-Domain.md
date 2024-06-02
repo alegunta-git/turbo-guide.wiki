@@ -7,7 +7,7 @@
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-* [Data visualization geeks(https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
 
 ## PRD DOMAIN
