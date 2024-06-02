@@ -1,12 +1,14 @@
 Welcome to the turbo-guide wiki!
 
-**News**
+**check out**
 * gold price today
 * bse sensex today
-* [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
-* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-* [Akashavani News Apple Podcasts](https://podcasts.apple.com/in/podcast/akashavani-sanskrit-news/id1535957202)
+
+**News**
 * [Mausam](https://mausam.imd.gov.in)
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
+* [Akashavani Apple Podcasts](https://podcasts.apple.com/in/podcast/akashavani-sanskrit-news/id1535957202)
 
 **G Suite**
 * [G Advanced](https://www.google.com/advanced_search)
@@ -31,10 +33,12 @@ Welcome to the turbo-guide wiki!
 * [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
-**Utils**
+**jobs**
 * [it jobs](https://www.itjobswatch.co.uk/)
 * [j naukri](https://www.naukri.com/)
 * [j linkedin](https://www.linkedin.com/login)
+
+**edu**
 * [edu scrum alliance](https://www.scrumalliance.org)
 * [edu scrum org](https://www.scrum.org/)
 
