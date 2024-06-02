@@ -1,12 +1,12 @@
 **Interview**
 * Case : Fx , wharton , M Consentino
 * PDM : Lin , Gayle , Prd Design , guesstimation
-* Dev : DSA , OOAD , Design patterns , back end design , 
-* Scalability : SysDesign , SRE , high scalability 
-* Prd Domain : IR , Search , ML , NLP 
+* Prd Domain : IR , Search , ML , NLP ,  Cloud(AWS exam) ,SRE , high scalability 
 * Svc : ecomm(magento) , CRM(SF) , CMS(PHP) 
-* Svc : Cloud(AWS exam), mobile(IOS,android) , APIs
-
+* PM : Antipatterns | Reqs : Req patterns , User story , use case | Design : Front end , back end design, API , mobile(IOS,android) 
+* Dev : DSA , SysDesign , OOAD , Design patterns 
+* QA : Test automation , Test scenarios 
+* Devops  
 
 **Skills**
 * [Dev Roadmap](https://roadmap.sh/)
