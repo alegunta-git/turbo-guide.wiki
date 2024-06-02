@@ -1,6 +1,6 @@
 **Topics**
-* BSA : Reqs , Usecase , User stories
-* PM : WBS , Estimation , MS Project , Planview
+* BSA : Reqs , Usecase , User stories , Diagrams , BABOK
+* PM : WBS , Estimation , MS Project , Planview , PMBOK , PM qs
 * Agile : CSM , CSPO , SAFE 
 * JIRA : basics , jql , admin 
 * Devops : github , maven , jenkins , docker 
