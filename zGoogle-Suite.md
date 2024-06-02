@@ -87,6 +87,7 @@
 **G Keep**
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
 * [gk research](https://youtu.be/rnxoPlhdnYs?si=MraYctsXLQAyb_w1)
+* [5ways gk](https://www.zdnet.com/home-and-office/work-life/5-ways-i-use-google-keep-for-maximum-productivity-and-you-should-too/#google_vignette)
 * [gk pro](https://youtu.be/-HZkasJcbGA?si=V39ES1cwVJaZzNbh)
 * [gk master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
 * [yt gk and gdocs](https://www.youtube.com/watch?v=1evS6m-W5ow&list=WL&index=4)
