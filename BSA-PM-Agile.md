@@ -1,4 +1,23 @@
+**Topics**
+* BSA : Reqs , Usecase , User stories
+* PM : WBS , Estimation , MS Project , Planview
+* Agile : CSM , CSPO , SAFE 
+* JIRA : basics , jql , admin 
+* Devops : github , maven , jenkins , docker 
+
+
 ## BSA 
+**Sugg reading**
+1. RLM req patterns
+1. Telling stories
+1. Use cases
+1. User stories applied
+1. Analysis Patterns
+
+**yt**
+* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
+
+**Links**
 * [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
 * [BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
