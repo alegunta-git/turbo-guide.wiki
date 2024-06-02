@@ -1,7 +1,3 @@
-**Topics**
-* Search :Dr Russell , seo , g search operator
-* ppt : tips , sc , mck deck , minto pyramid 
-* excel : fx , fin modeling , quality , stats
 
 ## SERP
 **SERP**
