@@ -1,7 +1,3 @@
-## Topics
-* Prd Domain : IR , Search , ML , NLP 
-* Scalability : Sys Design , SRE , High Scalability
-* Svc Domain : ecomm(Magento) , CRM(Salesforce) , CMS(PHP), Cloud(AWS),Mobile(IOS,Android),APIs
 
 ## Machine Learning
 * [google ml course](https://developers.google.com/machine-learning)
