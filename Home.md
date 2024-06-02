@@ -4,6 +4,7 @@ Welcome to the turbo-guide wiki!
 * gold price today
 * bse sensex today
 * Task(gkeep , notes) | reading (rdg list , notes) | ofc work(90d OKR's) | p fin(task , rdg , calc)
+* Issue tree , mck deck , WBS , roadmap , Fin modeling 
 
 **News**
 * [Mausam](https://mausam.imd.gov.in)
