@@ -12,8 +12,9 @@
 * Income tax
 * JAIIB (basics ,adv)
 * NISM (IA , RA , MF)
-* ETW : qs , P Fin India , P Fin USA
-* NCFM and CFP - on hold
+* ETW : qs , yt case study 
+* NCFM(MF,Eq),  CFP , P Fin India , P Fin USA - on hold
+* masters : WB , PL , Dr Alexander
 
 **R8 PFin Reading**
 * ims 
