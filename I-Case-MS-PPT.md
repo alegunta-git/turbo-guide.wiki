@@ -1,7 +1,15 @@
-
+**Topics**
+* Search :Dr Russell , seo , g search operator
+* ppt : tips , sc , mck deck , minto pyramid 
+* excel : fx , fin modeling , quality , stats
 
 
 **PPT**
+* [yt smartart pp](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
+* [yt gcf](https://www.youtube.com/playlist?list=PLpQQipWcxwt_KvhjMTsADzon_GY_vBGRL)
+* [ib ppt](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
+* [ppt 30tips](https://www.youtube.com/watch?v=0GW4vT7d3nc&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
+* [8 tips](https://www.youtube.com/watch?v=-Ab-HYN0WUo&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
 
 **yt SME**
 * [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
