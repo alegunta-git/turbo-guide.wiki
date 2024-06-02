@@ -132,7 +132,6 @@
 
 ## G Search
 **To Dos**
-* yt search
 * g power search 
 * 2p notes
 
