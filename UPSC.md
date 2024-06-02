@@ -1,5 +1,11 @@
 
 ## Subjects
+**key areas**
+* NCERT 6-12 ( Art & C, History , Polity , Geography, Economics)
+* Core Books ( Lakshmikanth , IR , Sanjiv Verma)
+* Toppers Answer scripts
+* The Hindu Editorial 
+* Essays 
 
 **newspaper**
 * [pib press releases](https://pib.gov.in/allRel.aspx)
