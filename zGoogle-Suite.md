@@ -202,7 +202,8 @@
 *  how to get abc site:quora.com 
 
 **FILETYPE**
-* filetype:pdf  search cheat sheet | tax forms filetype:pdf | technology trend report 2018  | consulting case interview filetype:pdf
+* filetype:pdf search cheat sheet | tax forms filetype:pdf 
+* filetype:pdf technology trend report 2018  | consulting case interview filetype:pdf
 * filetype:xls checkbook | excel budget template | "super bowl winners"
 * filetype:ppt high school geometry tutorial
 * filetype:py regression site:github.com
