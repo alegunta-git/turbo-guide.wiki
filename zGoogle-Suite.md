@@ -136,62 +136,153 @@
 * w (wikipedia) firefly ( add w as keyword to search)
 
 
-
-
-**Job Search** 
-* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm , profile summary examples linkedin developer
-* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
-* Interview Questions , oracle sql queries OR Examples for interviews
-* abc jobs site:glassdoor.com | site:glassdoor.com Java Developer interview questions 
-* resume tips intext:summary
-* site:linkedin.com "founder we're hiring" ,  site:docs.google.com/spreadsheets intitle:startups
+**G Search**
+* sagittaria : web/news/shopping/videos/
+* SERP , people also ask , related searches 
+* autosuggest :  yt cichlid ...(autocomplete)
+* how many cat breeds are there
+* list of birds filetype:csv 
 * outlook tips/ tricks ( Videos / ALL)
 
+**ddg bangs**
+* ddg !so term , !lh term OR type in G Advanced Page
+
+**Search Operator Examples**
+* business plan 2008..2011 , business plan 000000..000000 
+* seo news 2021..2022  | "digital marketing news" |  react + “news”/”industry news”
+* digital marketing OR content marketing  , (baseball OR soccer) athletes  ,
+* "inbound marketing" ~professional  , algebra ~references 
+* "search Marketing guides" ,  "power user guide" , "direct sales" training 
+* intitle:self help books ,  intitle login password  ,  intitle index of mp3  ,  intitle:inbound marketing
+* allintitle:inbound marketing campaign |  best thai food in chicago 
+* inurl:ranking websites 
+* allinURL:seo competitor research  
+* allintext:inbound marketing conferences 2019 
+* “list of + SEO + sites”
+* git + “useful sites”/”interesting sites”
+* CRM + “top 10 resources”/”top resources”
+* Digital marketing + “recommended resources”/”suggested resources”
+* Keyword + "top articles"/"top tools"/"recommended resources"
+* Keyword + "whitepapers" , "videos"  , "podcasts" 
+* Keyword + filetype:doc/docx/xls/ppt/pdf 
+
+
+**Google Images**
+* domain diagram ( bicycle diagram , planetary gear diagram , cichlid evolution ,"electric motor" motorcycle diagram)
+* bicycle parts , parts of web page , Anatomy of a Landing Page
+* Sales funnel png , customer relationship management 
+* machine intelligence diagram , sailing tutorial ,ship sails diagram
+* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
+* cat gifs , "wild animals" , Education icon 
+
+**Video Search**
+* Youtube : Filters , Playlists , Shorts , #youtubetipsandtricks , filter - viewcount 
+* google hacks , this year ,short  | math tricks , long 
+* paper tricks , playlist | learn german , channel 
+* latest songs , movies trailers , “avatar songs” , songs by creed , parks and recreation episodes 
+* 1940s passenger trains 
+
+**Social media search**
+* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram : site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
+* Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+* google search hacks reel ,  google search hacks instagram
+
+
+**SITE SEARCH**  
+* site:gov tax forms | * site:gov immigration statistics.
+* site:lifehacker.com keyboard shortcuts 
+* site:makeuseof.com  productivity tips , "laptop for students" , python 
+* site:microsoft.com windows security | site:apple.com iphone 4 scratches
+* site:stackoverflow.com polymorphism 
+* site:AMA.com medical malpractice
+* site:nytimes.com college admissions  
+* "google search operators" site:kinsta.com 
+*  how to get abc site:quora.com 
+
+**FILETYPE**
+* filetype:pdf  search cheat sheet | tax forms filetype:pdf | technology trend report 2018  | consulting case interview filetype:pdf
+* filetype:xls checkbook | excel budget template | "super bowl winners"
+* filetype:ppt high school geometry tutorial
+* filetype:py regression site:github.com
+
+**domain search**
+* define term , *-search , "childhood * obesity"
+* domain tutorial (sailing)
+* domain glossary ( project management / agile ) 
+* domain database (fish/education)
+* domain dictionary
+
+**edu**
+* "artificial intelligence" site:edu syllabus
+* bay area resource for teachers
+* model airplanes how-to , diy 
+
+**Job Search** 
+* top companies to work for in 2022  
+* resume tips intext:summary
+* Interview Questions , oracle sql queries OR Examples for interviews |site:glassdoor.com Java Developer interview questions 
+* abc jobs site:glassdoor.com
+* site:linkedin.com "founder we're hiring" 
+* profile summary examples linkedin developer
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
+
+**GK**
+* how long is the ganges river in km
+* calc , conversion , area of circle , time conversion , festivals
+
+**Movies**
+* "The Shawshank Redemption" + review + movie
+* movies near me , star wars release date , titanic casts /budget / characters / director
+
+**books**
+* new york times best sellers , favorite book 
+* good reads and amazon reviews
+
+**Shopping**
+* bathroom redesign ideas  ,  ifb customer service number
+* “solar powered air conditioner,”   "circular knitting needles" 
+* samsung phone 15000..20000  , google pixel 3 review ,laptop rs30000..40000
+* lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
+* intitle:2022 laptops for students  
+* macbook pro store:amazon.com 
+
 **Developer** 
-* News : angular 2 announcement 2013..2015 ,  frontend conferences location:DE
-* react hooks after 2020 , most starred github project after:2018 before:2019 |
-* src code : linux command line history examples , bash examples OR programs , filetype:ppt algorithms
-* Tutorials : "ember.js tutorials" ,  Define inheritance in oops ,  javascript coureses for beginners udemy
-* "guide to install php5 from source"  ,  nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
-* vim editor and replace examples , Angular or React , data binding syntax -angularjs , #100daysofcode
-* intitle:learn regular expression regex  , related:nginx.com , allurl:javascript patterns
-* site:fireship.io react hooks , site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript |
-* site:livecodestream.dev machine learning ,  site:makeuseof.com python 
-* vuejs cheat sheet filetype:pdf ,  "css center a div" ,  hello world program filetype:py , how to do in python
+* src code : linux command line history examples , filetype:ppt algorithms
+* "guide to install php5 from source"  
+* nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
+* Tutorials : "ember.js tutorials" ,  Define inheritance in oops 
+* javascript coureses for beginners udemy
+* intitle:learn regular expression regex   , vim editor and replace examples
+* related:nginx.com 
+* allurl:javascript patterns
+* vuejs cheat sheet filetype:pdf ,  "css center a div" 
+* hello world program filetype:py  , bash examples OR programs
+* site:makeuseof.com python
+* site:livecodestream.dev machine learning 
+* site:fireship.io react hooks , react hooks after 2020 
+* site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript 
+* most starred github project after:2018 before:2019 
+*  Angular or React , data binding syntax -angularjs , #100daysofcode
+* News : angular 2 announcement 2013..2015 
+* frontend conferences location:DE
+* "machine Intelligence" conference
 
 
-**Core Apps**
-| Core Apps  | List of tools                                                             |
-|------------|---------------------------------------------------------------------------|
-| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
-| Search     | G Search (Images , Lens , voice)                                          |
-| 	     | Duck Duck bangs , Bing(ChatGPT), SEO                                      |
-| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
-| G suite    | Docs , Sheets , Slides                                                    |
-| News       | Google News , G Finance                                                   |
-| Utils1     | Photos ,  G Maps , books , G Analytics                                    |
-| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
+**BSA**
+* Payroll processing systems (vb/java/documentation) , payroll processing features , Top 10 payroll processing systems 
+* agile types of projects , requirement  risks ,  jad / alpha testing / ab testing 
+* mobile banking , mobile banking products , oss
+* customer registration form ,  java ui , mainframe systems screen
+* meta data/web service example / wireframe tutorial
+* aml comliance //credit appraisal / aml system requirements /aml functionality /aml transaction monitoring
+* anti fraud system for banks , anti money laundering 
+* healthcare regulations in us
 
-**Google Tools**
-| Tool       | Work items                                              |
-|------------|---------------------------------------------------------|
-| G Search   | SEO Queries , Custom Search Engines                     |
-| Chrome     | Chrome URLs , Settings , History , Experiments          |
-| G Cal      | EPC Reminders                                           |
-| G Keep     | Short List of Tasks  , Reminders                        |
-| G Mail     |                                                         |
-| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
-| Good Reads | Reading List                                            |
 
-**T20 web sites**
-* Search : Google
-* Video : Youtube
-* QA : Wikipedia , Quora , Yahoo, ,Reddit
-* IM : Whatsapp , Telegram
-* Images : Instagram , Pinterest
-* Shopping : Amazon , Ebay
-* Jobs :  Linkedin
-* Social : Facebook , Twitter , Tiktok 
-* Tools :  Openai , Ms 365 sharepoint outlook , Discord
+
+
 
 
