@@ -1,6 +1,7 @@
 
 ## SERP
 **SERP**
+* g adv : iphone 15 Site: https://www.theverge.com
 * Web Results : Organic Results , Featured Snippets , Sitelinks
 * Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
 * Vertical Integrations : Local Search Results , Images , News , Videos , Flights , Hotels , 
