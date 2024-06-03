@@ -148,21 +148,7 @@
 * [PM gd](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
 
-**Certification**
 
-| Role             | Exam                                             |
-|------------------|--------------------------------------------------|
-| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
-| Business Analyst | CBAP                                             |
-| QA               | ISTB                                             |
-| Design/Architect | TOGAF                                            |
-| Dev              | SQL , Java , MCSD , Salesforce Trail             |
-| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
-| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
-| Devops           |                                                  |
-| JIRA             | JIRA Admin                                       |
-| Security         | CRISC , CISSP , CISM , CISA                      |
-| Networking       | CompTIA , ITIL , CEH , Cisco                     |
 
 **IMP**
 * [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
