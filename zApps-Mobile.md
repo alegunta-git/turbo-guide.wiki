@@ -157,32 +157,6 @@
 * Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) , 
 * Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
-## Web Apps
-| Category      | Websites                                                     |
-|---------------|--------------------------------------------------------------|
-| Social Media  | Facebook , Twitter , Tik Tok                                 |
-| Image Search  | Instagram , Pinterest                                        |
-| Video Search  | Youtube                                                      |
-| Web Search	   | Google , Bing , Duck Duck go                              |
-| Movie Search	 | IMDB                                                        |
-| ecommerce     | Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,      |
-|               | Best Buy , Ikea , Home Depot ,                               |
-|               | Zara , Costco , nike , etsy , starbucks , lowes              |
-| Portal        | Yahoo , MSN , Wordpress , Blogspot                           |
-| News          | G news , g fin ,  nytimes , cnn , bbc                        |
-|               | Eenadu , toi , economic times ,abn                           |
-| Sports        | espn cric , nba , premier league , formula 1 , ipl ,  nfl    |
-| Jobs          | Linked In , Indeed , Naukri                                  |
-| Finance	      | Zerodha , moneycontrol , valueresearch ,fin yahoo , screener |
-| Edu           | MIT , Udemy , Coursera , Stanford                            |
-|               | Citehr , ScrumAlliance , Github wiki pages                   |
-| Travel        | MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus             |
-| 	             | Airbnb , Expedia                                             |
-| Maps          | G Maps                                                       |
-| Storage       | G Drive , Dropbox , Onedrive                                 |
-| Email         | Gmail ,Outlook , Omegle                                      |
-| Products      | Apple , Microsoft , Samsung , Oracle                         |
-
 
 
 
