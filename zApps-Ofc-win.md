@@ -121,17 +121,7 @@
 **MS Teams**
 * TBD
 
-## Win Utils
-| Category      | Tools                                                                 |
-|---------------|-----------------------------------------------------------------------|
-| Notetaking    | Evernote , onenote , BSAB : Notion , obsidian                         |
-|               | joplin md , apple notes , g keep                                      |
-| Images        | GIMP , IrfanView , Greenshot                                          |
-| Pdf/img tools | ilovepdf , iloveimg                                                   |
-| pdf Reader    | Adobe Reader , Apple Books                                            |
-| epub Reader   | Readera , Digital edition                                             |
-| Learning      | Notes(google docs) ,ppt(slideshare) , Wiki : Wordpress , blogger , gh |
-|               | Recording : Jing , Camtasia , Snagit                                  |
+
 
 **Notetaking Evernote**
 * [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
@@ -148,13 +138,4 @@
 **yt plr**
 * [Social Nw](https://www.youtube.com/@howtechweb/playlists)
 
-**MS Windows Applications**
-| Category       | Tools                                                            |
-|----------------|------------------------------------------------------------------|
-| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
-| Others	        | Outlook , Project , Visio                                        |
-| Utils          | **File Explorer** , **MS Paint**                                 |
-|                | Snipit , MS Photo , Notepad , 7 Zip                              |
-|                | **Adobe Reader** , greenshot , notepad++                         |
-| OS	            | Windows 10 , Windows 11                                          |
-| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
+
