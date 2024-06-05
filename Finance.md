@@ -16,13 +16,6 @@
 * NCFM(MF,Eq),  CFP , P Fin India , P Fin USA - on hold
 * masters : WB , PL , Dr Alexander
 
-**R8 PFin Reading**
-* ims 
-* monika mf
-* nisma ia1 
-* nisma ia2
-* etw learn it 
-* etw qs
 
 **Ratios**
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
