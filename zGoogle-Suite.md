@@ -1,4 +1,3 @@
-
 ## SERP
 **SERP**
 * [popular keywords](https://www.wordstream.com/popular-keywords)
@@ -53,6 +52,22 @@
 * [seosherpa](https://seosherpa.com/search-operators/)
 
 ## G Search
+**Tips**
+* Check out content on google news , web ,  images , shopping , videos 
+* lateral browsing - open links in new tabs
+* Ctrl F finding text on webpage , chrome regexp search
+* click home tab ,Duplicate Tab , Pin Tab 
+* Drag and Drop a URL to Open it in a New Tab (Duplicate)
+* Voice Search - click Microphone button 
+* Reverse Image - Click Camera button
+* Get “Wildcard” Suggestions Through Autocomplete ( How to | an iphone ) 
+* Custom Search Engine / Manager Search Engines and site Search
+* Use 10 minutes timer
+* Time range ( 24 hrs , days) , Limit by Site or Domain  , Limit by File type
+* Where terms appear (anywhere , title , text , links , URL ) of the page 
+* food joints 110033
+
+
 **CSE**
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
 * [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
