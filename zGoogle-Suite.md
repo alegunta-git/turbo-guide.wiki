@@ -17,7 +17,24 @@
 * [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
 * [22 places content](https://www.searchenginejournal.com/content-marketing/places-to-share/)
 
-## Custom search engine
+**DDG search commands**
+* Beginners guide , experts guide , 101 basics 
+* fundamentals , best advice , recommendations
+* videos about ,blogs to read , troubleshoot , quick tips , fast facts
+* cheat sheet , checklist , top 10 , buyers guide , alternatives for
+* right way , hacks for , anatomy of , trends about , questions to ask
+* key benefits , pros and cons , list of resources for , Things we learned from
+
+**DDG Bangs examples**
+* news ios 15 , windows cheatsheet , password 8 , 5 para lorem , video easy recipes , life quotes
+* Wiki : !w linux , YT : !yt cat videos , !ka algebra , !mitocw algebra , !acro rss , !t amazing , !u chipmunking
+* !a books/mobiles/ iPhone 15 cases , !books the ascent of money , !g ostechnix , !gi hadoop , !m orlando ,
+* !jobs software engineer , !howtogeek windows 10 , !makeuseof Windows 10 , !sx tuple object is not callable
+* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , !goodreads
+* Amazon USA (!a) , Amazon India(!ain) , !yelp , ebay(!e) , !etsy , Flipkart(!fk),
+* !wa , !r , !q , !gh , !so , !sx , !hno , !techradar , !toi , !bbc , !gn , !ta , !expedia , !imdb , !li , !jobs
+
+
 **ddg bangs**
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 * [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
@@ -25,13 +42,23 @@
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
 
+
+**SEO**
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [seo syllabus](https://swatilathia.wordpress.com/)
+* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
+* [seo mango](https://mangools.com/blog/seopedia/)
+* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
+* [seosherpa](https://seosherpa.com/search-operators/)
+
+## G Search
 **CSE**
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
 * [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 * [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
 
-## G Search
 **G Search**
 * [G guide](https://www.googleguide.com/category/query-input/)
 * [G Search Tutorial](https://subjectguides.esc.edu/researchskillstutorial/google)
@@ -120,15 +147,6 @@
 * R-Fiddle
 * [yt vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
-**SEO**
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
-* [seo syllabus](https://swatilathia.wordpress.com/)
-* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
-* [seo mango](https://mangools.com/blog/seopedia/)
-* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
-* [seosherpa](https://seosherpa.com/search-operators/)
-
 ## G Search
 **To Dos**
 * g power search 
@@ -167,7 +185,6 @@
 * Keyword + "top articles"/"top tools"/"recommended resources"
 * Keyword + "whitepapers" , "videos"  , "podcasts" 
 * Keyword + filetype:doc/docx/xls/ppt/pdf 
-
 
 **Google Images**
 * domain diagram ( bicycle diagram , planetary gear diagram , cichlid evolution ,"electric motor" motorcycle diagram)
