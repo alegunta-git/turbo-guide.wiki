@@ -1,4 +1,25 @@
 ## SERP
+**101 blog titles**
+* How to __ in X Steps , timeline on , statistics on 
+* things we learned from (conf , seminars , workshops)
+* which is better mac or pc
+* predictions about future of 
+* inspirational quotes
+* best advice / worst advice 
+* 101 courses / beginners guide / intermediate guide / expert guide
+* Ultimate List of Resources for
+* videos to watch / podcasts to listen / blogs to read
+* how to troubleshoot / reasons marketing campaign is not working 
+* quick tips / fast facts / cheat sheet on / checklist for / top 10 
+* buyers guide / alternatives for / considerations before..
+* do you need / should you invest in / history of 
+* how to solve biggest problem in / habits of / ideas for / mistakes in 
+* new in ... / how i made / practical guide / hacks for / anatomy of 
+* how to right way / how to in wrong way 
+* trends you should know / key benefits / pros and cons for 
+* fundamentals know / magic formula / lessons learned / best way
+
+
 **SERP**
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 * g adv : iphone 15 Site: https://www.theverge.com
