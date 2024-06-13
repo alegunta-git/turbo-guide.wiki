@@ -18,6 +18,7 @@
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
 
 **Subjects**
 * GS1 : Art and Heritage , History of India and world (Ancient, Medieval , modern)  , World History , Indian society 
