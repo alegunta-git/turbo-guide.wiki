@@ -1,4 +1,47 @@
+**Revision**
+* [popular keywords](https://www.wordstream.com/popular-keywords)
+* [35 opr](https://www.semrush.com/blog/google-search-operators/)
+* [Link assistant](https://www.link-assistant.com/news/google-search-operators.html)
+
+
+## G advanced search
+**G adv**
+* g adv : iphone 15 Site: https://www.theverge.com
+
+**Google Images**
+* domain diagram ( bicycle diagram , planetary gear diagram , "electric motor" motorcycle diagram)
+* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
+* bicycle parts , parts of web page , Anatomy of a Landing Page , cichlid evolution
+* Sales funnel png , customer relationship management ,  machine intelligence diagram 
+* sailing tutorial ,ship sails diagram
+* cat gifs , "wild animals" , Education icon 
+
+
+**Video Search**
+* Youtube : Filters , Playlists , Shorts , #youtubetipsandtricks , filter - viewcount 
+* google hacks , this year ,short  | math tricks , long 
+* paper tricks , playlist | learn german , channel 
+* latest songs , movies trailers , “avatar songs” , songs by creed , parks and recreation episodes 
+* 1940s passenger trains 
+
+
 ## G Search commands
+**Basics**
+* Check content on google news , web ,  images , shopping , videos [ sagittaria : web/news/shopping/videos/]
+* lateral browsing - open links in new tabs , duplicate Tab , Pin Tab , Drag and Drop URL 
+* Voice Search - Mic , Reverse Image - Camera  , G Lens , 
+* “Wildcard” Suggestions Through Autocomplete ( How to | an iphone ) ,  yt cichlid ...(autocomplete)
+* 10 minutes timer ,  Time range ( 24 hrs , days) 
+* Limit by Site or Domain  , Limit by File type , SERP , people also ask , related searches 
+* Where terms appear (anywhere , title , text , links , URL ) of the page 
+* how many cat breeds are there
+* list of birds filetype:csv 
+* outlook tips/ tricks ( Videos / ALL)
+* food joints 110033
+
+
+
+## SME
 **BSA**
 * Payroll processing systems (vb/java/documentation) , payroll processing features , Top 10 payroll processing systems 
 * agile types of projects , requirement  risks ,  jad / alpha testing / ab testing 
@@ -23,9 +66,28 @@
 * Intitle: cross site scripting
 
 
+## Search Topics
+**books**
+* new york times best sellers , favorite book 
+* good reads and amazon reviews
 
+**Movies**
+* The Shawshank Redemption moview  review ,  movies near me , 
+* star wars release date , titanic casts /budget / characters / director
 
+**Shopping**
+* bathroom redesign ideas  ,  google pixel 3 review 
+* laptop rs30000..40000
+* lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
+* intitle:2022 laptops for students  
+* macbook pro store:amazon.com 
 
+**Social media search**
+* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram : site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
+* Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+* google search hacks reel ,  google search hacks instagram
 
 
 ## Browser
