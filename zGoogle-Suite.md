@@ -16,6 +16,32 @@
 * sailing tutorial ,ship sails diagram
 * cat gifs , "wild animals" , Education icon 
 
+**edu**
+* domain tutorial (sailing)
+* domain glossary ( project management / agile ) 
+* define term , *-search , "childhood * obesity"
+* domain dictionary/terms
+* domain database (fish/education)
+* "artificial intelligence" site:edu syllabus ,site:in 
+* bay area resource for teachers
+* model airplanes how-to , diy 
+
+**FILETYPE**
+* filetype:pdf search cheat sheet | tax forms 
+* filetype:pdf  technology trend report 2018  | consulting case interview pdf
+* filetype:xls checkbook | excel budget template | "super bowl winners"
+* filetype:ppt high school geometry tutorial
+* filetype:py regression site:github.com
+
+**SITE SEARCH**  
+* "google search operators" site:kinsta.com  |  how to get abc site:quora.com | * site:nytimes.com college admissions  
+* site:gov tax forms |  immigration statistics.
+* site:stackoverflow.com polymorphism 
+* site:lifehacker.com keyboard shortcuts 
+* site:makeuseof.com  productivity tips , "laptop for students" , python 
+* site:microsoft.com windows security | site:apple.com iphone 4 scratches
+* site:AMA.com medical malpractice
+
 
 **Video Search**
 * Youtube : Filters , Playlists , Shorts , #youtubetipsandtricks , filter - viewcount 
@@ -38,6 +64,16 @@
 * list of birds filetype:csv 
 * outlook tips/ tricks ( Videos / ALL)
 * food joints 110033
+
+
+**Search Operator Examples**
+* business plan 2008..2011 , business plan 000000..000000 
+* seo news 2021..2022  , * "digital marketing news" 
+* (baseball OR soccer) athletes  ,  algebra ~references 
+* "search Marketing guides" ,  "power user guide" , "direct sales" training 
+* intitle:self help books ,  intitle login password , allintitle:inbound marketing campaign |  best thai food in chicago 
+* “list of + SEO + sites” , git “useful sites” , CRM + “top 10 resources” , Digital marketing + “recommended resources”
+* Keyword + "whitepapers" , "videos"  , "podcasts" , tools , articles , 
 
 
 ## SME
@@ -64,6 +100,21 @@
 * Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , [medium.com](http://medium.com/)
 * Intitle: cross site scripting
 
+**Developer** 
+* data binding syntax -angularjs , #100daysofcode
+* vim editor and replace examples , bash examples OR programs
+* src code : linux command line history examples
+* filetype:ppt algorithms , "guide to install php5 from source"  ,  "css center a div" 
+* javascript coureses for beginners udemy
+* intitle:learn regular expression regex  ,  related:nginx.com , allinurl : javascript patterns
+* vuejs cheat sheet filetype:pdf  ,  hello world program filetype:py  
+* site:makeuseof.com python ,  site:fireship.io react hooks 
+* site:Stackoverflow.com errors in stencil.js ,  site:developer.mozilla.org  closure javascript 
+* most starred github project after:2018 before:2019 
+* frontend conferences location:DE
+* Tutorials : "ember.js tutorials" ,  Define inheritance in oops 
+* nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
+
 
 ## Search Topics
 **books**
@@ -87,6 +138,15 @@
 * Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
 * Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
 * google search hacks reel ,  google search hacks instagram
+
+**Job Search** 
+* top companies to work for in 2022  
+* resume tips intext:summary 
+* developer profile summary examples linkedin |  abc jobs site:glassdoor.com |  site:linkedin.com "founder we're hiring" 
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
+* Interview Questions , oracle sql queries OR Examples for interviews 
+* site:glassdoor.com Java Developer interview questions 
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
 
 
 ## Browser
@@ -229,3 +289,43 @@
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
 
+**DDG Bangs examples**
+* news ios 15 , password 8 , 5 para lorem
+* windows cheatsheet ,video easy recipes , life quotes
+* !g ostechnix , !gi hadoop , !m orlando ,
+* Wiki : !w linux , YT : !yt cat videos 
+* !ka algebra , !mitocw algebra ,
+* !acro rss , !t amazing , !u chipmunking
+* !a books/mobiles/ iPhone 15 cases , Amazon USA (!a) , Amazon India(!ain)
+* !books the ascent of money , !goodreads
+* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , 
+* !yelp , ebay(!e) , !etsy , Flipkart(!fk),
+* !r reddit  , !q quora , 
+* !gh github ,!so stackoverflow , !sx stachexchange !sx tuple object is not callable , * !hno hackernoon , !techradar 
+* !toi  times of india , !bbc , !gn g news
+* !ta trip advisor  , !expedia , !imdb ,
+* !li linkedin , !jobs !jobs software engineer 
+* !howtogeek windows 10 , !makeuseof Windows 10 , 
+
+
+**101 blog titles**
+* Beginners guide , experts guide , 101 basics  , 101 courses 
+* beginners guide / intermediate guide / expert guide
+* Ultimate List of Resources for
+* quick tips / fast facts / cheat sheet on / checklist for / top 10 
+* fundamentals , best advice , recommendations
+* videos about ,blogs to read , troubleshoot 
+* buyers guide / alternatives for / considerations before../ which is better mac or pc
+* hacks for , anatomy of , trends about , questions to ask
+* key benefits , pros and cons , list of resources for 
+* How to __ in X Steps , timeline on , statistics on 
+* things we learned from (conf , seminars , workshops)
+* predictions about future of  ,  inspirational quotes ,  best advice / worst advice 
+* videos to watch / podcasts to listen / blogs to read
+* how to troubleshoot / reasons marketing campaign is not working 
+* do you need / should you invest in / history of 
+* how to solve biggest problem in / habits of / ideas for / mistakes in 
+* new in ... / how i made / practical guide / hacks for / anatomy of 
+* how to right way / how to in wrong way / best way
+* trends you should know / key benefits / pros and cons for 
+* fundamentals know / magic formula / lessons learned 
