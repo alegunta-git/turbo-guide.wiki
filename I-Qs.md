@@ -1,3 +1,6 @@
+**PM Qs**
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+
 **Interview**
 * Case : Fx , wharton , M Consentino
 * PDM : Lin , Gayle , Prd Design , guesstimation
