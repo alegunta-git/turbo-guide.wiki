@@ -68,7 +68,11 @@
 **SME**
 * Pavneet , Gamla , 71 to 51 , 
 * Quora : abhinash mishra , bhavesh mishra
-* IAS : Saurabh Gaur 
+
+**IAS officers**
+* Saurabh Gaur : AP education(cloud based tech for ans scripts evaluation , engage Byju for 8-10 class ) 
+* Divya Mittal : 9m get water UP Village 
+* TN Seshan : reforms in EC , Ashok Kemka : Enquiry of key cases 
 
 
 **Links**
