@@ -40,7 +40,6 @@
 * food joints 110033
 
 
-
 ## SME
 **BSA**
 * Payroll processing systems (vb/java/documentation) , payroll processing features , Top 10 payroll processing systems 
@@ -152,11 +151,19 @@
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 * [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
 
-
 **Operator**
 * [g adv opr](https://mangools.com/blog/google-advanced-search-operators/amp/)
 * [G Opr1](https://seosandwitch.com/google-search-operators/)
 * [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
+
+**SEO links**
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [seo syllabus](https://swatilathia.wordpress.com/)
+* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
+* [seo mango](https://mangools.com/blog/seopedia/)
+* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
+* [seosherpa](https://seosherpa.com/search-operators/)
 
 
 ## youtube
@@ -174,19 +181,6 @@
 * [yt link clipper](https://www.youtube.com/watch?v=ei5K0py4UBQ&list=WL&index=11)
 
 
-
-## SEO
-**SEO links**
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
-* [seo syllabus](https://swatilathia.wordpress.com/)
-* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
-* [seo mango](https://mangools.com/blog/seopedia/)
-* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
-* [seosherpa](https://seosherpa.com/search-operators/)
-
-
-
 ## Google Suite
 * Chrome 
 * Firefox
@@ -200,7 +194,11 @@
 * G Scholar
 * G Lens
 * G Merchant
+
+**G News** 
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+
+**G Books**
 * [yt G Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
 
 **G Keep**
@@ -212,7 +210,6 @@
 * [yt gk and gdocs](https://www.youtube.com/watch?v=1evS6m-W5ow&list=WL&index=4)
 * [yt extract img from keep](https://www.youtube.com/watch?v=5DmTR1SCGgc&list=WL&index=15&pp=gAQBiAQB)
 * [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
-
 
 ## Help Docs
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
