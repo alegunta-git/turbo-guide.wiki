@@ -1,3 +1,33 @@
+## G Search commands
+**BSA**
+* Payroll processing systems (vb/java/documentation) , payroll processing features , Top 10 payroll processing systems 
+* agile types of projects , requirement  risks ,  jad / alpha testing / ab testing 
+* mobile banking , mobile banking products , oss
+* customer registration form ,  java ui , mainframe systems screen
+* meta data/web service example / wireframe tutorial
+* aml comliance //credit appraisal / aml system requirements /aml functionality /aml transaction monitoring
+* anti fraud system for banks , anti money laundering 
+* healthcare regulations in us
+
+**Dev SME**
+* [yt art of googling](https://youtu.be/bNbPtThW2fM?si=8ecRIUdBL_dCDrT-)
+* Java tutorial (not learn Java) , Java course
+* <domain> YouTube videos , udemy , courseera , stack overflow 
+* Search ethical hacking course udemy , check out syllabus 
+* Cyber security jobs LinkedIn 
+* Indexof hacking books
+* Computer networking pdf
+* Cross site scripting pdf owasp 
+* Python decorators site: stack [overflow.com](http://overflow.com/)
+* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , [medium.com](http://medium.com/)
+* Intitle: cross site scripting
+
+
+
+
+
+
+
 ## Browser
 **Chrome Browser**
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
@@ -122,7 +152,6 @@
 * [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
 
 
-
 ## Help Docs
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
@@ -131,3 +160,13 @@
 * [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
 * [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 * [G Seo](https://developers.google.com/search/docs)
+
+
+## ddg
+**ddg bangs tutorial**
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+
