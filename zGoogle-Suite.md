@@ -1,4 +1,5 @@
-## SERP
+
+## G Search commands 
 **101 blog titles**
 * How to __ in X Steps , timeline on , statistics on 
 * things we learned from (conf , seminars , workshops)
@@ -88,7 +89,6 @@
 * Where terms appear (anywhere , title , text , links , URL ) of the page 
 * food joints 110033
 
-
 **CSE**
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
 * [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
@@ -108,7 +108,6 @@
 * [G Opr1](https://seosandwitch.com/google-search-operators/)
 * [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
 
-## G Suite
 **Chrome Browser**
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [rt click Chrome](https://www.webnots.com/11-ways-to-use-right-click-context-menu-in-google-chrome/)
@@ -124,30 +123,8 @@
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 
 
-## youtube
-* [yt trg guide](https://www.slideshare.net/George406752/youtube-training-guidepdf)
-* [yt learning](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=20&pp=gAQBiAQB)
-* [yt ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
-* [yt transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
-* [yt controls](https://www.youtube.com/watch?v=ixlrN1_XvRc&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=21&pp=gAQBiAQB)
-* [yt fast fwd](https://www.youtube.com/watch?v=rq71XqaUh7k&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=23&pp=gAQBiAQB)
-* [yt playlist](https://www.youtube.com/watch?v=lnyZv9Vslts&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=19&pp=gAQBiAQB)
-* [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-* [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* [yt copy urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
-* [yt download videos](https://davidwalsh.name/download-youtube-videos)
-* [yt link clipper](https://www.youtube.com/watch?v=ei5K0py4UBQ&list=WL&index=11)
 
-## Google Suite
-* G Keep
-* G Calendar
-* G Drive
-* G Mail
-* G Lens
-* G Merchant
-* G News
-* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
-* [yt G Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
+
 
 **G Keep**
 * [G Keep Tutorial](https://www.androidcentral.com/google-keep)
@@ -263,17 +240,15 @@
 * filetype:ppt high school geometry tutorial
 * filetype:py regression site:github.com
 
-**domain search**
-* define term , *-search , "childhood * obesity"
+**edu**
 * domain tutorial (sailing)
 * domain glossary ( project management / agile ) 
+* domain dictionary/terms
 * domain database (fish/education)
-* domain dictionary
-
-**edu**
 * "artificial intelligence" site:edu syllabus
 * bay area resource for teachers
 * model airplanes how-to , diy 
+* define term , *-search , "childhood * obesity"
 
 **Job Search** 
 * top companies to work for in 2022  
@@ -299,8 +274,7 @@
 
 **Shopping**
 * bathroom redesign ideas  ,  ifb customer service number
-* “solar powered air conditioner,”   "circular knitting needles" 
-* samsung phone 15000..20000  , google pixel 3 review ,laptop rs30000..40000
+* google pixel 3 review ,laptop rs30000..40000
 * lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
 * intitle:2022 laptops for students  
 * macbook pro store:amazon.com 
@@ -339,6 +313,30 @@
 
 
 
+## Google Suite
+* Chrome 
+* Firefox
+* Youtube
+* G Keep
+* G Calendar
+* G Drive
+* G Mail
+* G News
+* G Lens
+* G Merchant
+* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* [yt G Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
 
-
-
+**youtube**
+* [yt trg guide](https://www.slideshare.net/George406752/youtube-training-guidepdf)
+* [yt learning](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=20&pp=gAQBiAQB)
+* [yt ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
+* [yt transcript](https://streamlabs.com/content-hub/post/podcast-editor-how-to-get-the-transcript-of-a-youtube-video)
+* [yt controls](https://www.youtube.com/watch?v=ixlrN1_XvRc&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=21&pp=gAQBiAQB)
+* [yt fast fwd](https://www.youtube.com/watch?v=rq71XqaUh7k&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=23&pp=gAQBiAQB)
+* [yt playlist](https://www.youtube.com/watch?v=lnyZv9Vslts&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=19&pp=gAQBiAQB)
+* [yt playback](https://www.youtube.com/watch?v=E526ZO5ia7M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+* [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+* [yt copy urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
+* [yt download videos](https://davidwalsh.name/download-youtube-videos)
+* [yt link clipper](https://www.youtube.com/watch?v=ei5K0py4UBQ&list=WL&index=11)
