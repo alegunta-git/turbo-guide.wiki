@@ -3,7 +3,7 @@
 * Brands :  https://en.wikipedia.org/wiki/List_of_laptop_brands_and_manufacturers
 * [yt Aman buying guide](https://www.youtube.com/watch?v=QPACTQBPuvg)
 * [fn how to pick laptop](https://www-foxnews-com.cdn.ampproject.org/v/s/www.foxnews.com/tech/how-to-pick-perfect-laptop-2024.amp?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=17157086600503&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.foxnews.com%2Ftech%2Fhow-to-pick-perfect-laptop-2024)
-
+* [blogs lapserve](https://www.lapserve.com/blog-laptopservice)
 
 **Specs**
 | RAM      | Processor            | SSD         | Display     | GPU        |
