@@ -1,16 +1,23 @@
 ## Google Suite
+* Google Search
 * Chrome 
-* Firefox
+* Firefox , Brave 
 * Youtube
 * G Keep
 * G Calendar
 * G Drive
 * G Mail
+* G Maps
 * G News
 * G Books
 * G Scholar
 * G Lens
 * G Merchant
+* G Photos
+* G docs , sheets , slides , sites
+* PlayStore
+* G Keyboard
+
 
 ## Browser
 **Chrome Browser**
