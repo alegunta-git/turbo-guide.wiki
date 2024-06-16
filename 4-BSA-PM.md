@@ -47,6 +47,7 @@
 
 **WBS**
 * [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
+* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
 
 **Estimation**
 * TBD 
