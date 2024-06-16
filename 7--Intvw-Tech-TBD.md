@@ -1,74 +1,27 @@
-
-**Interview**
-* Case : Fx , wharton , M Consentino
-* PDM : Lin , Gayle , Prd Design , guesstimation
-* Prd Domain : IR , Search , ML , NLP ,  Cloud(AWS exam) ,SRE , high scalability 
-* Svc : ecomm(magento) , CRM(SF) , CMS(PHP) 
-* PM : Antipatterns | Reqs : Req patterns , User story , use case | Design : Front end , back end design, API , mobile(IOS,android) 
-* Dev : DSA , SysDesign , OOAD , Design patterns 
-* QA : Test automation , Test scenarios 
-* Devops  
-
-**Design**
-* Front End: UI and Web Patterns 
-* Back End : DB Design ( OLTP/DW) , Query tuning
-* API Design : API Specification
-* Mobile : Mobile Patterns (IOS and Android)
-* Integration : Cloud  Native , EAI , Devops patterns , Cloud Native Patterns
-
-**Computer Sci Subjects**
-* Stats , Probability
-* DSA , Design , OOAD 
-* DBMS , DWBI , Data Mining 
-* AI , ML , NLP
-* OS(unix Internals) , Networking
-
 **Dev Essential Skills**
 * Data Structure and Algorithm 
-* Database (SQL) , Scripting (Python) , OOP Lang ( C++ Java )
-* Text editor (VIM ,NP++) , IDE ( VS Code , IntellijIDEA) , Version Control (Git , github)
-* Jenkins , Containers ( Docker and Kubernetes) , Cloud ( AWS , GCP , Azure)
-* Unix(Linux) ,  Networking basics
+* OOP Lang ( C++ Java )
 * Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
+* Database (SQL) , Scripting (Python) 
+* Text editor (VIM ,NP++) 
+* IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) 
+* Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
 
-**Dev interview Topics**
-* DSA : Whiteboard Coding , O(n) notation 
-* OOAD , Design Patterns (GOF)
-* System Design , High Scalability
-* Coding Guidelines , Pull Request Code review comments 
-* Solve Leetcode problems
-  * Basic (Array20 ,LL10,Tree10 , Str10) 
-  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
-  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Integration : Cloud  Native Patterns , EAI
+* Devops patterns , SRE , Scalability , Cybersecurity
 
-**Top 20 Coding Patterns**
-* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
-* Sliding Window , Merge Intervals , Cyclic Sort
-* In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search 
-* Two Heaps , Subsets , Modified Binary Search 
-* Bitwise XOR , Top 'K' Elements , K-way Merge
-* Topological Sort , Trie , Backtracking
-* Monotonic Stack , 0/1 Knapsack (DP)
-* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
-
-**Interview Prep**
-* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
-* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 
-* OS : 1-15 
-* DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
-* Video :  CLRS videos , Sicp , dsa narendra garg
-* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
-* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
-* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
-
-**Skills**
+**Roadmap**
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
-
-**CV**
-* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
 
 
 **Dev Int Qs**
@@ -80,53 +33,6 @@
 * [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
 * [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
 * [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-
-**Scaler**
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
-* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
-
-**System Design**
-* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
-* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
-* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
-* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
-* [Latency numbers](https://gist.github.com/jboner/2841832)
-* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
-* [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-
-
-**Intvw Prep blogs**
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-
-## yt
-* [yt Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
-* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
-* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
-* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
-* [yt recruiter cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
-* [yt indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
-* [yt C resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
-* [yt cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
-* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
-
-
-**Misc**
-* [glassdr SM](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
-* [PM gd](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
-)
 
 
 
@@ -176,33 +82,42 @@
   * undirected , directed 
   * BFS , DFS
   * Social network analysis , NW analysis
+
+
+
+
  
-## Machine Learning
-**Data mining Algoirthms**
-* Apriori / AdaBoost  
-* EM /  C4.5  / CART - Classification and Regression Trees 
-* K-means /  kNN- K Nearest Neighbor 
-* Naive Bayes 
-* PageRank 
-* SVM Support Vector machines 
-* Linear Prog (capacity planning) 
+**Dev interview Topics**
+* DSA : Whiteboard Coding , O(n) notation 
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+* Coding Guidelines , Pull Request Code review comments 
+* Solve Leetcode problems
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
 
-**Machine Learning Algorithms**
-* Linear regression  / Logistic regression 
-* Decision tree , classifiers
-* Random forest algorithm  / Dimensionality reduction algorithms 
-* Gradient boosting algorithm and AdaBoosting algorithm  , Apriori
-* unsupervised learning ,  Supervised learning , clustering , euclidean/manhattan/cosine/k-means 
-* hierarchial c , Neural network (ANN)
-* PAC Principal component analysis , Association rules (market basket) 
-* SVM , NLP (Sentiment analysis) , 
-* Streaming , Data compression(huffman) 
+**Top 20 Coding Patterns**
+* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
+* Sliding Window , Merge Intervals , Cyclic Sort
+* In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search 
+* Two Heaps , Subsets , Modified Binary Search 
+* Bitwise XOR , Top 'K' Elements , K-way Merge
+* Topological Sort , Trie , Backtracking
+* Monotonic Stack , 0/1 Knapsack (DP)
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 
-**Recommender Systems**
-* Collaborative filtering
-* Content based filtering
-* Matrix factorization
-* Ranking and learning to rank
+**Interview Prep**
+* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 
+* OS : 1-15 
+* DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* Video :  CLRS videos , Sicp , dsa narendra garg
+* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
+
 
 ## OO Design
 > * Design an ATM 
@@ -269,4 +184,61 @@
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 
 
+**System Design**
+* [github Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
+* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
+* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [Latency numbers](https://gist.github.com/jboner/2841832)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
+
+
+## Data mining Algoirthms
+* Apriori / AdaBoost  
+* EM /  C4.5  / CART - Classification and Regression Trees 
+* K-means /  kNN- K Nearest Neighbor 
+* Naive Bayes 
+* PageRank 
+* SVM Support Vector machines 
+* Linear Prog (capacity planning) 
+
+## Machine Learning Algorithms
+* Linear regression  / Logistic regression 
+* Decision tree , classifiers
+* Random forest algorithm  / Dimensionality reduction algorithms 
+* Gradient boosting algorithm and AdaBoosting algorithm  , Apriori
+* unsupervised learning ,  Supervised learning , clustering , euclidean/manhattan/cosine/k-means 
+* hierarchial c , Neural network (ANN)
+* PAC Principal component analysis , Association rules (market basket) 
+* SVM , NLP (Sentiment analysis) , 
+* Streaming , Data compression(huffman) 
+
+**Recommender Systems**
+* Collaborative filtering
+* Content based filtering
+* Matrix factorization
+* Ranking and learning to rank
+
+**Interview**
+* Case : Fx , wharton , M Consentino
+* PDM : Lin , Gayle , Prd Design , guesstimation
+* Prd Domain : IR , Search , ML , NLP ,  Cloud(AWS exam) ,SRE , high scalability 
+* Svc : ecomm(magento) , CRM(SF) , CMS(PHP) 
+* PM : Antipatterns | Reqs : Req patterns , User story , use case | Design : Front end , back end design, API , mobile(IOS,android) 
+* Dev : DSA , SysDesign , OOAD , Design patterns 
+* QA : Test automation , Test scenarios 
+* Devops  
+
+**Computer Sci Subjects**
+* Stats , Probability
+* DSA , Design , OOAD 
+* DBMS , DWBI , Data Mining 
+* AI , ML , NLP
+* OS(unix Internals) , Networking
 
