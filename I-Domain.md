@@ -1,16 +1,18 @@
+## Product Domain
+**Topics**
+| Search | IR | ML | NLP |
+|--------|----|----|-----|
 
-## Machine Learning
+**Machine Learning**
 * [google ml course](https://developers.google.com/machine-learning)
 * [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-* [Machine Learning slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [TM ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
-
-## PRD DOMAIN
 **IR**
 * [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
 
@@ -29,6 +31,8 @@
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+**Service Domain**
 
 ## Service Domain
 **ecomm Magento**
@@ -108,37 +112,4 @@
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 * [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
-
-
-## IT ARCHITECTURE
-| Tech             | Notes                                                                       |
-|------------------|-----------------------------------------------------------------------------|
-| Prog Lang        | Javascript , NodeJS ,PHP Java , Python Ruby , C C++ Haskell/Erlang, Scala   |
-| Front-End tech   | HTML5 , CSS/CSS3 , Jquery Javascript , NodeJS                               |
-| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap ,Angular JS                |
-|                  | React  LAMP , MERN                                                          |
-| Java Frameworks  | Spring , Struts , Hibernate                                                 |
-| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
-| Messaging        | AMPQ , Kafka                                                                |
-| Caching          | Redis , memcache                                                            |
-| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
-| Database NOSQL   | mongodb , Cassandra                                                         |
-| Networking       | HTTPS , TCPIP                                                               |
-| Operating System | Windows , macOS ,  Unix , Linux                                             |
-| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
-|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
-| Mobile           | IOS , Android                                                               |
-| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
-| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
-| CRM              | Salesforce , open CRM                                                       |
-| eCommerce        | Magento                                                                     |
-| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
-| Microservices    | Spring Bot                                                                  |
-| Adv Tech         | Big Data  , Machine Learning  NLP Computer Vision                           |
-| IMP White Papers | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
-| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
-|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
-| Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
-|                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
-
 
