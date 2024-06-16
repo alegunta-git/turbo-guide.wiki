@@ -1,10 +1,10 @@
 **Topics**
-| FE   | API  | Prog   | Tools       |
-|------|------|--------|-------------|
-| HTML | HTTP | SQL    | np++        |
-| CSS  | JSON | Pyhton | chromedev   |
-|      | REST |        | g analytics |
-|      | API  |        | ecomm tools |
+| Category   | Technology                                   |
+|------------|----------------------------------------------|
+| FE         | HTML ,CSS                                    |
+| API        | HTTP , JSON , REST , API                     |
+| Prog Tools | SQL , Python                                 |
+| Tools      | NP++ , chromedev , g analytics , ecomm tools |
 
 
 **Regex**
