@@ -1,45 +1,37 @@
-## Formulas
-* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
-* [imp xls fx](https://taxguru.in/finance/excel-formulas-shortcuts-bank-reconciliation-emi-calculation-pivot-tables.html)
-
-**Basic Formulas**
-| Category | Examples                                                                                  |
-|----------|-------------------------------------------------------------------------------------------|
-| Maths    | Mod , Abs , Int , Subtotal , Sum , Sumproduct , Randbetween , Round , Roundup , Rounddown |
-| Logical  | IF  , AND , OR , NOT , True , False , Cell , IsError , IsBlank , IsText , IsNumber        |
-| Text     | Len , Text , Value , Find , Replace , Trim , Left , Mid , Right                           |
-| Dates    | Today , Weekday , Workday ,  Datevalue , Eomonth , Edate , Days360 , year    ,  Month     |
-| Lookup   | Lookup , HLookup , Vlookup , Choose , Match , Index , Offset , Indirect                   |
-| Finance  | PV  FV RATE NPER  , NPV XNPV  IRR XIRR MIRR                                               |
-| Finance  | PMT PPMT IPMT ISPMT CUMIPMT CUMPRINC                                             |
-| Finance  | DB DDB VDB SLN SYD NOMINAL EFFECT FVSCHEDULE                                             |
-
 ## Links
-**Basics**
+**Shortcuts**
 * [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 * [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
-* [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
-* [xls tips300](https://excelchamps.com/guides/tips/)
+* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+* [yt xls](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+* [bks FinModeling](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
+
+**SME**
+* [tax guru xls fx](https://taxguru.in/finance/excel-formulas-shortcuts-bank-reconciliation-emi-calculation-pivot-tables.html)
+* [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
 **Functions**
 * [xlsJet 350](https://exceljet.net/functions)
-* [xls function](https://excelx.com/formulas-functions/)
 * [xls fn](https://www.excelfunctions.net/excel-functions-list.html)
 * [xls easy fn](https://www.excel-easy.com/functions.html)
-* [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
+* [xls function](https://excelx.com/formulas-functions/)
+
+**Stats**
 * [xls Stats fn](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
 * [xls Stats fn2](https://bettersolutions.com/excel/functions/statistical-category.htm) 
-
-**Topics**
-* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
 * [wsj 2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
 * [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
-* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
+
+**Pivot**
 * [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
-* [yt xls](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+
+**Tips**
+* [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
+* [xls tips300](https://excelchamps.com/guides/tips/)
+* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
 * [yt text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
-* [bks FinModeling](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
+* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
 
 
 ## Investment
@@ -208,6 +200,17 @@
 *  t.inv ( 0.25 , 10) ,  t.test ( a1:a12 , b1:b12 , 2, 1 ) ,  weibull( 1,3,1,false) 
 * z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
 
+**Basic Formulas**
+| Category | Examples                                                                                  |
+|----------|-------------------------------------------------------------------------------------------|
+| Maths    | Mod , Abs , Int , Subtotal , Sum , Sumproduct , Randbetween , Round , Roundup , Rounddown |
+| Logical  | IF  , AND , OR , NOT , True , False , Cell , IsError , IsBlank , IsText , IsNumber        |
+| Text     | Len , Text , Value , Find , Replace , Trim , Left , Mid , Right                           |
+| Dates    | Today , Weekday , Workday ,  Datevalue , Eomonth , Edate , Days360 , year    ,  Month     |
+| Lookup   | Lookup , HLookup , Vlookup , Choose , Match , Index , Offset , Indirect                   |
+| Finance  | PV  FV RATE NPER  , NPV XNPV  IRR XIRR MIRR                                               |
+| Finance  | PMT PPMT IPMT ISPMT CUMIPMT CUMPRINC                                             |
+| Finance  | DB DDB VDB SLN SYD NOMINAL EFFECT FVSCHEDULE                                             |
 
 **MS Excel**
 * Formulas , Chart , Dashboard , Statistics , Finance Modeling
