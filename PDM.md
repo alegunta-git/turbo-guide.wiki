@@ -1,5 +1,12 @@
 ## PDM Tech
 
+| FE   | API  | Prog   | Tools       |
+|------|------|--------|-------------|
+| HTML | HTTP | SQL    | np++        |
+| CSS  | JSON | Pyhton | chromedev   |
+|      | REST |        | g analytics |
+|      | API  |        | ecomm tools |
+
 **HTML**
 * https://www.tutorialstonight.com/html-tags-list-with-examples*
 * https://htmlcheatsheet.com/
