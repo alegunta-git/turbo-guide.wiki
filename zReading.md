@@ -8,13 +8,6 @@
 * [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
 
 
-## Glossary
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-
 ## Blogs
 **SME**
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
@@ -40,10 +33,6 @@
 
 **PM Blogs**
 * [MgrClub](https://www.managersclub.com/rich-archbold/)
-
-**BSA Blogs**
-* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [bsa blog](https://aoteastudios.com/blog/)
 
 **Dev Blogs**
 * [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
