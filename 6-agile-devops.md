@@ -1,9 +1,11 @@
 **Topics**
-| Category | Tech                              |
-|----------|-----------------------------------|
-| Agile    | CSM , CSPO , SAFE                 |
-| JIRA     | basics , jql , admin              |
-| Devops   | github , maven , jenkins , docker |
+* Agile : CSM , CSPO , SAFE                 
+* JIRA :  basics , jql , admin              
+* Devops :github , maven , jenkins , docker 
+
+**edu**
+* [edu scrum alliance](https://www.scrumalliance.org)
+* [edu scrum org](https://www.scrum.org/)
 
 ## Agile
 **Agile Docs**
