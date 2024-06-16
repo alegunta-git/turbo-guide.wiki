@@ -5,6 +5,9 @@
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 
 ## PM Interview
+**BSA**
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+
 **PM**
 * [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
