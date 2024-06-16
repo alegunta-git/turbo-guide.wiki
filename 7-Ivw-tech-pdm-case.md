@@ -1,3 +1,30 @@
+## I Handbook
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+
+## PM Interview
+**PM**
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
+**Behavioral**
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+
+**PM blogs**
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+
+
+## Agile Interview
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+
 
 ## PDM Interview 
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
