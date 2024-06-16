@@ -1,14 +1,16 @@
 **Topics**
-| Category   | Technology                                   |
-|------------|----------------------------------------------|
-| FE         | HTML ,CSS                                    |
-| API        | HTTP , JSON , REST , API                     |
-| Prog Tools | SQL , Python                                 |
-| Tools      | NP++ , chromedev , g analytics , ecomm tools |
+* FE : HTML ,CSS
+* API : HTTP , JSON , REST , API 
+* Prog Tools : SQL , Python 
+* Tools : NP++ , chromedev , g analytics , ecomm tools
 
 
 **Regex**
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+
+**github**
+* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
 
 
 **HTML**
@@ -52,9 +54,24 @@
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
+**Mobile IOS**
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+
+**Mobile Android**
+* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
+
 **Programming**
 **SQL**
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
+* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
+* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
+* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
+* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
+* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
+* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
 
 **Python**
@@ -85,4 +102,65 @@
 **dev best practices**
 * [Google Java](https://google.github.io/styleguide/javaguide.html)
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
+
+**Unix**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
+
+## Scalability
+**Scalability**
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+
+**White Papers**
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+
+## Product Domain
+**Topics**
+* Search 
+* IR 
+* Machine Learing
+* NLP
+
+**IR**
+* [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
+
+**Machine Learning**
+* [google ml course](https://developers.google.com/machine-learning)
+* [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [TM ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+
+**Data Visualisation**
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+## Service Domain
+**Portal**
+* PHP and Mysql book
+
+**ecomm Magento**
+* Magento User guide
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+
+**Cloud AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 
