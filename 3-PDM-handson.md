@@ -41,6 +41,7 @@
 * [Google PR](https://blog.google/)
 
 **FAQ**
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 * [yelp support topics](https://biz.yelp.com/support-center)
 
