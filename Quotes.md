@@ -1,10 +1,10 @@
 **Key**
-* Always Identify and Implement the next step (doable things) , Minimize *ALL OR NONE* approach
-* Dont boil ocean
-* Dont REINVENT WHEEL (OPM,OPK) 
+* Minimize *ALL OR NONE* approach , Identify and Implement next step (doable things)
+* Dont boil ocean | Dont REINVENT WHEEL (OPM,OPK) 
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * PEEP(Place for everything , everything has its own place) 
 * SteveJobs :'Good artists copy, great artists steal.' 
+
 
 
 **Book reading**
@@ -52,14 +52,11 @@
 * G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
 * G HR : 1.Consulting (Structure , H2 solve Biz Problem) 2.HR Experience 3.Analytics(SQL/R)
 
-
-
 **Engineering**
 * Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
 * Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
 * Dont over engineer , Reduce operational burden , 
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
-
 
 
 **Finance**
