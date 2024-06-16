@@ -4,8 +4,6 @@
 * Cert : BABOK , PMBOK 
 * QA : test cases , test automation
 
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-
 ## BSA 
 **Techniques**
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
@@ -36,6 +34,7 @@
 * [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
 * [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* Testing : https://www.lambdatest.com/learning-hub/glossary
 
 **PMP Exam**
 * [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
