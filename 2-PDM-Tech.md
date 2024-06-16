@@ -6,6 +6,11 @@
 |      | REST |        | g analytics |
 |      | API  |        | ecomm tools |
 
+
+**Regex**
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+
+
 **HTML**
 * https://www.tutorialstonight.com/html-tags-list-with-examples*
 * https://htmlcheatsheet.com/
@@ -48,8 +53,14 @@
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
 **Programming**
-* SQL
+**SQL**
+* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
+
+
+**Python**
 * Python code snippets
+* [pydocs](https://docs.python.org/3/tutorial/index.html)
+
 
 **Tools**
 * NP++(Text editor)
@@ -70,3 +81,8 @@
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 * [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+**dev best practices**
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+
