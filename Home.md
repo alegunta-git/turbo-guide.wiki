@@ -3,8 +3,12 @@ Welcome to the turbo-guide wiki!
 **check out**
 * gold price today
 * bse sensex today
-* Task(gkeep , notes) | reading (rdg list , notes) | ofc work(90d OKR's) | p fin(task , rdg , calc)
-* Issue tree , mck deck , WBS , roadmap , Fin modeling 
+
+**checklist**
+* Task(gkeep , notes) 
+* reading (rdg list , notes) 
+* ofc work(90d OKR's) 
+* p fin(task , rdg , calc)
 
 **News**
 * [Mausam](https://mausam.imd.gov.in)
@@ -12,9 +16,15 @@ Welcome to the turbo-guide wiki!
 * [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
 * [Akashavani Apple Podcasts](https://podcasts.apple.com/in/podcast/akashavani-sanskrit-news/id1535957202)
 
+**G Sites**
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Advanced](https://www.google.com/advanced_search)
+* [G Scholar](https://scholar.google.com/)
+* [G Books](https://books.google.co.in/) 
+* [G finance](https://www.google.com/finance/?hl=en)
+
 
 **Fin Sites**
-* [G finance](https://www.google.com/finance/?hl=en)
 * [Screener](https://www.screener.in/)
 * [money control](https://www.moneycontrol.com/stocksmarketsindia/)
 * [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
@@ -37,11 +47,6 @@ Welcome to the turbo-guide wiki!
 * [MF best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
 
 
-**G Suite**
-* [G Advanced](https://www.google.com/advanced_search)
-* [G Scholar](https://scholar.google.com/)
-* [G Books](https://books.google.co.in/) 
-
 **Book Search**
 * book summary good to great
 * [goodreads](https://www.goodreads.com/)
@@ -60,11 +65,7 @@ Welcome to the turbo-guide wiki!
 * [j naukri](https://www.naukri.com/)
 * [j linkedin](https://www.linkedin.com/login)
 
-
 **gov**
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [irctc](https://www.irctc.co.in/nget/train-search)
 * [hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
-
-
-
