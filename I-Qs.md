@@ -1,5 +1,3 @@
-**PM Qs**
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
 
 **Interview**
 * Case : Fx , wharton , M Consentino
@@ -72,19 +70,6 @@
 **CV**
 * [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
 
-**Agile**
-* [Agile Int](https://mindmajix.com/agile-interview-questions)
-* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-
-**PM**
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-* [PM Connect](https://www.pmconnection.com/modules.php?name=Content&pa=showpage&pid=3)
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
 
 **Dev Int Qs**
 * [Prog Interview links Reddit](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
@@ -111,14 +96,6 @@
 * [Latency numbers](https://gist.github.com/jboner/2841832)
 * [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
 * [DP Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-
-
-## I Handbook
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [PDM int handbook](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 
 
 **Intvw Prep blogs**
