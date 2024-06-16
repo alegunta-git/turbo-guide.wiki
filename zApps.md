@@ -2,17 +2,10 @@
 * PC : Dell , HP , Lenovo , Acer , ASUS , Mac 
 * Phones: iphone , Samsung , Redmi ,  Realme 
 
-
-
 **Virtual Assitant**
 * [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
 * [5 apps](https://www.zdnet.com/home-and-office/the-5-tech-gadgets-i-never-hike-without/)
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
-
-## Ent Apps
-* [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
-* [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
-* [Mantra mfs 110 driver installation](https://youtu.be/EXKtL3ZDMvU?si=8EDEV_4dt6-CDVYK)
 
 ## Windows
 * [yt Address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
@@ -41,70 +34,6 @@
 * [apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 
 
-## MS Office
-**MS Onenote**
-* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
-* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
-* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
-* Views , page setup , zoom , window , Table 
-* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
-* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
-* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
-
-**MS Word**
-* Word Object Model :  Application - Document - Selection - Range - Bookmark
-* Basics
-> * Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
-> * Format text and para - Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower ,line & para spacing , borders & shading , styles A , find and replace formats , Clear All Formatting , 3 column format , Highlighting Tips
-> * Select , Copy and Paste Text in word document - word , para , page , Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
-> * Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
-> * Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
-> * custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
-> * pictures - crop and resize image , adjust image settings , text wrapping , screen capture 
-* Advanced
-> * Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
-> * page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer , Borders - Page and Table
-> * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents , Styles(APA , Chicago) , spelling grammar , readability stats , word count 
-> * Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
-> * **Templates - text replacement , create templates , quick parts - blocks , auto text** , Macros ,TOC Indexes
-> * **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
-
-**MS Powerpoint** 
-* Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
-* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
-* Align Middle Top Bottom , Distribute Horizontally Vertically
-* Control M = New Slide , Right Click Layout(pictures , title slide , tables , chart), Photos Layout resize
-* Custom Design Templates - slide masters title master , logo , custom bullet points
-* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
-* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes 
-* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
-* Smart art diagrams , Format painter , Eyedropper - Color Picker
-* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
-* [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
-* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
-* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [read web pages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=WL&index=5&pp=gAQBiAQB)
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
-
-**MS Project**
-* Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
-* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
-* View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
-* [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
-
-**MS Outlook**
-* Basics : Email account , QAT , Ribbon 
-* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
-* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
-* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
-* Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
-
-**MS Teams**
-* TBD
-
-
-
 **Notetaking Evernote**
 * [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
 
@@ -119,5 +48,142 @@
 
 **yt plr**
 * [Social Nw](https://www.youtube.com/@howtechweb/playlists)
+
+## Enterprise Apps
+**Goldmine**
+* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
+
+**CFMS**
+* [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
+* [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
+* [Mantra mfs 110 driver installation](https://youtu.be/EXKtL3ZDMvU?si=8EDEV_4dt6-CDVYK)
+
+
+**Samsung Native Apps**
+* Contacts  
+* Phone 
+* Calendar
+* Messages
+* Calculator
+* File Explorer
+* Clock /Timer/Alarm
+* Camera
+* Gallery
+* Video 
+* VoiceRecorder
+* Settings
+* Internet Browser
+
+
+**Payment/Bills**
+* Paytm
+* PhonePe
+* AmazonPay
+
+**Apartment**
+* MyGate
+
+**IM**
+* [yt Whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
+* [WA Tips](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
+* [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
+* [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
+* Zoom
+* G Meet
+* FB Messenger
+* Telegram
+
+
+**Social Apps**
+* TikTok
+* Instagram
+* Facebook
+* SnapChat
+
+**Images**
+* [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+* Instagram
+
+**QA**
+* [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
+* [yt Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* Quora
+* StackOverflow
+* Medium
+* Slideshare                                                                                                          
+
+**Streaming**
+* Youtube , YT kids , Netflix , Disney+Hotstar  , Jiocinema , Amazon Prime , MX ,                                             
+* [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
+* [yt Amz Primemovies](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+
+**News**
+* G News
+* Dailyhunt
+* newsbreak                                                                                         
+
+**Music**
+* Spotify , Gaana , Wynk , YT music , SoundCloud , Amazon Music ,  MP3 player , Shazam 
+
+**Jobs**
+* Naukri
+* Linkedin
+* Indeed
+
+**Meals**
+* Zomato , Swiggy
+* McDonalds , Ubereats , DoorDash , Starbucks , Grab , Foodpanda                                        
+
+
+**Grocery Shopping**
+* Amazon , BigBasket
+* Blinkit , Supr , DailyNinja
+
+**Shopping**
+* Flipart , Myntra , Lazada , Walmart ,                                    
+* [yt buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+
+
+**Travel** 
+*  Ola , Rapido , Uber , Where is my Train , 
+* G Maps , G earth , AutoNavi  , Airbnb
+* FlightRadar24 , Redbus ,porter , booking.com 
+
+
+**EPC**
+* Urbanclap
+
+**Mobile**
+* Jio
+* Airtel
+
+**Travel**
+* Ola
+* Uber
+* Rapido
+
+**Medication/Online Checkup**
+* 1mgapp 
+* Practo
+
+**Others**
+* Truecaller
+* JustDial
+* AllRecipes
+* ES File Explorer
+* Litphoto
+* ReadEra
+* VLC
+* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+
+## Other Apps
+* Passport
+* HR Workways
+* IT Return Filing
+* Tax Site
+* Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) , 
+* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+
 
 
