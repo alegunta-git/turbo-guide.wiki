@@ -10,9 +10,10 @@
 * [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 
-**glossary/domain **
+**glossary/domain**
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+
 
 **yt**
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
