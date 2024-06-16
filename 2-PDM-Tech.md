@@ -11,6 +11,7 @@
 **github**
 * [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
 **HTML**
