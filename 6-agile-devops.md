@@ -89,3 +89,6 @@
 
 **Lean**
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
+
+**aws**
+* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
