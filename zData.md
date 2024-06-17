@@ -1,3 +1,53 @@
+
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Integration : Cloud  Native Patterns , EAI
+* Devops patterns , SRE , Scalability , Cybersecurity
+
+
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* OOP Lang ( C++ Java )
+* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
+* Database (SQL) , Scripting (Python) 
+* Text editor (VIM ,NP++) 
+* IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) 
+* Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+
+**Interview**
+* Case : Fx , wharton , M Consentino
+* PDM : Lin , Gayle , Prd Design , guesstimation
+* Prd Domain : IR , Search , ML , NLP ,  Cloud(AWS exam) ,SRE , high scalability 
+* Svc : ecomm(magento) , CRM(SF) , CMS(PHP) 
+* PM : Antipatterns | Reqs : Req patterns , User story , use case | Design : Front end , back end design, API , mobile(IOS,android) 
+* Dev : DSA , SysDesign , OOAD , Design patterns 
+* QA : Test automation , Test scenarios 
+* Devops  
+
+**Computer Sci Subjects**
+* Stats , Probability
+* DSA , Design , OOAD 
+* DBMS , DWBI , Data Mining 
+* AI , ML , NLP
+* OS(unix Internals) , Networking
+
+**T20 web sites**
+* Search : Google
+* Video : Youtube
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* IM : Whatsapp , Telegram
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* Jobs :  Linkedin
+* Social : Facebook , Twitter , Tiktok 
+* Tools :  Openai , Ms 365 sharepoint outlook , Discord
+
 **Data Points**
 * [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
 * [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
@@ -63,17 +113,6 @@
 | Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
 |                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
 
-
-**T20 web sites**
-* Search : Google
-* Video : Youtube
-* QA : Wikipedia , Quora , Yahoo, ,Reddit
-* IM : Whatsapp , Telegram
-* Images : Instagram , Pinterest
-* Shopping : Amazon , Ebay
-* Jobs :  Linkedin
-* Social : Facebook , Twitter , Tiktok 
-* Tools :  Openai , Ms 365 sharepoint outlook , Discord
 
 ## Web Apps
 | Category      | Websites                                                     |
