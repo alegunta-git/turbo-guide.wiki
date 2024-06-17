@@ -3,6 +3,8 @@
 |----------|----------------------|-------------|-------------|------------|
 | 8gb DDR4 | i5 11th gen , 64 bit | min 256 GB  | min 14 inch | can be nil |
 
+* lenovo b40 specs : https://www.gadgets360.com/lenovo-b40-80-4927
+
 **Processors**
 * Intel Processors  : Y series chips optimized for battery life.,  U series  power efficiency,  H for performance.
 * M Pro — enhanced battery life, M Max  graphics performance. video pros , M Ultra — professionals buy 
