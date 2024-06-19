@@ -1,18 +1,9 @@
-**Topics**
+## BSA 
 * BSA 
   * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
   * Knowledge of Req patterns , Interfaces , Data modeling
   * Use cases , User Stories , User Guides , Diagrams ,
   * BABOK
-* PM 
-  * WBS , Estimation , PM Anti patterns
-  * MS Project , planview , JIRA 
-  * Cert : PMBOK , CSM , SAFE
-* QA
-  * Test Plan , Test Scenarios  ,
-  * Test Cases ( Functional/Negative/Regression )
-  * Test Automation : Selenium , Playwright 
-  * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
 
 **RML Patterns**
 * Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
@@ -31,8 +22,6 @@
 * Process Flow ,  Process Improvement Progress Report 
 * Navigation Map , Org Chart , Performance Report 
 
-
-## BSA 
 **Techniques**
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
 * [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
@@ -51,13 +40,52 @@
 * [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
 * [bsa blog](https://aoteastudios.com/blog/)
 
-## Testing
+## QA
+* QA
+  * Test Plan , Test Scenarios  ,
+  * Test Cases ( Functional/Negative/Regression )
+  * Test Automation : Selenium , Playwright 
+  * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+
+**Testing**
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 * [onecore Test case Archives](https://onecore.net/archives)
 * [ecomm1](https://artoftesting.com/ecommerce)
 * [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
 
+
 ## PM Project Manager
+* PM 
+* WBS , Estimation , PM Anti patterns
+* MS Project , planview , JIRA 
+* Cert : PMBOK , CSM , SAFEAgile Concepts
+
+**Release Planning** 
+* Release Plan , MVP , MMF 
+* User Story Mapping : Themes - Features - Epics - User Stories - Tasks
+* Grooming : Backlog grooming (Product/Sprint) , User Stories (INVEST/Acceptance Criteria) ,
+* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up 
+* Sprint Retro : www/wci,Mad Sad Glad , radial graph
+* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
+* Process :  Kanban , Lean , LESS ,SAFE  
+* Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment 
+* Technical Debt  ,TDD , BDD , FDD 
+* Cert exam : CSM Qs, CSPO qs, SAFE Qs 
+
+**JIRA**
+* Basics , jql , JIRA admin 
+
+**Job Aids**
+* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials
+* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
+* QA : test cases , automation test suite 
+* SCM : Devops patterns  
+* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+* Code : Design patterns , PR review comments 
+* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
+
+
+
 **Glossary**
 * [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
 * [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
