@@ -1,8 +1,36 @@
 **Topics**
-* BSA : Reqs , Req patterns  , Use cases , User Stories
-* PM : WBS , Estimation , MS Project , planview , JIRA , PM Anti patterns
-* Cert : BABOK , PMBOK 
-* QA : test cases , test automation
+* BSA 
+  * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
+  * Knowledge of Req patterns , Interfaces , Data modeling
+  * Use cases , User Stories , User Guides , Diagrams ,
+  * BABOK
+* PM 
+  * WBS , Estimation , PM Anti patterns
+  * MS Project , planview , JIRA 
+  * Cert : PMBOK , CSM , SAFE
+* QA
+  * Test Plan , Test Scenarios  ,
+  * Test Cases ( Functional/Negative/Regression )
+  * Test Automation : Selenium , Playwright 
+  * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+
+**RML Patterns**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
+
+**22 Visual models BSA**
+* Activity Diagram , Business Domain Model , Scope Model 
+* Data Flow , Data model ,Use Case , UI Wireframe
+* Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context 
+* Evaluation Criteria , Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Process Flow ,  Process Improvement Progress Report 
+* Navigation Map , Org Chart , Performance Report 
+
 
 ## BSA 
 **Techniques**
