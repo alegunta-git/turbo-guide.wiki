@@ -19,7 +19,71 @@
 * Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
 
+**Interview**
+* Case : Fx , wharton , M Consentino
+* PDM : Lin , Gayle , Prd Design , guesstimation
+* Prd Domain : IR , Search , ML , NLP ,  Cloud(AWS exam) ,SRE , high scalability 
+* PM : Antipatterns | Reqs : Req patterns , User story , use case | Design : Front end , back end design, API , mobile(IOS,android) 
+* Dev : DSA , SysDesign , OOAD , Design patterns 
 
+**IT Service Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom , Travel , Entertainment
+* Manufacturing , Supply Chain , Retail 
+* Energy , Oil and Gas
+
+**IT Product Domain**
+* Google and Amazon whitepapers
+* Scalability : Sys Design , SRE , High Scalability 
+* Generative AI , ChatGPT
+* NLP , Machine Learning , AI , 
+* Big Data , Computer Vision
+* Search , Information Retrieval , ecommerce, SEO
+
+**Computer Sci Subjects**
+* Stats , Probability
+* DSA , Design , OOAD 
+* DBMS , DWBI , Data Mining 
+* AI , ML , NLP
+* OS(unix Internals) , Networking
+
+**DCX**
+* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
+* Content: Drupal ,  PHP 
+* Mobile : MFP , IOS , Android , Xamarin , React Native 
+* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
+* CRM : CRM(Salesforce) , EAI(mulesoft)
+* RPA : UI Path , Browser Automation
+
+**Devops , CICD**
+* ALM : JIRA , TFS
+* Unit Testing : Junit 
+* Test Automation  : Selenium , Playwright , Katalon
+* SCM : Github , Git 
+* Build : Maven  , CICD , Jenkins ,CI CD Cheat Sheet
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+* Monitoring : Nagios
+* End to end tracing : New relic
+
+
+**Web tech**
+* OOAD/UML , RDBMS/ER 
+* Core java 
+* HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices 
+* SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI 
+* Struts , Hibernate, Spring 
+
+**IT skills**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Web Apps : MS Web RDBMS DWBI
+* Enterprise Apps : ERP , CRM , EAI
+* Mainframe : Mainframe , AS400
+* Systems : Open Sys , Telecom , RTOS/Embedded , PDM
 
 **T20 web sites**
 * Search : Google
@@ -162,73 +226,5 @@
 | JIRA             | JIRA Admin                                       |
 | Security         | CRISC , CISSP , CISM , CISA                      |
 | Networking       | CompTIA , ITIL , CEH , Cisco                     |
-
-
-**Interview**
-* Case : Fx , wharton , M Consentino
-* PDM : Lin , Gayle , Prd Design , guesstimation
-* Prd Domain : IR , Search , ML , NLP ,  Cloud(AWS exam) ,SRE , high scalability 
-* PM : Antipatterns | Reqs : Req patterns , User story , use case | Design : Front end , back end design, API , mobile(IOS,android) 
-* Dev : DSA , SysDesign , OOAD , Design patterns 
-
-
-**IT Service Domain**
-* BFSI , Insurance 
-* Healthcare 
-* Telecom , Travel , Entertainment
-* Manufacturing , Supply Chain , Retail 
-* Energy , Oil and Gas
-
-**IT Product Domain**
-* Google and Amazon whitepapers
-* Scalability : Sys Design , SRE , High Scalability 
-* Generative AI , ChatGPT
-* NLP , Machine Learning , AI , 
-* Big Data , Computer Vision
-* Search , Information Retrieval , ecommerce, SEO
-
-**Computer Sci Subjects**
-* Stats , Probability
-* DSA , Design , OOAD 
-* DBMS , DWBI , Data Mining 
-* AI , ML , NLP
-* OS(unix Internals) , Networking
-
-**DCX**
-* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
-* Content: Drupal ,  PHP 
-* Mobile : MFP , IOS , Android , Xamarin , React Native 
-* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
-* CRM : CRM(Salesforce) , EAI(mulesoft)
-* RPA : UI Path , Browser Automation
-
-**Devops , CICD**
-* ALM : JIRA , TFS
-* Unit Testing : Junit 
-* Test Automation  : Selenium , Playwright , Katalon
-* SCM : Github , Git 
-* Build : Maven  , CICD , Jenkins ,CI CD Cheat Sheet
-* Code Configuration : Chef , Puppet , Ansible
-* Container : Docker
-* Orchestration : Kubernetes
-* Monitoring : Nagios
-* End to end tracing : New relic
-
-
-**Web tech**
-* OOAD/UML , RDBMS/ER 
-* Core java 
-* HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices 
-* SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI 
-* Struts , Hibernate, Spring 
-
-**IT skills**
-* Misc : Globus , Domain (BSA) , PTFT(QA)
-* Web Apps : MS Web RDBMS DWBI
-* Enterprise Apps : ERP , CRM , EAI
-* Mainframe : Mainframe , AS400
-* Systems : Open Sys , Telecom , RTOS/Embedded , PDM
 
 
