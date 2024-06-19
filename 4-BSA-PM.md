@@ -56,9 +56,24 @@
 
 ## PM Project Manager
 **Project Management**
-* WBS , Estimation , PM Anti patterns
-* MS Project , planview , JIRA 
-* Cert : PMBOK  
+* Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
+* IT Project : Business case , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Sponsor , Stakeholders , Team , Budgets , Schedule , Scope , Project Plans , Objectives , Risk , Issues , Quality , Communication 
+* People : Skills , competency , Training , onboarding
+* Process : CMM , Six Sigma , QMS/SOP documentation 
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
+* Cert : PMP exam , PMBOK 
+* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+* Tools : MS Project , Excel , Onenote , JIRA , Planview
+
+**Devops and CICD**
+* AWS,CI and CD cheat sheet , Devops patterns , DASA Cert
+* Tools:maven jenkins github docker kubernetes ansible 
+* Env  : Dev/Test , Dev/QA/Prod Environment
+
+**Digital Marketing** 
+* G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+
 
 **Agile** 
 * Release Plan , MVP , MMF 
