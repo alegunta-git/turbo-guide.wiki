@@ -17,47 +17,22 @@ Welcome to the turbo-guide wiki!
 * [Akashavani Apple Podcasts](https://podcasts.apple.com/in/podcast/akashavani-sanskrit-news/id1535957202)
 
 **G Sites**
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [G Advanced](https://www.google.com/advanced_search)
-* [G Scholar](https://scholar.google.com/)
-* [G Books](https://books.google.co.in/) 
 * [G finance](https://www.google.com/finance/?hl=en)
-
-
-**Fin Sites**
-* [Screener](https://www.screener.in/)
-* [money control](https://www.moneycontrol.com/stocksmarketsindia/)
-* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
-
-
-**Fin Calc**
-* [ICICI Calc](https://www.icicidirect.com/calculators)
-* [Fin calc IN](https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP)
-* [FV calc](https://cleartax.in/s/future-value-calculator)
-* [Fin calc US](https://www.calculator.net/finance-calculator.html)
-* [Fin calc US2](https://www.calculator.net/sitemap.html)
-* [Loan Calc](http://emicalculator.net/loan-calculator/#)
-* [groww calc](https://groww.in/calculators)
-
-**MF Trackers**
-* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
-* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
-* [MF crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
-* [MF jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
-* [MF best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
-
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Scholar](https://scholar.google.com/)
 
 **Book Search**
 * book summary good to great
+* intitle:index.of?pdf java complete reference
+* [G books](https://books.google.com/)
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
-* [G books](https://books.google.com/)
-* intitle:index.of?pdf java complete reference
 
 **Amazon**
 * [Amazon India](https://www.amazon.in/)
-* [Amazon USA](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_3?keywords=system+design&qid=1695365355&sr=8-3)
-* [Amazon best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* [Amazon USA](https:https://www.amazon.com/) Search System design I
+* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 **jobs**
@@ -65,7 +40,7 @@ Welcome to the turbo-guide wiki!
 * [j naukri](https://www.naukri.com/)
 * [j linkedin](https://www.linkedin.com/login)
 
-**gov**
+**utils**
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [irctc](https://www.irctc.co.in/nget/train-search)
 * [hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
