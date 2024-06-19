@@ -1,9 +1,9 @@
 ## BSA 
 * BSA 
-  * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
-  * Knowledge of Req patterns , Interfaces , Data modeling
-  * Use cases , User Stories , User Guides , Diagrams ,
-  * BABOK
+* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
+* Knowledge of Req patterns , Interfaces , Data modeling
+* Use cases , User Stories , User Guides , Diagrams ,
+* Cert : BABOK
 
 **RML Patterns**
 * Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
@@ -42,10 +42,10 @@
 
 ## QA
 * QA
-  * Test Plan , Test Scenarios  ,
-  * Test Cases ( Functional/Negative/Regression )
-  * Test Automation : Selenium , Playwright 
-  * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+* Test Plan , Test Scenarios  ,
+* Test Cases ( Functional/Negative/Regression )
+* Test Automation : Selenium , Playwright 
+* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
 
 **Testing**
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
@@ -55,12 +55,12 @@
 
 
 ## PM Project Manager
-* PM 
+**Project Management**
 * WBS , Estimation , PM Anti patterns
 * MS Project , planview , JIRA 
-* Cert : PMBOK , CSM , SAFEAgile Concepts
+* Cert : PMBOK  
 
-**Release Planning** 
+**Agile** 
 * Release Plan , MVP , MMF 
 * User Story Mapping : Themes - Features - Epics - User Stories - Tasks
 * Grooming : Backlog grooming (Product/Sprint) , User Stories (INVEST/Acceptance Criteria) ,
