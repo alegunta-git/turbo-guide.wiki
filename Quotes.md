@@ -19,6 +19,9 @@
 * Bujo (Diary)
 * Tiago Building second brain | PARA : Projects , Areas , Resources , Archive | Knowledge Management
 * 3 MIT ,  Goals -> Values -> Action Plans -> Daily Activities (Business/Personal) , Phone calls
+* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
+* Basically ,I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
+
 
 **PEEP/5S**
 * PEEP(Place for everything , everything has its own place) 
