@@ -1,17 +1,23 @@
-**Study tips**
-* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
-* [yt notes fin subj](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)*
-* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
-* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
 
+## Utils
+**onenote**
+* [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
+* [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
+* [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
 
-**Note Taking**
-* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* [yt take notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-* [yt become smart](https://www.youtube.com/watch?v=C5OJJD3Eytk&list=WL&index=3)
+**evernote**
+* [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
 
+**Data journalims**
+* [github into](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
+
+**chatgpt**
+* [chatgpt yt pl](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
+
+## G Suite
+**google Sheets**
+* [g s basic](https://www.youtube.com/watch?v=_UWPaPer1MY&list=WL&index=10&pp=gAQBiAQB)
+* [g s adv](https://www.youtube.com/watch?v=t0B0Tgz0b-0&list=WL&index=9&pp=gAQBiAQB)
 
 
 **google docs**
@@ -24,6 +30,20 @@
 * [What teachers don't want students to know - YouTube](https://www.youtube.com/watch?v=wVc_ilWtA6g&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=32)
 * [Editable Newspaper Template Google Docs - How to Make a Newspaper on Google Docs - YouTube](https://www.youtube.com/watch?v=P0sAnr2GaY8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=5)
 
+
+##Study
+**Study tips**
+* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
+* [yt notes fin subj](https://www.youtube.com/watch?v=Txa6yxMdzXc&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=10&pp=gAQBiAQB)*
+* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
+* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+
+**Note Taking**
+* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt take notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+* [yt become smart](https://www.youtube.com/watch?v=C5OJJD3Eytk&list=WL&index=3)
 
 **yt upsc**
 * [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
