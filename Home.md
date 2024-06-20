@@ -44,3 +44,8 @@ Welcome to the turbo-guide wiki!
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [irctc](https://www.irctc.co.in/nget/train-search)
 * [hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
+
+
+**tools**
+* https://convert.town/comma-separated-list-to-column
+* https://www.textise.net/
