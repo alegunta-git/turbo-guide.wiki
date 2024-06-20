@@ -2,11 +2,15 @@
 * PC : Dell , HP , Lenovo , Acer , ASUS , Mac 
 * Phones: iphone , Samsung , Redmi ,  Realme 
 
-## Virtual Assitant
+**Virtual Assitant**
 * [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
 * [5 apps](https://www.zdnet.com/home-and-office/the-5-tech-gadgets-i-never-hike-without/)
+* [basics of Web research](https://youtu.be/wuflwXM0NlU?si=jYsAWdU6ygMMEqti)
+* [erin booth g search](https://youtu.be/Bp1AdmiMHn4?si=tcEosYL967zoEJF_)
+* [web scraping tut](https://youtu.be/aClnnoQK9G0?si=b7uZ7v3GW66-toYS)
 
-## AI Apps
+
+**AI Apps**
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
 * AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
 * https://timesofindia.indiatimes.com/education/web-stories/10-ai-tech-hacks-to-boost-your-college-performance/photostory/110944992.cms 
