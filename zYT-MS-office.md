@@ -6,6 +6,7 @@
 
 **evernote**
 * [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
+* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
 
 ## MS Powerpoint
 **basics**
@@ -41,14 +42,44 @@
 
 ## MS Project
 
-## MS paint
-
-
-## AI Tools
-**chatgpt**
-* [chatgpt yt pl](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
-
 ## Utils
-**Data journalims**
-* [github into](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
+**MS paint**
+* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
+* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
+* [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
+
+**data journalism**
+* [ data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
+
+**AdobeReader**
+* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
+* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
+
+## Windows
+* [yt Address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
+* [yt Address bar2](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
+* [yt Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
+* [yt copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+
+## Apple
+**Basics**
+* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
+* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
+* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+
+**sc keys**
+* [gestures](https://support.apple.com/en-in/HT204895)
+* [mac sc1](https://support.apple.com/en-in/HT201236)
+* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+
+**mac apps**
+* [culture code things](https://culturedcode.com/things/features/)
+* [apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+
+**mac Tips**
+* [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
+* [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 
