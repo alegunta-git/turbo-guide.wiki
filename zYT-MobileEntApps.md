@@ -1,6 +1,4 @@
-**Devices**
-* PC : Dell , HP , Lenovo , Acer , ASUS , Mac 
-* Phones: iphone , Samsung , Redmi ,  Realme 
+* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
 **Virtual Assitant**
 * [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
@@ -9,82 +7,33 @@
 * [erin booth g search](https://youtu.be/Bp1AdmiMHn4?si=tcEosYL967zoEJF_)
 * [web scraping tut](https://youtu.be/aClnnoQK9G0?si=b7uZ7v3GW66-toYS)
 
-
-**AI Apps**
+## AI Tools
+**chatgpt**
+* [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
 * AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
 * https://timesofindia.indiatimes.com/education/web-stories/10-ai-tech-hacks-to-boost-your-college-performance/photostory/110944992.cms 
 * Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
 
-
-
-## Windows
-* [yt Address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
-* [yt Address bar2](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
-* [yt Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
-* [yt copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-
-## Apple MacOS
-**Basics**
-* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
-* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
-* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-
-**sc keys**
-* [gestures](https://support.apple.com/en-in/HT204895)
-* [mac sc1](https://support.apple.com/en-in/HT201236)
-* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-
-**mac apps**
-* [culture code things](https://culturedcode.com/things/features/)
-* [apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
-
-**mac Tips**
-* [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
-* [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-
-## Utils 
-**Evernote**
-* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
-
-**MS paint**
-* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
-* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
-* [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
-
-**AdobeReader**
-* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
-* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
-
 ## SocialMedia Apps
 * [yt Social Nw](https://www.youtube.com/@howtechweb/playlists)
+* Facebook
 * [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
 * TikTok
 * Instagram
 * [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* Facebook
 * SnapChat
 
 ## Enterprise Apps
-**Goldmine**
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
-
-**CFMS**
 * [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
 * [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
-* [Mantra mfs 110 driver installation](https://youtu.be/EXKtL3ZDMvU?si=8EDEV_4dt6-CDVYK)
-
-## Mobile Apps
-* Most Used Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
 **Samsung Native Apps**
 * Contacts , Phone , Messages , Calendar , Calculator
 * File Explorer ,  Clock /Timer/Alarm ,  Camera ,  Gallery ,  Video 
 * VoiceRecorder , Settings
-* Samsung Internet Browser
+* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
 
 **Bill Payment**
 * Paytm
@@ -92,14 +41,13 @@
 * AmazonPay
 * MyGate
 
-**Messaging svc**
+**IM**
 * [yt Whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
 * [WA Tips](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
 * [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
 * Telegram
 * Zoom
 * FB Messenger
-
 
 **QA**
 * [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
@@ -149,7 +97,6 @@
 * Lazada
 * Walmart                                 
 
-
 **Mobile**
 * Jio
 * Airtel
@@ -170,13 +117,14 @@
 * Truecaller
 * JustDial
 * AllRecipes
-* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
 * Porter
 * booking.com 
 * ReadEra
 * 1mgapp 
 * Practo
 * Urbanclap
+* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+
 
 
