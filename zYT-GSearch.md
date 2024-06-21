@@ -18,8 +18,6 @@
 * PlayStore
 * G Keyboard
 
-
-## Browser
 **Chrome Browser**
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [rt click Chrome](https://www.webnots.com/11-ways-to-use-right-click-context-menu-in-google-chrome/)
@@ -50,7 +48,6 @@
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 
 
-## youtube
 * [yt trg guide](https://www.slideshare.net/George406752/youtube-training-guidepdf)
 * [yt learning](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=20&pp=gAQBiAQB)
 * [yt ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
@@ -80,6 +77,8 @@
 * [yt gk and gdocs](https://www.youtube.com/watch?v=1evS6m-W5ow&list=WL&index=4)
 * [yt extract img from keep](https://www.youtube.com/watch?v=5DmTR1SCGgc&list=WL&index=15&pp=gAQBiAQB)
 * [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+
+
 
 ## Help Docs
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
