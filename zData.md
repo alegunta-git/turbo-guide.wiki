@@ -1,3 +1,21 @@
+**specs**
+| RAM      | Processor            | SSD         | Display     | GPU        |
+|----------|----------------------|-------------|-------------|------------|
+| 8gb DDR4 | i5 11th gen , 64 bit | min 256 GB  | min 14 inch | can be nil |
+
+
+**Processors**
+* Intel Processors  : Y chips battery life.,  U series  power efficiency,  H for performance.
+* M Pro — enhanced battery life, M Max  graphics/video pros , M Ultra — professionals buy 
+* AMD Ryzen 3 - Very slow, cheapest laptops , R5 - Best speed , R7 - gaming/video ,R9 - Rocket ship level performance 
+* Core i3 - Very slow, i5 -  day-to-day apps MS Office, browser use , i7 -video editing ,i9 - Intel's rocket ship level performance 
+* lenovo b40 specs : https://www.gadgets360.com/lenovo-b40-80-4927
+
+**Top Apps**
+* Browser : Chrome , Edge |  pdf : adobe reader | Utils : Notepad , File explorer 
+* MS ofc : Excel , Word , onenote | access to cloud apps (github)
+
+
 
 **Design**
 * Front End: UI Patterns , Web Design  
@@ -162,6 +180,42 @@
 |                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
 
 
+
+**MS Windows Applications**
+| Category       | Tools                                                            |
+|----------------|------------------------------------------------------------------|
+| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
+| Others	        | Outlook , Project , Visio                                        |
+| Utils          | **File Explorer** , **MS Paint**                                 |
+|                | Snipit , MS Photo , Notepad , 7 Zip                              |
+|                | **Adobe Reader** , greenshot , notepad++                         |
+| OS	            | Windows 10 , Windows 11                                          |
+| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
+
+## Win Utils
+| Category      | Tools                                                                 |
+|---------------|-----------------------------------------------------------------------|
+| Notetaking    | BASB :Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     |
+| Images        | GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                          |
+| pdf/epub Reader    | Adobe Reader , Apple Books   ,Readera , Digital edition                                         |
+| Learning      | Notes(google docs) ,ppt(slideshare) , Wiki : Wordpress , blogger , gh |
+|               | Recording : Jing , Camtasia , Snagit                                  |
+
+**Certification**
+| Role             | Exam                                             |
+|------------------|--------------------------------------------------|
+| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
+| Business Analyst | CBAP                                             |
+| QA               | ISTB                                             |
+| Design/Architect | TOGAF                                            |
+| Dev              | SQL , Java , MCSD , Salesforce Trail             |
+| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
+| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
+| Devops           |                                                  |
+| JIRA             | JIRA Admin                                       |
+| Security         | CRISC , CISSP , CISM , CISA                      |
+| Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
 ## Web Apps
 | Category      | Websites                                                     |
 |---------------|--------------------------------------------------------------|
@@ -187,44 +241,4 @@
 | Storage       | G Drive , Dropbox , Onedrive                                 |
 | Email         | Gmail ,Outlook , Omegle                                      |
 | Products      | Apple , Microsoft , Samsung , Oracle                         |
-
-## Win Utils
-| Category      | Tools                                                                 |
-|---------------|-----------------------------------------------------------------------|
-| Notetaking    | Evernote , onenote , BSAB : Notion , obsidian                         |
-|               | joplin md , apple notes , g keep                                      |
-| Images        | GIMP , IrfanView , Greenshot                                          |
-| Pdf/img tools | ilovepdf , iloveimg                                                   |
-| pdf Reader    | Adobe Reader , Apple Books                                            |
-| epub Reader   | Readera , Digital edition                                             |
-| Learning      | Notes(google docs) ,ppt(slideshare) , Wiki : Wordpress , blogger , gh |
-|               | Recording : Jing , Camtasia , Snagit                                  |
-
-
-**MS Windows Applications**
-| Category       | Tools                                                            |
-|----------------|------------------------------------------------------------------|
-| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
-| Others	        | Outlook , Project , Visio                                        |
-| Utils          | **File Explorer** , **MS Paint**                                 |
-|                | Snipit , MS Photo , Notepad , 7 Zip                              |
-|                | **Adobe Reader** , greenshot , notepad++                         |
-| OS	            | Windows 10 , Windows 11                                          |
-| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
-
-**Certification**
-| Role             | Exam                                             |
-|------------------|--------------------------------------------------|
-| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
-| Business Analyst | CBAP                                             |
-| QA               | ISTB                                             |
-| Design/Architect | TOGAF                                            |
-| Dev              | SQL , Java , MCSD , Salesforce Trail             |
-| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
-| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
-| Devops           |                                                  |
-| JIRA             | JIRA Admin                                       |
-| Security         | CRISC , CISSP , CISM , CISA                      |
-| Networking       | CompTIA , ITIL , CEH , Cisco                     |
-
 
