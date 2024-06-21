@@ -1,3 +1,4 @@
+## Laptop
 **Devices**
 * PC : Dell , HP , Lenovo , Acer , ASUS , Mac 
 * Phones: iphone , Samsung , Redmi ,  Realme 
@@ -15,19 +16,56 @@
 * lenovo b40 specs : https://www.gadgets360.com/lenovo-b40-80-4927
 
 **Top Apps**
-* Browser : Chrome , Edge |  pdf : adobe reader | Utils : Notepad , File explorer 
-* MS ofc : Excel , Word , onenote | access to cloud apps (github)
+* Browser : Chrome , Edge 
+* Utils : Notepad , File explorer 
+* pdf reader : adobe , foxit
+* MS ofc : Excel , Word , onenote
+* access to cloud apps (github)
+
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| G Search   | SEO Queries , Custom Search Engines                     |
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| G Cal      | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     |                                                         |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| Good Reads | Reading List         |
+
+**MS Windows Applications**
+| Category       | Tools                                                            |
+|----------------|------------------------------------------------------------------|
+| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
+| Others	        | Outlook , Project , Visio                                        |
+| Utils          | **File Explorer** , **MS Paint**                                 |
+|                | Snipit , MS Photo , Notepad , 7 Zip                              |
+|                | **Adobe Reader** , greenshot , notepad++                         |
+| OS	            | Windows 10 , Windows 11                                          |
+| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
 
 
+**Core Apps**
+| Core Apps  | List of tools                                                             |
+|------------|---------------------------------------------------------------------------|
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice)                                          |
+| 	     | Duck Duck bangs , Bing(ChatGPT), SEO                                      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| G suite    | Docs , Sheets , Slides                                                    |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics                                    |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
 
-**Design**
-* Front End: UI Patterns , Web Design  
-* Mobile : Mobile Patterns (IOS and Android)
-* API Design : API Specification
-* Back End : DB Design ( OLTP/DW) , Query tuning
-* Integration : Cloud  Native Patterns , EAI
-* Devops patterns , SRE , Scalability , Cybersecurity
+**Win Utils**
+* BASB :Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     
+* Images : GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                          
+* pdf/epub Reader :  Adobe Reader , Apple Books   ,Readera , Digital edition                                         
+* Learning :  Notes(google docs) ,ppt(slideshare) 
+* Wiki : Wordpress , blogger , gh 
+* Recording : Jing , Camtasia , Snagit                                  
 
+## Dev
 **Dev Essential Skills**
 * Data Structure and Algorithm 
 * OOP Lang ( C++ Java )
@@ -40,19 +78,24 @@
 * Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
 
-**Interview**
-* Case : Fx , wharton , M Consentino
-* PDM : Lin , Gayle , Prd Design , guesstimation
-* Prd Domain : IR , Search , ML , NLP ,  Cloud(AWS exam) ,SRE , high scalability 
-* PM : Antipatterns | Reqs : Req patterns , User story , use case | Design : Front end , back end design, API , mobile(IOS,android) 
-* Dev : DSA , SysDesign , OOAD , Design patterns 
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Integration : Cloud  Native Patterns , EAI
+* Devops patterns , SRE , Scalability , Cybersecurity
 
-**IT Service Domain**
-* BFSI , Insurance 
-* Healthcare 
-* Telecom , Travel , Entertainment
-* Manufacturing , Supply Chain , Retail 
-* Energy , Oil and Gas
+**Computer Sci Subjects**
+* Stats , Probability
+* DSA , Design , OOAD 
+* DBMS , DWBI , Data Mining 
+* AI , ML , NLP
+* OS(unix Internals) , Networking
+
+
+
+## SDLC Role 
 
 **IT Product Domain**
 * Google and Amazon whitepapers
@@ -62,20 +105,13 @@
 * Big Data , Computer Vision
 * Search , Information Retrieval , ecommerce, SEO
 
-**Computer Sci Subjects**
-* Stats , Probability
-* DSA , Design , OOAD 
-* DBMS , DWBI , Data Mining 
-* AI , ML , NLP
-* OS(unix Internals) , Networking
 
-**DCX**
-* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
-* Content: Drupal ,  PHP 
-* Mobile : MFP , IOS , Android , Xamarin , React Native 
-* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
-* CRM : CRM(Salesforce) , EAI(mulesoft)
-* RPA : UI Path , Browser Automation
+**IT Service Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom , Travel , Entertainment
+* Manufacturing , Supply Chain , Retail 
+* Energy , Oil and Gas
 
 **Devops , CICD**
 * ALM : JIRA , TFS
@@ -89,6 +125,14 @@
 * Monitoring : Nagios
 * End to end tracing : New relic
 
+## Skills
+**DCX**
+* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
+* Content: Drupal ,  PHP 
+* Mobile : MFP , IOS , Android , Xamarin , React Native 
+* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
+* CRM : CRM(Salesforce) , EAI(mulesoft)
+* RPA : UI Path , Browser Automation
 
 **Web tech**
 * OOAD/UML , RDBMS/ER 
@@ -106,6 +150,22 @@
 * Mainframe : Mainframe , AS400
 * Systems : Open Sys , Telecom , RTOS/Embedded , PDM
 
+**Certification**
+| Role             | Exam                                             |
+|------------------|--------------------------------------------------|
+| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
+| Business Analyst | CBAP                                             |
+| QA               | ISTB                                             |
+| Design/Architect | TOGAF                                            |
+| Dev              | SQL , Java , MCSD , Salesforce Trail             |
+| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
+| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
+| Devops           |                                                  |
+| JIRA             | JIRA Admin                                       |
+| Security         | CRISC , CISSP , CISM , CISA                      |
+| Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
+## WebSites
 **T20 web sites**
 * Search : Google
 * Video : Youtube
@@ -117,39 +177,32 @@
 * Social : Facebook , Twitter , Tiktok 
 * Tools :  Openai , Ms 365 sharepoint outlook , Discord
 
-**Data Points**
-* [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
-* [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
-* [India Top 100 Companies](https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1)
-* Population: 
-  * India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244)
-  * Nigeria(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
-* Economies 
-  * America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 
-  * UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
+## Web Apps
+| Category      | Websites                                                     |
+|---------------|--------------------------------------------------------------|
+| Social Media  | Facebook , Twitter , Tik Tok                                 |
+| Image Search  | Instagram , Pinterest                                        |
+| Video Search  | Youtube                                                      |
+| Web Search	   | Google , Bing , Duck Duck go                              |
+| Movie Search	 | IMDB                                                        |
+| ecommerce     | Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,      |
+|               | Best Buy , Ikea , Home Depot ,                               |
+|               | Zara , Costco , nike , etsy , starbucks , lowes              |
+| Portal        | Yahoo , MSN , Wordpress , Blogspot                           |
+| News          | G news , g fin ,  nytimes , cnn , bbc                        |
+|               | Eenadu , toi , economic times ,abn                           |
+| Sports        | espn cric , nba , premier league , formula 1 , ipl ,  nfl    |
+| Jobs          | Linked In , Indeed , Naukri                                  |
+| Finance	      | Zerodha , moneycontrol , valueresearch ,fin yahoo , screener |
+| Edu           | MIT , Udemy , Coursera , Stanford                            |
+|               | Citehr , ScrumAlliance , Github wiki pages                   |
+| Travel        | MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus             |
+| 	             | Airbnb , Expedia                                             |
+| Maps          | G Maps                                                       |
+| Storage       | G Drive , Dropbox , Onedrive                                 |
+| Email         | Gmail ,Outlook , Omegle                                      |
+| Products      | Apple , Microsoft , Samsung , Oracle                         |
 
-**Google Tools**
-| Tool       | Work items                                              |
-|------------|---------------------------------------------------------|
-| G Search   | SEO Queries , Custom Search Engines                     |
-| Chrome     | Chrome URLs , Settings , History , Experiments          |
-| G Cal      | EPC Reminders                                           |
-| G Keep     | Short List of Tasks  , Reminders                        |
-| G Mail     |                                                         |
-| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
-| Good Reads | Reading List         |
-
-**Core Apps**
-| Core Apps  | List of tools                                                             |
-|------------|---------------------------------------------------------------------------|
-| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
-| Search     | G Search (Images , Lens , voice)                                          |
-| 	     | Duck Duck bangs , Bing(ChatGPT), SEO                                      |
-| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
-| G suite    | Docs , Sheets , Slides                                                    |
-| News       | Google News , G Finance                                                   |
-| Utils1     | Photos ,  G Maps , books , G Analytics                                    |
-| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
 
 ## IT ARCHITECTURE
 | Tech             | Notes                                                                       |
@@ -183,65 +236,16 @@
 |                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
 
 
+## Data
+* [List of Countries](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area)
+* [GDP](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal))
+* [India Top 100 Companies](https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1)
+* Population: 
+  * India(1.4b),China(1.4b),USA(339m),Indnsa(277), Pak(244)
+  * Nigeria(223),Brzl(216),Bang (172),Russia(144),Mexico(128)
+* Economies 
+  * America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 
+  * UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 
-**MS Windows Applications**
-| Category       | Tools                                                            |
-|----------------|------------------------------------------------------------------|
-| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
-| Others	        | Outlook , Project , Visio                                        |
-| Utils          | **File Explorer** , **MS Paint**                                 |
-|                | Snipit , MS Photo , Notepad , 7 Zip                              |
-|                | **Adobe Reader** , greenshot , notepad++                         |
-| OS	            | Windows 10 , Windows 11                                          |
-| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
 
-## Win Utils
-| Category      | Tools                                                                 |
-|---------------|-----------------------------------------------------------------------|
-| Notetaking    | BASB :Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     |
-| Images        | GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                          |
-| pdf/epub Reader    | Adobe Reader , Apple Books   ,Readera , Digital edition                                         |
-| Learning      | Notes(google docs) ,ppt(slideshare) , Wiki : Wordpress , blogger , gh |
-|               | Recording : Jing , Camtasia , Snagit                                  |
-
-**Certification**
-| Role             | Exam                                             |
-|------------------|--------------------------------------------------|
-| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
-| Business Analyst | CBAP                                             |
-| QA               | ISTB                                             |
-| Design/Architect | TOGAF                                            |
-| Dev              | SQL , Java , MCSD , Salesforce Trail             |
-| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
-| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
-| Devops           |                                                  |
-| JIRA             | JIRA Admin                                       |
-| Security         | CRISC , CISSP , CISM , CISA                      |
-| Networking       | CompTIA , ITIL , CEH , Cisco                     |
-
-## Web Apps
-| Category      | Websites                                                     |
-|---------------|--------------------------------------------------------------|
-| Social Media  | Facebook , Twitter , Tik Tok                                 |
-| Image Search  | Instagram , Pinterest                                        |
-| Video Search  | Youtube                                                      |
-| Web Search	   | Google , Bing , Duck Duck go                              |
-| Movie Search	 | IMDB                                                        |
-| ecommerce     | Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,      |
-|               | Best Buy , Ikea , Home Depot ,                               |
-|               | Zara , Costco , nike , etsy , starbucks , lowes              |
-| Portal        | Yahoo , MSN , Wordpress , Blogspot                           |
-| News          | G news , g fin ,  nytimes , cnn , bbc                        |
-|               | Eenadu , toi , economic times ,abn                           |
-| Sports        | espn cric , nba , premier league , formula 1 , ipl ,  nfl    |
-| Jobs          | Linked In , Indeed , Naukri                                  |
-| Finance	      | Zerodha , moneycontrol , valueresearch ,fin yahoo , screener |
-| Edu           | MIT , Udemy , Coursera , Stanford                            |
-|               | Citehr , ScrumAlliance , Github wiki pages                   |
-| Travel        | MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus             |
-| 	             | Airbnb , Expedia                                             |
-| Maps          | G Maps                                                       |
-| Storage       | G Drive , Dropbox , Onedrive                                 |
-| Email         | Gmail ,Outlook , Omegle                                      |
-| Products      | Apple , Microsoft , Samsung , Oracle                         |
 
