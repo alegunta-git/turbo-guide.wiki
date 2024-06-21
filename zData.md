@@ -1,8 +1,11 @@
+**Devices**
+* PC : Dell , HP , Lenovo , Acer , ASUS , Mac 
+* Phones: iphone , Samsung , Redmi ,  Realme 
+
 **specs**
 | RAM      | Processor            | SSD         | Display     | GPU        |
 |----------|----------------------|-------------|-------------|------------|
 | 8gb DDR4 | i5 11th gen , 64 bit | min 256 GB  | min 14 inch | can be nil |
-
 
 **Processors**
 * Intel Processors  : Y chips battery life.,  U series  power efficiency,  H for performance.
