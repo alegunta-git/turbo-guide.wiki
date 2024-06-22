@@ -160,6 +160,12 @@
 | Security         | CRISC , CISSP , CISM , CISA                      |
 | Networking       | CompTIA , ITIL , CEH , Cisco                     |
 
+**Skills**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+
+
 ## WebSites
 **T20 web sites**
 * Search : Google
