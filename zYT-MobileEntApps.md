@@ -41,10 +41,13 @@
 * AmazonPay
 * MyGate
 
-**IM**
+**Instant Messaging WhatsApp**
 * [yt Whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
 * [WA Tips](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
 * [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
+* [The 12 Best WhatsApp Tricks and Tips in 2022](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
+* [How to use WhatsApp: A step-by-step beginner's guide - Android Authority](https://www.androidauthority.com/how-to-use-whatsapp-1097088/)
+* [How to share PowerPoint Presentation on Whatsapp through Laptop/Computer in Hindi - YouTube](https://www.youtube.com/watch?v=-1yXbX1u8jY&list=WL&index=26)
 * Telegram
 * Zoom
 * FB Messenger
