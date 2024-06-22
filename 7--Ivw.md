@@ -1,9 +1,17 @@
+**git Links**
+* [github Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [git grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
 
+## I Handbook
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 
-## PM Interview
-**BSA**
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-
+## PM
 **PM**
 * [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
@@ -11,13 +19,24 @@
 
 **Behavioral**
 * [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 
 **PM blogs**
 * [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
 * [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
 
+## BSA
+**BSA Int Qs**
+* SOW , BRD , JAD , 
+* Explain Prototyping /Traceability/Change Management 
+* Use case framework , Explain Use cases , User stories and Agile
+* What is change request , How will you handle CR 
+* what is process modeling 
+* How capture functional reqs , 
+* Test Planning/Test Creation / test execution
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
 
-## Agile Interview
+## Agile
 * [Agile Int](https://mindmajix.com/agile-interview-questions)
 * [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
 * [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
@@ -25,12 +44,12 @@
 * [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
 
 
-## PDM Interview 
+## PDM
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
-## Case Interview
+## Case 
 **Formulas**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
@@ -41,7 +60,6 @@
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 * [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 
-
 **Charts**
 * [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
 
@@ -50,11 +68,10 @@
 * [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
 
 **Consulting Interview**
-* [Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-* [Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 
-
+## Dev
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
@@ -85,14 +102,6 @@
 * Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
 * Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
 
-**Interview Prep**
-* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
-* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 
-* OS : 1-15 
-* DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
-* Video :  CLRS videos , Sicp , dsa narendra garg
-
-
 **Top 20 Coding Patterns**
 * Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
 * Sliding Window , Merge Intervals , Cyclic Sort
@@ -101,6 +110,13 @@
 * Bitwise XOR , Top 'K' Elements , K-way Merge
 * Topological Sort , Trie , Backtracking
 * Monotonic Stack , 0/1 Knapsack (DP)
+
+**Interview Prep**
+* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 
+* OS : 1-15 
+* DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* Video :  CLRS videos , Sicp , dsa narendra garg
 
 
 ## Data Structures and Algorithms 
@@ -131,7 +147,6 @@
   * undirected , directed 
   * BFS , DFS
   * Social network analysis , NW analysis
-
 
 ## OO Design
 > * Design an ATM 
@@ -196,9 +211,9 @@
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 
-
 ## Data mining Algoirthms
-* Apriori / AdaBoost  
+* Apriori 
+* Gradient boosting algorithm and AdaBoosting algorithm
 * EM /  C4.5  / CART - Classification and Regression Trees 
 * K-means /  kNN- K Nearest Neighbor 
 * Naive Bayes 
@@ -207,33 +222,23 @@
 * Linear Prog (capacity planning) 
 
 ## Machine Learning Algorithms
-* Linear regression  / Logistic regression 
+* Linear regression 
+* Logistic regression 
 * Decision tree , classifiers
-* Random forest algorithm  / Dimensionality reduction algorithms 
-* Gradient boosting algorithm and AdaBoosting algorithm  , Apriori
-* unsupervised learning ,  Supervised learning , clustering , euclidean/manhattan/cosine/k-means 
+* Random forest algorithm
+* Dimensionality reduction algorithms 
+* Unsupervised learning ,  Supervised learning
+* Clustering , euclidean/manhattan/cosine/k-means 
 * hierarchial c , Neural network (ANN)
 * PAC Principal component analysis , Association rules (market basket) 
 * SVM , NLP (Sentiment analysis) , 
 * Streaming , Data compression(huffman) 
 
-**Recommender Systems**
+## Recommender Systems
 * Collaborative filtering
 * Content based filtering
 * Matrix factorization
 * Ranking and learning to rank
-
-
-
-**git Links**
-* [github Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [git grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-
-
-
 
 **System Design Links**
 * [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
@@ -248,12 +253,6 @@
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
 * [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
 
-
-**Skills**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-
 **Ref**
 * [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 * [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
@@ -262,20 +261,4 @@
 * [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
 * [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
 * [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
-
-
-## I Handbook
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-
-**BSA Int Qs**
-* SOW , BRD , JAD , 
-* Explain Prototyping /Traceability/Change Management 
-* Use case framework , Explain Use cases , User stories and Agile
-* What is change request , How will you handle CR 
-* what is process modeling 
-* How capture functional reqs , 
-* Test Planning/Test Creation / test execution
 
