@@ -4,11 +4,13 @@ Welcome to the turbo-guide wiki!
 * gold price today
 * bse sensex today
 
-**checklist**
-* Task(gkeep , notes) 
-* reading (rdg list , notes) 
-* ofc work(90d OKR's) 
-* p fin(task , rdg , calc)
+**Flash report**
+| Task                             | Reading                                         |
+|----------------------------------|-------------------------------------------------|
+| G docs , g keep , onenote ,paper | reading plan, Notes , revision                  |
+| **Office work**                  | **P finance**                                   |
+| 90days OKR's , initiatives list  | task list , learn calculator , fin reading plan |
+
 
 **News**
 * [Mausam](https://mausam.imd.gov.in)
