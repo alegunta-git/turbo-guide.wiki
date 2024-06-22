@@ -29,6 +29,11 @@ Welcome to the turbo-guide wiki!
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 
+**MOOC**
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [udemy](https://www.udemy.com/)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+
 **Amazon**
 * [Amazon India](https://www.amazon.in/)
 * [Amazon USA](https:https://www.amazon.com/) Search System design I
@@ -45,7 +50,6 @@ Welcome to the turbo-guide wiki!
 * [irctc](https://www.irctc.co.in/nget/train-search)
 * [hp gas](https://myhpgas.in/myHPGas/QuickPay.aspx)
 
-
 **tools**
-* https://convert.town/comma-separated-list-to-column
+* [csv to columns](https://convert.town/comma-separated-list-to-column)
 * https://www.textise.net/
