@@ -73,8 +73,11 @@
 **G Calendar**
 
 **G Drive**
+* [How to use Google Drive Tutorial - Detailed Tutorial - YouTube](https://www.youtube.com/watch?v=G5B6ksOKlYI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=12)
 
 **G Mail**
+* [How to Save Time with Gmail Templates (Canned Responses) - YouTube](https://www.youtube.com/watch?v=W-eg49KPFIk)
+* [Gmail: Managing Email - YouTube](https://www.youtube.com/watch?v=qTeZlPja5N4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
 
 **G Maps**
 
