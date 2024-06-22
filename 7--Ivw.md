@@ -4,6 +4,8 @@
 * [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
 * [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
 * [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* https://github.com/ashishps1
+* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
 
 ## I Handbook
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
