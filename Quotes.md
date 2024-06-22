@@ -3,6 +3,7 @@
 * PM : WBS , scope, , Schedule 
 * PDM : Roadmap , FAQ
 
+
 **Key**
 * Minimize *ALL OR NONE* approach , Identify and Implement next step (doable things)
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
@@ -88,29 +89,11 @@
 * Evernote( Audiobook , kindle hl ebook , clippings , book summaries , print) , Read It Twice
 * Combine Knowledge Trees , Write short summary (main ideas ,key takeaways)
 
-**Browser**
-* Browser : Ctrl K(Search) | windows cmd glass(Search) | Blog 101 titles(Search content)
-* Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt 
-* chrome : use Custome search engines / ddg : use bangs (!gi image
-* Workspace  use tabs (do Left Right cmp) , xls : Arrange All Windows
-* browser extension
-
-**Windows and Emails**
-* win : learn cmd names -> win R | |  | use Right click of mouse 
-* MS OFC Apps : learn shortcut keys for freq used operations , Quick access toolbar pin it , 
-* image tips ( best shot , portrait/landscape , crop , resize , compress , *jpg to pdf ) , send to ms outlook (shrink size)
-* Work : quick logger script vbs , Trello/Bring the milk app ,Todoist / g keep 
-* use text file(todo.txt) / xls weekly calendar
-* Use gcal(web based calendar as tickler file/reminders)
-* emails : short , cut to the chase , use headers Q FYI Req , Summary First / Details Body/ Data Appendix  
-* gmail : canned responses , outlook : templates , boiler plate writeup , checklists , 
-
 **Notetaking**
 * Rich multimedia notes (evernote/notion) , links (github wiki)  
 * Digital notes  : Photo recipe , Restaurant menu , Wish list , to research ,urls ,
 * Digital notes : store hours , to visit , store hours , home inventory ( s no) 
 * note taking - record and summarize  (use onenote) , cornell (Cue/notes/summaries) ,g voice notes (mic) , g lens 
-
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
@@ -123,5 +106,4 @@
 | No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
 | Dive into action  | Defined SOP             | Innovation                    |
 | Lots of surprises |                         | Automation/ Use of Technology |
-
 
