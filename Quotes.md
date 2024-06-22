@@ -1,5 +1,5 @@
 **To learn**
-| Consultanta   | PDM     | PM           |
+| Consultant   | PDM     | PM           |
 |---------------|---------|--------------|
 | Issue Tree    | Roadmap | WBS , Scope  |
 | Mckinsey Deck | FAQ     | Schedule     |
