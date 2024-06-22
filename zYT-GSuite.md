@@ -25,6 +25,23 @@
 * [yt export bkmrk txt](https://www.youtube.com/watch?v=pAB0sDpL-ls&list=WL&index=18)
 * [yt export bkmrk gmail](https://www.youtube.com/watch?v=yLJTARAfN1o&list=WL&index=18&pp=gAQBiAQB)
 * [yt export bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [18 Essential Chrome Shortcuts & Hidden Tricks (To Skyrocket Productivity) - YouTube](https://www.youtube.com/watch?v=3Ky2qWDSflo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=19)
+* [5 great tips on Google Chrome that you didn't know existed - YouTube](https://www.youtube.com/watch?v=wnuaZIlTwWk&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=27)
+* [Become an Chrome Omnibox Power User - YouTube](https://www.youtube.com/watch?v=9gz0kfjDZDo&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=4)
+* [CHECK IT OUT - fast right click search in Google - YouTube](https://www.youtube.com/watch?v=IbIAvgIfm0I&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=4)
+* [Download all images from any webpage in a single click at once - YouTube](https://www.youtube.com/watch?v=Z-s0zBp1szc&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=30)
+* [Downloading all images from google image search, all at once - YouTube](https://www.youtube.com/watch?v=fRmGqxOEBi4&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=17)
+* [Google Chrome Developer Tools: 12 Tricks to Develop Quicker - YouTube](https://www.youtube.com/watch?v=nOEw9iiopwI&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
+* [Google Chrome Tutorial: 2020-21 School Year - YouTube](https://www.youtube.com/watch?v=dZBZaBcaUcg&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=18)
+* [How to Enable 'Real Search Box in New Tab Page' in Google Chrome on Computer? - YouTube](https://www.youtube.com/watch?v=ON5ZI9zsyMk&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=8)
+* [How to Manage Chrome Bookmarks Like a Pro (Website Tips) - YouTube](https://www.youtube.com/watch?v=llqUNWs3qz8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
+* [Must Have Chrome Extensions for Every Blogger | Awesome Google Chrome Extensions i Use Personally - YouTube](https://www.youtube.com/watch?v=flTU5qck6jA&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=7)
+* [Productivity Tips for Google Chrome - YouTube](https://www.youtube.com/watch?v=ytT8GU1ywgE&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=18)
+* [Tab Tips for Chrome - YouTube](https://www.youtube.com/watch?v=wqh42oPHnOY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=3)
+* [Tips to navigate web pages efficiently with the keyboard - YouTube](https://www.youtube.com/watch?v=neQTWdPVxh0&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=6)
+* [Top 8 Productivity Tips for Google Chrome - YouTube](https://www.youtube.com/watch?v=KXY-2fIAksY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
+* [Chrome: Browsing in Chrome - YouTube](https://www.youtube.com/watch?v=ntmhwxCqHzI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=8)
+
 
 **Chrome Extensions**
 * [yt ContextMenuSearch](https://youtu.be/Phr5sxyjj6k?si=AKudrx9H4gZee6jh)
@@ -35,12 +52,35 @@
 * ShortKeys , Print Friendly & PDF  , R-Fiddle
 * [seo ext1](https://www.blurbpoint.com/seo-chrome-extensions/)
 * [Seo ext2](https://ahrefs.com/blog/seo-chrome-extensions/)
-
+* [Context Menu Search Chrome Extension Tutorial - YouTube](https://www.youtube.com/watch?v=Phr5sxyjj6k&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
+* [how to open google chrome in desktop mode on mobile permanently - YouTube](https://www.youtube.com/watch?v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
+* [Create Custom Search Engines in Google Chrome! - YouTube](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=20)
+* [How to open multiple links with LinkClump and Multi Links | video tutorial by TechyV.com - YouTube](https://www.youtube.com/watch?v=JHsDPRpV5xw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=6)
+* [LinkClump uses - YouTube](https://www.youtube.com/watch?v=6Di77JpxVa0&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=7)
+* [Link Clump Copy Links From Webpages into Spreadsheet - YouTube](https://www.youtube.com/watch?v=6_XiUMpFdj8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=20)
+* [How to open link in new tab with single click - YouTube](https://www.youtube.com/watch?v=9joTzG8xIAw&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=22)
 
 **Firefox Browser**
 * [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* [Basic browsing | Firefox Help](https://support.mozilla.org/en-US/products/firefox/basic-browsing-firefox)
+* [Firefox: Browsing with Firefox](https://edu.gcfglobal.org/en/firefox/browsing-with-firefox/1/)
+* [How to search IMDB, Wikipedia and more from the address bar | Firefox Help](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+* [Search Archives - The Den | The Den](https://blog.mozilla.org/theden/tag/search/)
+* [Is Firefox Running Slow? 6 Tips and Tweaks to Speed Up Firefox](https://www.makeuseof.com/tag/5-firefox-runs-slow-browsers-run-fast/#:~:text=Firefox%20Uses%20Too%20Much%20CPU%20or%20RAM&text=To%20find%20the%20cause%20of,Restart%20With%20Add-ons%20Disabled.)
+* [multiple charts on one window for free - vivaldi browser for share market trading - tradingview - YouTube](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=19)
+* [How to Use Firefox and Get the Most Out of Your Browser - YouTube](https://www.youtube.com/watch?v=xeFhzM8lepA&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=24)
+* [Firefox Quick Search directly from address bar - YouTube](https://www.youtube.com/watch?v=pmtRBE5iFzY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=8)
+* [Firefox Tips: Screenshots - YouTube](https://www.youtube.com/watch?v=-Rv5MKSBNUM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
+* [Firefox Search bar - Easily choose your favorite search engine - YouTube](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=5)
+* [Browser Basics - YouTube](https://www.youtube.com/watch?v=FxirRVJWUTs&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=7)
+* [Become an Chrome Omnibox Power User - YouTube](https://www.youtube.com/watch?v=9gz0kfjDZDo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=9)
+
+**MS edge**
+* [9 Microsoft Edge Features Chrome Doesn't Have (...yet) - YouTube](https://www.youtube.com/watch?v=-O-10X-HFB0)
+* [Highlight Text In PDF Document Using Edge Browser In Windows 10 - YouTube](https://www.youtube.com/watch?v=u1-wYKnhoNA)
+* [Notepad Tutorial - Lesson 9 - Search with Bing - YouTube](https://www.youtube.com/watch?v=CjYpiEY1IwU)
 
 **Brave Browser**
 * [yt vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
