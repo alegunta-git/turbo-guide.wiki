@@ -24,6 +24,15 @@
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
 * [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
+* [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
+* [Best way to make CSE notes in Onenote | Making CSE Notes in Onenote - YouTube](https://www.youtube.com/watch?v=BXiQ-gmp1vE&list=WL&index=30)
+* [Top 20 Microsoft OneNote Tips and Tricks 2022 | How to use OneNote effectively & be more organized - YouTube](https://www.youtube.com/watch?v=I725xySvwug&list=WL&index=43)
+* [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
+* [Note Making Strategy by UPSC Toppers - IAS Vaishali Singh (My Online Notes) - YouTube](https://www.youtube.com/watch?v=YD-IsRY9Qoc&list=WL&index=52)
+* [Use OneNote Effectively and Stay Organized - YouTube](https://www.youtube.com/watch?v=ZridMFj3Rzc&list=WL&index=20)
+* [a complete digital organization system for uni: OneNote + Todoist + notebook | get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
+* [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
+* [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
 
 **evernote**
 * [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
@@ -68,6 +77,12 @@
 * [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
 * [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
 * [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
+
+**notepad++**
+* [words - Replace new lines with a comma delimiter with Notepad++? - Stack Overflow](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+* [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
+* [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
+* [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
 
 **data journalism**
 * [ data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
