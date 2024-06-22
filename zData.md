@@ -242,5 +242,13 @@
   * America 25 ,China 18 , Japan 4 , Germany 4 , India 3.5 
   * UK 3.2 ,France 2.8 , Canada 2.2 , Russia 2 , Italy 2
 
+**Dev site links**
+* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+* [pdf highlight desklamp](https://desklamp.io/)
+* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 
 
