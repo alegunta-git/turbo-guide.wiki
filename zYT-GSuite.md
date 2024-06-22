@@ -120,6 +120,7 @@
 * [Tools required for starting Youtube channel | Video editors and compressors - YouTube](https://www.youtube.com/watch?v=HlyhDvWEYs4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=29)
 * [Using YouTube for distance learning 2 - Power Search - YouTube](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=29)
 * [Youtube Hashtags - What Are They and How to Use Them! - YouTube](https://www.youtube.com/watch?v=OONJqgy1WNE&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
+* [How to Copy All Youtube Playlist Url and Title without Software in 10 seconds #shorts - YouTube](https://www.youtube.com/watch?v=zj6R9BCNhws)
 
 **G Keep**
 * [gk Tutorial](https://www.androidcentral.com/google-keep)
@@ -144,6 +145,7 @@
 **G Mail**
 * [How to Save Time with Gmail Templates (Canned Responses) - YouTube](https://www.youtube.com/watch?v=W-eg49KPFIk)
 * [Gmail: Managing Email - YouTube](https://www.youtube.com/watch?v=qTeZlPja5N4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
+* [How to Delete All Read, Unread, Sent Emails in Gmail at Once - YouTube](https://www.youtube.com/watch?v=nwzv0GKl9Gk&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=27)
 
 **G Maps**
 * [Google Maps Tips and Tricks: 30 Google Maps Tricks You Should Try Today!! - YouTube](https://www.youtube.com/watch?v=CU4dBJk97AI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
