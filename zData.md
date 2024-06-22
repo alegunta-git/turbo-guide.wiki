@@ -17,10 +17,11 @@
 
 **Top Apps**
 * Browser : Chrome , Edge 
-* Utils : Notepad , File explorer 
+* Utils : Notepad , File explorer , MS Photos
 * pdf reader : adobe , foxit
 * MS ofc : Excel , Word , onenote
 * access to cloud apps (github)
+
 
 **Google Tools**
 | Tool       | Work items                                              |
@@ -34,23 +35,21 @@
 | Good Reads | Reading List         |
 
 **MS Windows Applications**
-| Category       | Tools                                                            |
-|----------------|------------------------------------------------------------------|
-| MS office Core | **Onenote** , **Powerpoint** , **Excel** , Word                  |
-| Others	        | Outlook , Project , Visio                                        |
-| Utils          | **File Explorer** , **MS Paint**                                 |
-|                | Snipit , MS Photo , Notepad , 7 Zip                              |
-|                | **Adobe Reader** , greenshot , notepad++                         |
-| OS	            | Windows 10 , Windows 11                                          |
-| Top Apps	      | Adobe acrobat , Chrome , File explorer , Notepad , Photos , word |
+| Core MS ofc    | Others ms ofc | Utils1        | Utils2           | OS         |
+|----------------|---------------|---------------|------------------|------------|
+| **Onenote**    | Outlook       | File Explorer | 7 zip            | Windows 10 |
+| **Powerpoint** | MS Project    | MS Paint      | notepad          | Windows 11 |
+| **Excel**      | MS visio      | MS photo      | greenshot        |            |
+| Word           |               | Snipit        | **Adobe Reader** |            |
+|                |               | notepad++     |                  |            |
+
 
 
 **Core Apps**
 | Core Apps  | List of tools                                                             |
 |------------|---------------------------------------------------------------------------|
 | Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
-| Search     | G Search (Images , Lens , voice)                                          |
-| 	     | Duck Duck bangs , Bing(ChatGPT), SEO                                      |
+| Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
 | GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
 | G suite    | Docs , Sheets , Slides                                                    |
 | News       | Google News , G Finance                                                   |
@@ -87,16 +86,13 @@
 * Devops patterns , SRE , Scalability , Cybersecurity
 
 **Computer Sci Subjects**
-* Stats , Probability
 * DSA , Design , OOAD 
 * DBMS , DWBI , Data Mining 
 * AI , ML , NLP
 * OS(unix Internals) , Networking
-
-
+* Stats , Probability
 
 ## SDLC Role 
-
 **IT Product Domain**
 * Google and Amazon whitepapers
 * Scalability : Sys Design , SRE , High Scalability 
@@ -104,7 +100,6 @@
 * NLP , Machine Learning , AI , 
 * Big Data , Computer Vision
 * Search , Information Retrieval , ecommerce, SEO
-
 
 **IT Service Domain**
 * BFSI , Insurance 
@@ -177,14 +172,14 @@
 * Social : Facebook , Twitter , Tiktok 
 * Tools :  Openai , Ms 365 sharepoint outlook , Discord
 
-## Web Apps
+**Web Apps**
 | Category      | Websites                                                     |
 |---------------|--------------------------------------------------------------|
 | Social Media  | Facebook , Twitter , Tik Tok                                 |
 | Image Search  | Instagram , Pinterest                                        |
 | Video Search  | Youtube                                                      |
-| Web Search	   | Google , Bing , Duck Duck go                              |
-| Movie Search	 | IMDB                                                        |
+| Web Search	| Google , Bing , Duck Duck go                              |
+| Movie Search	| IMDB                                                        |
 | ecommerce     | Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,      |
 |               | Best Buy , Ikea , Home Depot ,                               |
 |               | Zara , Costco , nike , etsy , starbucks , lowes              |
