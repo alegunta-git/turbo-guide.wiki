@@ -13,6 +13,7 @@
 * [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
 
 **UI components**
 * [ui patterns list](https://design.mindsphere.io/patterns/button.html)
@@ -215,6 +216,8 @@
 
 **Data Visualisation**
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
+
 
 ## Service Domain
 **Portal**
