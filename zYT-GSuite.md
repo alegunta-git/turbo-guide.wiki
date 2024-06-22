@@ -58,7 +58,28 @@
 * [yt copy urls](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=22&pp=gAQBiAQB)
 * [yt link clipper](https://www.youtube.com/watch?v=ei5K0py4UBQ&list=WL&index=11)
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-
+* [10 Simple Tricks to Search YouTube Like a Pro! - YouTube](https://www.youtube.com/watch?v=sCddrLwH-fc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
+* [29 Shortcuts for Youtube Player](https://shortcutworld.com/Youtube-Player/win/Youtube-Player_Shortcuts)
+* [5 Tips to Choose the Best YouTube Niche](https://vidiq.com/blog/post/youtube-niche/)
+* [5 YouTube Hidden Secrets You Didn't Know Existed! - YouTube](https://www.youtube.com/watch?v=XRrYeC-ZOxQ&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=5)
+* [Download edx courses to your computer - YouTube](https://www.youtube.com/watch?v=AvAS835JiTI)
+* [Download YouTube Videos with youtube-dl](https://davidwalsh.name/download-youtube-videos)
+* [How to Copy All The Titles, URLs And Views From YouTube Channel (Free YouTube Backup Alternative) - YouTube](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=22)
+* [how to copy all video URLs from YouTube channel - YouTube](https://www.youtube.com/watch?v=aI0a4O3w6k4)
+* [How to Copy YouTube Playlists - YouTube](https://www.youtube.com/watch?v=ItBTmwdFBtw&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=38)
+* [How to download YouTube playlist videos | Technology Gatherings - YouTube](https://www.youtube.com/watch?v=OsuRpP55QyI)
+* [How to Earn Through YouTube || How to start a Youtube Channel and Earn Money - Complete Detail - YouTube](https://www.youtube.com/watch?v=0J1CXoAmGEE&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=11)
+* [How to Easily Get the Transcript of a YouTube Video Easily](https://www.typestudio.co/blog/how-to-get-the-transcript-of-a-youtube-video)
+* [How To Fast Forward On YouTube? Fast Forwarding Videos on YT! - YouTube](https://www.youtube.com/watch?v=rq71XqaUh7k&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=9)
+* [HOW TO GET 3X PLAYBACK SPEED ON YOUTUBE (SET ANY SPEED ON YOUTUBE.COM) - YouTube](https://www.youtube.com/watch?v=WXZZ6_0b6q4&list=WL&index=28)
+* [How To Make A Playlist On YouTube (2022) - YouTube](https://www.youtube.com/watch?v=lnyZv9Vslts&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=8)
+* [How to Search Channels on Youtube (2021) - YouTube](https://www.youtube.com/watch?v=EtGLBp8uR_Q&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
+* [How to Speed Up YouTube Videos ⏩ (2x, 3x, & OVER 4x!) - YouTube](https://www.youtube.com/watch?v=chiKi95j9UM)
+* [How YouTube Search Works - YouTube](https://www.youtube.com/watch?v=gTrLniP5tSQ&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=25)
+* [Secret Fire TV Stick Remote Shortcuts You Didn't Know - YouTube](https://www.youtube.com/watch?v=Gp6z79JrIAA&list=WL&index=29)
+* [Tools required for starting Youtube channel | Video editors and compressors - YouTube](https://www.youtube.com/watch?v=HlyhDvWEYs4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=29)
+* [Using YouTube for distance learning 2 - Power Search - YouTube](https://www.youtube.com/watch?v=EJwev7wJ_dE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=29)
+* [Youtube Hashtags - What Are They and How to Use Them! - YouTube](https://www.youtube.com/watch?v=OONJqgy1WNE&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 **G Keep**
 * [gk Tutorial](https://www.androidcentral.com/google-keep)
@@ -69,6 +90,11 @@
 * [yt gk and gdocs](https://www.youtube.com/watch?v=1evS6m-W5ow&list=WL&index=4)
 * [yt extract img from keep](https://www.youtube.com/watch?v=5DmTR1SCGgc&list=WL&index=15&pp=gAQBiAQB)
 * [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+* [Google Keep: Everything you need to know | Android Central](https://www.androidcentral.com/google-keep)
+* [Google Keep 101 - YouTube](https://www.youtube.com/watch?v=r7wV16oWE0g&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=17)
+* [Simple organization system for school/work/life | Google Keep & Calendar - YouTube](https://www.youtube.com/watch?v=64n-9s5GZPM&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=25)
+* [How to grab image text with Google Keep - YouTube](https://www.youtube.com/watch?v=fDav0_SJ588&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
+* [Google Keep: Upgrade Your To-Do List! - YouTube](https://www.youtube.com/watch?v=PKMSbBymA70&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=2)
 
 **G Calendar**
 
@@ -80,6 +106,7 @@
 * [Gmail: Managing Email - YouTube](https://www.youtube.com/watch?v=qTeZlPja5N4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
 
 **G Maps**
+* [Google Maps Tips and Tricks: 30 Google Maps Tricks You Should Try Today!! - YouTube](https://www.youtube.com/watch?v=CU4dBJk97AI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
 
 **G News**
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
@@ -113,7 +140,7 @@
 **google Sheets**
 * [g s basic](https://www.youtube.com/watch?v=_UWPaPer1MY&list=WL&index=10&pp=gAQBiAQB)
 * [g s adv](https://www.youtube.com/watch?v=t0B0Tgz0b-0&list=WL&index=9&pp=gAQBiAQB)
-
+* [Google Sheets - Import Data from Another Sheet - Tutorial Part 1 - YouTube](https://www.youtube.com/watch?v=HnIqhnl1F2A)
 
 ## Help Docs
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
