@@ -37,6 +37,8 @@
 **evernote**
 * [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
 * [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
+* [Evernote 5 for Mac - An Overview of the New Interface - YouTube](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
+
 
 ## MS Powerpoint
 **basics**
@@ -58,14 +60,6 @@
 * [yt pl DanGaletta](https://www.youtube.com/@DanGalletta/playlists)
 * [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
 * [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
-
-## MS Excel
-**Charts**
-* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [economist chart of day](https://www.economist.com/graphic-detail)
-
-**Sales**
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
 ## MS word
 * [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4)
@@ -123,6 +117,17 @@
 * [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
 * [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
 * [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
+* [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
+* [Is there a keyboard shortcut to select the entire current line in Notepad++? - Super User](https://superuser.com/questions/947296/is-there-a-keyboard-shortcut-to-select-the-entire-current-line-in-notepad)
+* [How to Add Firefox and Google Chrome Web browser in Notepad++ on Windows 10? - YouTube](https://www.youtube.com/watch?v=neUPiV2DiA8)
+* [Tips and Tricks in Notepad++ - Perficient Blogs](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
+* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
+* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
+* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
+* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
+* [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
+* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
+
 
 **data journalism**
 * [ data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
@@ -154,6 +159,8 @@
 * [Best Download Manager to download large files on PC. - YouTube](https://www.youtube.com/watch?v=w_r7coUs4Mo&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=28)
 * [How to Add a Program to the Right Click Menu - YouTube](https://www.youtube.com/watch?v=5nX7Iy6JJZg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=12)
 * [Regedit Trick Add Google Link in Right Click menu - YouTube](https://www.youtube.com/watch?v=ucHWVyQvb1g&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=10)
+* [Easy way to run favorite app - Add any app to right-click menu in Windows - YouTube](https://www.youtube.com/watch?v=NLtsqm_BPak&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=14)
+* [RPA](https://www.youtube.com/watch?edufilter=NULL&v=MBl-3Yb30FA)
 
 **Explorer**
 * [Windows Explorer Address Bar Tricks You Probably Don't Know | Hindi - YouTube](https://www.youtube.com/watch?v=POkWb83YnjM&list=WL&index=48)
@@ -171,11 +178,6 @@
 * [How To Open Websites With A Batch File - YouTube](https://www.youtube.com/watch?v=Rcwz9CM9I_E&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=8)
 * [BATCH TUTORIAL: Rename Any File using Batch Commands - YouTube](https://www.youtube.com/watch?v=nDbmWhJwYdM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=35)
 * [Batch files 1: open multiple URL links with one shortcut - YouTube](https://www.youtube.com/watch?v=m6toSwPewo8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=9)
-* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
-* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
-* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
-* [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
-* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
 
 ## Apple
 **Basics**
@@ -307,3 +309,67 @@
 * [10 REAL Consulting Presentations from McKinsey, BCG, Bain and more (and where to download them) - YouTube](https://www.youtube.com/watch?v=LCM9Pes2jD4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=31)
 * [Consulting Principles - Part 6 - Pyramid Principle! - YouTube](https://www.youtube.com/watch?v=QqmfvGrsCNg&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=32)
 
+## MS Excel
+**Charts**
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* [How to create multiple folder at once Using Excel and Batch file - YouTube](https://www.youtube.com/watch?v=ujvrWhDH7FM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
+* [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
+* [☑️ Top 30 Advanced Excel Tips and Tricks - YouTube](https://www.youtube.com/watch?v=Hj4PVFYhqhQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
+* [EAF #37 - Excel VBA Loop to Find Records Matching Search Criteria - YouTube](https://www.youtube.com/watch?v=QOxhRSCfHaw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=3)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=11)
+* [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
+* [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
+* [Excel select data - YouTube](https://www.youtube.com/watch?v=GBPLRthTsGc&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=15)
+* [⏱Do in 10sec - Combine Multiple Workbook Into Single Worksheet (NON-MACRO Solution) - YouTube](https://www.youtube.com/watch?v=wIFXqd0m4VY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=16)
+* [Learning Excel: Automatically Download Data from the Web - YouTube](https://www.youtube.com/watch?v=RCcEUpRNsXg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=21)
+* [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
+* [Excel for Investment Banking: VBA and How to Use It - YouTube](https://www.youtube.com/watch?v=VpY-v9Gn6YA&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=23)
+* [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
+* [Percent Application Working with GST PST DISCOUNT TIPS and Reverse Calculations - YouTube](https://www.youtube.com/watch?v=eYlrebch0oU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=36)
+* [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
+* [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
+* [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=8)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=9)
+* [Excel Tutorial - Cleaning Up Data with TRIM, PROPER, and Text to Columns - YouTube](https://www.youtube.com/watch?v=x78JR7XHTro&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=10)
+* [How to Copy Text from Browser to Excel - YouTube](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=9)
+* [Understanding the normal distribution - statistics help - YouTube](https://www.youtube.com/watch?v=mtH1fmUVkfE&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=9)
+* [Statistics 101: Population vs Sample Data - YouTube](https://www.youtube.com/watch?v=8X2xfwBP4uo&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=1)
+* [The Five Number Summary, Boxplots, and Outliers (1.6) - YouTube](https://www.youtube.com/watch?v=tpToLyZibKM&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=5)
+* [What is RStudio and Why Should You Download It? | R Tutorial 1.1 | MarinStatsLectures - YouTube](https://www.youtube.com/watch?v=riONFzJdXcs&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=7)
+* [Create a Basic Control Chart - YouTube](https://www.youtube.com/watch?v=os17KYZAnd0)
+* [Create Control Charts (X-Bar & R Chart) in Excel - YouTube](https://www.youtube.com/watch?v=krowVMzxecI)
+* [Interpretation of control charts I How to interpret control charts I control charts I SPC | 7QC Tool - YouTube](https://www.youtube.com/watch?v=jBO-W8cKqLw)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=zQOafMG3Iq4)
+* [How To Calculate CAGR, IRR & XIRR on Excel Spreadsheet? - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=JD0ootg9JOE)
+* [Microsoft Excel Financial Functions - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-6ERqkxlcFY)
+* [Excel add ins : How to Make your own Excel Add-ins - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=t9MFnBpDHfA)
+* [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
+* [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
+* [Percentage increase and decrease - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=HlX3O9vDzlc)
+* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
+* [Calculate CAGR in Excel: Compound Annual Growth Rate formulas](https://www.ablebits.com/office-addins-blog/2016/08/03/calculate-cagr-excel-formulas/)
+* [500 Excel Formula Examples | Exceljet](https://exceljet.net/formulas)
+* [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
+* [Bell Curve in Excel | How To Make Bell Curve in Excel?](https://www.educba.com/bell-curve-in-excel/?source=leftnav)
+* [Bubble Chart in Excel (Examples) | How to Create Bubble Chart?](https://www.educba.com/bubble-chart-in-excel/)
+* [Control Charts in Excel | How to Create Control Charts in Excel?](https://www.educba.com/control-charts-in-excel/)
+* [Create Two-Variable Data Table in Excel (Step by Step Examples)](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Excel Easy: #1 Excel tutorial on the net](https://www.excel-easy.com/)
+* [Excel Formula List - Which formulas you must learn - 100+ examples](https://chandoo.org/wp/excel-formula-list/)
+* [Excel Functions - Easy Excel Tutorial](https://www.excel-easy.com/functions.html)
+* [Excel Functions List](https://www.excelfunctions.net/excel-functions-list.html)
+* [Excel Statistical Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)
+* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
+* [Free PowerPoint Tutorial at GCFGlobal](https://edu.gcfglobal.org/en/powerpoint/)
+* [How To Make Normal Distribution Graph in Excel? (With Examples)](https://www.educba.com/normal-distribution-graph-in-excel/?source=leftnav)
+* [Scatter Chart in Excel (Examples) | How To Create Scatter Chart in Excel?](https://www.educba.com/scatter-chart-in-excel/?source=leftnav)
+* [Microsoft Excel Tips, Tricks, and Tutorials - TeachExcel.com](https://www.teachexcel.com/excel-tutorial/#9)
+* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [Top 100 Excel Tips and TRICKS (Basic + Advanced) (Free PDF)](https://excelchamps.com/blog/tips/)
+* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
+* [18 ready-to-use VBA Codes that will save your day](https://yonkov.github.io/post/18-ready-to-use-vba-codes-that-will-save-your-day/)
