@@ -36,12 +36,15 @@ Welcome to the turbo-guide wiki!
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 * [udemy](https://www.udemy.com/)
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [wolfram alpha](https://www.wolframalpha.com/)
 
-**Amazon**
+**Shopping**
 * [Amazon India](https://www.amazon.in/)
 * [Amazon USA](https:https://www.amazon.com/) Search System design I
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [croma]([https://www.croma.com/](https://www.croma.com/)
+* [myntra](https://www.myntra.com/)
 
 **jobs**
 * [it jobs](https://www.itjobswatch.co.uk/)
