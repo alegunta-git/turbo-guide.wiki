@@ -38,7 +38,7 @@
 * [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
 * [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
 * [Evernote 5 for Mac - An Overview of the New Interface - YouTube](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
-
+* [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
 
 ## MS Powerpoint
 **basics**
