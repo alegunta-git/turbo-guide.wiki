@@ -136,6 +136,8 @@
 * [Simple organization system for school/work/life | Google Keep & Calendar - YouTube](https://www.youtube.com/watch?v=64n-9s5GZPM&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=25)
 * [How to grab image text with Google Keep - YouTube](https://www.youtube.com/watch?v=fDav0_SJ588&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
 * [Google Keep: Upgrade Your To-Do List! - YouTube](https://www.youtube.com/watch?v=PKMSbBymA70&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=2)
+* [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
+* [amazing app](https://www.youtube.com/shorts/bEKPDXpyRnc)
 
 **G Calendar**
 
