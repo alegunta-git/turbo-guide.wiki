@@ -20,6 +20,9 @@
 
 **Chrome Browser**
 * [11ways rt click Chrome](https://www.webnots.com/11-ways-to-use-right-click-context-menu-in-google-chrome/)
+* [search inside page](https://www.youtube.com/watch?v=1amad7zdQBw)
+* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
+* [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
 * [yt right click](https://www.youtube.com/watch?v=pZzkAVGTT50&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=27&pp=gAQBiAQB)
 * [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
 * [yt export bkmrk txt](https://www.youtube.com/watch?v=pAB0sDpL-ls&list=WL&index=18)
