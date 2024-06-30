@@ -1,9 +1,3 @@
-**To learn**
-| Consultant   | PDM     | PM           |
-|---------------|---------|--------------|
-| Issue Tree    | Roadmap | WBS , Scope  |
-| Mckinsey Deck | FAQ     | Schedule     |
-|               |         | Fin Modeling |
 
 ## Key
 **Rule of Thumb**
