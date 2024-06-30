@@ -11,3 +11,7 @@ Welcome to the turbo-guide wiki!
 | G keep (ideas , cp links)    | Onenote (notes)                   | Weekly Plan               | Fin reading         |
 | G docs ( weekly tasks , prj) | Revision (gd)                     | Weekly review             | learn online calc   |
 
+**To learn**
+1. PM : WBS , Scope , Schedule , Fin modeling          
+1. Consultant : Issue Tree , Mckinsey Deck 
+1. PDM : Roadmap , FAQ
