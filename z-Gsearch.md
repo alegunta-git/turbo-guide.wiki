@@ -25,6 +25,7 @@
 * how to right way / how to in wrong way / best way
 * trends you should know / key benefits / pros and cons for 
 * fundamentals know / magic formula / lessons learned 
+* 100 most popular cross-platform free software
 
 **DDG Bangs examples**
 * news ios 15 , password 8 , 5 para lorem
