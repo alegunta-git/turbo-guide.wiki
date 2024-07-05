@@ -5,11 +5,11 @@ Welcome to the turbo-guide wiki!
 * bse sensex today
 
 **Flash report**
-| Tasks                        | Reading                           | Office work               | P Finance           |
-|------------------------------|-----------------------------------|---------------------------|---------------------|
-| Paper                        | Microschedule - R18 reading areas | 90day OKR's / Initiatives | List of Tasks       |
-| G keep (ideas , cp links)    | Onenote (notes)                   | Weekly Plan               | Fin reading         |
-| G docs ( weekly tasks , prj) | Revision (gd)                     | Weekly review             | learn online calc   |
+| Tasks                        | Reading                           | Office Work                  | P Finance                         | 
+|------------------------------|-----------------------------------|------------------------------|-----------------------------------|
+| Paper Notes                  | Reading List                      | 90d OKR's                    | List Tasks                        |
+| G keep                       | Notes / Revision                  | w/e review                   | Reading/Calculator                |
+
 
 **To learn**
 1. PM : WBS , Scope , Schedule , Fin modeling          
