@@ -5,6 +5,19 @@
 * Adv : Imp Reports , ARC Reports , Constitution of India  , vikaspedia , arthapedia
 * News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
 
+**exam prep**
+* review syllabus , 5 years pyq
+* collect core books
+* 400 days plan (monthly/weekly/daily) 
+* ncert booklist - 3 reading , 90 days challenge
+* newspaper cutouts - gs 1 2 3 4 topics
+* answer writing - faq's
+* current affairs notes + editorials( topic wise)
+* read 1 standard book multiple times for a single subject
+* first reading - casual , second - analyze pyqs ,highlight imp points , summarise para in your words
+* practice mocks frequently , analyze mistakes , revise weak areas / src multiple times
+
+
 **newspaper**
 * [pib press releases](https://pib.gov.in/allRel.aspx)
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
