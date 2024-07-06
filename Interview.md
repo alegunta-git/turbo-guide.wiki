@@ -13,6 +13,39 @@
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 
+
+## IT ARCHITECTURE
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| Prog Lang        | Javascript , NodeJS ,PHP Java , Python Ruby , C C++ Haskell/Erlang, Scala   |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery Javascript , NodeJS                               |
+| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap ,Angular JS                |
+|                  | React  LAMP , MERN                                                          |
+| Java Frameworks  | Spring , Struts , Hibernate                                                 |
+| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
+| Messaging        | AMPQ , Kafka                                                                |
+| Caching          | Redis , memcache                                                            |
+| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
+| Database NOSQL   | mongodb , Cassandra                                                         |
+| Networking       | HTTPS , TCPIP                                                               |
+| Operating System | Windows , macOS ,  Unix , Linux                                             |
+| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
+|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
+| Mobile           | IOS , Android                                                               |
+| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
+| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
+| Microservices    | Spring Bot                                                                  |
+| Adv Tech         | Big Data  , Machine Learning  NLP Computer Vision                           |
+| IMP White Papers | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+| Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
+|                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
+
+
 ## Case 
 **Formulas**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
@@ -314,12 +347,13 @@
 * JSP , Servlets , EJB , JDBC , JMS , RMI 
 * Struts , Hibernate, Spring 
 
-**IT skills**
+**Infy skills**
 * Misc : Globus , Domain (BSA) , PTFT(QA)
 * Web Apps : MS Web RDBMS DWBI
 * Enterprise Apps : ERP , CRM , EAI
 * Mainframe : Mainframe , AS400
 * Systems : Open Sys , Telecom , RTOS/Embedded , PDM
+
 
 **Certification**
 | Role             | Exam                                             |
@@ -335,3 +369,8 @@
 | JIRA             | JIRA Admin                                       |
 | Security         | CRISC , CISSP , CISM , CISA                      |
 | Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
+**Skills**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
