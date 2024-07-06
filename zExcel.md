@@ -1,38 +1,15 @@
-## Links
-**Shortcuts**
-* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
-* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
-* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
-* [yt xls](https://www.youtube.com/watch?v=9iQj0Lix7UM)
-* [bks FinModeling](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
 
-**SME**
-* [tax guru xls fx](https://taxguru.in/finance/excel-formulas-shortcuts-bank-reconciliation-emi-calculation-pivot-tables.html)
-* [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
-
-**Functions**
-* [xlsJet 350](https://exceljet.net/functions)
-* [xls fn](https://www.excelfunctions.net/excel-functions-list.html)
-* [xls easy fn](https://www.excel-easy.com/functions.html)
-* [xls function](https://excelx.com/formulas-functions/)
-
-**Stats**
-* [xls Stats fn](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
-* [xls Stats fn2](https://bettersolutions.com/excel/functions/statistical-category.htm) 
-* [wsj 2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
-* [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
-
-**Pivot**
-* [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
-
-**Tips**
-* [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
-* [xls tips300](https://excelchamps.com/guides/tips/)
-* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
-* [yt text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
-* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
-
+**Basic Formulas**
+| Category | Examples                                                                                  |
+|----------|-------------------------------------------------------------------------------------------|
+| Maths    | Mod , Abs , Int , Subtotal , Sum , Sumproduct , Randbetween , Round , Roundup , Rounddown |
+| Logical  | IF  , AND , OR , NOT , True , False , Cell , IsError , IsBlank , IsText , IsNumber        |
+| Text     | Len , Text , Value , Find , Replace , Trim , Left , Mid , Right                           |
+| Dates    | Today , Weekday , Workday ,  Datevalue , Eomonth , Edate , Days360 , year    ,  Month     |
+| Lookup   | Lookup , HLookup , Vlookup , Choose , Match , Index , Offset , Indirect                   |
+| Finance  | PV  FV RATE NPER  , NPV XNPV  IRR XIRR MIRR                                               |
+| Finance  | PMT PPMT IPMT ISPMT CUMIPMT CUMPRINC                                             |
+| Finance  | DB DDB VDB SLN SYD NOMINAL EFFECT FVSCHEDULE                                             |
 
 ## Investment
 * PMT , PPMT , PV, FV , RATE , NPER , NPV , XNPV, XIRR
@@ -200,17 +177,7 @@
 *  t.inv ( 0.25 , 10) ,  t.test ( a1:a12 , b1:b12 , 2, 1 ) ,  weibull( 1,3,1,false) 
 * z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
 
-**Basic Formulas**
-| Category | Examples                                                                                  |
-|----------|-------------------------------------------------------------------------------------------|
-| Maths    | Mod , Abs , Int , Subtotal , Sum , Sumproduct , Randbetween , Round , Roundup , Rounddown |
-| Logical  | IF  , AND , OR , NOT , True , False , Cell , IsError , IsBlank , IsText , IsNumber        |
-| Text     | Len , Text , Value , Find , Replace , Trim , Left , Mid , Right                           |
-| Dates    | Today , Weekday , Workday ,  Datevalue , Eomonth , Edate , Days360 , year    ,  Month     |
-| Lookup   | Lookup , HLookup , Vlookup , Choose , Match , Index , Offset , Indirect                   |
-| Finance  | PV  FV RATE NPER  , NPV XNPV  IRR XIRR MIRR                                               |
-| Finance  | PMT PPMT IPMT ISPMT CUMIPMT CUMPRINC                                             |
-| Finance  | DB DDB VDB SLN SYD NOMINAL EFFECT FVSCHEDULE                                             |
+
 
 **MS Excel**
 * Formulas , Chart , Dashboard , Statistics , Finance Modeling
@@ -251,65 +218,105 @@
 * working capital schedule 
 * equity debt drawdown fast modeling std
 
-## MS Office
-**MS Onenote**
-* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
-* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
-* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
-* Views , page setup , zoom , window , Table 
-* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
-* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
-* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
+## MS Excel
+**Charts**
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* [How to create multiple folder at once Using Excel and Batch file - YouTube](https://www.youtube.com/watch?v=ujvrWhDH7FM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
+* [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
+* [Top 30 Advanced Excel Tips and Tricks - YouTube](https://www.youtube.com/watch?v=Hj4PVFYhqhQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
+* [EAF #37 - Excel VBA Loop to Find Records Matching Search Criteria - YouTube](https://www.youtube.com/watch?v=QOxhRSCfHaw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=3)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=11)
+* [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
+* [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
+* [Excel select data - YouTube](https://www.youtube.com/watch?v=GBPLRthTsGc&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=15)
+* [⏱Do in 10sec - Combine Multiple Workbook Into Single Worksheet (NON-MACRO Solution) - YouTube](https://www.youtube.com/watch?v=wIFXqd0m4VY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=16)
+* [Learning Excel: Automatically Download Data from the Web - YouTube](https://www.youtube.com/watch?v=RCcEUpRNsXg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=21)
+* [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
+* [Excel for Investment Banking: VBA and How to Use It - YouTube](https://www.youtube.com/watch?v=VpY-v9Gn6YA&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=23)
+* [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
+* [Percent Application Working with GST PST DISCOUNT TIPS and Reverse Calculations - YouTube](https://www.youtube.com/watch?v=eYlrebch0oU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=36)
+* [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
+* [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
+* [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=8)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=9)
+* [Excel Tutorial - Cleaning Up Data with TRIM, PROPER, and Text to Columns - YouTube](https://www.youtube.com/watch?v=x78JR7XHTro&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=10)
+* [How to Copy Text from Browser to Excel - YouTube](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=9)
+* [Understanding the normal distribution - statistics help - YouTube](https://www.youtube.com/watch?v=mtH1fmUVkfE&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=9)
+* [Statistics 101: Population vs Sample Data - YouTube](https://www.youtube.com/watch?v=8X2xfwBP4uo&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=1)
+* [The Five Number Summary, Boxplots, and Outliers (1.6) - YouTube](https://www.youtube.com/watch?v=tpToLyZibKM&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=5)
+* [What is RStudio and Why Should You Download It? | R Tutorial 1.1 | MarinStatsLectures - YouTube](https://www.youtube.com/watch?v=riONFzJdXcs&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=7)
+* [Create a Basic Control Chart - YouTube](https://www.youtube.com/watch?v=os17KYZAnd0)
+* [Create Control Charts (X-Bar & R Chart) in Excel - YouTube](https://www.youtube.com/watch?v=krowVMzxecI)
+* [Interpretation of control charts SPC 7QC Tool - YouTube](https://www.youtube.com/watch?v=jBO-W8cKqLw)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=zQOafMG3Iq4)
+* [How To Calculate CAGR, IRR & XIRR on Excel Spreadsheet? - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=JD0ootg9JOE)
+* [Microsoft Excel Financial Functions - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-6ERqkxlcFY)
+* [Excel add ins : How to Make your own Excel Add-ins - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=t9MFnBpDHfA)
+* [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
+* [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
+* [Percentage increase and decrease - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=HlX3O9vDzlc)
+* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
+* [Calculate CAGR in Excel: Compound Annual Growth Rate formulas](https://www.ablebits.com/office-addins-blog/2016/08/03/calculate-cagr-excel-formulas/)
+* [500 Excel Formula Examples | Exceljet](https://exceljet.net/formulas)
+* [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
+* [Bell Curve in Excel | How To Make Bell Curve in Excel?](https://www.educba.com/bell-curve-in-excel/?source=leftnav)
+* [Bubble Chart in Excel (Examples) | How to Create Bubble Chart?](https://www.educba.com/bubble-chart-in-excel/)
+* [Control Charts in Excel | How to Create Control Charts in Excel?](https://www.educba.com/control-charts-in-excel/)
+* [Create Two-Variable Data Table in Excel (Step by Step Examples)](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Excel Easy: #1 Excel tutorial on the net](https://www.excel-easy.com/)
+* [Excel Formula List - Which formulas you must learn - 100+ examples](https://chandoo.org/wp/excel-formula-list/)
+* [Excel Functions - Easy Excel Tutorial](https://www.excel-easy.com/functions.html)
+* [Excel Functions List](https://www.excelfunctions.net/excel-functions-list.html)
+* [Excel Statistical Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)
+* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
+* [Free PowerPoint Tutorial at GCFGlobal](https://edu.gcfglobal.org/en/powerpoint/)
+* [How To Make Normal Distribution Graph in Excel? (With Examples)](https://www.educba.com/normal-distribution-graph-in-excel/?source=leftnav)
+* [Scatter Chart in Excel (Examples) | How To Create Scatter Chart in Excel?](https://www.educba.com/scatter-chart-in-excel/?source=leftnav)
+* [Microsoft Excel Tips, Tricks, and Tutorials - TeachExcel.com](https://www.teachexcel.com/excel-tutorial/#9)
+* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [Top 100 Excel Tips and TRICKS (Basic + Advanced) (Free PDF)](https://excelchamps.com/blog/tips/)
+* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
+* [18 ready-to-use VBA Codes that will save your day](https://yonkov.github.io/post/18-ready-to-use-vba-codes-that-will-save-your-day/)
 
-**MS Word**
-* Word Object Model :  Application - Document - Selection - Range - Bookmark
-* Basics
-> * Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
-> * Format text and para - Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower ,line & para spacing , borders & shading , styles A , find and replace formats , Clear All Formatting , 3 column format , Highlighting Tips
-> * Select , Copy and Paste Text in word document - word , para , page , Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
-> * Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
-> * Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
-> * custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
-> * pictures - crop and resize image , adjust image settings , text wrapping , screen capture 
-* Advanced
-> * Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
-> * page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer , Borders - Page and Table
-> * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents , Styles(APA , Chicago) , spelling grammar , readability stats , word count 
-> * Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
-> * **Templates - text replacement , create templates , quick parts - blocks , auto text** , Macros ,TOC Indexes
-> * **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
+## Links
+**Shortcuts**
+* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
+* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+* [yt xls](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+* [bks FinModeling](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
 
-**MS Powerpoint** 
-* Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
-* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
-* Align Middle Top Bottom , Distribute Horizontally Vertically
-* Control M = New Slide , Right Click Layout(pictures , title slide , tables , chart), Photos Layout resize
-* Custom Design Templates - slide masters title master , logo , custom bullet points
-* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
-* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes 
-* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
-* Smart art diagrams , Format painter , Eyedropper - Color Picker
-* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
-* [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
-* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
-* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [read web pages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=WL&index=5&pp=gAQBiAQB)
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
+**SME**
+* [tax guru xls fx](https://taxguru.in/finance/excel-formulas-shortcuts-bank-reconciliation-emi-calculation-pivot-tables.html)
+* [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
-**MS Project**
-* Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
-* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
-* View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
-* [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
+**Functions**
+* [xlsJet 350](https://exceljet.net/functions)
+* [xls fn](https://www.excelfunctions.net/excel-functions-list.html)
+* [xls easy fn](https://www.excel-easy.com/functions.html)
+* [xls function](https://excelx.com/formulas-functions/)
 
-**MS Outlook**
-* Basics : Email account , QAT , Ribbon 
-* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
-* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
-* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
-* Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
+**Stats**
+* [xls Stats fn](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
+* [xls Stats fn2](https://bettersolutions.com/excel/functions/statistical-category.htm) 
+* [wsj 2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
 
-**MS Teams**
-* TBD
+**Pivot**
+* [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
+
+**Tips**
+* [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
+* [xls tips300](https://excelchamps.com/guides/tips/)
+* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
+* [yt text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
+* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
+
+
 
