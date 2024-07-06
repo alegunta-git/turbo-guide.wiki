@@ -1,21 +1,125 @@
-## PDM Handson
-**Topics**
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+
+## SDLC 
+**IT Product Domain**
+* Google and Amazon whitepapers
+* Scalability : Sys Design , SRE , High Scalability 
+* Generative AI , ChatGPT
+* NLP , Machine Learning , AI , 
+* Big Data , Computer Vision
+* Search , Information Retrieval , ecommerce, SEO
+
+**IT Service Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom , Travel , Entertainment
+* Manufacturing , Supply Chain , Retail 
+* Energy , Oil and Gas
+
+**Devops , CICD**
+* ALM : JIRA , TFS
+* Unit Testing : Junit 
+* Test Automation  : Selenium , Playwright , Katalon
+* SCM : Github , Git 
+* Build : Maven  , CICD , Jenkins ,CI CD Cheat Sheet
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+* Monitoring : Nagios
+* End to end tracing : New relic
+
+**BSA**
+* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
+* Knowledge of Req patterns , Interfaces , Data modeling
+* Use cases , User Stories , User Guides , Diagrams ,
+* Cert : BABOK
+
+**RML Patterns**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
+
+**22 Visual models BSA**
+* Activity Diagram , Business Domain Model , Scope Model 
+* Data Flow , Data model ,Use Case , UI Wireframe
+* Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context 
+* Evaluation Criteria , Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Process Flow ,  Process Improvement Progress Report 
+* Navigation Map , Org Chart , Performance Report 
+
+
+**QA**
+* Test Plan , Test Scenarios  ,
+* Test Cases ( Functional/Negative/Regression )
+* Test Automation : Selenium , Playwright 
+* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+
+**Project Management**
+* Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
+* IT Project : Business case , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Sponsor , Stakeholders , Team , Budgets , Schedule , Scope , Project Plans , Objectives , Risk , Issues , Quality , Communication 
+* People : Skills , competency , Training , onboarding
+* Process : CMM , Six Sigma , QMS/SOP documentation 
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
+* Cert : PMP exam , PMBOK 
+* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+* Tools : MS Project , Excel , Onenote , JIRA , Planview
+
+**Devops and CICD**
+* AWS,CI and CD cheat sheet , Devops patterns , DASA Cert
+* Tools:maven jenkins github docker kubernetes ansible 
+* Env  : Dev/Test , Dev/QA/Prod Environment
+
+**Digital Marketing** 
+* G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+
+**Agile** 
+* Release Plan , MVP , MMF 
+* User Story Mapping : Themes - Features - Epics - User Stories - Tasks
+* Grooming : Backlog grooming (Product/Sprint) , User Stories (INVEST/Acceptance Criteria) ,
+* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up 
+* Sprint Retro : www/wci,Mad Sad Glad , radial graph
+* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
+* Process :  Kanban , Lean , LESS ,SAFE  
+* Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment 
+* Technical Debt  ,TDD , BDD , FDD 
+* Cert exam : CSM Qs, CSPO qs, SAFE Qs 
+
+**JIRA**
+* Basics , jql , JIRA admin 
+
+**Job Aids**
+* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials
+* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
+* QA : test cases , automation test suite 
+* SCM : Devops patterns  
+* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+* Code : Design patterns , PR review comments 
+* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
+
+**Agile**
+* Agile : CSM , CSPO , SAFE                 
+* JIRA :  basics , jql , admin              
+* Devops :github , maven , jenkins , docker 
+
+**PDM Handson**
 * Patterns : UI Patterns , DB models
 * Amazon : Press Release , FAQ 
 * UX : UX , IA , Wireframes
 * Tools : Prd Roadmap , Prd Spec
 * Users : U Persona , user journey
 
-**PDM**
-* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+## Links
 
-**UI patterns**
+**UI**
 * [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
-
-**UI components**
 * [ui patterns list](https://design.mindsphere.io/patterns/button.html)
 * [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
 
@@ -30,7 +134,6 @@
 * [web design guidelines](https://designsystem.digital.gov/)
 * [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 * [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
-
 
 **Db models**
 * [DB design UML](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php)
@@ -51,8 +154,8 @@
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
-
 **IA**
+* TBD 
 
 **Wireframes**
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
@@ -65,18 +168,11 @@
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
 
 ## BSA Links
-**BSA Blogs**
 * [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
 * [bsa blog](https://aoteastudios.com/blog/)
-
-**Techniques**
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 * [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-
-**glossary/domain**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
 
 **Testing**
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
@@ -85,6 +181,8 @@
 * [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
 
 **Glossary**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
 * [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
 * [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
@@ -132,8 +230,6 @@
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
 * [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
 * [Job portals](https://www.keka.com/best-job-portals-in-india)
-
-
 
 
 ## PDM Tech
@@ -381,22 +477,12 @@
 * [yt complex queries](https://www.youtube.com/watch?v=Bbvl9PqCePA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=54&pp=gAQBiAQB)
 
 ## Devops
-**Concepts**
 * [Devops trg](https://www.devopsschool.com/courses/)
 * [gh Awesome Devops](https://github.com/wmariuss/awesome-devops)
-
-**github**
 * [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
-
-**Ansible**
 * [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
-
-**Docker**
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
-
-**SRE**
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
-
 
 ## Exam Prep
 **CSM** 
@@ -414,14 +500,9 @@
 * [PO Anti Patterns](https://www.linkedin.com/pulse/product-owner-interview-guide-po-anti-patterns-stefan-wolpers/)
 * [PO Games](https://www.slideshare.net/IsecIndia/at-pune-2014rahul-sudame-innovation-games-for-product-owners)
 * https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/
-
-**SAFE** 
 * https://umarani.com/how-pass-leading-safe-40-exam)
 * https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
-
-**Lean**
+* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
-**aws**
-* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 
