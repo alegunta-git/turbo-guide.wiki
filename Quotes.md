@@ -16,6 +16,30 @@
 * Pro-cons-Fixes | Sorting/Chronologies/Timelines | Causal Flow Diagram 
 * The Matrix , Scenario/Probability tree
 
+## Tech tips
+**Browser**
+* Browser : Ctrl K(Search) | windows cmd glass(Search) | Blog 101 titles(Search content)
+* Workspace  use tabs (do Left Right cmp) , xls : Arrange All Windows 
+* learn and use browser extension
+* Use gcal(web based calendar as tickler file/reminders)
+
+**search and CSE**
+* Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt 
+* Learn ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
+
+**Windows**
+* use text file(todo.txt) / xls weekly calendar
+* win : learn cmd names -> win R | use Right click of mouse 
+* MS OFC Apps : learn shortcut keys for freq used operations , Quick access toolbar pin it , 
+* Work : quick logger script vbs , Trello/Bring the milk app ,Todoist / g keep 
+* image tips ( best shot , portrait/landscape , crop , resize , compress , *jpg to pdf ) , send to ms outlook (shrink size)
+
+**email**
+* emails : short , cut to the chase , use headers Q FYI Req , Summary First / Details Body/ Data Appendix  
+* gmail : canned responses , outlook : templates , boiler plate writeup , checklists , 
+
+
+
 ## GTD
 **Gurus**
 * GTD - David Allen , Monthly/Weekly/Daily Todos , Categories : Errands,Daily Work, Maintenance , Reminder - Tickler(CF), Travel Plans
