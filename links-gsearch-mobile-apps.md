@@ -1,3 +1,51 @@
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| G Search   | SEO Queries , Custom Search Engines                     |
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| G Cal      | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     |                                                         |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| Good Reads | Reading List         |
+
+**T20 web sites**
+* Search : Google
+* Video : Youtube
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* IM : Whatsapp , Telegram
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* Jobs :  Linkedin
+* Social : Facebook , Twitter , Tiktok 
+* Tools :  Openai , Ms 365 sharepoint outlook , Discord
+
+**Web Apps**
+| Category      | Websites                                                     |
+|---------------|--------------------------------------------------------------|
+| Social Media  | Facebook , Twitter , Tik Tok                                 |
+| Image Search  | Instagram , Pinterest                                        |
+| Video Search  | Youtube                                                      |
+| Web Search	| Google , Bing , Duck Duck go                              |
+| Movie Search	| IMDB                                                        |
+| ecommerce     | Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,      |
+|               | Best Buy , Ikea , Home Depot ,                               |
+|               | Zara , Costco , nike , etsy , starbucks , lowes              |
+| Portal        | Yahoo , MSN , Wordpress , Blogspot                           |
+| News          | G news , g fin ,  nytimes , cnn , bbc                        |
+|               | Eenadu , toi , economic times ,abn                           |
+| Sports        | espn cric , nba , premier league , formula 1 , ipl ,  nfl    |
+| Jobs          | Linked In , Indeed , Naukri                                  |
+| Finance	      | Zerodha , moneycontrol , valueresearch ,fin yahoo , screener |
+| Edu           | MIT , Udemy , Coursera , Stanford                            |
+|               | Citehr , ScrumAlliance , Github wiki pages                   |
+| Travel        | MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus             |
+| 	             | Airbnb , Expedia                                             |
+| Maps          | G Maps                                                       |
+| Storage       | G Drive , Dropbox , Onedrive                                 |
+| Email         | Gmail ,Outlook , Omegle                                      |
+| Products      | Apple , Microsoft , Samsung , Oracle                         |
+
 
 ## G Search
 **ddg bangs tutorial**
