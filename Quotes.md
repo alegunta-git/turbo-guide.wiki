@@ -32,10 +32,68 @@
 * For doing something 3rd time - automate task
 * 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
 * Kaizen , Wabi sabi , Lean Thinking (Min Waste) 
-
-**Declutterings**
 * Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First.,, Ask Yourself If It Sparks Joy
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
+
+
+## Finance
+**Finance**
+* Charles Munger's Latticework of Mental Models 
+* Behavioral finance : Sunk cost fallacy , Opportunity cost
+
+**Topics**
+* Income tax
+* JAIIB (basics ,adv)
+* NISM (IA , RA , MF)
+* ETW : qs , yt case study 
+* NCFM(MF,Eq),  CFP , P Fin India , P Fin USA - on hold
+* masters : WB , PL , Dr Alexander
+
+**Investments**
+* E Fund : E Fund
+* Insurance : Life Insurance , Health Ins ,2w / 4w Ins
+* Debt : FD , RD 
+* Debt : EPF , PPF , POMIS , NSC
+* Others : real estate , gold
+* MF/Equity : SIP , ELSS ,Stocks
+* Plans : Tax Planning , Inv Planning  , Est Planning  , Will    
+
+**Ratios**
+* Benjamin Franklin says: "An investment in knowledge pays the best interest".
+* Savings Ratio = Savings / Gross Income , FG : targeting a 20% savings rate,
+* 50/30/20 : monthly income is Rs. 50,000, saving 10000
+* Debt to income ratio : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30%
+* Maintain a debt-to-income ratio below 30% (considered favourable by lenders difficult to get a loan DTI > 40%.
+* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
+* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
+* 100 – age equity investment rule
+* 10X life insurance rule , 10 time annual income 
+
+
+## Study
+**Book reading**
+* (1)!read e2e (2)Backlog - MUST/Reference/Information (3) look for key points /summaries/diagrams
+* Quit More Books ,  Choose Books You Can Use Instantly , Create Searchable Notes , reading tracker 
+* Evernote( Audiobook , kindle hl ebook , clippings , book summaries , print) , Read It Twice
+* Combine Knowledge Trees , Write short summary (main ideas ,key takeaways)
+
+**Notetaking**
+* Rich multimedia notes (evernote/notion) , links (github wiki)  
+* Digital notes  : Photo recipe , Restaurant menu , Wish list , to research ,urls ,
+* Digital notes : store hours , to visit , store hours , home inventory ( s no) 
+* note taking - record and summarize  (use onenote) , cornell (Cue/notes/summaries) ,g voice notes (mic) , g lens 
+
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
 
 
 ## Management
@@ -65,34 +123,3 @@
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
 * Dont over engineer , Reduce operational burden , 
 * Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
-
-## Finance
-**Finance**
-* Charles Munger's Latticework of Mental Models 
-* Behavioral finance : Sunk cost fallacy , Opportunity cost
-
-## Study
-**Book reading**
-* (1)!read e2e (2)Backlog - MUST/Reference/Information (3) look for key points /summaries/diagrams
-* Quit More Books ,  Choose Books You Can Use Instantly , Create Searchable Notes , reading tracker 
-* Evernote( Audiobook , kindle hl ebook , clippings , book summaries , print) , Read It Twice
-* Combine Knowledge Trees , Write short summary (main ideas ,key takeaways)
-
-**Notetaking**
-* Rich multimedia notes (evernote/notion) , links (github wiki)  
-* Digital notes  : Photo recipe , Restaurant menu , Wish list , to research ,urls ,
-* Digital notes : store hours , to visit , store hours , home inventory ( s no) 
-* note taking - record and summarize  (use onenote) , cornell (Cue/notes/summaries) ,g voice notes (mic) , g lens 
-
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
-
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
-
