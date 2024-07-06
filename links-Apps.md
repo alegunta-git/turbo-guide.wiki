@@ -1,24 +1,3 @@
-**Browser**
-* Browser : Ctrl K(Search) | windows cmd glass(Search) | Blog 101 titles(Search content)
-* Workspace  use tabs (do Left Right cmp) , xls : Arrange All Windows 
-* learn and use browser extension
-* Use gcal(web based calendar as tickler file/reminders)
-
-**search and CSE**
-* Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt 
-* Learn ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
-
-**Windows**
-* use text file(todo.txt) / xls weekly calendar
-* win : learn cmd names -> win R | use Right click of mouse 
-* MS OFC Apps : learn shortcut keys for freq used operations , Quick access toolbar pin it , 
-* Work : quick logger script vbs , Trello/Bring the milk app ,Todoist / g keep 
-* image tips ( best shot , portrait/landscape , crop , resize , compress , *jpg to pdf ) , send to ms outlook (shrink size)
-
-**email**
-* emails : short , cut to the chase , use headers Q FYI Req , Summary First / Details Body/ Data Appendix  
-* gmail : canned responses , outlook : templates , boiler plate writeup , checklists , 
-
 **Virtual Assitant**
 * [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
 * [5 apps](https://www.zdnet.com/home-and-office/the-5-tech-gadgets-i-never-hike-without/)
@@ -324,7 +303,7 @@
 * [How to create multiple folder at once Using Excel and Batch file - YouTube](https://www.youtube.com/watch?v=ujvrWhDH7FM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
 * [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
 * [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
-* [☑️ Top 30 Advanced Excel Tips and Tricks - YouTube](https://www.youtube.com/watch?v=Hj4PVFYhqhQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
+* [Top 30 Advanced Excel Tips and Tricks - YouTube](https://www.youtube.com/watch?v=Hj4PVFYhqhQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
 * [EAF #37 - Excel VBA Loop to Find Records Matching Search Criteria - YouTube](https://www.youtube.com/watch?v=QOxhRSCfHaw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=3)
 * [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=11)
 * [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
@@ -349,7 +328,7 @@
 * [What is RStudio and Why Should You Download It? | R Tutorial 1.1 | MarinStatsLectures - YouTube](https://www.youtube.com/watch?v=riONFzJdXcs&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=7)
 * [Create a Basic Control Chart - YouTube](https://www.youtube.com/watch?v=os17KYZAnd0)
 * [Create Control Charts (X-Bar & R Chart) in Excel - YouTube](https://www.youtube.com/watch?v=krowVMzxecI)
-* [Interpretation of control charts I How to interpret control charts I control charts I SPC | 7QC Tool - YouTube](https://www.youtube.com/watch?v=jBO-W8cKqLw)
+* [Interpretation of control charts SPC 7QC Tool - YouTube](https://www.youtube.com/watch?v=jBO-W8cKqLw)
 * [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=zQOafMG3Iq4)
 * [How To Calculate CAGR, IRR & XIRR on Excel Spreadsheet? - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=JD0ootg9JOE)
 * [Microsoft Excel Financial Functions - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-6ERqkxlcFY)
