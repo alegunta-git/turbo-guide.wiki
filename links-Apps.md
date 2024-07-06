@@ -1,11 +1,10 @@
-**Virtual Assitant**
-* [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
-* [5 apps](https://www.zdnet.com/home-and-office/the-5-tech-gadgets-i-never-hike-without/)
-* [basics of Web research](https://youtu.be/wuflwXM0NlU?si=jYsAWdU6ygMMEqti)
-* [erin booth g search](https://youtu.be/Bp1AdmiMHn4?si=tcEosYL967zoEJF_)
-* [web scraping tut](https://youtu.be/aClnnoQK9G0?si=b7uZ7v3GW66-toYS)
+## Notetaking
+**evernote**
+* [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
+* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
+* [Evernote 5 for Mac - An Overview of the New Interface - YouTube](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
+* [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
 
-## MS onenote
 **onenote**
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
@@ -19,117 +18,6 @@
 * [a complete digital organization system for uni: OneNote + Todoist + notebook | get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
-
-**evernote**
-* [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
-* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
-* [Evernote 5 for Mac - An Overview of the New Interface - YouTube](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
-* [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
-
-## MS Powerpoint
-**basics**
-* [yt gcf ppt](https://www.youtube.com/playlist?list=PLpQQipWcxwt_KvhjMTsADzon_GY_vBGRL)
-* [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
-
-**tips**
-* [yt ppt 30tips](https://www.youtube.com/watch?v=0GW4vT7d3nc&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
-* [yt 8 tips](https://www.youtube.com/watch?v=-Ab-HYN0WUo&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
-
-**Mckinsey Deck**
-* [Mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
-* [30 mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
-* [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
-
-**yt SME playlist**
-* [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
-* [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
-* [yt pl DanGaletta](https://www.youtube.com/@DanGalletta/playlists)
-* [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
-* [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
-
-## MS word
-* [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4)
-* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
-* [How to Combine Multiple Word File to Single One - YouTube](https://www.youtube.com/watch?v=TWVW3tZR0l0&list=WL&index=30)
-* [How to copy and paste table retaining the style and format in word 2016 - YouTube](https://www.youtube.com/watch?v=YL_XDKCGK0o&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=36)
-* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=4)
-* [How to merge two or more word documents into one document - YouTube](https://www.youtube.com/watch?v=Yzl9GKhZLSI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=6)
-* [Create an attractive article in Microsoft Word 2010 - YouTube](https://www.youtube.com/watch?v=Pouh8iOmsmY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=7)
-* [How to copy and paste table retaining the style and format in word 2016 - YouTube](https://www.youtube.com/watch?v=YL_XDKCGK0o&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=8)
-* [Five useful MS Word tricks (MS word tips #1) - YouTube](https://www.youtube.com/watch?v=KJ2_2_xiIic&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=10)
-* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=24)
-* [Mark Up Screenshots with MS Word - YouTube](https://www.youtube.com/watch?v=R5r9OHgBN6U&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=19)
-* [How to Combine Multiple Word Documents into One Document | Merge Word Documents - YouTube](https://www.youtube.com/watch?v=SnKE3SR7dYs&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=18)
-* [Shortcut key to Delete Many Words at One time in MS Word - YouTube](https://www.youtube.com/watch?v=mi4gsb1wvdI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=25)
-* [MS Word Skills - Document Formatting Skills & Hacks - YouTube](https://www.youtube.com/watch?v=Ss2lPz7m0GY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=26)
-* [Learn Hidden Microsoft Word Tricks to Become 4x Faster At Work! - YouTube](https://www.youtube.com/watch?v=Pf_VWc34IyE&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=28)
-* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
-* [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
-* [How to Create 'Frequently Asked Questions' Documents using Microsoft Word Custom Styles - YouTube](https://www.youtube.com/watch?v=5PGb12t8_vo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=3)
-* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=4)
-* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=5)
-* [How to merge two or more word documents into one document - YouTube](https://www.youtube.com/watch?v=Yzl9GKhZLSI&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=5)
-* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=6)
-* [MS Word Standard Page Setup for Project, Seminar, Thesis, Assignment - YouTube](https://www.youtube.com/watch?v=XiOzTTXB9kk&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=13)
-* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=7)
-* [Affordance Comparison: Microsoft OneNote and Google Keep - YouTube](https://www.youtube.com/watch?v=D3MM1kjyCx0)
-
-## MS Outlook
-* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
-
-## MS Project
-
-## Utils
-**MS paint**
-* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
-* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
-* [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
-* [Tech Support: How to crop a Photo in Microsoft Paint - YouTube](https://www.youtube.com/watch?v=U0xEoBBBZZ0&list=WL&index=20)
-
-**Images**
-* [How to Use the Snipping Tool in Windows to Take Screenshots](https://www.howtogeek.com/207754/how-to-use-the-snipping-tool-in-windows-to-take-screenshots/)
-* [How to Screenshot on Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/)
-* [How to Use Greenshot for Windows - YouTube](https://www.youtube.com/watch?v=j45VKCrNYBE)
-* [5 Ways || How to Take a Screen Shot on Computer and Laptop Telugu || Computersadda.com - YouTube](https://www.youtube.com/watch?v=InW_AXV8Dc4&list=WL&index=22)
-* [Take a Screenshot of a Drop Down Menu - Windows Snipping Tool AND Snip & Sketch - YouTube](https://www.youtube.com/watch?v=qFa7Dpwm89M&list=WL&index=18)
-* [How to take Screenshot of Drop-Down Menu or Popup in Windows 10 Easy (Working 2019-2020) - YouTube](https://www.youtube.com/watch?v=pfCM45iXvaI&list=WL&index=24)
-* [How to Copy and Paste Pictures from Google - YouTube](https://www.youtube.com/watch?v=Q9X0bZ76avQ&list=WL&index=10)
-* [How to quickly resize multiple images in Windows - YouTube](https://www.youtube.com/watch?v=19GbI6oFrW0&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
-* [Use Greenshot for Taking Screenshots and Picture Editing on Windows - YouTube](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
-* [Batch Rotate Photos with Actions for Windows - YouTube](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
-
-**notepad++**
-* [words - Replace new lines with a comma delimiter with Notepad++? - Stack Overflow](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
-* [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
-* [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
-* [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
-* [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
-* [Is there a keyboard shortcut to select the entire current line in Notepad++? - Super User](https://superuser.com/questions/947296/is-there-a-keyboard-shortcut-to-select-the-entire-current-line-in-notepad)
-* [How to Add Firefox and Google Chrome Web browser in Notepad++ on Windows 10? - YouTube](https://www.youtube.com/watch?v=neUPiV2DiA8)
-* [Tips and Tricks in Notepad++ - Perficient Blogs](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
-* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
-* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
-* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
-* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
-* [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
-* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
-
-
-**data journalism**
-* [ data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
-
-**AdobeReader/pdf**
-* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
-* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
-* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
-* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
-* [How do I change the highlighter color in Adobe Acrobat Reader DC permanently? - Stack Overflow](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
-* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
-* [Learning Faster – Automatically Extract Highlighted Text from PDF Documents – Eric Blue's Digital Home](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
-* [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
-* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
-* [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
-* Tips
 
 
 ## Windows
@@ -202,7 +90,50 @@
 * [Moving Files - Mac - YouTube](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=WL&index=5)
 * [200 Mac Tips And Tricks - YouTube](https://www.youtube.com/watch?v=cnfBR8mugfE&list=WL&index=11)
 
+## MS word
+* [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
+* [How to Combine Multiple Word File to Single One - YouTube](https://www.youtube.com/watch?v=TWVW3tZR0l0&list=WL&index=30)
+* [How to copy and paste table retaining the style and format in word 2016 - YouTube](https://www.youtube.com/watch?v=YL_XDKCGK0o&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=36)
+* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=4)
+* [How to merge two or more word documents into one document - YouTube](https://www.youtube.com/watch?v=Yzl9GKhZLSI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=6)
+* [Create an attractive article in Microsoft Word 2010 - YouTube](https://www.youtube.com/watch?v=Pouh8iOmsmY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=7)
+* [How to copy and paste table retaining the style and format in word 2016 - YouTube](https://www.youtube.com/watch?v=YL_XDKCGK0o&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=8)
+* [Five useful MS Word tricks (MS word tips #1) - YouTube](https://www.youtube.com/watch?v=KJ2_2_xiIic&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=10)
+* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=24)
+* [Mark Up Screenshots with MS Word - YouTube](https://www.youtube.com/watch?v=R5r9OHgBN6U&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=19)
+* [How to Combine Multiple Word Documents into One Document | Merge Word Documents - YouTube](https://www.youtube.com/watch?v=SnKE3SR7dYs&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=18)
+* [Shortcut key to Delete Many Words at One time in MS Word - YouTube](https://www.youtube.com/watch?v=mi4gsb1wvdI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=25)
+* [MS Word Skills - Document Formatting Skills & Hacks - YouTube](https://www.youtube.com/watch?v=Ss2lPz7m0GY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=26)
+* [Learn Hidden Microsoft Word Tricks to Become 4x Faster At Work! - YouTube](https://www.youtube.com/watch?v=Pf_VWc34IyE&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=28)
+* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
+* [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
+* [How to Create 'Frequently Asked Questions' Documents using Microsoft Word Custom Styles - YouTube](https://www.youtube.com/watch?v=5PGb12t8_vo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=3)
+* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=4)
+* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=5)
+* [How to merge two or more word documents into one document - YouTube](https://www.youtube.com/watch?v=Yzl9GKhZLSI&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=5)
+* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=6)
+* [MS Word Standard Page Setup for Project, Seminar, Thesis, Assignment - YouTube](https://www.youtube.com/watch?v=XiOzTTXB9kk&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=13)
+* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=7)
+* [Affordance Comparison: Microsoft OneNote and Google Keep - YouTube](https://www.youtube.com/watch?v=D3MM1kjyCx0)
+
+## MS Outlook
+* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
+
+## MS Project
+
+
 ## MS PPT
+
+**basics**
+* [yt gcf ppt](https://www.youtube.com/playlist?list=PLpQQipWcxwt_KvhjMTsADzon_GY_vBGRL)
+* [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
+
+**tips**
+* [yt ppt 30tips](https://www.youtube.com/watch?v=0GW4vT7d3nc&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
+* [yt 8 tips](https://www.youtube.com/watch?v=-Ab-HYN0WUo&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
+
+**Tips**
 * [Advanced PowerPoint Skills Demo - YouTube](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=9)
 * [How to Convert Text to Shapes in PowerPoint - YouTube](https://www.youtube.com/watch?v=MRN_FFIDDIo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=20)
 * [14 Basic PowerPoint Hacks From a Former Strategy Consultant - YouTube](https://www.youtube.com/watch?v=LC_xsbIHg-4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=17)
@@ -274,7 +205,18 @@
 * [Human Resource Consulting PowerPoint Presentation Slides - YouTube](https://www.youtube.com/watch?v=lGV7bV1QHEA&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=22)
 * [HOW TO WRITE ACTION TITLES - Action Titles for PowerPoint management presentations (consulting) - YouTube](https://www.youtube.com/watch?v=rSk11YqnXoc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=23)
 
-**Consultant**
+## Yt Consultant Deck
+**yt SME playlist**
+* [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
+* [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
+* [yt pl DanGaletta](https://www.youtube.com/@DanGalletta/playlists)
+* [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
+* [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
+
+**Mckinsey Deck**
+* [Mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
+* [30 mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
+* [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
 * [Flash Report #2 - YouTube](https://www.youtube.com/watch?v=30Otkai_QB4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=3)
 * [How To Use Visual Notes To Prepare For An Interview - YouTube](https://www.youtube.com/watch?v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
 * [Management Consulting Presentation – examples of slides from consulting projects - YouTube](https://www.youtube.com/watch?v=HbvWY2-Oi7E&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=5)
@@ -360,159 +302,54 @@
 * [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
 * [18 ready-to-use VBA Codes that will save your day](https://yonkov.github.io/post/18-ready-to-use-vba-codes-that-will-save-your-day/)
 
-* Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
-## AI Tools
-**chatgpt**
-* [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
-* [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
-* AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
-* https://timesofindia.indiatimes.com/education/web-stories/10-ai-tech-hacks-to-boost-your-college-performance/photostory/110944992.cms 
-* Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
+## Utils
+**MS paint**
+* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
+* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
+* [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
+* [Tech Support: How to crop a Photo in Microsoft Paint - YouTube](https://www.youtube.com/watch?v=U0xEoBBBZZ0&list=WL&index=20)
 
-## SocialMedia Apps
-* [yt Social Nw](https://www.youtube.com/@howtechweb/playlists)
-* Facebook
-* [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
-* TikTok
-* Instagram
-* [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* SnapChat
+**Images**
+* [How to Use the Snipping Tool in Windows to Take Screenshots](https://www.howtogeek.com/207754/how-to-use-the-snipping-tool-in-windows-to-take-screenshots/)
+* [How to Screenshot on Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/)
+* [How to Use Greenshot for Windows - YouTube](https://www.youtube.com/watch?v=j45VKCrNYBE)
+* [5 Ways || How to Take a Screen Shot on Computer and Laptop Telugu || Computersadda.com - YouTube](https://www.youtube.com/watch?v=InW_AXV8Dc4&list=WL&index=22)
+* [Take a Screenshot of a Drop Down Menu - Windows Snipping Tool AND Snip & Sketch - YouTube](https://www.youtube.com/watch?v=qFa7Dpwm89M&list=WL&index=18)
+* [How to take Screenshot of Drop-Down Menu or Popup in Windows 10 Easy (Working 2019-2020) - YouTube](https://www.youtube.com/watch?v=pfCM45iXvaI&list=WL&index=24)
+* [How to Copy and Paste Pictures from Google - YouTube](https://www.youtube.com/watch?v=Q9X0bZ76avQ&list=WL&index=10)
+* [How to quickly resize multiple images in Windows - YouTube](https://www.youtube.com/watch?v=19GbI6oFrW0&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
+* [Use Greenshot for Taking Screenshots and Picture Editing on Windows - YouTube](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
+* [Batch Rotate Photos with Actions for Windows - YouTube](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
 
-## Enterprise Apps
-* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
-* [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
-* [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
-
-**Samsung Native Apps**
-* Contacts , Phone , Messages , Calendar , Calculator
-* File Explorer ,  Clock /Timer/Alarm ,  Camera ,  Gallery ,  Video 
-* VoiceRecorder , Settings
-* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
-
-**Bill Payment**
-* Paytm
-* PhonePe
-* AmazonPay
-* MyGate
-
-**Instant Messaging WhatsApp**
-* [yt Whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
-* [WA Tips](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
-* [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
-* [The 12 Best WhatsApp Tricks and Tips in 2022](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
-* [How to use WhatsApp: A step-by-step beginner's guide - Android Authority](https://www.androidauthority.com/how-to-use-whatsapp-1097088/)
-* [How to share PowerPoint Presentation on Whatsapp through Laptop/Computer in Hindi - YouTube](https://www.youtube.com/watch?v=-1yXbX1u8jY&list=WL&index=26)
-* Telegram
-* Zoom
-* FB Messenger
-
-**QA**
-* [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
-* [yt Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* Quora
-* StackOverflow
-* Medium
-* Slideshare                                                                                                          
-
-**Streaming**
-* Youtube 
-* [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
-* Disney+Hotstar
-* Jiocinema
-* [yt Amz Primemovies](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-
-**Music**
-* Spotify
-* YT music
-* SoundCloud
-* Amazon Music
-
-**Jobs**
-* Naukri
-* Linkedin
-* Indeed
-
-**Meals**
-* Zomato
-* Swiggy
-* McDonalds
-* Ubereats 
-* Starbucks
-* Grab , Foodpanda                                        
-
-**Grocery Shopping**
-* BigBasket
-* Blinkit 
-* Supr
-* DailyNinja
-
-**Shopping**
-* [yt buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
-* etsy
-* Flipart
-* Myntra 
-* Lazada
-* Walmart                                 
-
-**Mobile**
-* Jio
-* Airtel
-
-**Travel**
-* Ola
-* Uber
-* Rapido
-* Where is my Train , 
-* G Maps 
-* Airbnb
-* FlightRadar24 
-* Redbus
-
-**Others**
-* VLC
-* Litphoto
-* Truecaller
-* JustDial
-* AllRecipes
-* Porter
-* booking.com 
-* ReadEra
-* 1mgapp 
-* Practo
-* Urbanclap
-* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
-
-**Howto**
-* [[Hindi] WhatsApp tutorial for Beginners part 1 (All tips and tricks about WhatsApp) - YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
-* [Bypass Quora login like a Pro l Quora Best Tip - YouTube](https://www.youtube.com/watch?v=6dLvjxliEwE&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
-* [E-Learning | How to make video using Power point presentation, with Audio. (2020) - YouTube](https://www.youtube.com/watch?v=PWGT5-kELKQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-* [Evernote 5 for Mac - An Overview of the New Interface - YouTube](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
-* [Five minutes Reddit class for absolute beginners - YouTube](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
-* [How to buy cheap BOOKS in India?📚[Best websites to buy books online💻] Wisewithgrace✨ - YouTube](https://www.youtube.com/watch?v=XcoTM9WKltg&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
-* [How to Buy On Amazon (really easy) - YouTube](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=10)
-* [How to clone a website - YouTube](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
-* [How to Convert Scanned Image to Editable Text without using any software - YouTube](https://www.youtube.com/watch?v=O9nfRXDrwA4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=14)
-* [How to create a Microsoft Account? - YouTube](https://www.youtube.com/watch?v=68jGI6aXKfI&list=WL&index=16)
-* [How to Deregister Amazon Device - YouTube](https://www.youtube.com/watch?v=moZIhH-9Pqw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=8)
-* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
-* [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
-* [How to make Teaching Videos at home | How I record my videos | My Youtube Setup Tour (in Hindi) - YouTube](https://www.youtube.com/watch?v=G3AMepxb5us&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
-* [How to move Pins to another board on Pinterest™ - YouTube](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
-* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
-* [How To Read A Paper Quickly & Effectively | Easy Research Reading Technique - YouTube](https://www.youtube.com/watch?v=Gv5ku0eoY6k)
-* [How to Search Movies & Series on Amazon Prime Video - YouTube](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=13)
-* [How to Search on Wikipedia - YouTube](https://www.youtube.com/watch?v=K6IlAwaC8dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
-* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
-* [How to Use Indeed - 10 Ways to Use Indeed Like a Pro - YouTube](https://www.youtube.com/watch?v=1qzEIU8A-6A)
-* [How to Use Netflix | Netflix Guide Part 2 - YouTube](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=20)
-* [HOW TO USE PINTEREST FOR BUSINESS! MY 7 STEP STRATEGY - YouTube](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=5)
-* [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
-* [How to Use Wikipedia - YouTube](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=4)
-* [Indeed resume search techniques - YouTube](https://www.youtube.com/watch?v=pQ7q8EvPxmY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
-* [Part 1: A Quick Intro to Wolfram|Alpha by Stephen Wolfram (low res) - YouTube](https://www.youtube.com/watch?v=iYUGqX-qO_8&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
-* [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
-* [Using Twitter](https://help.twitter.com/en/using-twitter)
+**notepad++**
+* [words - Replace new lines with a comma delimiter with Notepad++? - Stack Overflow](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+* [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
+* [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
+* [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
+* [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
+* [Is there a keyboard shortcut to select the entire current line in Notepad++? - Super User](https://superuser.com/questions/947296/is-there-a-keyboard-shortcut-to-select-the-entire-current-line-in-notepad)
+* [How to Add Firefox and Google Chrome Web browser in Notepad++ on Windows 10? - YouTube](https://www.youtube.com/watch?v=neUPiV2DiA8)
+* [Tips and Tricks in Notepad++ - Perficient Blogs](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
+* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
+* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
+* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
+* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
+* [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
+* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
 
 
+**data journalism**
+* [ data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
+
+**AdobeReader/pdf**
+* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
+* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
+* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
+* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
+* [How do I change the highlighter color in Adobe Acrobat Reader DC permanently? - Stack Overflow](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
+* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
+* [Learning Faster – Automatically Extract Highlighted Text from PDF Documents – Eric Blue's Digital Home](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
+* [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
+* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
+* [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
