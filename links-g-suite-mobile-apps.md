@@ -8,6 +8,7 @@
 * Jobs :  Linkedin
 * Social : Facebook , Twitter , Tiktok 
 * Tools :  Openai , Ms 365 sharepoint outlook , Discord
+* Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
 
 **Web Apps**
 | Category      | Websites                                                     |
@@ -74,9 +75,11 @@
 * [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
 * [G Seo](https://developers.google.com/search/docs)
 * [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
 * [g sheets](https://support.google.com/a/users/answer/9282959)
+
+**SC keys**
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 
 **Chrome Browser**
 * [11ways rt click Chrome](https://www.webnots.com/11-ways-to-use-right-click-context-menu-in-google-chrome/)
@@ -144,8 +147,6 @@
 * [9 Microsoft Edge Features Chrome Doesn't Have (...yet) - YouTube](https://www.youtube.com/watch?v=-O-10X-HFB0)
 * [Highlight Text In PDF Document Using Edge Browser In Windows 10 - YouTube](https://www.youtube.com/watch?v=u1-wYKnhoNA)
 * [Notepad Tutorial - Lesson 9 - Search with Bing - YouTube](https://www.youtube.com/watch?v=CjYpiEY1IwU)
-
-**Brave Browser**
 * [yt vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
 **youtube**
@@ -245,20 +246,9 @@
 * [How to Make a Newspaper on Google Docs](https://www.youtube.com/watch?v=P0sAnr2GaY8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=5)
 
 **google Sheets**
-* [g s basic](https://www.youtube.com/watch?v=_UWPaPer1MY&list=WL&index=10&pp=gAQBiAQB)
-* [g s adv](https://www.youtube.com/watch?v=t0B0Tgz0b-0&list=WL&index=9&pp=gAQBiAQB)
+* [gs basic](https://www.youtube.com/watch?v=_UWPaPer1MY&list=WL&index=10&pp=gAQBiAQB)
+* [gs adv](https://www.youtube.com/watch?v=t0B0Tgz0b-0&list=WL&index=9&pp=gAQBiAQB)
 * [Google Sheets - Import Data from Another Sheet - Tutorial Part 1 - YouTube](https://www.youtube.com/watch?v=HnIqhnl1F2A)
-
-
-* Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
-
-**Virtual Assitant**
-* [must have tools VA](https://www.youtube.com/playlist?list=PLXZn0LsGhvKpICNZKQPy4dfLOVkIsPelL)
-* [5 apps](https://www.zdnet.com/home-and-office/the-5-tech-gadgets-i-never-hike-without/)
-* [basics of Web research](https://youtu.be/wuflwXM0NlU?si=jYsAWdU6ygMMEqti)
-* [erin booth g search](https://youtu.be/Bp1AdmiMHn4?si=tcEosYL967zoEJF_)
-* [web scraping tut](https://youtu.be/aClnnoQK9G0?si=b7uZ7v3GW66-toYS)
-
 
 ## AI Tools
 **chatgpt**
