@@ -21,11 +21,19 @@
 * [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
 * [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
-
-**PM**
 * [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
 * [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
+**Behavioral**
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+
+
+**PDM**
+* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
+* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
 **BSA Int Qs**
 * SOW , BRD , JAD , 
@@ -43,16 +51,6 @@
 * [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
 * [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 * [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-
-**PDM**
-* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
-* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
-
-
-**Behavioral**
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
-* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
