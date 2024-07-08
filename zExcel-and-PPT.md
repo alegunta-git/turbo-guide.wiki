@@ -219,9 +219,7 @@
 * working capital schedule 
 * equity debt drawdown fast modeling std
 
-## MS Excel
-
-## Links
+## xls Links
 **books**
 * [bks FinModeling](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
 
@@ -233,12 +231,10 @@
 * [How To Calculate CAGR, IRR & XIRR on Excel Spreadsheet? - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=JD0ootg9JOE)
 * [Excel Easy: #1 Excel tutorial on the net](https://www.excel-easy.com/)
 
-
 **Shortcuts**
 * [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
 * [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
 * [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
-
 
 **SME**
 * [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
