@@ -14,6 +14,19 @@
 * Manufacturing , Supply Chain , Retail 
 * Energy , Oil and Gas
 
+## Service Domain
+* Portal : PHP and Mysql book
+* ecomm : Magento User guide 
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+
+**Cloud AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+
 **Devops , CICD**
 * ALM : JIRA , TFS
 * Unit Testing : Junit 
@@ -342,7 +355,6 @@
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
-## Scalability
 **Scalability**
 * [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 * [High Scalability](http://highscalability.com/all-time-favorites/)
@@ -361,14 +373,10 @@
 
 
 ## Product Domain
-**Topics**
 * Search 
-* IR 
-* Machine Learing
-* NLP
-
-**IR**
 * [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
+* Machine Learning
+* NLP
 
 **Machine Learning**
 * [google ml course](https://developers.google.com/machine-learning)
@@ -384,21 +392,6 @@
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
 
 
-## Service Domain
-**Portal**
-* PHP and Mysql book
-
-**ecomm Magento**
-* Magento User guide
-* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
-
-**Cloud AWS**
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 
 
 
