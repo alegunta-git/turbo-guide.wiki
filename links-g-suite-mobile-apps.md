@@ -1,14 +1,3 @@
-**Google Tools**
-| Tool       | Work items                                              |
-|------------|---------------------------------------------------------|
-| G Search   | SEO Queries , Custom Search Engines                     |
-| Chrome     | Chrome URLs , Settings , History , Experiments          |
-| G Cal      | EPC Reminders                                           |
-| G Keep     | Short List of Tasks  , Reminders                        |
-| G Mail     |                                                         |
-| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
-| Good Reads | Reading List         |
-
 **T20 web sites**
 * Search : Google
 * Video : Youtube
@@ -46,7 +35,6 @@
 | Email         | Gmail ,Outlook , Omegle                                      |
 | Products      | Apple , Microsoft , Samsung , Oracle                         |
 
-
 ## Google Suite
 * Google Search
 * Chrome 
@@ -66,6 +54,17 @@
 * G docs , sheets , slides , sites
 * PlayStore
 * G Keyboard
+
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| G Search   | SEO Queries , Custom Search Engines                     |
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| G Cal      | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     |                                                         |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| Good Reads | Reading List         |
 
 ## Help Docs
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
