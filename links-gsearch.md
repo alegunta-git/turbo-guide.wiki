@@ -1,4 +1,4 @@
-## G Search
+## Blogs
 **101 blog titles**
 * Beginners guide , experts guide , 101 basics  , 101 courses 
 * beginners guide / intermediate guide / expert guide
@@ -22,6 +22,8 @@
 * fundamentals know / magic formula / lessons learned 
 * 100 most popular cross-platform free software
 
+
+## ddg search
 **DDG Bangs examples**
 * news ios 15 , password 8 , 5 para lorem
 * windows cheatsheet ,video easy recipes , life quotes
@@ -39,6 +41,17 @@
 * !ta trip advisor  , !expedia , !imdb ,
 * !li linkedin , !jobs !jobs software engineer 
 * !howtogeek windows 10 , !makeuseof Windows 10 , 
+
+
+
+**ddg**
+* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
+* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs... - YouTube](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
+* [DuckDuckGo Search Engine: Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
+* [DuckDuckGo Instant Answer IT Tools and Reference Search How To - YouTube](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+* [DuckDuckGo Search Engine Features, Tips and Tricks in Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
+
+
 
 **G Search Basics**
 * Check content on google news , web ,  images , shopping , videos [ sagittaria : web/news/shopping/videos/]
@@ -62,27 +75,7 @@
 * “list of + SEO + sites” , git “useful sites” , CRM + “top 10 resources” , Digital marketing + “recommended resources”
 * Keyword + "whitepapers" , "videos"  , "podcasts" , tools , articles , 
 
-**SERP**
-* Web Results : Organic Results , Featured Snippets , Sitelinks
-* Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
-* Vertical Integrations : Local Search Results , Images , News , Videos , Flights , Hotels , 
-* Vertical Integrations : Holiday Packages , Jobs , Events , Recipes , Podcasts
-* Knowledge Panel :  Container , Reviews , Streaming
-* Other results : Related Searches , People Also Ask , Search by Photos , People Also Search For , Knowledge Graph ,Questions and Answers
-* Other results : Movies , Twitter , Route Planner , Sport Results , Map , Stocks & Exchange Rates , Flight Info 
-* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
-* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
-* [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
-* [10 queries](https://learn.g2.com/types-of-search-queries)
-* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
-* [22 places content](https://www.searchenginejournal.com/content-marketing/places-to-share/)
 
-**CUSTOM SEARCH ENGINES/PSE**
-* w (wikipedia) firefly ( add w as keyword to search)
-* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
-* [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
-* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
-* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
 
 ## Adv Search
 **books**
@@ -255,12 +248,6 @@
 * [Top 46 SEO Interview Questions and Answers (2022)](https://career.guru99.com/top-35-seo-interview-questions/)
 * [The MARION Digital Marketing Blog - MARION Marketing 2](https://www.marion.com/marion-blog/page/2/)
 
-**ddg**
-* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
-* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs... - YouTube](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
-* [DuckDuckGo Search Engine: Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
-* [DuckDuckGo Instant Answer IT Tools and Reference Search How To - YouTube](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-* [DuckDuckGo Search Engine Features, Tips and Tricks in Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
 
 **Dr Dan Russell G Search**
 * [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
@@ -320,3 +307,26 @@
 * [Top 14 Google Search Tips for Productivity (in 2022)! - YouTube](https://www.youtube.com/watch?v=DIuo_QL4sAQ&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
 * [Google Search Like a Hacker [Tutorial] - YouTube](https://www.youtube.com/watch?v=z8_qz938wFU&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
 
+
+## SERP and CSE
+**SERP**
+* Web Results : Organic Results , Featured Snippets , Sitelinks
+* Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
+* Vertical Integrations : Local Search Results , Images , News , Videos , Flights , Hotels , 
+* Vertical Integrations : Holiday Packages , Jobs , Events , Recipes , Podcasts
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Related Searches , People Also Ask , Search by Photos , People Also Search For , Knowledge Graph ,Questions and Answers
+* Other results : Movies , Twitter , Route Planner , Sport Results , Map , Stocks & Exchange Rates , Flight Info 
+* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
+* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
+* [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
+* [10 queries](https://learn.g2.com/types-of-search-queries)
+* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
+* [22 places content](https://www.searchenginejournal.com/content-marketing/places-to-share/)
+
+**CUSTOM SEARCH ENGINES/PSE**
+* w (wikipedia) firefly ( add w as keyword to search)
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
