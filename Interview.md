@@ -16,63 +16,16 @@
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 
-
-## IT ARCHITECTURE
-| Tech             | Notes                                                                       |
-|------------------|-----------------------------------------------------------------------------|
-| Prog Lang        | Javascript , NodeJS ,PHP Java , Python Ruby , C C++ Haskell/Erlang, Scala   |
-| Front-End tech   | HTML5 , CSS/CSS3 , Jquery Javascript , NodeJS                               |
-| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap ,Angular JS                |
-|                  | React  LAMP , MERN                                                          |
-| Java Frameworks  | Spring , Struts , Hibernate                                                 |
-| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
-| Messaging        | AMPQ , Kafka                                                                |
-| Caching          | Redis , memcache                                                            |
-| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
-| Database NOSQL   | mongodb , Cassandra                                                         |
-| Networking       | HTTPS , TCPIP                                                               |
-| Operating System | Windows , macOS ,  Unix , Linux                                             |
-| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
-|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
-| Mobile           | IOS , Android                                                               |
-| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
-| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
-| CRM              | Salesforce , open CRM                                                       |
-| eCommerce        | Magento                                                                     |
-| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
-| Microservices    | Spring Bot                                                                  |
-| Adv Tech         | Big Data  , Machine Learning  NLP Computer Vision                           |
-| IMP White Papers | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
-| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
-|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
-| Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
-|                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
-
-
-## Case 
-**Formulas**
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-
-**Case math**
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-
-**Guesstimation**
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-
-
 ## Question Bank 
 **PM**
 * [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
 * [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
+
+**PM**
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 
 **BSA Int Qs**
 * SOW , BRD , JAD , 
@@ -96,39 +49,6 @@
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
-## Links
-
-**Ref**
-* [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
-* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
-* [G Intvw](https://www.educative.io/blog/google-coding-interview)
-* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
-* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
-* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
-
-
-**System Design Links**
-* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
-* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
-* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
-* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
-* [Latency numbers](https://gist.github.com/jboner/2841832)
-* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
-* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
-
-**PM**
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-
-**PM blogs**
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
 
 **Behavioral**
 * [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
@@ -151,6 +71,50 @@
 * https://en.wikipedia.org/wiki/List_of_data_structures
 * https://www.bigocheatsheet.com/
 * https://algs4.cs.princeton.edu/cheatsheet/
+
+## Case 
+**Formulas**
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+
+**Case math**
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+
+## Links
+**Ref**
+* [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [G Intvw](https://www.educative.io/blog/google-coding-interview)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
+
+**System Design Links**
+* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
+* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
+* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [Latency numbers](https://gist.github.com/jboner/2841832)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
+
+**PM blogs**
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+
 
 ## Dev
 **Dev Essential Skills**
@@ -373,3 +337,34 @@
 | Security         | CRISC , CISSP , CISM , CISA                      |
 | Networking       | CompTIA , ITIL , CEH , Cisco                     |
 
+
+## IT ARCHITECTURE
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| Prog Lang        | Javascript , NodeJS ,PHP Java , Python Ruby , C C++ Haskell/Erlang, Scala   |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery Javascript , NodeJS                               |
+| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap ,Angular JS                |
+|                  | React  LAMP , MERN                                                          |
+| Java Frameworks  | Spring , Struts , Hibernate                                                 |
+| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
+| Messaging        | AMPQ , Kafka                                                                |
+| Caching          | Redis , memcache                                                            |
+| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
+| Database NOSQL   | mongodb , Cassandra                                                         |
+| Networking       | HTTPS , TCPIP                                                               |
+| Operating System | Windows , macOS ,  Unix , Linux                                             |
+| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
+|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
+| Mobile           | IOS , Android                                                               |
+| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
+| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
+| Microservices    | Spring Bot                                                                  |
+| Adv Tech         | Big Data  , Machine Learning  NLP Computer Vision                           |
+| IMP White Papers | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+| Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
+|                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
