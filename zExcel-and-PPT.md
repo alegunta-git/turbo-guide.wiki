@@ -220,70 +220,6 @@
 * equity debt drawdown fast modeling std
 
 ## MS Excel
-**Charts**
-* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [economist chart of day](https://www.economist.com/graphic-detail)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-* [How to create multiple folder at once Using Excel and Batch file - YouTube](https://www.youtube.com/watch?v=ujvrWhDH7FM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
-* [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
-* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
-* [Top 30 Advanced Excel Tips and Tricks - YouTube](https://www.youtube.com/watch?v=Hj4PVFYhqhQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
-* [EAF #37 - Excel VBA Loop to Find Records Matching Search Criteria - YouTube](https://www.youtube.com/watch?v=QOxhRSCfHaw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=3)
-* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=11)
-* [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
-* [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
-* [Excel select data - YouTube](https://www.youtube.com/watch?v=GBPLRthTsGc&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=15)
-* [⏱Do in 10sec - Combine Multiple Workbook Into Single Worksheet (NON-MACRO Solution) - YouTube](https://www.youtube.com/watch?v=wIFXqd0m4VY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=16)
-* [Learning Excel: Automatically Download Data from the Web - YouTube](https://www.youtube.com/watch?v=RCcEUpRNsXg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=21)
-* [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
-* [Excel for Investment Banking: VBA and How to Use It - YouTube](https://www.youtube.com/watch?v=VpY-v9Gn6YA&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=23)
-* [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
-* [Percent Application Working with GST PST DISCOUNT TIPS and Reverse Calculations - YouTube](https://www.youtube.com/watch?v=eYlrebch0oU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=36)
-* [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
-* [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
-* [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
-* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=8)
-* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=9)
-* [Excel Tutorial - Cleaning Up Data with TRIM, PROPER, and Text to Columns - YouTube](https://www.youtube.com/watch?v=x78JR7XHTro&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=10)
-* [How to Copy Text from Browser to Excel - YouTube](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=9)
-* [Understanding the normal distribution - statistics help - YouTube](https://www.youtube.com/watch?v=mtH1fmUVkfE&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=9)
-* [Statistics 101: Population vs Sample Data - YouTube](https://www.youtube.com/watch?v=8X2xfwBP4uo&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=1)
-* [The Five Number Summary, Boxplots, and Outliers (1.6) - YouTube](https://www.youtube.com/watch?v=tpToLyZibKM&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=5)
-* [What is RStudio and Why Should You Download It? | R Tutorial 1.1 | MarinStatsLectures - YouTube](https://www.youtube.com/watch?v=riONFzJdXcs&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=7)
-* [Create a Basic Control Chart - YouTube](https://www.youtube.com/watch?v=os17KYZAnd0)
-* [Create Control Charts (X-Bar & R Chart) in Excel - YouTube](https://www.youtube.com/watch?v=krowVMzxecI)
-* [Interpretation of control charts SPC 7QC Tool - YouTube](https://www.youtube.com/watch?v=jBO-W8cKqLw)
-* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=zQOafMG3Iq4)
-* [How To Calculate CAGR, IRR & XIRR on Excel Spreadsheet? - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=JD0ootg9JOE)
-* [Microsoft Excel Financial Functions - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-6ERqkxlcFY)
-* [Excel add ins : How to Make your own Excel Add-ins - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=t9MFnBpDHfA)
-* [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
-* [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
-* [Percentage increase and decrease - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=HlX3O9vDzlc)
-* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
-* [Calculate CAGR in Excel: Compound Annual Growth Rate formulas](https://www.ablebits.com/office-addins-blog/2016/08/03/calculate-cagr-excel-formulas/)
-* [500 Excel Formula Examples | Exceljet](https://exceljet.net/formulas)
-* [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
-* [Bell Curve in Excel | How To Make Bell Curve in Excel?](https://www.educba.com/bell-curve-in-excel/?source=leftnav)
-* [Bubble Chart in Excel (Examples) | How to Create Bubble Chart?](https://www.educba.com/bubble-chart-in-excel/)
-* [Control Charts in Excel | How to Create Control Charts in Excel?](https://www.educba.com/control-charts-in-excel/)
-* [Create Two-Variable Data Table in Excel (Step by Step Examples)](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
-* [Excel Easy: #1 Excel tutorial on the net](https://www.excel-easy.com/)
-* [Excel Formula List - Which formulas you must learn - 100+ examples](https://chandoo.org/wp/excel-formula-list/)
-* [Excel Functions - Easy Excel Tutorial](https://www.excel-easy.com/functions.html)
-* [Excel Functions List](https://www.excelfunctions.net/excel-functions-list.html)
-* [Excel Statistical Functions](https://bettersolutions.com/excel/functions/statistical-category.htm)
-* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
-* [Free PowerPoint Tutorial at GCFGlobal](https://edu.gcfglobal.org/en/powerpoint/)
-* [How To Make Normal Distribution Graph in Excel? (With Examples)](https://www.educba.com/normal-distribution-graph-in-excel/?source=leftnav)
-* [Scatter Chart in Excel (Examples) | How To Create Scatter Chart in Excel?](https://www.educba.com/scatter-chart-in-excel/?source=leftnav)
-* [Microsoft Excel Tips, Tricks, and Tutorials - TeachExcel.com](https://www.teachexcel.com/excel-tutorial/#9)
-* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
-* [Top 100 Excel Tips and TRICKS (Basic + Advanced) (Free PDF)](https://excelchamps.com/blog/tips/)
-* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
-* [18 ready-to-use VBA Codes that will save your day](https://yonkov.github.io/post/18-ready-to-use-vba-codes-that-will-save-your-day/)
-
-
 
 ## Links
 **books**
@@ -326,6 +262,29 @@
 **Data Analysis**
 * [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
 * [Create Two-Variable Data Table in Excel (Step by Step Examples)](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Percent Application Working with GST PST DISCOUNT TIPS and Reverse Calculations - YouTube](https://www.youtube.com/watch?v=eYlrebch0oU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=36)
+* [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
+
+
+
+**Tips**
+* [Top 100 Excel Tips and TRICKS (Basic + Advanced) (Free PDF)](https://excelchamps.com/blog/tips/)
+* [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
+* [xls tips300](https://excelchamps.com/guides/tips/)
+* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
+* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
+* [yt text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
+* [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
+* [Excel select data - YouTube](https://www.youtube.com/watch?v=GBPLRthTsGc&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=15)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=8)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=9)
+* [Excel Tutorial - Cleaning Up Data with TRIM, PROPER, and Text to Columns - YouTube](https://www.youtube.com/watch?v=x78JR7XHTro&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=10)
+* [How to Copy Text from Browser to Excel - YouTube](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=9)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
+* [Top 30 Advanced Excel Tips and Tricks - YouTube](https://www.youtube.com/watch?v=Hj4PVFYhqhQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=2)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=11)
+* [⏱Do in 10sec - Combine Multiple Workbook Into Single Worksheet (NON-MACRO Solution) - YouTube](https://www.youtube.com/watch?v=wIFXqd0m4VY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=16)
+* [Learning Excel: Automatically Download Data from the Web - YouTube](https://www.youtube.com/watch?v=RCcEUpRNsXg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=21)
 
 
 **Finance Modeling**
@@ -337,21 +296,16 @@
 * [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
 * [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
 * [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
+* [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
+* [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
 
 
 
-**Tips**
-* [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
-* [xls tips300](https://excelchamps.com/guides/tips/)
-* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
-* [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
-* [yt text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
-* [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
-* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=8)
-* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=9)
-* [Excel Tutorial - Cleaning Up Data with TRIM, PROPER, and Text to Columns - YouTube](https://www.youtube.com/watch?v=x78JR7XHTro&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=10)
-* [How to Copy Text from Browser to Excel - YouTube](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=9)
-* [Understanding the normal distribution - statistics help - YouTube](https://www.youtube.com/watch?v=mtH1fmUVkfE&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=9)
+
+**vba**
+* [EAF #37 - Excel VBA Loop to Find Records Matching Search Criteria - YouTube](https://www.youtube.com/watch?v=QOxhRSCfHaw&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=3)
+* [Excel for Investment Banking: VBA and How to Use It - YouTube](https://www.youtube.com/watch?v=VpY-v9Gn6YA&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=23)
+* [18 ready-to-use VBA Codes that will save your day](https://yonkov.github.io/post/18-ready-to-use-vba-codes-that-will-save-your-day/)
 
 
 **Statistics**
@@ -370,14 +324,29 @@
 * [Bell Curve in Excel | How To Make Bell Curve in Excel?](https://www.educba.com/bell-curve-in-excel/?source=leftnav)
 * [Bubble Chart in Excel (Examples) | How to Create Bubble Chart?](https://www.educba.com/bubble-chart-in-excel/)
 * [Control Charts in Excel | How to Create Control Charts in Excel?](https://www.educba.com/control-charts-in-excel/)
+* [Understanding the normal distribution - statistics help - YouTube](https://www.youtube.com/watch?v=mtH1fmUVkfE&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=9)
+* [Interpretation of control charts SPC 7QC Tool - YouTube](https://www.youtube.com/watch?v=jBO-W8cKqLw)
 
 
 **Others**
 * [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* [How to create multiple folder at once Using Excel and Batch file - YouTube](https://www.youtube.com/watch?v=ujvrWhDH7FM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
+* [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+
+
 
 
 ## MS PowerPoint
 
 **SME**
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+* [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
+* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+
+**concepts**
+* [Free PowerPoint Tutorial at GCFGlobal](https://edu.gcfglobal.org/en/powerpoint/)
+
 
