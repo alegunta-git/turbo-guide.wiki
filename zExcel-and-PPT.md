@@ -1,3 +1,4 @@
+## MS Excel 
 
 **Basic Formulas**
 | Category | Examples                                                                                  |
@@ -278,45 +279,105 @@
 * [Scatter Chart in Excel (Examples) | How To Create Scatter Chart in Excel?](https://www.educba.com/scatter-chart-in-excel/?source=leftnav)
 * [Microsoft Excel Tips, Tricks, and Tutorials - TeachExcel.com](https://www.teachexcel.com/excel-tutorial/#9)
 * [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
-* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
 * [Top 100 Excel Tips and TRICKS (Basic + Advanced) (Free PDF)](https://excelchamps.com/blog/tips/)
 * [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
 * [18 ready-to-use VBA Codes that will save your day](https://yonkov.github.io/post/18-ready-to-use-vba-codes-that-will-save-your-day/)
 
+
+
 ## Links
-**Shortcuts**
-* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
-* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
-* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
-* [yt xls](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+**books**
 * [bks FinModeling](https://corporatefinanceinstitute.com/resources/financial-modeling/best-financial-modeling-books/)
 
+**Concepts**
+* Excel Object Model   :   xls Application - Workbook - Worksheet - Range
+* [yt xls](https://www.youtube.com/watch?v=9iQj0Lix7UM)
+* [Percentage increase and decrease - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=HlX3O9vDzlc)
+* [Excel add ins : How to Make your own Excel Add-ins - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=t9MFnBpDHfA)
+* [How To Calculate CAGR, IRR & XIRR on Excel Spreadsheet? - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=JD0ootg9JOE)
+* [Excel Easy: #1 Excel tutorial on the net](https://www.excel-easy.com/)
+
+
+**Shortcuts**
+* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
+* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
+
+
 **SME**
-* [tax guru xls fx](https://taxguru.in/finance/excel-formulas-shortcuts-bank-reconciliation-emi-calculation-pivot-tables.html)
 * [CAGR Ablebits](https://www.ablebits.com/office-addins-blog/calculate-cagr-excel-formulas/)
+* [tax guru xls fx](https://taxguru.in/finance/excel-formulas-shortcuts-bank-reconciliation-emi-calculation-pivot-tables.html)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
 **Functions**
-* [xlsJet 350](https://exceljet.net/functions)
 * [xls fn](https://www.excelfunctions.net/excel-functions-list.html)
+* [xlsJet 350](https://exceljet.net/functions)
 * [xls easy fn](https://www.excel-easy.com/functions.html)
 * [xls function](https://excelx.com/formulas-functions/)
+* [500 Excel Formula Examples | Exceljet](https://exceljet.net/formulas)
+* [Excel Formula List - Which formulas you must learn - 100+ examples](https://chandoo.org/wp/excel-formula-list/)
+* [Excel Functions List](https://www.excelfunctions.net/excel-functions-list.html)
 
-**Stats**
-* [xls Stats fn](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
-* [xls Stats fn2](https://bettersolutions.com/excel/functions/statistical-category.htm) 
-* [wsj 2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
-* [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
+**Finance Functions**
+* [Microsoft Excel Financial Functions - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-6ERqkxlcFY)
+* [Calculate CAGR in Excel: Compound Annual Growth Rate formulas](https://www.ablebits.com/office-addins-blog/2016/08/03/calculate-cagr-excel-formulas/)
 
-**Pivot**
+
+**Data Analysis**
 * [Group Pivot Table](https://www.excel-easy.com/examples/group-pivot-table-items.html)
+* [Create Two-Variable Data Table in Excel (Step by Step Examples)](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+
+
+**Finance Modeling**
+* [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
+* [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
+* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
+* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
+* [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
+* [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
+* [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
+* [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
+
+
 
 **Tips**
 * [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
 * [xls tips300](https://excelchamps.com/guides/tips/)
+* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
 * [download data](https://www.spreadsheetsports.com/free-tools/how-to-download-sport-data-into-a-spreadsheet/)
 * [yt text to col](https://www.youtube.com/shorts/sKLEBqSZlTE)
-* [3 ways duplicate](https://spreadsheetplanet.com/duplicate-sheet-in-excel/)
+* [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
+* [Excel Autofill - how to quickly enter Months, Days, Dates and Numbers without typing - YouTube](https://www.youtube.com/watch?v=zQOafMG3Iq4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=8)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=9)
+* [Excel Tutorial - Cleaning Up Data with TRIM, PROPER, and Text to Columns - YouTube](https://www.youtube.com/watch?v=x78JR7XHTro&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=10)
+* [How to Copy Text from Browser to Excel - YouTube](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=9)
+* [Understanding the normal distribution - statistics help - YouTube](https://www.youtube.com/watch?v=mtH1fmUVkfE&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=9)
 
 
+**Statistics**
+* [xls Stats fn](https://real-statistics.com/excel-capabilities/built-in-statistical-functions/)
+* [xls Stats fn2](https://bettersolutions.com/excel/functions/statistical-category.htm) 
+* [wsj 2 Var Data ](https://www.wallstreetmojo.com/two-variable-data-table-in-excel/)
+* [Scatter plot](https://www.excel-easy.com/examples/scatter-plot.html)
+* [Create a Basic Control Chart - YouTube](https://www.youtube.com/watch?v=os17KYZAnd0)
+* [Create Control Charts (X-Bar & R Chart) in Excel - YouTube](https://www.youtube.com/watch?v=krowVMzxecI)
+* [Interpretation of control charts SPC 7QC Tool - YouTube](https://www.youtube.com/watch?v=jBO-W8cKqLw)
+* [How To Make Normal Distribution Graph in Excel? (With Examples)](https://www.educba.com/normal-distribution-graph-in-excel/?source=leftnav)
+* [Scatter Chart in Excel (Examples) | How To Create Scatter Chart in Excel?](https://www.educba.com/scatter-chart-in-excel/?source=leftnav)
+* [Statistics 101: Population vs Sample Data - YouTube](https://www.youtube.com/watch?v=8X2xfwBP4uo&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=1)
+* [The Five Number Summary, Boxplots, and Outliers (1.6) - YouTube](https://www.youtube.com/watch?v=tpToLyZibKM&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=5)
+* [What is RStudio and Why Should You Download It? | R Tutorial 1.1 | MarinStatsLectures - YouTube](https://www.youtube.com/watch?v=riONFzJdXcs&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=7)
+* [Bell Curve in Excel | How To Make Bell Curve in Excel?](https://www.educba.com/bell-curve-in-excel/?source=leftnav)
+* [Bubble Chart in Excel (Examples) | How to Create Bubble Chart?](https://www.educba.com/bubble-chart-in-excel/)
+* [Control Charts in Excel | How to Create Control Charts in Excel?](https://www.educba.com/control-charts-in-excel/)
+
+
+**Others**
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+
+
+## MS PowerPoint
+
+**SME**
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
