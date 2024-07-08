@@ -24,22 +24,23 @@
 
 ## ddg search
 **DDG Bangs examples**
-* news ios 15 , password 8 , 5 para lorem
-* windows cheatsheet ,video easy recipes , life quotes
-* !g ostechnix , !gi hadoop , !m orlando ,
-* Wiki : !w linux , YT : !yt cat videos 
-* !ka algebra , !mitocw algebra ,
-* !acro rss , !t amazing , !u chipmunking
-* !a books/mobiles/ iPhone 15 cases , Amazon USA (!a) , Amazon India(!ain)
-* !books the ascent of money , !goodreads
-* Bing ( !b) , Facebook (!fb) , Twitter(!tw) , Instagram (!ig) , Pinterest(!p) , 
-* !yelp , ebay(!e) , !etsy , Flipkart(!fk),
-* !r reddit  , !q quora , 
-* !gh github ,!so stackoverflow , !sx stachexchange !sx tuple object is not callable , * !hno hackernoon , !techradar 
-* !toi  times of india , !bbc , !gn g news
-* !ta trip advisor  , !expedia , !imdb ,
-* !li linkedin , !jobs !jobs software engineer 
-* !howtogeek windows 10 , !makeuseof Windows 10 , 
+* News : !toi  times of india , !bbc , !gn g news
+* news ios 15 , password 8 , 5 para lorem , windows cheatsheet ,video easy recipes , life quotes
+* Google Prd : !g ostechnix , !gi hadoop , !m orlando , YT : !yt cat videos 
+* Research : !w linux , !r reddit  , !q quora , 
+* Site Search : !howtogeek windows 10 , !makeuseof Windows 10 , 
+* Movies : !imdb ,
+* Travel : !ta trip advisor  , !expedia , 
+* Jobs : !li linkedin , !jobs !jobs software engineer 
+* Study : !ka algebra , !mitocw algebra ,
+* Dictionaries : !acro rss , !t amazing , !u chipmunking
+* Amazon USA  !a books/mobiles/iPhone 15 cases , Amazon India(!ain)
+* Books !books the ascent of money , !goodreads
+* Bing ( !b) , Facebook (!fb) , Twitter(!tw) 
+* Images Instagram (!ig) , Pinterest(!p) , 
+* Shopping : !yelp , ebay(!e) , !etsy , Flipkart(!fk),
+* Tech Search : !gh github ,!so stackoverflow , stachexchange !sx tuple object is not callable , * !hno hackernoon , !techradar 
+
 
 **ddg bangs tutorial**
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
