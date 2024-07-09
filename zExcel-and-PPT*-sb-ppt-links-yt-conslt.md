@@ -79,7 +79,7 @@
 ## Text 
 * CLEAN , CODE , CONCATENATE , EXACT , FIND ,LEFT,LEN,LOWER,MID, PROPER , REPLACE , REPT , RIGHT, SEARCH ,  SUBSTITUTE , T , TEXT , TRIM ,UPPER , VALUE
 * char(65) , code(a1) 65  , code("2") , exact(a1,b1) ,  len (a1)  , clean( a2) ,  lower(a1) , upper(a1) , proper(a1) , 
-*  find("T", a1) , find("t", a2)  ,  find("i", a4 , 4)
+* find("T", a1) , find("t", a2)  ,  find("i", a4 , 4)
 * search("T", a1) ,  search("t", a2) ,  , search("i", a3) , search("i", a4,4)
 * left ( a1 ) , left (a2,4) , left( a3 , find (" ") , a3-1) | mid(a1,7,1) ,  mid(a2,4,7) ,  mid(a3,3,1) |  right(a1) ,  right(a2,4) , right(a3, )
 * concatenate(a2 , " " , b2) ,  replace(a1,7,3,"X") , substitute(a1,"a","X") ,  substitute(a4,"5","6") , substitute(a3,"John","Jane")
@@ -88,7 +88,7 @@
 * value("50") , numbervalue("1000") ,  numbervalue("5%")
 
 ## Count
-* AVERAGE	 AVERAGEA COUNT COUNTA	COUNTBLANK COUNTIF COUNTIFS PERMUT QUARTILE  MAX MIN MODE PERCENTILE PERCENTRANK RANK LARGE	SMALL		
+* AVERAGE , AVERAGEA COUNT COUNTA	COUNTBLANK COUNTIF COUNTIFS PERMUT QUARTILE  MAX MIN MODE PERCENTILE PERCENTRANK RANK LARGE	SMALL		
 * average (a1:a5) ( 8,7,6,9) ,  averageif(a1:a14,"Wed",b1:b4,5) ,  averageifs(d2:d13, a2:a13,1,b2:b13,"month")
 * permut(6,6) ,  mode( a1:a10) , 
 * count( a1:a5) ,  counta(a1:a6) ,  countblank(a1:b5) ,  countif(a1:a9, "Wed", "<>wch",1,">01/10",20) ,  countifs(b2:b13,"male", d2:d13 , ">60%")
@@ -179,7 +179,6 @@
 * z.test ( a1:a12 , 5) , (frequency(a2:a11, b2:b9)}
 
 
-
 **MS Excel**
 * Formulas , Chart , Dashboard , Statistics , Finance Modeling
 * Basics
@@ -262,7 +261,6 @@
 * [Custom Excel number format](https://www.ablebits.com/office-addins-blog/custom-excel-number-format/)
 
 
-
 **Tips**
 * [Top 100 Excel Tips and TRICKS (Basic + Advanced) (Free PDF)](https://excelchamps.com/blog/tips/)
 * [xls tips](https://www.teachexcel.com/excel-tutorial/#9)
@@ -294,8 +292,6 @@
 * [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
 * [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
 * [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
-
-
 
 
 **vba**
@@ -334,15 +330,11 @@
 
 
 
-
 ## MS PowerPoint
-
 **SME**
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 * [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
 * [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
-
-**concepts**
 * [Free PowerPoint Tutorial at GCFGlobal](https://edu.gcfglobal.org/en/powerpoint/)
 
 ## MS PPT
@@ -357,94 +349,18 @@
 * Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
 * Smart art diagrams , Format painter , Eyedropper - Color Picker
 * Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
-* [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
 * Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
-* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [read web pages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=WL&index=5&pp=gAQBiAQB)
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
 
 **basics**
 * [yt gcf ppt](https://www.youtube.com/playlist?list=PLpQQipWcxwt_KvhjMTsADzon_GY_vBGRL)
 * [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
+* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
+* [read web pages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=WL&index=5&pp=gAQBiAQB)
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+* [Top 8 PowerPoint Hacks for Consultants - YouTube](https://www.youtube.com/watch?v=-Ab-HYN0WUo&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=30)
+* [Top 50 PowerPoint Shortcuts for Consultants - YouTube](https://www.youtube.com/watch?v=pv6kNBYEivc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=18)
+* [How To Use Visual Notes To Prepare For An Interview - YouTube](https://www.youtube.com/watch?v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
 
-**tips**
-* [yt ppt 30tips](https://www.youtube.com/watch?v=0GW4vT7d3nc&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
-* [yt 8 tips](https://www.youtube.com/watch?v=-Ab-HYN0WUo&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
-
-**Tips**
-* [Advanced PowerPoint Skills Demo - YouTube](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=9)
-* [How to Convert Text to Shapes in PowerPoint - YouTube](https://www.youtube.com/watch?v=MRN_FFIDDIo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=20)
-* [14 Basic PowerPoint Hacks From a Former Strategy Consultant - YouTube](https://www.youtube.com/watch?v=LC_xsbIHg-4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=17)
-* [Secret PowerPoint Shortcut (With Alt Keys) - YouTube](https://www.youtube.com/watch?v=UA_J4W8YKKo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=27)
-* [Design an awesome "Our Clients" slide in PowerPoint - YouTube](https://www.youtube.com/watch?v=pket6Xkabc0&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=30)
-* [Webinar: Time-Saving PowerPoint Hacks You Need to Know - YouTube](https://www.youtube.com/watch?v=SvHv2euLP6c&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=33)
-* [PowerPoint 2007: Relationship Diagram - YouTube](https://www.youtube.com/watch?v=I7HWqDY6jGo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=34)
-* [14 Basic PowerPoint Hacks From a Former Strategy Consultant - YouTube](https://www.youtube.com/watch?v=LC_xsbIHg-4&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=3)
-* [10 BEST PRACTICES for Investment Banking Analysts | Investment Banking Excel Shortcuts - YouTube](https://www.youtube.com/watch?v=YHu3nZgaAnE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
-* [PowerPoint Shortcuts Investment Banking: Quick Tips - YouTube](https://www.youtube.com/watch?v=tnJ1e2xJmFc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=5)
-* [Excel, PowerPoint and Presentations for Investment Bankers - YouTube](https://www.youtube.com/watch?v=_4OaKBYkjis&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=6)
-* [Presenting Financials with PowerPoint - YouTube](https://www.youtube.com/watch?v=BSENIYnjlTA&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=6)
-* [Company Profile in PowerPoint: Alignment Tricks - YouTube](https://www.youtube.com/watch?v=wWdwicGLWGE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
-* [Top 50 PowerPoint Shortcuts for Consultants - YouTube](https://www.youtube.com/watch?v=pv6kNBYEivc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
-* [PowerPoint Shortcuts for Investment Bankers Introduction - YouTube](https://www.youtube.com/watch?v=FFylnG_L_Jk&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=9)
-* [PowerPoint Quick Tip: Customize The Quick Access Toolbar - YouTube](https://www.youtube.com/watch?v=SAK61Jru0Ks&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=10)
-* [PowerPoint: Aligning, Ordering, and Grouping Objects - YouTube](https://www.youtube.com/watch?v=2GyjYgr-tSM&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=11)
-* [PowerPoint: Slide Master View - YouTube](https://www.youtube.com/watch?v=h6ARCTypPTg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=12)
-* [PowerPoint: Inserting Pictures - YouTube](https://www.youtube.com/watch?v=I-xlLwC4ERc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=13)
-* [PowerPoint: Text Basics - YouTube](https://www.youtube.com/watch?v=F9RL0Lk5cmw&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=14)
-* [PowerPoint: Tables - YouTube](https://www.youtube.com/watch?v=LX8cxAHvnlg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=15)
-* [How to do a rotating Flip Over Effect in PowerPoint - YouTube](https://www.youtube.com/watch?v=GQuiRAtFpPc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=16)
-* [PowerPoint: SmartArt Graphics - YouTube](https://www.youtube.com/watch?v=V0xyOk6DC8c&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=17)
-* [SmartArt Animation : PowerPoint Smartart Series #16 - YouTube](https://www.youtube.com/watch?v=NLO07m9bfQs&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=18)
-* [Convert Your Text Bullet Points to SmartArt fast and easy! - YouTube](https://www.youtube.com/watch?v=7yJ-6_Ns5vs&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=18)
-* [PowerPoint: Convert Bullets to SmartArt in PowerPoint | Microsoft Office Training Orlando - YouTube](https://www.youtube.com/watch?v=9wvp9TLz-1k&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=19)
-* [PowerPoint - covert bullets to SmartArt by Chris Menard - YouTube](https://www.youtube.com/watch?v=MnMeJU6YGiE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=20)
-* [Duplicating and Positioning Shapes in PowerPoint - YouTube](https://www.youtube.com/watch?v=3qvO8yuoYMM&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=21)
-* [Duplicating objects in PowerPoint - YouTube](https://www.youtube.com/watch?v=HChtNrXK-Ls&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
-* [Animated PowerPoint Graphic using SmartArt - YouTube](https://www.youtube.com/watch?v=EPLL-ohsRvg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
-* [How to Resize Tables, Rows and Columns in Power Point - Office 365 - YouTube](https://www.youtube.com/watch?v=0RBmJp-WBf0&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=24)
-* [Power Point 2010 | Change slide size From 4:3 to 16:9 | Microsoft office 2010 - YouTube](https://www.youtube.com/watch?v=-B1JY_C5xAA&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=25)
-* [How to Make Your Powerpoint Tables Look Sexy - YouTube](https://www.youtube.com/watch?v=vWSh0QqAqao&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=26)
-* [How to make a creative Table format in PowerPoint | Table Layout | Table Styles - YouTube](https://www.youtube.com/watch?v=LHX9c5sKrKQ&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=27)
-* [How to Use New Windows,Arrange All,Cascade,Move Split,Switch Windows - YouTube](https://www.youtube.com/watch?v=9h-P7SahsuU&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=28)
-* [How to customize the view in PowerPoint - YouTube](https://www.youtube.com/watch?v=2ieM-bui75I&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=29)
-* [Move, Rotate, and Control Ruler in Microsoft PPT and How to Draw Parallel Lines in Microsoft PPT - YouTube](https://www.youtube.com/watch?v=9om3mqToDZ8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=30)
-* [T.Ppt - YouTube](https://www.youtube.com/playlist?list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC)
-* [Aligning and Distrubuting Shapes in PowerPoint - Top Tips - YouTube](https://www.youtube.com/watch?v=ynHbEP7O3y4&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=2)
-* [How to Create Organizational Chart in PowerPoint | Step-by-Step Tutorial - YouTube](https://www.youtube.com/watch?v=SDKyDPl-r6g&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=3)
-* [How to make a timeline in powerpoint - YouTube](https://www.youtube.com/watch?v=fMC-Bn86Q4w&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
-* [Avoid these 5 mistakes while making PPT slides - YouTube](https://www.youtube.com/watch?v=pL3Hbom6oPk&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=5)
-* [HOW TO MAKE ATTRACTIVE POWERPOINT PRESENTATION | Case Competitions PPT MBA Summer Internship PPT - YouTube](https://www.youtube.com/watch?v=8xTkHA8dHhg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=6)
-* [How to use Eyedropper Tool in PowerPoint - YouTube](https://www.youtube.com/watch?v=N1alsSRGr58&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
-* [What is an eye dropper in MS Power point | how eye dropper works | PART 04 - YouTube](https://www.youtube.com/watch?v=AddSzsgo51Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
-* [How to Align Objects Quickly in PowerPoint - YouTube](https://www.youtube.com/watch?v=yvozrEOTC4Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=9)
-* [PPoint 14 - How to Use Rulers, Guides and Gridlines - YouTube](https://www.youtube.com/watch?v=vfmooaiM9uI&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=10)
-* [Quick Access Toolbar Advanced PowerPoint Tutorial - YouTube](https://www.youtube.com/watch?v=AJzZYp0B0ps&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=11)
-* [Shapes vs. Text Boxes vs. Placeholders (Microsoft PowerPoint) - YouTube](https://www.youtube.com/watch?v=09Fl6P-vQIw&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=12)
-* [Resizing and Rescaling Objects in PowerPoint - YouTube](https://www.youtube.com/watch?v=61_oP807kNE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=13)
-* [PowerPoint 2016/365 - Turn on the Ruler, Grid and Guides - YouTube](https://www.youtube.com/watch?v=OmtyxY9FOEA&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=14)
-* [How to Align and Rotate Shapes/Objects in a Slide in Power Point - Office 365 - YouTube](https://www.youtube.com/watch?v=xlHfZ6TAE5k&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=15)
-* [How to use PowerPoint Layers - YouTube](https://www.youtube.com/watch?v=TSNuB_fdVMs&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=16)
-* [Managing Objects on Layers in PowerPoint - Everything You Need to Know - YouTube](https://www.youtube.com/watch?v=sX2R93TIpUI&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=16)
-* [How to layer objects on slides in Microsoft PowerPoint - YouTube](https://www.youtube.com/watch?v=jrwjdiRNsHo&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=18)
-* [How to Layer Objects in PowerPoint | Easy Graphic Design in PowerPoint - YouTube](https://www.youtube.com/watch?v=ge9FWMQZlLU&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=19)
-* [1.Microsoft PowerPoint Basics| Beginners Guide to PowerPoint | Merge Shape Options | Combine Shapes - YouTube](https://www.youtube.com/watch?v=-5pUNZIhZlE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=20)
-* [Everything About How to Use Gradients in Presentations Explained | Microsoft Office PowerPoint Class - YouTube](https://www.youtube.com/watch?v=MjbgUrd2O7Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=21)
-* [How to design a gradient slide in powerpoint ✔ - YouTube](https://www.youtube.com/watch?v=1KKTCKBDDGE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
-* [25 PowerPoint 2019 Tips and Tricks In 20 Minutes - YouTube](https://www.youtube.com/watch?v=ux_fBooO33U&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
-* [4 PowerPoint Tricks You Don't Know - YouTube](https://www.youtube.com/watch?v=05OW0Ce8rT8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
-* [Microsoft PowerPoint: Top 25 Keyboard Shortcuts - YouTube](https://www.youtube.com/watch?v=JuK8yR3Whjw&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=24)
-* [Advanced Object Alignment in PowerPoint ✔ - YouTube](https://www.youtube.com/watch?v=s93Wen0_imo&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=26)
-* [Poster med SmartArt i PowerPoint - YouTube](https://www.youtube.com/watch?v=qBmKbJE0ycQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=37)
-* [PPT Design Tip: Paste Special in PowerPoint - YouTube](https://www.youtube.com/watch?v=EGc-g8xjgeo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=38)
-* [PowerPoint Tutorial | Chapter 1: Design Essentials - YouTube](https://www.youtube.com/watch?v=sGwpsq4tFIo&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=14)
-* [- YouTube](https://www.youtube.com/watch?v=G-7BqyKvBy4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=19)
-* [Creative Ideas to Present Tables in Business Presentation (PowerPoint Tips) - YouTube](https://www.youtube.com/watch?v=uXvd95q3sKw&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=21)
-* [Human Resource Consulting PowerPoint Presentation Slides - YouTube](https://www.youtube.com/watch?v=lGV7bV1QHEA&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=22)
-* [HOW TO WRITE ACTION TITLES - Action Titles for PowerPoint management presentations (consulting) - YouTube](https://www.youtube.com/watch?v=rSk11YqnXoc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=23)
-
-## Yt Consultant Deck
 **yt SME playlist**
 * [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
 * [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
@@ -452,26 +368,108 @@
 * [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
 * [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
 
-**Mckinsey Deck**
+
+**yt consultant deck**
+* [10 BEST PRACTICES for Investment Banking Analysts | Investment Banking Excel Shortcuts - YouTube](https://www.youtube.com/watch?v=YHu3nZgaAnE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
+* [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
 * [Mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
 * [30 mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
-* [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
+* [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
+* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 * [Flash Report #2 - YouTube](https://www.youtube.com/watch?v=30Otkai_QB4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=3)
-* [How To Use Visual Notes To Prepare For An Interview - YouTube](https://www.youtube.com/watch?v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
-* [Management Consulting Presentation – examples of slides from consulting projects - YouTube](https://www.youtube.com/watch?v=HbvWY2-Oi7E&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=5)
+* [Why consulting firms use PowerPoint - YouTube](https://www.youtube.com/watch?v=93wTIfUcrPg&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=20)
 * [Why Consultants Use the Pyramid Principle - YouTube](https://www.youtube.com/watch?v=dqGD5iqEfRY&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=6)
-* [Business Consulting PPT Templates - YouTube](https://www.youtube.com/watch?v=-ppwOsyT6W0&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=7)
-* [Powerpoint consulting templates, diagrams and maps - YouTube](https://www.youtube.com/watch?v=d5V22EO76W0&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=7)
+* [Consulting Principles - Part 6 - Pyramid Principle! - YouTube](https://www.youtube.com/watch?v=QqmfvGrsCNg&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=32)
 * [PowerPoint for Consultants Part 1 | Preview - YouTube](https://www.youtube.com/watch?v=gUKtoIYv-60&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=8)
 * [PowerPoint for consultants Part 2 | Preview - YouTube](https://www.youtube.com/watch?v=TCqzxBmJies&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=9)
 * [How to sketch a Management Consulting Presentation - YouTube](https://www.youtube.com/watch?v=6ihc7PPm9I8&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=10)
+* [HOW TO WRITE ACTION TITLES - Action Titles for PowerPoint management presentations (consulting) - YouTube](https://www.youtube.com/watch?v=rSk11YqnXoc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=23)
+* [Powerpoint consulting templates, diagrams and maps - YouTube](https://www.youtube.com/watch?v=d5V22EO76W0&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=7)
+* [Business Consulting PPT Templates - YouTube](https://www.youtube.com/watch?v=-ppwOsyT6W0&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=7)
 * [Ultimate Strategy Consulting Slide Pack - YouTube](https://www.youtube.com/watch?v=YvMzag7E_X8&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=11)
+* [SLIDE BLUEPRINTS FOR MANAGEMENT PRESENTATIONS - From Ex-McKinsey strategy consultant - YouTube](https://www.youtube.com/watch?v=B2t2a7IzJMU&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=25)
 * [- YouTube](https://www.youtube.com/watch?v=Nhh_MuJWHz8&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=12)
 * [- YouTube](https://www.youtube.com/watch?v=PJkBmgnSNdw&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=13)
-* [Top 50 PowerPoint Shortcuts for Consultants - YouTube](https://www.youtube.com/watch?v=pv6kNBYEivc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=18)
-* [Why consulting firms use PowerPoint - YouTube](https://www.youtube.com/watch?v=93wTIfUcrPg&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=20)
-* [SLIDE BLUEPRINTS FOR MANAGEMENT PRESENTATIONS - From Ex-McKinsey strategy consultant - YouTube](https://www.youtube.com/watch?v=B2t2a7IzJMU&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=25)
 * [Management Consulting Storyboard. How, When and Why | Strategic Management - YouTube](https://www.youtube.com/watch?v=u6mOgliFGsc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=29)
-* [Top 8 PowerPoint Hacks for Consultants - YouTube](https://www.youtube.com/watch?v=-Ab-HYN0WUo&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=30)
 * [10 REAL Consulting Presentations from McKinsey, BCG, Bain and more (and where to download them) - YouTube](https://www.youtube.com/watch?v=LCM9Pes2jD4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=31)
-* [Consulting Principles - Part 6 - Pyramid Principle! - YouTube](https://www.youtube.com/watch?v=QqmfvGrsCNg&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=32)
+* [Management Consulting Presentation – examples of slides from consulting projects - YouTube](https://www.youtube.com/watch?v=HbvWY2-Oi7E&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=5)
+
+**tips**
+* [yt 8 tips](https://www.youtube.com/watch?v=-Ab-HYN0WUo&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
+* [yt ppt 30tips](https://www.youtube.com/watch?v=0GW4vT7d3nc&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
+* [14 Basic PowerPoint Hacks From a Former Strategy Consultant - YouTube](https://www.youtube.com/watch?v=LC_xsbIHg-4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=17)
+* [25 PowerPoint 2019 Tips and Tricks In 20 Minutes - YouTube](https://www.youtube.com/watch?v=ux_fBooO33U&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
+* [4 PowerPoint Tricks You Don't Know - YouTube](https://www.youtube.com/watch?v=05OW0Ce8rT8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
+* [Top 50 PowerPoint Shortcuts for Consultants - YouTube](https://www.youtube.com/watch?v=pv6kNBYEivc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
+* [Webinar: Time-Saving PowerPoint Hacks You Need to Know - YouTube](https://www.youtube.com/watch?v=SvHv2euLP6c&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=33)
+
+
+
+**ppt**
+
+* [- YouTube](https://www.youtube.com/watch?v=G-7BqyKvBy4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=19)
+* [1.Microsoft PowerPoint Basics| Beginners Guide to PowerPoint | Merge Shape Options | Combine Shapes - YouTube](https://www.youtube.com/watch?v=-5pUNZIhZlE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=20)
+* [Advanced Object Alignment in PowerPoint ✔ - YouTube](https://www.youtube.com/watch?v=s93Wen0_imo&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=26)
+* [Advanced PowerPoint Skills Demo - YouTube](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=9)
+* [Aligning and Distrubuting Shapes in PowerPoint - Top Tips - YouTube](https://www.youtube.com/watch?v=ynHbEP7O3y4&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=2)
+* [Animated PowerPoint Graphic using SmartArt - YouTube](https://www.youtube.com/watch?v=EPLL-ohsRvg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
+* [Avoid these 5 mistakes while making PPT slides - YouTube](https://www.youtube.com/watch?v=pL3Hbom6oPk&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=5)
+* [Company Profile in PowerPoint: Alignment Tricks - YouTube](https://www.youtube.com/watch?v=wWdwicGLWGE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
+* [Convert Your Text Bullet Points to SmartArt fast and easy! - YouTube](https://www.youtube.com/watch?v=7yJ-6_Ns5vs&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=18)
+* [Creative Ideas to Present Tables in Business Presentation (PowerPoint Tips) - YouTube](https://www.youtube.com/watch?v=uXvd95q3sKw&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=21)
+* [Design an awesome "Our Clients" slide in PowerPoint - YouTube](https://www.youtube.com/watch?v=pket6Xkabc0&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=30)
+* [Duplicating and Positioning Shapes in PowerPoint - YouTube](https://www.youtube.com/watch?v=3qvO8yuoYMM&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=21)
+* [Duplicating objects in PowerPoint - YouTube](https://www.youtube.com/watch?v=HChtNrXK-Ls&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
+* [Everything About How to Use Gradients in Presentations Explained | Microsoft Office PowerPoint Class - YouTube](https://www.youtube.com/watch?v=MjbgUrd2O7Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=21)
+* [Excel, PowerPoint and Presentations for Investment Bankers - YouTube](https://www.youtube.com/watch?v=_4OaKBYkjis&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=6)
+* [HOW TO MAKE ATTRACTIVE POWERPOINT PRESENTATION | Case Competitions PPT MBA Summer Internship PPT - YouTube](https://www.youtube.com/watch?v=8xTkHA8dHhg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=6)
+* [How to Align Objects Quickly in PowerPoint - YouTube](https://www.youtube.com/watch?v=yvozrEOTC4Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=9)
+* [How to Align and Rotate Shapes/Objects in a Slide in Power Point - Office 365 - YouTube](https://www.youtube.com/watch?v=xlHfZ6TAE5k&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=15)
+* [How to Convert Text to Shapes in PowerPoint - YouTube](https://www.youtube.com/watch?v=MRN_FFIDDIo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=20)
+* [How to Create Organizational Chart in PowerPoint | Step-by-Step Tutorial - YouTube](https://www.youtube.com/watch?v=SDKyDPl-r6g&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=3)
+* [How to Layer Objects in PowerPoint | Easy Graphic Design in PowerPoint - YouTube](https://www.youtube.com/watch?v=ge9FWMQZlLU&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=19)
+* [How to Make Your Powerpoint Tables Look Sexy - YouTube](https://www.youtube.com/watch?v=vWSh0QqAqao&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=26)
+* [How to Resize Tables, Rows and Columns in Power Point - Office 365 - YouTube](https://www.youtube.com/watch?v=0RBmJp-WBf0&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=24)
+* [How to Use New Windows,Arrange All,Cascade,Move Split,Switch Windows - YouTube](https://www.youtube.com/watch?v=9h-P7SahsuU&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=28)
+* [How to customize the view in PowerPoint - YouTube](https://www.youtube.com/watch?v=2ieM-bui75I&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=29)
+* [How to design a gradient slide in powerpoint ✔ - YouTube](https://www.youtube.com/watch?v=1KKTCKBDDGE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
+* [How to do a rotating Flip Over Effect in PowerPoint - YouTube](https://www.youtube.com/watch?v=GQuiRAtFpPc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=16)
+* [How to layer objects on slides in Microsoft PowerPoint - YouTube](https://www.youtube.com/watch?v=jrwjdiRNsHo&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=18)
+* [How to make a creative Table format in PowerPoint | Table Layout | Table Styles - YouTube](https://www.youtube.com/watch?v=LHX9c5sKrKQ&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=27)
+* [How to make a timeline in powerpoint - YouTube](https://www.youtube.com/watch?v=fMC-Bn86Q4w&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
+* [How to use Eyedropper Tool in PowerPoint - YouTube](https://www.youtube.com/watch?v=N1alsSRGr58&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
+* [How to use PowerPoint Layers - YouTube](https://www.youtube.com/watch?v=TSNuB_fdVMs&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=16)
+* [Human Resource Consulting PowerPoint Presentation Slides - YouTube](https://www.youtube.com/watch?v=lGV7bV1QHEA&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=22)
+* [Managing Objects on Layers in PowerPoint - Everything You Need to Know - YouTube](https://www.youtube.com/watch?v=sX2R93TIpUI&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=16)
+* [Microsoft PowerPoint: Top 25 Keyboard Shortcuts - YouTube](https://www.youtube.com/watch?v=JuK8yR3Whjw&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=24)
+* [Move, Rotate, and Control Ruler in Microsoft PPT and How to Draw Parallel Lines in Microsoft PPT - YouTube](https://www.youtube.com/watch?v=9om3mqToDZ8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=30)
+* [PPT Design Tip: Paste Special in PowerPoint - YouTube](https://www.youtube.com/watch?v=EGc-g8xjgeo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=38)
+* [PPoint 14 - How to Use Rulers, Guides and Gridlines - YouTube](https://www.youtube.com/watch?v=vfmooaiM9uI&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=10)
+* [Poster med SmartArt i PowerPoint - YouTube](https://www.youtube.com/watch?v=qBmKbJE0ycQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=37)
+* [Power Point 2010 | Change slide size From 4:3 to 16:9 | Microsoft office 2010 - YouTube](https://www.youtube.com/watch?v=-B1JY_C5xAA&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=25)
+* [PowerPoint - covert bullets to SmartArt by Chris Menard - YouTube](https://www.youtube.com/watch?v=MnMeJU6YGiE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=20)
+* [PowerPoint 2007: Relationship Diagram - YouTube](https://www.youtube.com/watch?v=I7HWqDY6jGo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=34)
+* [PowerPoint 2016/365 - Turn on the Ruler, Grid and Guides - YouTube](https://www.youtube.com/watch?v=OmtyxY9FOEA&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=14)
+* [PowerPoint Quick Tip: Customize The Quick Access Toolbar - YouTube](https://www.youtube.com/watch?v=SAK61Jru0Ks&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=10)
+* [PowerPoint Shortcuts Investment Banking: Quick Tips - YouTube](https://www.youtube.com/watch?v=tnJ1e2xJmFc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=5)
+* [PowerPoint Shortcuts for Investment Bankers Introduction - YouTube](https://www.youtube.com/watch?v=FFylnG_L_Jk&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=9)
+* [PowerPoint Tutorial | Chapter 1: Design Essentials - YouTube](https://www.youtube.com/watch?v=sGwpsq4tFIo&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=14)
+* [PowerPoint: Aligning, Ordering, and Grouping Objects - YouTube](https://www.youtube.com/watch?v=2GyjYgr-tSM&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=11)
+* [PowerPoint: Convert Bullets to SmartArt in PowerPoint | Microsoft Office Training Orlando - YouTube](https://www.youtube.com/watch?v=9wvp9TLz-1k&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=19)
+* [PowerPoint: Inserting Pictures - YouTube](https://www.youtube.com/watch?v=I-xlLwC4ERc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=13)
+* [PowerPoint: Slide Master View - YouTube](https://www.youtube.com/watch?v=h6ARCTypPTg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=12)
+* [PowerPoint: SmartArt Graphics - YouTube](https://www.youtube.com/watch?v=V0xyOk6DC8c&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=17)
+* [PowerPoint: Tables - YouTube](https://www.youtube.com/watch?v=LX8cxAHvnlg&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=15)
+* [PowerPoint: Text Basics - YouTube](https://www.youtube.com/watch?v=F9RL0Lk5cmw&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=14)
+* [Presenting Financials with PowerPoint - YouTube](https://www.youtube.com/watch?v=BSENIYnjlTA&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=6)
+* [Quick Access Toolbar Advanced PowerPoint Tutorial - YouTube](https://www.youtube.com/watch?v=AJzZYp0B0ps&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=11)
+* [Resizing and Rescaling Objects in PowerPoint - YouTube](https://www.youtube.com/watch?v=61_oP807kNE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=13)
+* [Secret PowerPoint Shortcut (With Alt Keys) - YouTube](https://www.youtube.com/watch?v=UA_J4W8YKKo&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=27)
+* [Shapes vs. Text Boxes vs. Placeholders (Microsoft PowerPoint) - YouTube](https://www.youtube.com/watch?v=09Fl6P-vQIw&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=12)
+* [SmartArt Animation : PowerPoint Smartart Series #16 - YouTube](https://www.youtube.com/watch?v=NLO07m9bfQs&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=18)
+* [T.Ppt - YouTube](https://www.youtube.com/playlist?list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC)
+* [What is an eye dropper in MS Power point | how eye dropper works | PART 04 - YouTube](https://www.youtube.com/watch?v=AddSzsgo51Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
+
+
+
+
