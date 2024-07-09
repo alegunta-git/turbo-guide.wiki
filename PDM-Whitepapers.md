@@ -1,15 +1,12 @@
 ## Scalability
-* Scalability : Sys Design , SRE , High Scalability 
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-
 **Unix**
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
 **Scalability**
+* Scalability : Sys Design , SRE , High Scalability 
 * [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 * [High Scalability](http://highscalability.com/all-time-favorites/)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-
 
 ## WhitePapers
 * Google and Amazon whitepapers
@@ -45,7 +42,24 @@
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
-
-**Data Visualisation**
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+
+## PDM
+**PDM Handson**
+* Patterns : UI Patterns , DB models
+* Amazon : Press Release , FAQ 
+* UX : UX , IA , Wireframes
+* Tools : Prd Roadmap , Prd Spec
+* Users : U Persona , user journey
+
+
+## Cheatsheet
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+
+
