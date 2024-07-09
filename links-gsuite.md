@@ -217,6 +217,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 **G News**
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* [ data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
 
 **G Books**
 * [yt G Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
