@@ -95,14 +95,6 @@
 * JIRA :  basics , jql , admin              
 * Devops :github , maven , jenkins , docker 
 
-**PDM Handson**
-* Patterns : UI Patterns , DB models
-* Amazon : Press Release , FAQ 
-* UX : UX , IA , Wireframes
-* Tools : Prd Roadmap , Prd Spec
-* Users : U Persona , user journey
-
-
 
 
 **Cloud AWS**
