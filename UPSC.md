@@ -2,6 +2,7 @@
 * [pib press releases](https://pib.gov.in/allRel.aspx)
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
 
 **Answer Sheet/Syllabus**
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
@@ -36,6 +37,8 @@
 **Reference**
 * [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
 * [clear ias books](https://www.clearias.com/ias-books/)
+* [unacademy upsc cse](https://unacademy.com/goal/upsc-civil-services-examination-ias-preparation/KSCGY#about-exam)
+
 * [IAS Study Material](https://www.clearias.com/ias-study-materials/)
 * [upsc med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
 * [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
