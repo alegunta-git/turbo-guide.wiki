@@ -1,44 +1,47 @@
-## SDLC 
-**IT Product Domain**
-* Google and Amazon whitepapers
+## Scalability
 * Scalability : Sys Design , SRE , High Scalability 
-* Generative AI , ChatGPT
-* NLP , Machine Learning , AI , 
-* Big Data , Computer Vision
-* Search , Information Retrieval , ecommerce, SEO
 
-**IT Service Domain**
+## WhitePapers
+* Google and Amazon whitepapers
+
+## Domain 
+**IT Product Domain**
+* Search
+* Information Retrieval , [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
+* Machine Learning
+* NLP
+* AI , Generative AI , ChatGPT
+* Big Data , Computer Vision
+* ecommerce, SEO
+
+**Machine Learning**
+* [google ml course](https://developers.google.com/machine-learning)
+* [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [TM ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+
+**Data Visualisation**
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
+
+## IT Service Domain
+**List of Domains**
 * BFSI , Insurance 
 * Healthcare 
 * Telecom , Travel , Entertainment
 * Manufacturing , Supply Chain , Retail 
 * Energy , Oil and Gas
 
-## Service Domain
+## DCX Domain
 * Portal : PHP and Mysql book
 * ecomm : Magento User guide 
 * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* Mobile ( IOS , Android)
 
-**Cloud AWS**
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-
-**Devops , CICD**
-* ALM : JIRA , TFS
-* Unit Testing : Junit 
-* Test Automation  : Selenium , Playwright , Katalon
-* SCM : Github , Git 
-* Build : Maven  , CICD , Jenkins ,CI CD Cheat Sheet
-* Code Configuration : Chef , Puppet , Ansible
-* Container : Docker
-* Orchestration : Kubernetes
-* Monitoring : Nagios
-* End to end tracing : New relic
-
+## BSA
 **BSA**
 * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
 * Knowledge of Req patterns , Interfaces , Data modeling
@@ -62,13 +65,14 @@
 * Process Flow ,  Process Improvement Progress Report 
 * Navigation Map , Org Chart , Performance Report 
 
-
+## QA 
 **QA**
 * Test Plan , Test Scenarios  ,
 * Test Cases ( Functional/Negative/Regression )
 * Test Automation : Selenium , Playwright 
 * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
 
+## Project Management
 **Project Management**
 * Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
 * IT Project : Business case , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
@@ -80,13 +84,17 @@
 * PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 * Tools : MS Project , Excel , Onenote , JIRA , Planview
 
-**Devops and CICD**
-* AWS,CI and CD cheat sheet , Devops patterns , DASA Cert
-* Tools:maven jenkins github docker kubernetes ansible 
-* Env  : Dev/Test , Dev/QA/Prod Environment
-
 **Digital Marketing** 
 * G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+
+**Job Aids**
+* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials
+* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
+* QA : test cases , automation test suite 
+* SCM : Devops patterns  
+* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+* Code : Design patterns , PR review comments 
+* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
 
 **Agile** 
 * Release Plan , MVP , MMF 
@@ -103,14 +111,11 @@
 **JIRA**
 * Basics , jql , JIRA admin 
 
-**Job Aids**
-* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials
-* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
-* QA : test cases , automation test suite 
-* SCM : Devops patterns  
-* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
-* Code : Design patterns , PR review comments 
-* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
+**Devops and CICD**
+* AWS,CI and CD cheat sheet , Devops patterns , DASA Cert
+* Tools:maven jenkins github docker kubernetes ansible 
+* Env  : Dev/Test , Dev/QA/Prod Environment
+
 
 **Agile**
 * Agile : CSM , CSPO , SAFE                 
@@ -124,6 +129,28 @@
 * Tools : Prd Roadmap , Prd Spec
 * Users : U Persona , user journey
 
+
+
+
+**Cloud AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+
+**Devops , CICD**
+* ALM : JIRA , TFS
+* Unit Testing : Junit 
+* Test Automation  : Selenium , Playwright , Katalon
+* SCM : Github , Git 
+* Build : Maven  , CICD , Jenkins ,CI CD Cheat Sheet
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+* Monitoring : Nagios
+* End to end tracing : New relic
 ## Links
 
 **UI**
@@ -152,31 +179,20 @@
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 
 **Press release**
-* 6p narrative
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 * [Google PR](https://blog.google/)
-
-**FAQ**
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+
+**links**
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 * [yelp support topics](https://biz.yelp.com/support-center)
-
-**UX**
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
-
-**IA**
-* TBD 
-
-**Wireframes**
+* IA : TBD
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 * [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
-
-**Prd Roadmap**
 * [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-
-**Prd Spec**
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
 ## BSA Links
 * [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
@@ -372,24 +388,7 @@
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
 
-## Product Domain
-* Search 
-* [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
-* Machine Learning
-* NLP
 
-**Machine Learning**
-* [google ml course](https://developers.google.com/machine-learning)
-* [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-* [TM ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
-* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
-* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
-* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-
-**Data Visualisation**
-* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
-* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
 
 
 
@@ -435,11 +434,10 @@
 * [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
 * [free res](https://www.volkerdon.com/pages/free-resources)
 
-**Masters**
-* [XP123](https://xp123.com/articles/)
-* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
 
 **Agile Blogs**
+* [XP123](https://xp123.com/articles/)
+* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
 * [Agile Jottings Srinath](https://srinathramakrishnan.wordpress.com/)*
 * [AgileJazz](https://agilejazz.blogspot.com/)
 * [Agile coaching](https://www.responsiveagilecoaching.com/)
