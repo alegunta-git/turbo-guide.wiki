@@ -9,6 +9,16 @@
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
+**reading**
+* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
+* [ryan commonplace book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/?amp=1)
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
+* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* https://timesofindia.indiatimes.com/education/web-stories/re-build-your-reading-habit-with-ease-8-tips/photostory/110401781.cms
+
+
 **Advanced**
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 * [ARC reports](https://darpg.gov.in/arc-reports)
@@ -106,11 +116,6 @@
 * Techniques : increase reading speed , see book as mine full of ore(!gold) , quit sub vocalizing , use index , break bus stop , peripheral vision 
 * look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
 * transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* https://timesofindia.indiatimes.com/education/web-stories/re-build-your-reading-habit-with-ease-8-tips/photostory/110401781.cms
 
 **Note taking**
 * [billgnotes](https://decidingbetter.com/?p=611)
