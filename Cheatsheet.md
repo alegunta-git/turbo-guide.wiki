@@ -1,30 +1,61 @@
 **Cheatsheet**
+* https://cheatography.com/
+
+**UI**
 * [UI Patterns](https://ui-patterns.com/patterns)
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
-* https://en.wikipedia.org/wiki/List_of_data_structures
-* https://www.bigocheatsheet.com/
-* https://algs4.cs.princeton.edu/cheatsheet/
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
-* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+**Database**
+* TBD
+
+**Web**
 * https://htmlcheatsheet.com/
 * https://htmlcheatsheet.com/js/
 * https://htmlcheatsheet.com/css/
 * https://getbootstrap.com/docs/4.0/components/buttons/
+
+**Api**
 * https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
 
+**jql**
+* https://atlassianblog.wpengine.com/wp-content/uploads/2017/01/atlassian_jql-cheat-sheet.pdf
 
+**Algo**
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+
+
+**dev**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+
+**dev best practices**
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
+
+**github**
+* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+
+
+**Glossary**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
 
 ## Blogs
 **SME**
 * manish chokani
 * louis yamada
 * Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
-* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
-* [ryan commonplace book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/?amp=1)
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
 * [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
@@ -47,13 +78,6 @@
 * [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
 * [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
 * [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
-
-
-**dev best practices**
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Google dev SG](https://developers.google.com/style)
-
 
 **Dev site links**
 * [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
