@@ -52,14 +52,6 @@
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 * [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 
-**Glossary**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* Testing : https://www.lambdatest.com/learning-hub/glossary
 
 **yt bsa**
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
@@ -219,6 +211,29 @@
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 
+
+
+## Exam Prep
+**CSM** 
+* https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
+* https://scrumtrainingseries.com/
+* https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt
+* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
+
+**CSPO**
+* https://www.scrum.org/pathway/product-owner-learning-path
+* https://training-course-material.com/training/Scrum_Product_Owner
+* http://aqqurite.se/material-from-certified-scrum-product-owner-training
+* https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
+* https://www.andycleff.com/2021/10/resources-for-product-owners/
+* [PO Anti Patterns](https://www.linkedin.com/pulse/product-owner-interview-guide-po-anti-patterns-stefan-wolpers/)
+* [PO Games](https://www.slideshare.net/IsecIndia/at-pune-2014rahul-sudame-innovation-games-for-product-owners)
+* https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/
+* https://umarani.com/how-pass-leading-safe-40-exam)
+* https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
+* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
+* [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
+
 ## JobSearch
 * [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
@@ -242,24 +257,3 @@
 * [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
 * [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
 * [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-
-## Exam Prep
-**CSM** 
-* https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
-* https://scrumtrainingseries.com/
-* https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt
-* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
-
-**CSPO**
-* https://www.scrum.org/pathway/product-owner-learning-path
-* https://training-course-material.com/training/Scrum_Product_Owner
-* http://aqqurite.se/material-from-certified-scrum-product-owner-training
-* https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
-* https://www.andycleff.com/2021/10/resources-for-product-owners/
-* [PO Anti Patterns](https://www.linkedin.com/pulse/product-owner-interview-guide-po-anti-patterns-stefan-wolpers/)
-* [PO Games](https://www.slideshare.net/IsecIndia/at-pune-2014rahul-sudame-innovation-games-for-product-owners)
-* https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/
-* https://umarani.com/how-pass-leading-safe-40-exam)
-* https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
-* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
-* [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
