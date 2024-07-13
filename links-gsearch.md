@@ -1,4 +1,29 @@
-## Blogs
+## Search Topics
+**DDG Bangs examples**
+* News : !toi  times of india , !bbc , !gn g news
+* news ios 15 , password 8 , 5 para lorem , windows cheatsheet ,video easy recipes , life quotes
+* Google Prd : !g ostechnix , !gi hadoop , !m orlando , YT : !yt cat videos 
+* Research : !w linux , !r reddit  , !q quora , 
+* Site Search : !howtogeek windows 10 , !makeuseof Windows 10 , 
+* Movies : !imdb ,
+* Travel : !ta trip advisor  , !expedia , 
+* Jobs : !li linkedin , !jobs !jobs software engineer 
+* Study : !ka algebra , !mitocw algebra ,
+* Dictionaries : !acro rss , !t amazing , !u chipmunking
+* Amazon USA  !a books/mobiles/iPhone 15 cases , Amazon India(!ain)
+* Books !books the ascent of money , !goodreads
+* Bing ( !b) , Facebook (!fb) , Twitter(!tw) 
+* Images Instagram (!ig) , Pinterest(!p) , 
+* Shopping : !yelp , ebay(!e) , !etsy , Flipkart(!fk),
+* Tech Search : !gh github ,!so stackoverflow , stachexchange !sx tuple object is not callable , * !hno hackernoon , !techradar 
+
+**ddg bangs tutorial**
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [12 Things DuckDuckGo Can Do That Google Can't | Gadgets 360](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
+* [30 Things To Do When you are Bored and have a Computer](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+
 **101 blog titles**
 * Beginners guide , experts guide , 101 basics  , 101 courses 
 * beginners guide / intermediate guide / expert guide
@@ -22,40 +47,6 @@
 * fundamentals know / magic formula / lessons learned 
 * 100 most popular cross-platform free software
 
-## ddg search
-**DDG Bangs examples**
-* News : !toi  times of india , !bbc , !gn g news
-* news ios 15 , password 8 , 5 para lorem , windows cheatsheet ,video easy recipes , life quotes
-* Google Prd : !g ostechnix , !gi hadoop , !m orlando , YT : !yt cat videos 
-* Research : !w linux , !r reddit  , !q quora , 
-* Site Search : !howtogeek windows 10 , !makeuseof Windows 10 , 
-* Movies : !imdb ,
-* Travel : !ta trip advisor  , !expedia , 
-* Jobs : !li linkedin , !jobs !jobs software engineer 
-* Study : !ka algebra , !mitocw algebra ,
-* Dictionaries : !acro rss , !t amazing , !u chipmunking
-* Amazon USA  !a books/mobiles/iPhone 15 cases , Amazon India(!ain)
-* Books !books the ascent of money , !goodreads
-* Bing ( !b) , Facebook (!fb) , Twitter(!tw) 
-* Images Instagram (!ig) , Pinterest(!p) , 
-* Shopping : !yelp , ebay(!e) , !etsy , Flipkart(!fk),
-* Tech Search : !gh github ,!so stackoverflow , stachexchange !sx tuple object is not callable , * !hno hackernoon , !techradar 
-
-
-**ddg bangs tutorial**
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [12 Things DuckDuckGo Can Do That Google Can't | Gadgets 360](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
-* [30 Things To Do When you are Bored and have a Computer](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-
-**yt links**
-* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
-* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
-
-
-## SEO Search Operators
 **Search Operator Examples**
 * business plan 2008..2011 , business plan 000000..000000 
 * seo news 2021..2022  , * "digital marketing news" 
@@ -69,27 +60,8 @@
 * [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
 * [7.4 - Search Protocol Reference](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
 
-**Operator**
-* [Link assistant](https://www.link-assistant.com/news/google-search-operators.html)
-* [35 opr](https://www.semrush.com/blog/google-search-operators/)
-* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [g adv opr](https://mangools.com/blog/google-advanced-search-operators/amp/)
-* [G Opr1](https://seosandwitch.com/google-search-operators/)
-* [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
-* [seosherpa](https://seosherpa.com/search-operators/)
-
-**seo Revision**
-* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* [popular keywords](https://www.wordstream.com/popular-keywords)
-* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
-* [seo syllabus](https://swatilathia.wordpress.com/)
-* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
-* [seo mango](https://mangools.com/blog/seopedia/)
-
 **Seo**
-* [Top Google Query Operators Every SEO Expert should know | F5 Buddy](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
+* [Top Google Query Operators | F5 Buddy](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
 * [The Most Useful Google Search Operators for SEO | Mangools](https://mangools.com/blog/google-advanced-search-operators/amp/)
 * [50+ YouTube Search Operators & YouTube Search Tips & Tricks](https://seosly.com/blog/youtube-search-operators/)
 * SEO Starter Guide: The Basics | Google Search Central  |  Documentation  |  Google Developers
@@ -106,9 +78,8 @@
 * [Top 46 SEO Interview Questions and Answers (2022)](https://career.guru99.com/top-35-seo-interview-questions/)
 * [The MARION Digital Marketing Blog - MARION Marketing 2](https://www.marion.com/marion-blog/page/2/)
 
-
 **keywords**
-* [Google Search Operators & Search Engine Queries list - Optimize Smart](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [Google Search Operators ](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [Popular Keywords | WordStream](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
 * [Google Search Operators: In-Depth List of 40 Commands to Know in 2022](https://kinsta.com/blog/google-search-operators/)
 * [End of Service Notice](https://blog.alexa.com/types-of-keywords/)
@@ -116,11 +87,7 @@
 * [100 Best YouTube Video Ideas for Beginners for 2023 | Simplilearn](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
 * [Most Visited Websites - Top Websites Ranking for October 2022 | Similarweb](https://www.similarweb.com/top-websites/)
 * [SEO Keywords: How to Find Keywords for Your Website | WordStream](https://www.wordstream.com/seo-keyword)
-* [YouTube](https://www.youtube.com/playlist?list=PLuDaS_qIKeXFlDrAla1qfgElEt1PJR6Lb)
 
-
-
-## SERP and CSE
 **SERP**
 * Web Results : Organic Results , Featured Snippets , Sitelinks
 * Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
@@ -150,9 +117,6 @@
 * [DuckDuckGo Search Engine: Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
 * [DuckDuckGo Instant Answer IT Tools and Reference Search How To - YouTube](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
 * [DuckDuckGo Search Engine Features, Tips and Tricks in Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
-
-
-## G Search 
 
 **G Search**
 * [G guide](https://www.googleguide.com/category/query-input/)
@@ -242,7 +206,6 @@
 * site:microsoft.com windows security | site:apple.com iphone 4 scratches
 * site:AMA.com medical malpractice
 
-
 **Video Search**
 * Youtube : Filters , Playlists , Shorts , #youtubetipsandtricks , filter - viewcount 
 * google hacks , this year ,short  | math tricks , long 
@@ -287,6 +250,33 @@
 * frontend conferences location:DE
 * Tutorials : "ember.js tutorials" ,  Define inheritance in oops 
 * nagios ~tutorial ,  debian installation ~tutorial ( searches for  guide, manual,)
+
+
+## Links
+**yt cse links**
+* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+
+**seo Revision**
+* [30 things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [popular keywords](https://www.wordstream.com/popular-keywords)
+* [SEO keywords](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [seo syllabus](https://swatilathia.wordpress.com/)
+* [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
+* [seo mango](https://mangools.com/blog/seopedia/)
+
+**Operator**
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [Link assistant](https://www.link-assistant.com/news/google-search-operators.html)
+* [35 opr](https://www.semrush.com/blog/google-search-operators/)
+* [g adv opr](https://mangools.com/blog/google-advanced-search-operators/amp/)
+* [G Opr1](https://seosandwitch.com/google-search-operators/)
+* [G Opr2 Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
+* [seosherpa](https://seosherpa.com/search-operators/)
+* [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
+* [YouTube](https://www.youtube.com/playlist?list=PLuDaS_qIKeXFlDrAla1qfgElEt1PJR6Lb)
 
 
 **links**
