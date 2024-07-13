@@ -159,3 +159,78 @@
 * https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
+
+## Skills
+**DCX**
+* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
+* Content: Drupal ,  PHP 
+* Mobile : MFP , IOS , Android , Xamarin , React Native 
+* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
+* CRM : CRM(Salesforce) , EAI(mulesoft)
+* RPA : UI Path , Browser Automation
+
+**Web tech**
+* OOAD/UML , RDBMS/ER 
+* Core java 
+* HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices 
+* SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI 
+* Struts , Hibernate, Spring 
+
+**Infy skills**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Web Apps : MS Web RDBMS DWBI
+* Enterprise Apps : ERP , CRM , EAI
+* Mainframe : Mainframe , AS400
+* Systems : Open Sys , Telecom , RTOS/Embedded , PDM
+
+
+**Certification**
+| Role             | Exam                                             |
+|------------------|--------------------------------------------------|
+| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
+| Business Analyst | CBAP                                             |
+| QA               | ISTB                                             |
+| Design/Architect | TOGAF                                            |
+| Dev              | SQL , Java , MCSD , Salesforce Trail             |
+| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
+| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
+| Devops           |                                                  |
+| JIRA             | JIRA Admin                                       |
+| Security         | CRISC , CISSP , CISM , CISA                      |
+| Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
+
+## IT ARCHITECTURE
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| Prog Lang        | Javascript , NodeJS ,PHP Java , Python Ruby , C C++ Haskell/Erlang, Scala   |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery Javascript , NodeJS                               |
+| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap ,Angular JS                |
+|                  | React  LAMP , MERN                                                          |
+| Java Frameworks  | Spring , Struts , Hibernate                                                 |
+| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
+| Messaging        | AMPQ , Kafka                                                                |
+| Caching          | Redis , memcache                                                            |
+| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
+| Database NOSQL   | mongodb , Cassandra                                                         |
+| Networking       | HTTPS , TCPIP                                                               |
+| Operating System | Windows , macOS ,  Unix , Linux                                             |
+| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
+|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
+| Mobile           | IOS , Android                                                               |
+| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
+| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
+| Microservices    | Spring Bot                                                                  |
+| Adv Tech         | Big Data  , Machine Learning  NLP Computer Vision                           |
+| IMP White Papers | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+| Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
+|                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
+
+
