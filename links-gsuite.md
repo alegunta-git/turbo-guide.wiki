@@ -1,3 +1,34 @@
+**Google Suite**
+* Google Search
+* Chrome 
+* Firefox , Brave 
+* Youtube
+* G Keep
+* G Calendar
+* G Drive
+* G Mail
+* G Maps
+* G News
+* G Books
+* G Scholar
+* G Lens
+* G Merchant
+* G Photos
+* G docs , sheets , slides , sites
+* PlayStore
+* G Keyboard
+
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| G Search   | SEO Queries , Custom Search Engines                     |
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| G Cal      | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     |                                                         |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| Good Reads | Reading List         |
+
 **T20 web sites**
 * Search : Google
 * Video : Youtube
@@ -35,51 +66,6 @@
 | Storage       | G Drive , Dropbox , Onedrive                                 |
 | Email         | Gmail ,Outlook , Omegle                                      |
 | Products      | Apple , Microsoft , Samsung , Oracle                         |
-
-## Google Suite
-* Google Search
-* Chrome 
-* Firefox , Brave 
-* Youtube
-* G Keep
-* G Calendar
-* G Drive
-* G Mail
-* G Maps
-* G News
-* G Books
-* G Scholar
-* G Lens
-* G Merchant
-* G Photos
-* G docs , sheets , slides , sites
-* PlayStore
-* G Keyboard
-
-**Google Tools**
-| Tool       | Work items                                              |
-|------------|---------------------------------------------------------|
-| G Search   | SEO Queries , Custom Search Engines                     |
-| Chrome     | Chrome URLs , Settings , History , Experiments          |
-| G Cal      | EPC Reminders                                           |
-| G Keep     | Short List of Tasks  , Reminders                        |
-| G Mail     |                                                         |
-| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
-| Good Reads | Reading List         |
-
-## Help Docs
-* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
-* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
-* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
-* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
-* [G Seo](https://developers.google.com/search/docs)
-* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
-* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
-* [g sheets](https://support.google.com/a/users/answer/9282959)
-
-**SC keys**
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 
 **Chrome Browser**
 * [Browser Basics - YouTube](https://www.youtube.com/watch?v=FxirRVJWUTs&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=7)
@@ -221,6 +207,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 **G Books**
 * [yt G Books](https://www.youtube.com/watch?v=0wy8fbawzsw&list=WL&index=10)
+* [yt g playbooks](https://www.youtube.com/watch?v=W84ZD31GV6I&list=WL&index=3&pp=gAQBiAQB)
 
 **G Scholar**
 
