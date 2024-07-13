@@ -17,15 +17,6 @@
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 
 
-**BSA Int Qs**
-* SOW , BRD , JAD , 
-* Explain Prototyping /Traceability/Change Management 
-* Use case framework , Explain Use cases , User stories and Agile
-* What is change request , How will you handle CR 
-* what is process modeling 
-* How capture functional reqs , 
-* Test Planning/Test Creation / test execution
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
 
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
