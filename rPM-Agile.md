@@ -27,6 +27,21 @@
 * [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 * [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
 
+
+## PDM
+**PDM Handson**
+* Patterns : UI Patterns , DB models
+* Amazon : Press Release , FAQ 
+* UX : UX , IA , Wireframes
+* Tools : Prd Roadmap , Prd Spec
+* Users : U Persona , user journey
+
+**PDM Tech Topics**
+* FE : HTML ,CSS
+* API : HTTP , JSON , REST , API 
+* Prog Tools : SQL , Python 
+* Tools : NP++ , chromedev , g analytics , ecomm tools
+
 ## Project Management
 **Project Management**
 * Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
