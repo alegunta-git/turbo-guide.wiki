@@ -6,6 +6,7 @@
 
 **Cheatsheet**
 * https://cheatography.com/
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 
 **UI**
 * [UI Patterns](https://ui-patterns.com/patterns)
