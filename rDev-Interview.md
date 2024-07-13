@@ -16,27 +16,6 @@
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 
-## Question Bank 
-**PM**
-* [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
-* [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
-)
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-
-**Behavioral**
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
-* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-
-**PM blogs**
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-
-**PDM**
-* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
-* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
 **BSA Int Qs**
 * SOW , BRD , JAD , 
@@ -47,13 +26,6 @@
 * How capture functional reqs , 
 * Test Planning/Test Creation / test execution
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-
-**Agile**
-* [Agile Int](https://mindmajix.com/agile-interview-questions)
-* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
 
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
@@ -288,75 +260,3 @@
 * Ranking and learning to rank
 
 
-## Skills
-**DCX**
-* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
-* Content: Drupal ,  PHP 
-* Mobile : MFP , IOS , Android , Xamarin , React Native 
-* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
-* CRM : CRM(Salesforce) , EAI(mulesoft)
-* RPA : UI Path , Browser Automation
-
-**Web tech**
-* OOAD/UML , RDBMS/ER 
-* Core java 
-* HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices 
-* SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI 
-* Struts , Hibernate, Spring 
-
-**Infy skills**
-* Misc : Globus , Domain (BSA) , PTFT(QA)
-* Web Apps : MS Web RDBMS DWBI
-* Enterprise Apps : ERP , CRM , EAI
-* Mainframe : Mainframe , AS400
-* Systems : Open Sys , Telecom , RTOS/Embedded , PDM
-
-
-**Certification**
-| Role             | Exam                                             |
-|------------------|--------------------------------------------------|
-| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
-| Business Analyst | CBAP                                             |
-| QA               | ISTB                                             |
-| Design/Architect | TOGAF                                            |
-| Dev              | SQL , Java , MCSD , Salesforce Trail             |
-| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
-| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
-| Devops           |                                                  |
-| JIRA             | JIRA Admin                                       |
-| Security         | CRISC , CISSP , CISM , CISA                      |
-| Networking       | CompTIA , ITIL , CEH , Cisco                     |
-
-
-## IT ARCHITECTURE
-| Tech             | Notes                                                                       |
-|------------------|-----------------------------------------------------------------------------|
-| Prog Lang        | Javascript , NodeJS ,PHP Java , Python Ruby , C C++ Haskell/Erlang, Scala   |
-| Front-End tech   | HTML5 , CSS/CSS3 , Jquery Javascript , NodeJS                               |
-| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap ,Angular JS                |
-|                  | React  LAMP , MERN                                                          |
-| Java Frameworks  | Spring , Struts , Hibernate                                                 |
-| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
-| Messaging        | AMPQ , Kafka                                                                |
-| Caching          | Redis , memcache                                                            |
-| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
-| Database NOSQL   | mongodb , Cassandra                                                         |
-| Networking       | HTTPS , TCPIP                                                               |
-| Operating System | Windows , macOS ,  Unix , Linux                                             |
-| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
-|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
-| Mobile           | IOS , Android                                                               |
-| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
-| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
-| CRM              | Salesforce , open CRM                                                       |
-| eCommerce        | Magento                                                                     |
-| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
-| Microservices    | Spring Bot                                                                  |
-| Adv Tech         | Big Data  , Machine Learning  NLP Computer Vision                           |
-| IMP White Papers | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
-| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
-|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
-| Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
-|                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
