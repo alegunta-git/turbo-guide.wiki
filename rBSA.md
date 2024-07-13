@@ -22,6 +22,17 @@
 * Process Flow ,  Process Improvement Progress Report 
 * Navigation Map , Org Chart , Performance Report 
 
+
+**BSA Int Qs**
+* SOW , BRD , JAD , 
+* Explain Prototyping /Traceability/Change Management 
+* Use case framework , Explain Use cases , User stories and Agile
+* What is change request , How will you handle CR 
+* what is process modeling 
+* How capture functional reqs , 
+* Test Planning/Test Creation / test execution
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+
 **bsa Links**
 * [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
 * [bsa blog](https://aoteastudios.com/blog/)
