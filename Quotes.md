@@ -1,4 +1,3 @@
-## Key
 **Rule of Thumb**
 * Minimize *ALL OR NONE* approach , Identify and Implement next step (doable things)
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
@@ -12,7 +11,6 @@
 * Basically ,I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
 
 
-## Tech tips
 **search and CSE**
 * Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt 
 * Learn and Use ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
@@ -34,8 +32,7 @@
 * emails : short , cut to the chase , use headers Q FYI Req , Summary First / Details Body/ Data Appendix  
 * gmail : canned responses , outlook : templates , boiler plate writeup , checklists , 
 
-
-## GTD
+**GTD**
 * GTD - David Allen , Monthly/Weekly/Daily Todos , Categories : Errands,Daily Work, Maintenance , Reminder - Tickler(CF), Travel Plans
 * 3 MIT ,  Goals -> Values -> Action Plans -> Daily Activities (Business/Personal) , Phone calls
 * Bujo (Diary)
@@ -49,7 +46,6 @@
 * Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First.,, Ask Yourself If It Sparks Joy
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
-## Study
 **Book reading**
 * (1)!read e2e (2)Backlog - MUST/Reference/Information (3) look for key points /summaries/diagrams
 * Quit More Books ,  Choose Books You Can Use Instantly , Create Searchable Notes , reading tracker 
@@ -62,7 +58,6 @@
 * Digital notes : store hours , to visit , store hours , home inventory ( s no) 
 * note taking - record and summarize  (use onenote) , cornell (Cue/notes/summaries) ,g voice notes (mic) , g lens 
 
-## Management
 **Lessons Learned**
 * Dont Solve A LOT OF of problems - Pick 3 Initiatives
 * Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , Aim Top-3 initiatives , List of actions / Focus areas ( 2 weeks) , Scorecard
@@ -112,35 +107,4 @@
 * The Matrix , Scenario/Probability tree
 
 
-## Finance
-**Finance**
-* Charles Munger's Latticework of Mental Models 
-* Behavioral finance : Sunk cost fallacy , Opportunity cost
 
-**Topics**
-* Income tax
-* JAIIB (basics ,adv)
-* NISM (IA , RA , MF)
-* ETW : qs , yt case study 
-* NCFM(MF,Eq),  CFP , P Fin India , P Fin USA - on hold
-* masters : WB , PL , Dr Alexander
-
-**Investments**
-* E Fund : E Fund
-* Insurance : Life Insurance , Health Ins ,2w / 4w Ins
-* Debt : FD , RD 
-* Debt : EPF , PPF , POMIS , NSC
-* Others : real estate , gold
-* MF/Equity : SIP , ELSS ,Stocks
-* Plans : Tax Planning , Inv Planning  , Est Planning  , Will    
-
-**Ratios**
-* Benjamin Franklin says: "An investment in knowledge pays the best interest".
-* Savings Ratio = Savings / Gross Income , FG : targeting a 20% savings rate,
-* 50/30/20 : monthly income is Rs. 50,000, saving 10000
-* Debt to income ratio : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30%
-* Maintain a debt-to-income ratio below 30% (considered favourable by lenders difficult to get a loan DTI > 40%.
-* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
-* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
-* 100 – age equity investment rule
-* 10X life insurance rule , 10 time annual income 
