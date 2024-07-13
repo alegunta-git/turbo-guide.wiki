@@ -32,3 +32,16 @@ Welcome to the turbo-guide wiki!
 * AMD Ryzen 3 - Very slow, cheapest laptops , R5 - Best speed , R7 - gaming/video ,R9 - Rocket ship level performance 
 * Core i3 - Very slow, i5 -  day-to-day apps MS Office, browser use , i7 -video editing ,i9 - Intel's rocket ship level performance 
 * lenovo b40 specs : https://www.gadgets360.com/lenovo-b40-80-4927
+
+## Problem Solving
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
