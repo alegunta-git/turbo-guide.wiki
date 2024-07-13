@@ -4,7 +4,6 @@
 * [High Scalability](http://highscalability.com/all-time-favorites/)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
-
 **Cheatsheet**
 * https://cheatography.com/
 
@@ -216,3 +215,17 @@
 * [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+## Help Docs
+* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
+* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
+* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
+* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
+* [G Seo](https://developers.google.com/search/docs)
+* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
+* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
+* [g sheets](https://support.google.com/a/users/answer/9282959)
+
+**SC keys**
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
