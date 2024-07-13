@@ -1,4 +1,10 @@
 ## BSA
+
+**Press release**
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [Google PR](https://blog.google/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+
 **BSA**
 * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
 * Knowledge of Req patterns , Interfaces , Data modeling
@@ -82,3 +88,26 @@
 * [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
 * [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 * [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+
+**IT Product Domain**
+* Search
+* Information Retrieval 
+* Machine Learning
+* NLP
+* AI , Generative AI , ChatGPT
+* Big Data , Computer Vision
+* ecommerce, SEO
+
+**IR**
+* [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
+
+**Machine learning**
+* [google ml course](https://developers.google.com/machine-learning)
+* [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [TM ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
