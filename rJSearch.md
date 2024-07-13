@@ -1,5 +1,10 @@
+**Skills**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
 
-## JobSearch
+
+**JobSearch**
 * [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
 * [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
