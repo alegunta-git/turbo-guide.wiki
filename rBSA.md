@@ -1,5 +1,4 @@
 ## BSA
-
 **Press release**
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 * [Google PR](https://blog.google/)
@@ -18,6 +17,7 @@
 * Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
 
 **22 Visual models BSA**
+* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
 * Activity Diagram , Business Domain Model , Scope Model 
 * Data Flow , Data model ,Use Case , UI Wireframe
 * Stakeholder Map , SWOT Analysis 
@@ -27,7 +27,6 @@
 * Feature Prioritization and Stakeholder Matrix , Feature Road map 
 * Process Flow ,  Process Improvement Progress Report 
 * Navigation Map , Org Chart , Performance Report 
-
 
 **BSA Int Qs**
 * SOW , BRD , JAD , 
@@ -40,17 +39,14 @@
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
 
 **bsa Links**
-* [BSA blog](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [bsa blog](https://aoteastudios.com/blog/)
+* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [blog aotstudios](https://aoteastudios.com/blog/)
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-
 
 **yt bsa**
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
 * [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
-
 
 ## QA 
 **QA**
@@ -59,11 +55,10 @@
 * Test Automation : Selenium , Playwright 
 * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
 
-
 **Testing**
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
 * [onecore Test case Archives](https://onecore.net/archives)
-* [ecomm1](https://artoftesting.com/ecommerce)
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)
 * [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
 
 ## IT Service Domain
@@ -77,7 +72,7 @@
 ## DCX Domain
 * Portal : PHP and Mysql book
 * ecomm : Magento User guide 
-* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+  * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
 * Mobile ( IOS , Android)
 * Cloud (AWS / GCP/ MS Azure)
 
@@ -102,11 +97,13 @@
 * [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
 
 **Machine learning**
-* [google ml course](https://developers.google.com/machine-learning)
-* [yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [IMP google machine learing](https://developers.google.com/machine-learning)
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-* [TM ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+
+**Data Science**
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
