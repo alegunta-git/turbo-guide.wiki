@@ -11,24 +11,6 @@
 * https://www.bigocheatsheet.com/
 * https://algs4.cs.princeton.edu/cheatsheet/
 
-**Scalability**
-* Scalability : Sys Design , SRE , High Scalability 
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-
-**WhitePapers**
-* Google and Amazon whitepapers
-* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
-* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-
 **Database**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
@@ -208,3 +190,75 @@
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
 * [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+
+
+## IT Service Domain
+**List of Domains**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom , Travel , Entertainment
+* Manufacturing , Supply Chain , Retail 
+* Energy , Oil and Gas
+
+## DCX Domain
+* Portal : PHP and Mysql book
+* ecomm : Magento User guide 
+  * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* Mobile ( IOS , Android)
+* Cloud (AWS / GCP/ MS Azure)
+
+**Cloud AWS**
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+
+**IT Product Domain**
+* Search
+* Information Retrieval 
+* Machine Learning
+* NLP
+* AI , Generative AI , ChatGPT
+* Big Data , Computer Vision
+* ecommerce, SEO
+
+**Scalability**
+* Scalability : Sys Design , SRE , High Scalability 
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+**IR**
+* [Introduction to Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
+* [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
+* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
+* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
+* [Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
+
+
+**Machine learning**
+* [IMP google machine learing](https://developers.google.com/machine-learning)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+
+**Data Science**
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+
+**WhitePapers**
+* Google and Amazon whitepapers
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
