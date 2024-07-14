@@ -312,8 +312,3 @@
 * [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
 * [search-workshop-tipsheet-april-2016.pdf](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
 
-**books**
-* [Introduction to Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
-* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
-* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
-* [Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
