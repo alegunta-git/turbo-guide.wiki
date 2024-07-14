@@ -79,6 +79,7 @@
 * [mf 42/260](https://freefincal.com/only-42-out-of-260-equity-mutual-funds-consistently-outperformed-the-nifty-50/)
 * [mf screener](https://freefincal.com/equity-mutual-fund-screener-april-2024-shortlist-consistent-performers/)
 * [networth](https://freefincal.com/how-i-learnt-to-keep-it-simple-and-build-a-net-worth-19-times-my-annual-expenses/)
+* Equity MF screener : https://freefincal.com/equity-mutual-fund-screener-july-2024-shortlist-consistent-performers/
 
 **MF**
 * [MF jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
