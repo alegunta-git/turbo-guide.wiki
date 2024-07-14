@@ -1,37 +1,9 @@
-**Scalability**
-* Scalability : Sys Design , SRE , High Scalability 
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-
 **Cheatsheet**
 * https://cheatography.com/
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-
-**UI**
-* [UI Patterns](https://ui-patterns.com/patterns)
-* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
-
-**Database**
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
-
-
-**Unix**
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
-
-
-**Web**
-* https://htmlcheatsheet.com/
-* https://htmlcheatsheet.com/js/
-* https://htmlcheatsheet.com/css/
-* https://getbootstrap.com/docs/4.0/components/buttons/
-
-**Api**
-* https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
-
-**jql**
-* https://atlassianblog.wpengine.com/wp-content/uploads/2017/01/atlassian_jql-cheat-sheet.pdf
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
 **Algo**
 * https://en.wikipedia.org/wiki/List_of_data_structures
@@ -39,9 +11,50 @@
 * https://www.bigocheatsheet.com/
 * https://algs4.cs.princeton.edu/cheatsheet/
 
-**dev**
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+**Scalability**
+* Scalability : Sys Design , SRE , High Scalability 
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+**WhitePapers**
+* Google and Amazon whitepapers
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+**Database**
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+* UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
+* [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
+
+**UI**
+* [UI Patterns](https://ui-patterns.com/patterns)
+* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
+* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
+* [ui patterns list](https://design.mindsphere.io/patterns/button.html)
+* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
+
+**Web design**
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [web design guidelines](https://designsystem.digital.gov/)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* https://htmlcheatsheet.com/
+* https://htmlcheatsheet.com/js/
+* https://htmlcheatsheet.com/css/
+* https://getbootstrap.com/docs/4.0/components/buttons/
+
 
 **dev best practices**
 * [Google Java](https://google.github.io/styleguide/javaguide.html)
@@ -53,35 +66,10 @@
 * [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 
+**jql**
+* https://atlassianblog.wpengine.com/wp-content/uploads/2017/01/atlassian_jql-cheat-sheet.pdf
 
-**Glossary**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
-
-
-
-**UI**
-* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
-* [ui patterns list](https://design.mindsphere.io/patterns/button.html)
-* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
-* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
-* UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
-* [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
-
-**Web design**
-* [web style guide](https://webstyleguide.com/wsg3/index.html)
-* [web design guidelines](https://designsystem.digital.gov/)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
-* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
-* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-
-**links**
+**pdm links**
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 * [yelp support topics](https://biz.yelp.com/support-center)
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
@@ -91,7 +79,6 @@
 * [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
-
 
 **HTMLCSS**
 * https://www.tutorialstonight.com/html-tags-list-with-examples*
@@ -107,12 +94,9 @@
 * JSON
 * REST API 
 * API Design
-
-**http and json**
+* https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
 * [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-
-**API Concepts**
 * Popular API : Facebook , Amazon WebServices
 * [REST API tutorial](https://www.restapitutorial.com/)
 * [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
@@ -141,13 +125,11 @@
 * [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
-
 **Python**
 * Python code snippets
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
 
-
-**Tools**
+## Tools
 * NP++(Text editor)
 * Chromedev
 * G Analytics
@@ -167,7 +149,7 @@
 * [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 
-
+## Blogs
 **SME blogs**
 * manish chokani
 * louis yamada
@@ -204,19 +186,6 @@
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 
-
-**WhitePapers**
-* Google and Amazon whitepapers
-* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
-* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-
 ## Help Docs
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
@@ -228,5 +197,14 @@
 * [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
 * [g sheets](https://support.google.com/a/users/answer/9282959)
 
-**SC keys**
+## Shortcut Keys
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+
+## Glossary
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
