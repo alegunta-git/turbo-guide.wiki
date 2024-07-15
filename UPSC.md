@@ -157,7 +157,9 @@
 * [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
 * [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
 * [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
-* [tips to read and remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
+
 
 **yt Note Taking**
 * [yt Alex books take notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=PLmMyXRtEtJEbpcDHcySTAefGOFKPA_e_z&index=5)
