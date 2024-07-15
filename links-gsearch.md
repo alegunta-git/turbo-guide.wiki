@@ -1,8 +1,7 @@
 ## Topics
 **dorks**
 * [gdroks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* [30 Things To Do When you are Bored and have a Computer](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-
-computer/)
+* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 
 **DDG Bangs examples**
 * news ios 15 , password 8 , 5 para lorem , windows cheatsheet ,video easy recipes , life quotes
