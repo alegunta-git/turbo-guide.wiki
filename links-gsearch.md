@@ -5,22 +5,31 @@
 computer/)
 
 **DDG Bangs examples**
-* News : !toi  times of india , !bbc , !gn g news
 * news ios 15 , password 8 , 5 para lorem , windows cheatsheet ,video easy recipes , life quotes
-* Google Prd : !g ostechnix , !gi hadoop , !m orlando , YT : !yt cat videos 
-* Research : !w linux , !r reddit  , !q quora , 
-* Site Search : !howtogeek windows 10 , !makeuseof Windows 10 , 
-* Movies : !imdb ,
+* best hero in mission impossible !g !w !imdb 
+* Search for bangs : !bang
+* Youtube Video search :  !yt dennis ritchie  , !yt cat videos
+* Wikipedia Search  : !w linux  , !w pizza
+* Images Instagram (!ig) , Pinterest(!p) , Google Image : !gi flowers hadoop
+* Google search: Google !g ostechnix , Google Scholar !gsc
+* Google Map : !gmap Delhi , !m orlando 
+* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers
+* Amazon : Amazon USA !a ,  Amazon India !ain , !a books  , !a iPhone 15 cases
+* Books : Amazon Books !books , !books the ascent of money , Kindle !kindle the ascent of money  , Good Reads !goodreads
+* News : Google News !gn , Times of india !toi ,  The washington Post !twp , BBC !bbc
+* Q&A Site :  Reddit !r , Quora !q , Wolfram Alpha !wa , Medium !medium , Blogspot !blogspot , Slideshare !slideshare , !wa solve 8x + 6 = 15x -8
+* Dev Sites : !gh github ,!so stackoverflow , stachexchange !sx tuple object is not callable ,  !sx java pointers
+* Dev Sites : !hno hackernoon , !techradar 
+* Jobs : !li linkedin , indeed !jobs !jobs software engineer 
+* Social media : Facebook (!fb) , Twitter(!tw) 
+* Shopping :  Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
+* Movies : netflix !nf , IMDB !imdb
 * Travel : !ta trip advisor  , !expedia , 
-* Jobs : !li linkedin , !jobs !jobs software engineer 
-* Study : !ka algebra , !mitocw algebra ,
-* Dictionaries : !acro rss , !t amazing , !u chipmunking
-* Amazon USA  !a books/mobiles/iPhone 15 cases , Amazon India(!ain)
-* Books !books the ascent of money , !goodreads
-* Bing ( !b) , Facebook (!fb) , Twitter(!tw) 
-* Images Instagram (!ig) , Pinterest(!p) , 
-* Shopping : !yelp , ebay(!e) , !etsy , Flipkart(!fk),
-* Tech Search : !gh github ,!so stackoverflow , stachexchange !sx tuple object is not callable , * !hno hackernoon , !techradar 
+* MS Sites : Bing ( !b)
+* Site Search : !howtogeek windows 10 , !makeuseof Windows 10 , Game FAQs , Cheat sheet : !gfaqs Ace Attorney
+* Study : Khan Academy  !ka algebra , MIT !mitocw algebra , !ted , !udemy
+* Dictionaries : !acro rss , !t amazing , !u chipmunking , !ox grammar
+
 
 **Search Operator Examples**
 * business plan 2008..2011 , business plan 000000..000000 
