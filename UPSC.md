@@ -9,14 +9,6 @@
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
-**reading**
-* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
-* [ryan commonplace book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/?amp=1)
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* https://timesofindia.indiatimes.com/education/web-stories/re-build-your-reading-habit-with-ease-8-tips/photostory/110401781.cms
 
 **Advanced**
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
@@ -137,6 +129,22 @@
 * look keywords(50% not imp) ,take breaks(timer 30m) , underline/circle/margin notes/highlight , dog ear imp page(250 bk - 25p ) 
 * transfer keynotes to front of book , , when finished , re-read dog-eared pages , draw mind map 
 
+**reading**
+* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
+* [ryan commonplace book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/?amp=1)
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
+* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* https://timesofindia.indiatimes.com/education/web-stories/re-build-your-reading-habit-with-ease-8-tips/photostory/110401781.cms
+
+* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
+
+
 **Note taking**
 * [billgnotes](https://decidingbetter.com/?p=611)
 * [billg review](https://grokable.com/2003/04/post-billg-review/)
@@ -144,22 +152,6 @@
 * [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
 * [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
 * [notion](https://nira.com/how-to-use-notion/)
-
-**hacks**
-* NIRF 2024 ranking : https://www.careerpower.in/school/article/nirf-ranking-2024-engineering
-* [learning strategies](https://lsc.cornell.edu/notes.html)
-* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
-* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
-* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
-* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
-
-**ytStudy tips**
-* [yt highlight text](https://youtu.be/A-wpSMcKZ-o?si=11xGU74-P6q2Bsyc)
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s) 
-* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
-
 
 **yt Note Taking**
 * [yt Alex books take notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=PLmMyXRtEtJEbpcDHcySTAefGOFKPA_e_z&index=5)
@@ -169,3 +161,12 @@
 * [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 * [yt take notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
 * [yt become smart](https://www.youtube.com/watch?v=C5OJJD3Eytk&list=WL&index=3)
+
+**hacks**
+* NIRF 2024 ranking : https://www.careerpower.in/school/article/nirf-ranking-2024-engineering
+* [learning strategies](https://lsc.cornell.edu/notes.html)
+* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
+* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
+
