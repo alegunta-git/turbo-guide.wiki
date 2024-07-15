@@ -203,7 +203,8 @@
 ## DCX Domain
 * Portal : PHP and Mysql book
 * ecomm : Magento User guide 
-  * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
 * Mobile ( IOS , Android)
 * Cloud (AWS / GCP/ MS Azure)
 
