@@ -2,6 +2,7 @@
 **dorks**
 * [gdroks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 * [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* G adv : iphone 15 Site: https://www.theverge.com
 
 **DDG Bangs examples**
 * news ios 15 , password 8 , 5 para lorem , windows cheatsheet ,video easy recipes , life quotes
@@ -29,17 +30,16 @@
 * Study : Khan Academy  !ka algebra , MIT !mitocw algebra , !ted , !udemy
 * Dictionaries : !acro rss , !t amazing , !u chipmunking , !ox grammar
 
-
 **Search Operator Examples**
 * business plan 2008..2011 , business plan 000000..000000 
-* seo news 2021..2022  , * "digital marketing news" 
+* seo news 2021..2022  , "digital marketing news" 
 * (baseball OR soccer) athletes  ,  algebra ~references 
 * "search Marketing guides" ,  "power user guide" , "direct sales" training 
-* intitle:self help books ,  intitle login password , allintitle:inbound marketing campaign |  best thai food in chicago 
-* “list of + SEO + sites” , git “useful sites” , CRM + “top 10 resources” , Digital marketing + “recommended resources”
+* intitle:self help books ,  intitle login password , allintitle:inbound marketing campaign 
+* best thai food in chicago 
+* “list of + SEO + sites” , git “useful sites” 
+* CRM + “top 10 resources” , Digital marketing + “recommended resources”
 * Keyword + "whitepapers" , "videos"  , "podcasts" , tools , articles , 
-
-**Basics**
 * Check content on google news , web ,  images , shopping , videos [ sagittaria : web/news/shopping/videos/]
 * lateral browsing - open links in new tabs , duplicate Tab , Pin Tab , Drag and Drop URL 
 * Voice Search - Mic , Reverse Image - Camera  , G Lens , 
@@ -52,9 +52,6 @@
 * outlook tips/ tricks ( Videos / ALL)
 * food joints 110033
 
-**G adv**
-* g adv : iphone 15 Site: https://www.theverge.com
-
 **SERP**
 * Web Results : Organic Results , Featured Snippets , Sitelinks
 * Ads : Google Ads (Paid) , G Shopping  , Apps , Guided Tours , Travel guide , Pop Destinations
@@ -63,7 +60,6 @@
 * Knowledge Panel :  Container , Reviews , Streaming
 * Other results : Related Searches , People Also Ask , Search by Photos , People Also Search For , Knowledge Graph ,Questions and Answers
 * Other results : Movies , Twitter , Route Planner , Sport Results , Map , Stocks & Exchange Rates , Flight Info 
-
 
 **books**
 * new york times best sellers , favorite book 
@@ -74,8 +70,7 @@
 * star wars release date , titanic casts /budget / characters / director
 
 **Shopping**
-* bathroom redesign ideas  ,  google pixel 3 review 
-* laptop rs30000..40000
+* bathroom redesign ideas  ,  google pixel 3 review , laptop rs30000..40000
 * lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
 * intitle:2022 laptops for students  
 * macbook pro store:amazon.com 
@@ -96,25 +91,24 @@
 * google search hacks reel ,  google search hacks instagram
 
 **edu**
-* domain tutorial (sailing)
-* domain glossary ( project management / agile ) 
 * define term , *-search , "childhood * obesity"
 * domain dictionary/terms
+* domain glossary ( project management / agile ) 
+* domain tutorial (sailing)
 * domain database (fish/education)
 * "artificial intelligence" site:edu syllabus ,site:in 
 * bay area resource for teachers
 * model airplanes how-to , diy 
 
 **FILETYPE**
-* filetype:pdf search cheat sheet | tax forms 
-* filetype:pdf  technology trend report 2018  | consulting case interview pdf
+* filetype:pdf search cheat sheet | tax forms | technology trend report 2018  | consulting case interview pdf
 * filetype:xls checkbook | excel budget template | "super bowl winners"
 * filetype:ppt high school geometry tutorial
 * filetype:py regression site:github.com
 
 **SITE SEARCH**  
-* "google search operators" site:kinsta.com  |  how to get abc site:quora.com | * site:nytimes.com college admissions  
-* site:gov tax forms |  immigration statistics.
+* "google search operators" site:kinsta.com 
+*  how to get abc site:quora.com | site:nytimes.com college admissions  | site:gov tax forms | site:gov immigration statistics.
 * site:stackoverflow.com polymorphism 
 * site:lifehacker.com keyboard shortcuts 
 * site:makeuseof.com  productivity tips , "laptop for students" , python 
