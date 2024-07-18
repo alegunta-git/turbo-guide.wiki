@@ -1,10 +1,10 @@
 Welcome to the turbo-guide wiki!
 
 **Flash report**
-| Tasks                        | Reading                           | Office Work                  | P Finance                         | 
-|------------------------------|-----------------------------------|------------------------------|-----------------------------------|
-| Paper Notes                  | Reading List                      | 90d OKR's                    | List Tasks                        |
-| G keep                       | Notes / Revision                  | w/e review                   | Reading/Calculator                |
+* Tasks : Bujo , Weekly Flash Report , G Keep/Paper notes
+* Reading : Reading List , Notes , Revision
+* Office Work : 90d OKR's , w/e review
+* P Finance :  List of tasks , Reading , fin calc
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
