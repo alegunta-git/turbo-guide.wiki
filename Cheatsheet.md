@@ -1,3 +1,16 @@
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
+
+
 **Cheatsheet**
 * https://cheatography.com/
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
@@ -288,3 +301,12 @@
 * [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+**To learn**
+* [Issue Tree](https://www.google.com/search?newwindow=1&sca_esv=e7c61076d940b7cd&sca_upv=1&rlz=1C1CHBF_enIN1097IN1097&sxsrf=ADLYWILtABEkg2_mGM1AWFleSMTb4R41tQ:1720962160883&q=issue+tree+examples&uds=ADvngMjgtm3fn-EjXOciGtMZD4MQpphQzXEdjN39LbeuMi-feqiQo5hWkhtroPalRtVP6wJ24y_UoanIo3edgj-zal0MLExVnJCLTMFKNucC9PdHNXir9KA&sa=X&ved=2ahUKEwjot5XSy6aHAxXaTWwGHdHUBzIQkc0JegQIChAB&ictx=0&biw=1280&bih=559&dpr=1.5)
+* [Mckinsey deck](https://www.google.com/search?newwindow=1&sca_esv=e7c61076d940b7cd&sca_upv=1&rlz=1C1CHBF_enIN1097IN1097&sxsrf=ADLYWIKpWbO0wWWHBkvmG0Hx_9CNZFNQIg:1720962201995&q=mckinsey+deck+examples&uds=ADvngMg4-hl8J3TGGBDBa6yFaeMkmpUt8GdFjv0HS6pCExCBJFrycQBqUiE2W8QqZZdaGAJ9zh9uoWG9RLu_u8fnBwWVRlMw2pNL0yoXluTYiAmNnJfEnuw&sa=X&ved=2ahUKEwjf7eLly6aHAxWvcGwGHRk2AToQkc0JegQIChAB&ictx=0&biw=1280&bih=559&dpr=1.5)
+* [Roadmap](https://www.google.com/search?q=roadmap+examples&newwindow=1&sca_esv=e7c61076d940b7cd&sca_upv=1&rlz=1C1CHBF_enIN1097IN1097&biw=1280&bih=559&sxsrf=ADLYWILT6y5L-j7yozb0f3vSZCcF76H34Q%3A1720962241017&ei=wcyTZuBVkpax4w-6t7nYDg&oq=roadmap+&gs_lp=Egxnd3Mtd2l6LXNlcnAiCHJvYWRtYXAgKgIIADIKEAAYgAQYQxiKBTIKEAAYgAQYQxiKBTIOEAAYgAQYkQIYsQMYigUyCxAAGIAEGJECGIoFMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyBRAAGIAEMgUQABiABDIFEAAYgAQyCBAAGIAEGLEDSPMWUABYhBFwAXgBkAEAmAGCAqABsQqqAQUxLjYuMrgBA8gBAPgBAZgCCqACmAvCAhEQLhiABBiRAhjRAxjHARiKBcICDhAuGIAEGLEDGIMBGIoFwgIFEC4YgATCAhEQLhiABBixAxjRAxiDARjHAcICCxAAGIAEGLEDGIMBwgILEC4YgAQYsQMYgwHCAhEQLhiABBixAxiDARjlBBiKBcICEBAuGIAEGNEDGEMYxwEYigXCAg4QLhiABBixAxjUAhiKBcICBhAAGBYYHpgDAJIHBTIuNi4yoAfoYw&sclient=gws-wiz-serp)
+* [FAQ](https://www.google.com/search?q=faq+examples&newwindow=1&sca_esv=e7c61076d940b7cd&sca_upv=1&rlz=1C1CHBF_enIN1097IN1097&biw=1280&bih=559&sxsrf=ADLYWIJA2TeUvrXukDgDfSPabqhgtu-PqA%3A1720962211369&ei=o8yTZrmcFqu6seMPiey7kAo&oq=faq+exam&gs_lp=Egxnd3Mtd2l6LXNlcnAiCGZhcSBleGFtKgIIADIKEAAYgAQYQxiKBTIFEAAYgAQyChAAGIAEGEMYigUyBRAAGIAEMgoQABiABBgUGIcCMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARIwQ5QAFiUCHAAeAGQAQCYAXigAcEGqgEDMy41uAEDyAEA-AEBmAIIoAKJB8ICBBAjGCfCAgsQABiABBiRAhiKBcICERAuGIAEGLEDGNEDGIMBGMcBwgILEAAYgAQYsQMYgwHCAg4QLhiABBixAxiDARjUAsICFhAuGIAEGLEDGNEDGEMYgwEYxwEYigXCAggQLhiABBixA8ICDhAAGIAEGJECGLEDGIoFwgIIEAAYgAQYsQPCAgUQLhiABJgDAJIHAzIuNqAHtD8&sclient=gws-wiz-serp)
+* [WBS](https://www.google.com/search?q=wbs+examples&rlz=1C1CHBF_enIN1097IN1097&oq=wbs+examples&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCDE1NzRqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8)
+* [Project Schedule](https://www.google.com/search?q=project+schedule+examples&newwindow=1&sca_esv=e7c61076d940b7cd&sca_upv=1&rlz=1C1CHBF_enIN1097IN1097&sxsrf=ADLYWIKyo4qxqdCkkzIBZ4HiWfLFqRiCKQ%3A1720961348281&ei=RMmTZoD0ELaaseMPlriOiAY&oq=project+schedule+examples&gs_lp=Egxnd3Mtd2l6LXNlcnAiGXByb2plY3Qgc2NoZWR1bGUgZXhhbXBsZXMqAggAMgUQABiABDIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHkixLlAAWIAocAV4AZABAJgBmAGgAbwYqgEFMTEuMTm4AQPIAQD4AQGYAiOgAs4awgIKEAAYgAQYQxiKBcICChAuGIAEGEMYigXCAgsQABiABBiRAhiKBcICDRAAGIAEGLEDGEMYigXCAgsQLhiABBixAxiDAcICCxAAGIAEGLEDGIMBwgIHEAAYgAQYCsICCxAAGIAEGIYDGIoFwgIIEAAYgAQYogTCAgcQABiABBgNmAMAkgcEOS4yNqAHt8AB&sclient=gws-wiz-serp)
+* [Fin Modeling](https://www.google.com/search?q=finance+modeling+examples&newwindow=1&sca_esv=e7c61076d940b7cd&sca_upv=1&rlz=1C1CHBF_enIN1097IN1097&sxsrf=ADLYWIKT3AV_w3OhzcU8LL-L7nSOD3Vvjg%3A1720962097428&ei=McyTZtLeGfaVseMP-M6raA&ved=0ahUKEwiSu_Szy6aHAxX2SmwGHXjnCg0Q4dUDCA8&uact=5&oq=finance+modeling+examples&gs_lp=Egxnd3Mtd2l6LXNlcnAiGWZpbmFuY2UgbW9kZWxpbmcgZXhhbXBsZXMyBBAjGCcyBBAjGCcyBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjILEAAYgAQYhgMYigVI6Q1Q9wJYvQtwAXgBkAEAmAF-oAGxA6oBAzAuNLgBA8gBAPgBAZgCBaAC6APCAgoQABiwAxjWBBhHwgIIEAAYgAQYogSYAwCIBgGQBgiSBwMxLjSgB-sh&sclient=gws-wiz-serp)          
