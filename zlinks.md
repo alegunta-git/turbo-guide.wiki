@@ -1,14 +1,4 @@
 
-## Driving
-**Driving**
-* [Car Left and right](https://www.youtube.com/watch?v=pm-XV0JkYU4&list=WL&index=3&pp=gAQBiAQB)
-* [Hand signals](https://www.youtube.com/watch?v=rx5MfkfSYQQ&list=WL&index=4&pp=gAQBiAQB)
-* [Driving license test](https://www.youtube.com/watch?v=i0h0h0Vvk4I&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=10&pp=gAQBiAQB)
-
-**Vehicle Maintenance**
-* [motor cycle checklist](https://www.team-bhp.com/forum/motorbikes/180937-my-pdi-checklist-gearless-scooters.html)
-* [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
-
 ## Travel
 **India**
 * [Guj Tour](https://www.indovacations.net/Gujarat-tour-Package/Best_Gujarat_Tour.htm)
