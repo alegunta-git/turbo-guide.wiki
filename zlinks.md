@@ -1,14 +1,3 @@
-## EPC
-**Plumbing**
-* [yt skilltrain - plumbing](https://www.youtube.com/watch?v=-YCp-msm3oM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=9&pp=gAQBiAQB)
-
-**House Construction**
-* [Blog House construction](https://houseconstructiontips.com/)
-* [House Plan](https://www.homeplansindia.com/stages-of-house-construction-in-india.html)
-
-**vendors**
-* [UrbanFix](https://urbanfix.co.in/ac-installation-service-bangalore/)
-* [Gapoon Svc](https://www.gapoon.com/bangalore/electrician)
 
 ## Driving
 **Driving**
