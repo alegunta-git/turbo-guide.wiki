@@ -1,22 +1,39 @@
-## git Links
+**Case I Formulas**
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+
+**Case math**
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+
+**git IMP**
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
-* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
 * [git upsc](https://github.com/utsingh/upsc)
+
+**git PDM**
 * [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+
+**git DSA SD**
+* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
+* https://github.com/ashishps1
+* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+
+**git Dev**
 * [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
 * [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
 * [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* https://github.com/ashishps1
-* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
-
-## I Handbook
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-
-
 
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
@@ -30,9 +47,6 @@
 * [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
 * [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
 
-
-
-## Links
 **Ref**
 * [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 * [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
@@ -54,6 +68,15 @@
 * [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
 * [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
+
+**Top 20 Coding Patterns**
+* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
+* Sliding Window , Merge Intervals , Cyclic Sort
+* In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search 
+* Two Heaps , Subsets , Modified Binary Search 
+* Bitwise XOR , Top 'K' Elements , K-way Merge
+* Topological Sort , Trie , Backtracking
+* Monotonic Stack , 0/1 Knapsack (DP)
 
 
 ## Dev
@@ -96,15 +119,6 @@
   * Start 10 warm up ,Beginner 20 easy , Med 20 med
 * Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
 * Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
-
-**Top 20 Coding Patterns**
-* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
-* Sliding Window , Merge Intervals , Cyclic Sort
-* In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search 
-* Two Heaps , Subsets , Modified Binary Search 
-* Bitwise XOR , Top 'K' Elements , K-way Merge
-* Topological Sort , Trie , Backtracking
-* Monotonic Stack , 0/1 Knapsack (DP)
 
 **Interview Prep**
 * Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
@@ -234,5 +248,3 @@
 * Content based filtering
 * Matrix factorization
 * Ranking and learning to rank
-
-
