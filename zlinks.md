@@ -1,11 +1,3 @@
-**yt dev int**
-* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
-* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-
-
 ## EPC
 **Plumbing**
 * [yt skilltrain - plumbing](https://www.youtube.com/watch?v=-YCp-msm3oM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=9&pp=gAQBiAQB)
