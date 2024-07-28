@@ -47,45 +47,7 @@
 * [Sociology notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 * https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
 
-**To Read**
-* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics
-* Core Books ( Lakshmikanth , IR , Sanjiv Verma)
-* Ans writing : Essays , Toppers Ans scripts , Mind Map 
-* Adv : Imp Reports , ARC Reports , Constitution of India  , vikaspedia , arthapedia
-* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
 
-**exam prep**
-* review syllabus , 5 years pyq
-* collect core books
-* 400 days plan (monthly/weekly/daily) 
-* ncert booklist - 3 reading , 90 days challenge
-* newspaper cutouts - gs 1 2 3 4 topics
-* answer writing - faq's
-* current affairs notes + editorials( topic wise)
-* read 1 standard book multiple times for a single subject
-* first reading - casual , second - analyze pyqs ,highlight imp points , summarise para in your words
-* practice mocks frequently , analyze mistakes , revise weak areas / src multiple times
-
-**Subjects**
-* GS1 : Art & Heritage , History of India & world(Ancient, Medieval, Modern), World History,Indian society ,Geography of India and world
-* GS2 : Constitution , Polity , Governance , Social Justice , International relations
-* GS3 : Indian economy , Agriculture & Food , Environment & Biodiversity , Sci & Tech , Infrastructure , Disaster Management , Internal security 
-* GS4 : Ethics , Integrity , moral thinkers, EI ,Probity in governance 
-
-**Topics**
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey 
-* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains 
-* Polity : Preamble , Rights & Duties , President and Governor, Parliament and State legislature 
-* Polity : federalism , Const bodies(CAG ,ECI , Niti) 
-* IR : Organization , Conference , Summits , Reports , APEC  
-* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank 
-* Economics : BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
-* Science and tech : IOT , AI , ML , blockchain , big data , biotech , 
-* Science and tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
-* Agriculture : Rivers , Lakes, Soil , Vegetation , Reports , Indices 
 
 **yt upsc**
 * [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
