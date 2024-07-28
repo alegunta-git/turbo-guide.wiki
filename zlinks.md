@@ -1,17 +1,3 @@
-**Skills**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-
-
-**JobSearch**
-* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
-* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
 
 **yt js prep**
 * [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
