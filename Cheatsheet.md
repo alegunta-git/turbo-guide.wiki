@@ -14,6 +14,9 @@
 **Cheatsheet**
 * https://cheatography.com/
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
+
+**unix**
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
