@@ -1,9 +1,3 @@
-**resources**
-* [TTD Srivani](https://kshetradarshan.com/tirumala/how-to-book-srivani-trust-darshan/)
-* [How to Learn Vedas](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [link2](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
-* [Pooja books](https://www.hindutemplestlouis.org/pooja-books/)
-
 **breakfast**
 * [upma](https://www.tarladalal.com/upma--quick-upma-recipe-breakfast-upma-38658r)
 * [Coriander Chutney](https://www.indianhealthyrecipes.com/coriander-coconut-chutney/)
