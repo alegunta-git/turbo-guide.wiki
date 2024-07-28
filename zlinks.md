@@ -27,6 +27,7 @@
 * [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
 * [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
 * [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+
 ## GTD
 **Declutter**
 * Kondo Mari method
@@ -37,15 +38,7 @@
 **Productivity**
 * [yt automate aspects of life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=2&pp=gAQBiAQB)
 * [japanese concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
-* [Evernote templates](https://www.makeuseof.com/tag/evernote-tables-life-organized/)
 * [yt Productivity](https://youtu.be/eOUcRYHukwk?si=ky4fzKPUOHjN3QU1)
-
-**Gurus**
-* Hyrum Smith
-* Charles Givens
-* GTD Allen
-* BASB Tiago Forte
-* Julie Morgenstern
 
 ## EPC
 **Plumbing**
