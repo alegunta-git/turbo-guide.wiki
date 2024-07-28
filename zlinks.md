@@ -28,13 +28,3 @@
 * [Travel tips](https://www.beontheroad.com/p/travel-tips.html)
 * [yt boarding](https://www.youtube.com/watch?v=4e8MROIlEnU&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=8&pp=gAQBiAQB)
 
-## Health
-**Yoga**
-* [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
-* [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
-* [yt dress well](https://www.youtube.com/watch?v=R9BP1loyA7Y&list=PLmMyXRtEtJEbpcDHcySTAefGOFKPA_e_z&index=4&pp=gAQBiAQB)
-
-**med**
-* [yt dandelion med](https://youtu.be/s-Xpa5UZAZs?si=fAjvDKb5A6MOtQ-a)
-* [OMed](https://www.youtube.com/watch?v=MLmLr0KW3f0&list=PLmMyXRtEtJEbk1k9YhlP1QfnGJ2AhLK_-&index=11)
-* [lower back pain ex](https://www.youtube.com/shorts/R9XTmO8DnEo)
