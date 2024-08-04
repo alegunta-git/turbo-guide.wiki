@@ -9,6 +9,7 @@ Welcome to the turbo-guide wiki!
 **check out**
 * gold price today
 * bse sensex today
+* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 
 **News**
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
