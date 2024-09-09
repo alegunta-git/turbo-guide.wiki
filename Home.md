@@ -44,7 +44,7 @@ Welcome to the turbo-guide wiki!
 
 **Amazon**
 * [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-* [Amz IN Search(https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
+* [Amz IN Search](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
 * [Amazon India](https://www.amazon.in/)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon USA](https:https://www.amazon.com/) Search System design I
