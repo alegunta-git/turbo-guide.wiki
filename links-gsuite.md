@@ -1,4 +1,8 @@
+**Tips**
+* [gdroks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* G adv : iphone 15 Site: https://www.theverge.com
 
 **Google Suite**
 * Google Search
