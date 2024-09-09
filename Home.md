@@ -71,3 +71,15 @@ Welcome to the turbo-guide wiki!
 * [html to pdf](https://html2pdf.com/)
 
 
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
+
