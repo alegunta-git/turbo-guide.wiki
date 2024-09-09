@@ -1,6 +1,6 @@
 **links**
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* https://cheatography.com/
+* Build Second Brain/PARA : Mia Lang yt : https://mialiang.com/building-a-second-brain/
 
 ## Glossary
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
@@ -11,51 +11,20 @@
 * [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
 
-
-
-**unix**
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
-
-**excel**
-* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
-
 **Algo**
 * https://en.wikipedia.org/wiki/List_of_data_structures
 * https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
 * https://www.bigocheatsheet.com/
 * https://algs4.cs.princeton.edu/cheatsheet/
 
+## Design
 **Database**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+
+**UX**
 * UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
 * [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
-
-**Build Second Brain/PARA**
-* Mia Lang yt : https://mialiang.com/building-a-second-brain/
-
-**Syllabus**
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-
-**Book Summaries**
-* [IMP Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
-* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
-* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
-
-**Suggested reading**
-* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [70 dev books](https://learntocodewith.me/posts/programming-books/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [bk Investing](https://groww.in/blog/best-books-investing)
 
 **UI**
 * [UI Patterns](https://ui-patterns.com/patterns)
@@ -72,24 +41,6 @@
 * [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 * [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* https://htmlcheatsheet.com/
-* https://htmlcheatsheet.com/js/
-* https://htmlcheatsheet.com/css/
-* https://getbootstrap.com/docs/4.0/components/buttons/
-
-
-**dev best practices**
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Google dev SG](https://developers.google.com/style)
-
-**github**
-* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
-* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-
-**jql**
-* https://atlassianblog.wpengine.com/wp-content/uploads/2017/01/atlassian_jql-cheat-sheet.pdf
 
 **pdm links**
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
@@ -112,10 +63,7 @@
 * [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
 
 **API**
-* HTTP 
-* JSON
-* REST API 
-* API Design
+* HTTP / JSON / REST API  / API Design
 * https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
 * [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
@@ -136,6 +84,12 @@
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
 
+## Tech
+**unix**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
+
 **SQL**
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
 * [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
@@ -151,12 +105,32 @@
 * Python code snippets
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
 
+**Cheatsheet**
+* https://htmlcheatsheet.com/
+* https://htmlcheatsheet.com/js/
+* https://htmlcheatsheet.com/css/
+* https://getbootstrap.com/docs/4.0/components/buttons/
+* https://cheatography.com/
+* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
+
+**dev best practices**
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
+
+**github**
+* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+
+**jql**
+* https://atlassianblog.wpengine.com/wp-content/uploads/2017/01/atlassian_jql-cheat-sheet.pdf
+
 ## Tools
 * NP++(Text editor)
 * Chromedev
 * G Analytics
 * e-comm tools
-
 **notepad++**
 * https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad
 * https://www.cathrinewilhelmsen.net/notepad-macros-example/
@@ -230,7 +204,7 @@
 * Manufacturing , Supply Chain , Retail 
 * Energy , Oil and Gas
 
-## DCX Domain
+## Domain
 * Portal : PHP and Mysql book
 * ecomm : Magento User guide 
 * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
@@ -291,6 +265,29 @@
 * [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+
+## Misc
+**Syllabus**
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+
+**Book Summaries**
+* [IMP Devops handbook](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
+* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
+* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
+* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
+* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
+
+**Suggested reading**
+* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+* [70 dev books](https://learntocodewith.me/posts/programming-books/)
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
+* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
+* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
+* [bk Investing](https://groww.in/blog/best-books-investing)
 
 **To learn**
 * [Issue Tree](https://www.google.com/search?newwindow=1&sca_esv=e7c61076d940b7cd&sca_upv=1&rlz=1C1CHBF_enIN1097IN1097&sxsrf=ADLYWILtABEkg2_mGM1AWFleSMTb4R41tQ:1720962160883&q=issue+tree+examples&uds=ADvngMjgtm3fn-EjXOciGtMZD4MQpphQzXEdjN39LbeuMi-feqiQo5hWkhtroPalRtVP6wJ24y_UoanIo3edgj-zal0MLExVnJCLTMFKNucC9PdHNXir9KA&sa=X&ved=2ahUKEwjot5XSy6aHAxXaTWwGHdHUBzIQkc0JegQIChAB&ictx=0&biw=1280&bih=559&dpr=1.5)
