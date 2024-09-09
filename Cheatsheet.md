@@ -1,13 +1,25 @@
-
-**Cheatsheet**
-* https://cheatography.com/
+**links**
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
+* https://cheatography.com/
+
+## Glossary
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+
+
 
 **unix**
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
+
+**excel**
+* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
 
 **Algo**
 * https://en.wikipedia.org/wiki/List_of_data_structures
@@ -35,7 +47,7 @@
 * [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
-**Management Suggested reading**
+**Suggested reading**
 * [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 * [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
 * [70 dev books](https://learntocodewith.me/posts/programming-books/)
@@ -44,7 +56,6 @@
 * [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
 * [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
 * [bk Investing](https://groww.in/blog/best-books-investing)
-
 
 **UI**
 * [UI Patterns](https://ui-patterns.com/patterns)
@@ -207,18 +218,8 @@
 * [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 * [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
 * [g sheets](https://support.google.com/a/users/answer/9282959)
-
-## Shortcut Keys
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 
-## Glossary
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
 
 
 ## IT Service Domain
@@ -267,10 +268,9 @@
 * [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
 * [Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
 
-
 **Machine learning**
-* [IMP google machine learing](https://developers.google.com/machine-learning)
 * [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [IMP google machine learing](https://developers.google.com/machine-learning)
 * [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 * [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
@@ -279,7 +279,6 @@
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
-
 
 **WhitePapers**
 * Google and Amazon whitepapers
