@@ -48,16 +48,3 @@
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 * [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 
-**learning sites**
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [NCERT Books](https://ncert.nic.in/textbook.php)
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
-
-
-**Book Search**
-* amazon books best sellers 2024
-* book summary good to great
-* intitle:index.of?pdf java complete reference
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
