@@ -1,3 +1,24 @@
+## PDM
+**PDM Tech Topics**
+* FE : HTML ,CSS
+* API : HTTP , JSON , REST , API 
+* Prog Tools : SQL , Python 
+* Tools : NP++ , chromedev , g analytics , ecomm tools
+
+**PDM Handson**
+* Patterns : UI Patterns , DB models
+* Amazon : Press Release , FAQ 
+* UX : UX , IA , Wireframes
+* Tools : Prd Roadmap , Prd Spec
+* Users : U Persona , user journey
+
+## QA 
+**QA**
+* Test Plan , Test Scenarios  ,
+* Test Cases ( Functional/Negative/Regression )
+* Test Automation : Selenium , Playwright 
+* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+
 ## BSA
 **BSA**
 * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
@@ -32,26 +53,6 @@
 * How capture functional reqs , 
 * Test Planning/Test Creation / test execution
 
-## QA 
-**QA**
-* Test Plan , Test Scenarios  ,
-* Test Cases ( Functional/Negative/Regression )
-* Test Automation : Selenium , Playwright 
-* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
-
-## PDM
-**PDM Handson**
-* Patterns : UI Patterns , DB models
-* Amazon : Press Release , FAQ 
-* UX : UX , IA , Wireframes
-* Tools : Prd Roadmap , Prd Spec
-* Users : U Persona , user journey
-
-**PDM Tech Topics**
-* FE : HTML ,CSS
-* API : HTTP , JSON , REST , API 
-* Prog Tools : SQL , Python 
-* Tools : NP++ , chromedev , g analytics , ecomm tools
 
 ## Project Management
 **Project Management**
@@ -77,7 +78,6 @@
 * Code : Design patterns , PR review comments 
 * BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
 
-
 ## Agile 
 **Agile** 
 * Agile : CSM , CSPO , SAFE                 
@@ -95,12 +95,7 @@
 * Cert exam : CSM Qs, CSPO qs, SAFE Qs 
 
 
-
-**Devops and CICD**
-* AWS,CI and CD cheat sheet , Devops patterns , DASA Cert
-* Tools:maven jenkins github docker kubernetes ansible 
-* Env  : Dev/Test , Dev/QA/Prod Environment
-
+## Devops
 **Devops , CICD**
 * ALM : JIRA , TFS
 * Unit Testing : Junit 
@@ -112,6 +107,9 @@
 * Orchestration : Kubernetes
 * Monitoring : Nagios
 * End to end tracing : New relic
+* AWS, Devops patterns , DASA Cert
+* Tools:maven jenkins github docker kubernetes ansible 
+* Env  : Dev/Test , Dev/QA/Prod Environment
 
 
 ## Skills
@@ -132,13 +130,12 @@
 * JSP , Servlets , EJB , JDBC , JMS , RMI 
 * Struts , Hibernate, Spring 
 
-**Infy skills**
+**IT Svc skillset**
 * Misc : Globus , Domain (BSA) , PTFT(QA)
 * Web Apps : MS Web RDBMS DWBI
 * Enterprise Apps : ERP , CRM , EAI
 * Mainframe : Mainframe , AS400
 * Systems : Open Sys , Telecom , RTOS/Embedded , PDM
-
 
 **Certification**
 | Role             | Exam                                             |
@@ -187,16 +184,6 @@
 | Top Skills       | UI , UX , Full Stack  Network , Security , Mobile ,                         |
 |                  | BSA , IT PM , Cloud Architect Data science , CMS                            |
 
-**Top 20 Coding Patterns**
-* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
-* Sliding Window , Merge Intervals , Cyclic Sort
-* In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search 
-* Two Heaps , Subsets , Modified Binary Search 
-* Bitwise XOR , Top 'K' Elements , K-way Merge
-* Topological Sort , Trie , Backtracking
-* Monotonic Stack , 0/1 Knapsack (DP)
-
-
 ## Dev
 **Dev Essential Skills**
 * Data Structure and Algorithm 
@@ -225,7 +212,6 @@
 * OS(unix Internals) , Networking
 * Stats , Probability
 
-
 **Dev interview Topics**
 * DSA : Whiteboard Coding , O(n) notation 
 * OOAD , Design Patterns (GOF)
@@ -245,6 +231,14 @@
 * DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
 * Video :  CLRS videos , Sicp , dsa narendra garg
 
+**Top 20 Coding Patterns**
+* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
+* Sliding Window , Merge Intervals , Cyclic Sort
+* In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search 
+* Two Heaps , Subsets , Modified Binary Search 
+* Bitwise XOR , Top 'K' Elements , K-way Merge
+* Topological Sort , Trie , Backtracking
+* Monotonic Stack , 0/1 Knapsack (DP)
 
 ## Data Structures and Algorithms 
 **Linear Data Structures**
