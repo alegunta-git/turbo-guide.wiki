@@ -1,9 +1,21 @@
-**Lookup**
+
+**News**
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [pib press releases](https://pib.gov.in/allRel.aspx)
+* [The Indian Express](https://indianexpress.com/)
+
+**Editorials**
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [IE explained](https://indianexpress.com/section/explained/)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
+
+**Lookup**
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* [Economic survey](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
+* [Toppers notes](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
 
 **Reference**
 * [asia maps](https://www.infoplease.com/atlas/asia)
@@ -20,9 +32,6 @@
 * [law commission of india](https://lawcommissionofindia.nic.in/)
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 
-**Links**
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
 
 **Current Affairs**
 * [gk today](https://www.gktoday.in/)
