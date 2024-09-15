@@ -1,20 +1,14 @@
 Welcome to the turbo-guide wiki!
 
-**Flash report**
-| Tasks               | Reading           | Office work       | P Finance                |
-|---------------------|-------------------|-------------------|--------------------------|
-| Weekly Flash Report | Suggested Reading | 90day OKR's       | List of tasks            |
-| G Keep              | Notes / Highlight | w/e review        | P Fin reading /Tracker   |
-| Paper Notes         | Revise Notes      | collate learnings | Fin calc                 |
-| Bujo G Drive notes  |                   |                   | Check IE and AL Trackers |
+**GPT**
+* [gemini](https://gemini.google.com/app?hl=en-IN)
+* [chatgpt](https://chatgpt.com/)
+* [wolfram alpha](https://www.wolframalpha.com/)
 
-
-**News**
-* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-* [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 
 **check out**
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
 * [Mausam](https://mausam.imd.gov.in)
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 
@@ -34,45 +28,28 @@ Welcome to the turbo-guide wiki!
 * [G Scholar](https://scholar.google.com/)
 
 **Research**
-* [chatgpt](https://chatgpt.com/)
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
 * [Reddit](https://www.reddit.com/search?q=onenote)
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
-* [wolfram alpha](https://www.wolframalpha.com/)
-
 
 **Amazon**
 * [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amz IN Search](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
 * [Amazon India](https://www.amazon.in/)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
-* [Amazon USA](https:https://www.amazon.com/) Search System design I
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 **jobs**
-* [j naukri](https://www.naukri.com/)
-* [j linkedin](https://www.linkedin.com/login)
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
 
 **tools**
 * [csv to column](https://convert.town/comma-separated-list-to-column)
-* [textise](https://www.textise.net/)
-* [alt sw](https://alternative.me/)
-* [image to text](https://www.onlineocr.net/)
 * [table-magic](https://stevecat.net/table-magic/#)
 * [html to pdf](https://html2pdf.com/)
-
-
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
-
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
+* [image to text](https://www.onlineocr.net/)
+* [textise](https://www.textise.net/)
+* [alt sw](https://alternative.me/)
 
