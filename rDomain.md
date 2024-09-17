@@ -18,6 +18,17 @@
 * [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
 * [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 
+**pdm links**
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
+* IA : TBD
+* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
+* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
+* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+
 
 ## BSA
 **glossary**
@@ -44,7 +55,6 @@
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
 * [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
-
 
 
 ## IT Service Domain
