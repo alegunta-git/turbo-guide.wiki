@@ -37,6 +37,9 @@
 * [bk Investing](https://groww.in/blog/best-books-investing)
 
 
+**Revise**
+* Apple Things : https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB
+* github wiki are repos : https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB
 
 **To learn**
 * Issue tree
