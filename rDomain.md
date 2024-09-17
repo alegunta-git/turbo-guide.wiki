@@ -1,4 +1,26 @@
-## Glossary
+
+## PDM
+**Amazon Press release**
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Google PR](https://blog.google/)
+
+**git PDM**
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+
+**PDM**
+* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
+* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+
+**Behavioral**
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+
+
+## BSA
+**glossary**
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [logistics](https://www.inboundlogistics.com/logistics-glossary/)
 * [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
@@ -6,6 +28,23 @@
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
 * [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+
+**Testing**
+* [onecore Test case Archives](https://onecore.net/archives)
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)
+* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
+
+
+**bsa Links**
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [blog aotstudios](https://aoteastudios.com/blog/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
+* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
+
 
 
 ## IT Service Domain
