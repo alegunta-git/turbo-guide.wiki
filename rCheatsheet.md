@@ -1,16 +1,10 @@
-**links**
-* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* Build Second Brain/PARA : Mia Lang yt : https://mialiang.com/building-a-second-brain/
-
-
 **Algo**
 * https://en.wikipedia.org/wiki/List_of_data_structures
 * https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
 * https://www.bigocheatsheet.com/
 * https://algs4.cs.princeton.edu/cheatsheet/
 
-## Design
-**Database**
+**Database design**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 
@@ -19,111 +13,89 @@
 * [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
 
 **UI**
-* [UI Patterns](https://ui-patterns.com/patterns)
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
-* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
+* [UI Patterns](https://ui-patterns.com/patterns)
 * [ui patterns list](https://design.mindsphere.io/patterns/button.html)
+* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
 
 **Web design**
 * [web style guide](https://webstyleguide.com/wsg3/index.html)
 * [web design guidelines](https://designsystem.digital.gov/)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 * [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 * [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 
-**pdm links**
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
-* IA : TBD
-* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
-* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
-* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
-
-**HTMLCSS**
-* https://www.tutorialstonight.com/html-tags-list-with-examples*
+**HTML**
 * https://www.geeksforgeeks.org/dom-document-object-model/
+* https://www.tutorialstonight.com/html-tags-list-with-examples*
 * https://schoolsofweb.com/category/html-for-beginners/
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+
+**CSS**
 * [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 * [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 * [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
 
-**API**
-* HTTP / JSON / REST API  / API Design
+**HTTP**
 * https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
 * [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+
+**JSON**
 * [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* Popular API : Facebook , Amazon WebServices
+
+**REST API**
 * [REST API tutorial](https://www.restapitutorial.com/)
 * [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
 * [doc apis](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+
+**API Design and docs**
+* Popular API : Facebook , Amazon WebServices
 * [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
 * [Parse API](https://docs.parseplatform.org/rest/guide/)
 * [Stripe API](https://stripe.com/docs/api/customers)
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
+* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 
 **Mobile**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
 
-## Tech
 **unix**
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
 **SQL**
-* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
 * [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
+* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
 * [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
-* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
 **Python**
 * Python code snippets
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
 
-**Cheatsheet**
-* https://htmlcheatsheet.com/
-* https://htmlcheatsheet.com/js/
-* https://htmlcheatsheet.com/css/
-* https://getbootstrap.com/docs/4.0/components/buttons/
-* https://cheatography.com/
-* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
-
-**dev best practices**
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Google dev SG](https://developers.google.com/style)
-
-**github**
-* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
-* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-
+## Tools
 **jql**
 * https://atlassianblog.wpengine.com/wp-content/uploads/2017/01/atlassian_jql-cheat-sheet.pdf
 
-## Tools
-* NP++(Text editor)
-* Chromedev
-* G Analytics
-* e-comm tools
-**notepad++**
+**github**
+* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+
+**notepad++(Text editor)**
 * https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad
 * https://www.cathrinewilhelmsen.net/notepad-macros-example/
 * https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/
@@ -138,17 +110,34 @@
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 
 
-## Help Docs
+**gsuite help docs**
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
 * [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
 * [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
 * [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
-* [G Seo](https://developers.google.com/search/docs)
-* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 * [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
 * [g sheets](https://support.google.com/a/users/answer/9282959)
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 
+* G Analytics
 
+**g Sheets**
+* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
 
+* e-comm tools
+* [G Seo](https://developers.google.com/search/docs)
+* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
+
+## Others
+**dev best practices**
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
+
+**Cheatsheet**
+* https://cheatography.com/
+* https://htmlcheatsheet.com/
+* https://htmlcheatsheet.com/js/
+* https://htmlcheatsheet.com/css/
+* https://getbootstrap.com/docs/4.0/components/buttons/
