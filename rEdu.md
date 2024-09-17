@@ -40,6 +40,9 @@
 **Revise**
 * Apple Things : https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB
 * github wiki are repos : https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* Build Second Brain/PARA : Mia Lang yt : https://mialiang.com/building-a-second-brain/
+* Search quotes on web
 
 **To learn**
 * Issue tree
