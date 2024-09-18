@@ -26,4 +26,6 @@
 * G adv : iphone 15 Site: https://www.theverge.com
 * [gdroks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* book notes : https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB
+* wunderlist use : https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB
 
