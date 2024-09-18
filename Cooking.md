@@ -13,3 +13,15 @@
 * [yt grocery list](https://www.youtube.com/watch?v=9bCkz-P8mLA&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
 * [yt nisha m](https://www.youtube.com/watch?v=kRjU6rZ0ni4&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
 * [yt shravani](https://www.youtube.com/watch?v=S1aPK4QwfAU&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
+
+
+**yt Revise**
+* Apple Things : https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB
+* github wiki are repos : https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB
+* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* Build Second Brain/PARA : Mia Lang yt : https://mialiang.com/building-a-second-brain/
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* G adv : iphone 15 Site: https://www.theverge.com
+* [gdroks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+
