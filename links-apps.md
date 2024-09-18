@@ -458,7 +458,3 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [30 Mac / macOS Getting Started Tips! Do you know them all? - YouTube](https://www.youtube.com/watch?v=1qknuwb0LGM&list=WL&index=12)
 * [200 Mac Tips And Tricks - YouTube](https://www.youtube.com/watch?v=cnfBR8mugfE&list=WL&index=11)
 
-**mac apps**
-* [culture code things](https://culturedcode.com/things/features/)
-* [apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
-* [Voice Dictation on Macbook (2022 Tutorial) - YouTube](https://www.youtube.com/shorts/VfWygO5nH84)
