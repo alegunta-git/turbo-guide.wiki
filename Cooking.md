@@ -1,13 +1,3 @@
-
-**Flash report**
-| Tasks               | Reading           | Office work       | P Finance                |
-|---------------------|-------------------|-------------------|--------------------------|
-| Weekly Flash Report | Suggested Reading | 90day OKR's       | List of tasks            |
-| G Keep              | Notes / Highlight | w/e review        | P Fin reading /Tracker   |
-| Paper Notes         | Revise Notes      | collate learnings | Fin calc                 |
-| Bujo G Drive notes  |                   |                   | Check IE and AL Trackers |
-
-
 **breakfast**
 * [upma](https://www.tarladalal.com/upma--quick-upma-recipe-breakfast-upma-38658r)
 * [Coriander Chutney](https://www.indianhealthyrecipes.com/coriander-coconut-chutney/)
