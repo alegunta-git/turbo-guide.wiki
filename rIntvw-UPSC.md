@@ -1,4 +1,67 @@
+## Git links
+**git IMP**
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* [git upsc](https://github.com/utsingh/upsc)
 
+**git DSA SD**
+* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
+* https://github.com/ashishps1
+* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+
+**git Dev**
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+
+
+**edu**
+* [edu scrum alliance](https://www.scrumalliance.org)
+* [edu scrum org](https://www.scrum.org/)
+
+**Devops links**
+* [Devops trg](https://www.devopsschool.com/courses/)
+* [gh Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
+* [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+* [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
+* [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
+
+
+
+## PM I
+**PM**
+* [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
+* [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
+)
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
+**Agile**
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+
+**edu**
+* [edu scrum alliance](https://www.scrumalliance.org)
+* [edu scrum org](https://www.scrum.org/)
+
+**Devops links**
+* [Devops trg](https://www.devopsschool.com/courses/)
+* [gh Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
+* [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+* [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
+* [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
+
+
+## UPSC 
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [pib press releases](https://pib.gov.in/allRel.aspx)
@@ -32,7 +95,6 @@
 * [law commission of india](https://lawcommissionofindia.nic.in/)
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 
-
 **Current Affairs**
 * [gk today](https://www.gktoday.in/)
 * [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
@@ -41,7 +103,7 @@
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
-
+## Case I
 **Case I Formulas**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
@@ -57,71 +119,12 @@
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 * [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 
-**git IMP**
-* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
-* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-* [git upsc](https://github.com/utsingh/upsc)
-
-**git DSA SD**
-* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
-* https://github.com/ashishps1
-* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-
-**git Dev**
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-
-**PM**
-* [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
-* [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
-)
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-
-
-**Agile**
-* [Agile Int](https://mindmajix.com/agile-interview-questions)
-* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-
-**Links**
-* PMBOK
-* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
-* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
-* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
-* Estimation : TBD 
-* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
-* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
-* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-
-**PM blog**
-* [PM Role](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
-* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-* [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
-* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
-* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
-* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-
+## PM and Agile
 **yt pm**
 * [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
 * [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
 * [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
 
-**edu**
-* [edu scrum alliance](https://www.scrumalliance.org)
-* [edu scrum org](https://www.scrum.org/)
 
 **Agile Docs**
 * [gh awesomeagile](https://github.com/lorabv/awesome-agile)
@@ -164,16 +167,7 @@
 * [yt jql complex queries](https://www.youtube.com/watch?v=SbLP7PWy-PE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=49&t=1s&pp=gAQBiAQB)
 * [yt complex queries](https://www.youtube.com/watch?v=Bbvl9PqCePA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=54&pp=gAQBiAQB)
 
-**Devops links**
-* [Devops trg](https://www.devopsschool.com/courses/)
-* [gh Awesome Devops](https://github.com/wmariuss/awesome-devops)
-* [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
-* [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
-* [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
-* [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
-
-
-## Exam Prep
+## Scrum Exam
 **CSM** 
 * https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
 * https://scrumtrainingseries.com/
@@ -194,7 +188,7 @@
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
-
+## Dev I
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
