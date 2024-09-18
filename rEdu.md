@@ -13,6 +13,16 @@
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 
+**To learn**
+* Issue tree
+* Mckinsey deck
+* Roadmap
+* FAQ
+* WBS
+* Project Schedule
+* Fin Modeling
+* Search quotes on web
+
 **Syllabus**
 * [NCERT Books](https://ncert.nic.in/textbook.php)
 * [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
@@ -36,19 +46,9 @@
 * [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
 * [bk Investing](https://groww.in/blog/best-books-investing)
 
-
-**Revise**
+**yt Revise**
 * Apple Things : https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB
 * github wiki are repos : https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * Build Second Brain/PARA : Mia Lang yt : https://mialiang.com/building-a-second-brain/
-* Search quotes on web
 
-**To learn**
-* Issue tree
-* Mckinsey deck
-* Roadmap
-* FAQ
-* WBS
-* Project Schedule
-* Fin Modeling
