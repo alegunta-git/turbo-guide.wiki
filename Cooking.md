@@ -15,6 +15,9 @@
 
 
 **yt Revise**
+* [culture code things](https://culturedcode.com/things/features/)
+* [apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [Voice Dictation on Macbook (2022 Tutorial) - YouTube](https://www.youtube.com/shorts/VfWygO5nH84)
 * Apple Things : https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB
 * github wiki are repos : https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB
 * [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
