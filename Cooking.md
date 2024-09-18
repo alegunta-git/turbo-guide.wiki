@@ -1,13 +1,12 @@
-**breakfast**
-* [upma](https://www.tarladalal.com/upma--quick-upma-recipe-breakfast-upma-38658r)
-* [Coriander Chutney](https://www.indianhealthyrecipes.com/coriander-coconut-chutney/)
-* [yt tomato chutney](https://www.youtube.com/watch?v=5WmofqHvGIQ&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=3&pp=gAQBiAQB)
-
-**meals**
+**meals prep**
 * [yt Rice](https://www.youtube.com/watch?v=bP0vOcIarKM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
 * [roti](https://www.cookwithmanali.com/roti-recipe/)
 * [Sambhar](https://www.indianhealthyrecipes.com/andhra-sambar-recipe-how-to-make-south-indian-sambar/)
 * [Bhindi gravy](https://www.vegrecipesofindia.com/bhindi-masala-gravy-recipe/)
+* [Coriander Chutney](https://www.indianhealthyrecipes.com/coriander-coconut-chutney/)
+* [yt tomato chutney](https://www.youtube.com/watch?v=5WmofqHvGIQ&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=3&pp=gAQBiAQB)
+* [upma](https://www.tarladalal.com/upma--quick-upma-recipe-breakfast-upma-38658r)
+
 
 **list**
 * [yt grocery list](https://www.youtube.com/watch?v=9bCkz-P8mLA&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
