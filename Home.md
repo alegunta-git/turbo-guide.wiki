@@ -54,4 +54,11 @@ Welcome to the turbo-guide wiki!
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
 
+**Flash report**
+| Tasks               | Reading           | Office work       | P Finance                |
+|---------------------|-------------------|-------------------|--------------------------|
+| Weekly Flash Report | Suggested Reading | 90day OKR's       | List of tasks            |
+| G Keep              | Notes / Highlight | w/e review        | P Fin reading /Tracker   |
+| Paper Notes         | Revise Notes      | collate learnings | Fin calc                 |
+| Bujo G Drive notes  |                   |                   | Check IE and AL Trackers |
 
