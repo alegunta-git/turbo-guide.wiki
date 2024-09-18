@@ -1,16 +1,3 @@
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
-
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
-
-
 ## PDM
 **PDM Tech Topics**
 * FE : HTML ,CSS
@@ -66,7 +53,6 @@
 * How capture functional reqs , 
 * Test Planning/Test Creation / test execution
 
-
 ## Project Management
 **Project Management**
 * Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
@@ -110,19 +96,19 @@
 
 ## Devops
 **Devops , CICD**
+* CICD , CICD Cheat sheet , Devops patterns , AWS,  DASA Cert
+* Tools:maven jenkins github docker kubernetes ansible 
+* Env  : Dev/Test , Dev/QA/Prod Environment
+* SCM : Github , Git 
+* Build : Maven  , Jenkins
 * ALM : JIRA , TFS
 * Unit Testing : Junit 
 * Test Automation  : Selenium , Playwright , Katalon
-* SCM : Github , Git 
-* Build : Maven  , CICD , Jenkins ,CI CD Cheat Sheet
 * Code Configuration : Chef , Puppet , Ansible
 * Container : Docker
 * Orchestration : Kubernetes
 * Monitoring : Nagios
 * End to end tracing : New relic
-* AWS, Devops patterns , DASA Cert
-* Tools:maven jenkins github docker kubernetes ansible 
-* Env  : Dev/Test , Dev/QA/Prod Environment
 
 
 ## Skills
