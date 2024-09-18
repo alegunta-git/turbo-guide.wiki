@@ -1,34 +1,9 @@
-
-**Google Suite**
-* Google Search
-* Chrome 
-* Firefox , Brave 
-* Youtube
-* G Keep
-* G Calendar
-* G Drive
-* G Mail
-* G Maps
-* G News
-* G Books
-* G Scholar
-* G Lens
-* G Merchant
-* G Photos
-* G docs , sheets , slides , sites
-* PlayStore
-* G Keyboard
-
-**Google Tools**
-| Tool       | Work items                                              |
-|------------|---------------------------------------------------------|
-| G Search   | SEO Queries , Custom Search Engines                     |
-| Chrome     | Chrome URLs , Settings , History , Experiments          |
-| G Cal      | EPC Reminders                                           |
-| G Keep     | Short List of Tasks  , Reminders                        |
-| G Mail     |                                                         |
-| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
-| Good Reads | Reading List         |
+**Top Apps**
+* Browser : Chrome , Edge 
+* Utils : Notepad , File explorer , MS Photos
+* pdf reader : adobe , foxit
+* MS ofc : Excel , Word , onenote
+* access to cloud apps (github)
 
 **T20 web sites**
 * Search : Google
@@ -41,6 +16,52 @@
 * Social : Facebook , Twitter , Tiktok 
 * Tools :  Openai , Ms 365 sharepoint outlook , Discord
 * Mobile apps : WhatsApp, WeChat, Facebook, Messenger, Pandora, YouTube, Instagram, Twitter, Google Maps and Spotify
+
+
+**MS Windows Applications**
+| Core MS ofc    | Others ms ofc | Utils1        | Utils2           | OS         |
+|----------------|---------------|---------------|------------------|------------|
+| **Onenote**    | Outlook       | File Explorer | 7 zip            | Windows 10 |
+| **Powerpoint** | MS Project    | MS Paint      | notepad          | Windows 11 |
+| **Excel**      | MS visio      | MS photo      | greenshot        |            |
+| Word           |               | Snipit        | **Adobe Reader** |            |
+|                |               | notepad++     |                  |            |
+
+**Core Apps**
+| Core Apps  | List of tools                                                             |
+|------------|---------------------------------------------------------------------------|
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| G suite    | Docs , Sheets , Slides                                                    |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics                                    |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
+
+**Win Utils**
+* BASB :Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     
+* Images : GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                          
+* pdf/epub Reader :  Adobe Reader , Apple Books   ,Readera , Digital edition                                         
+* Learning :  Notes(google docs) ,ppt(slideshare) 
+* Wiki : Wordpress , blogger , gh 
+* Recording : Jing , Camtasia , Snagit                                  
+
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| G Search   | SEO Queries , Custom Search Engines                     |
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| G Calendar | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     |                                                         |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| Good Reads | Reading List         |
+| G Docs     | Sheets , Slides , sites        |
+| youtube    | playlists , music       |
+| edu        | G Books , G Scholar    |
+* G Maps , G News
+* G Lens , G Photos , PlayStore ,  G Keyboard
+
 
 **Web Apps**
 | Category      | Websites                                                     |
