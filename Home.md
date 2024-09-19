@@ -16,6 +16,7 @@ Welcome to the turbo-guide wiki!
 * bse sensex today
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * [G Finance](https://www.google.com/finance/?hl=en)
+* [Value research](https://www.valueresearchonline.com/funds/)
 
 **G Sites**
 * [YouTube](http://www.youtube.com/results?search_query=android)
