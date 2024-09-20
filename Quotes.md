@@ -1,5 +1,9 @@
 *** Organize later
 
+
+
+
+
 **Rule of Thumb**
 * Minimize *ALL OR NONEapproach , Identify and Implement next step (doable things)
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
@@ -46,38 +50,9 @@
 * justify prj existence , cut 70% prd , 4 squared chart (Consumer/Pro) , Think Profit 
 * Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
 
-**Mckinsey Way**
-* Fact Sheet , MECE(Structure) , 
-* Pyramid Principle , Issue Tree 3-5 top level issues , 
-* Dot dash , be selective - figure out priorities ,
-* Presentation - Be Structured , Find Key Drivers , Actionable recommendations , 
-* get buyin , 3 most imp issues , quick wins
-* Dont reinvent the weel (KM Site) , Dont boil ocean , Elevator test (30 sec) 
-* Forces at work , BPR , Redefine problem , tweak solution 
-* Annual Report , Look outliers , Top/bottom 3 ,best practice , find out why ,
-* 80/20 sales (SFO) , job (80 time) , 20 poulation(80 wealth) , 
-* Data - sales /product , margin/product , success rate , geo distribution of customer , 
-* analyze data - identify problem/opportunity , make chart every day , 
-* hit singles ( do what you are supposed to do , first base consistently rather than home run) , look at big picture , educated guess 
-* Interview guide (key qs )listen and guide  , post it /flipchart ,  
-* 1pg memo PG ,keep it simple one msg/chart , waterfall chart ,brevity msg
-* Facts friendly , feel free to MECE(thinking) , top 3-5 issues , actionable recommendations
-* Make sure to solve right problem , Dont reinvent the wheel (toolkit/tacit k) , make solution fits client(SWOT) 
-* tailor solutions , business realities(political,lack of resource/inability) ,redefine the problem 
-* 80/20 (data) , where do profits come from , dont boil ocean (work smarter not harder) , fact pack , be selective - priorities 
-* find key drives (most imp impacting business) , min lot of effort w/ min return ,  square law of computation , elevator test , 30 sec ,1p memo
-* pluck low hanging fruit , make chart every day , bullet pts , 3 imp i learnt today , hit singles , dont try to do work for whole team 
-* meet expectations vs credibility , look at big picture , i dont know , dont accept i have no idea , educated guessing 
-* use KM database , connect w/ SME , learn from others success and mistakes , leverage valuable time and dont reinvent wheel 
-* research :annual report , fin(price,revenue,eps) biz unit/prd line , look for outliers/best practice , avg sales last 3y , 2/3 best/worst figures
-* write interview guide (qs , need from ivw , try to achieve) , listen and guide , paraphrase , proper prior preparation , post it ,flipchart ,
-* presentation : Structured , prewire , display data w/ charts , keep simple - one msg/chart waterfall flow - static/active data  , goodlead 
-* good msg : brevity 3-4 pts , thoroughness and structure , engage client process , get buy in , Travel PTM , itinerary , list of names to see
-
 **Amazon**
-* Amazon: Working backwards , 6p Narratives 
-* PressRelease(feature/benefits) - Read PIB notes
-* Amazon : Customer Experience(Mockup ,svc usecase) , Write FAQ , User manual (Howto)
+* 6p Narratives , RressRelease(feature/benefits) , Read PIB notes
+* Working Backwards : Customer Experience(Mockup ,svc usecase) , Write FAQ , User manual (Howto)
 
 **Google**
 * G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
