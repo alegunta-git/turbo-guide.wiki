@@ -141,45 +141,49 @@
 * [MgrClub](https://www.managersclub.com/rich-archbold/)
 
 ## DCX Domain
-* Portal 
-  - PHP and Mysql book
+**Portal** 
+* PHP and Mysql book
 
-* ecommerce
-  - Magento User guide 
-  - [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
-  - [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
+**ecommerce**
+* Magento User guide 
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
 
-* Mobile ( IOS , Android)
+**Mobile**
+* IOS
+* Android
 
 **Cloud AWS/GCP/MS Azure**
 * AWS
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
-**IT Product Domain**
-* Search
-* Information Retrieval 
-* Machine Learning
-* NLP
-* AI , Generative AI , ChatGPT
-* Big Data , Computer Vision
-* ecommerce, SEO
-
-
-
-**IR**
+## Product Domain
+**Search**
+* [Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
 * [Introduction to Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
+
+**Information Retrieval** 
 * [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
 * [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
 * [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
-* [Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
 
 **Machine learning**
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [IMP google machine learing](https://developers.google.com/machine-learning)
+* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
 * [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
-* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+
+**NLP**
+
+**AI**
+*Generative AI
+*ChatGPT
+
+**Big Data**
+
+**Computer Vision**
 
 **Data Science**
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
