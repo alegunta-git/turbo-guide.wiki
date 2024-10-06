@@ -3,6 +3,26 @@
 * https://www.w3schools.com/html/
 * https://www.tutorialspoint.com/html/index.htm
 * https://www.geeksforgeeks.org/html-basics/?ref=lbp
+* Google(entry point)
+* stackoverflow.com ( code queries)
+* github.com (issues,readmes,docs,wikis)
+* mdn(docs)
+* nodejs.org (docs)
+* hackerrank.com (coding practice and challenges)
+* hackernews (timepass)
+* Medium (writeups , dev stories)
+* Twitter 
+* Reddit 
+* Quora (QnA)
+* Youtube
+* Pluralsight 
+* Linkedinlearning
+* MSDN (channel9.msdn.com)
+* codecademy.com
+* Freecodecamp's Blog
+* telegram 
+* DevDocs (docs)
+
 
 **mooc**
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
