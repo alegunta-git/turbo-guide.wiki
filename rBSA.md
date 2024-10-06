@@ -71,3 +71,28 @@
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
 * [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
+
+
+## Project Management
+**Project Management**
+* Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
+* IT Project : Business case , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Sponsor , Stakeholders , Team , Budgets , Schedule , Scope , Project Plans , Objectives , Risk , Issues , Quality , Communication 
+* People : Skills , competency , Training , onboarding
+* Process : CMM , Six Sigma , QMS/SOP documentation 
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
+* Cert : PMP exam , PMBOK 
+* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+* Tools : MS Project , Excel , Onenote , JIRA , Planview
+
+**Digital Marketing** 
+* G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+
+**Job Aids**
+* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials
+* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
+* QA : test cases , automation test suite 
+* SCM : Devops patterns  
+* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+* Code : Design patterns , PR review comments 
+* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
