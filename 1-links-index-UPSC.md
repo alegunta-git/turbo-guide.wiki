@@ -13,10 +13,6 @@
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
-**pFin**
-* [Fin Formulas index](https://financeformulas.net/index.html)
-* [zerodha varsity](https://zerodha.com/varsity/)
-
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
 * [csv to column](https://convert.town/comma-separated-list-to-column)
