@@ -6,6 +6,14 @@ Welcome to the turbo-guide wiki!
 * [Mausam](https://mausam.imd.gov.in)
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 
+*News**
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [pib press releases](https://pib.gov.in/allRel.aspx)
+* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [The Indian Express](https://indianexpress.com/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+
 **G Sites**
 * [G Finance](https://www.google.com/finance/?hl=en)
 * [G Advanced](https://www.google.com/advanced_search)
