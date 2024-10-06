@@ -3,12 +3,16 @@
 * Identify and Implement next step (doable things)
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * Dont boil ocean 
-* Dont REINVENT WHEEL ( OPK Other People Knowledge Nothing New Its already solved !!! ,OPM Leverage Other People Money ) 
+* Dont REINVENT WHEEL 
+	- OPK Other People Knowledge Nothing New Its already solved !!! 
+	- OPM Leverage Other People Money ) 
 
 **Sayings**
 * Repetition does not spoil prayer
 * Journey of thousand miles begins with a single step
 * Talk does NOT cook rice 
+* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
+* When in Doubt Minimize/Throw out
 
 **GTD**
 * Measure Twice Cut once
@@ -47,20 +51,30 @@
 * G HR : 1.Consulting (Structure , H2 solve Biz Problem) 2.HR Experience 3.Analytics(SQL/R)
 
 **Apple**
-* Apple : Simplify , Simplify , Simplify
-* Focus , Relentless in execution , DRI , Reduce Inventory and Suppliers ( 100 to 12)
-* Find stuff not to do , Cross off Low ROI prj from List , 
-* SteveJobs :'Good artists copy, great artists steal.' 
-* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
-* Simplify/Simplify/Simplify | 1.Simplify 2.Focus 3.Relentless in execution
-* When in Doubt Minimize/Throw out , Small groups better relationships 
-* Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg), Launch events(choreograph, backup) , 10x change tech
-* Focus , Eliminate excess Product lines and cut extraneous features , let go of control-freak desire , outsourced components
-* enforce Apple's suppliers rigorous discipline (2 months of inventory = 500m) , new distributor asked to cut inventory 75% 
-* ask MS "need help" , that deal is complicated , what i want is a simple deal 
-* commitment MS develop SW , make an investment , "these are the things we care about" ,
-* Cook - reduced suppliers from 100 to 24 , cut better deals to keep business / relocate building solution
-* Closed 10/19 warehouse , reduced inventory  2mon - 6d - 2d worth , Cut Prd process 4mon to 2 mon (Save money)
-* Prd Line review : Decide what NOT to do is as imp as what to do (Companies/Products) , No PPT , EA notes 
-* justify prj existence , cut 70% prd , 4 squared chart (Consumer/Pro) , Think Profit 
-* Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
+* Core Ideas
+  * Simplify , Simplify , Simplify
+  * 1.Simplify 2.Focus 3.Relentless in execution 
+  * Direct Responsible Individual , Long List of Checklist (OEM/Product rollout)
+  * Find stuff not to do , Cross off Low ROI prj from List , 
+* SteveJobs 
+  * 'Good artists copy, great artists steal.' 
+  * Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
+  * ask MS "need help" 
+    * that deal is complicated , what i want is a simple deal , "these are the things we care about" ,
+    * commitment MS develop SW , make an investment 
+  * Prd Line review 
+    * Decide what NOT to do is as imp as what to do (Companies/Products) ,10x change tech
+    * No PPT , EA notes , Small groups better relationships 
+    * Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg), Launch events(choreograph, backup) , 
+    * Engage Johny Ive (design) , Tim (operational issues)
+    * Use of 2 by 2 matrix (4 squared chart (Consumer/Pro) to THINK PROFIT(iphone Presentation Launch)
+  * From Bankruptcy to Think Profit
+    * Focus , Eliminate excess Product lines and cut extraneous features 
+    * Enforce Apple's suppliers rigorous discipline (2 months of inventory = 500m) , new distributor asked to cut inventory 75% 
+    * let go of control-freak desire , outsourced components
+    * justify product existence , cut 70% prd (Which Product should i recommend to my friend and Why)
+* Tim Cook
+  * Reduced Suppliers from 100 to 24 
+  * Cut better deals to keep business / relocate building solution
+  * Closed 10/19 warehouse , reduced inventory of 2 months, Cut Product Dev process from 4 mon to 2 mon (Save money)
+  
