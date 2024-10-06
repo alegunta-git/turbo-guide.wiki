@@ -7,13 +7,14 @@ Welcome to the turbo-guide wiki!
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 
 **G Sites**
-* [YouTube](http://www.youtube.com/results?search_query=android)
+* [G Finance](https://www.google.com/finance/?hl=en)
 * [G Advanced](https://www.google.com/advanced_search)
 * [Google Search](https://www.google.com/search?q=economics)
 * [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
-* [Google Dictionary](https://www.google.com/search?q=define+remittance)
 * [G books](https://books.google.com/)
 * [G Scholar](https://scholar.google.com/)
+* [Google Dictionary](https://www.google.com/search?q=define+remittance)
+* [YouTube](http://www.youtube.com/results?search_query=android)
 
 **Book Search**
 * amazon books best sellers 2024
@@ -22,11 +23,9 @@ Welcome to the turbo-guide wiki!
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 
-
 **Finance**
 * gold price today
 * bse sensex today
-* [G Finance](https://www.google.com/finance/?hl=en)
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * [Value research](https://www.valueresearchonline.com/funds/)
 
