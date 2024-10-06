@@ -28,6 +28,13 @@
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 * [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
 
+## PDM Tech Topics
+* Patterns : UI Patterns , DB models
+* FE : HTML ,CSS
+* API : HTTP , JSON , REST , API 
+* Prog Tools : SQL , Python 
+* Tools : NP++ , chromedev , g analytics , ecomm tools
+
 **UI**
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
 * [UI Patterns](https://ui-patterns.com/patterns)
@@ -37,13 +44,15 @@
 * [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
 * https://getbootstrap.com/docs/4.0/components/buttons/
 
+**Database design**
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 
-## PDM Tech Topics
-* Patterns : UI Patterns , DB models
-* FE : HTML ,CSS
-* API : HTTP , JSON , REST , API 
-* Prog Tools : SQL , Python 
-* Tools : NP++ , chromedev , g analytics , ecomm tools
+**Web design**
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [web design guidelines](https://designsystem.digital.gov/)
+* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 
 **html**
 * https://www.tutorialstonight.com/html-tags-list-with-examples*
@@ -52,6 +61,10 @@
 * https://htmlcheatsheet.com/js/
 * https://htmlcheatsheet.com/css/
 
+**REST API**
+* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
+* [REST API tutorial](https://www.restapitutorial.com/)
+* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
 
 **API Design and docs**
 * https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
@@ -61,6 +74,14 @@
 * [Stripe API](https://stripe.com/docs/api/customers)
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
+
+**Mobile**
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+
+**unix**
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
 **SQL**
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
@@ -90,31 +111,11 @@
 * [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
 * [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 
-
-## Design
-**Database design**
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
-
-**Web design**
-* [web style guide](https://webstyleguide.com/wsg3/index.html)
-* [web design guidelines](https://designsystem.digital.gov/)
-* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
-
-**REST API**
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [REST API tutorial](https://www.restapitutorial.com/)
-* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-
-**Mobile**
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-
-**unix**
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
 ## PDM Interview
 **git**
@@ -139,22 +140,21 @@
 * [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
 * [MgrClub](https://www.managersclub.com/rich-archbold/)
 
-
 ## DCX Domain
-* Portal : PHP and Mysql book
-* ecomm : Magento User guide 
-* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
-* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
-* Mobile ( IOS , Android)
-* Cloud (AWS / GCP/ MS Azure)
+* Portal 
+  - PHP and Mysql book
 
-**Cloud AWS**
+* ecommerce
+  - Magento User guide 
+  - [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+  - [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
+
+* Mobile ( IOS , Android)
+
+**Cloud AWS/GCP/MS Azure**
+* AWS
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 
 **IT Product Domain**
 * Search
@@ -187,31 +187,4 @@
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
 
-## Blogs
-**SME blogs**
-* manish chokani
-* louis yamada
-* Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
-* [howards flashreport](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
-* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
 
-
-**Dev Blogs**
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
-
-**Dev site links**
-* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
-* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
-* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
-* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
-* [pdf highlight desklamp](https://desklamp.io/)
-* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
-* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
