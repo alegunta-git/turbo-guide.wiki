@@ -37,6 +37,29 @@ Welcome to the turbo-guide wiki!
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * [Value research](https://www.valueresearchonline.com/funds/)
 
+**GPT**
+* [chatgpt](https://chatgpt.com/)
+* [wolfram alpha](https://www.wolframalpha.com/)
+* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
+* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
+* [Reddit](https://www.reddit.com/search?q=onenote)
+* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
+
+**Amazon**
+* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
+* [Amz IN Search](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
+* [Amazon India](https://www.amazon.in/)
+* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+
+**tools**
+* [table-magic](https://stevecat.net/table-magic/#)
+* [csv to column](https://convert.town/comma-separated-list-to-column)
+* [html to pdf](https://html2pdf.com/)
+* [image to text](https://www.onlineocr.net/)
+* [textise](https://www.textise.net/)
+* [alt sw](https://alternative.me/)
+
 **jobs**
 * [naukri](https://www.naukri.com/)
 * [linkedin](https://www.linkedin.com/login)
