@@ -1,3 +1,17 @@
+## DevTools
+**Chrome Dev**
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
+* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+**github**
+* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+
+
 ## Notetaking
 **MS Onenote topics**
 * Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
@@ -69,7 +83,7 @@
 * [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
 * [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
 
-**notepad++**
+**notepad++(Text editor)**
 * [words - Replace new lines with a comma delimiter with Notepad++? - Stack Overflow](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
 * [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
 * [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
@@ -84,6 +98,13 @@
 * [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
 * [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
 * [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
+* https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad
+* https://www.cathrinewilhelmsen.net/notepad-macros-example/
+* https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/
+* [yt np bookmark](https://youtu.be/g3sOIqs1Ifw?si=i5dv8yN89IYqR0hH)
+* [yt np space removal](https://youtu.be/y3rNhoHQCQU?si=ZLDeGf8_mwsjdD71)
+
+
 
 **AdobeReader/pdf**
 * [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
