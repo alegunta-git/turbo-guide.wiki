@@ -1,3 +1,4 @@
+
 **Rule of Thumb**
 * Minimize *ALL OR NONE approach
 * Identify and Implement next step (doable things)
@@ -78,3 +79,6 @@
   * Cut better deals to keep business / relocate building solution
   * Closed 10/19 warehouse , reduced inventory of 2 months, Cut Product Dev process from 4 mon to 2 mon (Save money)
   
+
+**Quotes G Search**
+[Clutter Management Quotes](https://www.google.com/search?q=quotes+on+clutter+management&rlz=1C1CHBF_enIN1097IN1097&oq=quotes+on+clutter+management&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yCggCEAAYDxgWGB4yDQgDEAAYhgMYgAQYigUyDQgEEAAYhgMYgAQYigUyDQgFEAAYhgMYgAQYigUyCggGEAAYgAQYogQyCggHEAAYgAQYogTSAQg4Njk2ajBqN6gCALACAA&sourceid=chrome&ie=UTF-8)
