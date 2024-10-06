@@ -99,6 +99,14 @@
 * filetype:xls checkbook | excel budget template | "super bowl winners"
 * filetype:ppt high school geometry tutorial
 * filetype:py regression site:github.com
+* filetype:pdf 
+  - search cheat sheet | tax forms | technology trend report 2018 | consulting case interview pdf
+* filetype:xls
+  - checkbook | excel budget template | "super bowl winners"
+* filetype:ppt 
+  - high school geometry tutorial
+* filetype:py regression site:github.com
+
 
 **SITE SEARCH**  
 * "google search operators" site:kinsta.com 
