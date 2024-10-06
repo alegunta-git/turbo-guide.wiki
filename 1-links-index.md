@@ -1,9 +1,6 @@
 **GPT**
 * [chatgpt](https://chatgpt.com/)
 * [wolfram alpha](https://www.wolframalpha.com/)
-
-
-**Research**
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
 * [Reddit](https://www.reddit.com/search?q=onenote)
@@ -15,20 +12,6 @@
 * [Amazon India](https://www.amazon.in/)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-
-
-**jobs**
-* [naukri](https://www.naukri.com/)
-* [linkedin](https://www.linkedin.com/login)
-* [it jobs](https://www.itjobswatch.co.uk/)
-
-**tools**
-* [csv to column](https://convert.town/comma-separated-list-to-column)
-* [table-magic](https://stevecat.net/table-magic/#)
-* [html to pdf](https://html2pdf.com/)
-* [image to text](https://www.onlineocr.net/)
-* [textise](https://www.textise.net/)
-* [alt sw](https://alternative.me/)
 
 **dev sites**
 * https://www.w3schools.com/html/
@@ -42,8 +25,11 @@
 * [Fin Formulas index](https://financeformulas.net/index.html)
 * [zerodha varsity](https://zerodha.com/varsity/)
 
-**Syllabus**
+
+
 * [NCERT Books](https://ncert.nic.in/textbook.php)
+
+**Syllabus**
 * [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
 * [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
 
@@ -65,3 +51,11 @@
 * [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
 * [bk Investing](https://groww.in/blog/best-books-investing)
 
+
+**tools**
+* [csv to column](https://convert.town/comma-separated-list-to-column)
+* [table-magic](https://stevecat.net/table-magic/#)
+* [html to pdf](https://html2pdf.com/)
+* [image to text](https://www.onlineocr.net/)
+* [textise](https://www.textise.net/)
+* [alt sw](https://alternative.me/)
