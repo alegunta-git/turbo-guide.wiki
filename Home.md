@@ -29,6 +29,10 @@ Welcome to the turbo-guide wiki!
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * [Value research](https://www.valueresearchonline.com/funds/)
 
+**jobs**
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
+* [it jobs](https://www.itjobswatch.co.uk/)
 
 **To learn**
 * Issue tree
