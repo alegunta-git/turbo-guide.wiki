@@ -1,8 +1,3 @@
-*** Organize later
-
-
-
-
 
 **Rule of Thumb**
 * Minimize *ALL OR NONEapproach , Identify and Implement next step (doable things)
@@ -50,9 +45,12 @@
 * justify prj existence , cut 70% prd , 4 squared chart (Consumer/Pro) , Think Profit 
 * Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
 
+## IT  Management Notes
 **Amazon**
-* 6p Narratives , RressRelease(feature/benefits) , Read PIB notes
-* Working Backwards : Customer Experience(Mockup ,svc usecase) , Write FAQ , User manual (Howto)
+  - Working Backwards : Customer Experience(Mockup ,svc usecase)
+  - Write FAQ , User manual (Howto)
+  - 6p Narratives ,PressRelease(feature/benefits) 
+  - Read amz PR / FAQ / Google PR blogs / PIB notes
 
 **Google**
 * G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
