@@ -1,4 +1,5 @@
-**MS Onenote**
+## Notetaking
+**MS Onenote topics**
 * Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
 * Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
 * Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
@@ -27,16 +28,16 @@
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
 
-**MS Teams**
-* TBD
-
-
-## MS Project
 **MS Project**
 * Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
 * Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
 * View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
-* [sample prj plan](https://www.techno-pm.com/p/sample-it-project-plan.html)
+* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+
+
+## Communications
+**MS Teams**
+* TBD
 
 ## MS Outlook
 **MS Outlook**
@@ -47,6 +48,7 @@
 * Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
 * [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
 
+## Utils
 **MS paint**
 * [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
 * [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
@@ -64,6 +66,34 @@
 * [How to quickly resize multiple images in Windows - YouTube](https://www.youtube.com/watch?v=19GbI6oFrW0&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
 * [Use Greenshot for Taking Screenshots and Picture Editing on Windows - YouTube](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
 * [Batch Rotate Photos with Actions for Windows - YouTube](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
+* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
+* [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
+
+**notepad++**
+* [words - Replace new lines with a comma delimiter with Notepad++? - Stack Overflow](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+* [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
+* [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
+* [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
+* [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
+* [Is there a keyboard shortcut to select the entire current line in Notepad++? - Super User](https://superuser.com/questions/947296/is-there-a-keyboard-shortcut-to-select-the-entire-current-line-in-notepad)
+* [How to Add Firefox and Google Chrome Web browser in Notepad++ on Windows 10? - YouTube](https://www.youtube.com/watch?v=neUPiV2DiA8)
+* [Tips and Tricks in Notepad++ - Perficient Blogs](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
+* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
+* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
+* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
+* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
+* [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
+* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
+
+**AdobeReader/pdf**
+* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
+* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
+* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
+* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
+* [How do I change the highlighter color in Adobe Acrobat Reader DC permanently? - Stack Overflow](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
+* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
+* [Learning Faster – Automatically Extract Highlighted Text from PDF Documents – Eric Blue's Digital Home](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
+* [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
 
 ## Windows
 **Explorer**
