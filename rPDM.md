@@ -74,7 +74,6 @@
 * Python code snippets
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
 
-
 ## YT Study links tech
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
@@ -93,6 +92,29 @@
 * [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
 
+## Design
+**Database design**
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+
+**Web design**
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [web design guidelines](https://designsystem.digital.gov/)
+* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+
+**REST API**
+* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
+* [REST API tutorial](https://www.restapitutorial.com/)
+* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
+
+**Mobile**
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+
+**unix**
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
 ## PDM Interview
 **git**
