@@ -1,22 +1,37 @@
-## PDM
-**PDM Tech Topics**
-* FE : HTML ,CSS
-* API : HTTP , JSON , REST , API 
-* Prog Tools : SQL , Python 
-* Tools : NP++ , chromedev , g analytics , ecomm tools
-
+## PDM handson
 **PDM Handson**
-* Patterns : UI Patterns , DB models
 * Amazon : Press Release , FAQ 
 * UX : UX , IA , Wireframes
 * Tools : Prd Roadmap , Prd Spec
 * Users : U Persona , user journey
 
-## PDM handson
 **Amazon Press release**
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [Google PR](https://blog.google/)
+
+**Amazon FAQ**
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
+**pdm links**
+* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
+* IA : TBD
+* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
+* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
+* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+
+
+## PDM Tech Topics
+* Patterns : UI Patterns , DB models
+* FE : HTML ,CSS
+* API : HTTP , JSON , REST , API 
+* Prog Tools : SQL , Python 
+* Tools : NP++ , chromedev , g analytics , ecomm tools
+
+
 
 ## PDM Interview
 **git**
@@ -41,21 +56,8 @@
 * [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
 * [MgrClub](https://www.managersclub.com/rich-archbold/)
 
-## Product Domain
 
-**pdm links**
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
-* IA : TBD
-* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
-* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
-* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
-
-
-## Domain
+## DCX Domain
 * Portal : PHP and Mysql book
 * ecomm : Magento User guide 
 * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
@@ -101,23 +103,6 @@
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
-## Reference
-**WhitePapers**
-* Google and Amazon whitepapers
-* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
-* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-
-
-
-
-
 
 ## Blogs
 **SME blogs**
@@ -140,11 +125,10 @@
 * [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
 
 **Dev site links**
-* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
 * [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
 * [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
 * [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
 * [pdf highlight desklamp](https://desklamp.io/)
-* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
-
+* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
