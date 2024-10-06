@@ -1,30 +1,50 @@
-
 **Rule of Thumb**
-* Minimize *ALL OR NONEapproach , Identify and Implement next step (doable things)
+* Minimize *ALL OR NONE approach
+* Identify and Implement next step (doable things)
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
-* Repetition does not spoil prayer
-* Talk does NOT cook rice , Measure Twice Cut once
-* Journey of thousand miles begins with a single step
-
-**Quotes**
-* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
-* Basically ,I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
-
-**Consultant**
-* Dont REINVENT WHEEL ( Other People Knowledge , Other People Money ) 
 * Dont boil ocean 
-* 80/20 Data , Invert a problem 
-* Zipfs Law (1/x) , Power Curve , Long Tail
-* Pro-cons-Fixes | Sorting/Chronologies/Timelines | Causal Flow Diagram 
-* The Matrix , Scenario/Probability tree
+* Dont REINVENT WHEEL ( OPK Other People Knowledge Nothing New Its already solved !!! ,OPM Leverage Other People Money ) 
 
-**Lessons Learned**
-* Dont Solve A LOT OF of problems - Pick 3 Initiatives
-* Product Roadmap , Yearly : Top Dept goals , Quarterly priorities 
-* Aim Top-3 initiatives , List of actions / Focus areas ( 2 weeks) , Scorecard
-* Read FLASH REPORT (Daily) , Calls (check for challenges , Do numbers make sense)
-* Reduce cycle time , Cut down inventory , min no of suppliers and hand offs , 
-* Bring ideas to table , Start small , carry leanings , read newspaper
+**Sayings**
+* Repetition does not spoil prayer
+* Journey of thousand miles begins with a single step
+* Talk does NOT cook rice 
+
+**GTD**
+* Measure Twice Cut once
+* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
+
+**Problem Solving**
+* Invert the problem , Check Constraints and Assumptions , Occams Razor
+* 80/20 Data  , Zipfs Law (1/x) , Power Curve , Long Tail
+* 2 by 2 Matrix 
+* Pro-cons-Fixes , 
+* Sorting/Chronologies/Timelines 
+* Causal Flow Diagram , Decision Matrix , Scenario/Probability tree
+
+## IT  Management Notes
+**CXO Lessons Learned**
+- Dont Solve A LOT OF of problems - Pick 3 Initiatives
+- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities 
+- Aim Top-3 initiatives , List of actions / Focus areas ( 2 weeks) , Scorecard
+- Read FLASH REPORT (Daily) , Calls (check for challenges , Do numbers make sense)
+- Reduce cycle time , Cut down inventory , min no of suppliers and hand offs , 
+- Bring ideas to table , Start small , carry leanings , read newspaper
+
+**Project Management**
+- Project Management : Communication ,Communication ,Communication 
+- Basically ,I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
+- Metrics Svc Industry : Revenue, New & repeat clients, Seniors - sales , salaries, SGA ,overall profitability,Employee utilization
+
+**Amazon**
+- Working Backwards : Customer Experience(Mockup ,svc usecase)
+- Write FAQ , User manual (Howto)
+- 6p Narratives ,PressRelease(feature/benefits) 
+- Read amz PR / FAQ / Google PR blogs / PIB notes
+
+**Google**
+* G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
+* G HR : 1.Consulting (Structure , H2 solve Biz Problem) 2.HR Experience 3.Analytics(SQL/R)
 
 **Apple**
 * Apple : Simplify , Simplify , Simplify
@@ -44,15 +64,3 @@
 * Prd Line review : Decide what NOT to do is as imp as what to do (Companies/Products) , No PPT , EA notes 
 * justify prj existence , cut 70% prd , 4 squared chart (Consumer/Pro) , Think Profit 
 * Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
-
-## IT  Management Notes
-**Amazon**
-- Working Backwards : Customer Experience(Mockup ,svc usecase)
-- Write FAQ , User manual (Howto)
-- 6p Narratives ,PressRelease(feature/benefits) 
-- Read amz PR / FAQ / Google PR blogs / PIB notes
-
-**Google**
-* G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
-* G HR : 1.Consulting (Structure , H2 solve Biz Problem) 2.HR Experience 3.Analytics(SQL/R)
-* Metrics - Svc Industry ( Revenue, New & repeat clients,Seniors - sales , salaries,SGA ,overall profitability , Employee - utilization
