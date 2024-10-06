@@ -132,26 +132,3 @@
 * [G Seo](https://developers.google.com/search/docs)
 * [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 
-## Blogs
-**Links**
-* PMBOK
-* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
-* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
-* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
-* Estimation : TBD 
-* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
-* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
-* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-
-**PM blog**
-* [PM Role](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
-* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-* [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
-* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
-* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
-* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
