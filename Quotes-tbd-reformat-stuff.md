@@ -47,10 +47,10 @@
 
 ## IT  Management Notes
 **Amazon**
-  - Working Backwards : Customer Experience(Mockup ,svc usecase)
-  - Write FAQ , User manual (Howto)
-  - 6p Narratives ,PressRelease(feature/benefits) 
-  - Read amz PR / FAQ / Google PR blogs / PIB notes
+- Working Backwards : Customer Experience(Mockup ,svc usecase)
+- Write FAQ , User manual (Howto)
+- 6p Narratives ,PressRelease(feature/benefits) 
+- Read amz PR / FAQ / Google PR blogs / PIB notes
 
 **Google**
 * G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
