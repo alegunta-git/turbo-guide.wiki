@@ -1,3 +1,92 @@
+**101 blog titles**
+* 100 most popular cross-platform free software , List of Resources for
+* Quick tips / fast facts / Hacks for 
+* Cheat sheet on / checklist for / top 10 
+* Beginners/Intermediate/Expert guide  , 101 basics/courses 
+* Fundamentals  Know , best advice / worst advice  , recommendations
+* how to right way / how to in wrong way / best way / How to __ in X Steps
+* key benefits , pros and cons , questions to ask
+* videos to watch / podcasts to listen / blogs to read
+* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
+* how to solve biggest problem in / habits of / ideas for / mistakes in 
+* how to troubleshoot / reasons marketing campaign is not working 
+* hacks for / anatomy of  / practical guide / how i made
+* buyers guide / alternatives for / considerations before../ which is better mac or pc
+* Timeline on , statistics on 
+* do you need / should you invest in / history of / 
+* inspirational quotes ,  
+* predictions about future of  ,  trends about , new in ...
+
+**Video Search**
+* Youtube : Filters(PL/Viewcount) , Playlists , Shorts , #youtubetipsandtricks 
+* google hacks , this year ,short /  math tricks , long 
+* paper tricks , playlist / learn german , channel 
+* movies trailers , latest songs , “avatar songs” , songs by creed , parks and recreation episodes 
+* 1940s passenger trains 
+
+**Google Images**
+* domain diagram ( planetary gear diagram , "electric motor" motorcycle diagram)
+* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
+* bicycle parts , sailing tutorial ,ship sails diagram
+* parts of web page , Anatomy of a Landing Page , cichlid evolution
+* Sales funnel png , customer relationship management ,  machine intelligence diagram 
+* cat gifs , "wild animals" , Education icon 
+
+**Social media search**
+* google search hacks reel , google search hacks instagram
+* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram : site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
+* Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+
+**FILETYPE**
+* filetype:pdf 
+  - search cheat sheet | tax forms 
+  - technology trend report 2018 | consulting case interview pdf
+* filetype:xls
+  - checkbook | excel budget template | "super bowl winners"
+* filetype:ppt 
+  - high school geometry tutorial
+* filetype:py regression site:github.com
+
+**SITE SEARCH**  
+* site:kinsta.com "google search operators"  
+* how to get abc site:quora.com 
+* site:nytimes.com college admissions 
+* site:gov tax forms | site:gov immigration statistics.
+* site:stackoverflow.com polymorphism 
+* site:lifehacker.com keyboard shortcuts 
+* site:makeuseof.com  productivity tips , python  , "laptop for students" 
+* site:microsoft.com windows security 
+* site:apple.com iphone 4 scratches
+* site:AMA.com medical malpractice
+
+
+**books**
+* new york times best sellers , Amazon Recommendations
+* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
+
+**Movies**
+* The Shawshank Redemption moview  review ,  movies near me , 
+* star wars release date 
+* titanic casts /budget / characters / director
+
+**Shopping**
+* bathroom redesign ideas  ,  
+* macbook pro store:amazon.com , laptop rs30000..40000
+* intitle:2022 laptops for students  
+* lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
+* google pixel 3 review
+
+
+**edu**
+* define term , *-search , "childhood * obesity" , *Cold * recovery"
+* domain dictionary , domain glossary ( project management / agile ) 
+* domain database (fish/education)
+* domain tutorial (sailing)
+* "artificial intelligence" site:edu syllabus ,site:in 
+* bay area resource for teachers , model airplanes how-to , diy 
+
 ## Keywords
 **seo Revision**
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
