@@ -3,6 +3,8 @@
 * [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
 * [economist chart of day](https://www.economist.com/graphic-detail)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+
 
 
 ## Case I
@@ -51,6 +53,17 @@ v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
 * [4 PowerPoint Tricks You Don't Know - YouTube](https://www.youtube.com/watch?v=05OW0Ce8rT8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
 * [Webinar: Time-Saving PowerPoint Hacks You Need to Know - YouTube](https://www.youtube.com/watch?v=SvHv2euLP6c&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=33)
 
+**Finance Modeling**
+* [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
+* [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
+* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
+* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
+* [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
+* [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
+* [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
+* [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
+* [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
+* [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
 
 **yt consultant deck**
 * [10 BEST PRACTICES for Investment Banking Analysts | Investment Banking Excel Shortcuts - YouTube](https://www.youtube.com/watch?v=YHu3nZgaAnE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
