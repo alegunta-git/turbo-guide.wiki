@@ -1,3 +1,7 @@
+
+
+
+
 **DDG Bangs examples**
 * news ios 15 , password 8 , 5 para lorem , windows cheatsheet ,video easy recipes , life quotes
 * best hero in mission impossible !g !w !imdb 
@@ -95,18 +99,14 @@
 * model airplanes how-to , diy 
 
 **FILETYPE**
-* filetype:pdf search cheat sheet | tax forms | technology trend report 2018  | consulting case interview pdf
-* filetype:xls checkbook | excel budget template | "super bowl winners"
-* filetype:ppt high school geometry tutorial
-* filetype:py regression site:github.com
 * filetype:pdf 
-  - search cheat sheet | tax forms | technology trend report 2018 | consulting case interview pdf
+  - search cheat sheet | tax forms 
+  - technology trend report 2018 | consulting case interview pdf
 * filetype:xls
   - checkbook | excel budget template | "super bowl winners"
 * filetype:ppt 
   - high school geometry tutorial
 * filetype:py regression site:github.com
-
 
 **SITE SEARCH**  
 * "google search operators" site:kinsta.com 
@@ -171,12 +171,10 @@
 * site:glassdoor.com Java Developer interview questions 
 * Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
 
-
 **101 blog titles**
-* Beginners guide , experts guide , 101 basics  , 101 courses 
-* beginners guide / intermediate guide / expert guide
-* Ultimate List of Resources for
-* quick tips / fast facts / cheat sheet on / checklist for / top 10 
+* Beginners/Intermediate/Expert guide  , 101 basics/courses 
+* List of Resources for
+* Quick tips / fast facts / cheat sheet on / checklist for / top 10 
 * fundamentals , best advice , recommendations
 * videos about ,blogs to read , troubleshoot 
 * buyers guide / alternatives for / considerations before../ which is better mac or pc
@@ -194,6 +192,5 @@
 * trends you should know / key benefits / pros and cons for 
 * fundamentals know / magic formula / lessons learned 
 * 100 most popular cross-platform free software
-
 
 
