@@ -1,3 +1,10 @@
+**Others**
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+
+
 ## Case I
 **Case I Formulas**
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
