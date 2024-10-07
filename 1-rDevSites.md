@@ -1,37 +1,26 @@
 ## Sites
-**dev sites**
-* https://www.w3schools.com/html/
-* https://www.tutorialspoint.com/html/index.htm
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-* Google(entry point)
-* stackoverflow.com ( code queries)
-* github.com (issues,readmes,docs,wikis)
-* mdn(docs)
-* nodejs.org (docs)
-* hackerrank.com (coding practice and challenges)
-* hackernews (timepass)
-* Medium (writeups , dev stories)
-* Twitter 
-* Reddit 
-* Quora (QnA)
+**mooc**
 * Youtube
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 * Pluralsight 
 * Linkedinlearning
 * MSDN (channel9.msdn.com)
 * codecademy.com
 * Freecodecamp's Blog
-* telegram 
-* DevDocs (docs)
 
+**read**
+* https://www.w3schools.com/html/
+* https://www.tutorialspoint.com/html/index.htm
+* https://www.geeksforgeeks.org/html-basics/?ref=lbp
 
-**mooc**
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-
-**Syllabus**
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-
+**dev sites**
+* Entry Point : Google 
+* Q&A : stackoverflow.com ( code queries) , Quora , Reddit 
+* github.com (issues,readmes,docs,wikis)
+* Docs : mdn , nodejs.org , DevDocs
+* Coding Practice :: hackerrank.com 
+* Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
 
 ## DevTools
 **Chrome Dev**
@@ -82,20 +71,3 @@
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
-**Book Summaries**
-* https://srinathramakrishnan.wordpress.com/
-* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
-* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
-* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
-
-**Suggested reading**
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [70 dev books](https://learntocodewith.me/posts/programming-books/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [bk Investing](https://groww.in/blog/best-books-investing)
-* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
