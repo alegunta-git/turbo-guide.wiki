@@ -1,16 +1,19 @@
-add bk links to these
+**CSE Text Books**
 * DSA 
 * DBMS 
-* DWBI 
-* Data Mining
-* ML
+* [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
+* [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
+* [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
 * NLP
 * [OS](https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf)
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
+**Style Guide**
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
 **Syllabus**
 * [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
 * [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
 * [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
 
