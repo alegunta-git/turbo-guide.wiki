@@ -15,9 +15,8 @@
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **Prd Backlog**
-* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
 * [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
 
 **UX**
 * UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
@@ -75,10 +74,6 @@
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
-**Mobile**
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-
-
 **SQL**
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
 * [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
@@ -115,6 +110,57 @@
 * [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 
 
+
+## DCX Domain
+* [skills}(https://github.com/alegunta-git/turbo-guide/wiki/rData#skills)
+
+**Portal** 
+* PHP and Mysql book
+
+**ecommerce**
+* Magento User guide 
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
+
+**Mobile**
+* IOS
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+* Android
+
+**Cloud AWS/GCP/MS Azure**
+* AWS
+* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
+
+## Product Domain
+**Search**
+* [Introduction to Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
+* [G Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
+
+**Information Retrieval** 
+* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
+* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
+
+**Machine learning**
+* [IMP google machine learing](https://developers.google.com/machine-learning)
+* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+
+**Data Science**
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+**AI**
+*Generative AI
+*ChatGPT
+**NLP**
+**Big Data**
+**Computer Vision**
+
+
 ## PDM Interview
 **git**
 * [gh Open PDM](https://github.com/ProductHired/open-product-management)
@@ -130,63 +176,12 @@
 * [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 
 **PDM Blogs**
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
 * [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
 * [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
-* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
 * [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
 * [MgrClub](https://www.managersclub.com/rich-archbold/)
-
-## DCX Domain
-**Portal** 
-* PHP and Mysql book
-
-**ecommerce**
-* Magento User guide 
-* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
-* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
-
-**Mobile**
-* IOS
-* Android
-
-**Cloud AWS/GCP/MS Azure**
-* AWS
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-
-## Product Domain
-**Search**
-* [Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
-* [Introduction to Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
-
-**Information Retrieval** 
-* [IR book](https://www.cis.lmu.de/publikationen/introduction-to-information-retrieval.html)
-* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
-* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
-
-**Machine learning**
-* [IMP google machine learing](https://developers.google.com/machine-learning)
-* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
-* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
-
-**NLP**
-
-**AI**
-*Generative AI
-*ChatGPT
-
-**Big Data**
-
-**Computer Vision**
-
-**Data Science**
-* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
-* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
-
 
 
