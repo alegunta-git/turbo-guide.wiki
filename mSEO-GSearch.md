@@ -40,14 +40,9 @@
 * Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
 
 **FILETYPE**
-* filetype:pdf 
-  - search cheat sheet | tax forms 
-  - technology trend report 2018 | consulting case interview pdf
-* filetype:xls
-  - checkbook | excel budget template | "super bowl winners"
-* filetype:ppt 
-  - high school geometry tutorial
-* filetype:py regression site:github.com
+* filetype:pdf [ search cheat sheet / tax forms / technology trend report 2018 / consulting case interview pdf ]
+* filetype:xls [checkbook | excel budget template | "super bowl winners" ]
+* filetype:ppt [ high school geometry tutorial]
 
 **SITE SEARCH**  
 * site:kinsta.com "google search operators"  
@@ -108,6 +103,26 @@
 * Python decorators site: stackoverflow.com
 * Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
 
+**Developer** 
+* Define inheritance in oops , #100daysofcode
+* nagios ~tutorial ,  "ember.js tutorials" , "css center a div"
+* vim editor and replace examples , data binding syntax -angularjs , 
+* linux command line history examples , bash examples OR programs
+* "guide to install php5 from source" , debian installation ~tutorial ( searches for  guide, manual,)
+* filetype:ppt algorithms , vuejs cheat sheet filetype:pdf 
+* intitle:learn regular expression regex 
+* allinurl : javascript patterns
+* related:nginx.com 
+* javascript courses for beginners udemy
+* most starred github project after:2018 before:2019 
+* frontend conferences location:DE
+* site:makeuseof.com python 
+* site:fireship.io react hooks 
+* site:Stackoverflow.com errors in stencil.js 
+* site:developer.mozilla.org  closure javascript 
+* filetype:py regression site:github.com
+* hello world program filetype:py  
+
 **Job Search** 
 * top companies to work for in 2022  
 * abc jobs site:glassdoor.com
@@ -118,7 +133,6 @@
 * developer profile summary examples linkedin 
 * site:glassdoor.com Java Developer interview questions 
 * Interview Questions , oracle sql queries OR Examples for interviews 
-
 
 
 **SERP**
@@ -144,6 +158,57 @@
 * “Wildcard” Suggestions Through Autocomplete ( How to | an iphone ) ,  yt cichlid ...(autocomplete)
 * how many cat breeds are there
 * outlook tips/ tricks ( Videos / ALL)
+
+**DDG Bangs examples** 
+* best hero in mission impossible !g !w !imdb 
+* Search for bangs : !bang
+* news ios 15 , password 8 , 5 para lorem 
+* windows cheatsheet ,video easy recipes , life quotes
+* Google
+  * Google search: Google !g ostechnix , Google Scholar !gsc , Bing ( !b)
+  * Google Map : !gmap Delhi , !m orlando 
+* News 
+  * Google News !gn , The washington Post !twp , BBC !bbc
+  * Times of india !toi ,  
+* Videos and Image search
+  * Images Instagram (!ig) , Pinterest(!p) , 
+  * Youtube Video search :  !yt dennis ritchie  , !yt cat videos
+  * Google Image : !gi flowers hadoop
+* QnA
+  * Wikipedia Search  : !w linux  , !w pizza
+  * Reddit : !r news 
+  * Sub Reddit !sr ostechnix , !sr wallpapers
+  * Quora !q , Medium !medium , Blogspot !blogspot , Slideshare !slideshare 
+  * Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
+* Social media 
+  * Facebook (!fb) , Twitter(!tw) 
+* Shopping 
+  * Amazon USA !a ,  !a books  , !a iPhone 15 cases
+  * Amazon Books !books the ascent of money , Kindle !kindle the ascent of money
+  * Good Reads !goodreads
+  * Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
+  * Amazon India !ain , 
+* Dev Sites 
+  * !gh github , !so stackoverflow
+  * stachexchange !sx tuple object is not callable ,  !sx java pointers
+  * !hno hackernoon , !techradar 
+* Movies
+  * netflix !nf , IMDB !imdb
+* Travel 
+  * !ta trip advisor  , !expedia , 
+* Site Search
+  * !howtogeek windows 10 , 
+  * !makeuseof Windows 10 , 
+  * Game FAQs Cheat sheet : !gfaqs Ace Attorney
+* Study
+  * Khan Academy  !ka algebra 
+  * MIT !mitocw algebra , 
+  * !ted , !udemy
+* Dictionaries 
+  * !acro rss , !t amazing , !u chipmunking , !ox grammar
+* Jobs 
+  * !li linkedin 
+  * indeed !jobs software engineer 
 
 ## Keywords
 **seo Revision**
