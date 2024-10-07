@@ -1,3 +1,7 @@
+**Agile Training**
+* [edu scrum alliance](https://www.scrumalliance.org)
+* [edu scrum org](https://www.scrum.org/)
+
 ## Glossary
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [logistics](https://www.inboundlogistics.com/logistics-glossary/)
@@ -6,10 +10,8 @@
 * [SAFE glossary](https://scaledagileframework.com/glossary/)
 * [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+* [api glossary](https://rapidapi.com/blog/api-glossary/)
 
-**Agile Training**
-* [edu scrum alliance](https://www.scrumalliance.org)
-* [edu scrum org](https://www.scrum.org/)
 
 ## QA 
 **QA**
