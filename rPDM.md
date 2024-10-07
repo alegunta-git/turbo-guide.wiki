@@ -78,10 +78,6 @@
 **Mobile**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
 
-**unix**
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
 **SQL**
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
@@ -94,6 +90,8 @@
 **Python**
 * Python code snippets
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 
 ## YT Study links tech
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
