@@ -87,6 +87,64 @@
 * "artificial intelligence" site:edu syllabus ,site:in 
 * bay area resource for teachers , model airplanes how-to , diy 
 
+**BSA**
+* Payroll processing systems (vb/java/documentation) 
+* payroll processing features , Top 10 payroll processing systems 
+* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
+* customer registration form ,  java ui , mainframe systems screen
+* meta data/web service example / wireframe tutorial
+* mobile banking , mobile banking products , oss
+* aml comliance / aml system requirements /aml functionality /aml transaction monitoring / credit appraisal
+* anti fraud system for banks , anti money laundering 
+* healthcare regulations in us
+
+**Dev SME**
+* [yt art of googling](https://youtu.be/bNbPtThW2fM?si=8ecRIUdBL_dCDrT-)
+* Java tutorial (not learn Java) , Try Java course 
+* Cyber security jobs LinkedIn , Check JD -> Search ethical hacking course udemy , check out syllabus 
+* <domain> YouTube videos , courseera , 
+* Intitle: cross site scripting
+* Indexof hacking books , * Computer networking pdf , * Cross site scripting pdf owasp 
+* Python decorators site: stackoverflow.com
+* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
+
+**Job Search** 
+* top companies to work for in 2022  
+* abc jobs site:glassdoor.com
+* resume tips intext:summary 
+* site:linkedin.com "founder we're hiring" 
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
+* developer profile summary examples linkedin 
+* site:glassdoor.com Java Developer interview questions 
+* Interview Questions , oracle sql queries OR Examples for interviews 
+
+
+
+**SERP**
+* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
+* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
+* Ads : Google Ads (Paid) , G Shopping  , Apps 
+* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
+* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
+* Where terms appear (anywhere , title , text , links , URL ) of the page 
+* business plan 2008..2011 , business plan 000000..000000 
+* seo news 2021..2022  , "digital marketing news" 
+* (baseball OR soccer) athletes  ,  algebra ~references 
+* "search Marketing guides" ,  "power user guide" , "direct sales" training 
+* intitle:self help books ,  intitle login password , allintitle:inbound marketing campaign 
+* best thai food in chicago 
+* “list of + SEO + sites” , git “useful sites” 
+* CRM + “top 10 resources” , Digital marketing + “recommended resources”
+* Keyword + "whitepapers" , "videos"  , "podcasts" , tools , articles , 
+* Check content on google news , web ,  images , shopping , videos [ sagittaria : web/news/shopping/videos/]
+* Voice Search - Mic , Reverse Image - Camera  , G Lens , 
+* “Wildcard” Suggestions Through Autocomplete ( How to | an iphone ) ,  yt cichlid ...(autocomplete)
+* how many cat breeds are there
+* outlook tips/ tricks ( Videos / ALL)
+
 ## Keywords
 **seo Revision**
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
