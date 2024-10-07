@@ -230,61 +230,6 @@
 * Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
 * Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
 
-**yt SME playlist**
-* [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
-* [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
-* [yt pl DanGaletta](https://www.youtube.com/@DanGalletta/playlists)
-* [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
-* [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
-
-**basics**
-* [read web pages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=WL&index=5&pp=gAQBiAQB)
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* [yt gcf ppt](https://www.youtube.com/playlist?list=PLpQQipWcxwt_KvhjMTsADzon_GY_vBGRL)
-* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
-* [Free PowerPoint Tutorial at GCFGlobal](https://edu.gcfglobal.org/en/powerpoint/)
-
-**hacks consultant**
-* [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
-* [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
-* [How To Use Visual Notes To Prepare For An Interview - YouTube](https://www.youtube.com/watch?
-* [Top 8 PowerPoint Hacks for Consultants - YouTube](https://www.youtube.com/watch?v=-Ab-HYN0WUo&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=30)
-* [Top 50 PowerPoint Shortcuts for Consultants - YouTube](https://www.youtube.com/watch?v=pv6kNBYEivc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=18)
-v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
-* [14 Basic PowerPoint Hacks From a Former Strategy Consultant - YouTube](https://www.youtube.com/watch?v=LC_xsbIHg-4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=17)
-* [Top 50 PowerPoint Shortcuts for Consultants - YouTube](https://www.youtube.com/watch?v=pv6kNBYEivc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
-* [yt 8 tips](https://www.youtube.com/watch?v=-Ab-HYN0WUo&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
-* [yt ppt 30tips](https://www.youtube.com/watch?v=0GW4vT7d3nc&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
-* [25 PowerPoint 2019 Tips and Tricks In 20 Minutes - YouTube](https://www.youtube.com/watch?v=ux_fBooO33U&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
-* [4 PowerPoint Tricks You Don't Know - YouTube](https://www.youtube.com/watch?v=05OW0Ce8rT8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
-* [Webinar: Time-Saving PowerPoint Hacks You Need to Know - YouTube](https://www.youtube.com/watch?v=SvHv2euLP6c&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=33)
-
-**yt consultant deck**
-* [10 BEST PRACTICES for Investment Banking Analysts | Investment Banking Excel Shortcuts - YouTube](https://www.youtube.com/watch?v=YHu3nZgaAnE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
-* [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
-* [Mck deck](https://www.consultantsmind.com/2016/02/28/mckinsey-presentation/)
-* [30 mck Deck](https://www.consultantsmind.com/2017/04/23/30-mckinsey-presentations/)
-* [Flow chart from MS](https://support.office.com/en-us/article/Create-a-flow-chart-af4e3f4c-3854-486a-88ff-eb35692663dc)
-* [ppt adv](https://www.youtube.com/watch?v=BSildZzHn2Y&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [Flash Report #2 - YouTube](https://www.youtube.com/watch?v=30Otkai_QB4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=3)
-* [Why consulting firms use PowerPoint - YouTube](https://www.youtube.com/watch?v=93wTIfUcrPg&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=20)
-* [Why Consultants Use the Pyramid Principle - YouTube](https://www.youtube.com/watch?v=dqGD5iqEfRY&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=6)
-* [Consulting Principles - Part 6 - Pyramid Principle! - YouTube](https://www.youtube.com/watch?v=QqmfvGrsCNg&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=32)
-* [PowerPoint for Consultants Part 1 | Preview - YouTube](https://www.youtube.com/watch?v=gUKtoIYv-60&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=8)
-* [PowerPoint for consultants Part 2 | Preview - YouTube](https://www.youtube.com/watch?v=TCqzxBmJies&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=9)
-* [How to sketch a Management Consulting Presentation - YouTube](https://www.youtube.com/watch?v=6ihc7PPm9I8&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=10)
-* [HOW TO WRITE ACTION TITLES - Action Titles for PowerPoint management presentations (consulting) - YouTube](https://www.youtube.com/watch?v=rSk11YqnXoc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=23)
-* [Powerpoint consulting templates, diagrams and maps - YouTube](https://www.youtube.com/watch?v=d5V22EO76W0&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=7)
-* [Business Consulting PPT Templates - YouTube](https://www.youtube.com/watch?v=-ppwOsyT6W0&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=7)
-* [Ultimate Strategy Consulting Slide Pack - YouTube](https://www.youtube.com/watch?v=YvMzag7E_X8&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=11)
-* [SLIDE BLUEPRINTS FOR MANAGEMENT PRESENTATIONS - From Ex-McKinsey strategy consultant - YouTube](https://www.youtube.com/watch?v=B2t2a7IzJMU&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=25)
-* [- YouTube](https://www.youtube.com/watch?v=Nhh_MuJWHz8&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=12)
-* [- YouTube](https://www.youtube.com/watch?v=PJkBmgnSNdw&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=13)
-* [Management Consulting Storyboard. How, When and Why | Strategic Management - YouTube](https://www.youtube.com/watch?v=u6mOgliFGsc&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=29)
-* [10 REAL Consulting Presentations from McKinsey, BCG, Bain and more (and where to download them) - YouTube](https://www.youtube.com/watch?v=LCM9Pes2jD4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=31)
-* [Management Consulting Presentation – examples of slides from consulting projects - YouTube](https://www.youtube.com/watch?v=HbvWY2-Oi7E&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=5)
-
 **ppt**
 * [- YouTube](https://www.youtube.com/watch?v=G-7BqyKvBy4&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=19)
 * [1.Microsoft PowerPoint Basics| Beginners Guide to PowerPoint | Merge Shape Options | Combine Shapes - YouTube](https://www.youtube.com/watch?v=-5pUNZIhZlE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=20)
