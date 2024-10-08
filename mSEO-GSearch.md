@@ -1,3 +1,15 @@
+**Dr Dan Russell**
+* [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
+* [TipSheet for IRE 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
+* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
+* [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
+* [SearchReSearch](https://searchresearch1.blogspot.com/)
+* [Dan Russell's Home Page & Site](https://sites.google.com/site/dmrussell/?pli=1)
+* [I'm Dan Russell, GRE, and This Is How I Work](https://lifehacker.com/im-dan-russell-google-research-scientist-and-this-is-1450690468)
+* [4 Crucial Things “Average Users”](https://www.fastcompany.com/3004069/google-researcher-reveals-4-crucial-things-average-users-should-know-dont)
+* [Elon University](https://www.elon.edu/u/news/2014/03/11/google-expert-gives-tips-on-internet-searching/)
+
+
 **101 blog titles**
 * 100 most popular cross-platform free software , List of Resources for
 * Quick tips / fast facts / Hacks for 
@@ -267,16 +279,6 @@
 * [How to use Google Scholar to find Research Papers | Search Tips for Literature Search. - YouTube](https://www.youtube.com/watch?v=0Q8A-KnBdrk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
 * [Google Search Like a Hacker [Tutorial] - YouTube](https://www.youtube.com/watch?v=z8_qz938wFU&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
 
-**Dr Dan Russell**
-* [SearchReSearch: TipSheet for IRE 2013 ( #IRE13 )](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
-* [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
-* [search-workshop-tipsheet-april-2016.pdf](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
-* [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
-* [SearchReSearch](https://searchresearch1.blogspot.com/)
-* [Dan Russell's Home Page & Site](https://sites.google.com/site/dmrussell/?pli=1)
-* [I'm Dan Russell, GRE, and This Is How I Work](https://lifehacker.com/im-dan-russell-google-research-scientist-and-this-is-1450690468)
-* [Elon University](https://www.elon.edu/u/news/2014/03/11/google-expert-gives-tips-on-internet-searching/)
-* [A Google Researcher Reveals 4 Crucial Things “Average Users” Should Kn](https://www.fastcompany.com/3004069/google-researcher-reveals-4-crucial-things-average-users-should-know-dont)
 
 **SERP**
 * [What is the Google SERP? Rank High on The Search Engine Results Page](https://ignitevisibility.com/serp/)
