@@ -65,38 +65,6 @@ Welcome to the turbo-guide wiki!
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
 
-**To learn**
-* Issue tree
-* Mckinsey deck
-* Roadmap
-* FAQ
-* WBS
-* Project Schedule
-* Fin Modeling
-* Search quotes on web
-
-
-**Flash report**
-| Tasks               | Reading           | Office work       | P Finance                |
-|---------------------|-------------------|-------------------|--------------------------|
-| Weekly Flash Report | Suggested Reading | 90day OKR's       | List of tasks            |
-| G Keep              | Notes / Highlight | w/e review        | P Fin reading /Tracker   |
-| Paper Notes         | Revise Notes      | collate learnings | Fin calc                 |
-| Bujo G Drive notes  |                   |                   | Check IE and AL Trackers |
-
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
-
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
-
-
 
 **meals prep**
 * [yt Rice](https://www.youtube.com/watch?v=bP0vOcIarKM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
