@@ -1,5 +1,5 @@
 **Rule of Thumb**
-* Minimize *ALL OR NONE approach
+* Minimize **ALL OR NONE** approach
 * Identify and Implement next step (doable things)
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * Dont boil ocean 
