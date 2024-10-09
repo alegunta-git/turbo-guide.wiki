@@ -1,20 +1,16 @@
 **To learn**
-* Issue tree
-* Mckinsey deck
-* Roadmap
-* FAQ
-* WBS
-* Project Schedule
-* Fin Modeling
-* Search quotes on web
-
+* C: Issue tree , Mckinsey deck
+* PDM : Roadmap , FAQ
+* PM : WBS , Project Schedule , Fin Modeling
 
 **Flash report**
-| Tasks               | Reading           | Office work       | P Finance                |
-|---------------------|-------------------|-------------------|--------------------------|
-| Weekly Flash Report | Reading  List | 90day OKR's       | List of tasks/IE and AL tracker |
-| G Keep              | Notes / Revision| w/e review        | Reading / Calc   |
-| Notes         |                       | collate learnings | Fin calc                 |
+| KFA         | activities                                                               |
+|-------------|--------------------------------------------------------------------------|
+| Tasks       | Weekly flash report , g keep , To do notes                               |
+| Reading     | Reading List , Notes , Revision                                          |
+| Office work | 90day OKR's , w/e review , collate learnings                             |
+| P Finance   | List of tasks , IE and AL tracker , Reading List , Fin calc / Cheatsheet |
+
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
