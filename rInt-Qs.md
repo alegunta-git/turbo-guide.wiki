@@ -3,6 +3,7 @@
 * [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
 * [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+* [ctc resources](https://www.crackingthecodinginterview.com/resources.html)
 
 **yt pm**
 * [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
