@@ -20,6 +20,29 @@
 * [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 
 ## Behavioral
+**Behavioral**
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+
+## PDM Interview
+**git**
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+
+**PDM**
+* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
+* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+
+**PDM Blogs**
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+* [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* [MgrClub](https://www.managersclub.com/rich-archbold/)
+
 
 ## SDLC
 **BSA Int Qs**
