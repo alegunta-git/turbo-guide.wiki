@@ -1,23 +1,11 @@
-## R1 UPSC
-* The Hindu editorial
-* PIB press release
-* ARC reports
-* Economy mind maps
+| R1 UPSC             | R2 PDM tech     | R3 pdm handson   | R6 devops | R5 Search          |
+|---------------------|-----------------|------------------|-----------|--------------------|
+| The Hindu editorial | Html/Css        | Amz whitepapers  | Agile     | G search operator  |
+| PIB press release   | web design      | Design interface | CICD      | Mck deck           |
+| ARC reports         | Api design Json | Db models        | Github    | Minto pyramid      |
+| Economy mind maps   | Sql             | Web patterns     | Jenkins   |  Xls fin modeling  |
+|                     | Np++            | mobile patterns  |           |                    |
 
-## R2 PDM tech
-* Html/Css
-* web design
-* Api design
-* Json
-* Sql
-* Np++
-
-## R3 pdm handson
-* Amz whitepapers
-* Db models
-* Design interface 
-* web patterns
-* mobile patterns
 
 ## R4 BSA
 * Jan Yt bsa
@@ -32,17 +20,6 @@
 * Rita PMP book rita
 * Glassdoor Scrum
 * Glassdoor PM Qs
-
-## R5 search
-* G search operator
-* Mck deck
-* Minto pyramid
-* Xls fin modeling
-
-## R6 devops
-* CICD
-* Github
-* Jenkins
 
 ## R7 Dev Interview
 * Dsa
