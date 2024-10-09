@@ -233,7 +233,6 @@
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
-
 ## Interview Qs
 **yt pm**
 * [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
