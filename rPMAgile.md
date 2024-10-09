@@ -2,17 +2,6 @@
 * [edu scrum alliance](https://www.scrumalliance.org)
 * [edu scrum org](https://www.scrum.org/)
 
-## Glossary
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
-* [api glossary](https://rapidapi.com/blog/api-glossary/)
-
-
 ## QA 
 **QA**
 * Test Plan , Test Scenarios  ,
@@ -59,14 +48,6 @@
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
 * [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
 
-## IT Domains
-* BFSI , Insurance 
-* Healthcare 
-* Telecom
-* Manufacturing , Supply Chain , Retail 
-* Travel , Entertainment
-* Energy , Oil and Gas
-
 ## Project Management
 **Project Management**
 * Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
@@ -78,9 +59,7 @@
 * Cert : PMP exam , PMBOK 
 * PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
 * Tools : MS Project , Excel , Onenote , JIRA , Planview
-
-**Digital Marketing** 
-* G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+* Digital Marketing :  G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
 
 **Job Aids**
 * PM : Good Deck templates – Mckinsey BCG , WSR , Project financials
@@ -90,7 +69,6 @@
 * Design : UI Patterns (web) , Mobile Patterns , API Guidelines
 * Code : Design patterns , PR review comments 
 * BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
-
 
 ## Agile 
 **Agile** 
@@ -108,7 +86,6 @@
 * Technical Debt  ,TDD , BDD , FDD 
 * Cert exam : CSM Qs, CSPO qs, SAFE Qs 
 
-
 ## Devops
 **Devops , CICD**
 * CICD , CICD Cheat sheet , Devops patterns , AWS,  DASA Cert
@@ -124,30 +101,6 @@
 * Orchestration : Kubernetes
 * Monitoring : Nagios
 * End to end tracing : New relic
-
-
-
-## PM Blogs
-* PMBOK
-* Estimation : TBD 
-* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
-* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
-* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
-* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
-* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
-* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-* [PM Role](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
-* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-* [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
-* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
-* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
-* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-
 
 
 ## Devops
@@ -189,13 +142,6 @@
 * [free res](https://www.volkerdon.com/pages/free-resources)
 * [github awesomeagile](https://github.com/lorabv/awesome-agile)
 
-**Agile Blogs**
-* [XP123](https://xp123.com/articles/)
-* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
-* [Agile Jottings Srinath](https://srinathramakrishnan.wordpress.com/)*
-* [AgileJazz](https://agilejazz.blogspot.com/)
-* [Agile coaching](https://www.responsiveagilecoaching.com/)
-
 **User Stories**
 * https://openclassrooms.com/en/courses/4544611-write-agile-documentation-user-stories-acceptance-tests/4821601-follow-an-in-depth-example-of-creating-user-stories
 * https://www.myagilepartner.com/blog/index.php/2018/08/19/story-mapping/
@@ -223,4 +169,23 @@
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
+
+## Domain
+**Glossary**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+* [api glossary](https://rapidapi.com/blog/api-glossary/)
+
+**IT Svc Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom
+* Manufacturing , Supply Chain , Retail 
+* Travel , Entertainment
+* Energy , Oil and Gas
 
