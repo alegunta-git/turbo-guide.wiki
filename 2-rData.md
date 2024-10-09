@@ -12,10 +12,9 @@
 **Flash report**
 | Tasks               | Reading           | Office work       | P Finance                |
 |---------------------|-------------------|-------------------|--------------------------|
-| Weekly Flash Report | Reading  List | 90day OKR's       | List of tasks            |
-| G Keep              | Notes / Revision| w/e review        | P Fin reading /Tracker   |
+| Weekly Flash Report | Reading  List | 90day OKR's       | List of tasks/IE and AL tracker |
+| G Keep              | Notes / Revision| w/e review        | Reading / Calc   |
 | Notes         |                       | collate learnings | Fin calc                 |
-|   |                   |                   | Check IE and AL Trackers |
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
