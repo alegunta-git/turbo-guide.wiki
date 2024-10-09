@@ -6,35 +6,15 @@
 | Economy mind maps   | Sql             | Web patterns     | Jenkins   |  Xls fin modeling  |
 |                     | Np++            | mobile patterns  |           |                    |
 
+| R4 BSA                      | R4 PM               | R7 Dev Interview | R7 PDM Interview |
+|-----------------------------|---------------------|------------------|------------------|
+| Jan Yt bsa                  | WBS/Estmn           | DSA              | Estimation       |
+| Tell stories                | PMBOK Rita PMP book | Grok OOAD        | Case wharton     |
+| RML Patterns (MS press)     | Glassdoor Scrum     | SD1              | Crack pdm        |
+| User Stories mountain goat  | Glassdoor PM Qs     | SD2              | Decode           |
+| Use case book (Alistair)    |                     |                  | Product Design   |
 
-## R4 BSA
-* Jan Yt bsa
-* Tell stories
-* RML Patterns (MS press)
-* User Stories mountain goat
-* Use case book (Alistair)
-
-## R4 PM
-* WBS/Estmn
-* PMBOK
-* Rita PMP book rita
-* Glassdoor Scrum
-* Glassdoor PM Qs
-
-## R7 Dev Interview
-* Dsa
-* Grok ooad
-* Sd1
-* Sd2
-
-## R7 PDM Interview
-* Estimation
-* Case wharton
-* Crack pdm
-* Decode
-* Product Design
-
-## R8 P fin
+**R8 P fin**
 * Nism IA1
 * Nism IA2
 * p fin india
@@ -42,7 +22,7 @@
 * Etw mf
 * Etw qs
 
-## wishlist
+**wishlist**
 * p fin xls fx
 * NISM 
 * chatgpt
