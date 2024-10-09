@@ -1,3 +1,16 @@
+## R1 UPSC
+* The Hindu editorial
+* PIB press release
+* ARC reports
+* Economy mind maps
+
+## R2 PDM tech
+* Html/Css
+* web design
+* Api design
+* Json
+* Sql
+* Np++
 
 
 
