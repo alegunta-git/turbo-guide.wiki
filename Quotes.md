@@ -14,6 +14,7 @@
 * Talk does NOT cook rice 
 * Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
 * When in Doubt Minimize/Throw out
+* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork)
 
 **GTD**
 * Measure Twice Cut once
