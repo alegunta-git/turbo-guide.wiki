@@ -1,4 +1,9 @@
 ## Sites
+**read**
+* https://www.w3schools.com/html/
+* https://www.tutorialspoint.com/html/index.htm
+* https://www.geeksforgeeks.org/html-basics/?ref=lbp
+
 **mooc**
 * Youtube
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
@@ -9,11 +14,6 @@
 * codecademy.com
 * Freecodecamp's Blog
 
-**read**
-* https://www.w3schools.com/html/
-* https://www.tutorialspoint.com/html/index.htm
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-
 **dev sites**
 * Entry Point : Google 
 * Q&A : stackoverflow.com ( code queries) , Quora , Reddit 
@@ -21,35 +21,6 @@
 * Docs : mdn , nodejs.org , DevDocs
 * Coding Practice :: hackerrank.com 
 * Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
-
-**Syllabus**
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-
-
-## DevTools
-**Chrome Dev**
-* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
-* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
-* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-
-**github**
-* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
-
-**Cheatsheet**
-* https://cheatography.com/
-
-**dev best practices**
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Google dev SG](https://developers.google.com/style)
 
 ## Blogs
 **SME blogs**
@@ -78,6 +49,13 @@
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
+## Books
+**Syllabus**
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
+* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
 
 **CSE Text Books**
 * DSA 
@@ -106,3 +84,24 @@
 * [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
 * [bk Investing](https://groww.in/blog/best-books-investing)
 * [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+
+## DevTools
+**Chrome Dev**
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
+* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+**github**
+* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+
+**Cheatsheet**
+* https://cheatography.com/
+
+**dev best practices**
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
