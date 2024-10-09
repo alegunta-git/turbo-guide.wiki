@@ -12,10 +12,10 @@
 **Flash report**
 | Tasks               | Reading           | Office work       | P Finance                |
 |---------------------|-------------------|-------------------|--------------------------|
-| Weekly Flash Report | Suggested Reading | 90day OKR's       | List of tasks            |
-| G Keep              | Notes / Highlight | w/e review        | P Fin reading /Tracker   |
-| Paper Notes         | Revise Notes      | collate learnings | Fin calc                 |
-| Bujo G Drive notes  |                   |                   | Check IE and AL Trackers |
+| Weekly Flash Report | Reading  List | 90day OKR's       | List of tasks            |
+| G Keep              | Notes / Revision| w/e review        | P Fin reading /Tracker   |
+| Notes         |                       | collate learnings | Fin calc                 |
+|   |                   |                   | Check IE and AL Trackers |
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
