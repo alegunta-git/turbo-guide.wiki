@@ -6,6 +6,20 @@ Welcome to the turbo-guide wiki!
 * [Mausam](https://mausam.imd.gov.in)
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 
+**Finance**
+* gold price today
+* bse sensex today
+* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
+* [Value research](https://www.valueresearchonline.com/funds/)
+
+**GPT**
+* [chatgpt](https://chatgpt.com/)
+* [wolfram alpha](https://www.wolframalpha.com/)
+* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
+* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
+* [Reddit](https://www.reddit.com/search?q=onenote)
+* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
+
 **NewsPaper**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [pib press releases](https://pib.gov.in/allRel.aspx)
@@ -31,20 +45,6 @@ Welcome to the turbo-guide wiki!
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 
-**Finance**
-* gold price today
-* bse sensex today
-* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
-* [Value research](https://www.valueresearchonline.com/funds/)
-
-**GPT**
-* [chatgpt](https://chatgpt.com/)
-* [wolfram alpha](https://www.wolframalpha.com/)
-* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
-* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
-* [Reddit](https://www.reddit.com/search?q=onenote)
-* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
-
 **Amazon**
 * [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amz IN Search](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
@@ -64,6 +64,3 @@ Welcome to the turbo-guide wiki!
 * [naukri](https://www.naukri.com/)
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
-
-
-
