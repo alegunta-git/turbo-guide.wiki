@@ -15,6 +15,7 @@ Welcome to the turbo-guide wiki!
 **GPT**
 * [chatgpt](https://chatgpt.com/)
 * [wolfram alpha](https://www.wolframalpha.com/)
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
 * [Reddit](https://www.reddit.com/search?q=onenote)
