@@ -46,10 +46,6 @@
 * [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
 * [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 * [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [yt bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
 * [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
@@ -59,7 +55,6 @@
 * [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
 * [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 * [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-
 
 **UI**
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
@@ -80,19 +75,6 @@
 * [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
 * [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 
-**REST API**
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [REST API tutorial](https://www.restapitutorial.com/)
-* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-
-**API Design and docs**
-* https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
-* Popular API : Facebook , Amazon WebServices
-* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
-* [Parse API](https://docs.parseplatform.org/rest/guide/)
-* [Stripe API](https://stripe.com/docs/api/customers)
-* [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
-* [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
 **SQL**
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
