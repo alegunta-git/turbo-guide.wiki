@@ -173,11 +173,14 @@
 
 **DDG Bangs examples** 
 * best hero in mission impossible !g !w !imdb 
-* Search for bangs : !bang
-* news ios 15 , password 8 , 5 para lorem 
+* Search for bangs : !bang , news ios 15 , password 8 , 5 para lorem 
 * windows cheatsheet ,video easy recipes , life quotes
+* Amazon
+  * Amazon USA !a ,  !a books  , !a iPhone 15 cases
+  * Amazon Books !books the ascent of money , Kindle !kindle the ascent of money
+  * Good Reads !goodreads
 * Google
-  * Google search: Google !g ostechnix , Google Scholar !gsc , Bing ( !b)
+  * Google search: Google !g ostechnix , Google Scholar !gsc , Bing (!b hadoop)
   * Google Map : !gmap Delhi , !m orlando 
 * News 
   * Google News !gn , The washington Post !twp , BBC !bbc
@@ -195,9 +198,6 @@
 * Social media 
   * Facebook (!fb) , Twitter(!tw) 
 * Shopping 
-  * Amazon USA !a ,  !a books  , !a iPhone 15 cases
-  * Amazon Books !books the ascent of money , Kindle !kindle the ascent of money
-  * Good Reads !goodreads
   * Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
   * Amazon India !ain , 
 * Dev Sites 
@@ -217,7 +217,7 @@
   * MIT !mitocw algebra , 
   * !ted , !udemy
 * Dictionaries 
-  * !acro rss , !t amazing , !u chipmunking , !ox grammar
+  * !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
 * Jobs 
   * !li linkedin 
   * indeed !jobs software engineer 
