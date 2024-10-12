@@ -1,39 +1,33 @@
 **Rule of Thumb**
+* Talk does NOT cook rice 
 * Minimize **ALL OR NONE** approach
+* Journey of thousand miles begins with a single step
 * Identify and Implement next step (doable things)
-* Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * Dont boil ocean , Dont REINVENT WHEEL ( Personal Knowledge Management , Build Second Brain)
 * Leverage : OPK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-organization/)
-* Location/AZ / Time / Category / Hierarchy , Photos : Org and label collection
+* Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 
 **Engineering**
 * Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
+* Repetition does not spoil prayer
 * Dont over engineer , Reduce operational burden , 
 * Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
+* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork)
 
 **Japanese**
 * 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
-* Kaizen , Wabi sabi , Lean Thinking (Min Waste) 
+* Kaizen , Wabi sabi , Lean Thinking , Minimize Wastage , JIT Supply chain
 * Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First.,, Ask Yourself If It Sparks Joy
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
 **Declutter Tips**
-* PEEP(Place for everything , everything has its own place) 
-* Don’t search things twice 
-* For doing something 3rd time - automate task
-
-**Sayings**
-* Repetition does not spoil prayer
-* Journey of thousand miles begins with a single step
-* Talk does NOT cook rice 
-* Japanese : Wabi sabi , Kaizen , Ikigai , 5S , Lean , Cleanliness , Minimize Wastage , JIT Supply chain
-* When in Doubt Minimize/Throw out
-* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork)
-
-**GTD**
 * Measure Twice Cut once
+* When in Doubt Minimize/Throw out
+* PEEP(Place for everything , everything has its own place) 
+* Don’t search things twice , For doing something 3rd time - automate task
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-organization/)
+* Location/AZ / Time / Category / Hierarchy , Photos : Org and label collection
 * “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
 
 **Problem Solving**
