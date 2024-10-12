@@ -21,16 +21,7 @@
 * xls/online calc
 * Etw mf
 * Etw qs
-
-**wishlist**
 * p fin xls fx
-* NISM 
-* chatgpt
-* yt skill train videos
-* yt cooking
-* yt road sign
-* YT car driving
-
 
 
 ## API 
@@ -48,6 +39,12 @@
 - [ ] API Spec Twitter 
 - [ ] API Spec eFax
 
+## Wishlist
+* chatgpt
+* yt skill train videos
+* yt cooking
+* yt road sign 
+* YT car driving
 
 ## PDM Tech Topics
 * Patterns : UI Patterns , DB models
