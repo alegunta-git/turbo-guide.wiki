@@ -32,6 +32,23 @@
 * YT car driving
 
 
+
+## API 
+**Api reading**
+- [ ] Api glossary
+- [ ] Api technical capabilities diagram
+- [ ] books Rest api
+- [ ] yt swagger
+- [ ] yt postman
+- [ ] ofc Api deck
+- [ ] ofc Api spec
+- [ ] Ofc api reqs design PRs
+
+**Api Spec**
+- [ ] API Spec Twitter 
+- [ ] API Spec eFax
+
+
 ## PDM Tech Topics
 * Patterns : UI Patterns , DB models
 * FE : HTML ,CSS
