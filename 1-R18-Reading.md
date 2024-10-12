@@ -14,15 +14,8 @@
 | User Stories mountain goat  | Glassdoor PM Qs     | SD2              | Decode           |
 | Use case book (Alistair)    |                     |                  | Product Design   |
 
-**R8 P fin**
-* Nism IA1
-* Nism IA2
-* p fin india
-* xls/online calc
-* Etw mf
-* Etw qs
-* p fin xls fx
-
+## R8 Pfin
+* [link](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
 
 ## API 
 **Api reading**
