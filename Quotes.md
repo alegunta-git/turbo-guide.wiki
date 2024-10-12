@@ -2,11 +2,27 @@
 * Minimize **ALL OR NONE** approach
 * Identify and Implement next step (doable things)
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
-* Dont boil ocean 
-* Dont REINVENT WHEEL 
-	- OPK Other People Knowledge Nothing New Its already solved !!! 
-	- OPM Leverage Other People Money ) 
-* Quotes Clutter Management
+* Dont boil ocean , Dont REINVENT WHEEL ( Personal Knowledge Management , Build Second Brain)
+* Leverage : OPK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-organization/)
+* Location/AZ / Time / Category / Hierarchy , Photos : Org and label collection
+
+**Engineering**
+* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
+* Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
+* Dont over engineer , Reduce operational burden , 
+* Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
+
+**Japanese**
+* 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
+* Kaizen , Wabi sabi , Lean Thinking (Min Waste) 
+* Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First.,, Ask Yourself If It Sparks Joy
+* Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
+
+**Declutter Tips**
+* PEEP(Place for everything , everything has its own place) 
+* Don’t search things twice 
+* For doing something 3rd time - automate task
 
 **Sayings**
 * Repetition does not spoil prayer
