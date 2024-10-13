@@ -3,6 +3,13 @@
 * PDM : Roadmap , FAQ
 * PM : WBS , Project Schedule , Fin Modeling
 
+**Wishlist**
+* chatgpt
+* yt skill train videos
+* yt cooking
+* yt road sign 
+* YT car driving
+
 **CRF**
 * C: skillset , i/w , JS 
 * R : Pujas , Hols , Tvl Plan 
