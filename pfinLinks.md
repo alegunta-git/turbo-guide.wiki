@@ -1,5 +1,6 @@
 ## Tools
 **pFin**
+* [To Read](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
 * [Fin Formulas index](https://financeformulas.net/index.html)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 
