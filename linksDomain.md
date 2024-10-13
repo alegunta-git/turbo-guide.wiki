@@ -33,6 +33,7 @@
 * https://developer.mozilla.org/en-US/docs/Web/HTTP
 * https://www.postman.com/api-platform/
 * https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
+* https://owasp.org/www-project-api-security/
 
 **Tools**
 * HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
