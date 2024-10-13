@@ -2,36 +2,6 @@
 * [edu scrum alliance](https://www.scrumalliance.org)
 * [edu scrum org](https://www.scrum.org/)
 
-## PDM handson
-**PDM Handson**
-* Amazon : Press Release , FAQ 
-* UX : UX , IA , Wireframes
-* Tools : Prd Roadmap , Prd Spec
-* Users : U Persona , user journey
-
-**Amazon Press release**
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [Google PR](https://blog.google/)
-
-**Amazon FAQ**
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-
-**Prd Backlog**
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-
-**UX**
-* UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
-* [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
-* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
-
-**Wireframes**
-* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
-* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
-
-
 ## QA 
 **QA**
 * Test Plan , Test Scenarios  ,
@@ -198,60 +168,3 @@
 * https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
-
-
-## Domain
-**Glossary**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
-* [api glossary](https://rapidapi.com/blog/api-glossary/)
-
-**IT Svc Domain**
-* BFSI , Insurance 
-* Healthcare 
-* Telecom
-* Manufacturing , Supply Chain , Retail 
-* Travel , Entertainment
-* Energy , Oil and Gas
-
-## DCX Domain
-* [skills](https://github.com/alegunta-git/turbo-guide/wiki/rData#skills)
-* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular , NodeJS
-* Content: Drupal , PHP
-* Mobile : MFP , IOS , Android , Xamarin , React Native
-* Commerce : SAP Hybris , Magento , E-Comm Tools
-* CRM : CRM(Salesforce) , EAI(mulesoft)
-* RPA : UI Path , Browser Automation
-
-**FE* 
-* https://www.tutorialstonight.com/html-tags-list-with-examples*
-* https://schoolsofweb.com/category/html-for-beginners/
-* https://htmlcheatsheet.com/
-* https://htmlcheatsheet.com/js/
-* https://htmlcheatsheet.com/css/
-* https://react.dev/learn
-
-
-**Content** 
-* PHP and Mysql book
-
-**ecommerce**
-* Magento User guide 
-* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
-* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
-
-**Mobile(IOS/Android)**
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-* Android
-
-**Cloud AWS/GCP/MS Azure**
-* [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-
-
-
