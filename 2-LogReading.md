@@ -1,4 +1,4 @@
-## API
+**API**
 - [x] Api glossary 10/4
 - [x] Api technical capabilities diagram 10/12
 - [ ] books Rest api
@@ -19,36 +19,24 @@
 |         |      | Economy mind maps   |
 
 **R2 PDM tech**
-- [x] Html/Css - Sep
-- [ ] Json Oct
-- [ ] Np++
-- [ ] web design - 10/12
-- [ ] Api design 
-- [ ] Sql
+| Status | Date  | Topic      |
+|--------|-------|------------|
+| Done   | Sep   | Html/Css   |
+| WIP    | Oct   | JSON       |
+|        |       | Np++       |
+| WIP    | 10/12 | web design |
+|        |       | Api design |
+|        |       | Sql        |
 
 **R3 pdm handson**
-- [x] Design interface , Aug
-- [x] ui patterns 10/04
-- [x] Web patterns , Aug
-- [x] mobile patterns , Aug
-- [ ] Db models
-- [ ] Amz whitepapers
-
-**R5 Search**
-| Status | Date | Topic             |
-|--------|------|-------------------|
-| R1     | Oct  | G search operator |
-|        |      | Minto pyramid     |
-|        |      | Mck deck          |
-|        |      | Xls fin modeling  |
-
-**R6 devops**
-| Status | Date | Topic   |
-|--------|------|---------|
-|        |      | Github  |
-|        |      | Jenkins |
-|        |      | Agile   |
-|        |      | CICD    |
+| Status | Date  | Topic            |
+|--------|-------|------------------|
+| Done   | Aug   | Design interface |
+| Done   | 10/04 | ui patterns      |
+| Done   | Aug   | Web patterns     |
+| Done   | Aug   | Mobile patterns  |
+|        |       | Db models        |
+|        |       | Amz whitepapers  |
 
 **R4 BSA**
 | Status | Date | Topic                      |
@@ -66,6 +54,40 @@
 |        |      | PMBOK Rita PMP book |
 |        |      | Glassdoor Scrum     |
 |        |      | Glassdoor PM Qs     |
+
+**R5 Search**
+| Status | Date | Topic             |
+|--------|------|-------------------|
+| R1     | Oct  | G search operator |
+|        |      | Minto pyramid     |
+|        |      | Mck deck          |
+|        |      | Xls fin modeling  |
+
+**R6 devops**
+| Status | Date | Topic   |
+|--------|------|---------|
+|        |      | Github  |
+|        |      | Jenkins |
+|        |      | Agile   |
+|        |      | CICD    |
+
+**R7 Dev Interview**
+| Status | Date             | Topic     |
+|--------|------------------|-----------|
+| R1     | Dec.23 to Feb.24 | DSA       |
+| R1     | Dec.23 to Feb.24 | Gork OOAD |
+| R1     | Dec.23 to Feb.24 | SD1       |
+| R1     | Dec.23 to Feb.24 | SD2       |
+
+**R7 PMD Interview**
+| Status | Date | Topic          |
+|--------|------|----------------|
+|        |      | Crack PDM      |
+|        |      | Decode         |
+|        |      | Product Design |
+|        |      | Case wharton   |
+|        |      | Estimation     |
+
 
 **SDLC**
 | PM            | Reqs         | Design             | Coding        | QA              | SCM    |
