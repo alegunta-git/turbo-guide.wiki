@@ -1,6 +1,4 @@
-## wiki 
-
-## gd
+## gd and wiki
 
 ## pc 
 * uid and pwd
