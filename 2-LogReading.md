@@ -18,14 +18,40 @@
 |               | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
 
-chnage the format
-| R1 UPSC             | R2 PDM tech     | R3 pdm handson   | R6 devops | R5 Search          |
-|---------------------|-----------------|------------------|-----------|--------------------|
-| The Hindu editorial | Html/Css        | Amz whitepapers  | Agile     | G search operator  |
-| PIB press release   | web design      | Design interface | CICD      | Mck deck           |
-| ARC reports         | Api design Json | Db models        | Github    | Minto pyramid      |
-| Economy mind maps   | Sql             | Web patterns     | Jenkins   |  Xls fin modeling  |
-|                     | Np++            | mobile patterns  |           |                    |
+**R1 UPSC**
+- [ ] The Hindu editorial
+- [ ] PIB press release
+- [ ] ARC reports
+- [ ] Economy mind maps
+
+**R2 PDM tech**
+- [ ] Html/Css
+- [ ] Json
+- [ ] Np++
+- [ ] web design
+- [ ] Api design 
+- [ ] Sql
+
+**R3 pdm handson**
+- [ ] Design interface
+- [ ] ui patterns
+- [ ] Web patterns
+- [ ] mobile patterns
+- [ ] Db models
+- [ ] Amz whitepapers
+
+**R5 Search**
+- [ ] G search operator
+- [ ] Minto pyramid
+- [ ] Mck deck
+- [ ] Xls fin modeling
+
+**R6 devops**
+- [ ]  Github
+- [ ]  Jenkins
+- [ ]  Agile
+- [ ]  CICD
+
 
 | R4 BSA                      | R4 PM               | R7 Dev Interview | R7 PDM Interview |
 |-----------------------------|---------------------|------------------|------------------|
