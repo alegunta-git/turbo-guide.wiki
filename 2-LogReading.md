@@ -11,10 +11,12 @@
 - [ ] API Spec eFax
 
 **R1 UPSC**
-- [ ] The Hindu editorial
-- [ ] PIB press release
-- [ ] ARC reports
-- [ ] Economy mind maps
+| Status  | Date | Topic               |
+|---------|------|---------------------|
+| ongoing |      | The Hindu editorial |
+|         |      | PIB press release   |
+|         |      | ARC reports         |
+|         |      | Economy mind maps   |
 
 **R2 PDM tech**
 - [x] Html/Css - Sep
@@ -33,26 +35,39 @@
 - [ ] Amz whitepapers
 
 **R5 Search**
-- [ ] G search operator
-- [ ] Minto pyramid
-- [ ] Mck deck
-- [ ] Xls fin modeling
+| Status | Date | Topic             |
+|--------|------|-------------------|
+| R1     | Oct  | G search operator |
+|        |      | Minto pyramid     |
+|        |      | Mck deck          |
+|        |      | Xls fin modeling  |
 
 **R6 devops**
-- [ ]  Github
-- [ ]  Jenkins
-- [ ]  Agile
-- [ ]  CICD
+| Status | Date | Topic   |
+|--------|------|---------|
+|        |      | Github  |
+|        |      | Jenkins |
+|        |      | Agile   |
+|        |      | CICD    |
 
 
-| R4 BSA                      | R4 PM               | R7 Dev Interview | R7 PDM Interview |
-|-----------------------------|---------------------|------------------|------------------|
-| Jan Yt bsa                  | WBS/Estmn           | DSA              | Estimation       |
-| Tell stories                | PMBOK Rita PMP book | Grok OOAD        | Case wharton     |
-| RML Patterns (MS press)     | Glassdoor Scrum     | SD1              | Crack pdm        |
-| User Stories mountain goat  | Glassdoor PM Qs     | SD2              | Decode           |
-| Use case book (Alistair)    |                     |                  | Product Design   |
 
+## R4 BSA
+| Status | Date | Topic                      |
+|--------|------|----------------------------|
+| Done   | Jan  | Jan Yt bsa                 |
+| Done   | Jan  | Tell stories               |
+| Done   | Apr  | RML Patterns (MS press)    |
+|        |      | User Stories mountain goat |
+|        |      | Use case book (Alistair)   |
+
+## R4 PM
+| Status | Date | Topic               |
+|--------|------|---------------------|
+|        |      | WBS/Estmn           |
+|        |      | PMBOK Rita PMP book |
+|        |      | Glassdoor Scrum     |
+|        |      | Glassdoor PM Qs     |
 
 **SDLC**
 | PM            | Reqs         | Design             | Coding        | QA              | SCM    |
