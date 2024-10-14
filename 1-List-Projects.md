@@ -11,11 +11,11 @@
 
 ## errands
 * dhobhi 
-* gas burner issue
-* call prestige guy
+* gas burner issue : call prestige guy
 * org self fin papers
 * org cb fin papers
-
+* change cooker
+* laptop 
 
 ## others
 * dentist : warranty card , Doc appt
