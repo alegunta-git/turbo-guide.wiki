@@ -8,10 +8,9 @@
 * xls fin modeling notes
 
 ## errands
-* dhobhi 
 * renew magazine , 1 yr pmt , wa pmt details 
 * https://sringeri-net.translate.goog/2005/06/18/publication/sri-shankara-krupa-telugu.htm?_x_tr_sl=en&_x_tr_tl=te&_x_tr_hl=te&_x_tr_pto=tc
-* gas burner issue : call prestige guy
+* gas burner issue : call prestige , receipt , Fix appt 
 * org self fin papers
 * org cb fin papers
 * change cooker
@@ -19,4 +18,7 @@
 
 ## others
 * dentist : warranty card , Doc appt
+* Chk health ins renewal   Vst ofc nia 
+* call gas 
+* call dhb2
 
