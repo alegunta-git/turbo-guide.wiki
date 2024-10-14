@@ -1,18 +1,4 @@
 ## API
-**Api reading**
-- [ ] Api glossary
-- [ ] Api technical capabilities diagram
-- [ ] books Rest api
-- [ ] yt swagger
-- [ ] yt postman
-- [ ] ofc Api deck
-- [ ] ofc Api spec
-- [ ] Ofc api reqs design PRs
-
-**Api Spec**
-- [ ] API Spec Twitter 
-- [ ] API Spec eFax
-
 **Topics**
 1. CRUD ,DOM , JSON , Stateful vs Stateless , HTTP Request Methods , Idempotency 
 1. API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters ) ,Payload
