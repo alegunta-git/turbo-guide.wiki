@@ -54,6 +54,13 @@
 | Use case book (Alistair)    |                     |                  | Product Design   |
 
 
+**SDLC**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
+|               | User Story   | BE                 | System design | Test scenarios  |        |
+|               | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
 
 **To learn**
 * C: Issue tree , Mckinsey deck
@@ -66,13 +73,3 @@
 * yt road sign 
 * yt skill train videos
 * YT car driving
-
-
-**SDLC**
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
-|               | User Story   | BE                 | System design | Test scenarios  |        |
-|               | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
-
