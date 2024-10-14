@@ -1,4 +1,5 @@
 **Dr Dan Russell**
+* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
 * [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
 * [TipSheet for IRE 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
