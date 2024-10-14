@@ -50,9 +50,7 @@
 |        |      | Agile   |
 |        |      | CICD    |
 
-
-
-## R4 BSA
+**R4 BSA**
 | Status | Date | Topic                      |
 |--------|------|----------------------------|
 | Done   | Jan  | Jan Yt bsa                 |
@@ -61,7 +59,7 @@
 |        |      | User Stories mountain goat |
 |        |      | Use case book (Alistair)   |
 
-## R4 PM
+**R4 PM**
 | Status | Date | Topic               |
 |--------|------|---------------------|
 |        |      | WBS/Estmn           |
