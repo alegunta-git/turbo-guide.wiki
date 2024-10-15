@@ -1,31 +1,30 @@
+
 ## API
 **Topics**
-1. CRUD ,DOM , JSON , Stateful vs Stateless , HTTP Request Methods , Idempotency 
-1. API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters ) ,Payload
-1. Endpoint (API Endpoint) , API Integration , Internal APIs ,External APIs , 
+1. API Directory , API Catalog , API Collaboration , API Governance ,API Analytics 
+1. API Integration , Internal APIs ,External APIs ,API Versioning 
+1. API Gateway , Rate Limiter , Request Timeout , CORS (Cross-Origin Resource Sharing)
 1. REST Client , RESTful API ,  SOAP API , GraphQ , Webhooks
-1. API Testing  ( Postman)
-1. API Documentation , OpenAPI
-1. API Collaboration , Developer Portal , SDK
-1. API Versioning , API Gateway
 1. API Authentication , API Security , API Credentials ,  , API Key
-1. API Directory , API Catalog , API Governance ,API Analytics 
-1. CORS (Cross-Origin Resource Sharing) , 
+1. API Endpoint , HTTP Verbs , CRUD , Payload(JSON) , Idempotency , Stateful vs Stateless
+1. API Development ( API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters )
+1. API Documentation , Developer Portal , SDK
+1. API Testing
 1. Popular API : Facebook , Amazon WebServices
+1. Tools ( JSON schema , API Dev : cURL , API Testing : Postman , API Documentation : Swagger )
 
 **Concepts**
+* HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
 * https://rapidapi.com/blog/api-glossary/
 * https://www.javatpoint.com/http-request
 * https://developer.mozilla.org/en-US/docs/Web/HTTP
+* Testing : https://learning.postman.com/docs/introduction/overview/
 * https://www.postman.com/api-platform/
 * https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
 * https://owasp.org/www-project-api-security/
-
-**Tools**
-* HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
-* Api Dev : cURL
-* Testing : https://learning.postman.com/docs/introduction/overview/
-* API Documentation : Swagger
+* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
+* [REST API tutorial](https://www.restapitutorial.com/)
+* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
 
 **youtube**
 * [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
@@ -36,12 +35,6 @@
 * [postman api](https://www.youtube.com/watch?v=CLG0ha_a0q8)
 * [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
 
-**REST API**
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [REST API tutorial](https://www.restapitutorial.com/)
-* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-
-
 **API Documentation**
 * [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
 * [Parse API](https://docs.parseplatform.org/rest/guide/)
@@ -49,6 +42,42 @@
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
+
+## UPSC 
+**Notes**
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [Toppers notes](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
+* [git upsc](https://github.com/utsingh/upsc)
+* [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
+* [NCERT Books](https://ncert.nic.in/textbook.php)
+* [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
+
+**PYQ ImpRef**
+* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
+* [Economic survey](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
+* [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
+* [ARC reports*](https://darpg.gov.in/arc-reports)
+* [vikaspedia](https://vikaspedia.in/InDG)
+* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
+
+**Reference**
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [president of india speeches](https://presidentofindia.nic.in/speeches)
+* [CCRT](https://ccrtindia.gov.in/resources/visual-arts/)
+* [Polity - PRS](https://prsindia.org/)
+* [law commission of india](https://lawcommissionofindia.nic.in/)
+* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
+* [asia maps](https://www.infoplease.com/atlas/asia)
+* [eco mind map](https://igcseaid.com/mind-maps/economics-0455/)
+
+**Current Affairs**
+* [gk today](https://www.gktoday.in/)
+* [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
+* [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
+* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
+* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
 ## Front End 
 **Web design**
@@ -66,14 +95,13 @@
 * [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
 * https://getbootstrap.com/docs/4.0/components/buttons/
 
-**FE* 
+**FE** 
 * https://www.tutorialstonight.com/html-tags-list-with-examples
 * https://schoolsofweb.com/category/html-for-beginners/
 * https://htmlcheatsheet.com/
 * https://htmlcheatsheet.com/js/
 * https://htmlcheatsheet.com/css/
 * https://react.dev/learn
-
 
 ## Back End / Database Design
 **Database design**
@@ -90,7 +118,11 @@
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 
 ## Mobile
-
+**Mobile(IOS/Android)**
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+* Android
+* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
 
 ## Tech
 **Python**
@@ -142,8 +174,6 @@
 * [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
 * [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
 * [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
 * [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
 * [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
@@ -219,9 +249,6 @@
 * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
 * [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
 
-**Mobile(IOS/Android)**
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-* Android
 
 **Cloud AWS/GCP/MS Azure**
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
