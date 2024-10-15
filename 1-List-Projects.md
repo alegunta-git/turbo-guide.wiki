@@ -1,3 +1,7 @@
+## Topcis 
+* C , R , Fin , H Imp , H , Errands , Reading 
+
+
 ## errands
 * gas burner issue : call prestige , receipt , Fix appt 
 * call gas 
