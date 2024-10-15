@@ -86,6 +86,18 @@
 * wh api std : https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
 * rest-api-books : https://github.com/tdonker/REST-API-books
 * 20 BE prj : https://roadmap.sh/backend/project-ideas
+* kps sd : https://github.com/karanpratapsingh/system-design
+* sd res : https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* sd 101 : https://github.com/ByteByteGoHq/system-design-101
+* dev roadmap :https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* web dev m : https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* dev handbook : https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* prj guidelines : https://github.com/elsewhencode/project-guidelines
+* upsc : https://github.com/utsingh/upsc
+* awesome : https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* algo cheatsheet : https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* dev interview guide : https://github.com/ryanoasis/dev-interview-study-guide
 
 
 
