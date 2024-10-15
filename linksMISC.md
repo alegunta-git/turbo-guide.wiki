@@ -1,25 +1,50 @@
-## Sites
-**read**
+## MOOC
 * https://www.w3schools.com/html/
 * https://www.tutorialspoint.com/html/index.htm
 * https://www.geeksforgeeks.org/html-basics/?ref=lbp
-* Entry Point : Google 
+* Youtube : https://www.youtube.com/
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+
+## Dev
+**Chrome Dev**
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
+* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+**Cheatsheet**
+* https://cheatography.com/
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
+
+**github**
+* [mardown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [gh sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+* [yt git tut](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* gh search : https://tylerthetech.com/github-search-tips/
+
+**Dev site links**
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
+* [pdf highlight desklamp](https://desklamp.io/)
+* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
+* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 * Q&A : stackoverflow.com ( code queries) , Quora , Reddit 
 * github.com (issues,readmes,docs,wikis)
 * Docs : mdn , nodejs.org , DevDocs
 * Coding Practice :: hackerrank.com 
 * Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
-
-**mooc**
-* Youtube
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 * Pluralsight 
 * Linkedinlearning
 * MSDN (channel9.msdn.com)
 * codecademy.com
 * Freecodecamp's Blog
-
 
 ## Books
 **Syllabus**
@@ -38,12 +63,9 @@
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
 **CSE Text Books**
-* DSA 
-* DBMS 
 * [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
 * [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
 * [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
-* NLP
 * [OS](https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf)
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 
@@ -57,32 +79,12 @@
 * [bk Investing](https://groww.in/blog/best-books-investing)
 * [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 
-## DevTools
-**Chrome Dev**
-* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
-* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
-* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
-* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+## Git
+* ibexsoft startup tools list : https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* web dev res : https://github.com/markodenic/web-development-resources
+* wh api std : https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+* rest-api-books : https://github.com/tdonker/REST-API-books
+* 20 BE prj : https://roadmap.sh/backend/project-ideas
 
-**github**
-* [mardown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-* [yt git tut nb](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [github sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
 
-**Cheatsheet**
-* https://cheatography.com/
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Google dev SG](https://developers.google.com/style)
-
-**Dev site links**
-* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
-* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
-* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
-* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
-* [pdf highlight desklamp](https://desklamp.io/)
-* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
-* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
