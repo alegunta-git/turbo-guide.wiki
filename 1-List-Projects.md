@@ -1,4 +1,21 @@
-## gd and wiki
+## errands
+* gas burner issue : call prestige , receipt , Fix appt 
+* call gas 
+* call dhb2
+* renew magazine , 1 yr pmt , wa pmt details 
+* https://sringeri-net.translate.goog/2005/06/18/publication/sri-shankara-krupa-telugu.htm?_x_tr_sl=en&_x_tr_tl=te&_x_tr_hl=te&_x_tr_pto=tc
+
+## fin
+* Chk health ins renewal   Vst ofc nia 
+* org self fin papers
+* org cb fin papers
+
+## doc
+* dentist : warranty card , Doc appt
+
+## buy
+* cooker
+* laptop 
 
 ## pc 
 * uid and pwd
@@ -7,18 +24,7 @@
 * sd1 and sd2 notes
 * xls fin modeling notes
 
-## errands
-* renew magazine , 1 yr pmt , wa pmt details 
-* https://sringeri-net.translate.goog/2005/06/18/publication/sri-shankara-krupa-telugu.htm?_x_tr_sl=en&_x_tr_tl=te&_x_tr_hl=te&_x_tr_pto=tc
-* gas burner issue : call prestige , receipt , Fix appt 
-* org self fin papers
-* org cb fin papers
-* change cooker
-* laptop 
 
-## others
-* dentist : warranty card , Doc appt
-* Chk health ins renewal   Vst ofc nia 
-* call gas 
-* call dhb2
+
+
 
