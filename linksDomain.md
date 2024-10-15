@@ -4,12 +4,12 @@
 1. API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters ) ,Payload
 1. Endpoint (API Endpoint) , API Integration , Internal APIs ,External APIs , 
 1. REST Client , RESTful API ,  SOAP API , GraphQ , Webhooks
-1. API Collaboration , Developer Portal , SDK
-1. API Directory , API Catalog , API Governance ,API Analytics 
-1. API Testing 
+1. API Testing  ( Postman)
 1. API Documentation , OpenAPI
-1. API Versioning
-1. API Authentication , API Security , API Credentials , API Gateway , API Key
+1. API Collaboration , Developer Portal , SDK
+1. API Versioning , API Gateway
+1. API Authentication , API Security , API Credentials ,  , API Key
+1. API Directory , API Catalog , API Governance ,API Analytics 
 1. CORS (Cross-Origin Resource Sharing) , 
 1. Popular API : Facebook , Amazon WebServices
 
