@@ -1,19 +1,29 @@
 **Rule of Thumb**
-* Talk does NOT cook rice 
 * Minimize **ALL OR NONE** approach
-* Journey of thousand miles begins with a single step
 * Identify and Implement next step (doable things)
-* Dont boil ocean , Dont REINVENT WHEEL ( Personal Knowledge Management , Build Second Brain)
+* Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs)
+* Dont REINVENT WHEEL ( Personal Knowledge Management , Build Second Brain)
 * Leverage : OPK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
+* Steal like an Artist - look for the patterns ( Steve J)
+* Know the First principles of every subject ( Elon M )
+* Dont solve problems from ground zero - look for internet to get ideas (g image search w/ domain words , search  frameworks  , If a good approach is identified , customize the solution)
+* For tools - know the basic path ,search for hacks and tips , master  power user concepts
+
+
+**Quotes**
+* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
+* Measure Twice Cut once
+* Talk does NOT cook rice 
+* Journey of thousand miles begins with a single step
+* Repetition does not spoil prayer
 
 **Engineering**
-* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
-* Repetition does not spoil prayer
+* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) Simplify , Simplify ,Simplify
 * Dont over engineer , Reduce operational burden , 
+* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
 * Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
-* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork)
 
 **Japanese**
 * 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
@@ -22,13 +32,11 @@
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
 **Declutter Tips**
-* Measure Twice Cut once
 * When in Doubt Minimize/Throw out
 * PEEP(Place for everything , everything has its own place) 
 * Don’t search things twice , For doing something 3rd time - automate task
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-organization/)
 * Location/AZ / Time / Category / Hierarchy , Photos : Org and label collection
-* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
 
 **Problem Solving**
 * Invert the problem , Check Constraints and Assumptions , Occams Razor
@@ -38,18 +46,16 @@
 * Sorting/Chronologies/Timelines 
 * Causal Flow Diagram , Decision Matrix , Scenario/Probability tree
 
-## IT  Management Notes
-**CXO Lessons Learned**
-- Dont Solve A LOT OF of problems - Pick 3 Initiatives
-- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities 
-- Aim Top-3 initiatives , List of actions / Focus areas ( 2 weeks) , Scorecard
+**IT Lessons Learned**
+- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
+- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
 - Read FLASH REPORT (Daily) , Calls (check for challenges , Do numbers make sense)
 - Reduce cycle time , Cut down inventory , min no of suppliers and hand offs , 
 - Bring ideas to table , Start small , carry leanings , read newspaper
 
 **Project Management**
 - Project Management : Communication ,Communication ,Communication 
-- Basically ,I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
+- I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
 - Metrics Svc Industry : Revenue, New & repeat clients, Seniors - sales , salaries, SGA ,overall profitability,Employee utilization
 
 **Amazon**
