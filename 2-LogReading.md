@@ -1,31 +1,21 @@
 **API**
 - [x] Api glossary 10/4
-- [x] Api technical capabilities diagram 10/12
 - [ ] books Rest api
 - [ ] yt swagger
 - [ ] yt postman
 - [ ] ofc Api deck
 - [ ] ofc Api spec
 - [ ] Ofc api reqs design PRs
-- [ ] API Spec Twitter 
 - [ ] API Spec eFax
-
-**R1 UPSC**
-| Status  | Date | Topic               |
-|---------|------|---------------------|
-| ongoing |      | The Hindu editorial |
-|         |      | PIB press release   |
-|         |      | ARC reports         |
-|         |      | Economy mind maps   |
 
 **R2 PDM tech**
 | Status | Date  | Topic      |
 |--------|-------|------------|
 | Done   | Sep   | Html/Css   |
 | WIP    | Oct   | JSON       |
-|        |       | Np++       |
 | WIP    | 10/12 | web design |
 |        |       | Api design |
+|        |       | Np++       |
 |        |       | Sql        |
 
 **R3 pdm handson**
@@ -47,14 +37,6 @@
 |        |      | User Stories mountain goat |
 |        |      | Use case book (Alistair)   |
 
-**R4 PM**
-| Status | Date | Topic               |
-|--------|------|---------------------|
-|        |      | WBS/Estmn           |
-|        |      | PMBOK Rita PMP book |
-|        |      | Glassdoor Scrum     |
-|        |      | Glassdoor PM Qs     |
-
 **R5 Search**
 | Status | Date | Topic             |
 |--------|------|-------------------|
@@ -71,15 +53,16 @@
 |        |      | Agile   |
 |        |      | CICD    |
 
-**R7 Dev Interview**
-| Status | Date             | Topic     |
-|--------|------------------|-----------|
-| R1     | Dec.23 to Feb.24 | DSA       |
-| R1     | Dec.23 to Feb.24 | Gork OOAD |
-| R1     | Dec.23 to Feb.24 | SD1       |
-| R1     | Dec.23 to Feb.24 | SD2       |
+**R4 PM**
+| Status | Date | Topic               |
+|--------|------|---------------------|
+|        |      | WBS/Estmn           |
+|        |      | PMBOK Rita PMP book |
+|        |      | Glassdoor Scrum     |
+|        |      | Glassdoor PM Qs     |
 
-**R7 PMD Interview**
+
+**R7 PDM Interview**
 | Status | Date | Topic          |
 |--------|------|----------------|
 |        |      | Crack PDM      |
@@ -87,6 +70,23 @@
 |        |      | Product Design |
 |        |      | Case wharton   |
 |        |      | Estimation     |
+
+
+**R7 Dev Interview**
+| Status | Date             | Topic     |
+|--------|------------------|-----------|
+| R1     | Dec.23 to Feb.24 | DSA       |
+| R1     | Dec.23 to Feb.24 | Grok OOAD |
+| R1     | Dec.23 to Feb.24 | SD1       |
+| R1     | Dec.23 to Feb.24 | SD2       |
+
+**R1 UPSC**
+| Status  | Date | Topic               |
+|---------|------|---------------------|
+| ongoing |      | The Hindu editorial |
+|         |      | PIB press release   |
+|         |      | ARC reports         |
+|         |      | Economy mind maps   |
 
 
 **SDLC**
