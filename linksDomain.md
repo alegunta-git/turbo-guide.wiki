@@ -1,4 +1,3 @@
-
 ## API
 **Topics**
 1. API Directory , API Catalog , API Collaboration , API Governance ,API Analytics 
@@ -214,16 +213,6 @@
 
 
 ## IT Service Domain
-**Glossary**
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
-* [api glossary](https://rapidapi.com/blog/api-glossary/)
-
 **IT Svc Domain**
 * BFSI , Insurance 
 * Healthcare 
@@ -249,8 +238,16 @@
 * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
 * [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
 
-
 **Cloud AWS/GCP/MS Azure**
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
+## Glossary
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+* [api glossary](https://rapidapi.com/blog/api-glossary/)
