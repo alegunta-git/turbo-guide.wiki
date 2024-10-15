@@ -18,13 +18,10 @@
 * laptop 
 
 ## pc 
+* sep xls 
 * uid and pwd
 * Doc vst notes 
 * list of vendors doc ( xls to word :  vendor name , contact, url , timings , spl comments)
 * sd1 and sd2 notes
 * xls fin modeling notes
-
-
-
-
 
