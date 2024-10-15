@@ -56,28 +56,9 @@
 
 
 ## PDM Interview
-**git**
-* [gh Open PDM](https://github.com/ProductHired/open-product-management)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-
 **PDM**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
-
-## Dev and SD Interview
-**git IMP**
-* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
-* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-
-**git Dev**
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 
 ## System Design
 **Scalability**
@@ -133,7 +114,6 @@
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 * [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
 * https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
-* https://github.com/ashishps1
 * https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
 
 **Int Qs**
