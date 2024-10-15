@@ -76,8 +76,21 @@
 * [mardown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [gh sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
 * [yt git tut](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
 
-**links**
+**links git IMP**
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* https://github.com/ashishps1
+
+**links git others**
 * ibexsoft startup tools list : https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
 * moparisthebest : https://github.com/moparisthebest
 * web dev res : https://github.com/markodenic/web-development-resources
@@ -96,4 +109,10 @@
 * awesome : https://github.com/sindresorhus/awesome?tab=readme-ov-file
 * algo cheatsheet : https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
 * dev interview guide : https://github.com/ryanoasis/dev-interview-study-guide
+* [github Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+* [github awesomeagile](https://github.com/lorabv/awesome-agile)
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
