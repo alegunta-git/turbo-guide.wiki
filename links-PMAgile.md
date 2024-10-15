@@ -106,8 +106,6 @@
 
 ## Devops
 **links**
-* [github Awesome Devops](https://github.com/wmariuss/awesome-devops)
-* [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 * [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
@@ -141,7 +139,6 @@
 * [Agile Metrics](https://www.sealights.io/software-development-metrics/10-powerful-agile-metrics-and-1-missing-metric/)
 * [Softwarae dev wastes](https://sedano.org/software-development-wastes/)
 * [free res](https://www.volkerdon.com/pages/free-resources)
-* [github awesomeagile](https://github.com/lorabv/awesome-agile)
 
 **User Stories**
 * https://openclassrooms.com/en/courses/4544611-write-agile-documentation-user-stories-acceptance-tests/4821601-follow-an-in-depth-example-of-creating-user-stories
