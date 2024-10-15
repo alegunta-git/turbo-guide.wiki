@@ -81,6 +81,7 @@
 
 ## Git
 * ibexsoft startup tools list : https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* moparisthebest : https://github.com/moparisthebest
 * web dev res : https://github.com/markodenic/web-development-resources
 * wh api std : https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
 * rest-api-books : https://github.com/tdonker/REST-API-books
