@@ -1,21 +1,11 @@
-**API**
-- [x] Api glossary 10/4
-- [ ] books Rest api
-- [ ] yt swagger
-- [ ] yt postman
-- [ ] ofc Api deck
-- [ ] ofc Api spec
-- [ ] Ofc api reqs design PRs
-- [ ] API Spec eFax
-
 **R2 PDM tech**
 | Status | Date  | Topic      |
 |--------|-------|------------|
 | Done   | Sep   | Html/Css   |
 | Done   | Oct   | JSON       |
+| R1     | Feb   | Sql        |
 | Done   | Oct   | web design |
 |        |       | Np++       |
-|        |       | Sql        |
 |        |       | Api design |
 
 **R3 pdm handson**
@@ -28,6 +18,14 @@
 |        |       | Db models        |
 |        |       | Amz whitepapers  |
 
+**R5 Search**
+| Status | Date | Topic             |
+|--------|------|-------------------|
+| R1     | Oct  | G search operator |
+|        |      | Minto pyramid     |
+|        |      | Mck deck          |
+|        |      | Xls fin modeling  |
+
 **R4 BSA**
 | Status | Date | Topic                      |
 |--------|------|----------------------------|
@@ -37,21 +35,6 @@
 |        |      | User Stories mountain goat |
 |        |      | Use case book (Alistair)   |
 
-**R5 Search**
-| Status | Date | Topic             |
-|--------|------|-------------------|
-| R1     | Oct  | G search operator |
-|        |      | Minto pyramid     |
-|        |      | Mck deck          |
-|        |      | Xls fin modeling  |
-
-**R6 devops**
-| Status | Date | Topic   |
-|--------|------|---------|
-|        |      | Github  |
-|        |      | Jenkins |
-|        |      | Agile   |
-|        |      | CICD    |
 
 **R4 PM**
 | Status | Date | Topic               |
@@ -60,6 +43,15 @@
 |        |      | PMBOK Rita PMP book |
 |        |      | Glassdoor Scrum     |
 |        |      | Glassdoor PM Qs     |
+
+**R6 devops**
+* Read docs for jenkins and github
+| Status | Date | Topic   |
+|--------|------|---------|
+|        |      | Github  |
+|        |      | Jenkins |
+|        |      | Agile   |
+|        |      | CICD    |
 
 
 **R7 PDM Interview**
@@ -73,12 +65,13 @@
 
 
 **R7 Dev Interview**
+* hold on this , TMI
 | Status | Date             | Topic     |
 |--------|------------------|-----------|
-| R1     | Dec.23 to Feb.24 | DSA       |
-| R1     | Dec.23 to Feb.24 | Grok OOAD |
-| R1     | Dec.23 to Feb.24 | SD1       |
-| R1     | Dec.23 to Feb.24 | SD2       |
+| R1     | Feb | DSA       |
+| R1     | Feb | Grok OOAD |
+| R1     | Feb | SD1       |
+| R1     | Feb | SD2       |
 
 **R1 UPSC**
 | Status  | Date | Topic               |
@@ -89,13 +82,16 @@
 |         |      | Economy mind maps   |
 
 
-**SDLC**
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
-|               | User Story   | BE                 | System design | Test scenarios  |        |
-|               | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
+**API**
+- [x] Api glossary 10/4
+- [ ] books Rest api
+- [ ] yt swagger
+- [ ] yt postman
+- [ ] ofc Api deck
+- [ ] ofc Api spec
+- [ ] Ofc api reqs design PRs
+- [ ] API Spec eFax
+
 
 **To learn**
 * C: Issue tree , Mckinsey deck
@@ -108,3 +104,11 @@
 * yt road sign 
 * yt skill train videos
 * YT car driving
+
+**SDLC**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
+|               | User Story   | BE                 | System design | Test scenarios  |        |
+|               | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
