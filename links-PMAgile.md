@@ -3,20 +3,39 @@
 * [edu scrum org](https://www.scrum.org/)
 * [Agile Jottings Srinath](https://srinathramakrishnan.wordpress.com/)*
 
-## QA 
+## Notes
+**Project Management**
+* Budgets , SLT Funds Approval , HW and SW , Head count , 
+* Sponsor , Stakeholders , Team (Form Storm Norm , allocation and release)
+* Project Charter , Business Case , Objectives ,RFP , SOW 
+* Finance (Capex and Opex ) , NPV , IRR , 
+* Scope , WBS , Design , Estimations , Schedule ,  Project Plans ,
+* Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Risk , Issues , Quality 
+* Communication , Weekly Status Report , Dashboard 
+* People : Skills , competency , Training , onboarding
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
+* Process : CMM , Six Sigma , QMS/SOP documentation 
+* Tools : Excel , Onenote , MS Project , JIRA , Planview
+* Digital Marketing :  G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+* Cert : PMP exam , PMBOK , Rita PMP
+* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+
+**Job Aids**
+* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials , PM Anti Patterns
+* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
+* QA : test cases , automation test suite 
+* SCM : Devops patterns  
+* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+* Code : Design patterns , PR review comments 
+* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
+
 **QA**
 * Test Plan , Test Scenarios  ,
 * Test Cases ( Functional/Negative/Regression )
 * Test Automation : Selenium , Playwright 
 * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
 
-**Testing**
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-* [artoftesting ecomm](https://artoftesting.com/ecommerce)
-* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [onecore Test case Archives](https://onecore.net/archives)
-
-## BSA
 **BSA**
 * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
 * Knowledge of Req patterns , Interfaces , Data modeling
@@ -41,37 +60,7 @@
 * Process Flow ,  Process Improvement Progress Report 
 * Navigation Map , Org Chart , Performance Report 
 
-**bsa Links**
-* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [blog aotstudios](https://aoteastudios.com/blog/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
-* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
 
-## Project Management
-**Project Management**
-* Concepts : WBS, Estimations , Weekly Status Report  , RFP/SOW , Dashboard , NPV/IRR , PM Antipatterns
-* IT Project : Business case , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
-* Sponsor , Stakeholders , Team , Budgets , Schedule , Scope , Project Plans , Objectives , Risk , Issues , Quality , Communication 
-* People : Skills , competency , Training , onboarding
-* Process : CMM , Six Sigma , QMS/SOP documentation 
-* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
-* Cert : PMP exam , PMBOK 
-* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
-* Tools : MS Project , Excel , Onenote , JIRA , Planview
-* Digital Marketing :  G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
-
-**Job Aids**
-* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials
-* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
-* QA : test cases , automation test suite 
-* SCM : Devops patterns  
-* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
-* Code : Design patterns , PR review comments 
-* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
-
-## Agile 
 **Agile** 
 * Agile : CSM , CSPO , SAFE                 
 * JIRA :  basics , jql , admin              
@@ -87,7 +76,6 @@
 * Technical Debt  ,TDD , BDD , FDD 
 * Cert exam : CSM Qs, CSPO qs, SAFE Qs 
 
-## Devops
 **Devops , CICD**
 * CICD , CICD Cheat sheet , Devops patterns , AWS,  DASA Cert
 * Tools:maven jenkins github docker kubernetes ansible 
@@ -104,14 +92,30 @@
 * End to end tracing : New relic
 
 
-## Devops
+
+## links
+**Testing**
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)
+* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [onecore Test case Archives](https://onecore.net/archives)
+
+
+**bsa Links**
+* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [blog aotstudios](https://aoteastudios.com/blog/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
+* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
+
 **links**
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 * [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
 * [Devops trg](https://www.devopsschool.com/courses/)
 
-## JIRA
+## Agile
 **JIRA**
 * Basics , jql , JIRA admin 
 
@@ -146,7 +150,6 @@
 * https://www.nngroup.com/articles/user-story-mapping/
 * [yt user stories](https://www.youtube.com/watch?v=ealMOH3DVDo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=51&pp=gAQBiAQB)
 
-## Scrum Exam Prep
 **CSM** 
 * https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
 * https://scrumtrainingseries.com/
@@ -203,7 +206,6 @@
 * [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 * [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
 * [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-
 
 **SME blogs**
 * manish chokani
