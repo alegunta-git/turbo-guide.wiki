@@ -12,17 +12,17 @@
 | Status | Date  | Topic      |
 |--------|-------|------------|
 | Done   | Sep   | Html/Css   |
-| WIP    | Oct   | JSON       |
-| WIP    | 10/12 | web design |
-|        |       | Api design |
+| Done   | Oct   | JSON       |
+| Done   | Oct   | web design |
 |        |       | Np++       |
 |        |       | Sql        |
+|        |       | Api design |
 
 **R3 pdm handson**
 | Status | Date  | Topic            |
 |--------|-------|------------------|
 | Done   | Aug   | Design interface |
-| Done   | 10/04 | ui patterns      |
+| Done   | Aug   | ui patterns      |
 | Done   | Aug   | Web patterns     |
 | Done   | Aug   | Mobile patterns  |
 |        |       | Db models        |
