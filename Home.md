@@ -1,5 +1,21 @@
 Welcome to the turbo-guide wiki!
 
+**Flash report**
+| KFA         | activities                                                               |
+|-------------|--------------------------------------------------------------------------|
+| Tasks       | Weekly flash report , g keep , To do notes                               |
+| Reading     | Reading List , Notes , Revision                                          |
+| Office work | 90day OKR's , w/e review , collate learnings                             |
+| P Finance   | List of tasks , IE and AL tracker , Reading List , Fin calc / Cheatsheet |
+
+**CRF**
+* C: skillset , i/w , JS 
+* R : Pujas , Hols , Tvl Plan 
+* F : i/e , a/l , investment 
+* H Imp : EPC , PCB 
+* H : walk , BLSD 
+* Tasks : Tracker , Tickler 
+* OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
 
 
 **News**
