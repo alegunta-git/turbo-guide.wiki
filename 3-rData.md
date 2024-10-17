@@ -1,28 +1,3 @@
-**CRF**
-* C: skillset , i/w , JS 
-* R : Pujas , Hols , Tvl Plan 
-* F : i/e , a/l , investment 
-* H Imp : EPC , PCB 
-* H : walk , BLSD 
-* Tasks : Tracker , Tickler 
-* OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
-
-**Flash report**
-| KFA         | activities                                                               |
-|-------------|--------------------------------------------------------------------------|
-| Tasks       | Weekly flash report , g keep , To do notes                               |
-| Reading     | Reading List , Notes , Revision                                          |
-| Office work | 90day OKR's , w/e review , collate learnings                             |
-| P Finance   | List of tasks , IE and AL tracker , Reading List , Fin calc / Cheatsheet |
-
-**P Finance**
-| EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
-|--------|------------------|-----------|----------------------|-----------------|-----------------|
-| E Fund | Life Insurance   | FD/RD     | MF SIP (Debt/equity) | Real estate     | Investment Plan |
-|        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
-|        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
-
-
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
 |-------------------|----------------|-------------------|----------------|
