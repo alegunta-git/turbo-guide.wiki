@@ -22,12 +22,6 @@
 |        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
 |        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
 
-**Best Practice**
-* Starbucks CEO : Daily Flash Report 
-* BN : onenote ( mtg notes , action items , Top down bullet sub bullets)
-* JW : 1p task list ,MM : Problem , solution analysis essay , swiss dba : set reminders for 15 min tasks
-* cg engr : use notepad(txt) file to track all investments , imp id details 
-
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
