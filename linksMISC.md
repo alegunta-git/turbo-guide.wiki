@@ -1,10 +1,34 @@
-## MOOC
+**Book Search**
+* amazon books best sellers 2024
+* book summary good to great
+* intitle:index.of?pdf java complete reference
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+
+## To Learn
 * https://www.w3schools.com/html/
 * https://www.tutorialspoint.com/html/index.htm
 * https://www.geeksforgeeks.org/html-basics/?ref=lbp
 * Youtube : https://www.youtube.com/
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+
+
+**Current Affairs**
+* [pib press releases](https://pib.gov.in/allRel.aspx)
+* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [The Indian Express](https://indianexpress.com/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+
+**tools**
+* [csv to column](https://convert.town/comma-separated-list-to-column)
+* [html to pdf](https://html2pdf.com/)
+* [image to text](https://www.onlineocr.net/)
+* [textise](https://www.textise.net/)
+* [alt sw](https://alternative.me/)
+
 
 ## Dev
 * https://cheatography.com/
