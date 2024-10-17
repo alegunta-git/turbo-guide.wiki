@@ -1,10 +1,14 @@
 Welcome to the turbo-guide wiki!
 
+
+
 **News**
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
-* [Mausam](https://mausam.imd.gov.in)
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
+* [Mausam](https://mausam.imd.gov.in)
+* [table-magic](https://stevecat.net/table-magic/#)
 
 **Finance**
 * gold price today
@@ -15,19 +19,10 @@ Welcome to the turbo-guide wiki!
 **GPT**
 * [chatgpt](https://chatgpt.com/)
 * [wolfram alpha](https://www.wolframalpha.com/)
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
 * [Reddit](https://www.reddit.com/search?q=onenote)
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
-
-**NewsPaper**
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [pib press releases](https://pib.gov.in/allRel.aspx)
-* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [The Indian Express](https://indianexpress.com/)
-* [IE explained](https://indianexpress.com/section/explained/)
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 
 **G Sites**
 * [G Finance](https://www.google.com/finance/?hl=en)
@@ -39,27 +34,12 @@ Welcome to the turbo-guide wiki!
 * [Google Dictionary](https://www.google.com/search?q=define+remittance)
 * [YouTube](http://www.youtube.com/results?search_query=android)
 
-**Book Search**
-* amazon books best sellers 2024
-* book summary good to great
-* intitle:index.of?pdf java complete reference
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-
 **Amazon**
 * [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amz IN Search](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
 * [Amazon India](https://www.amazon.in/)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-
-**tools**
-* [table-magic](https://stevecat.net/table-magic/#)
-* [csv to column](https://convert.town/comma-separated-list-to-column)
-* [html to pdf](https://html2pdf.com/)
-* [image to text](https://www.onlineocr.net/)
-* [textise](https://www.textise.net/)
-* [alt sw](https://alternative.me/)
 
 **jobs**
 * [naukri](https://www.naukri.com/)
