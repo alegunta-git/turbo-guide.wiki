@@ -5,6 +5,14 @@
 |        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
 |        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
 
+**Information**
+* gold price today
+* bse sensex today
+* [G Finance](https://www.google.com/finance/?hl=en)
+* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
+* [Value research](https://www.valueresearchonline.com/funds/)
+* add links from arora book
+
 ## Tools
 **pFin**
 * [To Read](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
