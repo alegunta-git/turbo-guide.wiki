@@ -45,13 +45,13 @@
 |        |      | Glassdoor PM Qs     |
 
 **R6 devops**
-* Read docs for jenkins and github
 | Status | Date | Topic   |
 |--------|------|---------|
 |        |      | Github  |
 |        |      | Jenkins |
 |        |      | Agile   |
 |        |      | CICD    |
+* Read docs for jenkins and github
 
 
 **R7 PDM Interview**
@@ -65,13 +65,13 @@
 
 
 **R7 Dev Interview**
-* hold on this , TMI
 | Status | Date             | Topic     |
 |--------|------------------|-----------|
 | R1     | Feb | DSA       |
 | R1     | Feb | Grok OOAD |
 | R1     | Feb | SD1       |
 | R1     | Feb | SD2       |
+* hold on this , TMI
 
 **R1 UPSC**
 | Status  | Date | Topic               |
