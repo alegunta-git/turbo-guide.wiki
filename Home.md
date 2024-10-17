@@ -17,7 +17,6 @@ Welcome to the turbo-guide wiki!
 * Tasks : Tracker , Tickler 
 * OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
 
-
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
@@ -26,11 +25,6 @@ Welcome to the turbo-guide wiki!
 * [Mausam](https://mausam.imd.gov.in)
 * [table-magic](https://stevecat.net/table-magic/#)
 
-**Finance**
-* gold price today
-* bse sensex today
-* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
-* [Value research](https://www.valueresearchonline.com/funds/)
 
 **GPT**
 * [chatgpt](https://chatgpt.com/)
@@ -41,7 +35,6 @@ Welcome to the turbo-guide wiki!
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
 
 **G Sites**
-* [G Finance](https://www.google.com/finance/?hl=en)
 * [G Advanced](https://www.google.com/advanced_search)
 * [Google Search](https://www.google.com/search?q=economics)
 * [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
