@@ -63,10 +63,12 @@ Welcome to the turbo-guide wiki!
 * [it jobs](https://www.itjobswatch.co.uk/)
 
 **yt Revision/Clips**
+* [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
 * G adv : iphone 15 Site: https://www.theverge.com
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB)
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [culture code things](https://culturedcode.com/things/features/)
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
