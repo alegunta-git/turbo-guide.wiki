@@ -1,3 +1,10 @@
+**P Finance**
+| EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
+|--------|------------------|-----------|----------------------|-----------------|-----------------|
+| E Fund | Life Insurance   | FD/RD     | MF SIP (Debt/equity) | Real estate     | Investment Plan |
+|        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
+|        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
+
 ## Tools
 **pFin**
 * [To Read](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
