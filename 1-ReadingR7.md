@@ -1,3 +1,9 @@
+Objectives
+* learn PM/BSA/Tools/Design core elements , Read and Revise for 2 months , no extra books
+* Devops :  Read docs for jenkins and github
+* Focus on Q bank , P Fin reading log 
+* TMI : Dont read TMI , case int - Selective reading
+
 **R2 PDM tech**
 | Status | Date  | Topic      |
 |--------|-------|------------|
@@ -35,7 +41,6 @@
 |        |      | User Stories mountain goat |
 |        |      | Use case book (Alistair)   |
 
-
 **R4 PM**
 | Status | Date | Topic               |
 |--------|------|---------------------|
@@ -51,7 +56,6 @@
 |        |      | Jenkins |
 |        |      | Agile   |
 |        |      | CICD    |
-* Read docs for jenkins and github
 
 
 **R7 PDM Interview**
@@ -71,7 +75,6 @@
 | R1     | Feb | Grok OOAD |
 | R1     | Feb | SD1       |
 | R1     | Feb | SD2       |
-* hold on this , TMI
 
 **R1 UPSC**
 | Status  | Date | Topic               |
@@ -92,12 +95,6 @@
 - [ ] Ofc api reqs design PRs
 - [ ] API Spec eFax
 
-
-**To learn**
-* C: Issue tree , Mckinsey deck
-* PDM : Roadmap , FAQ
-* PM : WBS , Project Schedule , Fin Modeling
-
 **Wishlist**
 * chatgpt
 * yt cooking
@@ -105,10 +102,11 @@
 * yt skill train videos
 * YT car driving
 
-**SDLC**
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
-|               | User Story   | BE                 | System design | Test scenarios  |        |
-|               | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
+**Oct Reading Log**
+4 : api glsry , dan g search 
+13 : hf web design
+14 : db dlvry , db schema , github search
+15 : json , twitter api , mbl ptrns , web ptrns 
+16 : web dsgn 
+17 : kindle time m , yt onenote
+
