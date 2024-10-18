@@ -95,18 +95,17 @@ Objectives
 - [ ] Ofc api reqs design PRs
 - [ ] API Spec eFax
 
+**Oct Reading Log**
+* 4 : api glsry , dan g search 
+* 13 : hf web design
+* 14 : db dlvry , db schema , github search
+* 15 : json , twitter api , mbl ptrns , web ptrns 
+* 16 : web dsgn 
+* 17 : kindle time m , yt onenote
+
 **Wishlist**
 * chatgpt
 * yt cooking
 * yt road sign 
 * yt skill train videos
 * YT car driving
-
-**Oct Reading Log**
-4 : api glsry , dan g search 
-13 : hf web design
-14 : db dlvry , db schema , github search
-15 : json , twitter api , mbl ptrns , web ptrns 
-16 : web dsgn 
-17 : kindle time m , yt onenote
-
