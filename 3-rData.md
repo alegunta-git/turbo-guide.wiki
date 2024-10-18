@@ -1,3 +1,18 @@
+**To learn**
+* C: Issue tree , Mckinsey deck
+* PDM : Roadmap , FAQ
+* PM : WBS , Project Schedule , Fin Modeling
+
+**SDLC**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
+|               | User Story   | BE                 | System design | Test scenarios  |        |
+|               | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
+
+
+
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
 |-------------------|----------------|-------------------|----------------|
