@@ -1,3 +1,10 @@
+**Best Practice**
+* Starbucks CEO : Daily Flash Report 
+* BN : onenote ( mtg notes , action items , Top down bullet sub bullets)
+* JW : 1p task list , MM : Problem , solution analysis essay , dba : set reminders for 15 min tasks
+* cg engr : use notepad(txt) file to track all investments , imp id details 
+
+
 **yt Revision/Clips**
 * [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
 * G adv : iphone 15 Site: https://www.theverge.com
