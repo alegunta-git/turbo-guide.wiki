@@ -1,8 +1,6 @@
 Objectives
-* learn PM/BSA/Tools/Design core elements , Read and Revise for 2 months , no extra books
-* Devops :  Read docs for jenkins and github
-* Focus on Q bank , P Fin reading log 
-* TMI : Dont read TMI , case int - Selective reading
+* learn PM/BSA/Design , Revise for 2 months , no extra books | Read docs for jenkins and github
+* Start Reading on PM Q bank , P Fin 
 
 **R2 PDM tech**
 | Status | Date  | Topic      |
@@ -84,9 +82,7 @@ Objectives
 |         |      | ARC reports         |
 |         |      | Economy mind maps   |
 
-
 **API**
-- [x] Api glossary 10/4
 - [ ] books Rest api
 - [ ] yt swagger
 - [ ] yt postman
@@ -94,14 +90,6 @@ Objectives
 - [ ] ofc Api spec
 - [ ] Ofc api reqs design PRs
 - [ ] API Spec eFax
-
-**Oct Reading Log**
-* 4 : api glsry , dan g search 
-* 13 : hf web design
-* 14 : db dlvry , db schema , github search
-* 15 : json , twitter api , mbl ptrns , web ptrns 
-* 16 : web dsgn 
-* 17 : kindle time m , yt onenote
 
 **Wishlist**
 * chatgpt
