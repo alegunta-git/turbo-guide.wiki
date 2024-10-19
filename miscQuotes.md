@@ -1,3 +1,14 @@
+**Book reading**
+- Highlight Imp Points ( Pdf , Paper) 
+  - 1st Time : skim , 2nd time : overview
+  - 3rd : Dont Read Full book , refer to indexed pages
+  - Use short hand for note taking
+  - Steal ideas like artist DRY 
+- Focused OKRs (Quarterly)
+  - GTD( use bullet journal )
+  - Templates for repeatable stuff
+  - Checklist Review
+
 **Rule of Thumb**
 * Minimize **ALL OR NONE** approach
 * Identify and Implement next step (doable things)
@@ -9,7 +20,6 @@
 * Know the First principles of every subject ( Elon M )
 * Dont solve problems from ground zero - look for internet to get ideas (g image search w/ domain words , search  frameworks  , If a good approach is identified , customize the solution)
 * For tools - know the basic path ,search for hacks and tips , master  power user concepts
-
 
 **Quotes**
 * “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
@@ -68,29 +78,27 @@
 * G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
 * G HR : 1.Consulting (Structure , H2 solve Biz Problem) 2.HR Experience 3.Analytics(SQL/R)
 
-**Apple**
-* Core Ideas
+**Apple Core Ideas**
   * Simplify , Simplify , Simplify
   * 1.Simplify 2.Focus 3.Relentless in execution 
   * Direct Responsible Individual , Long List of Checklist (OEM/Product rollout)
   * Find stuff not to do , Cross off Low ROI prj from List , 
-* SteveJobs 
-  * 'Good artists copy, great artists steal.' 
-  * Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
-  * ask MS "need help" 
-    * that deal is complicated , what i want is a simple deal , "these are the things we care about" ,
+  * SteveJobs
+    * 'Good artists copy, great artists steal.' 
+    * Emp retreat , top 100 to top 10 next ideas , write them down , cross of the ones (dumb) , ONLY Do Three
+    * ask MS "need help" : deal is complicated , what i want is a simple deal , "these are the things we care about" ,
     * commitment MS develop SW , make an investment 
-  * Prd Line review 
-    * Decide what NOT to do is as imp as what to do (Companies/Products) ,10x change tech
-    * No PPT , EA notes , Small groups better relationships 
-    * Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg), Launch events(choreograph, backup) , 
-    * Engage Johny Ive (design) , Tim (operational issues)
-    * Use of 2 by 2 matrix (4 squared chart (Consumer/Pro) to THINK PROFIT(iphone Presentation Launch)
-  * From Bankruptcy to Think Profit
-    * Focus , Eliminate excess Product lines and cut extraneous features 
-    * Enforce Apple's suppliers rigorous discipline (2 months of inventory = 500m) , new distributor asked to cut inventory 75% 
-    * let go of control-freak desire , outsourced components
-    * justify product existence , cut 70% prd (Which Product should i recommend to my friend and Why)
+* Prd Line review 
+  * Decide what NOT to do is as imp as what to do (Companies/Products) ,10x change tech
+  * No PPT , EA notes , Small groups better relationships 
+  * Presentation Playbook(Facts , discussion , agenda , summarize , repeat msg), Launch events(choreograph, backup) , 
+  * Engage Johny Ive (design) , Tim (operational issues)
+  * Use of 2 by 2 matrix (4 squared chart (Consumer/Pro) to THINK PROFIT(iphone Presentation Launch)
+* From Bankruptcy to Think Profit
+  * Focus , Eliminate excess Product lines and cut extraneous features 
+  * Enforce Apple's suppliers rigorous discipline (2 months of inventory = 500m) , new distributor asked to cut inventory 75% 
+  * let go of control-freak desire , outsourced components
+  * justify product existence , cut 70% prd (Which Product should i recommend to my friend and Why)
 * Tim Cook
   * Reduced Suppliers from 100 to 24 
   * Cut better deals to keep business / relocate building solution
