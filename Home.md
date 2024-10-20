@@ -8,14 +8,6 @@ Welcome to the turbo-guide wiki!
 | Office work | 90day OKR's , w/e review , collate learnings                             |
 | P Finance   | List of tasks , IE and AL tracker , Reading List , Fin calc / Cheatsheet |
 
-**CRF**
-* C: skillset , i/w , JS 
-* R : Pujas , Hols , Tvl Plan 
-* F : i/e , a/l , investment 
-* H Imp : EPC , PCB 
-* H : walk , BLSD 
-* Tasks : Tracker , Tickler 
-* OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
 
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
@@ -24,6 +16,15 @@ Welcome to the turbo-guide wiki!
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 * [table-magic](https://stevecat.net/table-magic/#)
+
+**Information**
+* gold price today
+* bse sensex today
+* [G Finance](https://www.google.com/finance/?hl=en)
+* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
+* [Value research](https://www.valueresearchonline.com/funds/)
+* add links from arora book
+
 
 **search engine**
 * [chatgpt](https://chatgpt.com/)
@@ -82,3 +83,9 @@ Welcome to the turbo-guide wiki!
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 * amazon books best sellers 2024
+
+**Gov Sites**
+* [gov voter](https://electoralsearch.eci.gov.in/)
+* [Board of Intermediate Education, AP](https://bieap.apcfss.in/)
+
+
