@@ -3,6 +3,16 @@
 * PDM : Roadmap , FAQ
 * PM : WBS , Project Schedule , Fin Modeling
 
+**CRF**
+* C: skillset , i/w , JS 
+* R : Pujas , Hols , Tvl Plan 
+* F : i/e , a/l , investment 
+* H Imp : EPC , PCB 
+* H : walk , BLSD 
+* Tasks : Tracker , Tickler 
+* OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
+
+
 **SDLC**
 | PM            | Reqs         | Design             | Coding        | QA              | SCM    |
 |---------------|--------------|--------------------|---------------|-----------------|--------|
