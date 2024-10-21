@@ -42,11 +42,13 @@ Welcome to the turbo-guide wiki!
 
 **search engine**
 * [chatgpt](https://chatgpt.com/)
+* https://www.perplexity.ai/
 * [bing](https://www.bing.com/)
 * [G Advanced](https://www.google.com/advanced_search)
 * [Google Search](https://www.google.com/search?q=economics)
 * [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
 * [YouTube](http://www.youtube.com/results?search_query=android)
+
 
 **QA**
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
