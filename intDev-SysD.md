@@ -1,64 +1,49 @@
-## PM Interview
-**PM**
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-* [ctc resources](https://www.crackingthecodinginterview.com/resources.html)
+## Git
+**topics**
+* gh search : https://tylerthetech.com/github-search-tips/
+* [mardown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [gh sc keys](https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts)
+* [yt git tut](https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [data github](https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB)
 
-**yt pm**
-* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
-* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
-* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
+**links git IMP**
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* https://github.com/ashishps1
 
-**Agile**
-* [Agile Int](https://mindmajix.com/agile-interview-questions)
-* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+**links git others**
+* ibexsoft startup tools list : https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* moparisthebest : https://github.com/moparisthebest
+* web dev res : https://github.com/markodenic/web-development-resources
+* wh api std : https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+* rest-api-books : https://github.com/tdonker/REST-API-books
+* 20 BE prj : https://roadmap.sh/backend/project-ideas
+* kps sd : https://github.com/karanpratapsingh/system-design
+* sd res : https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* sd 101 : https://github.com/ByteByteGoHq/system-design-101
+* dev roadmap :https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* web dev m : https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* dev handbook : https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* prj guidelines : https://github.com/elsewhencode/project-guidelines
+* upsc : https://github.com/utsingh/upsc
+* awesome : https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* algo cheatsheet : https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* dev interview guide : https://github.com/ryanoasis/dev-interview-study-guide
+* [github Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+* [github awesomeagile](https://github.com/lorabv/awesome-agile)
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
-**Scrum Master**
-* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-
-**Behavioral**
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
-* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-
-**BSA Int Qs**
-* SOW , BRD , JAD , 
-* Explain Prototyping /Traceability/Change Management 
-* Use case framework , Explain Use cases , User stories and Agile
-* What is change request , How will you handle CR 
-* what is process modeling 
-* How capture functional reqs , 
-* Test Planning/Test Creation / test execution
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-
-**glassdoor**
-* [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
-* [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
-)
-
-## Case I
-**Case I Formulas**
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-
-**Case math**
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-
-
-## PDM Interview
-**PDM**
-* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
-* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 
 ## System Design
 **Scalability**
