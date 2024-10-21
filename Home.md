@@ -3,11 +3,10 @@ Welcome to the turbo-guide wiki!
 **Flash report**
 | KFA         | activities                                                               |
 |-------------|--------------------------------------------------------------------------|
-| Tasks       | Weekly flash report , g keep , To do notes                               |
-| Reading     | Reading List , Notes , Revision                                          |
-| Office work | 90day OKR's , w/e review , collate learnings                             |
-| P Finance   | List of tasks , IE and AL tracker , Reading List , Fin calc / Cheatsheet |
-
+| Tasks       | Weekly Review ,Daily Flash Tasks(g keep) , To dos List                   |
+| Reading     | Reading List , Highlights, Revision                                      |
+| Office work | 90day OKR   , w/e review , collate docs                                  |
+| P Finance   | List Tasks , IE & AL Tracker , Reading List , Fin calc / Cheatsheet      |
 
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
