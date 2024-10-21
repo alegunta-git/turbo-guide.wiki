@@ -1,6 +1,6 @@
 Objectives
-* learn PM/BSA/Design , Revise for 2 months , no extra books | Read docs for jenkins and github
-* Start Reading on PM Q bank , P Fin 
+* learn PM/BSA/Design , Revise for 2 months , no extra books 
+* Read docs for jenkins and github
 
 **R2 PDM tech**
 | Status | Date  | Topic      |
@@ -81,19 +81,3 @@ Objectives
 |         |      | PIB press release   |
 |         |      | ARC reports         |
 |         |      | Economy mind maps   |
-
-**API**
-- [ ] books Rest api
-- [ ] yt swagger
-- [ ] yt postman
-- [ ] ofc Api deck
-- [ ] ofc Api spec
-- [ ] Ofc api reqs design PRs
-- [ ] API Spec eFax
-
-**Wishlist**
-* chatgpt
-* yt cooking
-* yt road sign 
-* yt skill train videos
-* YT car driving
