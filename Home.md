@@ -21,9 +21,24 @@ Welcome to the turbo-guide wiki!
 * gold price today
 * bse sensex today
 * [G Finance](https://www.google.com/finance/?hl=en)
+
+**Fin Sites**
+* https://www.screener.in/
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
+* [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
+* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
+* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
 * [Value research](https://www.valueresearchonline.com/funds/)
-* add links from arora book
+
+**Fin Calc**
+* [xls TVM](https://www.youtube.com/watch?v=TDpuYH7d7Nc)
+* https://www.icicidirect.com/calculators
+* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
+* https://cleartax.in/s/future-value-calculator
+* https://www.calculator.net/finance-calculator.html
+* https://www.calculator.net/sitemap.html
+* http://emicalculator.net/loan-calculator/#
+* https://groww.in/calculators
 
 
 **search engine**
