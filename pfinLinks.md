@@ -5,44 +5,23 @@
 |        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
 |        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
 
-
-## Tools
-**pFin**
+## Links
+**To Read**
 * [To Read](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
 * [Fin Formulas index](https://financeformulas.net/index.html)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Mental Models Farnham ](https://fs.blog/mental-models/)
+* [zerodha varsity](https://zerodha.com/varsity/)
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
 
-**Fin Sites**
-* https://www.screener.in/
-* [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
-* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
-* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
-
-**Fin Calc**
-* [xls TVM](https://www.youtube.com/watch?v=TDpuYH7d7Nc)
-* https://www.icicidirect.com/calculators
-* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
-* https://cleartax.in/s/future-value-calculator
-* https://www.calculator.net/finance-calculator.html
-* https://www.calculator.net/sitemap.html
-* http://emicalculator.net/loan-calculator/#
-* https://groww.in/calculators
-
-
-## Learning
 **Blog**
 * [UmaS articles](https://muckrack.com/uma-shashikant/articles)
 * [GetMoneyRich](https://getmoneyrich.com/start-here/)
 * [GMR MF7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
 * [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
 * [bma incometax](https://bemoneyaware.com/income-tax/)
-
-**Learning**
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Mental Models Farnham ](https://fs.blog/mental-models/)
-* [zerodha varsity](https://zerodha.com/varsity/)
-* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
 
 **Fin ThumbRules**
 * [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
