@@ -1,49 +1,71 @@
-**Book reading**
-- Highlight Imp Points ( Pdf , Paper) 
-  - 1st Time : skim , 2nd time : overview
-  - 3rd : Dont Read Full book , refer to indexed pages
-  - Use short hand for note taking
-  - Steal ideas like artist DRY 
-- Focused OKRs (Quarterly)
-  - GTD( use bullet journal )
-  - Templates for repeatable stuff
-  - Checklist Review
+**Best Practice**
+* Starbucks CEO : Daily Flash Report 
+* BN : onenote ( mtg notes , action items , Top down bullet sub bullets)
+* JW : 1p task list , MM : Problem , solution analysis essay , dba : set reminders for 15 min tasks
+* cg engr : use notepad(txt) file to track all investments , imp id details 
 
-**Rule of Thumb**
-* Minimize **ALL OR NONE** approach
-* Identify and Implement next step (doable things)
-* Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs)
-* Dont REINVENT WHEEL ( Personal Knowledge Management , Build Second Brain)
-* Leverage : OPK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
-* Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
+**Basics**
 * Steal like an Artist - look for the patterns ( Steve J)
 * Know the First principles of every subject ( Elon M )
 * Dont solve problems from ground zero - look for internet to get ideas (g image search w/ domain words , search  frameworks  , If a good approach is identified , customize the solution)
-* For tools - know the basic path ,search for hacks and tips , master  power user concepts
+* GTD : use bullet journal , Templates for repeatable stuff , Checklist Review
+* Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
 
-**Quotes**
+
+**yt Revision/Clips**
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
+* G adv : iphone 15 Site: https://www.theverge.com
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB)
+* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
+* [tiago gtd sm](https://www.youtube.com/clip/UgkxObygFCzXSqdKWCo3lVV_V00KZYRHJFu4)
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
+* [book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
+* [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+
+
+**Tips**
 * “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
-* Measure Twice Cut once
-* Talk does NOT cook rice 
-* Journey of thousand miles begins with a single step
+* Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs) , Minimize **ALL OR NONE** approach 
+* Dont REINVENT WHEEL ( Personal Knowledge Management , Build Second Brain)
+* Leverage : OPK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
+* For tools - know the basic path ,search for hacks and tips , master  power user concepts
+* Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
+* Measure Twice Cut once ,  Talk does NOT cook rice  , Journey of thousand miles begins with a single step
 * Repetition does not spoil prayer
 
-**Engineering**
-* Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
-* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) Simplify , Simplify ,Simplify
-* Dont over engineer , Reduce operational burden , 
-* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
-* Mathematics reveals its secrets only to those who approach it with pure love, for its own beauty.
+**IT Lessons Learned**
+- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
+- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
+- Read FLASH REPORT (Daily) , Calls (check for challenges , Do numbers make sense)
+- Reduce cycle time , Cut down inventory , min no of suppliers and hand offs , 
+- PM : Communication ,Communication ,Communication 
+- I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
+- Metrics Svc Industry : Revenue, New & repeat clients, Seniors - sales , salaries, SGA ,overall profitability,Employee utilization
 
 **Japanese**
-* 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
 * Kaizen , Wabi sabi , Lean Thinking , Minimize Wastage , JIT Supply chain
-* Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First.,, Ask Yourself If It Sparks Joy
+* Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First , Ask Yourself If It Sparks Joy
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
+* 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
 
 **Declutter Tips**
-* When in Doubt Minimize/Throw out
-* PEEP(Place for everything , everything has its own place) 
+* PEEP(Place for everything , everything has its own place)  , When in Doubt Minimize/Throw out
 * Don’t search things twice , For doing something 3rd time - automate task
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-organization/)
 * Location/AZ / Time / Category / Hierarchy , Photos : Org and label collection
@@ -51,26 +73,15 @@
 **Problem Solving**
 * Invert the problem , Check Constraints and Assumptions , Occams Razor
 * 80/20 Data  , Zipfs Law (1/x) , Power Curve , Long Tail
-* 2 by 2 Matrix 
-* Pro-cons-Fixes , 
-* Sorting/Chronologies/Timelines 
+* 2 by 2 Matrix  ,  Pro-cons-Fixes ,  Sorting/Chronologies/Timelines 
 * Causal Flow Diagram , Decision Matrix , Scenario/Probability tree
-
-**IT Lessons Learned**
-- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
-- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
-- Read FLASH REPORT (Daily) , Calls (check for challenges , Do numbers make sense)
-- Reduce cycle time , Cut down inventory , min no of suppliers and hand offs , 
-- Bring ideas to table , Start small , carry leanings , read newspaper
-
-**Project Management**
-- Project Management : Communication ,Communication ,Communication 
-- I just relied on organization , personal checklists and training so that I had my mind made up as to  what i would do in the first 60,90 seconds of a crisis - Gene Kranz
-- Metrics Svc Industry : Revenue, New & repeat clients, Seniors - sales , salaries, SGA ,overall profitability,Employee utilization
+* Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
+* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
+* Dont over engineer , Reduce operational burden , 
+* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
 
 **Amazon**
-- Working Backwards : Customer Experience(Mockup ,svc usecase)
-- Write FAQ , User manual (Howto)
+- Working Backwards : Customer Experience(Mockup ,svc usecase) , Write FAQ , User manual (Howto)
 - 6p Narratives ,PressRelease(feature/benefits) 
 - Read amz PR / FAQ / Google PR blogs / PIB notes
 
@@ -104,4 +115,3 @@
   * Cut better deals to keep business / relocate building solution
   * Closed 10/19 warehouse , reduced inventory of 2 months, Cut Product Dev process from 4 mon to 2 mon (Save money)
   
-
