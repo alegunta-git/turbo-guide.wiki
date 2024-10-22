@@ -11,32 +11,20 @@
 * GTD : use bullet journal , Templates for repeatable stuff , Checklist Review
 * Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
 
-
-**yt Revision/Clips**
-* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
-* G adv : iphone 15 Site: https://www.theverge.com
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB)
-* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
-* [tiago gtd sm](https://www.youtube.com/clip/UgkxObygFCzXSqdKWCo3lVV_V00KZYRHJFu4)
-* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
-* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
-* [book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
-* [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
-* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
-* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
-* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
-* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
-* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
-* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
-* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
-* [culture code things](https://culturedcode.com/things/features/)
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
-* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+**Business Rule of Thumb** 
+* Know Your Products
+* Understand Revenue and Profit Targets (Mix)
+* Know Contract Details (T&C) – in and out 
+* Read Annual Report
+* Establish KPIs
+* Practice Presentations ( Clear Short Messages – Summary / Recommendations)
+* Get Invited to meetings 
+* Call No News
+* Make recommendations
+* Don’t be afraid to Sell
+* Learn those who are doing well
+* Know other key suppliers
+* Show case success 
 
 
 **Tips**
@@ -115,3 +103,28 @@
   * Cut better deals to keep business / relocate building solution
   * Closed 10/19 warehouse , reduced inventory of 2 months, Cut Product Dev process from 4 mon to 2 mon (Save money)
   
+**yt Revision/Clips**
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
+* G adv : iphone 15 Site: https://www.theverge.com
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB)
+* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
+* [tiago gtd sm](https://www.youtube.com/clip/UgkxObygFCzXSqdKWCo3lVV_V00KZYRHJFu4)
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
+* [book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
+* [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
