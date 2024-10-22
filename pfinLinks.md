@@ -26,6 +26,13 @@
 * Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD)
 * Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 
+**M Chauhan – Finance Planning **
+* Clean up Other Investments , Organize Finance Life
+* Emergency Fund  , Health Insurance , Optimize Life Insurance Policies ,
+* Short Long Term Goals planning , Credit Report , Debt repayment
+* Estate planning 
+
+
 **Savings**
 * Income , Expense , Asset , Liability  |  Income - Expense = Cash Flow |  Assets - Debts = Net Worth
 * Net Worth  = Age * Pretax Income / 10 
@@ -68,6 +75,7 @@
 * Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
 * Future value of SIP  S = R((1+i)^n-1/i) (1+i) , investing Rs 1,000 each month for 10 years return of 15 per cent.tenor 120 months
 * Interest: 15% per annum - 15/12 = 1.25% = 0.0125  |  S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
+* 15 15 15 , Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
 
 **Stocks**
 * Stocks  : Track nifty idx daily basis , 60/40 investment , 40% index changes 3%
