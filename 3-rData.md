@@ -195,3 +195,12 @@
 | JIRA             | JIRA Admin                                       |
 | Security         | CRISC , CISSP , CISM , CISA                      |
 | Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
+**wiki**
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
+* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
+
+
+
