@@ -289,4 +289,30 @@
 * Matrix factorization
 * Ranking and learning to rank
 
+## Developer sites
+* Rem axiom: "good coders code, great coders reuse."
+* DRY , KISS , SOLID , YAGNI 
+* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
+* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
+* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
+* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
+* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
+* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
+* [swayam.gov.in](http://swayam.gov.in/)
+* [epathshala.nic.in](http://epathshala.nic.in/)
+* [codecademy.com](http://codecademy.com/)
+* [futurelearn.com](http://futurelearn.com/) 
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* microblogging (Twitter)
+* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* social gaming (World ofWarcraft),
+
 
