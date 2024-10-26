@@ -217,9 +217,10 @@
 * BFSI , Insurance 
 * Healthcare 
 * Telecom
-* Manufacturing , Supply Chain , Retail 
-* Travel , Entertainment
-* Energy , Oil and Gas
+* Manufacturing , FMCG , Supply Chain , Retail 
+* Travel , Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education , Consumer Govt 
 
 **DCX Domain**
 * [skills](https://github.com/alegunta-git/turbo-guide/wiki/rData#skills)
