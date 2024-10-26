@@ -10,18 +10,14 @@ Welcome to the turbo-guide wiki!
 
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-* [Akashvani news](https://akashvani.gov.in/radio/live.php?channel=5)
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 * [table-magic](https://stevecat.net/table-magic/#)
 
-**Information**
-* gold price today
-* bse sensex today
-* [G Finance](https://www.google.com/finance/?hl=en)
-
 **Fin Sites**
+* Market Details : Every Month check trends for bse sensex % Change (< > 3%) , Gold Price , US Dollar , Brent Oil
 * https://www.screener.in/
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
