@@ -141,3 +141,4 @@
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
 * [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 * [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+* Bujo : https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V
