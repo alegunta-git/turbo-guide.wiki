@@ -2,7 +2,6 @@
 **Press release**
 * [pib press releases](https://pib.gov.in/allRel.aspx)
 * [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [The Indian Express](https://indianexpress.com/)
 
 **Editorial Analysis**
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
