@@ -1,3 +1,10 @@
+**chatgpt**
+* [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
+* [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
+* https://timesofindia.indiatimes.com/education/web-stories/10-ai-tech-hacks-to-boost-your-college-performance/photostory/110944992.cms 
+* AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
+* Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
+
 ## G suite help docs
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
@@ -145,6 +152,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 
 **youtube**
+* search video channel : https://www.youtube.com/watch?v=q3D67pVB8as&list=WL&index=11&pp=gAQBiAQB
 * [trg guide](https://www.slideshare.net/George406752/youtube-training-guidepdf)
 * [ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
 * [yt controls](https://www.youtube.com/watch?v=ixlrN1_XvRc&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=21&pp=gAQBiAQB)
@@ -186,12 +194,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
 * [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
 
-**chatgpt**
-* [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
-* [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
-* https://timesofindia.indiatimes.com/education/web-stories/10-ai-tech-hacks-to-boost-your-college-performance/photostory/110944992.cms 
-* AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
-* Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
 
 ## Mobile Apps
 **SocialMedia**
