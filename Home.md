@@ -49,14 +49,6 @@ Welcome to the turbo-guide wiki!
 * [G Scholar](https://scholar.google.com/)
 * [Google Dictionary](https://www.google.com/search?q=define+remittance)
 
-**edu**
-* https://www.w3schools.com/html/
-* https://www.tutorialspoint.com/html/index.htm
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
-
 **Amazon**
 * [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amz IN Search](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
