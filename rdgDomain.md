@@ -199,3 +199,10 @@
 * https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
+
+## yt domain 
+* CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
+* medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
+
+
+
