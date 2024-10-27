@@ -1,47 +1,76 @@
-## Evernote
-* [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
-* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
-* [Evernote 5 for Mac - An Overview of the New Interface - YouTube](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
+## Notetaking apps
+**Evernote**
 * [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
-
-## MS Onenote
-**MS Onenote topics**
-* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
-* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
-* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
-* Views , page setup , zoom , window , Table 
-* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
-* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
+* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
+* [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
+* [Evernote 5 for Mac - An Overview of the New Interface - YouTube](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
 
 **Onenote links**
-* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
-* [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
-* [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
-* [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
-* [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
-* [Best way to make CSE notes in Onenote | Making CSE Notes in Onenote - YouTube](https://www.youtube.com/watch?v=BXiQ-gmp1vE&list=WL&index=30)
-* [Top 20 Microsoft OneNote Tips and Tricks 2022 | How to use OneNote effectively & be more organized - YouTube](https://www.youtube.com/watch?v=I725xySvwug&list=WL&index=43)
-* [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
-* [Note Making Strategy by UPSC Toppers - IAS Vaishali Singh (My Online Notes) - YouTube](https://www.youtube.com/watch?v=YD-IsRY9Qoc&list=WL&index=52)
-* [Use OneNote Effectively and Stay Organized - YouTube](https://www.youtube.com/watch?v=ZridMFj3Rzc&list=WL&index=20)
-* [a complete digital organization system for uni: OneNote + Todoist + notebook | get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
+* [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
+* [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
+* [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
+* [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
+* [How to use OneNote effectively & be more organized - YouTube](https://www.youtube.com/watch?v=I725xySvwug&list=WL&index=43)
+* [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
+* [Use OneNote Effectively and Stay Organized - YouTube](https://www.youtube.com/watch?v=ZridMFj3Rzc&list=WL&index=20)
+* [get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
 * [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
+* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
 
-## MS Project
-* Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
-* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
-* View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
-* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+## Windows Utils
+**MS paint**
+* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
+* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
+* [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
+* [Tech Support: How to crop a Photo in Microsoft Paint - YouTube](https://www.youtube.com/watch?v=U0xEoBBBZZ0&list=WL&index=20)
 
-## MS Outlook
-**MS Outlook**
-* Basics : Email account , QAT , Ribbon 
-* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
-* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
-* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
-* Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
-* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
+**Images**
+* [How to Use the Snipping Tool](https://www.howtogeek.com/207754/how-to-use-the-snipping-tool-in-windows-to-take-screenshots/)
+* [How to Screenshot on Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/)
+* [How to Use Greenshot for Windows - YouTube](https://www.youtube.com/watch?v=j45VKCrNYBE)
+* [5 Ways || How to Take a Screen Shot on Computer and Laptop Telugu || Computersadda.com - YouTube](https://www.youtube.com/watch?v=InW_AXV8Dc4&list=WL&index=22)
+* [Take a Screenshot of a Drop Down Menu - Windows Snipping Tool AND Snip & Sketch - YouTube](https://www.youtube.com/watch?v=qFa7Dpwm89M&list=WL&index=18)
+* [How to take Screenshot of Drop-Down Menu or Popup in Windows 10 Easy (Working 2019-2020) - YouTube](https://www.youtube.com/watch?v=pfCM45iXvaI&list=WL&index=24)
+* [How to Copy and Paste Pictures from Google - YouTube](https://www.youtube.com/watch?v=Q9X0bZ76avQ&list=WL&index=10)
+* [How to quickly resize multiple images in Windows - YouTube](https://www.youtube.com/watch?v=19GbI6oFrW0&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
+* [Use Greenshot for Taking Screenshots and Picture Editing on Windows - YouTube](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
+* [Batch Rotate Photos with Actions for Windows - YouTube](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
+* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
+* [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
+
+**notepad++(Text editor)**
+* [words - Replace new lines with a comma delimiter with Notepad++? - Stack Overflow](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
+* [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
+* [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
+* [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
+* [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
+* [Is there a keyboard shortcut to select the entire current line in Notepad++? - Super User](https://superuser.com/questions/947296/is-there-a-keyboard-shortcut-to-select-the-entire-current-line-in-notepad)
+* [How to Add Firefox and Google Chrome Web browser in Notepad++ on Windows 10? - YouTube](https://www.youtube.com/watch?v=neUPiV2DiA8)
+* [Tips and Tricks in Notepad++ - Perficient Blogs](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
+* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
+* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
+* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
+* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
+* [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
+* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
+* https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad
+* https://www.cathrinewilhelmsen.net/notepad-macros-example/
+* https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/
+* [yt np bookmark](https://youtu.be/g3sOIqs1Ifw?si=i5dv8yN89IYqR0hH)
+* [yt np space removal](https://youtu.be/y3rNhoHQCQU?si=ZLDeGf8_mwsjdD71)
+
+
+**AdobeReader/pdf**
+* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
+* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
+* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
+* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
+* [How do I change the highlighter color in Adobe Acrobat Reader DC permanently? - Stack Overflow](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
+* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
+* [Learning Faster – Automatically Extract Highlighted Text from PDF Documents – Eric Blue's Digital Home](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
+* [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
+
 
 ## Windows
 **Explorer**
@@ -50,7 +79,7 @@
 * [yt Address bar2](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
 * [Windows Explorer Address Bar Tricks You Probably Don't Know | Hindi - YouTube](https://www.youtube.com/watch?v=POkWb83YnjM&list=WL&index=48)
 * [Navigating with Windows 7 Address Bar - YouTube](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=4)
-* [Quickly creating a list of files in a folder - YouTube](https://www.youtube.com/watch?v=A9Z8AzSMAvs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=15)
+* [Quickly create list of folder](https://www.youtube.com/watch?v=A9Z8AzSMAvs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=15)
 
 **Tips**
 * [yt Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
@@ -77,23 +106,21 @@
 * [Batch files 1: open multiple URL links with one shortcut - YouTube](https://www.youtube.com/watch?v=m6toSwPewo8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=9)
 
 ## Apple Mac
-**Basics**
-* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
-* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
-* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
-* [Mac Tutorials (Keyboard Functions) - YouTube](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=31)
-
 **sc keys**
 * [gestures](https://support.apple.com/en-in/HT204895)
 * [mac sc1](https://support.apple.com/en-in/HT201236)
 * [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-* [How To Scroll On a Mac - YouTube](https://www.youtube.com/watch?v=jQSaMw3S9uA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=6)
+* [Mac Tutorials (Keyboard Functions) - YouTube](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=31)
+* [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
 * [The best Mac keyboard shortcuts for 2022 | Digital Trends](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
 * [Save time with Mac keyboard shortcuts — Apple Support - YouTube](https://www.youtube.com/watch?v=r2xVvFVp3a4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=30)
 * [Mac Function Key Shortcuts (End, Page Up, Delete, Etc.) - YouTube](https://www.youtube.com/watch?v=tlvNxvluaQI&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=7)
 
-**Files**
+**topics**
+* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
+* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
+* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [How To Scroll On a Mac - YouTube](https://www.youtube.com/watch?v=jQSaMw3S9uA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=6)
 * [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
 * [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
 * [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
@@ -110,23 +137,12 @@
 * [30 Mac / macOS Getting Started Tips! Do you know them all? - YouTube](https://www.youtube.com/watch?v=1qknuwb0LGM&list=WL&index=12)
 * [200 Mac Tips And Tricks - YouTube](https://www.youtube.com/watch?v=cnfBR8mugfE&list=WL&index=11)
 
-## MS Word
-* Word Object Model :  Application - Document - Selection - Range - Bookmark
-* Basics
-> * Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
-> * Format text and para - Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower ,line & para spacing , borders & shading , styles A , find and replace formats , Clear All Formatting , 3 column format , Highlighting Tips
-> * Select , Copy and Paste Text in word document - word , para , page , Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
-> * Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
-> * Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
-> * custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
-> * pictures - crop and resize image , adjust image settings , text wrapping , screen capture 
-* Advanced
-> * Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
-> * page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer , Borders - Page and Table
-> * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents , Styles(APA , Chicago) , spelling grammar , readability stats , word count 
-> * Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
-> * **Templates - text replacement , create templates , quick parts - blocks , auto text** , Macros ,TOC Indexes
-> * **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
+## MS office
+**ms project**
+* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+
+**ms outlook**
+* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
 
 **ms word links**
 * [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4)
@@ -155,22 +171,7 @@
 * [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=7)
 * [Affordance Comparison: Microsoft OneNote and Google Keep - YouTube](https://www.youtube.com/watch?v=D3MM1kjyCx0)
 
-
-## MS PPT
-**MS Powerpoint** 
-* Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
-* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
-* Align Middle Top Bottom , Distribute Horizontally Vertically
-* Control M = New Slide , Right Click Layout(pictures , title slide , tables , chart), Photos Layout resize
-* Custom Design Templates - slide masters title master , logo , custom bullet points
-* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
-* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes 
-* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
-* Smart art diagrams , Format painter , Eyedropper - Color Picker
-* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
-* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
-
-**basics**
+**ppt basics**
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
 * [yt gcf ppt](https://www.youtube.com/playlist?list=PLpQQipWcxwt_KvhjMTsADzon_GY_vBGRL)
 * [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
@@ -299,55 +300,3 @@ v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
 * [T.Ppt - YouTube](https://www.youtube.com/playlist?list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC)
 * [What is an eye dropper in MS Power point | how eye dropper works | PART 04 - YouTube](https://www.youtube.com/watch?v=AddSzsgo51Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
 
-## Utils
-**MS paint**
-* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
-* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
-* [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
-* [Tech Support: How to crop a Photo in Microsoft Paint - YouTube](https://www.youtube.com/watch?v=U0xEoBBBZZ0&list=WL&index=20)
-
-**Images**
-* [How to Use the Snipping Tool in Windows to Take Screenshots](https://www.howtogeek.com/207754/how-to-use-the-snipping-tool-in-windows-to-take-screenshots/)
-* [How to Screenshot on Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/)
-* [How to Use Greenshot for Windows - YouTube](https://www.youtube.com/watch?v=j45VKCrNYBE)
-* [5 Ways || How to Take a Screen Shot on Computer and Laptop Telugu || Computersadda.com - YouTube](https://www.youtube.com/watch?v=InW_AXV8Dc4&list=WL&index=22)
-* [Take a Screenshot of a Drop Down Menu - Windows Snipping Tool AND Snip & Sketch - YouTube](https://www.youtube.com/watch?v=qFa7Dpwm89M&list=WL&index=18)
-* [How to take Screenshot of Drop-Down Menu or Popup in Windows 10 Easy (Working 2019-2020) - YouTube](https://www.youtube.com/watch?v=pfCM45iXvaI&list=WL&index=24)
-* [How to Copy and Paste Pictures from Google - YouTube](https://www.youtube.com/watch?v=Q9X0bZ76avQ&list=WL&index=10)
-* [How to quickly resize multiple images in Windows - YouTube](https://www.youtube.com/watch?v=19GbI6oFrW0&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
-* [Use Greenshot for Taking Screenshots and Picture Editing on Windows - YouTube](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
-* [Batch Rotate Photos with Actions for Windows - YouTube](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
-* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
-* [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
-
-**notepad++(Text editor)**
-* [words - Replace new lines with a comma delimiter with Notepad++? - Stack Overflow](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
-* [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
-* [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
-* [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
-* [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
-* [Is there a keyboard shortcut to select the entire current line in Notepad++? - Super User](https://superuser.com/questions/947296/is-there-a-keyboard-shortcut-to-select-the-entire-current-line-in-notepad)
-* [How to Add Firefox and Google Chrome Web browser in Notepad++ on Windows 10? - YouTube](https://www.youtube.com/watch?v=neUPiV2DiA8)
-* [Tips and Tricks in Notepad++ - Perficient Blogs](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
-* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
-* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
-* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
-* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
-* [Space Remove and Replace others data and Find & Replace function in Notepad file1 - YouTube](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
-* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
-* https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad
-* https://www.cathrinewilhelmsen.net/notepad-macros-example/
-* https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/
-* [yt np bookmark](https://youtu.be/g3sOIqs1Ifw?si=i5dv8yN89IYqR0hH)
-* [yt np space removal](https://youtu.be/y3rNhoHQCQU?si=ZLDeGf8_mwsjdD71)
-
-
-**AdobeReader/pdf**
-* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
-* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
-* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
-* [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
-* [How do I change the highlighter color in Adobe Acrobat Reader DC permanently? - Stack Overflow](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
-* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
-* [Learning Faster – Automatically Extract Highlighted Text from PDF Documents – Eric Blue's Digital Home](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
-* [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
