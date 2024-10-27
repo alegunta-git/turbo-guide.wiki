@@ -3,63 +3,51 @@ Welcome to the turbo-guide wiki!
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+
+**Checkout**
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 
-**Fin Sites**
-* Bse sensex today , gold price today
-* Market Watch : m/e check trends bse sensex % Change (+-3%) , Gold Price , US Dollar , Brent Oil
-* [G Finance](https://www.google.com/finance/?hl=en)
-* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
-* https://www.screener.in/
-* [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
-* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
-* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
-* [Value research](https://www.valueresearchonline.com/funds/)
-
-**Fin Calc**
-* [xls TVM](https://www.youtube.com/watch?v=TDpuYH7d7Nc)
-* https://www.icicidirect.com/calculators
-* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
-* https://cleartax.in/s/future-value-calculator
-* https://www.calculator.net/finance-calculator.html
-* https://www.calculator.net/sitemap.html
-* http://emicalculator.net/loan-calculator/#
-* https://groww.in/calculators
-
-**search engine**
+**chatgpt**
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
 * [bing](https://www.bing.com/)
-* [G Advanced](https://www.google.com/advanced_search)
-* [Google Search](https://www.google.com/search?q=economics)
-* [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
 
-**QA**
+**Google**
 * [YouTube](http://www.youtube.com/results?search_query=android)
+* [G Advanced](https://www.google.com/advanced_search)
+* [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
+* [Google Search](https://www.google.com/search?q=economics)
+* [Google shopping](https://shopping.google.com/?pli=1)
+* [G books](https://books.google.com/)
+* [G Scholar](https://scholar.google.com/)
+* [Google Dictionary](https://www.google.com/search?q=define+remittance)
+
+**Q & A**
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [wolfram alpha](https://www.wolframalpha.com/)
 * [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
 * reddit : https://www.reddit.com/?rdt=35665
 
-**Google**
-* [Google shopping](https://shopping.google.com/?pli=1)
-* [G books](https://books.google.com/)
-* [G Scholar](https://scholar.google.com/)
-* [Google Dictionary](https://www.google.com/search?q=define+remittance)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
-**Amazon**
-* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-* [Amz IN Search](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
+**Shopping**
 * [Amazon India](https://www.amazon.in/)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 * https://www.ebay.com/
 * https://www.croma.com/
-* https://myhpgas.in/myHPGas/QuickPay.aspx
+* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 
-**Sites**
+**Book Search**
+* book summary good to great
+* amazon books best sellers 2024
+* [Amz IN UPSC](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+* intitle:index.of?pdf java complete reference
+
+**Social and IM**
 * Instagram
 * Pinterest
 * Facebook
@@ -71,22 +59,15 @@ Welcome to the turbo-guide wiki!
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
 
-**Book Search**
-* book summary good to great
-* intitle:index.of?pdf java complete reference
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-* amazon books best sellers 2024
 
 **Gov Sites**
+* https://myhpgas.in/myHPGas/QuickPay.aspx
 * [gov voter](https://electoralsearch.eci.gov.in/)
-* [Board of Intermediate Education, AP](https://bieap.apcfss.in/)
-
+* [AP Board of Intermediate Education](https://bieap.apcfss.in/)
 
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
 * [csv to column](https://convert.town/comma-separated-list-to-column)
-* [html to pdf](https://html2pdf.com/)
 * [image to text](https://www.onlineocr.net/)
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
