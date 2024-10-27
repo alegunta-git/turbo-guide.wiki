@@ -2,6 +2,8 @@ Welcome to the turbo-guide wiki!
 
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [The Indian Express](https://indianexpress.com/)
+* https://www.nytimes.com/international/
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 
 **Checkout**
