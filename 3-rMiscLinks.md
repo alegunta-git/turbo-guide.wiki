@@ -24,7 +24,6 @@
 * [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 * [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
 * Bujo : https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V
-
 ## YT links PDM tech
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
@@ -48,41 +47,36 @@
 * [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
 
 ## Devsites
-* Q&A : stackoverflow.com ( code queries) , Quora , Reddit 
-* github.com (issues,readmes,docs,wikis)
-* Docs : mdn , nodejs.org , DevDocs
-* Coding Practice :: hackerrank.com 
-* Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
+* https://www.w3schools.com/html/
+* https://www.tutorialspoint.com/html/index.htm
+* https://www.geeksforgeeks.org/html-basics/?ref=lbp
+* https://react.dev/learn
+* https://www.tutorialstonight.com/html-tags-list-with-examples
+* https://schoolsofweb.com/category/html-for-beginners/
+* [futurelearn.com](http://futurelearn.com/) 
+* [codecademy.com](http://codecademy.com/)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
 * Pluralsight 
 * Linkedinlearning
 * MSDN (channel9.msdn.com)
 * codecademy.com
 * Freecodecamp's Blog
-* https://www.tutorialstonight.com/html-tags-list-with-examples
-* https://schoolsofweb.com/category/html-for-beginners/
-* https://www.w3schools.com/html/
-* https://www.tutorialspoint.com/html/index.htm
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-* https://react.dev/learn
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+* [swayam.gov.in](http://swayam.gov.in/)
+* [epathshala.nic.in](http://epathshala.nic.in/)
 * Rem axiom: "good coders code, great coders reuse."
 * DRY , KISS , SOLID , YAGNI 
-* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
-* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 * Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
 * Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
 * Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
+* Coding Practice :: hackerrank.com 
+* Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
+* github.com (issues,readmes,docs,wikis)
+* Q&A : stackoverflow.com ( code queries) , Quora , Reddit 
+* Docs : mdn , nodejs.org , DevDocs
 * Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
 * MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
-* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
-* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
-* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
-* [swayam.gov.in](http://swayam.gov.in/)
-* [epathshala.nic.in](http://epathshala.nic.in/)
-* [codecademy.com](http://codecademy.com/)
-* [futurelearn.com](http://futurelearn.com/) 
 * Social networking (Facebook or LinkedIn)
 * Social search (Google, Bing, or Ask.com)
 * microblogging (Twitter)
@@ -91,7 +85,9 @@
 * video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
 * News aggregation (Google reader, StumbleUpon, or Feedburner)
 * social gaming (World ofWarcraft),
-
+* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
+* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
 
 
 ## Dev
@@ -189,18 +185,7 @@
 
 ## yt Howto
 * [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
-* [How to Use Indeed - 10 Ways to Use Indeed Like a Pro - YouTube](https://www.youtube.com/watch?v=1qzEIU8A-6A)
-* [Indeed resume search techniques - YouTube](https://www.youtube.com/watch?v=pQ7q8EvPxmY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
-* [Five minutes Reddit class for absolute beginners - YouTube](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
-* [How to Use Wikipedia - YouTube](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=4)
-* [How to Search on Wikipedia - YouTube](https://www.youtube.com/watch?v=K6IlAwaC8dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
-* [HOW TO USE PINTEREST FOR BUSINESS! MY 7 STEP STRATEGY - YouTube]
-* [How to move Pins to another board on Pinterest™ - YouTube](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
-* [How to Use Netflix | Netflix Guide Part 2 - YouTube](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=20)
-* [How to Search Movies & Series on Amazon Prime Video - YouTube](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=13)
 * [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
-* [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
-* [Using Twitter](https://help.twitter.com/en/using-twitter)
 * [[Hindi] WhatsApp tutorial for Beginners part 1 (All tips and tricks about WhatsApp) - YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
 * [Bypass Quora login like a Pro l Quora Best Tip - YouTube](https://www.youtube.com/watch?v=6dLvjxliEwE&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
 * [Part 1: A Quick Intro to Wolfram|Alpha by Stephen Wolfram (low res) - YouTube](https://www.youtube.com/watch?v=iYUGqX-qO_8&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
@@ -213,7 +198,6 @@
 * [How to Convert Scanned Image to Editable Text without using any software - YouTube](https://www.youtube.com/watch?v=O9nfRXDrwA4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=14)
 * [E-Learning | How to make video using Power point presentation, with Audio. (2020) - YouTube](https://www.youtube.com/watch?v=PWGT5-kELKQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
 * [How to clone a website - YouTube](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
-* [How to Buy On Amazon (really easy) - YouTube](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=10)
 * [How to Deregister Amazon Device - YouTube](https://www.youtube.com/watch?v=moZIhH-9Pqw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=8)
 * [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
 * [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
@@ -230,7 +214,6 @@
 * [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
 * [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
 * [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-
 
 **Book Summaries**
 * https://srinathramakrishnan.wordpress.com/
@@ -263,4 +246,6 @@
 * https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
 * https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
 * https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
+* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
+* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
