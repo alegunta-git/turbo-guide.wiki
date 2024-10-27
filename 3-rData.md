@@ -65,6 +65,7 @@
 1. Tools ( JSON schema , API Dev : cURL , API Testing : Postman , API Documentation : Swagger )
 
 
+## SDLC
 **IT Svc Domain**
 * BFSI , Insurance 
 * Healthcare 
@@ -74,6 +75,92 @@
 * Automotive , Energy , Oil and Gas
 * Education , Consumer Govt 
 
+**Project Management**
+* Budgets , SLT Funds Approval , HW and SW , Head count , 
+* Sponsor , Stakeholders , Team (Form Storm Norm , allocation and release)
+* Project Charter , Business Case , Objectives ,RFP , SOW 
+* Finance (Capex and Opex ) , NPV , IRR , 
+* Scope , WBS , Design , Estimations , Schedule ,  Project Plans ,
+* Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Risk , Issues , Quality 
+* Communication , Weekly Status Report , Dashboard 
+* People : Skills , competency , Training , onboarding
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
+* Process : CMM , Six Sigma , QMS/SOP documentation 
+* Tools : Excel , Onenote , MS Project , JIRA , Planview
+* Digital Marketing :  G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+* Cert : PMP exam , PMBOK , Rita PMP
+* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+
+**Job Aids**
+* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials , PM Anti Patterns
+* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
+* QA : test cases , automation test suite 
+* SCM : Devops patterns  
+* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+* Code : Design patterns , PR review comments 
+* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
+
+**QA**
+* Test Plan , Test Scenarios  ,
+* Test Cases ( Functional/Negative/Regression )
+* Test Automation : Selenium , Playwright 
+* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+
+**BSA**
+* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
+* Knowledge of Req patterns , Interfaces , Data modeling
+* Use cases , User Stories , User Guides , Diagrams ,
+* Cert : BABOK
+
+**RML Patterns**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
+
+**22 Visual models BSA**
+* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* Activity Diagram , Business Domain Model , Scope Model 
+* Data Flow , Data model ,Use Case , UI Wireframe
+* Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context 
+* Evaluation Criteria , Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Process Flow ,  Process Improvement Progress Report 
+* Navigation Map , Org Chart , Performance Report 
+
+
+**Agile** 
+* Agile : CSM , CSPO , SAFE                 
+* JIRA :  basics , jql , admin              
+* Devops :github , maven , jenkins , docker
+* Release Plan , MVP , MMF 
+* User Story Mapping : Themes - Features - Epics - User Stories - Tasks
+* Grooming : Backlog grooming (Product/Sprint) , User Stories (INVEST/Acceptance Criteria) ,
+* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up 
+* Sprint Retro : www/wci,Mad Sad Glad , radial graph
+* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
+* Process :  Kanban , Lean , LESS ,SAFE  
+* Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment 
+* Technical Debt  ,TDD , BDD , FDD 
+* Cert exam : CSM Qs, CSPO qs, SAFE Qs 
+
+**Devops , CICD**
+* CICD , CICD Cheat sheet , Devops patterns , AWS,  DASA Cert
+* Tools:maven jenkins github docker kubernetes ansible 
+* Env  : Dev/Test , Dev/QA/Prod Environment
+* SCM : Github , Git 
+* Build : Maven  , Jenkins
+* ALM : JIRA , TFS
+* Unit Testing : Junit 
+* Test Automation  : Selenium , Playwright , Katalon
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+* Monitoring : Nagios
+* End to end tracing : New relic
 
 
 ## Skills
