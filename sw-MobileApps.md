@@ -197,7 +197,11 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 **SocialMedia**
 * Facebook
 * [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
+* [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
+* [Using Twitter](https://help.twitter.com/en/using-twitter)
 * [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+* [HOW TO USE PINTEREST FOR BUSINESS! MY 7 STEP STRATEGY - YouTube]
+* [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
 * Instagram
 * TikTok
 * SnapChat
@@ -228,7 +232,10 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 **QA**
 * [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
+* [use Wikipedia - YouTube](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=4)
+* [Search on Wikipedia - YouTube](https://www.youtube.com/watch?v=K6IlAwaC8dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
 * [yt Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* [5min Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
 * Quora
 * StackOverflow
 * Medium
@@ -236,7 +243,9 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 **Streaming**
 * [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
+* [use NF Guide Part 2](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=20)
 * [yt Amz Primemovies](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
+* [Search Movies Amaz Prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=13)
 * Youtube 
 * Disney+Hotstar
 * Jiocinema
@@ -251,6 +260,9 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * Naukri
 * Linkedin
 * Indeed
+* [How to Use Indeed - 10 Ways to Use Indeed Like a Pro - YouTube](https://www.youtube.com/watch?v=1qzEIU8A-6A)
+* [Indeed resume search techniques - YouTube](https://www.youtube.com/watch?v=pQ7q8EvPxmY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
+
 
 **Meals**
 * Zomato
@@ -268,6 +280,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 **Shopping**
 * [yt buy amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
+* [Buy Amazon](https://www.youtube.com/watch?v=x0cESERAp2M&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=10)
 * etsy
 * Flipart
 * Myntra 
