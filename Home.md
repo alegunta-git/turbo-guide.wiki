@@ -30,14 +30,13 @@ Welcome to the turbo-guide wiki!
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
 * reddit : https://www.reddit.com/?rdt=35665
 
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-
 **Shopping**
 * [Amazon India](https://www.amazon.in/)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * https://www.ebay.com/
 * https://www.croma.com/
 * [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 **Book Search**
 * book summary good to great
