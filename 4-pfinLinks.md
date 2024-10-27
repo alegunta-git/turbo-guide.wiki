@@ -1,3 +1,4 @@
+## Topics
 **P Finance**
 | EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
 |--------|------------------|-----------|----------------------|-----------------|-----------------|
@@ -26,7 +27,6 @@
 * http://emicalculator.net/loan-calculator/#
 * https://groww.in/calculators
 
-
 **Investments**
 * Emergency Fund : 6m expenses
 * Insurance : Life Ins , Term plan  ,  Health , 2w/4w , House , Travel 
@@ -47,12 +47,11 @@
 * Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD)
 * Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 
-**M Chauhan – Finance Planning **
+**M Chauhan – FinancePlanning**
 * Clean up Other Investments , Organize Finance Life
 * Emergency Fund  , Health Insurance , Optimize Life Insurance Policies ,
 * Short Long Term Goals planning , Credit Report , Debt repayment
 * Estate planning 
-
 
 **Savings**
 * Income , Expense , Asset , Liability  |  Income - Expense = Cash Flow |  Assets - Debts = Net Worth
