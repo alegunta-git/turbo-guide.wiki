@@ -6,26 +6,15 @@
 |                  | ARC reports         |
 |                  | Economy mind maps   |
 
+| R2 PDM Tech | Status | R3 PDM Handson   |       |
+|-------------|--------|------------------|-------|
+| Html/Css    | Done   | Design interface | Done  |
+| JSON        | Done   | ui patterns      | Done  |
+| SQL         | R1     | Web patterns     | Doone |
+| np++        |        | Mobile Patterns  | Done  |
+| Web design  | Done   | Db models        |       |
+| api design  |        | amz whitepapers  |       |
 
-**R2 PDM tech**
-| Status | Date  | Topic      |
-|--------|-------|------------|
-| Done   | Sep   | Html/Css   |
-| Done   | Oct   | JSON       |
-| R1     | Feb   | Sql        |
-| Done   | Oct   | web design |
-|        |       | Np++       |
-|        |       | Api design |
-
-**R3 pdm handson**
-| Status | Date  | Topic            |
-|--------|-------|------------------|
-| Done   | Aug   | Design interface |
-| Done   | Aug   | ui patterns      |
-| Done   | Aug   | Web patterns     |
-| Done   | Aug   | Mobile patterns  |
-|        |       | Db models        |
-|        |       | Amz whitepapers  |
 
 **R5 Search**
 | Status | Date | Topic             |
