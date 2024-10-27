@@ -1,3 +1,8 @@
+**Agile Training**
+* [edu scrum alliance](https://www.scrumalliance.org)
+* [edu scrum org](https://www.scrum.org/)
+* [Agile Jottings Srinath](https://srinathramakrishnan.wordpress.com/)*
+
 ## API
 **Concepts**
 * HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
@@ -19,73 +24,6 @@
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
-## Front End 
-**Web design**
-* [web style guide](https://webstyleguide.com/wsg3/index.html)
-* [web design guidelines](https://designsystem.digital.gov/)
-* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
-
-**UI**
-* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
-* [UI Patterns](https://ui-patterns.com/patterns)
-* [ui patterns list](https://design.mindsphere.io/patterns/button.html)
-* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
-* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
-* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
-* https://getbootstrap.com/docs/4.0/components/buttons/
-
-## Back End / Database Design
-**Database design**
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
-* https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
-
-**SQL**
-* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
-* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
-* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
-* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-
-**Python**
-* Python code snippets
-* [pydocs](https://docs.python.org/3/tutorial/index.html)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-
-## Mobile
-**Mobile(IOS/Android)**
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-* Android
-* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
-
-## Product Domain
-**Information Retrieval** 
-* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
-* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
-* [Introduction to Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
-* [G Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
-
-**Machine learning**
-* [IMP google machine learing](https://developers.google.com/machine-learning)
-* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
-* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
-* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
-
-**Data Science**
-* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
-* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
-
-**Others**
-* Generative AI
-* NLP
-* Big Data
-* Computer Vision
 
 ## PDM handson
 **PDM Handson**
@@ -223,7 +161,70 @@
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
 
+## Front End 
+**Web design**
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [web design guidelines](https://designsystem.digital.gov/)
+* [nn Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
 
+**UI**
+* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
+* [UI Patterns](https://ui-patterns.com/patterns)
+* [ui patterns list](https://design.mindsphere.io/patterns/button.html)
+* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
+* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
+* https://getbootstrap.com/docs/4.0/components/buttons/
 
+## Back End / Database Design
+**Database design**
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+* https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
 
+**SQL**
+* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
+* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
+* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
+* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
+* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 
+**Python**
+* Python code snippets
+* [pydocs](https://docs.python.org/3/tutorial/index.html)
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+
+## Mobile
+**Mobile(IOS/Android)**
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+* Android
+* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
+
+## IR ML
+**Information Retrieval** 
+* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
+* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
+* [Introduction to Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
+* [G Search Ref](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
+
+**Machine learning**
+* [IMP google machine learing](https://developers.google.com/machine-learning)
+* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+
+**Data Science**
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+**Others**
+* Generative AI
+* NLP
+* Big Data
+* Computer Vision
