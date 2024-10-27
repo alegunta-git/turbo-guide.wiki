@@ -179,7 +179,7 @@
 * [yt jira cloud admin](https://www.youtube.com/watch?v=WScAjiGdz48&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=55&pp=gAQBiAQB)
 * [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
 
-## CSM and CSPO examp
+## CSM exam
 **CSM** 
 * https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
 * https://scrumtrainingseries.com/
