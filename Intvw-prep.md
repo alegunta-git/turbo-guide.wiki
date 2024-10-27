@@ -1,37 +1,26 @@
-**Agile Training**
-* [edu scrum alliance](https://www.scrumalliance.org)
-* [edu scrum org](https://www.scrum.org/)
-* [Agile Jottings Srinath](https://srinathramakrishnan.wordpress.com/)*
-
-## PM Interview
+## PM
 **PM**
+* [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
 * [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
 * [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-* [ctc resources](https://www.crackingthecodinginterview.com/resources.html)
-
-**glassdoor**
-* [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 * [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
-
-**yt pm**
-* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
-* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
-* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
 
 **Agile**
 * [Agile Int](https://mindmajix.com/agile-interview-questions)
 * [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
 * [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-
-**Scrum Master**
 * [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
 * [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
 
-**Behavioral**
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
-* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+**yt pm**
+* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
+* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
+* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
 
 **BSA**
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
@@ -39,7 +28,6 @@
 * Change Req , Handle CR , Process modeling
 * Use case framework , Explain Use cases , User stories , How capture functional reqs , 
 * Test Planning/Test Creation / test execution
-
 
 ## Case I
 **Case I Formulas**
@@ -62,8 +50,7 @@
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 
-
-## IMP Git links
+## IMP Git repo
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
@@ -75,7 +62,7 @@
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * https://github.com/ashishps1
 
-**links git others**
+**git links**
 * ibexsoft startup tools list : https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
 * moparisthebest : https://github.com/moparisthebest
 * web dev res : https://github.com/markodenic/web-development-resources
@@ -101,7 +88,6 @@
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
-
 ## System Design
 **Scalability**
 * Scalability : Sys Design , SRE , High Scalability 
@@ -121,7 +107,6 @@
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 
-
 **System Design Links**
 * [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 * [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
@@ -134,8 +119,6 @@
 * [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
 * [Scaler Articles](https://www.scaler.com/topics/articles/)
 * [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
-
-
 
 ## Algorithms
 **Cheatsheet**
@@ -166,8 +149,6 @@
 * [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
 * [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
 * [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
-
-
 
 ## Dev Int Topics
 **Dev Essential Skills**
@@ -345,31 +326,4 @@
 * Content based filtering
 * Matrix factorization
 * Ranking and learning to rank
-
-## Developer sites
-* Rem axiom: "good coders code, great coders reuse."
-* DRY , KISS , SOLID , YAGNI 
-* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
-* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
-* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
-* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
-* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
-* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
-* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
-* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
-* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
-* [swayam.gov.in](http://swayam.gov.in/)
-* [epathshala.nic.in](http://epathshala.nic.in/)
-* [codecademy.com](http://codecademy.com/)
-* [futurelearn.com](http://futurelearn.com/) 
-* Social networking (Facebook or LinkedIn)
-* Social search (Google, Bing, or Ask.com)
-* microblogging (Twitter)
-* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
-* photo sharing (Flickr, Photobucket, or Picasa)
-* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
-* News aggregation (Google reader, StumbleUpon, or Feedburner)
-* social gaming (World ofWarcraft),
-
 
