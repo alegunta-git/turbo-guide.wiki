@@ -24,6 +24,9 @@
 * [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 * [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
 * Bujo : https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V
+* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
+* [yt art of googling](https://youtu.be/bNbPtThW2fM?si=8ecRIUdBL_dCDrT-)
+
 
 ## YT links PDM tech
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
