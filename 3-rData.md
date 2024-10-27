@@ -1,3 +1,12 @@
+**Flash report**
+| KFA         | activities                                                               |
+|-------------|--------------------------------------------------------------------------|
+| Tasks       | Weekly Review ,Daily Flash Tasks(g keep) , To dos List                   |
+| Reading     | Reading List , Highlights, Revision                                      |
+| Office work | 90day OKR   , w/e review , collate docs                                  |
+| P Finance   | List Tasks , IE & AL Tracker , Reading List , Fin calc / Cheatsheet      |
+
+
 **To learn**
 * C: Issue tree , Mckinsey deck
 * PDM : Roadmap , FAQ
