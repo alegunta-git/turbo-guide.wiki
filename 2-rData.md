@@ -1,11 +1,11 @@
 **Flash report**
 | KFA         | Activities                            | Metrics                                   |
 |-------------|---------------------------------------|-------------------------------------------|
+| P Finance   | fin Tasks , reading list , calculator | IE , AL , Investment tracker , ratios     |
 | Tasks       | g keep , notes , Todos List           | Flash (Monthly tasks) , Weekly Review GTD |
 | Reading     | R1to7 , pfin reading                  | Highlights, Revision                      |
 | Office work | Tasks , collate docs                  | 90d OKR's , w/e review                    |
-| P Finance   | fin Tasks , reading list , calculator | IE , AL , Investment tracker , ratios     |
-| Project Delivery | Prj Delivery (P/f) , Process Imp , KM Wikis , Collaboration Peers  | Sal , W/L balance , growth , learnings |
+| Office KFA  | Prj Delivery , Process Imp , KM Wikis , Collaboration Peers  | Sal , W/L balance , growth , learnings |
 
 **To learn**
 * PM : WBS , Project Schedule , Fin Modeling
