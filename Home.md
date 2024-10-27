@@ -90,12 +90,6 @@ Welcome to the turbo-guide wiki!
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [Board of Intermediate Education, AP](https://bieap.apcfss.in/)
 
-**Current Affairs**
-* [pib press releases](https://pib.gov.in/allRel.aspx)
-* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [The Indian Express](https://indianexpress.com/)
-* [IE explained](https://indianexpress.com/section/explained/)
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
