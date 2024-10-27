@@ -5,6 +5,27 @@
 |        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
 |        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
 
+**Fin Sites**
+* Bse sensex today , gold price today
+* Market Watch : m/e check trends bse sensex % Change (+-3%) , Gold Price , US Dollar , Brent Oil
+* [G Finance](https://www.google.com/finance/?hl=en)
+* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
+* https://www.screener.in/
+* [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
+* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
+* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
+* [Value research](https://www.valueresearchonline.com/funds/)
+
+**Fin Calc**
+* [xls TVM](https://www.youtube.com/watch?v=TDpuYH7d7Nc)
+* https://www.icicidirect.com/calculators
+* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
+* https://cleartax.in/s/future-value-calculator
+* https://www.calculator.net/finance-calculator.html
+* https://www.calculator.net/sitemap.html
+* http://emicalculator.net/loan-calculator/#
+* https://groww.in/calculators
+
 
 **Investments**
 * Emergency Fund : 6m expenses
