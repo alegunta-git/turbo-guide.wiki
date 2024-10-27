@@ -159,7 +159,7 @@
 * End to end tracing : New relic
 
 ## Skills
-**DCX**
+**DCX Domain**
 * UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
 * Content: Drupal ,  PHP 
 * Mobile : MFP , IOS , Android , Xamarin , React Native 
