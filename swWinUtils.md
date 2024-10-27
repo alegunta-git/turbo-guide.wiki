@@ -8,6 +8,8 @@
 **Onenote links**
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
+* [on hyperlinks](https://youtu.be/BVUmf4Y-fLA?si=FZT7N5DxUQcvGphS)
+* [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
 * [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
 * [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
 * [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
