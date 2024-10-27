@@ -40,6 +40,12 @@
 * Prog Tools : SQL , Python 
 * Tools : NP++ , chromedev , g analytics , ecomm tools
 
+**PDM Handson**
+* Amazon : Press Release , FAQ 
+* UX : UX , IA , Wireframes
+* Tools : Prd Roadmap , Prd Spec
+* Users : U Persona , user journey
+
 **API Topics**
 1. API Directory , API Catalog , API Collaboration , API Governance ,API Analytics 
 1. API Integration , Internal APIs ,External APIs ,API Versioning 
