@@ -6,9 +6,8 @@
 | Office work | 90day OKR   , w/e review , collate docs                                  |
 | P Finance   | List Tasks , IE & AL Tracker , Reading List , Fin calc / Cheatsheet      |
 
-
 **To learn**
-* C: Issue tree , Mckinsey deck
+* Consultant : Issue tree , Mckinsey deck
 * PDM : Roadmap , FAQ
 * PM : WBS , Project Schedule , Fin Modeling
 
@@ -20,15 +19,6 @@
 * H : walk , BLSD 
 * Tasks : Tracker , Tickler 
 * OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
-
-**SDLC**
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
-|               | User Story   | BE                 | System design | Test scenarios  |        |
-|               | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
-
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
@@ -43,7 +33,6 @@
 | Lots of surprises |                         | Automation/ Use of Technology |
 
 ## PDM 
-
 **PDM Tech Topics**
 * Patterns : UI Patterns , DB models
 * FE : HTML ,CSS
@@ -64,16 +53,14 @@
 1. Popular API : Facebook , Amazon WebServices
 1. Tools ( JSON schema , API Dev : cURL , API Testing : Postman , API Documentation : Swagger )
 
-
 ## SDLC
-**IT Svc Domain**
-* BFSI , Insurance 
-* Healthcare 
-* Telecom
-* Manufacturing , FMCG , Supply Chain , Retail 
-* Travel , Entertainment , media
-* Automotive , Energy , Oil and Gas
-* Education , Consumer Govt 
+**SDLC**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
+|               | User Story   | BE                 | System design | Test scenarios  |        |
+|               | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
 
 **Project Management**
 * Budgets , SLT Funds Approval , HW and SW , Head count , 
@@ -131,7 +118,16 @@
 * Process Flow ,  Process Improvement Progress Report 
 * Navigation Map , Org Chart , Performance Report 
 
+**IT Svc Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom
+* Manufacturing , FMCG , Supply Chain , Retail 
+* Travel , Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education , Consumer Govt 
 
+## Agile
 **Agile** 
 * Agile : CSM , CSPO , SAFE                 
 * JIRA :  basics , jql , admin              
@@ -162,7 +158,6 @@
 * Monitoring : Nagios
 * End to end tracing : New relic
 
-
 ## Skills
 **DCX**
 * UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
@@ -174,12 +169,11 @@
 
 **Web tech**
 * OOAD/UML , RDBMS/ER 
-* Core java 
+* Core java , XML, Webservices 
 * HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices 
-* SQL , PLSQL , shell,pl
 * JSP , Servlets , EJB , JDBC , JMS , RMI 
 * Struts , Hibernate, Spring 
+* SQL , PLSQL , shell,pl
 
 **IT Svc skillset**
 * Misc : Globus , Domain (BSA) , PTFT(QA)
@@ -193,7 +187,6 @@
 * IMP White Papers : MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API
 * Top Skills-1 :UI , UX , Full Stack  Network , Security , Mobile
 * Top Skills-2 : BSA , IT PM , Cloud Architect Data science , CMS                          
-
 
 ## IT ARCHITECTURE
 | Tech             | Notes                                                                       |
@@ -238,12 +231,6 @@
 | Security         | CRISC , CISSP , CISM , CISA                      |
 | Networking       | CompTIA , ITIL , CEH , Cisco                     |
 
-**wiki**
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
-* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
-* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
-* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
-
 ## Web and Mobile Apps
 **T20 web sites**
 * Search : Google
@@ -254,11 +241,6 @@
 * Shopping : Amazon , Ebay
 * QA : Wikipedia , Quora , Yahoo, ,Reddit
 * Jobs :  Linkedin
-
-**Top Mobile apps**
-* WhatsApp, WeChat, Facebook, Messenger , Instagram
-* Pandora, YouTube, 
-* Twitter, Google Maps and Spotify
 
 **Top Apps**
 * Browser : Chrome , Edge 
@@ -271,6 +253,13 @@
 * Learning :  Notes(google docs) ,ppt(slideshare) 
 * Wiki : Wordpress , blogger , gh 
 * Recording : Jing , Camtasia , Snagit                                  
+
+
+**Top Mobile apps**
+* WhatsApp, WeChat, Facebook, Messenger , Instagram
+* Pandora, YouTube, 
+* Twitter, Google Maps and Spotify
+
 
 **MS Windows Applications**
 | Core MS ofc   | **Onenote** ,  **Powerpoint** , **Excel**  , Word       |
@@ -306,27 +295,22 @@
 | edu        | G Books , G Scholar    |
 
 **Web Apps**
-| Category      | Websites                                                     |
-|---------------|--------------------------------------------------------------|
-| Social Media  | Facebook , Twitter , Tik Tok                                 |
-| Image Search  | Instagram , Pinterest                                        |
-| Video Search  | Youtube                                                      |
-| Web Search	| Google , Bing , Duck Duck go                              |
-| Movie Search	| IMDB                                                        |
-| ecommerce     | Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,      |
-|               | Best Buy , Ikea , Home Depot ,                               |
-|               | Zara , Costco , nike , etsy , starbucks , lowes              |
-| Portal        | Yahoo , MSN , Wordpress , Blogspot                           |
-| News          | G news , g fin ,  nytimes , cnn , bbc                        |
-|               | Eenadu , toi , economic times ,abn                           |
-| Sports        | espn cric , nba , premier league , formula 1 , ipl ,  nfl    |
-| Jobs          | Linked In , Indeed , Naukri                                  |
-| Finance	| Zerodha , moneycontrol , valueresearch ,fin yahoo , screener |
-| Edu           | MIT , Udemy , Coursera , Stanford                            |
-|               | Citehr , ScrumAlliance , Github wiki pages                   |
-| Travel        | MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus             |
-| 	        | Airbnb , Expedia                                             |
-| Maps          | G Maps                                                       |
-| Storage       | G Drive , Dropbox , Onedrive                                 |
-| Email         | Gmail ,Outlook , Omegle                                      |
-| Products      | Apple , Microsoft , Samsung , Oracle                         |
+* Web Search : Google , Bing , Duck Duck go                              
+* Video Search : Youtube                                                      
+* Image Search : Instagram , Pinterest                                        
+* Social Media : Facebook , Twitter , Tik Tok                                 
+* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
+* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
+* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
+* Jobs : Linked In , Indeed , Naukri                                  
+* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,             
+* Movie Search :  IMDB                                                        
+* Portal: Yahoo , MSN , Wordpress , Blogspot                           
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
+* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
+* Maps : G Maps                                                       
+* Storage : G Drive , Dropbox , Onedrive                                 
+* Email : Gmail ,Outlook , Omegle                                      
+* Products : Apple , Microsoft , Samsung , Oracle              
+
