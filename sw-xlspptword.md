@@ -160,4 +160,4 @@ v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
 * [SmartArt Animation : PowerPoint Smartart Series #16 - YouTube](https://www.youtube.com/watch?v=NLO07m9bfQs&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=18)
 * [T.Ppt - YouTube](https://www.youtube.com/playlist?list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC)
 * [What is an eye dropper in MS Power point | how eye dropper works | PART 04 - YouTube](https://www.youtube.com/watch?v=AddSzsgo51Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
-
+* bulletp points ppt : https://www.youtube.com/shorts/Np_C3mjHM2Y
