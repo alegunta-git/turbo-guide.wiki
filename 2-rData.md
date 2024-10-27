@@ -1,15 +1,16 @@
 **Flash report**
-| KFA         | activities                                                               |
-|-------------|--------------------------------------------------------------------------|
-| Tasks       | Weekly Review ,Daily Flash Tasks(g keep) , To dos List                   |
-| Reading     | Reading List , Highlights, Revision                                      |
-| Office work | 90day OKR   , w/e review , collate docs                                  |
-| P Finance   | List Tasks , IE & AL Tracker , Reading List , Fin calc / Cheatsheet      |
+| KFA         | Activities                            | Metrics                                   |
+|-------------|---------------------------------------|-------------------------------------------|
+| Tasks       | g keep , notes , Todos List           | Flash (Monthly tasks) , Weekly Review GTD |
+| Reading     | R1to7 , pfin reading                  | Highlights, Revision                      |
+| Office work | Tasks , collate docs                  | 90d OKR's , w/e review                    |
+| P Finance   | fin Tasks , reading list , calculator | IE , AL , Investment tracker , ratios     |
+| Project Delivery | Prj Delivery (P/f) , Process Imp , KM Wikis , Collaboration Peers  | Sal , W/L balance , growth , learnings |
 
 **To learn**
+* PM : WBS , Project Schedule , Fin Modeling
 * Consultant : Issue tree , Mckinsey deck
 * PDM : Roadmap , FAQ
-* PM : WBS , Project Schedule , Fin Modeling
 
 **CRF**
 * C: skillset , i/w , JS 
@@ -18,7 +19,6 @@
 * H Imp : EPC , PCB 
 * H : walk , BLSD 
 * Tasks : Tracker , Tickler 
-* OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
@@ -250,55 +250,43 @@
 
 **Top Apps**
 * Browser : Chrome , Edge 
-* Cloud apps (github)
+* BASB :github wiki , Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     
 * MS ofc : Excel , Word , onenote
 * Win Utils : Notepad , File explorer , MS Photos
-* BASB :Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     
 * Images : GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                          
 * pdf/epub Reader :  Adobe Reader , Apple Books  , Foxit ,Readera , Digital edition                                         
-* Learning :  Notes(google docs) ,ppt(slideshare) 
-* Wiki : Wordpress , blogger , gh 
+* Learning :  Notes(google docs) ,ppt(slideshare) , Wordpress , blogger 
 * Recording : Jing , Camtasia , Snagit                                  
 
-
 **Top Mobile apps**
-* WhatsApp, WeChat, Facebook, Messenger , Instagram
-* Pandora, YouTube, 
-* Twitter, Google Maps and Spotify
-
+* WhatsApp, Facebook , Instagram , Messenger
+* WeChat , YouTube, Twitter , Spotify
 
 **MS Windows Applications**
-| Core MS ofc   | **Onenote** ,  **Powerpoint** , **Excel**  , Word       |
-|---------------|---------------------------------------------------------|
-| Others MS ofc | Outlook , MS Project , MS Visio                         |
-| Utils 1       | File explorer , MS paint ,MS Photo ,  **Adobe Reader**  |
-| Utils2        | notepad++ ,  7 zip , snipit , greenshot                 |
-| OS            | Win 10 ,Win 11                                          |
-
-**Google Core Apps**
-| Core Apps  | List of tools                                                             |
-|------------|---------------------------------------------------------------------------|
-| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
-| Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
-| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
-| G suite    | Docs , Sheets , Slides                                                    |
-| News       | Google News , G Finance                                                   |
-| Utils1     | Photos ,  G Maps , books , G Analytics , G Lens                           |
-| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
+* Core MS ofc : **Onenote** ,  **Powerpoint** , **Excel**  , Word       
+* Others MS ofc: Outlook , MS Project , MS Visio                         
+* Utils 1 : File explorer , MS paint ,MS Photo ,  **Adobe Reader**  
+* Utils2 : notepad++ ,  7 zip , snipit , greenshot                 
+* OS: Win 10 ,Win 11                                          
 
 **Google Tools**
 | Tool       | Work items                                              |
 |------------|---------------------------------------------------------|
-| G Search   | SEO Queries , Custom Search Engines                     |
 | Chrome     | Chrome URLs , Settings , History , Experiments          |
+| youtube    | playlists , music       |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| G Docs     | Sheets , Slides , sites        |
 | G Calendar | EPC Reminders                                           |
 | G Keep     | Short List of Tasks  , Reminders                        |
 | G Mail     | Canned responses , star , labels , filters              |
-| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
-| Good Reads | Reading List         |
-| G Docs     | Sheets , Slides , sites        |
-| youtube    | playlists , music       |
-| edu        | G Books , G Scholar    |
+| G Search   | SEO Queries , Custom Search Engines                     |
+| edu        | G Books , G Scholar , good reads recommendations    |
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics , G Lens                           |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
 
 **Web Apps**
 * Web Search : Google , Bing , Duck Duck go                              
