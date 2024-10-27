@@ -47,6 +47,7 @@
 * [postman api](https://www.youtube.com/watch?v=CLG0ha_a0q8)
 * [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
 * yt chromedevtools : https://www.youtube.com/watch?v=oIrDcE4tG5A&list=WL&index=3&pp=gAQBiAQB
+* xls to chrome bookmarks : https://www.youtube.com/shorts/UAfqIbwiXjo
 
 **AWS**
 * [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
@@ -103,6 +104,10 @@
 
 
 ## Dev
+**techwriting**
+* tw notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
+* tw portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+
 **Cheatsheet**
 * https://cheatography.com/
 * https://htmlcheatsheet.com/
