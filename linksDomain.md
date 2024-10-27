@@ -28,43 +28,6 @@
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
-
-## UPSC 
-**Notes**
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-* [Toppers notes](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
-* [git upsc](https://github.com/utsingh/upsc)
-* [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
-* [NCERT Books](https://ncert.nic.in/textbook.php)
-* [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
-
-**PYQ ImpRef**
-* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
-* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
-* [Economic survey](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
-* [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
-* [ARC reports*](https://darpg.gov.in/arc-reports)
-* [vikaspedia](https://vikaspedia.in/InDG)
-* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
-
-**Reference**
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [president of india speeches](https://presidentofindia.nic.in/speeches)
-* [CCRT](https://ccrtindia.gov.in/resources/visual-arts/)
-* [Polity - PRS](https://prsindia.org/)
-* [law commission of india](https://lawcommissionofindia.nic.in/)
-* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
-* [asia maps](https://www.infoplease.com/atlas/asia)
-* [eco mind map](https://igcseaid.com/mind-maps/economics-0455/)
-
-**Current Affairs**
-* [gk today](https://www.gktoday.in/)
-* [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
-* [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
-* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
-* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
-
 ## Front End 
 **Web design**
 * [web style guide](https://webstyleguide.com/wsg3/index.html)
@@ -211,6 +174,15 @@
 * [AWS well architected framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
+
+
+## SDLC
+**Testing**
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)
+* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [onecore Test case Archives](https://onecore.net/archives)
+
 ## Glossary
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [logistics](https://www.inboundlogistics.com/logistics-glossary/)
@@ -221,15 +193,6 @@
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
 * [api glossary](https://rapidapi.com/blog/api-glossary/)
 
-
-## SDLC
-**Testing**
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-* [artoftesting ecomm](https://artoftesting.com/ecommerce)
-* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [onecore Test case Archives](https://onecore.net/archives)
-
-
 **bsa Links**
 * [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
 * [blog aotstudios](https://aoteastudios.com/blog/)
@@ -238,7 +201,7 @@
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
 * [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
 
-**links**
+**devops links**
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 * [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
