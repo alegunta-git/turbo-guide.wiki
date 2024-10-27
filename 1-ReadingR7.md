@@ -1,6 +1,11 @@
-Objectives
-* learn PM/BSA/Design , Revise for 2 months , no extra books 
-* Read docs for jenkins and github
+**R1 UPSC**
+| Status           | Topic               |
+|------------------|---------------------|
+| ongoing          | The Hindu editorial |
+|                  | PIB press release   |
+|                  | ARC reports         |
+|                  | Economy mind maps   |
+
 
 **R2 PDM tech**
 | Status | Date  | Topic      |
@@ -74,10 +79,3 @@ Objectives
 | R1     | Feb | SD1       |
 | R1     | Feb | SD2       |
 
-**R1 UPSC**
-| Status  | Date | Topic               |
-|---------|------|---------------------|
-| ongoing |      | The Hindu editorial |
-|         |      | PIB press release   |
-|         |      | ARC reports         |
-|         |      | Economy mind maps   |
