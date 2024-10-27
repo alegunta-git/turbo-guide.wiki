@@ -7,7 +7,8 @@ Welcome to the turbo-guide wiki!
 * [Mausam](https://mausam.imd.gov.in)
 
 **Fin Sites**
-* Market Details : Every Month check trends for bse sensex % Change (< > 3%) , Gold Price , US Dollar , Brent Oil
+* Bse sensex today , gold price today
+* Market Watch : m/e check trends bse sensex % Change (+-3%) , Gold Price , US Dollar , Brent Oil
 * [G Finance](https://www.google.com/finance/?hl=en)
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * https://www.screener.in/
@@ -33,10 +34,9 @@ Welcome to the turbo-guide wiki!
 * [G Advanced](https://www.google.com/advanced_search)
 * [Google Search](https://www.google.com/search?q=economics)
 * [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
-* [YouTube](http://www.youtube.com/results?search_query=android)
-
 
 **QA**
+* [YouTube](http://www.youtube.com/results?search_query=android)
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [wolfram alpha](https://www.wolframalpha.com/)
 * [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
