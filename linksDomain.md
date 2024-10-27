@@ -1,16 +1,4 @@
 ## API
-**Topics**
-1. API Directory , API Catalog , API Collaboration , API Governance ,API Analytics 
-1. API Integration , Internal APIs ,External APIs ,API Versioning 
-1. API Gateway , Rate Limiter , Request Timeout , CORS (Cross-Origin Resource Sharing)
-1. REST Client , RESTful API ,  SOAP API , GraphQ , Webhooks
-1. API Authentication , API Security , API Credentials ,  , API Key
-1. API Endpoint , HTTP Verbs , CRUD , Payload(JSON) , Idempotency , Stateful vs Stateless
-1. API Development ( API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters )
-1. API Documentation , Developer Portal , SDK
-1. API Testing
-1. Popular API : Facebook , Amazon WebServices
-1. Tools ( JSON schema , API Dev : cURL , API Testing : Postman , API Documentation : Swagger )
 
 **Concepts**
 * HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
@@ -159,13 +147,6 @@
 **Computer Vision**
 
 
-## PDM Tech Topics
-* Patterns : UI Patterns , DB models
-* FE : HTML ,CSS
-* API : HTTP , JSON , REST , API 
-* Prog Tools : SQL , Python 
-* Tools : NP++ , chromedev , g analytics , ecomm tools
-
 ## YT links PDM tech
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
@@ -212,18 +193,7 @@
 * [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
 
 
-## IT Service Domain
-**IT Svc Domain**
-* BFSI , Insurance 
-* Healthcare 
-* Telecom
-* Manufacturing , FMCG , Supply Chain , Retail 
-* Travel , Entertainment , media
-* Automotive , Energy , Oil and Gas
-* Education , Consumer Govt 
-
 **DCX Domain**
-* [skills](https://github.com/alegunta-git/turbo-guide/wiki/rData#skills)
 * UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular , NodeJS
 * Content: Drupal , PHP
 * Mobile : MFP , IOS , Android , Xamarin , React Native
