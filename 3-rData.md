@@ -12,7 +12,6 @@
 * Tasks : Tracker , Tickler 
 * OFC : Delivery (P/f) , Process Imp , KM(Wikis/Trg) , Collaboration | Sal , W/L balance , growth , learnings 
 
-
 **SDLC**
 | PM            | Reqs         | Design             | Coding        | QA              | SCM    |
 |---------------|--------------|--------------------|---------------|-----------------|--------|
@@ -20,7 +19,6 @@
 |               | User Story   | BE                 | System design | Test scenarios  |        |
 |               | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
-
 
 
 **Analyze Problem**
@@ -35,6 +33,122 @@
 | Dive into action  | Defined SOP             | Innovation                    |
 | Lots of surprises |                         | Automation/ Use of Technology |
 
+## PDM 
+
+**PDM Tech Topics**
+* Patterns : UI Patterns , DB models
+* FE : HTML ,CSS
+* API : HTTP , JSON , REST , API 
+* Prog Tools : SQL , Python 
+* Tools : NP++ , chromedev , g analytics , ecomm tools
+
+**API Topics**
+1. API Directory , API Catalog , API Collaboration , API Governance ,API Analytics 
+1. API Integration , Internal APIs ,External APIs ,API Versioning 
+1. API Gateway , Rate Limiter , Request Timeout , CORS (Cross-Origin Resource Sharing)
+1. REST Client , RESTful API ,  SOAP API , GraphQ , Webhooks
+1. API Authentication , API Security , API Credentials ,  , API Key
+1. API Endpoint , HTTP Verbs , CRUD , Payload(JSON) , Idempotency , Stateful vs Stateless
+1. API Development ( API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters )
+1. API Documentation , Developer Portal , SDK
+1. API Testing
+1. Popular API : Facebook , Amazon WebServices
+1. Tools ( JSON schema , API Dev : cURL , API Testing : Postman , API Documentation : Swagger )
+
+
+**IT Svc Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom
+* Manufacturing , FMCG , Supply Chain , Retail 
+* Travel , Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education , Consumer Govt 
+
+
+
+## Skills
+**DCX**
+* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
+* Content: Drupal ,  PHP 
+* Mobile : MFP , IOS , Android , Xamarin , React Native 
+* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
+* CRM : CRM(Salesforce) , EAI(mulesoft)
+* RPA : UI Path , Browser Automation
+
+**Web tech**
+* OOAD/UML , RDBMS/ER 
+* Core java 
+* HTML/CSS , Javascript, Ajax , Jquery
+* XML, Webservices 
+* SQL , PLSQL , shell,pl
+* JSP , Servlets , EJB , JDBC , JMS , RMI 
+* Struts , Hibernate, Spring 
+
+**IT Svc skillset**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Systems : Open Sys , Telecom , RTOS/Embedded , PDM
+* Mainframe : Mainframe , AS400
+* Web Apps : MS Web RDBMS DWBI
+* Enterprise Apps : ERP , CRM , EAI
+
+**Adv Tech**
+* Adv Tech :Big Data  , Machine Learning  NLP Computer Vision
+* IMP White Papers : MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API
+* Top Skills-1 :UI , UX , Full Stack  Network , Security , Mobile
+* Top Skills-2 : BSA , IT PM , Cloud Architect Data science , CMS                          
+
+
+## IT ARCHITECTURE
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| Prog Lang        | Javascript , Java , PHP , Python , Rust   |
+| Prog Lang        | Ruby , C C++ Haskell/Erlang, Scala   |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery , Javascript , NodeJS                               |
+| Web Frameworks   | React LAMP , MERN , Angular JS |
+| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap  |
+| Java Frameworks  | Spring , Struts , Hibernate                                                 |
+| Microservices    | Spring Bot                                                                  |
+| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
+| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
+|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
+| Mobile           | IOS , Android                                                               |
+| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
+| Database NOSQL   | mongodb , Cassandra                                                         |
+| Messaging        | AMPQ , Kafka                                                                |
+| Caching          | Redis , memcache                                                            |
+| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
+| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+| Networking       | HTTPS , TCPIP                                                               |
+| Operating System | Windows , macOS ,  Unix , Linux                                             |
+
+**Certification**
+| Role             | Exam                                             |
+|------------------|--------------------------------------------------|
+| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
+| Business Analyst | CBAP                                             |
+| QA               | ISTB                                             |
+| Design/Architect | TOGAF                                            |
+| Dev              | SQL , Java , MCSD , Salesforce Trail             |
+| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
+| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
+| Devops           | DASA                                             |
+| JIRA             | JIRA Admin                                       |
+| Security         | CRISC , CISSP , CISM , CISA                      |
+| Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
+**wiki**
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
+* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
+
+## Web and Mobile Apps
 **T20 web sites**
 * Search : Google
 * Video : Youtube
@@ -120,87 +234,3 @@
 | Storage       | G Drive , Dropbox , Onedrive                                 |
 | Email         | Gmail ,Outlook , Omegle                                      |
 | Products      | Apple , Microsoft , Samsung , Oracle                         |
-
-## Skills
-**DCX**
-* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
-* Content: Drupal ,  PHP 
-* Mobile : MFP , IOS , Android , Xamarin , React Native 
-* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
-* CRM : CRM(Salesforce) , EAI(mulesoft)
-* RPA : UI Path , Browser Automation
-
-**Web tech**
-* OOAD/UML , RDBMS/ER 
-* Core java 
-* HTML/CSS , Javascript, Ajax , Jquery
-* XML, Webservices 
-* SQL , PLSQL , shell,pl
-* JSP , Servlets , EJB , JDBC , JMS , RMI 
-* Struts , Hibernate, Spring 
-
-**IT Svc skillset**
-* Misc : Globus , Domain (BSA) , PTFT(QA)
-* Systems : Open Sys , Telecom , RTOS/Embedded , PDM
-* Mainframe : Mainframe , AS400
-* Web Apps : MS Web RDBMS DWBI
-* Enterprise Apps : ERP , CRM , EAI
-
-**Adv Tech**
-* Adv Tech :Big Data  , Machine Learning  NLP Computer Vision
-* IMP White Papers : MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API
-* Top Skills-1 :UI , UX , Full Stack  Network , Security , Mobile
-* Top Skills-2 : BSA , IT PM , Cloud Architect Data science , CMS                          
-
-
-## IT ARCHITECTURE
-| Tech             | Notes                                                                       |
-|------------------|-----------------------------------------------------------------------------|
-| Prog Lang        | Javascript , Java , PHP , Python , Rust   |
-| Prog Lang        | Ruby , C C++ Haskell/Erlang, Scala   |
-| Front-End tech   | HTML5 , CSS/CSS3 , Jquery , Javascript , NodeJS                               |
-| Web Frameworks   | React LAMP , MERN , Angular JS |
-| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap  |
-| Java Frameworks  | Spring , Struts , Hibernate                                                 |
-| Microservices    | Spring Bot                                                                  |
-| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
-| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
-|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
-| Mobile           | IOS , Android                                                               |
-| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
-| Database NOSQL   | mongodb , Cassandra                                                         |
-| Messaging        | AMPQ , Kafka                                                                |
-| Caching          | Redis , memcache                                                            |
-| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
-| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
-| CRM              | Salesforce , open CRM                                                       |
-| eCommerce        | Magento                                                                     |
-| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
-| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
-|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
-| Networking       | HTTPS , TCPIP                                                               |
-| Operating System | Windows , macOS ,  Unix , Linux                                             |
-
-**Certification**
-| Role             | Exam                                             |
-|------------------|--------------------------------------------------|
-| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
-| Business Analyst | CBAP                                             |
-| QA               | ISTB                                             |
-| Design/Architect | TOGAF                                            |
-| Dev              | SQL , Java , MCSD , Salesforce Trail             |
-| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
-| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
-| Devops           | DASA                                             |
-| JIRA             | JIRA Admin                                       |
-| Security         | CRISC , CISSP , CISM , CISA                      |
-| Networking       | CompTIA , ITIL , CEH , Cisco                     |
-
-**wiki**
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
-* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
-* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
-* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
-
-
-
