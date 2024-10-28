@@ -6,6 +6,7 @@ Welcome to the turbo-guide wiki!
 * https://www.nytimes.com/international/
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * https://github.com/alegunta-git/turbo-guide/blob/master/R18%20reading.jpg
+* https://github.com/alegunta-git/turbo-guide/blob/master/pfin%20reading.jpg
 
 **Checkout**
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
