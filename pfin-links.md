@@ -6,16 +6,6 @@
 * [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
 
 
-**To Read**
-* [To Read](https://github.com/alegunta-git/turbo-guide/blob/master/r8%20pfin.jpg)
-* [Fin Formulas index](https://financeformulas.net/index.html)
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Mental Models Farnham ](https://fs.blog/mental-models/)
-* [zerodha varsity](https://zerodha.com/varsity/)
-* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
-
 **Blog**
 * [UmaS articles](https://muckrack.com/uma-shashikant/articles)
 * [GetMoneyRich](https://getmoneyrich.com/start-here/)
