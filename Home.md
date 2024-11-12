@@ -12,6 +12,18 @@ Welcome to the turbo-guide wiki!
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 
+**Fin Sites**
+* Bse sensex today , gold price today
+* Market Watch : m/e check trends bse sensex % Change (+-3%) , Gold Price , US Dollar , Brent Oil
+* [G Finance](https://www.google.com/finance/?hl=en)
+* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
+* https://www.screener.in/
+* [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
+* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
+* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
+* [Value research](https://www.valueresearchonline.com/funds/)
+
+
 **chatgpt**
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
