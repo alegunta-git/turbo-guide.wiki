@@ -1,8 +1,8 @@
 **Best Practice**
 * Starbucks CEO : Daily Flash Report 
-* BN : onenote ( mtg notes , action items , Top down bullet sub bullets)
-* JW : 1p task list , MM : Problem , solution analysis essay , dba : set reminders for 15 min tasks
 * cg engr : use notepad(txt) file to track all investments , imp id details 
+* JW : 1p task list , MM : Problem , solution analysis essay , dba : set reminders for 15 min tasks
+* IT Mgr : onenote ( mtg notes , action items , Top down bullet sub bullets)
 
 **Basics**
 * Steal like an Artist - look for the patterns ( Steve J)
@@ -116,3 +116,12 @@
   * Cut better deals to keep business / relocate building solution
   * Closed 10/19 warehouse , reduced inventory of 2 months, Cut Product Dev process from 4 mon to 2 mon (Save money)
   
+
+**To Read**
+* [Fin Formulas index](https://financeformulas.net/index.html)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Mental Models Farnham ](https://fs.blog/mental-models/)
+* [zerodha varsity](https://zerodha.com/varsity/)
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
