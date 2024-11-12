@@ -115,7 +115,12 @@
   * Reduced Suppliers from 100 to 24 
   * Cut better deals to keep business / relocate building solution
   * Closed 10/19 warehouse , reduced inventory of 2 months, Cut Product Dev process from 4 mon to 2 mon (Save money)
-  
+ 
+**GTD Gurus**
+* GTD David Allen
+* Time management inside out( Julie Morgenstern ) : https://youtu.be/0f7eSoUPjGc?si=_oGkOvXWQEkR0wOL
+* Tiago
+* Bujo
 
 **To Read**
 * [Fin Formulas index](https://financeformulas.net/index.html)
