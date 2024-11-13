@@ -5,7 +5,7 @@ Welcome to the turbo-guide wiki!
 * [Mausam](https://mausam.imd.gov.in)
 
 **Press release**
-* [pib press releases](https://pib.gov.in/allRel.aspx)
+* pib press releases:https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 
 **Editorial Analysis**
