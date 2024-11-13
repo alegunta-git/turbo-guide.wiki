@@ -5,10 +5,8 @@
 * [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
 * G adv : iphone 15 Site: https://www.theverge.com
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=WL&index=4&pp=gAQBiAQB)
 * [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
 * [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
-* [tiago gtd sm](https://www.youtube.com/clip/UgkxObygFCzXSqdKWCo3lVV_V00KZYRHJFu4)
 * [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
 * [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
 * [book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
@@ -26,7 +24,6 @@
 * [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
 * Bujo : https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V
 * [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
-* [yt art of googling](https://youtu.be/bNbPtThW2fM?si=8ecRIUdBL_dCDrT-)
 
 
 ## YT links PDM tech
