@@ -2,6 +2,7 @@ Welcome to the turbo-guide wiki!
 
 **News**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
 * [The Indian Express](https://indianexpress.com/)
 * https://www.nytimes.com/international/
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
@@ -14,7 +15,6 @@ Welcome to the turbo-guide wiki!
 **Fin Sites**
 * Bse sensex today , gold price today
 * Market Watch : m/e check trends bse sensex % Change (+-3%) , Gold Price , US Dollar , Brent Oil
-* [G Finance](https://www.google.com/finance/?hl=en)
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * https://www.screener.in/
 * [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
@@ -61,23 +61,15 @@ Welcome to the turbo-guide wiki!
 * [crossword](https://www.crossword.in/collections/books)
 * intitle:index.of?pdf java complete reference
 
-**Social and IM**
-* Instagram
-* Pinterest
-* Facebook
-* Whatsapp
-* Telegram
 
 **jobs**
 * [naukri](https://www.naukri.com/)
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
 
-
 **Gov Sites**
 * https://myhpgas.in/myHPGas/QuickPay.aspx
 * [gov voter](https://electoralsearch.eci.gov.in/)
-* [AP Board of Intermediate Education](https://bieap.apcfss.in/)
 
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
@@ -85,3 +77,10 @@ Welcome to the turbo-guide wiki!
 * [image to text](https://www.onlineocr.net/)
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
+
+**Social and IM**
+* Instagram
+* Pinterest
+* Facebook
+* Whatsapp
+* Telegram
