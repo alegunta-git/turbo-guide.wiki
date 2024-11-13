@@ -1,27 +1,36 @@
 Welcome to the turbo-guide wiki!
-
-**News**
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [G Finance](https://www.google.com/finance/?hl=en)
-* [The Indian Express](https://indianexpress.com/)
-* https://www.nytimes.com/international/
-* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-
-
 **Checkout**
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 
-**Fin Sites**
+**Press release**
+* [pib press releases](https://pib.gov.in/allRel.aspx)
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+
+**Editorial Analysis**
+* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+
+**News**
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
+* [The Indian Express](https://indianexpress.com/)
+* https://www.nytimes.com/international/
 * Bse sensex today , gold price today
 * Market Watch : m/e check trends bse sensex % Change (+-3%) , Gold Price , US Dollar , Brent Oil
+
+**Stocks**
 * [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
 * https://www.screener.in/
 * [Stocks MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
+
+**Mutual Funds**
 * [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
 * [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
 * [Value research](https://www.valueresearchonline.com/funds/)
-
 
 **chatgpt**
 * [chatgpt](https://chatgpt.com/)
@@ -45,14 +54,6 @@ Welcome to the turbo-guide wiki!
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
 * reddit : https://www.reddit.com/?rdt=35665
 
-**Shopping**
-* [Amazon India](https://www.amazon.in/)
-* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
-* https://www.ebay.com/
-* https://www.croma.com/
-* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-
 **Book Search**
 * book summary good to great
 * amazon books best sellers 2024
@@ -60,6 +61,14 @@ Welcome to the turbo-guide wiki!
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 * intitle:index.of?pdf java complete reference
+
+**Shopping**
+* [Amazon India](https://www.amazon.in/)
+* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* https://www.ebay.com/
+* https://www.croma.com/
+* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 
 **jobs**
