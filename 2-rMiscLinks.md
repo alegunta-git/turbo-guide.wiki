@@ -98,7 +98,27 @@
 * YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
 * YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
 * Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* http://github.com/vhf/free-programming-books
+* http://www.w3schools.com/
+* https://developer.mozilla.org/
+* http://stackechange.com/ 
+* http://stackoverflow.com/
+* http://www.angel.co 
+* http://www.startupweekend.org
+* https://sarahrudder.com/
+* Data Analysis : Edward Tufte , Python for data analysis , ibmbigdatahub.com/blogs
+* SEO : Moz.com/learn/seo ,Cutroni.com  , The art of SEO  enge et al
+* Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
+* Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
+* Learncodethehardway.org Ruby and Python 
+* Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
 
+**Coding Boot camp**
+* Codecademy.com (free) , Codeschool.com ( 29$/mo) , teamtreehouse.com ( 25,45 ) bentobox.io
+* Stanfords Developing IOS 8 Apps itunes.apple.com/us/course/developing ios 8 apps swift
+* www.udacity.com/course/ud585
+* datasciencemasters.org 
+* courseera introduction to data science 
 
 ## Dev
 **techwriting**
@@ -318,4 +338,5 @@
 * Smart art diagrams , Format painter , Eyedropper - Color Picker
 * Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
 * Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
+
 
