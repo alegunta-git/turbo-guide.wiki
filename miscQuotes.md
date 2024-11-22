@@ -33,12 +33,15 @@
 **GTD**
 * use bullet journal , Templates for repeatable stuff , Checklist Review
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
-
-**GTD Gurus**
 * GTD David Allen
 * Time management inside out( Julie Morgenstern ) : https://youtu.be/0f7eSoUPjGc?si=_oGkOvXWQEkR0wOL
-* Tiago
-* Bujo
+* GTD Gurus : Hyrum Smith , Charles Givens , GTD Allen , BASB Tiago Forte , Julie Morgenstern
+* [yt How To Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+* [How to organize documents easily in malayalam](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=12)
+* [Simplify Your Space - YouTube](https://www.youtube.com/@SimplifyYourSpace/playlists)
+* [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting-started/flying-lessons/routines/#google_vignette)
+* [7 Japanese Concepts For Self-Improvement](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
+* [7 Years of Learning in 10 Minutes: PRODUCTIVITY secrets - YouTube](https://www.youtube.com/watch?v=eOUcRYHukwk)
 
 
 **Tips**
