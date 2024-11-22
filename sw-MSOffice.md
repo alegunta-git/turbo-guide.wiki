@@ -1,9 +1,65 @@
-## MS office
+## MS Project
 **ms project**
 * [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+**topcis**
+* Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
+* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
+* View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
 
+## MS onenote
+**MS Onenote topics**
+* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
+* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
+* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
+* Views , page setup , zoom , window , Table 
+* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
+* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
+
+
+## MS Outlook
 **ms outlook**
 * [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
+
+**topics**
+* Basics : Email account , QAT , Ribbon 
+* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
+* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
+* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
+* Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
+
+
+## MS Excel
+**Finance Modeling**
+* [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
+* [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
+* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
+* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
+* [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
+* [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
+* [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
+* [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
+* [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
+* [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
+
+
+## MS Word
+**topics**
+* Word Object Model :  Application - Document - Selection - Range - Bookmark
+* Basics
+> * Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
+> * Format text and para - Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower ,line & para spacing , borders & shading , styles A , find and replace formats , Clear All Formatting , 3 column format , Highlighting Tips
+> * Select , Copy and Paste Text in word document - word , para , page , Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
+> * Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
+> * Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
+> * custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
+> * pictures - crop and resize image , adjust image settings , text wrapping , screen capture 
+* Advanced
+> * Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
+> * page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer , Borders - Page and Table
+> * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents , Styles(APA , Chicago) , spelling grammar , readability stats , word count 
+> * Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
+> * **Templates - text replacement , create templates , quick parts - blocks , auto text** , Macros ,TOC Indexes
+> * **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
 
 **ms word links**
 * [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4)
@@ -31,6 +87,20 @@
 * [MS Word Standard Page Setup for Project, Seminar, Thesis, Assignment - YouTube](https://www.youtube.com/watch?v=XiOzTTXB9kk&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=13)
 * [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=7)
 * [Affordance Comparison: Microsoft OneNote and Google Keep - YouTube](https://www.youtube.com/watch?v=D3MM1kjyCx0)
+
+## MS Powerpoint
+**topics** 
+* Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
+* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
+* Align Middle Top Bottom , Distribute Horizontally Vertically
+* Control M = New Slide , Right Click Layout(pictures , title slide , tables , chart), Photos Layout resize
+* Custom Design Templates - slide masters title master , logo , custom bullet points
+* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
+* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes 
+* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
+* Smart art diagrams , Format painter , Eyedropper - Color Picker
+* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
+* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
 
 **ppt basics**
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
@@ -61,17 +131,6 @@ v=yHHm59NplJM&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=4)
 * [4 PowerPoint Tricks You Don't Know - YouTube](https://www.youtube.com/watch?v=05OW0Ce8rT8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
 * [Webinar: Time-Saving PowerPoint Hacks You Need to Know - YouTube](https://www.youtube.com/watch?v=SvHv2euLP6c&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=33)
 
-**Finance Modeling**
-* [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
-* [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
-* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
-* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
-* [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
-* [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
-* [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
-* [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
-* [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
-* [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
 
 **yt consultant deck**
 * [10 BEST PRACTICES for Investment Banking Analysts | Investment Banking Excel Shortcuts - YouTube](https://www.youtube.com/watch?v=YHu3nZgaAnE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
