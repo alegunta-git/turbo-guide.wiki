@@ -1,0 +1,143 @@
+## Algorithms
+**Cheatsheet**
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+
+## Dev Interview
+**Leetcode Patterns**
+* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
+* [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
+* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
+* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
+
+**Int Qs**
+* [G Intvw](https://www.educative.io/blog/google-coding-interview)
+* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
+
+## Dev Int Topics
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* OOP Lang ( C++ Java )
+* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
+* Database (SQL) , Scripting (Python) 
+* Text editor (VIM ,NP++) 
+* IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) 
+* Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Integration : Cloud  Native Patterns , EAI
+* Devops patterns , SRE , Scalability , Cybersecurity
+
+**Computer Sci Subjects**
+* DSA , Design , OOAD 
+* DBMS , DWBI , Data Mining 
+* AI , ML , NLP
+* OS(unix Internals) , Networking
+* Stats , Probability
+
+**Dev interview Topics**
+* DSA : Whiteboard Coding , O(n) notation 
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+* Coding Guidelines , Pull Request Code review comments 
+* Solve Leetcode problems
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
+
+**Interview Prep**
+* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 
+* OS : 1-15 
+* DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* Video :  CLRS videos , Sicp , dsa narendra garg
+
+**Top 20 Coding Patterns**
+* Two Pointers , Island (Matrix Traversal) , Fast & Slow Pointers 
+* Sliding Window , Merge Intervals , Cyclic Sort
+* In-place Reversal LL , Tree Breadth First Search , Tree Depth First Search 
+* Two Heaps , Subsets , Modified Binary Search 
+* Bitwise XOR , Top 'K' Elements , K-way Merge
+* Topological Sort , Trie , Backtracking
+* Monotonic Stack , 0/1 Knapsack (DP)
+
+## Data Structures and Algorithms 
+**Linear Data Structures**
+* Arrays 
+* Strings 
+* ADT : Stack , Queue 
+* LL Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
+* Hash Table ( collision mitigation )
+* Linked Hash Map
+
+**Non Linear Data Structures**
+* Trees ( binary search tree , Red Black ) 
+* Traversal (inorder/preorder/postorder) 
+* Tries (prefix-tree searches )
+* Directed / Weighted Graphs 
+* Heap 
+
+**Algorithms**
+* Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
+* Sorting 
+  * Bubble , Selection ,  Insertion
+  * Merge , Shell , Heapsort , Radix Sort , comparison and non-comparison sorting
+* Search
+  * Linear , Binary , Interpolation 
+  * Sublist Search , Fibonacci Search
+* Graphs
+  * undirected , directed 
+  * BFS , DFS
+  * Social network analysis , NW analysis
+
+## Data mining Algoirthms
+* Apriori 
+* Gradient boosting algorithm and AdaBoosting algorithm
+* EM /  C4.5  / CART - Classification and Regression Trees 
+* K-means /  kNN- K Nearest Neighbor 
+* Naive Bayes 
+* PageRank 
+* SVM Support Vector machines 
+* Linear Prog (capacity planning) 
+
+## Machine Learning Algorithms
+* Linear regression 
+* Logistic regression 
+* Decision tree , classifiers
+* Random forest algorithm
+* Dimensionality reduction algorithms 
+* Unsupervised learning ,  Supervised learning
+* Clustering , euclidean/manhattan/cosine/k-means 
+* hierarchial c , Neural network (ANN)
+* PAC Principal component analysis , Association rules (market basket) 
+* SVM , NLP (Sentiment analysis) , 
+* Streaming , Data compression(huffman) 
+
+## Recommender Systems
+* Collaborative filtering
+* Content based filtering
+* Matrix factorization
+* Ranking and learning to rank
+
+**geeksforgeeks**
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
+* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
