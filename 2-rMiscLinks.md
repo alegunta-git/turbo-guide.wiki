@@ -159,63 +159,7 @@
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
 
-## Blogs
-**Agile Blogs**
-* [XP123](https://xp123.com/articles/)
-* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
-* [AgileJazz](https://agilejazz.blogspot.com/)
-* [Agile coaching](https://www.responsiveagilecoaching.com/)
 
-**PDM Blogs**
-* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
-* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
-* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
-* [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
-* [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* [MgrClub](https://www.managersclub.com/rich-archbold/)
-
-**PM Blogs**
-* PMBOK
-* Estimation : TBD 
-* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
-* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
-* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
-* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
-* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
-* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-* [PM Role](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
-* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-* [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
-* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
-* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
-* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-
-**SME blogs**
-* manish chokani
-* louis yamada
-* Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
-* [howards flashreport](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
-* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
-* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
-* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [economist chart of day](https://www.economist.com/graphic-detail)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
 
 ## yt Howto
@@ -283,60 +227,4 @@
 * https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
 * [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 * https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-
-## MS office
-## MS Onenote
-**MS Onenote topics**
-* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
-* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
-* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
-* Views , page setup , zoom , window , Table 
-* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
-* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
-
-## MS Project
-* Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
-* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
-* View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
-
-## MS Outlook
-**MS Outlook**
-* Basics : Email account , QAT , Ribbon 
-* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
-* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
-* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
-* Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
-
-## MS Word
-* Word Object Model :  Application - Document - Selection - Range - Bookmark
-* Basics
-> * Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
-> * Format text and para - Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower ,line & para spacing , borders & shading , styles A , find and replace formats , Clear All Formatting , 3 column format , Highlighting Tips
-> * Select , Copy and Paste Text in word document - word , para , page , Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
-> * Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
-> * Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
-> * custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
-> * pictures - crop and resize image , adjust image settings , text wrapping , screen capture 
-* Advanced
-> * Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
-> * page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer , Borders - Page and Table
-> * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents , Styles(APA , Chicago) , spelling grammar , readability stats , word count 
-> * Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
-> * **Templates - text replacement , create templates , quick parts - blocks , auto text** , Macros ,TOC Indexes
-> * **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
-
-## MS PPT
-**MS Powerpoint** 
-* Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
-* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
-* Align Middle Top Bottom , Distribute Horizontally Vertically
-* Control M = New Slide , Right Click Layout(pictures , title slide , tables , chart), Photos Layout resize
-* Custom Design Templates - slide masters title master , logo , custom bullet points
-* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
-* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes 
-* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
-* Smart art diagrams , Format painter , Eyedropper - Color Picker
-* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
-* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
-
 
