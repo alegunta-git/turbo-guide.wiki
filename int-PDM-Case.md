@@ -1,3 +1,17 @@
+## PDM 
+**PDM Tech Topics**
+* Patterns : UI Patterns , DB models
+* FE : HTML ,CSS
+* API : HTTP , JSON , REST , API 
+* Prog Tools : SQL , Python 
+* Tools : NP++ , chromedev , g analytics , ecomm tools
+
+**PDM Handson**
+* Amazon : Press Release , FAQ 
+* UX : UX , IA , Wireframes
+* Tools : Prd Roadmap , Prd Spec
+* Users : U Persona , user journey
+
 ## Amazon Press release
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 * [Google PR](https://blog.google/)
