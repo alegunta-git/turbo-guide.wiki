@@ -1,3 +1,10 @@
+**MS Windows Applications**
+* Core MS ofc : **Onenote** ,  **Powerpoint** , **Excel**  , Word       
+* Others MS ofc: Outlook , MS Project , MS Visio                         
+* Utils 1 : File explorer , MS paint ,MS Photo ,  **Adobe Reader**  
+* Utils2 : notepad++ ,  7 zip , snipit , greenshot                 
+* OS: Win 10 ,Win 11                                          
+
 ## Windows Explorer
 * [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
 * [Navigating with Windows 7 Address Bar - YouTube](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=4)
