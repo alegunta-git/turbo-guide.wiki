@@ -1,6 +1,7 @@
 ## UPSC 
 **UPSC Notes**
 * [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
+* yt notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
 * [git upsc](https://github.com/utsingh/upsc)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
