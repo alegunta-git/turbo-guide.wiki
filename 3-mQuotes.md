@@ -2,7 +2,7 @@
 * Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
 
 ## Apple & SteveJobs
-* Moola Mantray of Apple : **Simplify , Simplify , Simplify** ( 1.Simplify 2.Focus 3.Relentless in execution)
+1. Moola Mantray of Apple : **Simplify , Simplify , Simplify** ( 1.Simplify 2.Focus 3.Relentless in execution)
 1. 'Good artists copy, great artists steal.'
 1. Product Line review ,Eliminate excess Prd lines (70%), Find stuff not to do , Cross off Low ROI prj from List
 1. Launch events(choreograph, backup) -> Direct Responsible Individual ,Long List of Checklist (OEM/Product rollout)
