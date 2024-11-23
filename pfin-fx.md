@@ -1,5 +1,6 @@
-**Fin Calc**
 * [xls TVM](https://www.youtube.com/watch?v=TDpuYH7d7Nc)
+
+**Fin Calc**
 * https://www.icicidirect.com/calculators
 * https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
 * https://cleartax.in/s/future-value-calculator
@@ -8,25 +9,25 @@
 * http://emicalculator.net/loan-calculator/#
 * https://groww.in/calculators
 
-**Investments**
+**Investment Products**
+* Planning ; Tax Planning , Investment Planning , Estate Planning , Sample Will
 * Emergency Fund : 6m expenses
 * Insurance : Life Ins , Term plan  ,  Health , 2w/4w , House , Travel 
 * Debt : RD , FD , PPF , EPF , POMIS , NSC/Bonds
 * Equity : Stocks , Mutual Fund(SIP) , ELSS,
 * Gold : Jewelry , Bar , ETF
 * Real Estate : House , Plot , Commercial , Antiques , House 
-* Planning ; Tax Planning , Investment Planning , Estate Planning , Sample Will
 
 **Simple Portfolio**
-* Goals  : A long term view of the Financial Goals , Retirement Plan
-* Banks Accounts : 1-2 Bank Accounts , 1-2 FD/RD for short term goals
-* Insurance : 1-2 term plans (Life insurance) , 1 health insurance policy
-* PPF : EPF /PPF  Account / SA / Gratuity – 1
-* Mutual Funds : MF 3-4 equity funds / Index Fund - SIP , FMP 2-3 
+* Goals : Long term view Financial Goals , Retirement Plan
+* Bank A/c : 1-2 Bank A/c , 1-2 FD/RD short term goals
+* Insurance : 1-2 term plans (Life ins), 1 health insurance policy
+* PPF : EPF/PPF/SA/Gratuity – 1
+* MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 
 * Stocks : Stocks 10-20 
 * Others : 1-2 credit cards 
-* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD)
-* Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
+
+* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 
 **M Chauhan – FinancePlanning**
 * Clean up Other Investments , Organize Finance Life
@@ -79,8 +80,8 @@
 * 15 15 15 , Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
 
 **Stocks**
-* Stocks  : Track nifty idx daily basis , 60/40 investment , 40% index changes 3%
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+* Stocks  : Track nifty idx daily basis , 60/40 investment , 40% index changes 3%
 
 
 
