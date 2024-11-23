@@ -14,7 +14,9 @@
 * https://github.com/ashishps1
 
 ## Bytebytego
-* bytebytegoscalability : https://www.youtube.com/watch?v=EWS_CIxttVw&list=WL&index=17&pp=gAQBiAQB
+* Scalability : https://www.youtube.com/watch?v=EWS_CIxttVw&list=WL&index=17&pp=gAQBiAQB
+* Release Mobile Apps :https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5
+
 
 ## System Design
 **Scalability**
