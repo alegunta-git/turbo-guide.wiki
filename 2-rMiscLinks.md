@@ -26,16 +26,32 @@
 * [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
 
 
-
-
-**AWS**
-* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [AWS framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-* bytebytegoscalability : https://www.youtube.com/watch?v=EWS_CIxttVw&list=WL&index=17&pp=gAQBiAQB
+## scrub this
+**git links**
+* ibexsoft startup tools list : https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* moparisthebest : https://github.com/moparisthebest
+* web dev res : https://github.com/markodenic/web-development-resources
+* wh api std : https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+* rest-api-books : https://github.com/tdonker/REST-API-books
+* 20 BE prj : https://roadmap.sh/backend/project-ideas
+* kps sd : https://github.com/karanpratapsingh/system-design
+* sd res : https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* sd 101 : https://github.com/ByteByteGoHq/system-design-101
+* dev roadmap :https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* web dev m : https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* dev handbook : https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* prj guidelines : https://github.com/elsewhencode/project-guidelines
+* upsc : https://github.com/utsingh/upsc
+* awesome : https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* algo cheatsheet : https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* dev interview guide : https://github.com/ryanoasis/dev-interview-study-guide
+* [github Awesome Devops](https://github.com/wmariuss/awesome-devops)
+* [gh Ansible Playbook](https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master)
+* [github awesomeagile](https://github.com/lorabv/awesome-agile)
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
 
 
 ## Devsites
