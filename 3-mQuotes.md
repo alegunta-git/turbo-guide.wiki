@@ -10,7 +10,7 @@
 1. 2 by 2 matrix to prioritize Prd development
 1. Ask MS "Need Help" , Simple Deal , "these are the things we care about" 
 1. Decide what NOT to do is as imp as what to do (Companies/Products)
-1. Tim Cook : Ask new dist cut Inventory 75% , Min Suppliers 100 to 24 , Closed 10/19 warehouse , reduced inventory of 2 months, Cut Product Dev process from 4 mon to 2 mon (Save money) 
+1. Tim Cook : Ask dist cut Invry 75% , Min Supplrs 100/24 , Closed 10/19 warehouse , reduced invry 2 months, Cut Prd Dev  4/2 mon (Save money) 
 1. Emp retreat : top 100 to 10 , write 100 , cross out 7 , ONLY Do Three
 
 ## Quotes
@@ -31,12 +31,10 @@
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
 * Dont over engineer , Reduce operational burden 
 
-
 ## Business 
 * John doerr : Okr , measure what matters , Ideas are easy , execution is EVERYTHING
 - Read FLASH REPORT (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
-- Reduce cycle time , Cut down inventory , min no of suppliers and hand offs , 
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+- Reduce cycle time , Cut down inventory , min no of suppliers and hand offs
 - Amazon Working Backwards : Write Press Release (feature/benefits), FAQ , Define Customer Exp(Mockup ,Usecase) , 6p Narratives to SLT
 - ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
 * G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
@@ -105,6 +103,7 @@
 
 **Finance Gurus**
 * [Fin Formulas index](https://financeformulas.net/index.html)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 * [Mental Models Farnham ](https://fs.blog/mental-models/)
