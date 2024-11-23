@@ -4,6 +4,11 @@
 * Utils 1 : File explorer , MS paint ,MS Photo ,  **Adobe Reader**  
 * Utils2 : notepad++ ,  7 zip , snipit , greenshot                 
 * OS: Win 10 ,Win 11                                          
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+
 
 **Top Apps**
 * Browser : Chrome , Edge 
