@@ -78,3 +78,53 @@ Welcome to the turbo-guide wiki!
 * [image to text](https://www.onlineocr.net/)
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
+
+
+**Flash report**
+| KFA         | Activities                            | Metrics                                   |
+|-------------|---------------------------------------|-------------------------------------------|
+| P Finance   | fin Tasks , reading list , calculator | IE , AL , Investment tracker , ratios     |
+| Tasks       | g keep , notes , Todos List           | Flash (Monthly tasks) , Weekly Review GTD |
+| Reading     | R1to7 , pfin reading                  | Highlights, Revision                      |
+| Office work | Tasks , collate docs                  | 90d OKR's , w/e review                    |
+| Office KFA  | Prj Delivery , Process Imp , KM Wikis , Collaboration Peers  | Sal , W/L balance , growth , learnings |
+
+**P Finance**
+| EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
+|--------|------------------|-----------|----------------------|-----------------|-----------------|
+| E Fund | Life Insurance   | FD/RD     | MF SIP (Debt/equity) | Real estate     | Investment Plan |
+|        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
+|        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
+
+**SDLC**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
+|               | User Story   | BE                 | System design | Test scenarios  |        |
+|               | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
+
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
+
+**To learn**
+* PM : WBS , Project Schedule , Fin Modeling
+* Consultant : Issue tree , Mckinsey deck
+* PDM : Roadmap , FAQ
+
+**CRF**
+* C: skillset , i/w , JS 
+* R : Pujas , Hols , Tvl Plan 
+* F : i/e , a/l , investment 
+* H Imp : EPC , PCB 
+* H : walk , BLSD 
+* Tasks : Tracker , Tickler 
