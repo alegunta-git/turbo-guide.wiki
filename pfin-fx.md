@@ -1,5 +1,3 @@
-* [xls TVM](https://www.youtube.com/watch?v=TDpuYH7d7Nc)
-
 **Fin Calc**
 * https://www.icicidirect.com/calculators
 * https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
