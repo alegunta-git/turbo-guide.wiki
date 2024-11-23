@@ -92,3 +92,69 @@
 * https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
+
+## BSA Topics
+* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
+* Knowledge of Req patterns , Interfaces , Data modeling
+* Use cases , User Stories , User Guides , Diagrams ,
+* Cert : BABOK
+
+**RML Patterns**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
+
+**22 Visual models BSA**
+* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* Activity Diagram , Business Domain Model , Scope Model 
+* Data Flow , Data model ,Use Case , UI Wireframe
+* Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context 
+* Evaluation Criteria , Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Process Flow ,  Process Improvement Progress Report 
+* Navigation Map , Org Chart , Performance Report 
+
+**IT Svc Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom
+* Manufacturing , FMCG , Supply Chain , Retail 
+* Travel , Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education , Consumer Govt 
+
+## Agile Topics
+**Agile** 
+* Agile : CSM , CSPO , SAFE                 
+* JIRA :  basics , jql , admin              
+* Devops :github , maven , jenkins , docker
+* Release Plan , MVP , MMF 
+* User Story Mapping : Themes - Features - Epics - User Stories - Tasks
+* Grooming : Backlog grooming (Product/Sprint) , User Stories (INVEST/Acceptance Criteria) ,
+* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up 
+* Sprint Retro : www/wci,Mad Sad Glad , radial graph
+* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
+* Process :  Kanban , Lean , LESS ,SAFE  
+* Agile/SAFE glossary  , Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment 
+* Technical Debt  ,TDD , BDD , FDD 
+* Cert exam : CSM Qs, CSPO qs, SAFE Qs 
+
+**Devops , CICD**
+* CICD , CICD Cheat sheet , Devops patterns , AWS,  DASA Cert
+* Tools:maven jenkins github docker kubernetes ansible 
+* Env  : Dev/Test , Dev/QA/Prod Environment
+* SCM : Github , Git 
+* Build : Maven  , Jenkins
+* ALM : JIRA , TFS
+* Unit Testing : Junit 
+* Test Automation  : Selenium , Playwright , Katalon
+* Code Configuration : Chef , Puppet , Ansible
+* Container : Docker
+* Orchestration : Kubernetes
+* Monitoring : Nagios
+* End to end tracing : New relic
+
+
