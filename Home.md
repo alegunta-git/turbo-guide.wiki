@@ -4,15 +4,6 @@ Welcome to the turbo-guide wiki!
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 
-**Press release**
-* pib press releases:https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-
-**Editorial Analysis**
-* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [IE explained](https://indianexpress.com/section/explained/)
-* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
 **News**
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
@@ -87,10 +78,3 @@ Welcome to the turbo-guide wiki!
 * [image to text](https://www.onlineocr.net/)
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
-
-**Social and IM**
-* Instagram
-* Pinterest
-* Facebook
-* Whatsapp
-* Telegram
