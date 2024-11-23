@@ -28,7 +28,7 @@
 * https://github.com/wmariuss/awesome-devops
 * https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
 * https://github.com/lorabv/awesome-agile
-**resources**
+* Resources
 * https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
 * https://roadmap.sh/backend/project-ideas
 * https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
@@ -37,7 +37,13 @@
 * https://github.com/elsewhencode/project-guidelines
 * https://github.com/sindresorhus/awesome?tab=readme-ov-file
 * https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
-
+* Tutorial
+* add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
+* https://tylerthetech.com/github-search-tips/
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
+* git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
+* git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
 
 
 ## System Design
