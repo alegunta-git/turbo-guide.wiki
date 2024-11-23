@@ -1,12 +1,3 @@
-## Topics
-**P Finance**
-| EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
-|--------|------------------|-----------|----------------------|-----------------|-----------------|
-| E Fund | Life Insurance   | FD/RD     | MF SIP (Debt/equity) | Real estate     | Investment Plan |
-|        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
-|        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
-
-
 **Fin Calc**
 * [xls TVM](https://www.youtube.com/watch?v=TDpuYH7d7Nc)
 * https://www.icicidirect.com/calculators
