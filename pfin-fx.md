@@ -44,7 +44,7 @@
 **Ratios**
 * Income , Expense , Asset , Liability  |  Income - Expense = Cash Flow |  Assets - Debts = Net Worth
 * Savings Ratio = Savings / Gross Income , target 20% savings rate,
-* Debt to income ratio : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
+* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
 * Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
 * Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
 * Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
