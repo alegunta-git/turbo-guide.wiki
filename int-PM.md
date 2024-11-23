@@ -118,4 +118,13 @@
 * Code : Design patterns , PR review comments 
 * BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
 
-
+**Job Search** 
+* top companies to work for in 2022  
+* Interview Questions , oracle sql queries OR Examples for interviews 
+* abc jobs site:glassdoor.com
+* site:linkedin.com "founder we're hiring" 
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
+* developer profile summary examples linkedin 
+* site:glassdoor.com Java Developer interview questions 
+* resume tips intext:summary 
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
