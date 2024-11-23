@@ -1,24 +1,3 @@
-**yt cse links**
-* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
-* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
-* w (wikipedia) firefly ( add w as keyword to search)
-* [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
-* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
-* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
-
-
-**ddg bangs tutorial**
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
-* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
-* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs... - YouTube](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
-* [DuckDuckGo Search Engine: Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
-* [DuckDuckGo Instant Answer IT Tools and Reference Search How To - YouTube](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-* [DuckDuckGo Search Engine Features, Tips and Tricks in Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
-
 
 ## 101 blog titles
 * 100 most popular cross-platform free software , List of Resources for
@@ -206,6 +185,28 @@
 * Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
 * Jobs : !li linkedin  , indeed !jobs software engineer 
 
+**yt cse links**
+* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* w (wikipedia) firefly ( add w as keyword to search)
+* [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
+
+
+**ddg bangs tutorial**
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
+* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
+* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs... - YouTube](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
+* [DuckDuckGo Search Engine: Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
+* [DuckDuckGo Instant Answer IT Tools and Reference Search How To - YouTube](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+* [DuckDuckGo Search Engine Features, Tips and Tricks in Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
+
+
 
 ## Keywords
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
@@ -293,4 +294,25 @@
 * [I'm Dan Russell, GRE, and This Is How I Work](https://lifehacker.com/im-dan-russell-google-research-scientist-and-this-is-1450690468)
 * [4 Crucial Things “Average Users”](https://www.fastcompany.com/3004069/google-researcher-reveals-4-crucial-things-average-users-should-know-dont)
 * [Elon University](https://www.elon.edu/u/news/2014/03/11/google-expert-gives-tips-on-internet-searching/)
+
+
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| youtube    | playlists , music       |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| G Docs     | Sheets , Slides , sites        |
+| G Calendar | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     | Canned responses , star , labels , filters              |
+| G Search   | SEO Queries , Custom Search Engines                     |
+| edu        | G Books , G Scholar , good reads recommendations    |
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics , G Lens                           |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
+
 
