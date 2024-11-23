@@ -97,6 +97,7 @@
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
 * [7 Years of Learning in 10 Minutes: PRODUCTIVITY secrets - YouTube](https://www.youtube.com/watch?v=eOUcRYHukwk)
 * [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
+* [bujo guide](https://youtu.be/DRt8j7H1GvE?si=urSpgB2tKbHMWILW)
 
 ## How to Get Organized
 * PEEP(Place for everything , everything has its own place) -> Don’t search things twice , When in Doubt Minimize/Throw out
