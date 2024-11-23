@@ -30,6 +30,13 @@ Welcome to the turbo-guide wiki!
 * [wolfram alpha](https://www.wolframalpha.com/)
 * https://www.reddit.com/?rdt=35665
 
+
+**MOOC**
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+
+
 **Book Search**
 * book summary good to great
 * amazon books best sellers 2024
