@@ -1,5 +1,9 @@
 ## LIG 
 * Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+
 
 ## Apple & SteveJobs
 1. Moola Mantray of Apple : **Simplify , Simplify , Simplify** 
@@ -60,6 +64,13 @@
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
 * Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
 * UPSC Prep : Follow syllabus , Refer pyq 5 yrs , Dont pile up books fomo , Read newspaper editorials , Writing practice
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
+* [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+
 
 ## GTD 
 * GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
@@ -67,11 +78,13 @@
 * use bullet journal , Templates for repeatable stuff , Checklist Review
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
 * [7 Years of Learning in 10 Minutes: PRODUCTIVITY secrets - YouTube](https://www.youtube.com/watch?v=eOUcRYHukwk)
+* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
 
 ## How to Get Organized
 * PEEP(Place for everything , everything has its own place) -> Don’t search things twice , When in Doubt Minimize/Throw out
 * Search Information/Things : (1) LATCH principle (2) Organize for Findability (3) Easy Accessibility
 * [yt How To Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+* [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
 * [How to organize documents easily in malayalam](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=12)
 * [Simplify Your Space - YouTube](https://www.youtube.com/@SimplifyYourSpace/playlists)
 * [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting-started/flying-lessons/routines/#google_vignette)
