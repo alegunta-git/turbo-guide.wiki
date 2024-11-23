@@ -9,7 +9,7 @@
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
 * [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
 * [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
-* [howards flashreport](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
+* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
 * [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
 * [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
