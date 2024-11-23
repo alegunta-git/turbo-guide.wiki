@@ -1,3 +1,47 @@
+## DDG Bangs examples
+* Google search: Google !g ostechnix ,Bing (!b hadoop)
+* Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
+* Google Image : !gi flowers hadoop
+* Google Map : !gmap Delhi , !m orlando 
+* Youtube Video search :  !yt dennis ritchie  , !yt cat videos
+* Images Instagram (!ig) , Pinterest(!p) , 
+* Amazon USA : !a books  , !a iPhone 15 cases 
+* Amazon india , !ain
+* Amazon Books !books the ascent of money 
+* Kindle !kindle the ascent of money
+* Good Reads !goodreads
+* Google Scholar !gsc , 
+* Wikipedia Search  : !w linux  , !w pizza
+* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers
+* Quora !q , Medium !medium 
+* Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
+* !gh github 
+* !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
+* !hno hackernoon , !techradar 
+* Movies : netflix !nf , IMDB !imdb
+* Travel : !ta trip advisor  , !expedia , 
+* !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
+* Study : Khan Academy  !ka algebra  , MIT !mitocw algebra , !ted , !udemy
+* Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
+* Blogspot !blogspot , Slideshare !slideshare 
+* Jobs : !li linkedin  , indeed !jobs software engineer 
+* Facebook (!fb) , Twitter(!tw) 
+* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
+* Search for bangs : !bang 
+* news ios 15 , password 8 , 5 para lorem , **windows cheatsheet** ,video easy recipes , life quotes
+* best hero in mission impossible !g !w !imdb 
+
+
+**ddg bangs tutorial**
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
+* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
+* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs... - YouTube](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
+* [DuckDuckGo Search Engine: Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
+* [DuckDuckGo Instant Answer IT Tools and Reference Search How To - YouTube](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+* [DuckDuckGo Search Engine Features, Tips and Tricks in Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
 
 ## 101 blog titles
 * 100 most popular cross-platform free software , List of Resources for
@@ -82,17 +126,6 @@
 * "artificial intelligence" site:edu syllabus ,site:in 
 * bay area resource for teachers , model airplanes how-to , diy 
 
-**BSA**
-* Payroll processing systems (vb/java/documentation) 
-* payroll processing features , Top 10 payroll processing systems 
-* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
-* customer registration form ,  java ui , mainframe systems screen
-* meta data/web service example / wireframe tutorial
-* mobile banking , mobile banking products , oss
-* aml comliance / aml system requirements /aml functionality /aml transaction monitoring / credit appraisal
-* anti fraud system for banks , anti money laundering 
-* healthcare regulations in us
-
 **Dev SME**
 * Java tutorial (not learn Java) , Try Java course 
 * Cyber security jobs LinkedIn , Check JD -> Search ethical hacking course udemy , check out syllabus 
@@ -122,16 +155,6 @@
 * filetype:py regression site:github.com
 * hello world program filetype:py  
 
-**Job Search** 
-* top companies to work for in 2022  
-* abc jobs site:glassdoor.com
-* resume tips intext:summary 
-* site:linkedin.com "founder we're hiring" 
-* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
-* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
-* developer profile summary examples linkedin 
-* site:glassdoor.com Java Developer interview questions 
-* Interview Questions , oracle sql queries OR Examples for interviews 
 
 **SERP**
 * Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
@@ -157,33 +180,7 @@
 * how many cat breeds are there
 * outlook tips/ tricks ( Videos / ALL)
 
-**DDG Bangs examples** 
-* best hero in mission impossible !g !w !imdb 
-* Search for bangs : !bang , news ios 15 , password 8 , 5 para lorem 
-* windows cheatsheet ,video easy recipes , life quotes
-* Amazon USA : !a books  , !a iPhone 15 cases , amazon indiaa , !ain
-* Amazon Books !books the ascent of money , Kindle !kindle the ascent of money
-* Good Reads !goodreads
-* Google search: Google !g ostechnix , Google Scholar !gsc , Bing (!b hadoop)
-* Google Map : !gmap Delhi , !m orlando 
-* Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
-* Images Instagram (!ig) , Pinterest(!p) , 
-* Youtube Video search :  !yt dennis ritchie  , !yt cat videos
-* Google Image : !gi flowers hadoop
-* Wikipedia Search  : !w linux  , !w pizza
-* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers
-* Quora !q , Medium !medium , Blogspot !blogspot , Slideshare !slideshare 
-* Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
-* Facebook (!fb) , Twitter(!tw) 
-* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
-* Dev Sites : !gh github , !so stackoverflow , stachexchange !sx tuple object is not callable ,  !sx java pointers 
-* !hno hackernoon , !techradar 
-* Movies : netflix !nf , IMDB !imdb
-* Travel : !ta trip advisor  , !expedia , 
-* !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
-* Study : Khan Academy  !ka algebra  , MIT !mitocw algebra , !ted , !udemy
-* Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
-* Jobs : !li linkedin  , indeed !jobs software engineer 
+
 
 **yt cse links**
 * [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
@@ -194,17 +191,6 @@
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 * [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
 
-
-**ddg bangs tutorial**
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
-* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
-* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs... - YouTube](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
-* [DuckDuckGo Search Engine: Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
-* [DuckDuckGo Instant Answer IT Tools and Reference Search How To - YouTube](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-* [DuckDuckGo Search Engine Features, Tips and Tricks in Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
 
 
 
@@ -292,7 +278,6 @@
 * [SearchReSearch](https://searchresearch1.blogspot.com/)
 * [Dan Russell's Home Page & Site](https://sites.google.com/site/dmrussell/?pli=1)
 * [I'm Dan Russell, GRE, and This Is How I Work](https://lifehacker.com/im-dan-russell-google-research-scientist-and-this-is-1450690468)
-* [4 Crucial Things “Average Users”](https://www.fastcompany.com/3004069/google-researcher-reveals-4-crucial-things-average-users-should-know-dont)
 * [Elon University](https://www.elon.edu/u/news/2014/03/11/google-expert-gives-tips-on-internet-searching/)
 
 
