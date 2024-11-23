@@ -1,24 +1,4 @@
-
-
-
-
-
-**jobs**
-* [naukri](https://www.naukri.com/)
-* [linkedin](https://www.linkedin.com/login)
-* [it jobs](https://www.itjobswatch.co.uk/)
-
-**Gov Sites**
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-* [gov voter](https://electoralsearch.eci.gov.in/)
-
-**tools**
-* [table-magic](https://stevecat.net/table-magic/#)
-* [csv to column](https://convert.town/comma-separated-list-to-column)
-* [image to text](https://www.onlineocr.net/)
-* [textise](https://www.textise.net/)
-* [alt sw](https://alternative.me/)
-
+## WebSites
 **Google**
 * [YouTube](http://www.youtube.com/results?search_query=android)
 * [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
@@ -36,8 +16,39 @@
 * https://www.croma.com/
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
+**Book Summaries**
+* https://srinathramakrishnan.wordpress.com/
+* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
+* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
+* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
+* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
+* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
-## scrub this
+**Syllabus**
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
+* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
+
+**CSE Text Books**
+* [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
+* [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
+* [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
+* [OS](https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf)
+* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
+
+**Suggested reading**
+* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+* [70 dev books](https://learntocodewith.me/posts/programming-books/)
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
+* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
+* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
+* [bk Investing](https://groww.in/blog/best-books-investing)
+* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+
+## github links
 **git links**
 * ibexsoft startup tools list : https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
 * moparisthebest : https://github.com/moparisthebest
@@ -169,46 +180,12 @@
 
 
 
-## Books
-**Syllabus**
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-
-**Book Summaries**
-* https://srinathramakrishnan.wordpress.com/
-* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
-* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
-* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
-
-**CSE Text Books**
-* [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
-* [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
-* [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
-* [OS](https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf)
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
-
-**Suggested reading**
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [70 dev books](https://learntocodewith.me/posts/programming-books/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [bk Investing](https://groww.in/blog/best-books-investing)
-* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-
-## wiki
-**wiki**
+## wiki data
 * https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
 * https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
 * https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
 * https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
-* [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 * https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
 
