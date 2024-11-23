@@ -45,6 +45,23 @@ Welcome to the turbo-guide wiki!
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 
+**jobs**
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
+* [it jobs](https://www.itjobswatch.co.uk/)
+
+**Gov Sites**
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* [gov voter](https://electoralsearch.eci.gov.in/)
+
+**tools**
+* [table-magic](https://stevecat.net/table-magic/#)
+* [csv to column](https://convert.town/comma-separated-list-to-column)
+* [image to text](https://www.onlineocr.net/)
+* [textise](https://www.textise.net/)
+* [alt sw](https://alternative.me/)
+
+
 
 **Flash report**
 | KFA         | Activities                            | Metrics                                   |
