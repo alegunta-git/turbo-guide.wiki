@@ -35,9 +35,7 @@
 ## Mobile
 **Mobile(IOS/Android)**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-* Android
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt bytebyte how mbl apps released](https://www.youtube.com/watch?v=RIX4ufelA58&list=WL&index=5)
 
 
 ## Front End 
@@ -87,5 +85,7 @@
 * Python code snippets
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 
+**Unix**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* taoup : http://www.catb.org/esr/writings/taoup/html/
