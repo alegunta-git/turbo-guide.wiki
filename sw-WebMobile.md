@@ -1,26 +1,59 @@
-**chatgpt**
+**Top Mobile apps**
+* WhatsApp, Facebook , Instagram , Messenger
+* WeChat , YouTube, Twitter , Spotify
+        
+**T20 web sites**
+* Search : Google , Video : Youtube
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* IM : Whatsapp , Telegram
+* Social : Facebook , Twitter , Tiktok 
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* Jobs :  Linkedin
+
+**Web Apps**
+* Web Search : Google , Bing , Duck Duck go                              
+* Video Search : Youtube                                                      
+* Image Search : Instagram , Pinterest                                        
+* Social Media : Facebook , Twitter , Tik Tok                                 
+* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
+* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
+* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
+* Jobs : Linked In , Indeed , Naukri                                  
+* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,             
+* Movie Search :  IMDB                                                        
+* Portal: Yahoo , MSN , Wordpress , Blogspot                           
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
+* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
+* Maps : G Maps                                                       
+* Storage : G Drive , Dropbox , Onedrive                                 
+* Email : Gmail ,Outlook , Omegle                                      
+* Products : Apple , Microsoft , Samsung , Oracle              
+
+## GSuite Help docs
+* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
+* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
+* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
+* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
+* [g sheets](https://support.google.com/a/users/answer/9282959)
+* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
+* [G Seo](https://developers.google.com/search/docs)
+* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
+* G Analytics
+
+## Apps Shortcut keys
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
+* [800+ g svc](https://www.youtube.com/watch?v=WRepw27cUMc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
+
+## Chatgpt
 * [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
 * https://timesofindia.indiatimes.com/education/web-stories/10-ai-tech-hacks-to-boost-your-college-performance/photostory/110944992.cms 
 * AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
 * Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
-
-## GSuite Help docs
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
-* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
-* [g sheets](https://support.google.com/a/users/answer/9282959)
-* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
-* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
-* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
-* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
-* [G Seo](https://developers.google.com/search/docs)
-* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
-* G Analytics
-* [800+ g svc](https://www.youtube.com/watch?v=WRepw27cUMc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
-
-## Apps Shortcut keys
 
 ## G Docs
 * [basic g sheet](https://www.youtube.com/watch?v=_UWPaPer1MY&list=WL&index=10&pp=gAQBiAQB)
