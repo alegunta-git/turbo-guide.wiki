@@ -502,3 +502,6 @@ v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
 * [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
 * [How to create multiple folder at once Using Excel and Batch file - YouTube](https://www.youtube.com/watch?v=ujvrWhDH7FM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
 * [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
+* VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
