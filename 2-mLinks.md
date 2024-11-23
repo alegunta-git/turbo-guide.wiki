@@ -102,6 +102,9 @@
 * [pdf highlight desklamp](https://desklamp.io/)
 * [Free for Dev](https://github.com/ripienaar/free-for-dev/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
 
 **Coding Boot camp**
 * Codecademy.com (free) , Codeschool.com ( 29$/mo) , teamtreehouse.com ( 25,45 ) bentobox.io
@@ -118,6 +121,23 @@
 * tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
 * tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+
+## Blogs
+**Agile Blogs**
+* [XP123](https://xp123.com/articles/)
+* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
+* [AgileJazz](https://agilejazz.blogspot.com/)
+* [Agile coaching](https://www.responsiveagilecoaching.com/)
+
+**PDM Blogs**
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* [MgrClub](https://www.managersclub.com/rich-archbold/)
+* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+* [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+
 
 ## wiki data
 * https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
