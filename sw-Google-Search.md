@@ -1,6 +1,7 @@
 ## DDG Bangs examples
 * G adv : iphone 15 Site: https://www.theverge.com
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
 * Google search: Google !g ostechnix ,Bing (!b hadoop)
 * Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
 * Google Image : !gi flowers hadoop
