@@ -3,6 +3,7 @@
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
 
 
 ## Apple & SteveJobs
@@ -70,7 +71,9 @@
 * [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
 * [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
 * [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
-
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
+* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
 
 ## GTD 
 * GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
