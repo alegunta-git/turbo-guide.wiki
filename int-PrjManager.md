@@ -1,11 +1,15 @@
 ## PM
-**PM**
+**Revision**
 * [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
 * [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+
+**Tech PM**
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+
+**PM**
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
 * [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
 
@@ -21,7 +25,6 @@
 * [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
 * [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 * [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
-
 
 **BSA**
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
@@ -87,4 +90,32 @@
 * [economist chart of day](https://www.economist.com/graphic-detail)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+
+
+**Project Management**
+* Budgets , SLT Funds Approval , HW and SW , Head count , 
+* Sponsor , Stakeholders , Team (Form Storm Norm , allocation and release)
+* Project Charter , Business Case , Objectives ,RFP , SOW 
+* Finance (Capex and Opex ) , NPV , IRR , 
+* Scope , WBS , Design , Estimations , Schedule ,  Project Plans ,
+* Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
+* Risk , Issues , Quality 
+* Communication , Weekly Status Report , Dashboard 
+* People : Skills , competency , Training , onboarding
+* Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
+* Process : CMM , Six Sigma , QMS/SOP documentation 
+* Tools : Excel , Onenote , MS Project , JIRA , Planview
+* Digital Marketing :  G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
+* Cert : PMP exam , PMBOK , Rita PMP
+* PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
+
+**Job Aids**
+* PM : Good Deck templates – Mckinsey BCG , WSR , Project financials , PM Anti Patterns
+* Reqs : Reqs Patterns , BSA Artifacts   Guidelines User Stories , use cases
+* QA : test cases , automation test suite 
+* SCM : Devops patterns  
+* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+* Code : Design patterns , PR review comments 
+* BE : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
+
 
