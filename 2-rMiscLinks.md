@@ -1,29 +1,40 @@
-## yt Clips
-* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
-* G adv : iphone 15 Site: https://www.theverge.com
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
-* [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
-* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
-* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
-* [book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
-* [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
-* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
-* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
-* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
-* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
-* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
-* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
-* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
-* [culture code things](https://culturedcode.com/things/features/)
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
-* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
-* Bujo : https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V
-* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
+
+
+
+
+
+**jobs**
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
+* [it jobs](https://www.itjobswatch.co.uk/)
+
+**Gov Sites**
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* [gov voter](https://electoralsearch.eci.gov.in/)
+
+**tools**
+* [table-magic](https://stevecat.net/table-magic/#)
+* [csv to column](https://convert.town/comma-separated-list-to-column)
+* [image to text](https://www.onlineocr.net/)
+* [textise](https://www.textise.net/)
+* [alt sw](https://alternative.me/)
+
+**Google**
+* [YouTube](http://www.youtube.com/results?search_query=android)
+* [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
+* [Google Search](https://www.google.com/search?q=economics)
+* [Google shopping](https://shopping.google.com/?pli=1)
+* [Google Dictionary](https://www.google.com/search?q=define+remittance)
+
+**Q & A**
+* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
+* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
+* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
+
+**Shopping**
+* https://www.ebay.com/
+* https://www.croma.com/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
 
 ## scrub this
@@ -200,3 +211,31 @@
 * [wiki SW Dev](https://en.wikipedia.org/wiki/List_of_software_development_philosophies)
 * https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
+
+
+## yt Clips
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
+* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [g search cheatsheet](https://github.com/alegunta-git/turbo-guide/blob/master/Google%20Search.docx.pdf)
+* G adv : iphone 15 Site: https://www.theverge.com
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
+* [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
+* [book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
+* [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+* Bujo : https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V
+* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
