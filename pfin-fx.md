@@ -40,6 +40,7 @@
 
 **Rule of Thumb**
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
+* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
 * Net Worth  = Age * Pretax Income / 10 
 * 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 * 50/30/20 : monthly income is Rs. 50,000, saving 10000
