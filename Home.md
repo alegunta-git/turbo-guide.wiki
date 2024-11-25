@@ -79,12 +79,6 @@ Welcome to the turbo-guide wiki!
 | Office work | Tasks , collate docs                  | 90d OKR's , w/e review                    |
 | Office KFA  | Prj Delivery , Process Imp , KM Wikis , Collaboration Peers  | Sal , W/L balance , growth , learnings |
 
-**P Finance**
-| EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
-|--------|------------------|-----------|----------------------|-----------------|-----------------|
-| E Fund | Life Insurance   | FD/RD     | MF SIP (Debt/equity) | Real estate     | Investment Plan |
-|        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
-|        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
 
 **SDLC**
 | PM            | Reqs         | Design             | Coding        | QA              | SCM    |
@@ -94,19 +88,6 @@ Welcome to the turbo-guide wiki!
 |               | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
 
-
-**To learn**
-* PM : WBS , Project Schedule , Fin Modeling
-* Consultant : Issue tree , Mckinsey deck
-* PDM : Roadmap , FAQ
-
-**CRF**
-* C: skillset , i/w , JS 
-* R : Pujas , Hols , Tvl Plan 
-* F : i/e , a/l , investment 
-* H Imp : EPC , PCB 
-* H : walk , BLSD 
-* Tasks : Tracker , Tickler 
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
@@ -119,3 +100,23 @@ Welcome to the turbo-guide wiki!
 | No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
 | Dive into action  | Defined SOP             | Innovation                    |
 | Lots of surprises |                         | Automation/ Use of Technology |
+
+
+**CRF**
+* C: skillset , i/w , JS 
+* R : Pujas , Hols , Tvl Plan 
+* F : i/e , a/l , investment 
+* H Imp : EPC , PCB 
+* H : walk , BLSD 
+* Tasks : Tracker , Tickler 
+
+**To learn**
+* Issue tree/Mynto Pyramid
+* Mckinsey deck
+* Top 10 diagrams
+* english grammar/APA Format
+* Press release / how to id the key message in np article
+* WBS
+* Project Schedule
+* Fin Modeling
+* FAQ
