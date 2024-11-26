@@ -150,10 +150,12 @@
 
 
 **Stocks**
+* https://www.equitymaster.com/
 * [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
 * [Guide screener](https://www.screener.in/guides/creating-screens/)
 * [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
 * [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
+
 
 **Retirement**
 * [Retire 40s](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
