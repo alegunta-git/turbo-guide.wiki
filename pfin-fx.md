@@ -5,6 +5,29 @@
 |        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
 |        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
 
+**topics to read**
+1. Income tax
+1. JAIIB (basics ,adv)
+1. NISM (IA , RA , MF)
+1. ETW : qs , yt case study 
+1. NCFM(MF,Eq),  CFP , P Fin India , P Fin USA - on hold
+1. masters : WB , PL , Dr Alexander
+1. ETW formulas 
+1. Read about Investments 
+1. Search for MF and Stocks , MF SIP STP SWP
+1. House Insurance , Vehicle Insurance , Travel Insurance  , Term Plan
+1. 1p Data – market kpis
+1. Bank Interest rates comparison chart
+1. EMI trends for Home * Car loan , Interest rates
+1. Income tax old and new regime details
+1. how to file it returns , tax details
+1. Read blogs , Rule of thumb Tech Analysis - 4m 
+1. Read Balance Sheet , Income Statement  , Cashflow  , Annual Report
+1. Returns , Risks , Cost ,Liquidity , Rebalance Portfolio 1-2 yrs
+
+
+
+
 
 **Fin Calc**
 * https://www.icicidirect.com/calculators
@@ -37,6 +60,28 @@
 * Short Long Term Goals planning , Credit Report , Debt repayment
 * Estate planning 
 * [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
+
+
+**Banking Services**
+* Self / Spouse / Parents ( OL , PV )
+* Internet/Tele- Banking , Online bill payment
+* Demat Services , Online Share trading
+* Investment services , Pension Plan ,  Children's Plan  
+* Credit Card , Forex Card
+* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold)
+* Shifting House (-) 
+* Rent from Tenant (+) monthly payment
+
+**Financial Goals**
+* Major Goals in Life 
+* Children’s Education , Children’s Marriage , Buying a House , Independent Retirement
+* Minor Goals
+* Home Renovation , Int Vacations , Car Purchase , Buy gadgets , Holiday Home /  Corpus for Start-up /  Family Gifting
+* Reducing Tax Outgo by Tax Planning , Charity work
+* Major Spend areas
+* Weddings , Healthcare/Emergencies , Home Loans , Personal Loan , Educational Loan , Loans against shares
+* CC Debt , Taxes  ,  Insurance(Life,Medical)
+
 
 **Rule of Thumb**
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
