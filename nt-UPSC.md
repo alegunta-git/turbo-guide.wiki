@@ -168,6 +168,30 @@
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
 * Agriculture : Rivers , Lakes, Soil , Vegetation , 
 
+**Books for upsc cse preparation**
+* Indian polity by m Laxmikant 
+* Ancient history by r s sharma
+* Mediaeval history by Satish Chandra 
+* Spectrum modern India
+* Geography Majid Hussain 
+* Culture by nitin singhania
+* Economy by Ramesh Singh 
+* Environment Shankar ias
+* Science and technology Ravi agharri 
+* Sociology ram Ahuja
+* International relations pavneet singh 
+* Internal security Ashok Kumar 
+* Governance by m Laxmikant
+* Ethics lexicon
+* Oxford Atlas
+* Essays disha 151
+* Arihant csat
+* World history by Arjun dev 
+* Disha 26 year pre solved mrunal 
+* Human and physical geography g c Leong 
+* Social problems in India by ram Ahuja
+
+
 ## IIT
 * Review syllabus & Topics 
 * Length + weight age 
@@ -223,3 +247,6 @@
 * https://www.pw.live/exams/neet/neet-2025-preparation/
 * https://www.pw.live/exams/neet/neet-2024//
 * https://www.pw.live/exams/neet/neet-result-2023/
+
+
+
