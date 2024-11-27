@@ -96,4 +96,5 @@
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 * https://github.com/tdonker/REST-API-books
 * http://github.com/vhf/free-programming-books
+* వేద పుస్తకాలు : https://www.freegurukul.org/blog/vedamulu-pdf/
 
