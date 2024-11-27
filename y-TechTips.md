@@ -8,6 +8,11 @@
 - Use 2nd tv for edu purpose , 2nd phone to read blogs
 - Organize yt songs and prayer playlist
 
+**Tableau Reprorts**
+- Before : Check Manually , Excel Updates , Business count errors
+- After : OneClick , Show user the graphs , Update results , Different Filter
+
+
 **Windows 10**
 - Use Windows Virtual Desktop ( Ctrl Windows D )
 - Master shortcut keys for MS Office , G Suite products
