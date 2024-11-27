@@ -128,3 +128,32 @@
 ### CFP
 * Yt case studies 3 
 * Cfp formulas 
+
+## Revision Notes
+1. Speed reading
+1. Note Taking(Cornell,mindmap)
+1. APA Format
+1. Excel Functions ( Finance Imp)
+1. Amazon Press Release
+1. Amazon FAQ
+1. 26 Case Interview Formulas
+1. Guesstimate Qs
+1. User Journey
+1. User Persona
+1. User Stories
+1. UX Examples
+1. UI Patterns
+1. DB Models
+1. SQL Queries
+1. IA examples
+1. Roadmap examples
+1. Prd Spec examples
+1. batch programming cmd
+1. Python code snippets
+1. CFP Investment Planning Formulas
+1. CFP Word Problems
+
+
+
+
+
