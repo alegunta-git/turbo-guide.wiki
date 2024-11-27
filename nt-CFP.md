@@ -1,7 +1,7 @@
 50 Financial Mistakes and Illusions , ( Which ones are you guilty of ?)
-Just can’t manage to fit our Expenses within our Income. And, even when the income increases, the expenses invariably rise much faster.
-Generosity is in our blood. We happily pay 30-50% p.a. as interest charges to the Credit Card companies.
-We respect our culture and old customs. We keep our money in the OUTDATED Bank Fixed Deposits.
+* Just can’t manage to fit our Expenses within our Income. And, even when the income increases, the expenses invariably rise much faster.
+* Generosity is in our blood. We happily pay 30-50% p.a. as interest charges to the Credit Card companies.
+* We respect our culture and old customs. We keep our money in the OUTDATED Bank Fixed Deposits.
 * 4. Another example of respect for our tradition… creating a huge pile of (useless) gold jewellery.
 * 5. Yet another example of holding our customs in high esteem… feeling proud if we can leave behind a "20-25 year old dilapidated property" for our children as a legacy [and not a "20-25 year old equity mutual fund portfolio"].
 * 6. Spent more than half a lakh of rupees on a top-end smartphone — just to show off (even though we will not use even one tenth of its smart features).
