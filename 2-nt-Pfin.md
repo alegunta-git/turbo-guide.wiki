@@ -213,3 +213,5 @@
 * [Mental Models Farnham ](https://fs.blog/mental-models/)
 * [zerodha varsity](https://zerodha.com/varsity/)
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
+* [How to Run a $10M+ Business in 1 Hour per Week - YouTube](https://www.youtube.com/watch?v=AGWs3Y3b-pg)
+* [The Ultimate Stock Market Course | Beginner to Pro Fundamental & Technical Shares Analysis - YouTube](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=WL&index=9&pp=gAQBiAQB)
