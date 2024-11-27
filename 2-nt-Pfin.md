@@ -215,3 +215,14 @@
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
 * [How to Run a $10M+ Business in 1 Hour per Week - YouTube](https://www.youtube.com/watch?v=AGWs3Y3b-pg)
 * [The Ultimate Stock Market Course | Beginner to Pro Fundamental & Technical Shares Analysis - YouTube](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=WL&index=9&pp=gAQBiAQB)
+
+**YT pfin**
+* save money chatgpt :https://youtu.be/tDnW0riCvKU?si=MgfV5jnhDhMEug-V	
+* financially free 7 yrs :  https://youtu.be/6i4iKxVcFmQ?si=CUppo_owtUtr_75-	
+* make crores w/ low sal : https://youtu.be/eLTgu4YfyFg?si=NJJqnBCqk2hd6Vl5	
+* rich ppl invest : https://youtu.be/4WN6qVpOLxM?si=tiI9yQrCEp2Kdksz	
+* ram prasad mf : https://youtu.be/dt60T00CHh4?si=mtfdj-N8vFUBRjY0	
+* manage money 1%	: https://youtu.be/NEzqHbtGa9U?si=zIF2Ao7uLzgyqW3C	
+* bbc pfin tips : https://youtu.be/qZI_Bp3OKFA?si=zY4MhSeMquvE66eM	
+* tech revolutinoze pfin :https://youtu.be/yYkI-JVgxYg?si=2EaYkL5rzwfWtdsp	
+* civil engr tips : https://youtu.be/wEvbI-ToHZw?si=U3uGp5U72MTjiAVK	
