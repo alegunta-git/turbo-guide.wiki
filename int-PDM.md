@@ -1,20 +1,94 @@
 ## PDM 
 **PDM Tech Topics**
-* Patterns : UI Patterns , DB models
-* FE : HTML ,CSS
-* API : HTTP , JSON , REST , API 
-* Prog Tools : SQL , Python 
-* Tools : NP++ , chromedev , g analytics , ecomm tools
+1. NP++(Text editor)
+1. HTML CSS
+1. HTTP 
+1. JSON
+1. REST API 
+1. API Design
+1. SQL
+1. Python code snippets
+1. Chromedev
+1. G Analytics
+1. e-comm tools
 
 **PDM Handson**
-* Amazon : Press Release , FAQ 
-* UX : UX , IA , Wireframes
-* Tools : Prd Roadmap , Prd Spec
-* Users : U Persona , user journey
+1. Product Roadmap (gi) 
+1. Product Specification (samples)
+1. Amazon Press Release 
+1. Amazon FAQ , 6p narrative
+1. UI Patterns 
+1. DB models
+1. IA diagram 
+1. UX notes , 
+1. User Persona 
+1. User Journey 
+
+**PDM Agile**
+* Product Backlog
+* Epics , Features ,
+* UserStories , Acceptance Criteria
+* Personas , Empathy Maps , Wireframes , Story Boards
+* MVP , Prototype
+* Usability Tests / Sketch Low and HiFi 
+* UI Patterns ( Web , Mobile , UI Style guide , Material Design)
+* Web scraping, R IDE syntax commands 
+
+**Finance modeling**
+* Key Metrics for Growth and Traffic
+* Income Statement 
+* Balance Sheet , Cash flow
+* Annual Report
+* Business Model (Design , Canvas)
+* Budgeting 
+* Market research 
+* Pricing  and Financial Models
+
+**PDM Tools**
+* Roadmap Project Management
+* Issue tracking 
+* Note Book - To Do List
+* Internal Communication
+* Knowledge Sharing 
+* Feedback
+
+**Practical Skills for PDM**
+* Platform Know-How
+* Powerpoint , Keynote
+* Financial Contracts ( Read Balance Sheet , Cashflow)
+* Budgeting
+* key metrics ( net margin , ebidta )
+* Pricing Models
+* Good Deck Templates - Mck BCG
+* Product Canvas - User activities , Features , Impact , Stories
+* Product Brochure , Product Vision , Elevator Pitch
+* Newspaper Ad
+* A/B Testing
+* Features ( MVP , Kano , Moscow)
+* Feature tracking
+* svn/github
+* HTMLCSS JS ,
+* Excel , SQL - Data
+* Adobe Photoshop , Illustrator
+* Time Management , Prioritization xls , Asking Q's
+* Usability study , UI Wireframes , seo
+
 
 **PDM Interview**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
+
+**PDM Interview Prep **
+* Core : Lin , gayle , 
+* AMZ behavioral 
+* Product Design Qs , Estimation Qs
+* Case Math , Mental Math , Frameworks ,
+* Case I/w notes , V Cheng ,Case in point 
+* DSA revision 
+* Sys design , SRE , high scalability 
+* PDM i/w cheat sheet 
+* Cheat sheet - Agile , JIRA ,JQL , API sample doc
+
 
 ## Amazon Press release
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
