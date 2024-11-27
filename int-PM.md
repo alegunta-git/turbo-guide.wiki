@@ -92,3 +92,11 @@
 * site:glassdoor.com Java Developer interview questions 
 * resume tips intext:summary 
 * Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
+
+**Notes**
+AVOIDING SCOPE CREEP : In badly planned projects, scope creep is the gradual but inexorable process by which previously un-planned features are added,  
+No single overcommitment is fatal, but the slow, steady accumulation of additions and changes is often enough to blow budgets, 
+ruin schedules, and bury an elegant original plan under megabytes of muddle.
+
+
+
