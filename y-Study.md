@@ -2,12 +2,35 @@
 ## Reading
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
 * Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
+* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
+* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* https://timesofindia.indiatimes.com/education/web-stories/re-build-your-reading-habit-with-ease-8-tips/photostory/110401781.cms
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
 
 ## Note taking
 * Notetaking : Mindmap , outline 
+* [billgnotes](https://decidingbetter.com/?p=611)
+* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
+* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
+* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
+* [notion](https://nira.com/how-to-use-notion/)
+* [How to Make *AWESOME* Notes for NEET | Revise In Minutes | Anuj Pachhel - YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
+* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
+* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt take notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+
 
 ## Writing 
 * Writing : APA/MLA
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+
 
 ## Tips
 * [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
@@ -15,9 +38,22 @@
 * [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
 * [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
 * [ca fin notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
-  
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
+* [learning strategies](https://lsc.cornell.edu/notes.html)
+* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
+* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
+* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
 
 ## Calculator
+* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* [fast math skills*](https://managementconsulted.com/fast-math/)
 
 
 ## Books
