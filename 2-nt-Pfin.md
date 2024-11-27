@@ -25,19 +25,6 @@
 1. Read Balance Sheet , Income Statement  , Cashflow  , Annual Report
 1. Returns , Risks , Cost ,Liquidity , Rebalance Portfolio 1-2 yrs
 
-
-
-
-
-**Fin Calc**
-* https://www.icicidirect.com/calculators
-* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
-* https://cleartax.in/s/future-value-calculator
-* https://www.calculator.net/finance-calculator.html
-* https://www.calculator.net/sitemap.html
-* http://emicalculator.net/loan-calculator/#
-* https://groww.in/calculators
-
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
 * Bank A/c : 1-2 Bank A/c , 1-2 FD/RD short term goals
@@ -59,8 +46,6 @@
 * Emergency Fund  , Health Insurance , Optimize Life Insurance Policies ,
 * Short Long Term Goals planning , Credit Report , Debt repayment
 * Estate planning 
-* [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
-
 
 **Banking Services**
 * Self / Spouse / Parents ( OL , PV )
@@ -82,7 +67,6 @@
 * Weddings , Healthcare/Emergencies , Home Loans , Personal Loan , Educational Loan , Loans against shares
 * CC Debt , Taxes  ,  Insurance(Life,Medical)
 
-
 **Rule of Thumb**
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
 * 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
@@ -95,9 +79,6 @@
 * 10X life insurance rule , 10 time annual income
 * 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
 * Rule of 70 ( 1/2x , Inflation)
-* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
-* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
-* [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 
 **Ratios**
 * Income , Expense , Asset , Liability  |  Income - Expense = Cash Flow |  Assets - Debts = Net Worth
@@ -120,6 +101,8 @@
 * EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
 * loan 10l ,11 per cent ,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
 
+## Mutual Funds
+
 **Mutual Funds**
 * CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
 * Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
@@ -130,16 +113,35 @@
 * Future value of SIP  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120),15% , 15% per annum - 15/12 = 1.25% = 0.0125 
 * S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
 * 15 15 15 , Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
+* [MF glossary](https://cafemutual.com/glossary)
+* [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
+* [top mf 2022](https://bemoneyaware.com/top-mutual-funds/)
+* [MF jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
+* [MF crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
+* [MF best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
+* [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
+* [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
+* [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
+* [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
+
+**MF Investment** 
+* SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
+* Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
+* Go On Holiday , Short term  Debt Fund : 9.5% , 10,500/mo ( 18mon) , 2 lakh 18 mon
+* MEDIUM TERM GOALS ( 3-7 YRS)  ( 60% DEBT , 40% EQUITY)
+* Child’s Higher education , Monthly Income Plan : 10% , 14,000  / mo (5 years) , 10 lakh ( 5 yrs)
+* Buy House , Equity Oriented Balanced Funds >3 yrs : 14% , 14,000  / mo ( 7 years) , 20 lakh (7 yrs)
+* LONG TERM GOALS ( more than 7 yrs ) 100% EQUITY
+* Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
+* Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
 
 **Stocks**
 * Track nifty index daily basis , 40% index changes 3% (Check for dips)
-
-**Blog**
-* [UmaS articles](https://muckrack.com/uma-shashikant/articles)
-* [GetMoneyRich](https://getmoneyrich.com/start-here/)
-* [bemoneyaware](https://bemoneyaware.com/income-tax/)
-* [GMR MF7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
-* [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
+* https://www.equitymaster.com/
+* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
+* [Guide screener](https://www.screener.in/guides/creating-screens/)
+* [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
+* [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
 
 **Tax**
 * Cleartax ITR Filing
@@ -149,18 +151,44 @@
 * [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
 
 
-**Stocks**
-* https://www.equitymaster.com/
-* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
-* [Guide screener](https://www.screener.in/guides/creating-screens/)
-* [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
-* [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
+**Housetax**
+* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
+
+**House Insurance**
+* https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
 
-**Retirement**
+## Quadrant of spending
+* Important Urgent : Bills ,Immediate Needs , E medical expenses for self & family or friends , Tax Penalties , Legal Judgments
+* Important Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Biz Imp , Preventive Health , Investment – tools
+* Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
+* Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
+
+**Fin Calc**
+* https://www.icicidirect.com/calculators
+* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
+* https://cleartax.in/s/future-value-calculator
+* https://www.calculator.net/finance-calculator.html
+* https://www.calculator.net/sitemap.html
+* http://emicalculator.net/loan-calculator/#
+* https://groww.in/calculators
+
+**links**
+* [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
+* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
+* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
+* [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [Retire 40s](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
 * [100rs Nikhil](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
 * [The neighbor we didn't know we needed! | Short Film - YouTube](https://www.youtube.com/watch?v=ZeS0pB1xfco)
+
+
+**Blog**
+* [UmaS articles](https://muckrack.com/uma-shashikant/articles)
+* [GetMoneyRich](https://getmoneyrich.com/start-here/)
+* [bemoneyaware](https://bemoneyaware.com/income-tax/)
+* [GMR MF7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
+* [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
 
 
 **FinCal blogs**
@@ -177,38 +205,11 @@
 * Equity MF screener : https://freefincal.com/equity-mutual-fund-screener-july-2024-shortlist-consistent-performers/
 
 
-**Mutual Fund**
-* [MF glossary](https://cafemutual.com/glossary)
-* [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
-* [top mf 2022](https://bemoneyaware.com/top-mutual-funds/)
-* [MF jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
-* [MF crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
-* [MF best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
-* [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
-* [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
-* [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
-* [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
-
-**Housetax**
-* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
-
-**House Insurance**
-* https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
-
-
-## Mutual Fund  Investment 
-* SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
-* Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
-* Go On Holiday , Short term  Debt Fund : 9.5% , 10,500/mo ( 18mon) , 2 lakh 18 mon
-* MEDIUM TERM GOALS ( 3-7 YRS)  ( 60% DEBT , 40% EQUITY)
-* Child’s Higher education , Monthly Income Plan : 10% , 14,000  / mo (5 years) , 10 lakh ( 5 yrs)
-* Buy House , Equity Oriented Balanced Funds >3 yrs : 14% , 14,000  / mo ( 7 years) , 20 lakh (7 yrs)
-* LONG TERM GOALS ( more than 7 yrs ) 100% EQUITY
-* Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
-* Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
-
-## Quadrant of spending
-* Important Urgent : Bills ,Immediate Needs , E medical expenses for self & family or friends , Tax Penalties , Legal Judgments
-* Important Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Biz Imp , Preventive Health , Investment – tools
-* Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
-* Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
+**Finance Gurus**
+* [Fin Formulas index](https://financeformulas.net/index.html)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Mental Models Farnham ](https://fs.blog/mental-models/)
+* [zerodha varsity](https://zerodha.com/varsity/)
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
