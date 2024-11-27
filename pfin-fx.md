@@ -194,3 +194,21 @@
 
 **House Insurance**
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
+
+
+## Mutual Fund  Investment 
+* SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
+* Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
+* Go On Holiday , Short term  Debt Fund : 9.5% , 10,500/mo ( 18mon) , 2 lakh 18 mon
+* MEDIUM TERM GOALS ( 3-7 YRS)  ( 60% DEBT , 40% EQUITY)
+* Child’s Higher education , Monthly Income Plan : 10% , 14,000  / mo (5 years) , 10 lakh ( 5 yrs)
+* Buy House , Equity Oriented Balanced Funds >3 yrs : 14% , 14,000  / mo ( 7 years) , 20 lakh (7 yrs)
+* LONG TERM GOALS ( more than 7 yrs ) 100% EQUITY
+* Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
+* Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
+
+## Quadrant of spending
+* Important Urgent : Bills ,Immediate Needs , E medical expenses for self & family or friends , Tax Penalties , Legal Judgments
+* Important Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Biz Imp , Preventive Health , Investment – tools
+* Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
+* Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
