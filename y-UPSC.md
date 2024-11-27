@@ -49,6 +49,10 @@
 * News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
 
 **yt upsc**
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
+* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
 * [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
 * [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
 * [yt mrunal eco](https://www.youtube.com/@TheMrunalPatel/playlists)
@@ -123,6 +127,7 @@
 * 400 days plan : Weekly Time table(topics/week)
 * 5 years Prev Year  Qs (topic wise), Mock Test(sun) , PYQs  : Keep it as near as possible
 * Follow the syllabus : Memorize the syllabus ,Know Syllabus(80%) 
+* Dont pile up books fomo , DONT Information Collector 
 * Daily News pdf , Mon Current Affairs ,  Reading newspaper
 * Regular reviewing 
 * 1-1-1 (Read 1 newspaper , 1 online res and 1 credible textbook/notes)
