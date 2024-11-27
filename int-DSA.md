@@ -1,12 +1,18 @@
-## Roadmap
+**Roadmap**
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
 * [Dev Roadmap](https://roadmap.sh/)
 * [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
 * [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
+
+**Cheatsheet**
 * [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
 * [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
 * https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
+* leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
+* leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
 
 
 ## Github Repo
