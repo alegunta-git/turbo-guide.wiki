@@ -54,6 +54,9 @@
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 * [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
 * [fast math skills*](https://managementconsulted.com/fast-math/)
+* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
+* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
+* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
 
 
 ## Books
