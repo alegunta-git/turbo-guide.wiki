@@ -1,7 +1,7 @@
 50 Financial Mistakes and Illusions , ( Which ones are you guilty of ?)
-* 1. Just can’t manage to fit our Expenses within our Income. And, even when the income increases, the expenses invariably rise much faster.
-* 2. Generosity is in our blood. We happily pay 30-50% p.a. as interest charges to the Credit Card companies.
-* 3. We respect our culture and old customs. We keep our money in the OUTDATED Bank Fixed Deposits.
+Just can’t manage to fit our Expenses within our Income. And, even when the income increases, the expenses invariably rise much faster.
+Generosity is in our blood. We happily pay 30-50% p.a. as interest charges to the Credit Card companies.
+We respect our culture and old customs. We keep our money in the OUTDATED Bank Fixed Deposits.
 * 4. Another example of respect for our tradition… creating a huge pile of (useless) gold jewellery.
 * 5. Yet another example of holding our customs in high esteem… feeling proud if we can leave behind a "20-25 year old dilapidated property" for our children as a legacy [and not a "20-25 year old equity mutual fund portfolio"].
 * 6. Spent more than half a lakh of rupees on a top-end smartphone — just to show off (even though we will not use even one tenth of its smart features).
@@ -78,45 +78,35 @@
 * Estate Planning
 * Will 
 
-Some points to note
-1. NPV is an absolute number
-3. NPV calculates additional wealth
-2. IRR is expressed in % terms
-4. IRR reflects investment performance as well as cash flows
-5. Use of IRR facilitates comparison
-6. NPV and IRR both are discounted cash flow models
-7. Since NPV is a direct measure of increase in wealth, NPV is preferred over IRR in case of conflict in mutually exclusive investments (where we have to select only one investment). In case of a scenario like: A’s NPV is high & B’s IRR is high, always go with the higher NPV option.
-
-
 Financial Planning Principles and Practices
-Financial planning process
-Professional ethics (including codes of ethics)
-Financial planning practice standards (including rules of conduct)
-Communication skills (includes writing, listening, and verbal skills)
-Compliance with relevant laws and regulations
-Relevant regulatory/economic/political environment
-Management of a financial planning practice
-Behavioral finance
-Personal balance sheet (assets, liabilities, and net worth)
-Current and projected cash flow
-Budgeting
-Savings analysis and strategy
-Credit and debt management
-Emergency fund
-Non-retirement employee benefits
-Government benefits
+- Professional ethics (including codes of ethics)
+- Financial planning practice standards (including rules of conduct)
+- Communication skills (includes writing, listening, and verbal skills)
+- Compliance with relevant laws and regulations
+- Relevant regulatory/economic/political environment
+- Management of a financial planning practice
+- Behavioral finance
+- Personal balance sheet (assets, liabilities, and net worth)
+- Current and projected cash flow
+- Budgeting
+- Savings analysis and strategy
+- Credit and debt management
+- Emergency fund
+- Non-retirement employee benefits
+- Government benefits
 
 Asset Management/Investment Planning
-Investment objectives , Investment time horizon , Investment risks
-Investment portfolios (development and analysis)
-Investment strategies
-Asset allocation/asset classes
-Investment products
+- Investment objectives , Investment time horizon , Investment risks
+- Investment portfolios (development and analysis)
+- Investment strategies
+- Asset allocation/asset classes
+- Investment products
+- Types and measures of investment returns (e.g., simple/compound, real/nominal, etc.)
+- Quantitative analysis techniques (e.g., distribution, correlation, variance, etc.)
+
 Alternative investments (private equity, hedge funds, wine, art, etc.)
-Real estate
-International finance/foreign exchange
-Types and measures of investment returns (e.g., simple/compound, real/nominal, etc.)
-Quantitative analysis techniques (e.g., distribution, correlation, variance, etc.)
+- Real estate
+- International finance/foreign exchange
 
 What are the life goals? How can these be translated into financial goals?
 - What is the client’s risk profile
@@ -128,11 +118,11 @@ What are the life goals? How can these be translated into financial goals?
 - How much to invest either in a lump-sum or regularly to achieve the given goal?
 
 Risk Management and Insurance Planning
-Risk management and insurance planning objectives
-Analysis and evaluation of risk exposures: ( a. Personal , b. Property c. Liability d. Business related)
-Personal risk insurance
-Business use of insurance
-Insurance policy and company selection and due diligence
+- Risk management and insurance planning objectives
+- Analysis and evaluation of risk exposures: ( a. Personal , b. Property c. Liability d. Business related)
+- Personal risk insurance
+- Business use of insurance
+- Insurance policy and company selection and due diligence
 
 Insurance Planning
 In case of pre-mature death of the bread-winner of the family, the family’s income will stop or reduce to a great extent. 
@@ -145,17 +135,18 @@ In such a case, the family will have to depend on some money that can generate i
 - What are the risks of loss with respect to the assets owned by the family?
 
 Tax Planning
-Tax planning objectives , Tax planning strategies
-Income tax (individuals and business)
-Taxation of investments (income and capital gains)
-Taxation of assets and the tax nature of liabilities
-Taxation on gifting (e.g., donations to family)
-Taxation of an estate
+- Tax planning objectives , Tax planning strategies
+- Income tax (individuals and business)
+- Taxation of investments (income and capital gains)
+- Taxation of assets and the tax nature of liabilities
+- Taxation on gifting (e.g., donations to family)
+- Taxation of an estate
+
 Other tax
-International tax issues
-Tax calculations
-Tax-efficient structures and their taxation
-Tax administration (compliance and tax returns)
+- International tax issues
+- Tax calculations
+- Tax-efficient structures and their taxation
+- Tax administration (compliance and tax returns)
 
 Is the client making optimum use of all available tax benefits
 - How to lower the tax liability? How to increase tax-adjusted returns on investments?
@@ -166,29 +157,12 @@ Is the client making optimum use of all available tax benefits
 - Which investment option to choose amongst the various option available u/s 80C of the Income-tax Act, 1961?
 
 Retirement Planning
-Retirement objectives
-Retirement needs analysis and projections
-Potential sources of retirement income: ( aState-sponsored bEmployer-sponsored cPersonal)
-Retirement savings products
-Other sources of retirement income
-Retirement income projections
-
-SOURCES OF ‘POST RETIREMENT’ INCOME
-Savings and retirement proceeds from investments;
-Pension annuity from employer and/or insurer/mutual fund;
-Post retirement job to supplement income e.g. Teaching, part time consultancy etc
-Reverse Mortgage
-Regular income from investments in form of Dividend and Interest income
-
-
-Estate Planning
-Estate planning objectives
-Property ownership and its implications for succession planning
-Estate planning methods and tools
-Legal requirements
-Property transfer at death
-Projected liquidity at death
-Estate planning legal documents
+- Retirement objectives
+- Retirement needs analysis and projections
+- Potential sources of retirement income: ( aState-sponsored bEmployer-sponsored cPersonal)
+- Retirement savings products
+- Other sources of retirement income
+- Retirement income projections
 
 What is the retirement corpus required to lead the same lifestyle after retirement
 - How will inflation affect the sustainability of Retirement corpus in post retirement years?
@@ -196,11 +170,36 @@ What is the retirement corpus required to lead the same lifestyle after retireme
 - Is there scope for early retirement, or retirement is postponed due to inadequate corpus?
 - What additional investments should be made to build retirement corpus?
 
-Salary = Basic Salary + Dearness Allowance + commission (if i’s a fixed % of sales turnover).
-• Completed year of service or part thereof’ means: full time service of > 6 months is considered as 1 completed year of service; < 6 months is ignored.
-• Here, number of days in a month is considered as 26. Therefore, 15 days’ salary is arrived as = salary * 15/26
+SOURCES OF ‘POST RETIREMENT’ INCOME
+- Savings and retirement proceeds from investments;
+- Pension annuity from employer and/or insurer/mutual fund;
+- Post retirement job to supplement income e.g. Teaching, part time consultancy etc
+- Reverse Mortgage
+- Regular income from investments in form of Dividend and Interest income
 
-On the other hand, over long periods, equity has the potential to beat inflation,whereas debt may provide less than inflation returns after taxes. That is why, a predominantly debt portfolio is recommended for near term goals, a balanced portfolio for medium term goals and a predominantly equity portfolio for long to very long-term goals.
+Estate Planning
+- Estate planning objectives
+- Property ownership and its implications for succession planning
+- Estate planning methods and tools
+- Legal requirements
+- Property transfer at death
+- Projected liquidity at death
+- Estate planning legal documents
+
+On the other hand, over long periods, equity has the potential to beat inflation,whereas debt may provide less than inflation returns after taxes. 
+That is why, a predominantly debt portfolio is recommended for near term goals, a balanced portfolio for medium term goals and a predominantly equity portfolio for long to very long-term goals.
 Asset Allocation is also important because it is not possible to be invested in the best asset class at all times. Whereas the occasional rewards could be huge, the cost of a mistake could be very large.
 
+Salary = Basic Salary + Dearness Allowance + commission (if i’s a fixed % of sales turnover).
+• Completed year of service or part means: full time service of > 6 months is considered as 1 completed year of service; < 6 months is ignored.
+• Here, number of days in a month is considered as 26. Therefore, 15 days’ salary is arrived as = salary * 15/26
 
+
+Some points to note
+1. NPV is an absolute number
+3. NPV calculates additional wealth
+2. IRR is expressed in % terms
+4. IRR reflects investment performance as well as cash flows
+5. Use of IRR facilitates comparison
+6. NPV and IRR both are discounted cash flow models
+7. Since NPV is a direct measure of increase in wealth, NPV is preferred over IRR in case of conflict in mutually exclusive investments (where we have to select only one investment). In case of a scenario like: A’s NPV is high & B’s IRR is high, always go with the higher NPV option.
