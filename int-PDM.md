@@ -73,6 +73,33 @@
 * Time Management , Prioritization xls , Asking Q's
 * Usability study , UI Wireframes , seo
 
+**What is valued at Leading S**
+* Understand business, technology, and customers , Mini-CEO mentality
+* Ability to frame discussions for execs , engineers
+* Willingness to take on unspecified product assignment
+* High tolerance for lots of meetings
+* Concise email writing , Good external presenter 
+* Start-up experience , Rapid learning capabilities , Self-directed
+* Communication
+* Email & Blog (clear , active & succinct notes, elements of style)
+* Don’t Waffle
+* Select Messages Clearly – Top 3 items outline
+* Rehearse before speech
+
+**Product Domains**
+* Search : Google , Bing , Baidu 
+* Social : Facebook , WhatsApp , Twitter , Linkedin
+* e-Commerce : Amazon , Taobao , eBay , PayPal , Craiglist . Alibaba
+* Video : Youtube,Vimeo
+* Photo : Instagram, pinterest
+* IM : Whatsapp
+* News : Reddit,CNN,BBC
+* Movies : IMDB , Netflix , Imgur
+* Portal : Yahoo , MSN , Wordpress , Blogspot 
+* QA : Wikipedia, Quora , Stackoverflow
+* Software : Apple , Microsoft , Oracle , Github
+
+
 
 **PDM Interview**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
