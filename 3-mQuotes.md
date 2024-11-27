@@ -103,16 +103,6 @@
 * Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First , Ask Yourself If It Sparks Joy
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
-## Tech Tips
-**Life Hacker Notes**
-* Master message search , Common Replies (canned response) , quick text , filter low priority msg
-* logical naming scheme (files) , run prompt lifehacker *.doc , mac spotlight
-* thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
-* use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
-* org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper) 
-* Ctrl + k , lifehacker.com , ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
-* g adv search , site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
-* For tools - know the basic path ,search for hacks and tips , master  power user concepts
 
 **Frameworks**
 * 80/20 Data  , Zipfs Law (1/x) , Power Curve , Long Tail , * 2 by 2 Matrix  ,  Pro-cons-Fixes ,  Sorting/Chronologies/Timelines 
