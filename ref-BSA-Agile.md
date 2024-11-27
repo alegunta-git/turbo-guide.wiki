@@ -48,6 +48,7 @@
 * [SRE](https://dev.to/thenjdevopsguy/what-do-you-actually-need-to-know-for-sre-and-devops-4g6p)
 * [Trunk based dev](https://paulhammant.com/2013/04/05/what-is-trunk-based-development/)
 * [Devops trg](https://www.devopsschool.com/courses/)
+* [DevOps with AWS - 81S Session 4 | User Management Explained | @JoinDevOps-siva - YouTube](https://www.youtube.com/watch?v=0p9fALlaaN8&list=WL&index=10&pp=gAQBiAQB)
 
 ## Agile
 **Agile Docs**
