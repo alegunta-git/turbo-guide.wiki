@@ -113,7 +113,7 @@
 * How much time should you spend on each step?
 * How to present your solution
 
-* Top 10 whiteboard problems (algorithmic challenges) 
+**Top 10 whiteboard problems (algorithmic challenges)**
 * A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
 * Depth-first Search
 * Breadth-first search
