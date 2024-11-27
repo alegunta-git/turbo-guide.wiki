@@ -1,18 +1,29 @@
 **PM Qs**
 * [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
-* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
 * [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
 * [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* https://www.mountaingoatsoftware.com/blog/topics
+* [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
+* https://projectbliss.net/project-manager-behavioral-interview-questions/
+
+**Dev Qs**
+* http://katemats.com/interview-questions/
+* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
+* http://kundansingh.com/interview/
+* http://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/
+
+**technical Qs**
+* https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
+* https://www.sanfoundry.com/r-programming-questions-answers-overview/
+* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
+* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
+
 
 **jobs**
 * [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
@@ -27,6 +38,12 @@
 * [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
 * [Best job-hunting process? (Google Advanced Search + Outbound) - YouTube](https://www.youtube.com/watch?v=7um92PMzd3E&list=WL&index=8)
 * [A former Microsoft product manager shares the résumé that helped him land the job | Business Insider India](https://www.businessinsider.in/careers/news/a-former-microsoft-product-manager-shares-the-rsum-that-helped-him-land-the-job/articleshow/112018727.cms)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
+* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
+
 
 **yt pm**
 * [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
