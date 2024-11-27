@@ -11,6 +11,7 @@
 * [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
 * [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
 * [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
+* [A System for Reading: how I read purposefully and remember what I read - YouTube](https://www.youtube.com/watch?v=-T57bBtEymo)
 
 ## Note taking
 * Notetaking : Mindmap , outline 
@@ -30,6 +31,8 @@
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* [How to Write a Novel in Google Docs - YouTube IMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
+* [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 
 
 ## Tips
