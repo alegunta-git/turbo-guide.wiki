@@ -20,7 +20,6 @@
 * [economist chart of day](https://www.economist.com/graphic-detail)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
-
 ## Apple & SteveJobs
 1. Moola Mantray of Apple : **Simplify , Simplify , Simplify** 
 1. 1.Simplify 2.Focus 3.Relentless in execution)
@@ -108,7 +107,7 @@
 * 80/20 Data  , Zipfs Law (1/x) , Power Curve , Long Tail , * 2 by 2 Matrix  ,  Pro-cons-Fixes ,  Sorting/Chronologies/Timelines 
 * Decision Matrix/Probability tree
 
-## Sites
+## Links
 **websites**
 * [YouTube](http://www.youtube.com/results?search_query=android)
 * [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
@@ -124,6 +123,27 @@
 * https://www.croma.com/
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 
+**Amazon**
+* [Amz IN UPSC](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
+* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
+
+
+**jobs**
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
+* [it jobs](https://www.itjobswatch.co.uk/)
+
+**Gov Sites**
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* [gov voter](https://electoralsearch.eci.gov.in/)
+
+**tools**
+* [table-magic](https://stevecat.net/table-magic/#)
+* [csv to column](https://convert.town/comma-separated-list-to-column)
+* [image to text](https://www.onlineocr.net/)
+* [textise](https://www.textise.net/)
+* [alt sw](https://alternative.me/)
 
 ## Devsites
 * Rem axiom: "good coders code, great coders reuse."
