@@ -1,13 +1,3 @@
-**BSA**
-* Payroll processing systems (vb/java/documentation) 
-* payroll processing features , Top 10 payroll processing systems 
-* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
-* customer registration form ,  java ui , mainframe systems screen
-* meta data/web service example / wireframe tutorial
-* mobile banking , mobile banking products , oss
-* aml comliance / aml system requirements /aml functionality /aml transaction monitoring / credit appraisal
-* anti fraud system for banks , anti money laundering 
-* healthcare regulations in us
 
 ## Testing
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
@@ -117,7 +107,6 @@
 * Test Cases ( Functional/Negative/Regression )
 * Test Automation : Selenium , Playwright 
 * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
-
 
 **RML Patterns**
 * Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
