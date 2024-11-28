@@ -243,3 +243,101 @@
 * https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 * https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
+
+## Cheatsheet
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
+* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
+* https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
+* leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
+* leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
+* https://cheatography.com/
+* https://htmlcheatsheet.com/
+* https://htmlcheatsheet.com/js/
+* https://htmlcheatsheet.com/css/
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
+* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+**Roadmap**
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+* [Dev Roadmap](https://roadmap.sh/)
+* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
+
+**WhitePapers**
+* Google and Amazon whitepapers
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+**Scalability**
+* Scalability : Sys Design , SRE , High Scalability 
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+## Github Repo
+* IMP Sites
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* https://github.com/karanpratapsingh/system-design
+* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* https://github.com/ByteByteGoHq/system-design-101
+* Handbook
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* travisb moparisthebest : https://github.com/moparisthebest
+* Dev Interview
+* https://github.com/ryanoasis/dev-interview-study-guide
+* https://github.com/ashishps1
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* PDM
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* Devops
+* https://github.com/wmariuss/awesome-devops
+* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
+* https://github.com/lorabv/awesome-agile
+* Resources
+* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* https://roadmap.sh/backend/project-ideas
+* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* https://github.com/markodenic/web-development-resources
+* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* https://github.com/elsewhencode/project-guidelines
+* https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+* Tutorial
+* add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
+* https://tylerthetech.com/github-search-tips/
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
+* git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
+* git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
+
