@@ -32,7 +32,7 @@ Welcome to the turbo-guide wiki!
 **CRF KPI**
 | C                       | R             | Fin                    | H  Imp          | H        | Tasks        |
 |-------------------------|---------------|------------------------|-----------------|----------|--------------|
-| skillset/prj experience | Pujas         | Read core books        | EPC             | BLSD     | Flash Report |
+| skills/prj exp          | Pujas         | Read core books        | EPC             | BLSD     | Flash Report |
 | i/vw prep               | Tvl Plan/Hols | Homework (Prd/Metrics) | PCB             | Exercise | Tickler File |
 | JS CV LI                |               | Track IE AL Investment | GTD / Declutter | Checkup  |              |
 
