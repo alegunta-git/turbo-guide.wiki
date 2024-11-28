@@ -29,15 +29,19 @@ Welcome to the turbo-guide wiki!
 * [Amazon India](https://www.amazon.in/)
 
 
+**CRF KPI**
+| C                       | R             | Fin                    | H  Imp          | H        | Tasks        |
+|-------------------------|---------------|------------------------|-----------------|----------|--------------|
+| skillset/prj experience | Pujas         | Read core books        | EPC             | BLSD     | Flash Report |
+| i/vw prep               | Tvl Plan/Hols | Homework (Prd/Metrics) | PCB             | Exercise | Tickler File |
+| JS CV LI                |               | Track IE AL Investment | GTD / Declutter | Checkup  |              |
 
-**Flash report**
-| KFA         | Activities                            | Metrics                                   |
-|-------------|---------------------------------------|-------------------------------------------|
-| P Finance   | fin Tasks , reading list , calculator | IE , AL , Investment tracker , ratios     |
-| Tasks       | g keep , notes , Todos List           | Flash (Monthly tasks) , Weekly Review GTD |
-| Reading     | R1to7 , pfin reading                  | Highlights, Revision                      |
-| Office work | Tasks , collate docs                  | 90d OKR's , w/e review                    |
-| Office KFA  | Prj Delivery , Process Imp , KM Wikis , Collaboration Peers  | Sal , W/L balance , growth , learnings |
+| Tasks                         | Reading              | P Finance                         | Work                             |
+|-------------------------------|----------------------|-----------------------------------|----------------------------------|
+| g keep , notes , prj list     | R1to7 , pfin reading | fin Tasks , rdg list , calculator | 90d OKR's , w/e review           |
+| Monthly tasks, W/e rvw , bujo | Highlights, Revision | IE , AL , Inv Tr, ratios          | Tasks , collate docs             |
+|                               |                      |                                   | Prj , Prcs Imp , KM Wikis        |
+|                               |                      |                                   | Sal , W/L balance , g , learning |
 
 
 **SDLC**
@@ -47,7 +51,6 @@ Welcome to the turbo-guide wiki!
 |               | User Story   | BE                 | System design | Test scenarios  |        |
 |               | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
-
 
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
@@ -61,12 +64,12 @@ Welcome to the turbo-guide wiki!
 | Dive into action  | Defined SOP             | Innovation                    |
 | Lots of surprises |                         | Automation/ Use of Technology |
 
+**www**
+* reading on and off , no focus , min tracking , no notes
+* otj peaks and valleys , js NA 
+* fin - paperwork missing , delays bill pmt/renewal 
+* h imp : too much time on gtd and scrub activities 
+* task mgmt - use trackers to sequence implementation
 
-**CRF**
-* C: skillset , i/w , JS 
-* R : Pujas , Hols , Tvl Plan 
-* F : i/e , a/l , investment 
-* H Imp : EPC , PCB 
-* H : walk , BLSD 
-* Tasks : Tracker , Tickler 
+
 
