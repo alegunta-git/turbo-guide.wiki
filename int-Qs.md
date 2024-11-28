@@ -240,5 +240,43 @@ All you need to do is have 5 to 8 different stories/project ready which you can 
 * Detailing what kind of cache you would use and where.
 * Talk about scaling, Redundancy, DR.
 
+**PM Qs**
+* [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+
+**Behavioral**
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* https://www.mountaingoatsoftware.com/blog/topics
+* [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
+* https://projectbliss.net/project-manager-behavioral-interview-questions/
+
+**Glassdoor**
+* [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
+)
+
+**Dev Qs**
+* http://katemats.com/interview-questions/
+* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
+* http://kundansingh.com/interview/
+* http://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/
+
+**technical Qs**
+* https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
+* https://www.sanfoundry.com/r-programming-questions-answers-overview/
+* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
+* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
+
+**Agile**
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [glassdoor ScrumMasterQs](https://www.google.com/search?q=scrum+master+interview+questions&oq=scrum+master+intervie&aqs=chrome.0.0j69i57j0l6.3617j0j7&sourceid=chrome&ie=UTF-8)
+
 
 
