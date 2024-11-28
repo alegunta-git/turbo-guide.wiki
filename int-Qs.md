@@ -1,3 +1,10 @@
+**BSA**
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+* Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
+* Change Req , Handle CR , Process modeling
+* Use case framework , Explain Use cases , User stories , How capture functional reqs , 
+* Test Planning/Test Creation / test execution
+
 **Standard Project Management Interview Questions:**
 - How do you determine realistic schedules for the project?
 - Explain your methods for resource allocation.
