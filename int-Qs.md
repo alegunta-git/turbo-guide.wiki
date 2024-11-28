@@ -1,0 +1,244 @@
+**Standard Project Management Interview Questions:**
+- How do you determine realistic schedules for the project?
+- Explain your methods for resource allocation.
+- How do you manage suppliers?
+- How do you inform all the stakeholders of the progress of the project on a regular basis?
+- How do you monitor risks to the project and mitigate them?
+- What tools do you use to monitor and control projects?
+- What project management methodologies are you most familiar with?
+- What project software have you used?
+- What change management processes have you used to ensure that change is
+- introduced properly?
+- What are the practices you follow for closing a project and meeting the conditions
+- required to establish closure?
+- What specific training have you had that would be relevant to this project manager job?
+- Answer your interview questions in a calm and assertive tone. Take time to gather your thoughts before answering, it is a key project manager skill to be able to process the facts before responding!
+- Most project management candidates handle the questions designed to evaluate their technical proficiency well but tend to slip up on the project management interview questions that explore the behaviors or competencies required for a project manager position.
+- Behaviors or competencies are important because over 80 percent of candidates lose the job offer due to their inability to demonstrate the required project manager behaviors.
+
+**Generic Agile Questions for PMs**
+- What are the different types of agile methodologies that you have used and know about?
+- What are the core components of Scrum that you think are most valuable and what things do you feel are not so valuable?
+- How would you describe the most effective standup?
+- What are the best methods of sizing during a planning meeting
+- What kind of preparation is necessary before you start a sprint planning meeting?
+- How would you decide your sprint length?
+- How do you calculate velocity? And how important is this? Where does calculating velocity not make sense?
+- Have you ever used Kanban? Describe the situation where kanban makes sense and what are its advantages?
+- Differentiate between cycle time vs Lead time?
+- What are the key components of having a successful Agile team?
+- Difference between a burn-up and a burndown chart?
+- Various Agile tools you have used?
+- How would you describe a spike in scrum?
+- Why is CI, CD important?
+- What is your take on documentation within a Scrum team?
+- How do you manage dependencies within an agile development team?
+- What is your take on the SAFe framework?
+- What is your take on MVP?
+- When does a scrum team fail and why?
+- What are the primary advantages of using Scrum?
+- Common problems of estimation during a planning session.
+- How do you split large epic stories? Give an example.
+- have you ever moved a Team to start using agile? If so describe the experience and the hurdles you faced.
+- How do you prioritize when you groom your backlog or Take stories into your sprint?
+- Other Random Thoughts Interview Questions for a Technical Program Manager.
+
+**G Kayle Behavioral Q’s**
+1. Challenges : Tell me about a challenge you've faced. How did you overcome it?
+2. Setbacks : Tell me about a setback you've faced. How did you handle it?
+3. Failures : Tell me about a difficult failure you experienced.
+4. Mistakes : Tell me about a mistake you made. What happened, and what did you learn from it?
+5. Influencing a Team : Tell me about a time when you influenced a team
+6. Decision Making : Tell me about a time when you had to make a tough decision
+7. Disagreement : Tell me about a time when you disagreed with someone.
+8. Conflict Management : Tell me about a challenging interaction with a team member.
+9. Building a Team : Tell me about a time when you had to build or motivate a team.
+10. Teamwork Style : if I called up your teammates, how do you think they would describe you?
+
+**Behavioral or Situational Interview Questions For PMs**
+All you need to do is have 5 to 8 different stories/project ready which you can use for various questions. Common questions
+- Describe a situation where used your leadership skills to help your project team meet a difficult challenge.
+- Describe a situation where you should you technical aptitude and solved an issue.
+- Describe a situation where you negotiated a win-win situation.
+- Describe a situation where you changed the process to make it better and more productive
+- Describe the most complex project you have managed from start to finish and what were the challenges you encountered during your path.
+- How have you managed risk in a project?
+- What was a tough situation you faced and how did you overcome it?
+- You will find a thousand more when you google but if you have real projects that you have executed well you should be able to answer all of these with ease. Always use the STAR methodology – Situation, Task, Action, Result. Be clear and detailed in your answers. Ask the interviewer if he is following along and if your answer was what he was looking for.
+- Pure Project Management Interview Questions for TPMs
+- How would you handle non- productive developers?
+- If you do not get traction form a fellow TPM on another Team what would you do?
+- How do you motivate your team of developers?
+- What are the main things you would look for when you are running a cross-team Program?
+- Was your loyalty ever challenged ? Give an example of such a scenario and what you did about it?
+- An example of a win-win situation you have negotiated.
+- Give an example of a challenging situation you had and how you handled it
+- Describe a situation where you were the voice of the customer?
+- Give an example when you took ownership of a program.
+- give an example where you insisted on the highest standards and at the same time focused on iterative development
+- How do you earn the trust of your team members
+- how did you use your analytical to solve a problem
+- Example of getting by in from Stakeholders?
+- A situation where you think target where unachievable and how you overcame it
+- How do you add value to an already high-performance team
+- What is the thing you are most proud of?
+- An example of a stressful/tough situation you encountered. How did you handle it? If you had to do it over again, would you do it any differently?
+- How do you plan for a project or program?
+- What in your opinion are the three constraints of a project or program?
+- What are the tell-tale signs that your project or program is going to fail?
+- How have you contributed to the success of your programs?
+- How would you increase the efficiency of your development team?
+- How would you describe the critical path and float in a program?
+- How do you deal with stress, pressure, and unreasonable demands?
+- What are the tools you would use to ensure your program will succeed?
+- If you come about an early delay in one of your milestones what would you do?
+- Describe a situation when you had conflicting responsibilities and how did you handle it?
+- How do you decide if you would like to you traditional project management vs Agile methodologies?
+- How would you manage cross-team dependencies and deliverables?
+- Describe a time when your project failed.
+- What are the various states of a project? – RYG what do the various states stand for ? how do you move a Red to Green?
+- The importance of data and how you have used data analytics in previous roles
+- You missed a project deadline. How would you handle it?
+
+**Qs to Ask and Not To Ask**
+**To Ask**
+- **Do you have any concerns about my candidacy?**
+- **Do you have concerns about me? Do you have hesitations? Is there anything that’s holding you back from advocating for me?**
+- **What happens next**
+- **When will I hear next and what will I hear?**
+- What is the chain of command?
+- Who will I be reporting to?
+- What does one need to do to advance?
+- What improvements do you want to make here and how can I help you make them?
+- What is the timetable for a decision?
+- You want to know | Why the position is open.
+- How many people have held this position in the last three years? Why did they leave?
+- If there is a high rate of turnover in the
+- In your opinion, how does this company compare to its major competitors, like Activate, Pump, and Dragon Works?
+  - In preparing for the interview you should have researched the prospective employer. When you ask this question, you are saying to the interviewer “Look at the research I’ve done. I know who your competitors are.” The answer to this question will also help you learn more about the company.
+  - I know you sell hair-care products. What are the demographics of your customers?
+  - Your reason for asking this question is similar to your reason for asking the prior one. If you have experience with the demographic this company targets, that is something you can talk about in your thank-you letter or in any follow-up interviews.
+- Why is this opportunity available?
+- In what way will you know you made the right decision after the first 90 days?
+- What makes you happy when you arrive at the office each morning?
+- What’s just happened or is happening now that makes this the time to fill this position? Did someone get promoted? Did they quit? Is the market expanding? Are they trying to get better performance from an area in the company?
+- How the groups you’ll interact with and rely on feel about working with people in this position
+- How do others in the company respond to this team? How has it been working with others you rely on? How do they feel about this role being filled (relieved, threatened, skeptical).
+- What a good candidate looks like
+- What does a successful person in the group look like?
+- If there are issues the interviewer is holding back
+- If “you’re overqualified” comes out - How will that show up on the job? What part of the hiring process or job performance will that effect and how?
+- Good luck!
+
+**Never Ask**
+- How much money will I make?
+  - Money should never be discussed on a job interview. You should hold off on discussing salary until you receive a job offer, when you will be able to negotiate. Even if the employer brings it up first, it is best to avoid getting into an extensive conversation about it at this point.
+- What are the health benefits like?
+  - While you may need this information to help you decide whether or not to accept a job offer, the interview isn’t the time to obtain it. Hold off on this discussion until you receivea job offer. The person interviewing you may not even know a lot about company benefits other than those he has.
+- How much vacation time will I have?
+  - You haven’t even started working and already you want to know about time off. Your goal during the interview is to demonstrate to the employer that you will be a productive employee.Asking about vacation time will not help you reach that goal.
+- Can I take time off for religious observance?
+  - An employer is required by law to give you time off for religious observance, so you have no reason to ask about it during the interview. It should never be brought up in the interview orusually anytime before you begin working
+
+**Types of Interview**
+- Situational, Reading body language ( Sit upright open palms )
+- Stress (Problem anticipation , prevention & solution , Grace under pressure )
+- Behavioral ( Negative balance , Silence , Layered , 80 listen 20 talk , Multiple interview second opinion )
+- 1st interview : ability , suitability , Must have , Deliverables , Strength weakness
+- 2nd interview : motivation , Job relates to department goals , Candidate tick
+- 3rd interview: Manageability and teamwork , Sell the role , Reexamine any skill issue , Expectations project
+
+**Product Design Interview Q’s**
+* Designing a Kiosk Interface
+* A Self-Publishing Platform for Amazon
+* A Dashboard for freelancers
+* Improving Primary Health care
+* Improving the ATM experience
+
+**How to solve a product design exercise**
+* Answer structure - The framework
+* Step 1: Understand your goal (Why)
+* Step 2: Define the audience (Who)
+* Step 3: Understand the customer's context and needs (When and Where)
+* Step 4: List ideas (What)
+* Step 5: Prioritise and choose an idea
+* Step 6: Solve
+* Step 7: Measure success (How)
+* Validating your solution
+* How much time should you spend on each step?
+* How to present your solution
+
+**Top 10 whiteboard problems (algorithmic challenges)**
+* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
+* Depth-first Search
+* Breadth-first search
+* Using Hash Table for quick lookups
+* Recursion
+* Memoization (with Recursion)
+* Backtracking (with Recursion)
+* Binary Search
+* Traversing a Binary Tree
+* Searching a Binary Search Tree
+* Using a Heap or Priority Queue to keep track of max/min elements
+
+**System Design Interview Questions**
+* Designing an elevator system
+* Design a Parking lot system
+* Shopping cart – How do you store this information when you use multiple servers that are load balanced.
+* How would you design a Twitter Feed? –Grokking the System Design Interview
+* Recommendation system for fashion/clothes and accessories – Fundamentals here. 
+* How does Uber Store & retrieve lat &long for a cab driver?
+* If a user is at x,y give me five of the closest drivers. – Grokking the System Design Interview
+* Extend the product page X and add the auction capability.
+* How are your ensuring security or localization on a mobile device?
+* Design a web-based email system.
+* Describes pieces, components, design, large scale, and use case
+* Design an application like Siri, Cortana or Alexa
+* Design Facebook or the privacy features in Facebook. 
+* Explain different performance scenarios for Instagram architecture. 
+* Explain the different places you have caching in OneDrive.
+* Designing an activity feed system – Grokking the System Design Interview
+* Design  WhatsApp / Facebook Messenger: Issues of each, scaling problems, offline/online users and availability, notification etc – Grokking the System Design Interview” & Link-1 & Link 2 
+* An airline carrier is losing a lot of bags – Design a solution.
+* Design Dropbox etc. – Grokking the System Design Interview
+* Design X’s frequently viewed product page shows the last 5 items you viewed.
+* Design the product recommendation feature based on a user’s purchase history.
+* Design an online poker game or Tick Tack Toe for multi-players.
+* Solve for persistence, concurrency, scale.
+* Instagram –Grokking the System Design Interview
+* Design a URL compression system – Bitly – Link 1, Link 2
+* Search engine: basic crawling, collection, hashing etc. (Depends on your expertise on this topic).
+* Autocomplete / Typeahead  Search- Link
+* Design a coupon system for a website like Peach or Uber.
+* Design a picture sharing website. How will you store thumbnails, photos? Usage of CDNS? Caching at various layers etc.
+* Design a push and inbox messaging platform.
+* Design a product based on maps, eg Hotel / ATM finder given a location.
+* Design malloc, free and garbage collection system. What data structures to use? Decorator pattern over malloc etc.
+* Design a site like www.Pronto.com (price comparison, availability on eCommerce websites)
+* When and will you cache, how often would you query,  crawl efficiency, etc?
+* Design a system for collaborating over a document simultaneously (e.g.: google docs)?
+* Design an electronic election / Ballot machine architecture
+* Design a logging system  – Splunk or ELK
+* Design Netflix, Youtube,  Spotify –Grokking the System Design Interview
+* Build a machine learning system to detect if a fake user.
+* How do you design a system with 99.999% availability
+* Design an amusement Park Ticketing system for user ride efficiency
+* Design Uber –Grokking the System Design Interview
+* Design an Inventory Management System
+* Design a Video Conferencing application. – InfoQ Solution 
+* Design any of the above architectures only using AWS, GPC or Azure- For Any cloud team.
+* Troubleshoot a slow website or a slow e-reading device.
+
+**Steps on Tackling a System Design Interview **
+* Ask as many questions as possible to get a clear understanding of the requirements. 
+* Write them down the main use cases on the whiteboard.
+* Ask re-clarifying and scope related questions.
+* Once you have reqs written down draw up a flow diagram with various components and how they are connected and talk about the possible use cases.
+* Think out loud. Verify your assumptions with the interviewer.
+* Be prepared to write up the APIs specs for the flows and split the applications down by features.
+* Also, you would need to have a fair understanding of various types of databases. When do you use RDBMS vs NoSQL? When do you use a message queue? Which type of queue would you use?
+* Detailing what kind of cache you would use and where.
+* Talk about scaling, Redundancy, DR.
+
+
+
