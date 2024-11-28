@@ -47,21 +47,24 @@
 |           | web design       | R1(Sep) |          |
 |           | Amz whitepapers  |         |          |
 
-### R7 Dev Interview
-* Dsa - R1(feb)
-* Grok ooad -R1(feb)
-* Sd1 - R1(feb)
-* Sd2 - R1(feb)
-
-### R7 PDM Interview
-* Estimation
-* Case wharton
-* Crack pdm
-* Decode
-
+## Dev and PDM Intvw
+| Theme            | Topic         | Status  | Comments |
+|------------------|---------------|---------|----------|
+| R7 Dev Interview | Dsa           | R1(feb) |          |
+|                  | Grok ooad     | R1(feb) |          |
+|                  | Sd1           | R1(feb) |          |
+|                  | Sd2           | R1(feb) |          |
+| R7 PDM Interview | Guesstimation |         |          |
+|                  | Case wharton  |         |          |
+|                  | Crack pdm     |         |          |
+|                  | Decode        |         |          |
 
 ## R8 PFin Reading
-### Basics
+**ETW**
+* ETW MF list
+* ETW Qs
+
+**Basics**
 * xls/online calc
 * Amz P Fin Basics - Jan
 * Monika p fin - Jan
@@ -73,11 +76,7 @@
 * Cfp formulas 
 * Yt case studies 3 
 
-### ETW
-* ETW MF list
-* ETW Qs
-
-### Problem set
+**Problem set**
 * Yt edu infily
 * Tvm pdf 
 * Nism workbook
@@ -85,7 +84,7 @@
 * Income Tax booklet
 * cleartax blogs
 
-### P Fin
+**P Fin**
 * Manish C (2)
 * Nandish (1)
 * PVS retire rich 
@@ -111,7 +110,3 @@
 | LivePrj reqs design PRs |        |            |
 | Api deck                |        |            |
 | Api spec                |        |            |
-
-
-
-
