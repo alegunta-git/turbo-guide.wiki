@@ -1,4 +1,5 @@
-## DDG Bangs examples
+## G Search examples
+### ddg commands
 * G adv : iphone 15 Site: https://www.theverge.com
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 * g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
@@ -34,17 +35,6 @@
 * news ios 15 , password 8 , 5 para lorem , **windows cheatsheet** ,video easy recipes , life quotes
 * best hero in mission impossible !g !w !imdb 
 
-**ddg bangs tutorial**
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
-* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
-* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
-* [ddg Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
-* [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
-* [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-
 ## 101 blog titles
 * Cheat sheet on / checklist for / top 10 
 * Beginners/Intermediate/Expert guide
@@ -64,6 +54,19 @@
 * inspirational quotes ,  
 * predictions about future of  ,  trends about , new in ...
 * 100 most popular cross-platform free software , List of Resources for
+
+
+**BSA**
+* Payroll processing systems (vb/java/documentation) 
+* payroll processing features , Top 10 payroll processing systems 
+* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
+* customer registration form ,  java ui , mainframe systems screen
+* meta data/web service example / wireframe tutorial
+* mobile banking , mobile banking products , oss
+* aml comliance / aml system requirements /aml functionality /aml transaction monitoring / credit appraisal
+* anti fraud system for banks , anti money laundering 
+* healthcare regulations in us
+
 
 ## Google Search
 **Video Search**
@@ -190,6 +193,17 @@
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 * [Popular Keywords | WordStream](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+
+**ddg bangs tutorial**
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
+* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
+* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
+* [ddg Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
+* [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
+* [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
 
 ## Keywords
 * [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
