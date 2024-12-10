@@ -1,15 +1,16 @@
-## upsc , Tools
+## R1-7 reading
 **R1 UPSC**
 * The Hindu editorial - Daily 
 * PIB press release - Daily   
 * Economy mind maps           
 * ARC reports                 			
 
+**R5 search**
+* G search operator
+* Mck deck
+* Minto pyramid
+* Xls fin modeling
 
-| R5 search | G search operator           |          |          |
-|           | Mck deck                    |          |          |
-|           | Minto pyramid               |          |          |
-|           | Xls fin modeling            |          |          |
 
 ## BSA and PM
 | Theme  | Topics                  | Status   | Comments |
@@ -60,6 +61,16 @@
 |                  | Crack pdm     |         |          |
 |                  | Decode        |         |          |
 
+## API Reading
+* Api  glossary*
+* yt postman
+* books Rest API
+* API Spec eFax
+* Api deck
+* Api spec
+* LivePrj reqs
+
+
 ## R8 PFin Reading
 **Basics**
 * xls fin fix 
@@ -107,13 +118,5 @@
 * WB Ltr shareholders
 
 
-## API Reading
-* Api  glossary*
-* yt postman
-* books Rest API
-* API Spec eFax
-* Api deck
-* Api spec
-* LivePrj reqs
 
 
