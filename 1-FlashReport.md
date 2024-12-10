@@ -1,3 +1,31 @@
+## R8 PFin
+1. The Financial Independence Marathon Vinod Bhat , 12/10
+1. A Boring Way To Get Rich Dhirendra Kumar , 12/05
+1. 80-20 Money Makeover  Arun Kumar  
+1. Let's Talk Money - Monika H
+1. Let's Talk Mutual Funds - Monika H
+1. How to be Your Own Financial Planner in 10 steps , Manish Chauhan
+1. 16 Personal Finance Principles Every Investor Should Know ,MC
+1. Nandish (1)
+1. Retire Rich Invest 40/day , P V Subramanyam
+1. You Can Be Rich Too : With Goal Based Investing ,  P V Subramanyam (Author), M Pattabiraman (Author)
+1. From the rat race to Financial Freedom ,Manoj Arora
+1. The Autobiography of a Stock, Manoj Arora , 
+1. The Money Guide by Anushka Rathod 
+
+
+
+
+## API Reading
+* Api  glossary*
+* yt postman
+* books Rest API
+* API Spec eFax
+* Api deck
+* Api spec
+* LivePrj reqs
+
+
 ## R1-7 reading
 **R1 UPSC**
 * The Hindu editorial - Daily 
@@ -37,17 +65,8 @@
 |             | Github   |         |          |
 |             |  Jenkins |         |          |
 
-## R7 Design
-| Theme     | Topics           | Status  | Comments |
-|-----------|------------------|---------|----------|
-| R7 Design | CICD             |         |          |
-|           | Design interface | R1(Sep) |          |
-|           | Web patterns     | R1(Sep) |          |
-|           | Mobile patterns  | R1(Sep) |          |
-|           | UI Patterns      | R1(Aug) |          |
-|           |  DB Models       |         |          |
-|           | web design       | R1(Sep) |          |
-|           | Amz whitepapers  |         |          |
+**R7 Design**
+
 
 ## Dev and PDM Intvw
 | Theme            | Topic         | Status  | Comments |
@@ -60,15 +79,6 @@
 |                  | Case wharton  |         |          |
 |                  | Crack pdm     |         |          |
 |                  | Decode        |         |          |
-
-## API Reading
-* Api  glossary*
-* yt postman
-* books Rest API
-* API Spec eFax
-* Api deck
-* Api spec
-* LivePrj reqs
 
 
 ## R8 PFin Reading
@@ -91,29 +101,16 @@
 * Income Tax booklet
 
 **books**
-1. How to be Your Own Financial Planner in 10 steps , Manish Chauhan
-1. 16 Personal Finance Principles Every Investor Should Know ,MC
-1. Nandish (1)
-1. The Financial Independence Marathon Vinod Bhat
-1. 80-20 Money Makeover  Arun Kumar  
-1. Let's Talk Money - Monika H
-1. Let's Talk Mutual Funds - Monika H
-1. A Boring Way To Get Rich Dhirendra Kumar
-1. The Money Guide by Anushka Rathod 
-1. Retire Rich Invest 40/day , P V Subramanyam
-1. You Can Be Rich Too : With Goal Based Investing ,  P V Subramanyam (Author), M Pattabiraman (Author)
-1. From the rat race to Financial Freedom ,Manoj Arora
-1. The Autobiography of a Stock, Manoj Arora , 
-1. Richest man babylon
-1. Rich dad poor dad
-1. Master p fin math
-1. The one page financial plan carl richards
-1. Money Makeover Dave ramsey
 
-**masters**
+**Others**
 * Come into trading room
-* PL books
+* Richest man babylon
+* Rich dad poor dad
+* Master p fin math
+* The one page financial plan carl richards
+* Money Makeover Dave ramsey
 * blogs ( Clertax ,fincal)
+* PL books
 * Essays of WB
 * WB Ltr shareholders
 
