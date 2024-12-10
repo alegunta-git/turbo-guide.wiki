@@ -1,10 +1,11 @@
 ## upsc , Tools
-| Theme     | Topics                      | Status   | Comments |
-|-----------|-----------------------------|----------|----------|
-| R1 UPSC   | The Hindu editorial - Daily |          |          |
-|           | PIB press release - Daily   |          |          |
-|           | Economy mind maps           | R1 (Apr) |          |
-|           | ARC reports                 | R1(nov)  |          |
+**R1 UPSC**
+* The Hindu editorial - Daily 
+* PIB press release - Daily   
+* Economy mind maps           
+* ARC reports                 			
+
+
 | R5 search | G search operator           |          |          |
 |           | Mck deck                    |          |          |
 |           | Minto pyramid               |          |          |
@@ -60,53 +61,59 @@
 |                  | Decode        |         |          |
 
 ## R8 PFin Reading
-**ETW**
-* ETW MF list
-* ETW Qs
-
 **Basics**
-* xls/online calc
-* Amz P Fin Basics - Jan
-* Monika p fin - Jan
-* Monika MF - Jan ?
-* Dhirendra MF - Mar , Nov
+* xls fin fix 
+* online calc
 * NISM IA1 - nov
 * NISM IA2 - nov
 * IMS 30 pdf  
-* Cfp formulas 
+* ETW MF list
+* ETW Qs
 * Yt case studies 3 
 
 **Problem set**
-* Yt edu infily
+* Cfp formulas 
 * Tvm pdf 
+* Yt edu infily
 * Nism workbook
 * Madhu sinha
 * Income Tax booklet
-* cleartax blogs
 
-**P Fin**
-* Manish C (2)
-* Nandish (1)
-* PVS retire rich 
-* MA rat race to fin freedom 
-* MA Stock autobiography
-* Richest man babylon
-* Rich dad poor dad
-* Master p fin math
-* 1 page fin plan
-* Dave r money makeover
-* WB Ltr shareholders
-* Essays of WB
+**books**
+1. How to be Your Own Financial Planner in 10 steps , Manish Chauhan
+1. 16 Personal Finance Principles Every Investor Should Know ,MC
+1. Nandish (1)
+1. The Financial Independence Marathon Vinod Bhat
+1. 80-20 Money Makeover  Arun Kumar  
+1. Let's Talk Money - Monika H
+1. Let's Talk Mutual Funds - Monika H
+1. A Boring Way To Get Rich Dhirendra Kumar
+1. The Money Guide by Anushka Rathod 
+1. Retire Rich Invest 40/day , P V Subramanyam
+1. You Can Be Rich Too : With Goal Based Investing ,  P V Subramanyam (Author), M Pattabiraman (Author)
+1. From the rat race to Financial Freedom ,Manoj Arora
+1. The Autobiography of a Stock, Manoj Arora , 
+1. Richest man babylon
+1. Rich dad poor dad
+1. Master p fin math
+1. The one page financial plan carl richards
+1. Money Makeover Dave ramsey
+
+**masters**
 * Come into trading room
+* PL books
+* blogs ( Clertax ,fincal)
+* Essays of WB
+* WB Ltr shareholders
+
 
 ## API Reading
-| Topic                   | Status | Comments   |
-|-------------------------|--------|------------|
-| Api glossary            | Oct    |            |
-| yt swagger              |        |            |
-| yt postman              |        |            |
-| books Rest api          |        | make notes |
-| API Spec eFax           |        |            |
-| LivePrj reqs design PRs |        |            |
-| Api deck                |        |            |
-| Api spec                |        |            |
+* Api  glossary*
+* yt postman
+* books Rest API
+* API Spec eFax
+* Api deck
+* Api spec
+* LivePrj reqs
+
+
