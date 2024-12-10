@@ -5,6 +5,77 @@
 |        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
 |        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
 
+**Simple Portfolio**
+* Goals : Long term view Financial Goals , Retirement Plan
+* Bank A/c : 1-2 Bank A/c , 1-2 FD/RD short term goals 
+* Insurance : 1-2 term plans (Life ins), 1 health insurance policy
+* PPF : EPF/PPF/SA/Gratuity – 1
+* MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 
+* Stocks : Stocks 10-20 
+* Others : 1-2 credit cards 
+
+**Fin Planning**
+* Planning ; Tax Planning , Investment Planning , Estate Planning , Sample Will
+* Emergency Fund : 6m expenses
+* Insurance : Life Ins , Term plan  ,  Health , 2w/4w , House , Travel ,Optimize Life Insurance Policies
+* Debt : RD , FD , PPF , EPF , POMIS , NSC/Bonds
+* Equity : Stocks , Mutual Fund(SIP) , ELSS,
+* Gold : Jewelry , Bar , ETF
+* Real Estate : House , Plot , Commercial , Antiques , House 
+
+**Finance Topics**
+* Major Goals in Life : Children’s Education , Children’s Marriage , Buying a House , Independent Retirement
+* Minor Goals : Home Renovation , Int Vacations , Car Purchase , Buy gadgets , Holiday Home / Family Gifting , Charity work
+* Major Spend areas : Weddings , Healthcare/Emergencies , Home Loans , Personal Loan , Educational Loan , Loans against shares
+* Banking Svc : Self / Spouse / Parents , Internet/Tele- Banking , Credit Card , Debit card , Forex Card , KYC , nomination
+* Online bill payment , Demat Services , Investment services , Pension Plan ,  Children's Plan  
+* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold) , Credit Report , Debt repayment CC , 
+* Rent from Tenant (+) monthly payment , Shifting House (-) 
+* Organize Finance Life , Clean up portfolio
+
+
+**Rule of Thumb**
+* Benjamin Franklin says: "An investment in knowledge pays the best interest".
+* Net Worth  = Age * Pretax Income / 10 
+* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
+* 50/30/20 : monthly income is Rs. 50,000, saving 10000
+* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
+* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
+* 10X life insurance rule , 10 time annual income
+* 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
+* Rule of 70 ( 1/2x , Inflation)
+
+**Quadrant of spending**
+* Important Urgent : Bills ,Immediate Needs , E medical expenses for self & family or friends , Tax Penalties , Legal Judgments
+* Important Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Biz Imp , Preventive Health , Investment – tools
+* Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
+* Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
+
+**Ratios & Formulas**
+* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
+* Income , Expense , Asset , Liability  
+* Income - Expense = Cash Flow 
+* Assets - Debts = Net Worth
+* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
+* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
+* = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
+* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
+* Purchasing Power ,   =10,000/ (1+5%) ^10 = 6,139
+* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
+* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
+* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
+* loan 10l ,11 per cent ,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
+* Savings Ratio = Savings / Gross Income , target 20% savings rate,
+* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
+* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
+* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
+* Payback period = Initial investment amount/value ÷ Cash flow per year
+* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
+* Tax Adjusted returns TR = NR * (1-tax rate), where TR: tax adjusted return and NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
+
+
+
 **topics to read**
 1. Income tax
 1. JAIIB (basics ,adv)
@@ -25,85 +96,8 @@
 1. Read Balance Sheet , Income Statement  , Cashflow  , Annual Report
 1. Returns , Risks , Cost ,Liquidity , Rebalance Portfolio 1-2 yrs
 
-**Simple Portfolio**
-* Goals : Long term view Financial Goals , Retirement Plan
-* Bank A/c : 1-2 Bank A/c , 1-2 FD/RD short term goals
-* Insurance : 1-2 term plans (Life ins), 1 health insurance policy
-* PPF : EPF/PPF/SA/Gratuity – 1
-* MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 
-* Stocks : Stocks 10-20 
-* Others : 1-2 credit cards 
-
-**Investment/Fin Planning**
-* Planning ; Tax Planning , Investment Planning , Estate Planning , Sample Will
-* Emergency Fund : 6m expenses
-* Insurance : Life Ins , Term plan  ,  Health , 2w/4w , House , Travel 
-* Debt : RD , FD , PPF , EPF , POMIS , NSC/Bonds
-* Equity : Stocks , Mutual Fund(SIP) , ELSS,
-* Gold : Jewelry , Bar , ETF
-* Real Estate : House , Plot , Commercial , Antiques , House 
-* Clean up Other Investments , Organize Finance Life
-* Emergency Fund  , Health Insurance , Optimize Life Insurance Policies ,
-* Short Long Term Goals planning , Credit Report , Debt repayment
-* Estate planning 
-
-**Banking Services**
-* Self / Spouse / Parents ( OL , PV )
-* Internet/Tele- Banking , Online bill payment
-* Demat Services , Online Share trading
-* Investment services , Pension Plan ,  Children's Plan  
-* Credit Card , Forex Card
-* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold)
-* Shifting House (-) 
-* Rent from Tenant (+) monthly payment
-
-**Financial Goals**
-* Major Goals in Life 
-* Children’s Education , Children’s Marriage , Buying a House , Independent Retirement
-* Minor Goals
-* Home Renovation , Int Vacations , Car Purchase , Buy gadgets , Holiday Home /  Corpus for Start-up /  Family Gifting
-* Reducing Tax Outgo by Tax Planning , Charity work
-* Major Spend areas
-* Weddings , Healthcare/Emergencies , Home Loans , Personal Loan , Educational Loan , Loans against shares
-* CC Debt , Taxes  ,  Insurance(Life,Medical)
-
-**Rule of Thumb**
-* Benjamin Franklin says: "An investment in knowledge pays the best interest".
-* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
-* Net Worth  = Age * Pretax Income / 10 
-* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
-* 50/30/20 : monthly income is Rs. 50,000, saving 10000
-* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
-* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
-* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
-* 10X life insurance rule , 10 time annual income
-* 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
-* Rule of 70 ( 1/2x , Inflation)
-
-**Ratios**
-* Income , Expense , Asset , Liability  |  Income - Expense = Cash Flow |  Assets - Debts = Net Worth
-* Savings Ratio = Savings / Gross Income , target 20% savings rate,
-* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
-* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
-* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
-* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
-* Tax Adjusted returns TR = NR * (1-tax rate), where TR: tax adjusted return and NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
-* Payback period = Initial investment amount/value ÷ Cash flow per year
-
-**Formulas**
-* Inflation
-* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
-* = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
-* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
-* Purchasing Power ,   =10,000/ (1+5%) ^10 = 6,139
-* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
-* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
-* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
-* loan 10l ,11 per cent ,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
 
 ## Mutual Funds
-
-**Mutual Funds**
 * CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
 * Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
 * [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
@@ -113,6 +107,9 @@
 * Future value of SIP  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120),15% , 15% per annum - 15/12 = 1.25% = 0.0125 
 * S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
 * 15 15 15 , Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
+
+**Mutual Funds**
+
 * [MF glossary](https://cafemutual.com/glossary)
 * [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
 * [top mf 2022](https://bemoneyaware.com/top-mutual-funds/)
@@ -158,12 +155,6 @@
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
 
-## Quadrant of spending
-* Important Urgent : Bills ,Immediate Needs , E medical expenses for self & family or friends , Tax Penalties , Legal Judgments
-* Important Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Biz Imp , Preventive Health , Investment – tools
-* Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
-* Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
-
 **Fin Calc**
 * https://www.icicidirect.com/calculators
 * https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
@@ -179,16 +170,9 @@
 * [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
 * [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [Retire 40s](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
-* [100rs Nikhil](https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28)
+* https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28
 * [The neighbor we didn't know we needed! | Short Film - YouTube](https://www.youtube.com/watch?v=ZeS0pB1xfco)
 
-
-**Blog**
-* [UmaS articles](https://muckrack.com/uma-shashikant/articles)
-* [GetMoneyRich](https://getmoneyrich.com/start-here/)
-* [bemoneyaware](https://bemoneyaware.com/income-tax/)
-* [GMR MF7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
-* [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
 
 
 **FinCal blogs**
@@ -205,18 +189,9 @@
 * Equity MF screener : https://freefincal.com/equity-mutual-fund-screener-july-2024-shortlist-consistent-performers/
 
 
-**Finance Gurus**
-* [Fin Formulas index](https://financeformulas.net/index.html)
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Mental Models Farnham ](https://fs.blog/mental-models/)
-* [zerodha varsity](https://zerodha.com/varsity/)
-* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
-* [How to Run a $10M+ Business in 1 Hour per Week - YouTube](https://www.youtube.com/watch?v=AGWs3Y3b-pg)
-* [The Ultimate Stock Market Course | Beginner to Pro Fundamental & Technical Shares Analysis - YouTube](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=WL&index=9&pp=gAQBiAQB)
 
 **YT pfin**
+* [Fin Formulas index](https://financeformulas.net/index.html)
 * save money chatgpt :https://youtu.be/tDnW0riCvKU?si=MgfV5jnhDhMEug-V	
 * financially free 7 yrs :  https://youtu.be/6i4iKxVcFmQ?si=CUppo_owtUtr_75-	
 * make crores w/ low sal : https://youtu.be/eLTgu4YfyFg?si=NJJqnBCqk2hd6Vl5	
@@ -226,3 +201,6 @@
 * bbc pfin tips : https://youtu.be/qZI_Bp3OKFA?si=zY4MhSeMquvE66eM	
 * tech revolutinoze pfin :https://youtu.be/yYkI-JVgxYg?si=2EaYkL5rzwfWtdsp	
 * civil engr tips : https://youtu.be/wEvbI-ToHZw?si=U3uGp5U72MTjiAVK	
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
+* [How to Run a $10M+ Business in 1 Hour per Week - YouTube](https://www.youtube.com/watch?v=AGWs3Y3b-pg)
+* [The Ultimate Stock Market Course | Beginner to Pro Fundamental & Technical Shares Analysis - YouTube](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=WL&index=9&pp=gAQBiAQB)
