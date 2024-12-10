@@ -14,9 +14,22 @@ Welcome to the turbo-guide wiki!
 
 **FinNews**
 * [G Finance](https://www.google.com/finance/?hl=en)
-* Bse sensex today 
-* gold price today / month
+* 1p Data : Market KPI's (Bse sensex today , gold price today / month )
+* Bank Interest rates comparison chart , EMI trends for Home * Car loan , Interest rates
 * Market Watch : m/e check trends bse sensex % Change (+-3%) , US Dollar , Brent Oil
+* Income tax old and new regime details
+* Track nifty index daily basis , 40% index changes 3% (Check for dips)
+
+
+**Fin Calc**
+* https://www.icicidirect.com/calculators
+* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
+* https://cleartax.in/s/future-value-calculator
+* https://www.calculator.net/finance-calculator.html
+* https://www.calculator.net/sitemap.html
+* http://emicalculator.net/loan-calculator/#
+* https://groww.in/calculators
+
 
 **Fin Links**
 * [moneycontrol.com](http://moneycontrol.com/)
