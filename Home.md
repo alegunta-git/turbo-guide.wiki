@@ -71,5 +71,17 @@ Welcome to the turbo-guide wiki!
 * h imp : too much time on gtd and scrub activities 
 * task mgmt - use trackers to sequence implementation
 
+**Markdown Symbols**
+* # heading 1
+* ###### heading 6
+* *italics*
+* **bold text**
+* ***bold and italics***
+* > blockquote
+* */- unordered list
+* 1 ordered list
+* ![lmage Description](/path/to/image)
+* [Link Text](link url)
+
 
 
