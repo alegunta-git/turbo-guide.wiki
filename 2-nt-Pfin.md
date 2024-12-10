@@ -22,6 +22,12 @@
 * Equity : Stocks , Mutual Fund(SIP) , ELSS,
 * Gold : Jewelry , Bar , ETF
 * Real Estate : House , Plot , Commercial , Antiques , House 
+* [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
+* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
+* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
+* [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
+* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
+
 
 **Finance Topics**
 * Major Goals in Life : Children’s Education , Children’s Marriage , Buying a House , Independent Retirement
@@ -76,16 +82,17 @@
 * Payback period = Initial investment amount/value ÷ Cash flow per year
 * Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
 * Tax Adjusted returns TR = NR * (1-tax rate), where TR: tax adjusted return and NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
-* Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
-* Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
 * Future value of SIP  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120),15% , 15% per annum - 15/12 = 1.25% = 0.0125 
 * S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
 * 15 15 15 , Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
-* [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
-* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
-* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
-* [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
-* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
+* Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
+* Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
+* BETA : Beta measures the volatility of a stock's returns relative to the market index. beta of 1.3 indicates that a stock
+tends to move 3% more than the Nifty in the same direction. So, if  Nifty rises 1%, stock move higher by 13%; but if index falls 1%, stock will fall
+13%. In simple words, a higher beta represents a higher risk in investment.
+* ALPHA : The measure of a fund's risk-adjusted return. IT is derived by comparing  fund's actual returns and the expected returns as
+determined by its level of risk (beta). A positive alpha indicates the fund has performed better than expected, while a negative
+alpha indicates the fund has underperformed.
 
 
 **Quadrant of spending**
@@ -105,7 +112,6 @@
   * Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
   * Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
 
-
 **Mutual Funds**
 * [MF glossary](https://cafemutual.com/glossary)
 * [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
@@ -117,6 +123,7 @@
 * [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
 * [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
 * [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
+
 
 **Stocks**
 * https://www.equitymaster.com/
