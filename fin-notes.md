@@ -95,7 +95,6 @@
 
 
 **YT pfin**
-* [Fin Formulas index](https://financeformulas.net/index.html)
 * save money chatgpt :https://youtu.be/tDnW0riCvKU?si=MgfV5jnhDhMEug-V	
 * financially free 7 yrs :  https://youtu.be/6i4iKxVcFmQ?si=CUppo_owtUtr_75-	
 * make crores w/ low sal : https://youtu.be/eLTgu4YfyFg?si=NJJqnBCqk2hd6Vl5	
