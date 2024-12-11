@@ -13,6 +13,13 @@
 * [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
 
 
+**FinNews**
+* 1p Data : Market KPI's (Bse sensex today , gold price today / month )
+* Market Watch : m/e check trends bse sensex % Change (+-3%) , US Dollar , Brent Oil
+* Track nifty index daily basis , 40% index changes 3% (Check for dips)
+* Bank Interest rates Home/Car loan 
+* Income tax old and new regime details
+
 ## Fin Quotes
 * Necessity is the mother of invention 
 * An investor without investment objectives is like a traveler without a destination
