@@ -20,6 +20,43 @@
 * [economist chart of day](https://www.economist.com/graphic-detail)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
+
+**CRF KPI**
+| C                       | R             | Fin                    | H  Imp          | H        | Tasks        |
+|-------------------------|---------------|------------------------|-----------------|----------|--------------|
+| skills/prj exp          | Pujas         | Read core books        | EPC             | BLSD     | Flash Report |
+| i/vw prep               | Tvl Plan/Hols | Homework (Prd/Metrics) | PCB             | Exercise | Tickler File |
+| JS CV LI                |               | Track IE AL Investment | GTD / Declutter | Checkup  |              |
+
+| Tasks                         | Reading              | P Finance                         | Work                             |
+|-------------------------------|----------------------|-----------------------------------|----------------------------------|
+| g keep , notes , prj list     | R1to7 , pfin reading | fin Tasks , rdg list , calculator | 90d OKR's , w/e review           |
+| Monthly tasks, W/e rvw , bujo | Highlights, Revision | IE , AL , Inv Tr, ratios          | Tasks , collate docs             |
+|                               |                      |                                   | Prj , Prcs Imp , KM Wikis        |
+|                               |                      |                                   | Sal , W/L balance , g , learning |
+
+**SDLC**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
+|               | User Story   | BE                 | System design | Test scenarios  |        |
+|               | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
+
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
+
+
+
 ## Apple & SteveJobs
 1. Moola Mantray of Apple : **Simplify , Simplify , Simplify** 
 1. 1.Simplify 2.Focus 3.Relentless in execution)
