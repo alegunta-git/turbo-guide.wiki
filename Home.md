@@ -15,39 +15,10 @@ Welcome to the turbo-guide wiki!
 **FinNews**
 * [G Finance](https://www.google.com/finance/?hl=en)
 * 1p Data : Market KPI's (Bse sensex today , gold price today / month )
-* Bank Interest rates comparison chart , EMI trends for Home * Car loan , Interest rates
 * Market Watch : m/e check trends bse sensex % Change (+-3%) , US Dollar , Brent Oil
-* Income tax old and new regime details
 * Track nifty index daily basis , 40% index changes 3% (Check for dips)
-
-
-**Fin Calc**
-* https://www.icicidirect.com/calculators
-* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
-* https://cleartax.in/s/future-value-calculator
-* https://www.calculator.net/finance-calculator.html
-* https://www.calculator.net/sitemap.html
-* http://emicalculator.net/loan-calculator/#
-* https://groww.in/calculators
-
-
-**Fin Links**
-* [moneycontrol.com](http://moneycontrol.com/)
-* [equitymaster.com](http://equitymaster.com/)
-* [valueresearchonline.com](http://valueresearchonline.com/)
-* [nseindia.com](http://nseindia.com/)
-* [profit.ndtv.com](http://profit.ndtv.com/)
-* [money.rediff.com](http://money.rediff.com/)
-* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
-* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
-* [Value research](https://www.valueresearchonline.com/funds/)
-
-**Stocks**
-* https://www.screener.in/
-* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
-* [MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
-* [ycharts.comfinancials.morningstar.com](http://ycharts.comfinancials.morningstar.com/)
-* [4-traders.com](http://4-traders.com/)
+* Bank Interest rates Home/Car loan 
+* Income tax old and new regime details
 
 **chatgpt**
 * [chatgpt](https://chatgpt.com/)
