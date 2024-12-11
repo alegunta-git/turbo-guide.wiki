@@ -14,6 +14,34 @@
 * Stocks : Stocks 10-20 
 * Others : 1-2 credit cards 
 
+**Fin Calc**
+* https://www.icicidirect.com/calculators
+* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
+* https://cleartax.in/s/future-value-calculator
+* https://www.calculator.net/finance-calculator.html
+* https://www.calculator.net/sitemap.html
+* http://emicalculator.net/loan-calculator/#
+* https://groww.in/calculators
+
+
+**Fin Links**
+* [moneycontrol.com](http://moneycontrol.com/)
+* [equitymaster.com](http://equitymaster.com/)
+* [valueresearchonline.com](http://valueresearchonline.com/)
+* [nseindia.com](http://nseindia.com/)
+* [profit.ndtv.com](http://profit.ndtv.com/)
+* [money.rediff.com](http://money.rediff.com/)
+* [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
+* [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
+* [Value research](https://www.valueresearchonline.com/funds/)
+
+**Stocks**
+* https://www.screener.in/
+* [sensex historical data](https://in.investing.com/indices/sensex-historical-data)
+* [MoneyControl](https://www.moneycontrol.com/stocksmarketsindia/)
+* [ycharts.comfinancials.morningstar.com](http://ycharts.comfinancials.morningstar.com/)
+* [4-traders.com](http://4-traders.com/)
+
 **Fin Planning**
 * Planning ; Tax Planning , Investment Planning , Estate Planning , Sample Will
 * Emergency Fund : 6m expenses
