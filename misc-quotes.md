@@ -1,60 +1,144 @@
-## LIG 
-* Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
-* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-* [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-* manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
-* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
-* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [economist chart of day](https://www.economist.com/graphic-detail)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+**To learn**
+* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
+* PM : WBS , Project Schedule , Fin modeling
+* Study : Speed reading , Note Taking(Cornell,mindmap) , APA Format , English Grammer 
+* UPSC : The Hindu NP editorials , Press release PIB , Ind Eco survey , How to identify Key message in np article
+* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
+* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
+* Case Ivw : 26 Case I Fx , Guesstimate Qs
+* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
+* Design :  UI Patterns , DB Models , IA examples , Web Design
+* Others : SQL Queries , batch prog ,  cmd , Python code snippets
 
+**Reading**
+* Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
+* Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
 
-**CRF KPI**
-| C                       | R             | Fin                    | H  Imp          | H        | Tasks        |
-|-------------------------|---------------|------------------------|-----------------|----------|--------------|
-| skills/prj exp          | Pujas         | Read core books        | EPC             | BLSD     | Flash Report |
-| i/vw prep               | Tvl Plan/Hols | Homework (Prd/Metrics) | PCB             | Exercise | Tickler File |
-| JS CV LI                |               | Track IE AL Investment | GTD / Declutter | Checkup  |              |
+**UPSC To Read**
+* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics
+* Core Books ( Lakshmikanth , IR , Sanjiv Verma)
+* Ans writing : Essays , Toppers Ans scripts , Mind Map 
+* Adv : Imp Reports , ARC Reports , Constitution of India  , vikaspedia , arthapedia
+* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
 
-| Tasks                         | Reading              | P Finance                         | Work                             |
-|-------------------------------|----------------------|-----------------------------------|----------------------------------|
-| g keep , notes , prj list     | R1to7 , pfin reading | fin Tasks , rdg list , calculator | 90d OKR's , w/e review           |
-| Monthly tasks, W/e rvw , bujo | Highlights, Revision | IE , AL , Inv Tr, ratios          | Tasks , collate docs             |
-|                               |                      |                                   | Prj , Prcs Imp , KM Wikis        |
-|                               |                      |                                   | Sal , W/L balance , g , learning |
+**Prep Mistakes**
+* Starting late , Wasting attempts casually , 
+* no active learning/not producing output 
+* too much time on newspaper , unorganized notes prep,
+* Reading excessive resources/running after more concepts 
+* Not referring to syllabus/Prev year q papers
+* ignoring/postponing test and post-test analysis , lack of revision
+* skip writing practice , learning w/o connecting dots , 
+* not analyzing mistakes , not planning prep in phases ,
+* learning = time focus , achievement = skills efforts ,
+* Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 
-**SDLC**
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE                 | DSA           | Test Automation | Devops |
-|               | User Story   | BE                 | System design | Test scenarios  |        |
-|               | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
+**R1 Reading (Jan-Mar)**
+* 10d sabbatical ofc work , 
+* Read toppers prep 71 garima , Pavneet Singh guidance
+* Yt shorts prep tips , manuj IMP videos
+* Download marathon session , fast rdg
+* Feb 02 wiki reading list table , 
+* Correlate syllabus w np reading 
+* Buy hyd Economy mind map
 
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+**Prep Tips**
+* 400 days plan : Weekly Time table(topics/week)
+* 5 years Prev Year  Qs (topic wise), Mock Test(sun) , PYQs  : Keep it as near as possible
+* Follow the syllabus : Memorize the syllabus ,Know Syllabus(80%) 
+* Dont pile up books fomo , DONT Information Collector 
+* Daily News pdf , Mon Current Affairs ,  Reading newspaper
+* Regular reviewing 
+* 1-1-1 (Read 1 newspaper , 1 online res and 1 credible textbook/notes)
+* Read a 1 Standard book 10 times rather than 10 books only 1 time
+* NCERT 3 round reading ,  90days challenge 
+* Book Reading 
+* First reading should be casual
+* Second reading Analyse pyq papers
+* 3rd reading highlight key section second reading onwards
+* summarise paragraphs in your own words(notes,evernote)
+* practice mocks periodically
+* Practice writing skills : Refer to Rathod Mains topics list
+* practice mocks frequently , analyze mistakes , revise weak areas and  src book multiple times
+* Note making  : Diagrams , mind maps , Flow charts , Tables , Maps
+* Reading News Paper 
+* events , facts , issues - views/oped , misc,  2.5hrs to 45 min 
+* mark essential topics*
+* Current affairs - Monthly magazine , notes topic wise / date wise
+* newspaper cutouts - gs 1 2 3 4 topics
+* DAR - SWOT analysis 
 
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
+**Syllabus** 
+* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern)  , World History  , Indian society , Geography India , Geography World
+* GS2:Constitution ,Polity  , Governance  , Social Justice  , International relations
+* GS3 : Ind economy , Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure ,  Disaster Management  , Internal security
+* GS4 :Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
 
+**Topics**
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* History : Ancient Medieval , Harappa ,
+* Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey
+* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains
+* Polity : Preamble , Rights & Duties , President and Governor
+* Parliament and State legislature
+* Polity : federalism , Const bodies(CAG ,ECI , Niti)
+* IR : Organization , Conference , Summits , Reports , APEC
+* Reports , Indices
+* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank
+* Economics : BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
+* Science & Tech : IOT , AI , ML , blockchain , big data , biotech ,
+* Science & Tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
+* Agriculture : Rivers , Lakes, Soil , Vegetation , 
+
+**Books for upsc cse preparation**
+* Indian polity by m Laxmikant 
+* Ancient history by r s sharma
+* Mediaeval history by Satish Chandra 
+* Spectrum modern India
+* Geography Majid Hussain 
+* Culture by nitin singhania
+* Economy by Ramesh Singh 
+* Environment Shankar ias
+* Science and technology Ravi agharri 
+* Sociology ram Ahuja
+* International relations pavneet singh 
+* Internal security Ashok Kumar 
+* Governance by m Laxmikant
+* Ethics lexicon
+* Oxford Atlas
+* Essays disha 151
+* Arihant csat
+* World history by Arjun dev 
+* Disha 26 year pre solved mrunal 
+* Human and physical geography g c Leong 
+* Social problems in India by ram Ahuja
+
+**THE ULTIMATE GUIDE TO USE PHYSICS WALLAH APP**
+* Syllabus of various examinations
+* Test series , Previous Year’s Question Paper , Mock Tests . MCQs
+* NCERT Solutions , Notes for Classes , Formula Lists
+* Weekly Topic List: Create weekly topics list from  NEET syllabus.Stay aligned w/ coaching classes if enrolled, ensuring you don’t fall behind.
+* Basics First: Start w/ basics reading NCERT textbooks all subjects. Dive deep into text, diagrams, captions, summaries, points to ponder, and tables.
+* Consistent Revision: Regularly revise topics to reinforce learning.
+* Practice Previous Years’ Questions: Solve past NEET questions to understand exam patterns.
+
+**IIT Prep**
+* Review syllabus & Topics 
+* Length + weight age  , * Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
+* M(16)P(20)C(28), 64.3 = 192d (7m) 
+* Get study material  , Textbooks, Coaching material , 
+* Old Q papers , internet material , Attend Classes(HW,CW)
+* Understand concepts(reading/videos) , Videos 1.5x repeat , sticky notes
+* Time Management , Calendar - Study and Misc activities
+* Revise 2 subjects AM PM , Practice own(time table) 
+* Concept Maps  , Cram Formulae/Equations  , Mindmaps
+* Dog ear imp pages , Imp problem sets , Solve problem sets
+* Carry PDF/Audio and Video files in phone for revision
+* Note taking , Notes1(rough) , underline , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
+* Sample problem , re-read , active recall , star tough q's  , Do mock exams (2/3hr slot) 
+* Review mistakes , identify weak areas/mistakes/complex topics
 
 
 ## Apple & SteveJobs
