@@ -394,6 +394,38 @@
 | Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
 
 
+**Top Mobile apps**
+* WhatsApp, Facebook , Instagram , Messenger
+* WeChat , YouTube, Twitter , Spotify
+        
+**T20 web sites**
+* Search : Google , Video : Youtube
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* IM : Whatsapp , Telegram
+* Social : Facebook , Twitter , Tiktok 
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* Jobs :  Linkedin
+
+**Web Apps**
+* Web Search : Google , Bing , Duck Duck go                              
+* Video Search : Youtube                                                      
+* Image Search : Instagram , Pinterest                                        
+* Social Media : Facebook , Twitter , Tik Tok                                 
+* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
+* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
+* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
+* Jobs : Linked In , Indeed , Naukri                                  
+* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,             
+* Movie Search :  IMDB                                                        
+* Portal: Yahoo , MSN , Wordpress , Blogspot                           
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
+* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
+* Maps : G Maps                                                       
+* Storage : G Drive , Dropbox , Onedrive                                 
+* Email : Gmail ,Outlook , Omegle                                      
+* Products : Apple , Microsoft , Samsung , Oracle        
 
 
 
