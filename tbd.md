@@ -86,6 +86,7 @@
 * Select Messages Clearly – Top 3 items outline
 * Rehearse before speech
 
+## Domain
 **Product Domains**
 * Search : Google , Bing , Baidu 
 * Social : Facebook , WhatsApp , Twitter , Linkedin
@@ -99,7 +100,6 @@
 * QA : Wikipedia, Quora , Stackoverflow
 * Software : Apple , Microsoft , Oracle , Github
 
-## Domain
 **Adv Domain**
 * AI ML
 * Data Science
