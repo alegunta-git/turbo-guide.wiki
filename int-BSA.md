@@ -1,48 +1,8 @@
-## Case I
-**Case math**
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-* [Math5](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-
-**Case I Formulas**
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-
-
-
-
-**PDM Interview**
-* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
-* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
-
-**PDM Interview Prep **
-* Core : Lin , gayle , 
-* AMZ behavioral 
-* Product Design Qs , Estimation Qs
-* Case Math , Mental Math , Frameworks ,
-* Case I/w notes , V Cheng ,Case in point 
-* DSA revision 
-* Sys design , SRE , high scalability 
-* PDM i/w cheat sheet 
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc
-
-
-## Amazon Press release
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [Google PR](https://blog.google/)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **Unix**
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * taoup : http://www.catb.org/esr/writings/taoup/html/
+
 
 ## YT links PDM tech
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
@@ -64,6 +24,12 @@
 * yt chromedevtools : https://www.youtube.com/watch?v=oIrDcE4tG5A&list=WL&index=3&pp=gAQBiAQB
 * xls to chrome bookmarks : https://www.youtube.com/shorts/UAfqIbwiXjo
 
+## Amazon Press release
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [Google PR](https://blog.google/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 ## AWS
 * [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
@@ -165,6 +131,4 @@
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
-
-
 
