@@ -47,6 +47,7 @@
 * [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
 * [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
 
 
 **Mutual Funds**
@@ -93,18 +94,3 @@
 * [Retire 40s](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
 * https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28
 
-
-**YT pfin**
-* save money chatgpt :https://youtu.be/tDnW0riCvKU?si=MgfV5jnhDhMEug-V	
-* financially free 7 yrs :  https://youtu.be/6i4iKxVcFmQ?si=CUppo_owtUtr_75-	
-* make crores w/ low sal : https://youtu.be/eLTgu4YfyFg?si=NJJqnBCqk2hd6Vl5	
-* rich ppl invest : https://youtu.be/4WN6qVpOLxM?si=tiI9yQrCEp2Kdksz	
-* ram prasad mf : https://youtu.be/dt60T00CHh4?si=mtfdj-N8vFUBRjY0	
-* manage money 1%	: https://youtu.be/NEzqHbtGa9U?si=zIF2Ao7uLzgyqW3C	
-* bbc pfin tips : https://youtu.be/qZI_Bp3OKFA?si=zY4MhSeMquvE66eM	
-* tech revolutinoze pfin :https://youtu.be/yYkI-JVgxYg?si=2EaYkL5rzwfWtdsp	
-* civil engr tips : https://youtu.be/wEvbI-ToHZw?si=U3uGp5U72MTjiAVK	
-* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
-* [How to Run a $10M+ Business in 1 Hour per Week - YouTube](https://www.youtube.com/watch?v=AGWs3Y3b-pg)
-* [The Ultimate Stock Market Course | Beginner to Pro Fundamental & Technical Shares Analysis - YouTube](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=WL&index=9&pp=gAQBiAQB)
-* [The neighbor we didn't know we needed! | Short Film - YouTube](https://www.youtube.com/watch?v=ZeS0pB1xfco)
