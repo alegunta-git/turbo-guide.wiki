@@ -374,6 +374,26 @@
 * Top Skills-2 : BSA , IT PM , Cloud Architect Data science , CMS    
 
 
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| youtube    | playlists , music       |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| G Docs     | Sheets , Slides , sites        |
+| G Calendar | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     | Canned responses , star , labels , filters              |
+| G Search   | SEO Queries , Custom Search Engines                     |
+| edu        | G Books , G Scholar , good reads recommendations    |
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics , G Lens                           |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
+
+
 
 
 
