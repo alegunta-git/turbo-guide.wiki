@@ -12,16 +12,15 @@
 | Gain Your Financial Freedom with the 1% Formula                    | k   | 12/06 |
 | From the rat race to Financial Freedom ,Manoj Arora                | k   |       |
 | The Autobiography of a Stock, Manoj Arora ,                        | k   |       |
-| 80-20 Money Makeover Arun Kumar 12/10                              | k   |       |
+| 80-20 Money Makeover Arun Kumar                                    | k   | 12/10 |
 | What Every Indian Should Know Before Investing , Vinod Pottayil    | gd  |       |
 | Retire Rich Invest 40/day , P V Subramanyam                        | k   |       |
 | You Can Be Rich Too : Goal Based Investing , PVS                   | nt  |       |
 
-
 ## API 
 **API**
 * Api  glossary*
-* yt postman
 * books Rest API
+* yt postman
 * API Spec eFax
 * LivePrj reqs
