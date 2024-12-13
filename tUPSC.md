@@ -76,3 +76,132 @@
 * https://www.pw.live/exams/neet/neet-2024//
 * https://www.pw.live/exams/neet/neet-result-2023/
 * [Books in MBBS from 1st Year to Final Year!😱| MBBS Syllabus - YouTube](https://www.youtube.com/watch?v=4FitjW6BIMk&list=WL&index=2)
+
+**R1 Reading (Jan-Mar)**
+* 10d sabbatical ofc work , 
+* Read toppers prep 71 garima , Pavneet Singh guidance
+* Yt shorts prep tips , manuj IMP videos
+* Download marathon session , fast rdg
+* Feb 02 wiki reading list table , 
+* Correlate syllabus w np reading 
+* Buy hyd Economy mind map
+
+
+**UPSC To Read**
+* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics
+* Core Books ( Lakshmikanth , IR , Sanjiv Verma)
+* Ans writing : Essays , Toppers Ans scripts , Mind Map 
+* Adv : Imp Reports , ARC Reports , Constitution of India  , vikaspedia , arthapedia
+* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
+
+**Prep Mistakes**
+* Starting late , Wasting attempts casually , 
+* no active learning/not producing output 
+* too much time on newspaper , unorganized notes prep,
+* Reading excessive resources/running after more concepts 
+* Not referring to syllabus/Prev year q papers
+* ignoring/postponing test and post-test analysis , lack of revision
+* skip writing practice , learning w/o connecting dots , 
+* not analyzing mistakes , not planning prep in phases ,
+* learning = time focus , achievement = skills efforts ,
+* Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
+
+
+**Prep Tips**
+* 400 days plan : Weekly Time table(topics/week)
+* 5 years Prev Year  Qs (topic wise), Mock Test(sun) , PYQs  : Keep it as near as possible
+* Follow the syllabus : Memorize the syllabus ,Know Syllabus(80%) 
+* Dont pile up books fomo , DONT Information Collector 
+* Daily News pdf , Mon Current Affairs ,  Reading newspaper
+* Regular reviewing 
+* 1-1-1 (Read 1 newspaper , 1 online res and 1 credible textbook/notes)
+* Read a 1 Standard book 10 times rather than 10 books only 1 time
+* NCERT 3 round reading ,  90days challenge 
+* Book Reading 
+* First reading should be casual
+* Second reading Analyse pyq papers
+* 3rd reading highlight key section second reading onwards
+* summarise paragraphs in your own words(notes,evernote)
+* practice mocks periodically
+* Practice writing skills : Refer to Rathod Mains topics list
+* practice mocks frequently , analyze mistakes , revise weak areas and  src book multiple times
+* Note making  : Diagrams , mind maps , Flow charts , Tables , Maps
+* Reading News Paper 
+* events , facts , issues - views/oped , misc,  2.5hrs to 45 min 
+* mark essential topics*
+* Current affairs - Monthly magazine , notes topic wise / date wise
+* newspaper cutouts - gs 1 2 3 4 topics
+* DAR - SWOT analysis 
+
+**Syllabus** 
+* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern)  , World History  , Indian society , Geography India , Geography World
+* GS2:Constitution ,Polity  , Governance  , Social Justice  , International relations
+* GS3 : Ind economy , Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure ,  Disaster Management  , Internal security
+* GS4 :Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
+
+**Topics**
+* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* History : Ancient Medieval , Harappa ,
+* Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey
+* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains
+* Polity : Preamble , Rights & Duties , President and Governor
+* Parliament and State legislature
+* Polity : federalism , Const bodies(CAG ,ECI , Niti)
+* IR : Organization , Conference , Summits , Reports , APEC
+* Reports , Indices
+* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank
+* Economics : BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
+* Science & Tech : IOT , AI , ML , blockchain , big data , biotech ,
+* Science & Tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
+* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
+* Agriculture : Rivers , Lakes, Soil , Vegetation , 
+
+**Books for upsc cse preparation**
+* Indian polity by m Laxmikant 
+* Ancient history by r s sharma
+* Mediaeval history by Satish Chandra 
+* Spectrum modern India
+* Geography Majid Hussain 
+* Culture by nitin singhania
+* Economy by Ramesh Singh 
+* Environment Shankar ias
+* Science and technology Ravi agharri 
+* Sociology ram Ahuja
+* International relations pavneet singh 
+* Internal security Ashok Kumar 
+* Governance by m Laxmikant
+* Ethics lexicon
+* Oxford Atlas
+* Essays disha 151
+* Arihant csat
+* World history by Arjun dev 
+* Disha 26 year pre solved mrunal 
+* Human and physical geography g c Leong 
+* Social problems in India by ram Ahuja
+
+**THE ULTIMATE GUIDE TO USE PHYSICS WALLAH APP**
+* Syllabus of various examinations
+* Test series , Previous Year’s Question Paper , Mock Tests . MCQs
+* NCERT Solutions , Notes for Classes , Formula Lists
+* Weekly Topic List: Create weekly topics list from  NEET syllabus.Stay aligned w/ coaching classes if enrolled, ensuring you don’t fall behind.
+* Basics First: Start w/ basics reading NCERT textbooks all subjects. Dive deep into text, diagrams, captions, summaries, points to ponder, and tables.
+* Consistent Revision: Regularly revise topics to reinforce learning.
+* Practice Previous Years’ Questions: Solve past NEET questions to understand exam patterns.
+
+**IIT Prep**
+* Review syllabus & Topics 
+* Length + weight age  , * Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
+* M(16)P(20)C(28), 64.3 = 192d (7m) 
+* Get study material  , Textbooks, Coaching material , 
+* Old Q papers , internet material , Attend Classes(HW,CW)
+* Understand concepts(reading/videos) , Videos 1.5x repeat , sticky notes
+* Time Management , Calendar - Study and Misc activities
+* Revise 2 subjects AM PM , Practice own(time table) 
+* Concept Maps  , Cram Formulae/Equations  , Mindmaps
+* Dog ear imp pages , Imp problem sets , Solve problem sets
+* Carry PDF/Audio and Video files in phone for revision
+* Note taking , Notes1(rough) , underline , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
+* Sample problem , re-read , active recall , star tough q's  , Do mock exams (2/3hr slot) 
+* Review mistakes , identify weak areas/mistakes/complex topics
+
