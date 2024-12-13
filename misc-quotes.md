@@ -228,43 +228,6 @@
 * 80/20 Data  , Zipfs Law (1/x) , Power Curve , Long Tail , * 2 by 2 Matrix  ,  Pro-cons-Fixes ,  Sorting/Chronologies/Timelines 
 * Decision Matrix/Probability tree
 
-## Links
-**websites**
-* [YouTube](http://www.youtube.com/results?search_query=android)
-* [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
-* [Google Search](https://www.google.com/search?q=economics)
-* [Google shopping](https://shopping.google.com/?pli=1)
-* [Google Dictionary](https://www.google.com/search?q=define+remittance)
-* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
-* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
-* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
-
-**Shopping**
-* https://www.ebay.com/
-* https://www.croma.com/
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-
-**Amazon**
-* [Amz IN UPSC](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
-* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
-* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-
-
-**jobs**
-* [naukri](https://www.naukri.com/)
-* [linkedin](https://www.linkedin.com/login)
-* [it jobs](https://www.itjobswatch.co.uk/)
-
-**Gov Sites**
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-* [gov voter](https://electoralsearch.eci.gov.in/)
-
-**tools**
-* [table-magic](https://stevecat.net/table-magic/#)
-* [csv to column](https://convert.town/comma-separated-list-to-column)
-* [image to text](https://www.onlineocr.net/)
-* [textise](https://www.textise.net/)
-* [alt sw](https://alternative.me/)
 
 ## Devsites
 * Rem axiom: "good coders code, great coders reuse."
