@@ -1,3 +1,15 @@
+**To learn**
+* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
+* PM : WBS , Project Schedule , Fin modeling
+* Study : Speed reading , Note Taking(Cornell,mindmap) , APA Format , English Grammer 
+* UPSC : The Hindu NP editorials , Press release PIB , Ind Eco survey , How to identify Key message in np article
+* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
+* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
+* Case Ivw : 26 Case I Fx , Guesstimate Qs
+* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
+* Design :  UI Patterns , DB Models , IA examples , Web Design
+* Others : SQL Queries , batch prog ,  cmd , Python code snippets
+
 **CRF KPI**
 | C                       | R             | Fin                    | H  Imp          | H        | Tasks        |
 |-------------------------|---------------|------------------------|-----------------|----------|--------------|
