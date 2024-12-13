@@ -3,6 +3,13 @@
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 * [Popular Keywords | WordStream](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+
+
 
 **ddg bangs tutorial**
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
