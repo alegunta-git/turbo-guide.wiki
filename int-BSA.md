@@ -1,8 +1,78 @@
+## Testing
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)
+* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [onecore Test case Archives](https://onecore.net/archives)
 
-**Unix**
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* taoup : http://www.catb.org/esr/writings/taoup/html/
+**QA Topics**
+* Test Plan , Test Scenarios  ,
+* Test Cases ( Functional/Negative/Regression )
+* Test Automation : Selenium , Playwright 
+* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
 
+**Glossary**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+* [api glossary](https://rapidapi.com/blog/api-glossary/)
+
+## Domain Topics
+**IT Svc Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom
+* Manufacturing , FMCG , Supply Chain , Retail 
+* Travel , Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education , Consumer Govt 
+
+## BSA Topics
+**BSA**
+* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
+* Knowledge of Req patterns , Interfaces , Data modeling
+* Use cases , User Stories , User Guides , Diagrams ,
+* Cert : BABOK
+
+**BSA Qs**
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+* Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
+* Change Req , Handle CR , Process modeling
+* Use case framework , Explain Use cases , User stories , How capture functional reqs , 
+* Test Planning/Test Creation / test execution
+
+**yt domain**
+* CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
+* medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
+
+**bsa Links**
+* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [blog aotstudios](https://aoteastudios.com/blog/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
+* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
+
+**RML Patterns**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
+
+**22 Visual models BSA**
+* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* Activity Diagram , Business Domain Model , Scope Model 
+* Data Flow , Data model ,Use Case , UI Wireframe
+* Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context 
+* Evaluation Criteria , Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Process Flow ,  Process Improvement Progress Report 
+* Navigation Map , Org Chart , Performance Report 
 
 ## YT links PDM tech
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
@@ -24,21 +94,6 @@
 * yt chromedevtools : https://www.youtube.com/watch?v=oIrDcE4tG5A&list=WL&index=3&pp=gAQBiAQB
 * xls to chrome bookmarks : https://www.youtube.com/shorts/UAfqIbwiXjo
 
-## Amazon Press release
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [Google PR](https://blog.google/)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-
-## AWS
-* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [AWS framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
-* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-
 ## API
 **API Concepts**
 * HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
@@ -59,11 +114,6 @@
 * [Stripe API](https://stripe.com/docs/api/customers)
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
-
-## Mobile
-**Mobile(IOS/Android)**
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 
 ## Front End 
 **Web design**
@@ -93,8 +143,7 @@
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 * [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
 
-
-## Back End / Database Design
+## Database Design
 **Database design**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
@@ -108,10 +157,10 @@
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 
-**Python**
-* Python code snippets
-* [pydocs](https://docs.python.org/3/tutorial/index.html)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+## Mobile
+**Mobile(IOS/Android)**
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 
 ## IR ML
 **Information Retrieval** 
@@ -133,82 +182,29 @@
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
 
-## BSA Topics
-**BSA**
-* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
-* Knowledge of Req patterns , Interfaces , Data modeling
-* Use cases , User Stories , User Guides , Diagrams ,
-* Cert : BABOK
 
-**bsa Links**
-* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [blog aotstudios](https://aoteastudios.com/blog/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
-* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
+## Amazon Press release
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [Google PR](https://blog.google/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
-**BSA**
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-* Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
-* Change Req , Handle CR , Process modeling
-* Use case framework , Explain Use cases , User stories , How capture functional reqs , 
-* Test Planning/Test Creation / test execution
-
-**RML Patterns**
-* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
-* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
-* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
-* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
-
-**22 Visual models BSA**
-* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* Activity Diagram , Business Domain Model , Scope Model 
-* Data Flow , Data model ,Use Case , UI Wireframe
-* Stakeholder Map , SWOT Analysis 
-* System Architecture , System Context 
-* Evaluation Criteria , Competitive Comparison Matrix
-* Feature Brainstorming Mind Map , Feature Matrix
-* Feature Prioritization and Stakeholder Matrix , Feature Road map 
-* Process Flow ,  Process Improvement Progress Report 
-* Navigation Map , Org Chart , Performance Report 
-
-## Glossary
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
-* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
-* [api glossary](https://rapidapi.com/blog/api-glossary/)
+## AWS
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [AWS framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
 
-## Domain Topics
-**IT Svc Domain**
-* BFSI , Insurance 
-* Healthcare 
-* Telecom
-* Manufacturing , FMCG , Supply Chain , Retail 
-* Travel , Entertainment , media
-* Automotive , Energy , Oil and Gas
-* Education , Consumer Govt 
+## Languages
+**Unix**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* taoup : http://www.catb.org/esr/writings/taoup/html/
 
-## yt domain 
-* CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
-* medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
-
-## QA Topics
-**QA**
-* Test Plan , Test Scenarios  ,
-* Test Cases ( Functional/Negative/Regression )
-* Test Automation : Selenium , Playwright 
-* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
-
-## Testing
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-* [artoftesting ecomm](https://artoftesting.com/ecommerce)
-* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [onecore Test case Archives](https://onecore.net/archives)
-
-
+**Python**
+* Python code snippets
+* [pydocs](https://docs.python.org/3/tutorial/index.html)
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
