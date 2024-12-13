@@ -99,3 +99,219 @@ AVOIDING SCOPE CREEP : In badly planned projects, scope creep is the gradual but
 No single overcommitment is fatal, but the slow, steady accumulation of additions and changes is often enough to blow budgets, 
 ruin schedules, and bury an elegant original plan under megabytes of muddle.
 
+## PDM 
+**PDM Tech Topics**
+1. NP++(Text editor)
+1. HTML CSS
+1. HTTP 
+1. JSON
+1. REST API 
+1. API Design
+1. SQL
+1. Python code snippets
+1. Chromedev
+1. G Analytics
+1. e-comm tools
+
+**PDM Handson**
+1. Product Roadmap (gi) 
+1. Product Specification (samples)
+1. Amazon Press Release 
+1. Amazon FAQ , 6p narrative
+1. UI Patterns 
+1. DB models
+1. IA diagram 
+1. UX notes , 
+1. User Persona 
+1. User Journey 
+
+**PDM Agile**
+* Product Backlog
+* Epics , Features ,
+* UserStories , Acceptance Criteria
+* Personas , Empathy Maps , Wireframes , Story Boards
+* MVP , Prototype
+* Usability Tests / Sketch Low and HiFi 
+* UI Patterns ( Web , Mobile , UI Style guide , Material Design)
+* Web scraping, R IDE syntax commands 
+
+**Finance modeling**
+* Key Metrics for Growth and Traffic
+* Income Statement 
+* Balance Sheet , Cash flow
+* Annual Report
+* Business Model (Design , Canvas)
+* Budgeting 
+* Market research 
+* Pricing  and Financial Models
+
+**PDM Tools**
+* Roadmap Project Management
+* Issue tracking 
+* Note Book - To Do List
+* Internal Communication
+* Knowledge Sharing 
+* Feedback
+
+**Practical Skills for PDM**
+* Platform Know-How
+* Powerpoint , Keynote
+* Financial Contracts ( Read Balance Sheet , Cashflow)
+* Budgeting
+* key metrics ( net margin , ebidta )
+* Pricing Models
+* Good Deck Templates - Mck BCG
+* Product Canvas - User activities , Features , Impact , Stories
+* Product Brochure , Product Vision , Elevator Pitch
+* Newspaper Ad
+* A/B Testing
+* Features ( MVP , Kano , Moscow)
+* Feature tracking
+* svn/github
+* HTMLCSS JS ,
+* Excel , SQL - Data
+* Adobe Photoshop , Illustrator
+* Time Management , Prioritization xls , Asking Q's
+* Usability study , UI Wireframes , seo
+
+**What is valued at Leading S**
+* Understand business, technology, and customers , Mini-CEO mentality
+* Ability to frame discussions for execs , engineers
+* Willingness to take on unspecified product assignment
+* High tolerance for lots of meetings
+* Concise email writing , Good external presenter 
+* Start-up experience , Rapid learning capabilities , Self-directed
+* Communication
+* Email & Blog (clear , active & succinct notes, elements of style)
+* Don’t Waffle
+* Select Messages Clearly – Top 3 items outline
+* Rehearse before speech
+
+## IT ARCHITECTURE
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| Prog Lang        | Javascript , Java , PHP , Python , Rust   |
+| Prog Lang        | Ruby , C C++ Haskell/Erlang, Scala   |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery , Javascript , NodeJS                               |
+| Web Frameworks   | React LAMP , MERN , Angular JS |
+| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap  |
+| Java Frameworks  | Spring , Struts , Hibernate                                                 |
+| Microservices    | Spring Bot                                                                  |
+| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
+| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
+|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
+| Mobile           | IOS , Android                                                               |
+| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
+| Database NOSQL   | mongodb , Cassandra                                                         |
+| Messaging        | AMPQ , Kafka                                                                |
+| Caching          | Redis , memcache                                                            |
+| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
+| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+| Networking       | HTTPS , TCPIP                                                               |
+| Operating System | Windows , macOS ,  Unix , Linux                                             |
+
+**Certification**
+| Role             | Exam                                             |
+|------------------|--------------------------------------------------|
+| PM               | PMP , Agile (CSM , CSPO ) , SAFE                 |
+| Business Analyst | CBAP                                             |
+| QA               | ISTB                                             |
+| Design/Architect | TOGAF                                            |
+| Dev              | SQL , Java , MCSD , Salesforce Trail             |
+| AWS              | AWS Cloud Practitioner , AWS Solution Architect  |
+| GCP/Azure        | GCP Data Engineer , Cloud Architect              |
+| Devops           | DASA                                             |
+| JIRA             | JIRA Admin                                       |
+| Security         | CRISC , CISSP , CISM , CISA                      |
+| Networking       | CompTIA , ITIL , CEH , Cisco                     |
+
+**DCX Domain**
+* UX and UI : HTML5/CSS3 , JS , Jquery , React, Angular  , NodeJS
+* Content: Drupal ,  PHP 
+* Mobile : MFP , IOS , Android , Xamarin , React Native 
+* Commerce : SAP Hybris ,  Magento  ,  E-Comm Tools
+* CRM : CRM(Salesforce) , EAI(mulesoft)
+* RPA : UI Path , Browser Automation
+
+**Web tech**
+* OOAD/UML , RDBMS/ER 
+* Core java , XML, Webservices 
+* HTML/CSS , Javascript, Ajax , Jquery
+* JSP , Servlets , EJB , JDBC , JMS , RMI 
+* Struts , Hibernate, Spring 
+* SQL , PLSQL , shell,pl
+
+**IT Svc skillset**
+* Misc : Globus , Domain (BSA) , PTFT(QA)
+* Systems : Open Sys , Telecom , RTOS/Embedded , PDM
+* Mainframe : Mainframe , AS400
+* Web Apps : MS Web RDBMS DWBI
+* Enterprise Apps : ERP , CRM , EAI
+
+**Adv Tech**
+* Adv Tech :Big Data  , Machine Learning  NLP Computer Vision
+* IMP White Papers : MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API
+* Top Skills-1 :UI , UX , Full Stack  Network , Security , Mobile
+* Top Skills-2 : BSA , IT PM , Cloud Architect Data science , CMS    
+
+
+**Google Tools**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
+| Chrome     | Chrome URLs , Settings , History , Experiments          |
+| youtube    | playlists , music       |
+| G Drive    | IEAL , ST , Tvl  Log , List Vendors/Reading , Leave bal |
+| G Docs     | Sheets , Slides , sites        |
+| G Calendar | EPC Reminders                                           |
+| G Keep     | Short List of Tasks  , Reminders                        |
+| G Mail     | Canned responses , star , labels , filters              |
+| G Search   | SEO Queries , Custom Search Engines                     |
+| edu        | G Books , G Scholar , good reads recommendations    |
+| Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
+| Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
+| GTD        | Youtube , Gmail(email) , G Calendar , G Keep(Notes) , G drive(repository) |
+| News       | Google News , G Finance                                                   |
+| Utils1     | Photos ,  G Maps , books , G Analytics , G Lens                           |
+| Utils2     | Scholar , Blogger , Adwords , Shopping , Translate , Classroom            |
+
+
+**Top Mobile apps**
+* WhatsApp, Facebook , Instagram , Messenger
+* WeChat , YouTube, Twitter , Spotify
+        
+**T20 web sites**
+* Search : Google , Video : Youtube
+* Images : Instagram , Pinterest
+* Shopping : Amazon , Ebay
+* IM : Whatsapp , Telegram
+* Social : Facebook , Twitter , Tiktok 
+* QA : Wikipedia , Quora , Yahoo, ,Reddit
+* Jobs :  Linkedin
+
+**Web Apps**
+* Web Search : Google , Bing , Duck Duck go                              
+* Video Search : Youtube                                                      
+* Image Search : Instagram , Pinterest                                        
+* Social Media : Facebook , Twitter , Tik Tok                                 
+* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
+* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
+* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
+* Jobs : Linked In , Indeed , Naukri                                  
+* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,             
+* Movie Search :  IMDB                                                        
+* Portal: Yahoo , MSN , Wordpress , Blogspot                           
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
+* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
+* Maps : G Maps                                                       
+* Storage : G Drive , Dropbox , Onedrive                                 
+* Email : Gmail ,Outlook , Omegle                                      
+* Products : Apple , Microsoft , Samsung , Oracle        
+
+
+
