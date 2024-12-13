@@ -1,14 +1,4 @@
-**To learn**
-* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
-* PM : WBS , Project Schedule , Fin modeling
-* Study : Speed reading , Note Taking(Cornell,mindmap) , APA Format , English Grammer 
-* UPSC : The Hindu NP editorials , Press release PIB , Ind Eco survey , How to identify Key message in np article
-* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
-* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
-* Case Ivw : 26 Case I Fx , Guesstimate Qs
-* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
-* Design :  UI Patterns , DB Models , IA examples , Web Design
-* Others : SQL Queries , batch prog ,  cmd , Python code snippets
+
 
 **Reading**
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
@@ -302,39 +292,11 @@
 * tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
-## Blogs
-**Agile Blogs**
-* [XP123](https://xp123.com/articles/)
-* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
-* [AgileJazz](https://agilejazz.blogspot.com/)
-* [Agile coaching](https://www.responsiveagilecoaching.com/)
-
-**PDM Blogs**
-* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
-* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* [MgrClub](https://www.managersclub.com/rich-archbold/)
-* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
-* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
-* [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
-* [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
-
-
-## wiki data
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
-* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
-* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
-* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-
-
 ## Cheatsheet
 * https://en.wikipedia.org/wiki/List_of_data_structures
 * https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
 * https://www.bigocheatsheet.com/
 * https://algs4.cs.princeton.edu/cheatsheet/
-* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
 * https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
 * leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
 * leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
@@ -353,118 +315,10 @@
 * [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 
-**Roadmap**
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* [Dev Roadmap](https://roadmap.sh/)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
-
-**WhitePapers**
-* Google and Amazon whitepapers
-* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
-* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-
-**Scalability**
-* Scalability : Sys Design , SRE , High Scalability 
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-
-## Github Repo
-* IMP Sites
-* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
-* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-* https://github.com/karanpratapsingh/system-design
-* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
-* https://github.com/ByteByteGoHq/system-design-101
-* Handbook
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
-* travisb moparisthebest : https://github.com/moparisthebest
-* Dev Interview
-* https://github.com/ryanoasis/dev-interview-study-guide
-* https://github.com/ashishps1
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* PDM
-* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
-* [gh Open PDM](https://github.com/ProductHired/open-product-management)
-* Devops
-* https://github.com/wmariuss/awesome-devops
-* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
-* https://github.com/lorabv/awesome-agile
-* Resources
-* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
-* https://roadmap.sh/backend/project-ideas
-* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
-* https://github.com/markodenic/web-development-resources
-* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
-* https://github.com/elsewhencode/project-guidelines
-* https://github.com/sindresorhus/awesome?tab=readme-ov-file
-* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
-* Tutorial
-* add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
-* https://tylerthetech.com/github-search-tips/
-* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
-* git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
-* git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
 
 
 
-**jobs**
-* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
-* [Prep Your Resume for Consulting Applications - YouTub](https://www.youtube.com/watch?v=qbkLns3tP7U&list=WL&index=10)
-* [yt cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
-* [yt resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
-* [yt indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
-* [yt recruiter cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
-* [yt Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
-* [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
-* [Best job-hunting process? (Google Advanced Search + Outbound) - YouTube](https://www.youtube.com/watch?v=7um92PMzd3E&list=WL&index=8)
-* [A former Microsoft product manager shares the résumé that helped him land the job | Business Insider India](https://www.businessinsider.in/careers/news/a-former-microsoft-product-manager-shares-the-rsum-that-helped-him-land-the-job/articleshow/112018727.cms)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
 
 
-**PM Blogs**
-* PMBOK
-* Estimation : TBD 
-* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
-* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
-* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
-* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
-* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
-* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
-* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
-* [PM Role](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
-* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
-* [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
-* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
-* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
-* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
-* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
-* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
-* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
 
 
