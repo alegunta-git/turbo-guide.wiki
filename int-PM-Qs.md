@@ -27,6 +27,29 @@
 * [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
 * [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
 * https://www.mountaingoatsoftware.com/blog/topics
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+* https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
+* leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
+* leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
+
+**Dev Cheatsheet**
+* https://cheatography.com/
+* https://htmlcheatsheet.com/
+* https://htmlcheatsheet.com/js/
+* https://htmlcheatsheet.com/css/
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+* [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
+* [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 
 **Glassdoor**
 * [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
