@@ -20,16 +20,6 @@
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
 * [api glossary](https://rapidapi.com/blog/api-glossary/)
 
-## Domain Topics
-**IT Svc Domain**
-* BFSI , Insurance 
-* Healthcare 
-* Telecom
-* Manufacturing , FMCG , Supply Chain , Retail 
-* Travel , Entertainment , media
-* Automotive , Energy , Oil and Gas
-* Education , Consumer Govt 
-
 ## BSA Topics
 **BSA**
 * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
@@ -43,10 +33,6 @@
 * Change Req , Handle CR , Process modeling
 * Use case framework , Explain Use cases , User stories , How capture functional reqs , 
 * Test Planning/Test Creation / test execution
-
-**yt domain**
-* CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
-* medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
 
 **bsa Links**
 * [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
@@ -95,6 +81,19 @@
 * xls to chrome bookmarks : https://www.youtube.com/shorts/UAfqIbwiXjo
 
 ## API
+**API Topics**
+1. API Directory , API Catalog , API Collaboration , API Governance ,API Analytics 
+1. API Integration , Internal APIs ,External APIs ,API Versioning 
+1. API Gateway , Rate Limiter , Request Timeout , CORS (Cross-Origin Resource Sharing)
+1. REST Client , RESTful API ,  SOAP API , GraphQ , Webhooks
+1. API Authentication , API Security , API Credentials ,  , API Key
+1. API Endpoint , HTTP Verbs , CRUD , Payload(JSON) , Idempotency , Stateful vs Stateless
+1. API Development ( API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters )
+1. API Documentation , Developer Portal , SDK
+1. API Testing
+1. Popular API : Facebook , Amazon WebServices
+1. Tools ( JSON schema , API Dev : cURL , API Testing : Postman , API Documentation : Swagger )
+
 **API Concepts**
 * HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
 * https://rapidapi.com/blog/api-glossary/
@@ -161,6 +160,44 @@
 **Mobile(IOS/Android)**
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+
+
+## Service Domain Topics
+**IT Svc Domain**
+* BFSI , Insurance 
+* Healthcare 
+* Telecom
+* Manufacturing , FMCG , Supply Chain , Retail 
+* Travel , Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education , Consumer Govt 
+
+**yt domain**
+* CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
+* medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
+
+
+## Product Domain
+**Product Domains**
+* Search : Google , Bing , Baidu 
+* Social : Facebook , WhatsApp , Twitter , Linkedin
+* e-Commerce : Amazon , Taobao , eBay , PayPal , Craiglist . Alibaba
+* Video : Youtube,Vimeo
+* Photo : Instagram, pinterest
+* IM : Whatsapp
+* News : Reddit,CNN,BBC
+* Movies : IMDB , Netflix , Imgur
+* Portal : Yahoo , MSN , Wordpress , Blogspot 
+* QA : Wikipedia, Quora , Stackoverflow
+* Software : Apple , Microsoft , Oracle , Github
+
+**Adv Domain**
+* AI ML
+* Data Science
+* Generative AI
+* NLP
+* Big Data
+* Computer Vision
 
 ## IR ML
 **Information Retrieval** 
