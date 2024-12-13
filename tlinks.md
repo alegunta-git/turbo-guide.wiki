@@ -1,4 +1,4 @@
-## IMP
+**IMP**
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
@@ -18,7 +18,7 @@
 * [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
 * [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
 
-## LIG 
+**LIG** 
 * Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
 * manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
