@@ -7,11 +7,6 @@
 - Download yt playlist , edx and udemy to view content offline
 - Use 2nd tv for edu purpose , 2nd phone to read blogs
 - Organize yt songs and prayer playlist
-* [culture code things](https://culturedcode.com/things/features/)
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
-* [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
-* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
 
 **MS Windows Applications**
 * Core MS ofc : **Onenote** ,  **Powerpoint** , **Excel**  , Word       
