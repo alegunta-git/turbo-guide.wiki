@@ -1,3 +1,14 @@
+## IMP
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [popular keywords](https://www.wordstream.com/popular-keywords)
+* [Popular Keywords | WordStream](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+
 ## LIG 
 * Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
 * manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
@@ -20,5 +31,31 @@
 * [economist chart of day](https://www.economist.com/graphic-detail)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
+
+**yt upsc**
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
+* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
+* [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
+* [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
+* [yt mrunal eco](https://www.youtube.com/@TheMrunalPatel/playlists)
+* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
+* [yt Geo Amit Sengupta](https://www.youtube.com/@amitsengupta01/playlists) Read Class 11 Phy Geo
+* [yt studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
+* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
+* [yt indian a&c](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
+* [yt rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
+* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
+* [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
+* [yt IR1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
+* [yt IR2](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
+* [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
+* [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
+* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
+* [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
 
 
