@@ -32,6 +32,25 @@
 * [glassdoor PMQs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
 
+## WhitePapers
+* Google and Amazon whitepapers
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+## Scalability
+* Scalability : Sys Design , SRE , High Scalability 
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+
 
 ## Devops
 * [Docker](https://www.slideshare.net/arafkarsh/docker-kubernetes-istio-195286314?qid=74aa72bf-c0a4-4aaa-a5b2-7cc801a2c3b7&v=&b=&from_search=6)
