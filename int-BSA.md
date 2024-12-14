@@ -1,14 +1,12 @@
-## Testing
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-* [artoftesting ecomm](https://artoftesting.com/ecommerce)
-* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [onecore Test case Archives](https://onecore.net/archives)
-
-**QA Topics**
+**Testing**
 * Test Plan , Test Scenarios  ,
 * Test Cases ( Functional/Negative/Regression )
 * Test Automation : Selenium , Playwright 
 * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)
+* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [onecore Test case Archives](https://onecore.net/archives)
 
 **Glossary**
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
@@ -20,7 +18,6 @@
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
 * [api glossary](https://rapidapi.com/blog/api-glossary/)
 
-## BSA Topics
 **BSA**
 * Reqs ,Requirements Elicitation/Workshop , Document Reqs 
 * Knowledge of Req patterns , Interfaces , Data modeling
@@ -162,8 +159,7 @@
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 
 
-## Service Domain Topics
-**IT Svc Domain**
+## IT Service Domain
 * BFSI , Insurance 
 * Healthcare 
 * Telecom
@@ -171,14 +167,10 @@
 * Travel , Entertainment , media
 * Automotive , Energy , Oil and Gas
 * Education , Consumer Govt 
-
-**yt domain**
 * CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
 * medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
 
-
 ## Product Domain
-**Product Domains**
 * Search : Google , Bing , Baidu 
 * Social : Facebook , WhatsApp , Twitter , Linkedin
 * e-Commerce : Amazon , Taobao , eBay , PayPal , Craiglist . Alibaba
@@ -190,8 +182,6 @@
 * Portal : Yahoo , MSN , Wordpress , Blogspot 
 * QA : Wikipedia, Quora , Stackoverflow
 * Software : Apple , Microsoft , Oracle , Github
-
-**Adv Domain**
 * AI ML
 * Data Science
 * Generative AI
@@ -199,7 +189,6 @@
 * Big Data
 * Computer Vision
 
-## IR ML
 **Information Retrieval** 
 * [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
 * [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
@@ -218,7 +207,14 @@
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
+**Unix**
+* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
+* taoup : http://www.catb.org/esr/writings/taoup/html/
+* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
+**Python**
+* Python code snippets
+* [pydocs](https://docs.python.org/3/tutorial/index.html)
 
 ## Amazon Press release
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
@@ -236,12 +232,3 @@
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
 
-## Languages
-**Unix**
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* taoup : http://www.catb.org/esr/writings/taoup/html/
-
-**Python**
-* Python code snippets
-* [pydocs](https://docs.python.org/3/tutorial/index.html)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
