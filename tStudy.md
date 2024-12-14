@@ -1,10 +1,3 @@
-## Calculator
-* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
-* [fast math skills*](https://managementconsulted.com/fast-math/)
-* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
-* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
-* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
 
 ## Reading
 * [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
