@@ -1,32 +1,31 @@
 Welcome to the turbo-guide wiki!
 
 **Checkout**
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * [Telugu Calendar](https://venkatramacalendar.com/2024-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [Amazon India](https://www.amazon.in/)
-* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
 **News**
-* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-* pib press releases:https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [G Finance](https://www.google.com/finance/?hl=en)
+* pib press releases:https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [The Indian Express](https://indianexpress.com/)
 
 **Search**
 * [G Advanced](https://www.google.com/advanced_search)
+* [YouTube](http://www.youtube.com/results?search_query=android)
+* [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
+* [Google Search](https://www.google.com/search?q=economics)
+* [Google shopping](https://shopping.google.com/?pli=1)
+* [Google Dictionary](https://www.google.com/search?q=define+remittance)
+
+**GPT**
 * [bing](https://www.bing.com/)
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
 * [wolfram alpha](https://www.wolframalpha.com/)
 * https://www.reddit.com/?rdt=35665
-
-**jobs**
-* [naukri](https://www.naukri.com/)
-* [linkedin](https://www.linkedin.com/login)
-* [it jobs](https://www.itjobswatch.co.uk/)
 
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
@@ -34,6 +33,34 @@ Welcome to the turbo-guide wiki!
 * [image to text](https://www.onlineocr.net/)
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
+
+
+**QA**
+* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
+* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
+* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* [gov voter](https://electoralsearch.eci.gov.in/)
+
+
+**Amazon**
+* [Amazon India](https://www.amazon.in/)
+* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* [Amz IN UPSC](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
+* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* https://www.ebay.com/
+* https://www.croma.com/
+
+**jobs**
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
+* [it jobs](https://www.itjobswatch.co.uk/)
+
+**MOOC**
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 
 **Book Search**
 * book summary good to great
@@ -43,8 +70,6 @@ Welcome to the turbo-guide wiki!
 * [G Scholar](https://scholar.google.com/)
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 * https://srinathramakrishnan.wordpress.com/
 * [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
 * [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
@@ -53,19 +78,3 @@ Welcome to the turbo-guide wiki!
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
 
-**websites**
-* [YouTube](http://www.youtube.com/results?search_query=android)
-* [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
-* [Google Search](https://www.google.com/search?q=economics)
-* [Google shopping](https://shopping.google.com/?pli=1)
-* [Google Dictionary](https://www.google.com/search?q=define+remittance)
-* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
-* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
-* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-* [gov voter](https://electoralsearch.eci.gov.in/)
-* [Amz IN UPSC](https://www.amazon.in/s?k=upsc+mains+answersheet&ref=nb_sb_noss)
-* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* https://www.ebay.com/
-* https://www.croma.com/
