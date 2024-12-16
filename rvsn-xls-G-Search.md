@@ -9,6 +9,25 @@
 * customer registration form ,  java ui , 
 * meta data/web service example , mainframe systems screen
 
+**Dev SME**
+* Java tutorial (not learn Java) , Try Java course 
+* Cyber security jobs LinkedIn , Check JD -> Search ethical hacking course udemy , check out syllabus 
+* <domain> YouTube videos , courseera , 
+* Intitle: cross site scripting
+* Indexof hacking books , * Computer networking pdf , * Cross site scripting pdf owasp 
+* Python decorators site: stackoverflow.com
+* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
+
+
+**SERP**
+* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
+* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
+* Ads : Google Ads (Paid) , G Shopping  , Apps 
+* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
+* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
+
 **101 blog titles**
 * Beginners/Intermediate/Expert guide
 * 101 basics/courses ,Fundamentals  Know 
@@ -102,6 +121,21 @@
 * “headache relief”  ,  list of essential oils for colds  ,  naan recipes site:.in
 * nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
 
+**Shopping**
+* bathroom redesign ideas  , 
+* macbook pro store:amazon.com , laptop rs30000..40000 ,intitle:2022 laptops for students  
+* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
+* google pixel 3 review
+* new york times best sellers , Amazon Recommendations
+* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
+* new york times best sellers , favorite * book 
+* apple source :times of india
+* iphone [site:pcmag.com](about:blank)
+* photos professionally printed on canvas
+* “solar powered air conditioner,”  
+* "circular knitting needles"
+* ifb customer service number , (best | worst) office suite
+
 **How to queries**
 * outlook tips  |  outlook tricks  , “how to paint a room "
 * “I have a flat tire” could be replaced by “repair a flat tire.” , “My head hurts” could be replaced by “headache relief.”
@@ -117,6 +151,34 @@
 * italian restaurant near mumbai
 * hello in abc lang , sunrise place today , festivals <year>
 * vacation package "usa"  discount or deal -cruise
+
+**Maths/Coversion**
+* 978+456 ,   978-456 ,  978*456 ,  978/456  , 
+* 50% of 100  , 2^10  ,  sqrt(1521)  
+* kg in pound , usd in inr , r_sun m_sun ln9 log 9 . m_earth ,
+* convert 5:30 AM GMT to IST”   “convert 1m to cm” , 45 celsius in Fahrenheit
+* 5.8 feet in m , speed of sound , gravitational constant location of india
+* tip calculator - Google Search , 
+* tip for $500 , mortgage calculator
+
+
+**Job Search LI Hash tags**
+* #jobs    #recruitment   #hiring   #careers  #itpm
+* abc jobs site:glassdoor.com
+* developer profile summary examples linkedin 
+* site:linkedin.com "founder we're hiring"
+* site:docs.google.com/spreadsheets intitle:startups
+
+**Xray search queries**
+* "software engineer"  (philadelhia|pa) (intitle:"resume for" OR intitle:"resume of")
+* abc jobs site:glassdoor.com
+* top companies to work for in 2022  
+* resume tips intext:summary , resume phone twitter
+
+Interview Questions	
+* site:glassdoor.com Java Developer interview questions 
+* oracle sql queries OR Examples for interviews
+
 
 **FILETYPE**
 * filetype:pdf [ search cheat sheet / tax forms / technology trend report 2018 / consulting case interview ]
@@ -135,96 +197,53 @@
 * site:AMA.com medical malpractice
 * site:kinsta.com "google search operators"  
 
-**Job Search** 
-* top companies to work for in 2022  
-* Interview Questions , oracle sql queries OR Examples for interviews 
-* abc jobs site:glassdoor.com
-* site:linkedin.com "founder we're hiring" 
-* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
-* developer profile summary examples linkedin 
-* site:glassdoor.com Java Developer interview questions 
-* resume tips intext:summary 
-* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
 
 
-**books**
-* new york times best sellers , Amazon Recommendations
-* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
 
-**Movies**
-* The Shawshank Redemption moview  review ,  movies near me , 
-* star wars release date 
-* titanic casts /budget / characters / director
-
-**Shopping**
-* bathroom redesign ideas  ,  
-* macbook pro store:amazon.com , laptop rs30000..40000
-* intitle:2022 laptops for students  
-* lenovo g62  + review + site:wordpress.com (ratings , price , comparison)
-* google pixel 3 review
-
-**edu**
-* define term , *-search , "childhood * obesity" , *Cold * recovery"
-* domain dictionary , domain glossary ( project management / agile ) 
-* domain database (fish/education)
-* domain tutorial (sailing)
-* "artificial intelligence" site:edu syllabus ,site:in 
-* bay area resource for teachers , model airplanes how-to , diy 
-
-**Dev SME**
-* Java tutorial (not learn Java) , Try Java course 
-* Cyber security jobs LinkedIn , Check JD -> Search ethical hacking course udemy , check out syllabus 
-* <domain> YouTube videos , courseera , 
-* Intitle: cross site scripting
-* Indexof hacking books , * Computer networking pdf , * Cross site scripting pdf owasp 
-* Python decorators site: stackoverflow.com
-* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
-
-**Developer** 
-* Define inheritance in oops , #100daysofcode
-* nagios ~tutorial ,  "ember.js tutorials" , "css center a div"
-* vim editor and replace examples , data binding syntax -angularjs , 
-* linux command line history examples , bash examples OR programs
-* "guide to install php5 from source" , debian installation ~tutorial ( searches for  guide, manual,)
-* filetype:ppt algorithms , vuejs cheat sheet filetype:pdf 
-* intitle:learn regular expression regex 
-* allinurl : javascript patterns
-* related:nginx.com 
-* javascript courses for beginners udemy
-* most starred github project after:2018 before:2019 
+## Developer
+**News**	
+* angular 2 announcement 2013..2015
 * frontend conferences location:DE
-* site:makeuseof.com python 
-* site:fireship.io react hooks 
-* site:Stackoverflow.com errors in stencil.js 
-* site:developer.mozilla.org  closure javascript 
+
+**Site**
+* site:Stackoverflow.com errors in stencil.js
+* site:fireship.io react hooks , 
+* site:developer.mozilla.org  closure javascript
+* related:github.com , nginx.com 
+* site:livecodestream.dev machine learning
+* site:makeuseof.com python
+
+**Src code** 	
+* linux command line history examples - Google Search
+* bash examples OR programs - Google Search
+* filetype:ppt algorithms
+* hello world program filetype:py
 * filetype:py regression site:github.com
-* hello world program filetype:py  
+* vuejs cheat sheet filetype:pdf
 
+**Operator**
+* vim editor * and replace examples ( “vim editor find|search )
+* Angular or React , data binding syntax -angularjs
+* "css center a div"
+* how to do * in python
+* #100daysofcode
 
-**SERP**
-* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
-* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
-* Ads : Google Ads (Paid) , G Shopping  , Apps 
-* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
-* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
-* Knowledge Panel :  Container , Reviews , Streaming
-* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
-* Where terms appear (anywhere , title , text , links , URL ) of the page 
-* business plan 2008..2011 , business plan 000000..000000 
-* seo news 2021..2022  , "digital marketing news" 
-* (baseball OR soccer) athletes  ,  algebra ~references 
-* "search Marketing guides" ,  "power user guide" , "direct sales" training 
-* intitle:self help books ,  intitle login password , allintitle:inbound marketing campaign 
-* best thai food in chicago 
-* “list of + SEO + sites” , git “useful sites” 
-* CRM + “top 10 resources” , Digital marketing + “recommended resources”
-* Keyword + "whitepapers" , "videos"  , "podcasts" , tools , articles , 
-* Check content on google news , web ,  images , shopping , videos [ sagittaria : web/news/shopping/videos/]
-* Voice Search - Mic , Reverse Image - Camera  , G Lens , 
-* “Wildcard” Suggestions Through Autocomplete ( How to | an iphone ) ,  yt cichlid ...(autocomplete)
-* how many cat breeds are there
-* outlook tips/ tricks ( Videos / ALL)
+**Tutorials**	
+* "ember.js tutorials"
+* Define inheritance in oops
+* javascript courses for beginners udemy
+* frontend conferences location:DE
 
+**Guide**	
+* "guide to install php5 from source" - Google Search
+* nagios ~tutorial  (or)  debian installation ~tutorial  
+* ~tutorial searches for keywords: guide, manual, reference etc.
+* “How to install drivers in Ubuntu?” instead of “Troubleshoot driver problems Ubuntu.”
+
+**intitle**	
+* intitle:learn regular expression regex , related:nginx.com
+* inurl:unspalsh.com "keyboard" , allurl:javascript patterns
+* react hooks after 2020 , most starred github project after:2018 before:2019
 
 
 ## Excel Formulas
