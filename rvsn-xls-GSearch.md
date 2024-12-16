@@ -522,12 +522,12 @@ Interview Questions
 * Find Text web page Ctrl F
 
 **SERP**
-learn SERP page , suggestions as you type
-oranges - refer to related searches
-resume - web , images , related searches
-automatic import licenses ( people also ask) title URL link
-argentina automatic import license
-reviews "space.com" , **Lateral Browsing : Click command on links**
+* learn SERP page , suggestions as you type
+* oranges - refer to related searches
+* resume - web , images , related searches
+* automatic import licenses ( people also ask) title URL link
+* argentina automatic import license
+* reviews "space.com" , **Lateral Browsing : Click command on links**
 
 **Domain / Database**
 * domain glossary ,"cold recovery" , cold glossary , cold database
