@@ -47,15 +47,15 @@
 * 100 most popular cross-platform free software , List of Resources for
 
 **BSA**
-* Payroll processing systems (vb/java/documentation) 
-* payroll processing features , Top 10 payroll processing systems 
-* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
-* customer registration form ,  java ui , mainframe systems screen
-* meta data/web service example / wireframe tutorial
+* payroll processing features ,wireframe tutorial
+* Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
 * mobile banking , mobile banking products , oss
-* aml comliance / aml system requirements /aml functionality /aml transaction monitoring / credit appraisal
-* anti fraud system for banks , anti money laundering 
 * healthcare regulations in us
+* aml comliance / aml system requirements /aml functionality /aml transaction monitoring 
+* anti fraud system for banks , anti money laundering ,credit appraisal
+* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
+* customer registration form ,  java ui , 
+* meta data/web service example , mainframe systems screen
 
 **Job Search** 
 * top companies to work for in 2022  
