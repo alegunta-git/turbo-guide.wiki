@@ -1,51 +1,3 @@
-## G Search examples
-
-### ddg commands
-* Search for bangs : !bang , news ios 15 , password 8 , 5 para lorem , **windows cheatsheet** ,video easy recipes , life quotes
-* Youtube Video search :  !yt dennis ritchie  , !yt cat videos
-* !gh github ,  Wikipedia Search  : !w linux  , !w pizza
-* Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
-* Movies : netflix !nf , IMDB !imdb
-* Travel : !ta trip advisor  , !expedia , 
-* Google search: !g ostechnix , Bing (!b hadoop) , Google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
-* Google Image : !gi flowers , Images Instagram (!ig) , Pinterest(!p) , 
-* Amazon india , !ain , Amazon USA : !a books  , !a iPhone 15 cases 
-* Amazon Books !books the ascent of money ,  Kindle !kindle the ascent of money , Good Reads !goodreads
-* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers , Quora !q , Medium !medium 
-* Blogspot !blogspot , Slideshare !slideshare 
-* best hero in mission impossible !g !w !imdb , !hno hackernoon , !techradar 
-* !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
-* Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
-* !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
-* Study : Khan Academy  !ka algebra  , MIT !mitocw algebra , !ted , !udemy
-* Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
-* Jobs : !li linkedin  , indeed !jobs software engineer 
-* Facebook (!fb) , Twitter(!tw) 
-* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
-
-## 101 blog titles
-* G adv : iphone 15 Site: https://www.theverge.com
-* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* Cheat sheet on / checklist for / top 10 
-* Beginners/Intermediate/Expert guide
-* 101 basics/courses ,Fundamentals  Know 
-* best advice / worst advice  , recommendations
-* Quick tips / fast facts / Hacks for 
-* how to right way / how to in wrong way / best way / How to __ in X Steps
-* key benefits , pros and cons , questions to ask
-* videos to watch / podcasts to listen / blogs to read
-* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
-* how to solve biggest problem in / habits of / ideas for / mistakes in 
-* how to troubleshoot / reasons marketing campaign is not working 
-* hacks for / anatomy of  / practical guide / how i made
-* buyers guide / alternatives for / considerations before../ which is better mac or pc
-* Timeline on , statistics on 
-* do you need / should you invest in / history of / 
-* inspirational quotes ,  
-* predictions about future of  ,  trends about , new in ...
-* 100 most popular cross-platform free software , List of Resources for
-
 **BSA**
 * payroll processing features ,wireframe tutorial
 * Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
@@ -56,6 +8,55 @@
 * requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
 * customer registration form ,  java ui , 
 * meta data/web service example , mainframe systems screen
+
+**101 blog titles**
+* Beginners/Intermediate/Expert guide
+* 101 basics/courses ,Fundamentals  Know 
+* Cheat sheet on / checklist for / top 10 
+* Quick tips / fast facts / Hacks for 
+* hacks for / anatomy of  / practical guide / how i made
+* best advice / worst advice  , recommendations
+* how to right way / how to in wrong way / best way / How to __ in X Steps
+* key benefits , pros and cons , questions to ask
+* videos to watch / podcasts to listen / blogs to read
+* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
+* how to solve biggest problem in / habits of / ideas for / mistakes in 
+* how to troubleshoot / reasons marketing campaign is not working 
+* buyers guide / alternatives for / considerations before../ which is better mac or pc
+* Timeline on , statistics on 
+* do you need / should you invest in / history of / 
+* inspirational quotes , predictions about future of  ,  trends about , new in ...
+* 100 most popular cross-platform free software , List of Resources for
+
+**ddg commands**
+* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* G adv : iphone 15 Site: https://www.theverge.com
+* Search for bangs : !bang , news ios 15 , password 8 , 5 para lorem 
+* **windows cheatsheet** ,video easy recipes , life quotes
+* Google search: !g ostechnix , Bing (!b hadoop)
+* Youtube : !yt dennis ritchie  , !yt cat videos , Wikipedia Search  : !w linux  , !w pizza , !gh github
+* Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
+* Google Image : !gi flowers , Images Instagram (!ig) , Pinterest(!p) , 
+
+* Movies : netflix !nf , IMDB !imdb
+* Travel : !ta trip advisor  , !expedia , 
+ , Google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
+* Amazon india , !ain , Amazon USA : !a books  , !a iPhone 15 cases 
+* Amazon Books !books the ascent of money ,  Kindle !kindle the ascent of money , Good Reads !goodreads
+* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers , Quora !q , Medium !medium 
+* Blogspot !blogspot , Slideshare !slideshare 
+* !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
+* Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
+* !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
+* Jobs : !li linkedin  , indeed !jobs software engineer 
+* Facebook (!fb) , Twitter(!tw) 
+* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
+* Study : Khan Academy  !ka algebra  , MIT !mitocw algebra , !ted , !udemy
+* Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
+* best hero in mission impossible !g !w !imdb , !hno hackernoon , !techradar 
+
+
 
 **Job Search** 
 * top companies to work for in 2022  
