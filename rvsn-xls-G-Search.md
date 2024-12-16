@@ -170,7 +170,7 @@
 * site:docs.google.com/spreadsheets intitle:startups
 
 **Xray search queries**
-* "software engineer"  (philadelhia|pa) (intitle:"resume for" OR intitle:"resume of")
+* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
 * abc jobs site:glassdoor.com
 * top companies to work for in 2022  
 * resume tips intext:summary , resume phone twitter
@@ -196,8 +196,6 @@ Interview Questions
 * site:apple.com iphone 4 scratches
 * site:AMA.com medical malpractice
 * site:kinsta.com "google search operators"  
-
-
 
 
 ## Developer
