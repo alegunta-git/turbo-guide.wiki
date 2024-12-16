@@ -458,215 +458,99 @@ Interview Questions
 * sagittarria : web images videos news shopping
 
 **Videos**
-
-how to make a pizza video
-
-how do i replace my bike chain videos
-
-cats - click tabs for videos images , options more menu
-
-how to repair flat tyre , how to paint a room
+* how to make a pizza video
+* how do i replace my bike chain videos
+* cats - click tabs for videos images , options more menu
+* how to repair flat tyre , how to paint a room
 
 **Google Images**
-
-tesla - face - back and white , tesla coil – images
-
-Tesla , Type : Face , Photo , clip art
-
-gi : blue wildflowers henry coe image collection/album
-
-images - introduction to accounting book
-
-search for clipart and free hand drawing
-
-football field - green color - images ( filter : blue color) ,
-
-fossils - Image (Filter image results by color )
-
-Tools - Color , fossils - image color -filter
-
-cichlid evolution - check images / yt videos
-
-Search for communities; find conference; read proceedings
-
-sailing tutorial | ship sails diagram
-
-planetary gear diagram | Clipper diagram
-
-machine intelligence diagram
-
-\[ bicycle parts\] or \[ bicycle diagram \]
+* tesla - face - back and white , tesla coil – images
+* Tesla , Type : Face , Photo , clip art
+* gi : blue wildflowers henry coe image collection/album
+* images - introduction to accounting book
+* search for clipart and free hand drawing
+* football field - green color - images ( filter : blue color) ,
+* fossils - Image (Filter image results by color )
+* Tools - Color , fossils - image color -filter
+* cichlid evolution - check images / yt videos
+* Search for communities; find conference; read proceedings
+* sailing tutorial | ship sails diagram
+* planetary gear diagram | Clipper diagram
+* machine intelligence diagram
+* \[ bicycle parts\] or \[ bicycle diagram \]
 
 **Filetype**
-
-california condor filetype:pdf
-
-list of birds filetype:dat OR filetype:csv
-
-list of birds filetype:dat OR filetype:csv site:.edu
-
-the lewis and clark expedition filetype:kml
-
-filetype:ppt high school geometry tutorial
-
-filetype:py regression
-
-filetype:py regression [site:github.com](about:blank)
+* california condor filetype:pdf
+* list of birds filetype:dat OR filetype:csv
+* list of birds filetype:dat OR filetype:csv site:.edu
+* the lewis and clark expedition filetype:kml
+* filetype:ppt high school geometry tutorial
+* filetype:py regression
+* filetype:py regression [site:github.com](about:blank)
 
 **Site**
-
-tesla coil [site:stanford.edu](about:blank)
-
-[site:stanford.edu](about:blank) “coral bleaching” intext:geophysics
-
-\[ [site:apple.com](about:blank) iphone 4 scratches \]
-
-mariculture [site:.gov](about:blank)
-
-\[ field trip forms [site:jls.pausd.org](about:blank) \]
-
-polymorphism [site:stackoverflow.com](about:blank)
-
-[site:stackoverflow.com](about:blank) python print carriage return
-
-"artificial intelligence" site:edu syllabus
-
-site:edu artificial intelligence textbooks
-
-medical malpractice [site:AMA.com](about:blank)
+* tesla coil [site:stanford.edu](about:blank)
+* [site:stanford.edu](about:blank) “coral bleaching” intext:geophysics
+* \[ [site:apple.com](about:blank) iphone 4 scratches \]
+* mariculture [site:.gov](about:blank)
+* \[ field trip forms [site:jls.pausd.org](about:blank) \]
+* polymorphism [site:stackoverflow.com](about:blank)
+* [site:stackoverflow.com](about:blank) python print carriage return
+* "artificial intelligence" site:edu syllabus
+* site:edu artificial intelligence textbooks
+* medical malpractice [site:AMA.com](about:blank)
 
 **Define**
-
-\[ what was the old city in san francisco bay called? \]
-
-\[ old city san francisco bay \]
-
-money immigrants send home is called
-
-define remittance / hdmi / pwned / gis
-
-high technology industries ,
-
-milk carton recycling pa
+* define remittance / hdmi / pwned / gis
+* high technology industries ,
+* milk carton recycling pa
 
 **Conversion**
-
-\[ 11% of 256.10 \] \[ 2 USD in Euros \]
-
-\[ 32C in F \] \[ 400 yards in miles \]
-
-9AM in Mountain View , time in London
+* \[ 11% of 256.10 \] \[ 2 USD in Euros \]
+* \[ 32C in F \] \[ 400 yards in miles \]
+* 9AM in Mountain View , time in London
 
 **General Knowledge**
-
-how long is the ganges river in km ,
-
-what is the longest riiver
-
-circumference of the earth , diameter of earth
-
-gravitational constant , m_earth , r_jupiter
-
-population of japan capital of Mongolia
-
-how many countries are there
-
-how many cat breeds are there - carousel
-
-"average length" elephant
-
-\[who\] , \[a who\] , \[the who\] , blue sky , sky blue
-
-# hashtag @dmrusell
-
-Find Text web page Ctrl F
-
-Queries: short, to the point, important words ,
-
-old city san francisco bay
+* how long is the ganges river in km ,
+* what is the longest riiver
+* circumference of the earth , diameter of earth
+* gravitational constant , m_earth , r_jupiter
+* population of japan capital of Mongolia
+* how many countries are there
+* how many cat breeds are there - carousel
+* "average length" elephant
+* Find Text web page Ctrl F
 
 **SERP**
-
 learn SERP page , suggestions as you type
-
 oranges - refer to related searches
-
 resume - web , images , related searches
-
 automatic import licenses ( people also ask) title URL link
-
 argentina automatic import license
-
-reviews "space.com" , who owns zagat
-
-**Lateral Browsing : Click command on links**
+reviews "space.com" , **Lateral Browsing : Click command on links**
 
 **Domain / Database**
-
-domain glossary ,
-
-"cold recovery" , cold glossary , cold database
-
-fish/education/wildflower/medicine database
+* domain glossary ,"cold recovery" , cold glossary , cold database
+* fish/education/wildflower/medicine database
 
 **Tutorial**
-
-quadratic equation tutorial / sailing tutorial
-
-\[ history \] \[ summary \] \[ lesson \]
-
-\[ Google talks OR lectures \]
-
-\[ model airplanes how-to \]
-
-nasa new horizons
-
-cia .gov , wikipedia , reference , about , yt
-
-“machine intelligence” overview filetype:ppt
-
-“machine intelligence” overview filetype:ppt site:.stanford.edu
-
-“machine intelligence” overview filetype:ppt [site:.gov](about:blank)
-
-“machine intelligence” tutorial | review | overview
-
-"machine intelligence" conference
-
-&lt;domain&gt; diagram , machine intelligence diagram
-
-bay area resource for teachers
-
-howard university lectures.
-
-what is the area of a circle , solve rhombus
-
-**Google News**
-
-**Time range** fugu laws , timerange , japan news
-
-**presidents 1800.1900 , creative \* writing**
-
-time in Singapore weather bangalore
-
-**Shopping**
-
-hawaii , flights ,
-
-"zagat.com" , who owns zagat.com
-
-daniel m russell , reviews "space.com"
-
-**Google Maps**
-
-google maps , satellite view , jewelery
-
-**Google Translate**
-
-google translate river dolphin eng to brazil
-
-**Google Books**
-
-google books - the sherlock homes
-
-"machine intelligence" ,
+* quadratic equation tutorial / sailing tutorial
+* \[ history \] \[ summary \] \[ lesson \]
+* \[ Google talks OR lectures \]
+* \[ model airplanes how-to \]
+* nasa new horizons
+* cia .gov , wikipedia , reference , about , yt
+* “machine intelligence” overview filetype:ppt
+* “machine intelligence” overview filetype:ppt site:.stanford.edu
+* “machine intelligence” overview filetype:ppt [site:.gov](about:blank)
+* “machine intelligence” tutorial | review | overview
+* "machine intelligence" conference
+* &lt;domain&gt; diagram , machine intelligence diagram
+* bay area resource for teachers
+* howard university lectures.
+* what is the area of a circle , solve rhombus
+* Google News : Time range , fugu laws , timerange , japan news , presidents 1800.1900 , creative \* writing**
+* shopping : hawaii , flights ,
+* Google Maps : google maps , satellite view , jewelery
+* Google Translate : google translate river dolphin eng to brazil
+* Google Books : google books - the sherlock homes
