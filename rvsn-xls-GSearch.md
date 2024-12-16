@@ -179,11 +179,28 @@ Interview Questions
 * site:glassdoor.com Java Developer interview questions 
 * oracle sql queries OR Examples for interviews
 
+**operator**
+* Stemming : electronics + distributing market research , ohio car buyer statistics 2019 ( NOT : statistics )
+* Synonyms 	"inbound marketing" ~professional  , "direct marketing" ~strategies
+* Custom Search Engine	, Keyword : zss , URL with %S query : site:zapier.com/blog 
+* “digital marketing news"   "search Marketing guides"  ,  "power user guide"    , "direct sales" training
+* "winter jackers for women"
+* dance classes +jazz , science books +children
+* digital marketing OR content marketing  , (baseball OR soccer) athletes
+* business plan 2008..2011 ,   seo news 2021..2022 , business plan 000000..000000 
+* related:amazon.com 
+* paleo diet intitle:resources inurl:resources , intitle:self help books , intitle index of mp3
+* allintitle: best thai food in chicago | inbound marketing campaign , healthy snacks , science projects
+* inurl:resources | ranking websites |startups inurl:guestpost 
+* allinURL:seo competitor research
+* allintext:inbound marketing conferences 2019
+
 
 **FILETYPE**
-* filetype:pdf [ search cheat sheet / tax forms / technology trend report 2018 / consulting case interview ]
-* filetype:xls [checkbook | excel budget template | "super bowl winners" ]
+* filetype:pdf : search cheat sheet , tax forms , technology trend report 2018 ,  consulting case interview ,
+* filetype:xls : checkbook , excel budget template , "super bowl winners" 
 * filetype:ppt [ high school geometry tutorial]
+* marketing ebook filetype:pdf [site:neilpatel.com](about:blank)
 
 **SITE SEARCH**  
 * site:gov tax forms | immigration statistics.
@@ -196,7 +213,19 @@ Interview Questions
 * site:apple.com iphone 4 scratches
 * site:AMA.com medical malpractice
 * site:kinsta.com "google search operators"  
-
+* "google search operators" site:kinsta.com
+* site:makeuseof.com  productivity tips 
+* site:filesmoody.com "laptop for students"
+* site:org OR site:edu "single-payer healthcare" 
+* pizza site:tiktok.com OR site:vimeo.com OR Site:youtube.com
+* marketing + site:meetup.com  , blogging + site:quora.com
+* burnout at work site:hbr.org | how to get abc site:quora.com | 
+* site:org college admissions , 
+* [site:nytimes.com](about:blank) college admissions
+* bikes [site:.in](about:blank)  ,  einstein [site:.edu](about:blank)
+* "fairy tales" [site:www.appuseries.com](about:blank)
+* site:gov immigration statistics.
+* [site:.edu](about:blank) inurl:blog
 
 ## Developer
 **News**	
@@ -488,17 +517,8 @@ Interview Questions
 * filetype:py regression
 * filetype:py regression [site:github.com](about:blank)
 
-**Site**
-* tesla coil [site:stanford.edu](about:blank)
-* [site:stanford.edu](about:blank) “coral bleaching” intext:geophysics
-* \[ [site:apple.com](about:blank) iphone 4 scratches \]
-* mariculture [site:.gov](about:blank)
-* \[ field trip forms [site:jls.pausd.org](about:blank) \]
-* polymorphism [site:stackoverflow.com](about:blank)
-* [site:stackoverflow.com](about:blank) python print carriage return
-* "artificial intelligence" site:edu syllabus
-* site:edu artificial intelligence textbooks
-* medical malpractice [site:AMA.com](about:blank)
+
+
 
 **Define**
 * define remittance / hdmi / pwned / gis
