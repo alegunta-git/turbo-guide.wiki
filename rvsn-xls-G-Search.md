@@ -36,47 +36,32 @@
 * **windows cheatsheet** ,video easy recipes , life quotes
 * Google search: !g ostechnix , Bing (!b hadoop)
 * Youtube : !yt dennis ritchie  , !yt cat videos , Wikipedia Search  : !w linux  , !w pizza , !gh github
+* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers , Quora !q , Medium !medium 
+* Facebook (!fb) , Twitter(!tw) 
 * Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
 * Google Image : !gi flowers , Images Instagram (!ig) , Pinterest(!p) , 
-
-* Movies : netflix !nf , IMDB !imdb
-* Travel : !ta trip advisor  , !expedia , 
- , Google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
-* Amazon india , !ain , Amazon USA : !a books  , !a iPhone 15 cases 
-* Amazon Books !books the ascent of money ,  Kindle !kindle the ascent of money , Good Reads !goodreads
-* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers , Quora !q , Medium !medium 
-* Blogspot !blogspot , Slideshare !slideshare 
-* !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
+* google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
+* Amazon india , !ain , Amazon Books !books the ascent of money ,  Kindle !kindle the ascent of money , Good Reads !goodreads
+* Amazon USA : !a books  , !a iPhone 15 cases 
 * Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
-* !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
+* !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
+* Movies : netflix !nf , IMDB !imdb , Travel : !ta trip advisor  , !expedia , 
+* Blogspot !blogspot , Slideshare !slideshare , !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
 * Jobs : !li linkedin  , indeed !jobs software engineer 
-* Facebook (!fb) , Twitter(!tw) 
-* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
 * Study : Khan Academy  !ka algebra  , MIT !mitocw algebra , !ted , !udemy
 * Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
 * best hero in mission impossible !g !w !imdb , !hno hackernoon , !techradar 
-
-
-
-**Job Search** 
-* top companies to work for in 2022  
-* Interview Questions , oracle sql queries OR Examples for interviews 
-* abc jobs site:glassdoor.com
-* site:linkedin.com "founder we're hiring" 
-* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
-* developer profile summary examples linkedin 
-* site:glassdoor.com Java Developer interview questions 
-* resume tips intext:summary 
-* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
-
+* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
 
 ## Google Search
-**Video Search**
-* Youtube : Filters(PL/Viewcount) , Playlists , Shorts , #youtubetipsandtricks 
-* 1940s passenger trains 
-* movies trailers , latest songs , “avatar songs” , songs by creed , parks and recreation episodes 
-* google hacks , this year ,short /  math tricks , long 
-* paper tricks , playlist / learn german , channel 
+**Using Google sites**
+* G Maps : travel , buildings , floor plans
+* G News : Customize Topics , Locations , Sources
+* G Finance
+* G Books 
+* G Scholar :  Journals , Patents , Conf Papers 
+* G Patents
+* G Translate :
 
 **Google Images**
 * parts of web page , Anatomy of a Landing Page , cichlid evolution
@@ -85,6 +70,16 @@
 * bicycle parts , sailing tutorial ,ship sails diagram
 * Sales funnel png , customer relationship management ,  machine intelligence diagram 
 * cat gifs , "wild animals" , Education icon 
+* pizza  intitle:infographic inurl:infographic , gdpr intitle:infographic OR inurl:infographic 
+ 
+**Video Search youtube**
+* Youtube : Filters(PL/Viewcount) , Playlists , Shorts , #youtubetipsandtricks 
+* 1940s passenger trains , python programming , short 
+* movies trailers , latest songs , “avatar songs” , songs by creed , parks and recreation episodes 
+* google hacks , this year ,short |  math tricks , long  , paper tricks 
+* startup , channel | learn german , channel
+* startup ideas short/long , playlist / paper tricks , playlist 
+* allintitle : "beautiful places" 
 
 **Social media search**
 * google search hacks reel , google search hacks instagram
@@ -92,6 +87,36 @@
 * Instagram : site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
 * Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
 * Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+
+**News**
+* top stories <Place> , 
+* Latest news  , headlines today 
+
+**movies and tv shows**
+* movies near me , star wars release date
+* titanic casts | budget | characters | director
+* parks and recreation episodes  , Full schedules for favorite TV Shows
+* Lyrics , songs by creed , “avatar songs” , books by Tom clancy
+
+**Health**
+* “headache relief”  ,  list of essential oils for colds  ,  naan recipes site:.in
+* nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
+
+**How to queries**
+* outlook tips  |  outlook tricks  , “how to paint a room "
+* “I have a flat tire” could be replaced by “repair a flat tire.” , “My head hurts” could be replaced by “headache relief.”
+
+**Trip planner**
+* Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, 
+* airfare and hotel price  comparisons , "best family vacations" , things to do in london ,
+* paris destination guide filetype:pdf
+* new york map  ,  newyork  population , newyork weather
+* distance from Seattle to Taipei |  trains |  flights , flight top things to do in london ,
+* chicago attractions  , Chicago events , Chicago hotels ,
+* restaurants near me  , food joints <pin code>
+* italian restaurant near mumbai
+* hello in abc lang , sunrise place today , festivals <year>
+* vacation package "usa"  discount or deal -cruise
 
 **FILETYPE**
 * filetype:pdf [ search cheat sheet / tax forms / technology trend report 2018 / consulting case interview ]
@@ -109,6 +134,18 @@
 * site:apple.com iphone 4 scratches
 * site:AMA.com medical malpractice
 * site:kinsta.com "google search operators"  
+
+**Job Search** 
+* top companies to work for in 2022  
+* Interview Questions , oracle sql queries OR Examples for interviews 
+* abc jobs site:glassdoor.com
+* site:linkedin.com "founder we're hiring" 
+* Linked In Hashtags : #jobs    #recruitment   #hiring   #careers  #itpm 
+* developer profile summary examples linkedin 
+* site:glassdoor.com Java Developer interview questions 
+* resume tips intext:summary 
+* Xray search queries : "software engineer" (philadelhia OR pa) (intitle:"resume for" OR intitle:"resume of") 
+
 
 **books**
 * new york times best sellers , Amazon Recommendations
