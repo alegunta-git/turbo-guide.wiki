@@ -219,6 +219,7 @@
 * [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
 * https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
 * https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
+* 10 algo : https://hbfs.wordpress.com/2008/12/23/the-10-classes-of-algorithms-every-programmer-must-know-about/?utm_source=pocket_shared
 
 **System Design Links**
 * [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
