@@ -77,8 +77,7 @@ Welcome to the turbo-guide wiki!
 * [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
-## Flash Reading
-**API**
+## API
 * Api  glossary*
 * books Rest API
 * yt postman
