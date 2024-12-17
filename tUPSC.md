@@ -5,6 +5,7 @@
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 * [fast math skills*](https://managementconsulted.com/fast-math/)
+* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
 
 ## UPSC 
 **UPSC Notes**
