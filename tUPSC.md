@@ -7,6 +7,7 @@
 * [fast math skills*](https://managementconsulted.com/fast-math/)
 * pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
 
+
 ## UPSC 
 **UPSC Notes**
 * [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
@@ -353,3 +354,15 @@ epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQkt
 * http://github.com/vhf/free-programming-books
 * వేద పుస్తకాలు : https://www.freegurukul.org/blog/vedamulu-pdf/
 
+
+**To learn**
+* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
+* PM : WBS , Project Schedule , Fin modeling
+* Study : Speed reading , Note Taking(Cornell,mindmap) , APA Format , English Grammer 
+* UPSC : The Hindu NP editorials , Press release PIB , Ind Eco survey , How to identify Key message in np article
+* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
+* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
+* Case Ivw : 26 Case I Fx , Guesstimate Qs
+* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
+* Design :  UI Patterns , DB Models , IA examples , Web Design
+* Others : SQL Queries , batch prog ,  cmd , Python code snippets
