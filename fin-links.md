@@ -47,9 +47,7 @@
 * [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
 * [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
 * [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
-* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
-
 
 **Mutual Funds**
 * [MF glossary](https://cafemutual.com/glossary)
@@ -61,7 +59,6 @@
 * [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
 * [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
 * [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
-* [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
 
 **Stocks**
 * https://www.equitymaster.com/
@@ -69,15 +66,6 @@
 * [Guide screener](https://www.screener.in/guides/creating-screens/)
 * [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
 * [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
-
-**Tax**
-* Cleartax ITR Filing
-* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
-* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
-* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
-* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
-* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
-* https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
 
 **FinCal blogs**
