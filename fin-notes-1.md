@@ -44,6 +44,7 @@ Change the table
 * XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
 * Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
 * Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
+* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
 
 **Asset allocation**
 * Rebalance Portfolio 6m , 1yr
@@ -84,6 +85,8 @@ Change the table
 * BETA : measures volatility returns rel to market index. beta of 1.3 , if  Nifty rises 1%, stock higher 13%; index falls 1%, fall 13%
 * In simple words, a higher beta represents a higher risk in investment.
 * ALPHA : fund's risk-adjusted return. A positive alpha fund has performed better than expected, a negative alpha the fund has underperformed.
+* [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
+
 
 **MF Investment** 
 * SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
@@ -117,5 +120,6 @@ Change the table
 
 ## House Tax
 * bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
+
 
 
