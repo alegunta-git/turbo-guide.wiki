@@ -19,6 +19,14 @@
 * Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
 * Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
 
+**Behavioral Finance ( list of bias)**
+Anchoring and Adjustment , Availability , Conservatism  , Confirmation 
+Cognitive Dissonance  , Endowment , Framing , Hindsight , 
+Illusion of Control  , Mental Accounting , Loss Aversion 
+Overconfidence , Optimism , Recency , Regret Aversion  , Representativeness 
+Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
+
+
 ## Quotes
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
 * Necessity is the mother of invention 
