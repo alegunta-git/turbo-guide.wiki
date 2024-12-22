@@ -66,11 +66,9 @@
 * Payback period = Initial investment amount/value ÷ Cash flow per year
 
 ## E Fund
-**Emergency Fund**
 * 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 
 ## Insurance
-**Insurance**
 * 10X life insurance rule , 10 time annual income
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
