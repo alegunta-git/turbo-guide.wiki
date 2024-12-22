@@ -1,3 +1,4 @@
+Change the table
 **P Finance**
 | EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
 |--------|------------------|-----------|----------------------|-----------------|-----------------|
@@ -14,48 +15,42 @@
 * Stocks : Stocks 10-20 
 * Others : 1-2 credit cards 
 
+**What to Read**
+* ETW formulas , ETQ qs , 
+* NISM (IA) , NCFM(MF ,Stocks) ,JAIIB (basics , adv) ,yt case study 
+* P Fin IN , P Fin US ,
+* Masters : WB , PL , Dr Alexander
 
-**Fin Planning**
-* Planning ; Tax Planning , Investment Planning , Estate Planning , Sample Will
-* Emergency Fund : 6m expenses
-* Insurance : Life Ins , Term plan  ,  Health , 2w/4w , House , Travel ,Optimize Life Insurance Policies
-* Debt : RD , FD , PPF , EPF , POMIS , NSC/Bonds
-* Equity : Stocks , Mutual Fund(SIP) , ELSS,
-* Gold : Jewelry , Bar , ETF
-* Real Estate : House , Plot , Commercial , Antiques , House 
 
-**Finance Topics**
-* Major Goals in Life : Children’s Education , Children’s Marriage , Buying a House , Independent Retirement
-* Minor Goals : Home Renovation , Int Vacations , Buy Car/gadgets/Holiday Home ,Family Gifting , Charity work
-* Major Spend areas : Weddings , Healthcare/Emergencies , Home Loans , Personal Loan , Educational Loan , Loans against shares
-* Banking Svc : Self / Spouse / Parents , Internet/Tele- Banking , Credit Card , Debit card , Forex Card , KYC , nomination
-* Online bill payment , Demat Services , Investment services , Pension Plan ,  Children's Plan  
-* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold) , Credit Report , Debt repayment CC , 
-* Rent from Tenant (+) monthly payment , Shifting House (-) 
-* Organize Finance Life , Clean up portfolio
-* ETW formulas , qs , yt case study 
-* NISM (IA) , NCFM(MF ,Stocks) ,JAIIB (basics , adv) , P Fin IN , P Fin US
-* masters : WB , PL , Dr Alexander
-* Search for MF and Stocks , MF SIP STP SWP
-* Income Tax : how to file it returns , tax details
-
-**Rule of Thumb**
-* Benjamin Franklin says: "An investment in knowledge pays the best interest".
-* Net Worth  = Age * Pretax Income / 10 
-* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
-* 50/30/20 : monthly income is Rs. 50,000, saving 10000
-* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
-* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
-* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
-* 10X life insurance rule , 10 time annual income
-* Returns , Risks , Cost ,Liquidity 
-* Rebalance Portfolio 1-2 yrs
-
-**Ratios & Formulas**
-* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
+## Fin Concepts
 * Income , Expense , Asset , Liability  
+* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
+* Returns , Risks , Cost ,Liquidity 
 * Income - Expense = Cash Flow 
 * Assets - Debts = Net Worth
+
+**Ratios**
+* Savings Ratio = Savings / Gross Income , target 20% savings rate,
+* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
+* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
+* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
+* Payback period = Initial investment amount/value ÷ Cash flow per year
+
+**Asset allocation**
+* Net Worth  = Age * Pretax Income / 10 
+* Rebalance Portfolio 6m , 1yr
+* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
+* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
+* 50/30/20 : monthly income is Rs. 50,000, saving 10000
+* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+
+**Emergency Fund**
+* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
+
+**Insurance**
+* 10X life insurance rule , 10 time annual income
+
+**Formulas**
 * 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
 * Rule of 70 ( 1/2x , Inflation)
 * 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
@@ -70,12 +65,6 @@
 * CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
 * Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
 * XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
-* Savings Ratio = Savings / Gross Income , target 20% savings rate,
-* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
-* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
-* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
-* Payback period = Initial investment amount/value ÷ Cash flow per year
-* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
 * Tax Adjusted returns TR = NR * (1-tax rate), where TR: tax adjusted return and NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
 * Future value of SIP  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120),15% , 15% per annum - 15/12 = 1.25% = 0.0125 
 * S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
@@ -90,6 +79,7 @@ determined by its level of risk (beta). A positive alpha indicates the fund has 
 alpha indicates the fund has underperformed.
 
 
+## Mutual Fund
 **MF Investment** 
 * SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
   * Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
@@ -102,5 +92,18 @@ alpha indicates the fund has underperformed.
   * Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
 
 
+## Banking
+* KYC , Nomination  , Account , Netbanking/Telebanking 
+* FD , RD , Interest Rate , Tax Deduction , Form 15G/H
+* Credit Card , Debit card , Forex Card , KYC , nomination , Online bill payment
+* Demat Services , Investment services , Pension Plan ,  Children's Plan  
+* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold) , Credit Report , Debt repayment CC , 
+* Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
+* Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
 
+## Income tax
+* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
+* old and new tax regime
+* how to file it returns
 
+## House Tax
