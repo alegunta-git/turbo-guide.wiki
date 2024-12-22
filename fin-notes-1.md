@@ -8,7 +8,7 @@ Change the table
 
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
-* Bank A/c : 1-2 Bank A/c , 1-2 FD/RD short term goals 
+* Banks : 1-2 Bank A/c , 1-2 FD/RD short term goals 
 * Insurance : 1-2 term plans (Life ins), 1 health insurance policy
 * PPF : EPF/PPF/SA/Gratuity – 1
 * MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 
@@ -17,69 +17,74 @@ Change the table
 
 **What to Read**
 * ETW formulas , ETQ qs , 
-* NISM (IA) , NCFM(MF ,Stocks) ,JAIIB (basics , adv) ,yt case study 
 * P Fin IN , P Fin US ,
+* NISM (IA) , NCFM(MF ,Stocks) 
+* JAIIB (basics , adv) ,yt case study 
 * Masters : WB , PL , Dr Alexander
 
-
-## Fin Concepts
-* Income , Expense , Asset , Liability  
-* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
+## Finance
+**Concepts**
+* Income , Expense , Asset , Liability , Networth
 * Returns , Risks , Cost ,Liquidity 
 * Income - Expense = Cash Flow 
 * Assets - Debts = Net Worth
+* Net Worth  = Age * Pretax Income / 10 
 
-**Ratios**
-* Savings Ratio = Savings / Gross Income , target 20% savings rate,
-* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
-* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
-* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
-* Payback period = Initial investment amount/value ÷ Cash flow per year
+**Time Value of Money**
+* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
+* Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
+* = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
+* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
+* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
+* Purchasing Power =10,000/ (1+5%) ^10 = 6,139
+* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
+* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
+* loan 10l ,11 per cent ,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
+* CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
+* XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
+* Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
+* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
 
 **Asset allocation**
-* Net Worth  = Age * Pretax Income / 10 
 * Rebalance Portfolio 6m , 1yr
 * Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 * Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
 * 50/30/20 : monthly income is Rs. 50,000, saving 10000
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
 
-**Emergency Fund**
-* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 
-**Insurance**
-* 10X life insurance rule , 10 time annual income
-
-**Formulas**
+**Ratios**
 * 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
 * Rule of 70 ( 1/2x , Inflation)
 * 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
-* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
-* = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
-* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
-* Purchasing Power ,   =10,000/ (1+5%) ^10 = 6,139
-* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
-* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
-* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
-* loan 10l ,11 per cent ,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
-* CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
-* Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
-* XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
-* Tax Adjusted returns TR = NR * (1-tax rate), where TR: tax adjusted return and NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
-* Future value of SIP  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120),15% , 15% per annum - 15/12 = 1.25% = 0.0125 
-* S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
-* 15 15 15 , Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
-* Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
-* Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
-* BETA : Beta measures the volatility of a stock's returns relative to the market index. beta of 1.3 indicates that a stock
-tends to move 3% more than the Nifty in the same direction. So, if  Nifty rises 1%, stock move higher by 13%; but if index falls 1%, stock will fall
-13%. In simple words, a higher beta represents a higher risk in investment.
-* ALPHA : The measure of a fund's risk-adjusted return. IT is derived by comparing  fund's actual returns and the expected returns as
-determined by its level of risk (beta). A positive alpha indicates the fund has performed better than expected, while a negative
-alpha indicates the fund has underperformed.
+* Savings Ratio = Savings / Gross Income , target 20% savings rate,
+* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
+* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
+* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
+* Payback period = Initial investment amount/value ÷ Cash flow per year
 
+## E Fund
+**Emergency Fund**
+* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
+
+## Insurance
+**Insurance**
+* 10X life insurance rule , 10 time annual income
+* https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
+
+## Debt
 
 ## Mutual Fund
+* SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
+* S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
+* Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
+* 15 15 15 , Rs. 15,000 per month for 15 years,return of 15%, build corpus of Rs. 1 crore, 
+* Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
+* Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
+* BETA : measures volatility returns rel to market index. beta of 1.3 , if  Nifty rises 1%, stock higher 13%; index falls 1%, fall 13%
+* In simple words, a higher beta represents a higher risk in investment.
+* ALPHA : fund's risk-adjusted return. A positive alpha fund has performed better than expected, a negative alpha the fund has underperformed.
+
 **MF Investment** 
 * SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
   * Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
@@ -104,6 +109,13 @@ alpha indicates the fund has underperformed.
 ## Income tax
 * Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
 * old and new tax regime
-* how to file it returns
+* Cleartax ITR Filing
+* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
+* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
+* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
+* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
 
 ## House Tax
+* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
+
+
