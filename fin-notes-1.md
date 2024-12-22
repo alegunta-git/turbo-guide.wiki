@@ -14,12 +14,6 @@
 * Stocks : Stocks 10-20 
 * Others : 1-2 credit cards 
 
-**FinNews**
-* 1p Data : Market KPI's (Bse sensex today , gold price today / month )
-* Market Watch : m/e check trends bse sensex % Change (+-3%) , US Dollar , Brent Oil
-* Track nifty index daily basis , 40% index changes 3% (Check for dips)
-* Bank Interest rates Home/Car loan 
-* Income tax old and new regime details
 
 **Fin Planning**
 * Planning ; Tax Planning , Investment Planning , Estate Planning , Sample Will
@@ -96,12 +90,6 @@ determined by its level of risk (beta). A positive alpha indicates the fund has 
 alpha indicates the fund has underperformed.
 
 
-**Quadrant of spending**
-* Important Urgent : Bills ,Immediate Needs , E medical expenses for self & family or friends , Tax Penalties , Legal Judgments
-* Important Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Biz Imp , Preventive Health , Investment – tools
-* Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
-* Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
-
 **MF Investment** 
 * SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
   * Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
@@ -113,17 +101,6 @@ alpha indicates the fund has underperformed.
   * Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
   * Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
 
-## Fin Quotes
-* Necessity is the mother of invention 
-* An investor without investment objectives is like a traveler without a destination
-* An investor needs to do very few things right, as long as he or she avoids big mistakes
-* Most people spend most of their time and effort earning money and hardly any time managing and growing it
-* Stressed people struggle to think about long term
-* The enemy of investment is activity 
-* Risk come from not knowing what you are doing 
-* Focus on the price of the company rather than price of the share Dividends don’t lie
-* We read and think. Warren and I do more reading and thinking and less doing than most people in business. That is very uncommon –Charlie Munger
-* If you took our top fifteen decisions out, we’d have a pretty average record. It wasn’t hyperactivity, but a hell of a lot of patience. You stuck to your principles and when opportunities came along, you pounced on them with vigor –Charlie Munger
 
 
 
