@@ -1,10 +1,11 @@
-Change the table
 **P Finance**
-| EF     | Insurance        | Debt      | MF/Equity            | Others          | Plan            |
-|--------|------------------|-----------|----------------------|-----------------|-----------------|
-| E Fund | Life Insurance   | FD/RD     | MF SIP (Debt/equity) | Real estate     | Investment Plan |
-|        | Health Insurance | EPF/PPF   | ELSS                 | Gold / Gold etf | Tax Plan        |
-|        | 2w/4w Insurance  | POMIS/NSC | Stocks               |                 | Estate / Will   |
+| E Fund | Insurance        | Debt  | Debt      | Equity                 | others      | Plan            |
+|--------|------------------|-------|-----------|------------------------|-------------|-----------------|
+| E Fund | Life Insurance   | FD    | EPF       | MF SIP (Debt)          | Gold/ETF    | Will            |
+|        | Health Insurance | RD    | PPF       | MF SIP (Hybrid/Equity) | Real Estate | Estate Planning |
+|        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
+|        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
+
 
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
