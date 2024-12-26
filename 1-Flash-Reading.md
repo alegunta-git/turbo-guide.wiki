@@ -1,8 +1,10 @@
-## Dec Reading
+## lot1
+* 12/26 cfp files
+* 12/26 book clippings
 
-## API
-* Api  glossary*
-* books Rest API
-* yt postman
-* API Spec eFax
-* LivePrj reqs
+## lot2
+
+
+
+
+
