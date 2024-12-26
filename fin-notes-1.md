@@ -6,6 +6,13 @@
 |        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
+**Trackers**
+* Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
+* last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
+* Investment performance tracking / Tax returns filing / goals monitoring / good record keeping 
+* ignore complex plans , inertia 
+
+
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
 * Banks : 1-2 Bank A/c 
@@ -19,12 +26,6 @@
 * NO to every other product 
 * 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
-
-**Trackers**
-* Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
-* last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
-* Investment performance tracking / Tax returns filing / goals monitoring / good record keeping 
-* ignore complex plans , inertia 
 
 **What to Read**
 * ETW formulas , ETQ qs , 
@@ -47,7 +48,9 @@
 * struggle to track p/f - use pf tools ,review 3-4 times / year 
 * slow down & create fin p/f - understand , remove clutter finlife->back to level0,automate (SIP/ECS) , exercise , 2 weeks fin prd , monitor
 * 10/5/3 - 10% equities , 5% bonds , 3% FDs/t bills
-* 
+* pay yourself first : 5000 / mo - 8.5% , increase investment 10% every year , after 30yrs , 2.5cr 
+* 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
+* 1lakh per mo  Food (18%,15000) , 4% hlth ins , 3% life ins , 20% housing , 8% transport , 20% savings 20000 , 20% discretiornary 
 
 **Time Value of Money**
 * Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
