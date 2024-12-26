@@ -1,28 +1,10 @@
-**Concepts**
-* [zerodha varsity](https://zerodha.com/varsity/)
-* [Fin Formulas index](https://financeformulas.net/index.html)
-
-**Gurus**
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Mental Models Farnham ](https://fs.blog/mental-models/)
-
 **Blog**
-* [UmaS articles](https://muckrack.com/uma-shashikant/articles)
+* [Mental Models Farnham ](https://fs.blog/mental-models/)
 * [GetMoneyRich](https://getmoneyrich.com/start-here/)
 * [bemoneyaware](https://bemoneyaware.com/income-tax/)
-* [GMR MF7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
 * [Quora SReddy](https://www.quora.com/profile/Sreekanth-Reddy-423)
-
-**Fin Calc**
-* https://www.icicidirect.com/calculators
-* https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
-* https://cleartax.in/s/future-value-calculator
-* https://www.calculator.net/finance-calculator.html
-* https://www.calculator.net/sitemap.html
-* http://emicalculator.net/loan-calculator/#
-* https://groww.in/calculators
+* [GMR MF7531](https://getmoneyrich.com/the-7-5-3-1-rule-of-sip-investing-in-mutual-funds/)
+* [UmaS articles](https://muckrack.com/uma-shashikant/articles)
 
 **Fin Links**
 * [moneycontrol.com](http://moneycontrol.com/)
@@ -83,3 +65,30 @@
 * [Retire 40s](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
 * https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28
 
+
+## Personal Finance
+**Quadrant of spending**
+* Imp Urgent : Bills ,Immediate Needs , Medical expenses for self & family , Tax Penalties , Legal Judgments
+* Imp Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Preventive Health , Investment – tools
+* Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
+* Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
+
+**Behavioral Finance ( list of bias)**
+* Anchoring and Adjustment , Availability , Conservatism  , Confirmation 
+* Cognitive Dissonance  , Endowment , Framing , Hindsight , 
+* Illusion of Control  , Mental Accounting , Loss Aversion 
+* Overconfidence , Optimism , Recency , Regret Aversion  , Representativeness 
+* Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
+
+**Quotes**
+* Benjamin Franklin says: "An investment in knowledge pays the best interest".
+* Necessity is the mother of invention 
+* An investor without investment objectives is like a traveler without a destination
+* An investor needs to do very few things right, as long as he or she avoids big mistakes
+* Most people spend most of their time and effort earning money and hardly any time managing and growing it
+* Stressed people struggle to think about long term
+* The enemy of investment is activity 
+* Risk come from not knowing what you are doing 
+* Focus on the price of the company rather than price of the share Dividends don’t lie
+* We read and think. Warren and I do more reading and thinking and less doing than most people in business. That is very uncommon –Charlie Munger
+* If you took our top fifteen decisions out, we’d have a pretty average record. It wasn’t hyperactivity, but a hell of a lot of patience. You stuck to your principles and when opportunities came along, you pounced on them with vigor –Charlie Munger
