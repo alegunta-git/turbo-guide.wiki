@@ -51,6 +51,13 @@
 * pay yourself first : 5000 / mo - 8.5% , increase investment 10% every year , after 30yrs , 2.5cr 
 * 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
 * 1lakh per mo  Food (18%,15000) , 4% hlth ins , 3% life ins , 20% housing , 8% transport , 20% savings 20000 , 20% discretiornary 
+* 3-5 yrs , 8-12 stocks ,prune p/f
+* mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
+* details : postal address (follow ups) , email , contact no , bank a/c ( delay in dividend pmt) , nomination ( handover)
+* asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
+* save 25% mo , avg bal bk < 1 , asset allocation p/f , fin goals , undstand inv , life ins 5 ann inc , hlth ins > 10L , 
+* home loan 9% , auto loan 9.5% , edu 12% , pesonal 12.5% 
+* 5000/mo , 30y , 8% RD ( 75l) , gold 10% , 1.15cr , debt mf 9%(91l) , equity mf 15%(3.5cr)
 
 **Time Value of Money**
 * Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
