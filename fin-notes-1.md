@@ -74,6 +74,9 @@
 * Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
 * Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
 * [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
+* 10y c cost 20l , 5% inflation , cost later 33l , sip : 15000
+* 5 cr retmt 60y , 10% step up ( 25y - 9073/3172 , 30y - 16229/6262 , 35y - 29374/12706 , 40 - 54356pm/26838 ) 12%  pa 
+
 
 **Asset allocation**
 * Rebalance Portfolio 6m , 1yr
