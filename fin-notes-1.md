@@ -17,6 +17,7 @@
 * Stocks : Stocks 10-20 , 10% stock , 20% sector
 * PPF : EPF/PPF/SA/Gratuity – 1
 * NO to every other product 
+* 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
 
 **Trackers**
 * Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
@@ -38,6 +39,14 @@
 * Income - Expense = Cash Flow 
 * Assets - Debts = Net Worth
 * Net Worth  = Age * Pretax Income / 10 
+* google search - 2 hr research - no action , 2hr /week for pfin review 
+* fear of going wrong while choosing a product is so high that it becomes roadblock for taking actions
+* **complexity** just takes us away from our focus , focus on ACTIONS and dont let little things get in the way 
+* 3 things simplify financial life (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
+* struggle to track p/f - use pf tools ,review 3-4 times / year 
+* slow down & create fin p/f - understand , remove clutter finlife->back to level0,automate (SIP/ECS) , exercise , 2 weeks fin prd , monitor
+* 10/5/3 - 10% equities , 5% bonds , 3% FDs/t bills
+* 
 
 **Time Value of Money**
 * Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
@@ -81,6 +90,10 @@
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
 ## Debt
+* House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
+* Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
+* 
+
 
 ## Mutual Fund
 * SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
