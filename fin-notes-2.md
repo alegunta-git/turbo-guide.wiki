@@ -1,21 +1,11 @@
-**News**
-
-
-
-
-
-Finance KPIs
-* Stocks: Bse sensex today , m/e sensex change % ,  40% index changes 3% (Check for dips)
-* m/e check trends bse sensex % Change (+-3%) , 
-* gold price today / month , US Dollar , Brent Oil
-* Inflation m/e 
-* Economy KPI's
-* ETW : MF ,Stocks , dividend stocks , 
-* MF : SIP , STP , SWP
-* Bank Interest rates : Home Loan , Car loan 
-* Income tax old and new regime details
+**Finance KPIs**
+* Bse sensex today , m/e sensex change % , +-3% (Check for dips) 
+* gold price today , silver price today , gold price month , US Dollar today , Brent Oil today
+* inflation rate / last 10 years inflation rate in india
+* Home loan Interest rates , Car loan interest rates , Personal Loan interest rates
+* Income tax regime details
+* ETW : Stocks , dividend stocks , MF 
 * Rent from Tenant (+) monthly payment , Shifting House (-) 
-
 
 **Calcuator**
 * https://www.icicidirect.com/calculators
@@ -29,7 +19,6 @@ Finance KPIs
 **Concepts**
 * [Fin Formulas index](https://financeformulas.net/index.html)
 * [zerodha varsity](https://zerodha.com/varsity/)
-
 
 **Gurus**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
