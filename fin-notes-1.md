@@ -18,6 +18,7 @@
 * PPF : EPF/PPF/SA/Gratuity – 1
 * NO to every other product 
 * 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
+* Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
 
 **Trackers**
 * Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
@@ -92,7 +93,6 @@
 ## Debt
 * House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
 * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
-* 
 
 
 ## Mutual Fund
@@ -121,11 +121,11 @@
 
 
 ## Banking
-* KYC , Nomination  , Account , Netbanking/Telebanking 
-* FD , RD , Interest Rate , Tax Deduction , Form 15G/H
-* Credit Card , Debit card , Forex Card , KYC , nomination , Online bill payment
-* Demat Services , Investment services , Pension Plan ,  Children's Plan  
-* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold) , Credit Report , Debt repayment CC , 
+* KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
+* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
+* Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
+* Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
+* other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
 * Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
 * Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
 
