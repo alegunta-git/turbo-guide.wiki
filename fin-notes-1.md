@@ -6,15 +6,23 @@
 |        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
-
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
-* Banks : 1-2 Bank A/c , 1-2 FD/RD short term goals 
-* Insurance : 1-2 term plans (Life ins), 1 health insurance policy
+* Banks : 1-2 Bank A/c 
+* Credit cards 1-2
+* Short Term goals 1-2 FD/RD
+* Term Insurance 1
+* Health insurance (Reviewing adequacy)
+* MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
+* Stocks : Stocks 10-20 , 10% stock , 20% sector
 * PPF : EPF/PPF/SA/Gratuity – 1
-* MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 
-* Stocks : Stocks 10-20 
-* Others : 1-2 credit cards 
+* NO to every other product 
+
+**Trackers**
+* Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
+* last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
+* Investment performance tracking / Tax returns filing / goals monitoring / good record keeping 
+* ignore complex plans , inertia 
 
 **What to Read**
 * ETW formulas , ETQ qs , 
@@ -53,7 +61,7 @@
 * Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
 * 50/30/20 : monthly income is Rs. 50,000, saving 10000
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
-
+* 150000 80c - 130000 ELSS , 10000 term ins , 10000 ppf 
 
 **Ratios**
 * 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
