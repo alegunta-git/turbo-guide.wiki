@@ -27,12 +27,6 @@
 * 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
 
-**What to Read**
-* ETW formulas , ETQ qs , 
-* P Fin IN , P Fin US ,
-* NISM (IA) , NCFM(MF ,Stocks) 
-* JAIIB (basics , adv) ,yt case study 
-* Masters : WB , PL , Dr Alexander
 
 ## Finance
 **Concepts**
@@ -77,35 +71,62 @@
 * 10y c cost 20l , 5% inflation , cost later 33l , sip : 15000
 * 5 cr retmt 60y , 10% step up ( 25y - 9073/3172 , 30y - 16229/6262 , 35y - 29374/12706 , 40 - 54356pm/26838 ) 12%  pa 
 
-
 **Asset allocation**
 * Rebalance Portfolio 6m , 1yr
 * Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 * Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
-* 50/30/20 : monthly income is Rs. 50,000, saving 10000
-* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
 * 150000 80c - 130000 ELSS , 10000 term ins , 10000 ppf 
 
-**Ratios**
+**Formulas**
 * 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
 * Rule of 70 ( 1/2x , Inflation)
 * 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
+* 50/30/20 : monthly income is Rs. 50,000, saving 10000
+* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+
+
+
+
+## E Fund
+* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 * Savings Ratio = Savings / Gross Income , target 20% savings rate,
 * Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
 * Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
 * Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
 * Payback period = Initial investment amount/value ÷ Cash flow per year
 
-## E Fund
-* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
-
 ## Insurance
 * 10X life insurance rule , 10 time annual income
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
-## Debt
+## Loan
 * House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
 * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
+
+## Banking
+* KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
+* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
+* Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
+* Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
+* other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
+* Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
+* Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
+
+
+
+
+
+## Income tax
+* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
+* old and new tax regime
+* Cleartax ITR Filing
+* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
+* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
+* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
+* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
+
+## House Tax
+* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
 
 
 ## Mutual Fund
@@ -131,27 +152,4 @@
 * LONG TERM GOALS ( more than 7 yrs ) 100% EQUITY
 * Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
 * Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
-
-## Banking
-* KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
-* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
-* Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
-* Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
-* other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
-* Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
-* Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
-
-## Income tax
-* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
-* old and new tax regime
-* Cleartax ITR Filing
-* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
-* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
-* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
-* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
-
-## House Tax
-* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
-
-
 
