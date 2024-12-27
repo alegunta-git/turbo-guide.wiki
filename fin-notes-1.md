@@ -11,7 +11,7 @@
 * last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
 * Investment performance tracking / Tax returns filing / goals monitoring / good record keeping 
 * ignore complex plans , inertia 
-
+* Get things done 1.0 ^365 = 1 , 1.01 ^ 365 = 37.7
 
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
@@ -119,19 +119,18 @@
 * In simple words, a higher beta represents a higher risk in investment.
 * ALPHA : fund's risk-adjusted return. A positive alpha fund has performed better than expected, a negative alpha the fund has underperformed.
 * [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
-
+* 2cr retmt corpus - 60l debt f(30%), 60l eq f , 80l 40% fully equity 
 
 **MF Investment** 
 * SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
-  * Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
-  * Go On Holiday , Short term  Debt Fund : 9.5% , 10,500/mo ( 18mon) , 2 lakh 18 mon
+* Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
+* Go On Holiday , Short term  Debt Fund : 9.5% , 10,500/mo ( 18mon) , 2 lakh 18 mon
 * MEDIUM TERM GOALS ( 3-7 YRS)  ( 60% DEBT , 40% EQUITY)
-  * Child’s Higher education , Monthly Income Plan : 10% , 14,000  / mo (5 years) , 10 lakh ( 5 yrs)
-  * Buy House , Equity Oriented Balanced Funds >3 yrs : 14% , 14,000  / mo ( 7 years) , 20 lakh (7 yrs)
+* Child’s Higher education , Monthly Income Plan : 10% , 14,000  / mo (5 years) , 10 lakh ( 5 yrs)
+* Buy House , Equity Oriented Balanced Funds >3 yrs : 14% , 14,000  / mo ( 7 years) , 20 lakh (7 yrs)
 * LONG TERM GOALS ( more than 7 yrs ) 100% EQUITY
-  * Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
-  * Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
-
+* Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
+* Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
 
 ## Banking
 * KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
