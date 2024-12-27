@@ -8,6 +8,13 @@
 * ETW : Stocks , dividend stocks , MF 
 * Rent from Tenant (+) monthly payment , Shifting House (-) 
 
+**What to Read**
+* ETW formulas , ETQ qs , 
+* P Fin IN , P Fin US ,
+* NISM (IA) , NCFM(MF ,Stocks) 
+* JAIIB (basics , adv) ,yt case study 
+* Masters : WB , PL , Dr Alexander
+
 **Calcuator**
 * https://www.icicidirect.com/calculators
 * https://groww.in/calculators
@@ -36,8 +43,6 @@
 * [Guide screener](https://www.screener.in/guides/creating-screens/)
 * [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
 * [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
-
-
 
 
 **Gurus**
@@ -93,13 +98,6 @@
 * [Retire 40s](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
 * https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28
 
-
-
-
 ## YT
 * [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
-
-
-
-
 
