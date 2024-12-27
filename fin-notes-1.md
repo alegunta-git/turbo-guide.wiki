@@ -7,140 +7,126 @@
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
 **Trackers**
-* Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
-* last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
-* Investment performance tracking / Tax returns filing / goals monitoring / good record keeping 
-* ignore complex plans , inertia 
 * Get things done 1.0 ^365 = 1 , 1.01 ^ 365 = 37.7
+* last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
+* Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
+* Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
 
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
-* Banks : 1-2 Bank A/c 
-* Credit cards 1-2
+* Banks : 1-2 Bank A/c , Credit cards 1-2
 * Short Term goals 1-2 FD/RD
-* Term Insurance 1
+* Term Insurance 1 , 
 * Health insurance (Reviewing adequacy)
+* PPF : EPF/PPF/SA/Gratuity – 1
 * MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
 * Stocks : Stocks 10-20 , 10% stock , 20% sector
-* PPF : EPF/PPF/SA/Gratuity – 1
-* NO to every other product 
-* 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
-* Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
 
-
-## Finance
-**Concepts**
-* Income , Expense , Asset , Liability , Networth
+**Guidelines**
+* Track Investment performance / File Tax returns / Monitor goals / Good record keeping / online p/f tracking
+* ignore complex plans , inertia 
 * Returns , Risks , Cost ,Liquidity 
-* Income - Expense = Cash Flow 
-* Assets - Debts = Net Worth
-* Net Worth  = Age * Pretax Income / 10 
+* 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
+* NO to every other product 
 * google search - 2 hr research - no action , 2hr /week for pfin review 
 * fear of going wrong while choosing a product is so high that it becomes roadblock for taking actions
 * **complexity** just takes us away from our focus , focus on ACTIONS and dont let little things get in the way 
-* 3 things simplify financial life (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
 * struggle to track p/f - use pf tools ,review 3-4 times / year 
 * slow down & create fin p/f - understand , remove clutter finlife->back to level0,automate (SIP/ECS) , exercise , 2 weeks fin prd , monitor
-* 10/5/3 - 10% equities , 5% bonds , 3% FDs/t bills
+* 3 things simplify financial life (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
 * pay yourself first : 5000 / mo - 8.5% , increase investment 10% every year , after 30yrs , 2.5cr 
 * 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
-* 1lakh per mo  Food (18%,15000) , 4% hlth ins , 3% life ins , 20% housing , 8% transport , 20% savings 20000 , 20% discretiornary 
 * 3-5 yrs , 8-12 stocks ,prune p/f
-* mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
-* details : postal address (follow ups) , email , contact no , bank a/c ( delay in dividend pmt) , nomination ( handover)
-* asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
-* save 25% mo , avg bal bk < 1 , asset allocation p/f , fin goals , undstand inv , life ins 5 ann inc , hlth ins > 10L , 
-* home loan 9% , auto loan 9.5% , edu 12% , pesonal 12.5% 
-* 5000/mo , 30y , 8% RD ( 75l) , gold 10% , 1.15cr , debt mf 9%(91l) , equity mf 15%(3.5cr)
-
-**Time Value of Money**
-* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
-* Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
-* = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
-* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
-* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
-* Purchasing Power =10,000/ (1+5%) ^10 = 6,139
-* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
-* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
-* loan 10l ,11 per cent ,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
-* CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
-* XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
-* Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
-* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
-* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
-* 10y c cost 20l , 5% inflation , cost later 33l , sip : 15000
-* 5 cr retmt 60y , 10% step up ( 25y - 9073/3172 , 30y - 16229/6262 , 35y - 29374/12706 , 40 - 54356pm/26838 ) 12%  pa 
 
 **Asset allocation**
+* asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
 * Rebalance Portfolio 6m , 1yr
 * Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 * Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
-* 150000 80c - 130000 ELSS , 10000 term ins , 10000 ppf 
 
 **Formulas**
 * 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
 * Rule of 70 ( 1/2x , Inflation)
 * 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
 * 50/30/20 : monthly income is Rs. 50,000, saving 10000
+* 10/5/3 - 10% equities , 5% bonds , 3% FDs/t bills
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+* Income , Expense , Asset , Liability , Networth
+* Income - Expense = Cash Flow 
+* Assets - Debts = Net Worth
+* Net Worth  = Age * Pretax Income / 10 
+* SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
+* S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
+* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
+* loan 10l ,11 per cent ,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
 
+**case studies**
+* home loan 9% , auto loan 9.5% , edu 12% , pesonal 12.5% 
+* 1lakh per mo  Food (18%,15000) , 4% hlth ins , 3% life ins , 20% housing , 8% transport , 20% savings 20000 , 20% discretiornary 
+* save 25% mo , avg bal bk < 1 , asset allocation p/f , fin goals , undstand inv , life ins 5 ann inc , hlth ins > 10L , 
+* 5000/mo , 30y , 8% RD ( 75l) , gold 10% , 1.15cr , debt mf 9%(91l) , equity mf 15%(3.5cr)
+* 2cr retmt corpus - 60l debt f(30%), 60l eq f , 80l 40% fully equity 
+* 10y c cost 20l , 5% inflation , cost later 33l , sip : 15000
+* 5 cr retmt 60y , 10% step up ( 25y - 9073/3172 , 30y - 16229/6262 , 35y - 29374/12706 , 40 - 54356pm/26838 ) 12%  pa 
 
+**Rate of return**
+* IRR
+* XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
+* CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
+* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
+* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
+* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
+* Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
+* Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
+* Purchasing Power =10,000/ (1+5%) ^10 = 6,139
 
+**Time Value of Money**
+* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
+* = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
+* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
+* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
 
 ## E Fund
 * 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 * Savings Ratio = Savings / Gross Income , target 20% savings rate,
 * Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
-* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
-* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
-* Payback period = Initial investment amount/value ÷ Cash flow per year
 
 ## Insurance
 * 10X life insurance rule , 10 time annual income
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
-## Loan
-* House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
-* Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
-
 ## Banking
 * KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
+* mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
+* details : postal address (follow ups) , email , contact no , bank a/c ( delay in dividend pmt) , nomination ( handover)
 * Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
+  * House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
+  * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
 * Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
 * Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
 * other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
 * Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
 * Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
 
-
-
-
-
 ## Income tax
 * Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
+* 150000 80c - 130000 ELSS , 10000 term ins , 10000 ppf 
 * old and new tax regime
 * Cleartax ITR Filing
+* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
 * [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
 * [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
-* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
-
-## House Tax
 * bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
 
-
 ## Mutual Fund
-* SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
-* S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
 * Large Cap ( 40%) |  Div ( 40%) |  Mid ( 10%) |  US(10%)
 * 15 15 15 , Rs. 15,000 per month for 15 years,return of 15%, build corpus of Rs. 1 crore, 
 * Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
 * Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
-* BETA : measures volatility returns rel to market index. beta of 1.3 , if  Nifty rises 1%, stock higher 13%; index falls 1%, fall 13%
-* In simple words, a higher beta represents a higher risk in investment.
+* BETA : volatility returns rel to market index. beta 1.3 , Nifty rises 1%, stock +13%; index falls 1%, -13% , higher beta -> high risk in investment.
 * ALPHA : fund's risk-adjusted return. A positive alpha fund has performed better than expected, a negative alpha the fund has underperformed.
 * [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
-* 2cr retmt corpus - 60l debt f(30%), 60l eq f , 80l 40% fully equity 
 
 **MF Investment** 
 * SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
@@ -153,3 +139,7 @@
 * Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
 * Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
 
+**Ratios**
+* Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
+* Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
+* Payback period = Initial investment amount/value ÷ Cash flow per year
