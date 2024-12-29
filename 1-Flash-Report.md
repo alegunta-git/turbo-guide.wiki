@@ -1,3 +1,26 @@
+## ETW
+* snippets
+* excel fx , read it
+* m fund (notes)
+* pfin plan
+* QA 
+* Uma articles
+* 12/28 ,Insurance
+
+## Tvm problem set
+* Tvm pdf 
+* Yt edu infily
+* Nism 10 pages
+* Madhu sinha solved problems
+
+## CFP
+* IMS 30 pdf  
+* NISM IA1 
+* NISM IA2
+* Cfp formulas 
+* Yt case studies 3 
+
+
 **P Fin India**
 * 12/10 , The Financial Independence Marathon Vinod Bhat
 * 12/10 , Let's Talk Money - Monika Halan	
@@ -15,27 +38,6 @@
 * From the rat race to Financial Freedom ,Manoj Arora
 * The Autobiography of a Stock, Manoj Arora 
 * Dave r money makeover
-
-## Tvm problem set
-* Yt edu infily
-* Tvm pdf 
-* Nism 10 pages
-* Madhu sinha solved problems
-
-## CFP
-* Cfp formulas 
-* IMS 30 pdf  
-* NISM IA1 
-* NISM IA2
-* Yt case studies 3 
-
-## ETW
-* Cheatsheet
-* ETW MF list
-* ETW Qs
-* Uma s articles
-* Dhirendra articles
-
 
 ## Tools
 * ET Money site
