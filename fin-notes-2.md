@@ -1,20 +1,3 @@
-**Finance KPIs**
-* Bse sensex today , m/e sensex change % , +-3% (Check for dips) 
-* gold price today , silver price today , gold price month ,
-* US Dollar today , Brent Oil today
-* Inflation rate / last 10 years inflation rate in india
-* Home loan Interest rates , Car loan interest rates , Personal Loan interest rates
-* Income tax regime details
-* ETW : Stocks , dividend stocks , MF 
-* Rent from Tenant (+) monthly payment , Shifting House (-) 
-
-**What to Read**
-* ETW formulas , ETQ qs , 
-* P Fin IN , P Fin US ,
-* NISM (IA) , NCFM(MF ,Stocks) 
-* JAIIB (basics , adv) ,yt case study 
-* Masters : WB , PL , Dr Alexander
-
 **Calcuator**
 * https://www.icicidirect.com/calculators
 * https://groww.in/calculators
