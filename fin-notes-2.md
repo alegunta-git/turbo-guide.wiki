@@ -1,4 +1,5 @@
 **Calcuator**
+* EMI Calc : https://emicalculator.net/
 * https://www.icicidirect.com/calculators
 * https://groww.in/calculators
 * https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
