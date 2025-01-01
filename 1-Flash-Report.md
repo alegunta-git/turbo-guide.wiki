@@ -7,6 +7,7 @@
 * NISM IA2
 * Madhu sinha solved problems
 * 12/31,01/01 zerodha univ pfin
+* 12/31 rvsn xls fx 
 
 ## QA 
 * etw howto
