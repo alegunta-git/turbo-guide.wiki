@@ -178,3 +178,28 @@
 * Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
 * Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
 * Payback period = Initial investment amount/value ÷ Cash flow per year
+
+**Common mistakes**
+* Not saving enough even though we can.  
+* Inability to balance enjoying today vs. saving for tomorrow.  
+* Leaving money on the table by keeping money in bank accounts, staying invested in costly funds, having a sub-par asset allocation, excessive conservatism, etc.   
+* Sticking to default options even if they are terrible.  
+* Being driven by greed and chasing quick money and other investment fads.  
+
+** Automate finances**
+* Invest systematically through SIPs. Create a mandate for your SIPs to automatically debit money from your bank account.  
+* Create a SIP to build up your emergency fund.  
+* Automate the payments for your health and life insurance policies.  
+* Set up automatic repayments for your credit cards and other loans.   
+* Automate your rent and bill payments.  
+* Have nominees for all your investments and insurance policies. All you have to do is fill out[ a form online or courier it.  
+* Tell your nominees that you’ve nominated them. Otherwise, what’s the point?
+
+**create a physical or digital folder with the following details**
+* Details and documents related to all your investments. What, where etc.  
+* Details of all your bank accounts.  
+* Details about all your insurance policies.  
+* Details of all the liabilities like home loans, loan against investments, etc.  
+* Documents of your properties and other assets.  
+* Copies of your identity proofs, educational documents, etc., used to open accounts and purchase products.  
+* A document detailing the claims process for all the assets and investments.
