@@ -1,16 +1,19 @@
-## ETW
+## Jan 01-04 
 * zerodha univ pfin , 12/31 - 19 ,
 * m fund (notes)
-* QA 
-* notes of top mf investment options
+* notes mf investment options (Dhirendra , ebk)
 
-## Tvm problem set
+## Jan 05-11
 * Yt edu infily
 * Nism 10 pages
 * NISM IA1 
 * NISM IA2
 * Madhu sinha solved problems
-* Yt case studies 3 
+
+## Jan Month 
+* etw QA 
+* th QA
+* etw howto
 
 ## API 
 * Api  glossary*
