@@ -2,6 +2,7 @@
 * zerodha univ pfin , 12/31 - 19 ,
 * m fund (notes)
 * QA 
+* notes of top mf investment options
 
 ## Tvm problem set
 * Yt edu infily
