@@ -12,6 +12,14 @@
 * Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
 
+**What to Read**
+* ETW formulas , ETQ qs , 
+* P Fin IN , P Fin US ,
+* NISM (IA1 2) , NCFM(MF ,Stocks) , yt case study
+* Masters : WB , PL , Dr Alexander
+* Site : ET Money , Value research , Stock screener
+* Calculator : Tvm , SIP/SWP , Emi, Income tax
+
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
 * Banks : 1-2 Bank A/c , Credit cards 1-2
@@ -21,6 +29,17 @@
 * PPF : EPF/PPF/SA/Gratuity – 1
 * MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
 * Stocks : Stocks 10-20 , 10% stock , 20% sector
+
+**Finance KPIs**
+* Bse sensex today , m/e sensex change % , +-3% (Check for dips) 
+* gold price today , silver price today , gold price month ,
+* US Dollar today , Brent Oil today
+* Inflation rate / last 10 years inflation rate in india
+* Home loan Interest rates , Car loan interest rates , Personal Loan interest rates
+* Income tax regime details
+* ETW : Stocks , dividend stocks , MF 
+* Rent from Tenant (+) monthly payment , Shifting House (-) 
+
 
 **Asset allocation**
 * asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
