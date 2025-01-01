@@ -1,19 +1,17 @@
-## Jan 01-04 
-* zerodha univ pfin , 12/31 - 19 ,
+## Jan 01-10 
 * m fund (notes)
 * notes mf investment options (Dhirendra , ebk)
-
-## Jan 05-11
 * Yt edu infily
 * Nism 10 pages
 * NISM IA1 
 * NISM IA2
 * Madhu sinha solved problems
+* 12/31,01/01 zerodha univ pfin
 
-## Jan Month 
-* etw QA 
-* th QA
+## QA 
 * etw howto
+* th QA
+* etw QA 
 
 ## API 
 * Api  glossary*
