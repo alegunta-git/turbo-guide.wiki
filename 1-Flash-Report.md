@@ -17,3 +17,7 @@
 * yt postman
 * API Spec eFax
 * LivePrj reqs
+
+## blogs
+* easy xls : https://www.excel-easy.com/examples.html#google_vignette
+
