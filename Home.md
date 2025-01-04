@@ -6,12 +6,18 @@ Welcome to the turbo-guide wiki!
 * [Telugu Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [The Indian Express](https://indianexpress.com/)
 
-**Press release**
+**Press rel**
 * pib press releases:https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [Google PR](https://blog.google/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [The Indian Express](https://indianexpress.com/)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
 
 **Google**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
