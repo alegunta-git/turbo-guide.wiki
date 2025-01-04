@@ -77,5 +77,7 @@ Welcome to the turbo-guide wiki!
 * [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
+## To Read
+* easy xls : https://www.excel-easy.com/examples.html#google_vignette
 
 
