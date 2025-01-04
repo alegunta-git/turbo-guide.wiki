@@ -1,31 +1,5 @@
-**Reading**
-* Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
-* Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
-* Writing : APA/MLA
-
-## Calculator
-* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
-* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
-* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
-* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
-* [fast math skills*](https://managementconsulted.com/fast-math/)
-* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
-
-
-**To learn**
-* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
-* PM : WBS , Project Schedule , Fin modeling
-* Study : Speed reading , Note Taking(Cornell,mindmap) , APA Format , English Grammer 
-* UPSC : The Hindu NP editorials , Press release PIB , Ind Eco survey , How to identify Key message in np article
-* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
-* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
-* Case Ivw : 26 Case I Fx , Guesstimate Qs
-* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
-* Design :  UI Patterns , DB Models , IA examples , Web Design
-* Others : SQL Queries , batch prog ,  cmd , Python code snippets
-
 ## Quotes
+- **Engineer: use notepad(txt) file to track all investments , imp id details , dba : set reminders for 15 min tasks**
 * Start somewhere !!! , Start with what you have 
 * “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
 * Measure Twice Cut once ,Repetition does not spoil prayer
@@ -33,6 +7,17 @@
 * Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs) , Minimize **ALL OR NONE** approach 
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * Talk does NOT cook rice  , Journey of thousand miles begins with a single step
+* Benjamin Franklin says: "An investment in knowledge pays the best interest".
+* Necessity is the mother of invention 
+* An investor without investment objectives is like a traveler without a destination
+* An investor needs to do very few things right, as long as he or she avoids big mistakes
+* Most people spend most of their time and effort earning money and hardly any time managing and growing it
+* Stressed people struggle to think about long term
+* The enemy of investment is activity 
+* Risk come from not knowing what you are doing 
+* Focus on the price of the company rather than price of the share Dividends don’t lie
+* We read and think. Warren and I do more reading and thinking and less doing than most people in business. That is very uncommon –Charlie Munger
+* If you took our top fifteen decisions out, we’d have a pretty average record. It wasn’t hyperactivity, but a hell of a lot of patience. You stuck to your principles and when opportunities came along, you pounced on them with vigor –Charlie Munger
 
 
 ## Solve Problems
@@ -44,9 +29,7 @@
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
 * Dont over engineer , Reduce operational burden 
 
-
-
-## Apple & SteveJobs
+## Apple
 1. Moola Mantray of Apple : **Simplify , Simplify , Simplify** 
 1. 1.Simplify 2.Focus 3.Relentless in execution)
 1. 'Good artists copy, great artists steal.'
@@ -58,6 +41,14 @@
 1. Tim Cook : Ask dist cut Invry 75% , Min Supplrs 100/24 , Closed 10/19 warehouse , reduced invry 2 months, Cut Prd Dev  4/2 mon (Save money) 
 1. Emp retreat : top 100 to 10 , write 100 , cross out 7 , ONLY Do Three
 
+## IT Management
+- JW : 1p task list , MM : Problem , solution analysis essay , PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
+* PM : Communication , Communication , Communication
+* Gene Kranz:Just relied on orgzn/personal checklists & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
+* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
+- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
+- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
+- Metrics : Revenue/Sales , New & repeat clients, Employee utilization
 
 ## Business 
 * John doerr : Okr , measure what matters , Ideas are easy , execution is EVERYTHING
@@ -71,22 +62,6 @@
 * Read Annual Report , Establish KPIs , Learn those who are doing well , Know other key suppliers
 * Practice Presentations ( Clear Short Messages – Summary / Recommendations) , Get Invited to meetings  , Call No News
 * Make recommendations , Don’t be afraid to Sell , Show case success 
-
-## IT Management
-- **Engineer: use notepad(txt) file to track all investments , imp id details , dba : set reminders for 15 min tasks**
-- JW : 1p task list , MM : Problem , solution analysis essay , PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
-* PM : Communication , Communication , Communication
-* Gene Kranz:Just relied on orgzn/personal checklists & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
-* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
-- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
-- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
-- Metrics : Revenue/Sales , New & repeat clients, Employee utilization
-
-**Frameworks**
-* 80/20 Data  , 2 by 2 Matrix
-* Zipfs Law (1/x) , Power Curve , Long Tail ,
-* Pro-cons-Fixes ,  Sorting/Chronologies/Timelines 
-* Decision Matrix/Probability tree
 
 ## GTD 
 * GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
@@ -119,17 +94,9 @@
 * Overconfidence , Optimism , Recency , Regret Aversion  , Representativeness 
 * Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
 
-**Quotes**
-* Benjamin Franklin says: "An investment in knowledge pays the best interest".
-* Necessity is the mother of invention 
-* An investor without investment objectives is like a traveler without a destination
-* An investor needs to do very few things right, as long as he or she avoids big mistakes
-* Most people spend most of their time and effort earning money and hardly any time managing and growing it
-* Stressed people struggle to think about long term
-* The enemy of investment is activity 
-* Risk come from not knowing what you are doing 
-* Focus on the price of the company rather than price of the share Dividends don’t lie
-* We read and think. Warren and I do more reading and thinking and less doing than most people in business. That is very uncommon –Charlie Munger
-* If you took our top fifteen decisions out, we’d have a pretty average record. It wasn’t hyperactivity, but a hell of a lot of patience. You stuck to your principles and when opportunities came along, you pounced on them with vigor –Charlie Munger
-
+## Frameworks
+* 80/20 Data  , 2 by 2 Matrix
+* Zipfs Law (1/x) , Power Curve , Long Tail ,
+* Pro-cons-Fixes ,  Sorting/Chronologies/Timelines 
+* Decision Matrix/Probability tree
 
