@@ -101,3 +101,45 @@
 * PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
 * Design :  UI Patterns , DB Models , IA examples , Web Design
 * Others : SQL Queries , batch prog ,  cmd , Python code snippets
+
+**NEET links**
+* https://www.pw.live/exams/neet/neet-2025-preparation/
+* https://www.pw.live/exams/neet/neet-2024//
+* https://www.pw.live/exams/neet/neet-result-2023/
+* [Books in MBBS from 1st Year to Final Year!😱| MBBS Syllabus - YouTube](https://www.youtube.com/watch?v=4FitjW6BIMk&list=WL&index=2)
+
+
+**THE ULTIMATE GUIDE TO USE PHYSICS WALLAH APP**
+* Syllabus of various examinations
+* Test series , Previous Year’s Question Paper , Mock Tests . MCQs
+* NCERT Solutions , Notes for Classes , Formula Lists
+* Weekly Topic List: Create weekly topics list from  NEET syllabus.Stay aligned w/ coaching classes if enrolled, ensuring you don’t fall behind.
+* Basics First: Start w/ basics reading NCERT textbooks all subjects. Dive deep into text, diagrams, captions, summaries, points to ponder, and tables.
+* Consistent Revision: Regularly revise topics to reinforce learning.
+* Practice Previous Years’ Questions: Solve past NEET questions to understand exam patterns.
+
+**iit prep links**
+* https://www.scribd.com/document/318490609/Micro-Schedule
+* https://www.vidyalankar.org/iitjee/recommended-books
+* https://mystudycart.com/best-books-for-iit-jee-preparation
+
+**IIT Prep**
+* Review syllabus & Topics 
+* Length + weight age  , * Study Low(1 Session 3hr) , Med (2 s) , High(3s) ) 
+* M(16)P(20)C(28), 64.3 = 192d (7m) 
+* Get study material  , Textbooks, Coaching material , 
+* Old Q papers , internet material , Attend Classes(HW,CW)
+* Understand concepts(reading/videos) , Videos 1.5x repeat , sticky notes
+* Time Management , Calendar - Study and Misc activities
+* Revise 2 subjects AM PM , Practice own(time table) 
+* Concept Maps  , Cram Formulae/Equations  , Mindmaps
+* Dog ear imp pages , Imp problem sets , Solve problem sets
+* Carry PDF/Audio and Video files in phone for revision
+* Note taking , Notes1(rough) , underline , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
+* Sample problem , re-read , active recall , star tough q's  , Do mock exams (2/3hr slot) 
+* Review mistakes , identify weak areas/mistakes/complex topics
+
+
+
+
+
