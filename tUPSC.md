@@ -1,37 +1,9 @@
-**Read This**
-* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+**Press release**
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
-## Reading
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
-* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* https://timesofindia.indiatimes.com/education/web-stories/re-build-your-reading-habit-with-ease-8-tips/photostory/110401781.cms
-
-## Note taking
-* Notetaking : Mindmap , outline 
-* [billgnotes](https://decidingbetter.com/?p=611)
-* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
-* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
-* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
-* [notion](https://nira.com/how-to-use-notion/)
-* [learning strategies](https://lsc.cornell.edu/notes.html)
-* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
-* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
-* [uni hacks](https://www.buzzfeed.com/jemimaskelley/uni-hacks?
-epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQktlTzNWTDBXdS03dyZ0PUFBQUFBR0x2bEJ3)
-* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
-* [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
-* [billg review](https://grokable.com/2003/04/post-billg-review/)
-* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
-* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
-* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-
-
-## UPSC 
 **UPSC Notes**
 * [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
 * yt notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
@@ -42,11 +14,6 @@ epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQkt
 * [NCERT Books](https://ncert.nic.in/textbook.php)
 * [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
 
-**Press release**
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* [IE explained](https://indianexpress.com/section/explained/)
-* [insights i editorial analysis](https://www.insightsonindia.com/2024/07/03/editorial-analysis-digital-jurisprudence-in-india-in-an-ai-era/)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
 **Polity/Economics**
 * [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
@@ -66,8 +33,6 @@ epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQkt
 
 **gov site**
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [president of india speeches](https://presidentofindia.nic.in/speeches)
-* [CCRT](https://ccrtindia.gov.in/resources/visual-arts/)
 * [Polity - PRS](https://prsindia.org/)
 * [law commission of india](https://lawcommissionofindia.nic.in/)
 
@@ -238,30 +203,3 @@ epik=dj0yJnU9cTNuNlJkTWpWQ25tWDlpeUN4bTViNU1KbDlPU3JQVHkmcD0wJm49NW4xeEw5Y2cyQkt
 * Sample problem , re-read , active recall , star tough q's  , Do mock exams (2/3hr slot) 
 * Review mistakes , identify weak areas/mistakes/complex topics
 
-
-**Syllabus**
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-
-**Suggested reading**
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [70 dev books](https://learntocodewith.me/posts/programming-books/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [bk Investing](https://groww.in/blog/best-books-investing)
-* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-
-**Book download**
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
-* [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
-* [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
-* [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
-* [OS](https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf)
-* https://github.com/tdonker/REST-API-books
-* http://github.com/vhf/free-programming-books
-* వేద పుస్తకాలు : https://www.freegurukul.org/blog/vedamulu-pdf/
