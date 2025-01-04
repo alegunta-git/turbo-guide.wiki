@@ -198,12 +198,6 @@
 * Python code snippets
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
 
-## Amazon Press release
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [Google PR](https://blog.google/)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 ## AWS
 * [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
@@ -212,5 +206,3 @@
 * [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [AWS framework](https://digitalroadmap.management/2018/06/19/2018-6-19-aws-well-architected-framework-provides-principles-for-modern-cloud-architectures/)
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-
-
