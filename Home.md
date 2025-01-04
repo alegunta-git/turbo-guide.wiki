@@ -13,11 +13,6 @@ Welcome to the turbo-guide wiki!
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 * [Google PR](https://blog.google/)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-
 
 **Google**
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
@@ -27,6 +22,8 @@ Welcome to the turbo-guide wiki!
 * [G Advanced](https://www.google.com/advanced_search)
 * [Google shopping](https://shopping.google.com/?pli=1)
 * [Google Dictionary](https://www.google.com/search?q=define+remittance)
+* [G books](https://books.google.com/)
+* [G Scholar](https://scholar.google.com/)
 * [YouTube](http://www.youtube.com/results?search_query=android)
 
 **GPT**
@@ -63,3 +60,7 @@ Welcome to the turbo-guide wiki!
 * [image to text](https://www.onlineocr.net/)
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
