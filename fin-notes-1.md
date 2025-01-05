@@ -30,15 +30,6 @@
 * MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
 * Stocks : Stocks 10-20 , 10% stock , 20% sector
 
-**Finance KPIs**
-* Bse sensex today , m/e sensex change % , +-3% (Check for dips) 
-* gold price today , silver price today , gold price month ,
-* US Dollar today , Brent Oil today
-* Inflation rate / last 10 years inflation rate in india
-* Home loan Interest rates , Car loan interest rates , Personal Loan interest rates
-* Income tax regime details
-* ETW : Stocks , dividend stocks , MF 
-* Rent from Tenant (+) monthly payment , Shifting House (-) 
 
 ## Banking
 * KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
