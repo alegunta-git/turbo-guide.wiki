@@ -6,6 +6,9 @@
 |        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
+**Loan Details**
+
+
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
 * Banks : 1-2 Bank A/c , Credit cards 1-2
