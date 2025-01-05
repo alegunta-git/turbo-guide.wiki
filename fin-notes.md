@@ -6,19 +6,6 @@
 |        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
-**What to Read**
-* ETW formulas , ETQ qs , 
-* P Fin IN , P Fin US ,
-* NISM (IA1 2) , NCFM(MF ,Stocks) , yt case study
-* Masters : WB , PL , Dr Alexander
-* Site : ET Money , Value research , Stock screener
-* Calculator : Tvm , SIP/SWP , Emi, Income tax
-
-**Trackers**
-* last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
-* Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
-* Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
-
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
 * Banks : 1-2 Bank A/c , Credit cards 1-2
@@ -29,46 +16,52 @@
 * MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
 * Stocks : Stocks 10-20 , 10% stock , 20% sector
 
+**Trackers**
+* **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
+* Goal Sheet 
+* Cash flow( Income, Expense) 
+* Net worth (assets/liabilities)
+* Income , Expense , Asset , Liability , Networth
+* Income - Expense = Cash Flow 
+* Assets - Debts = Net Worth
+* Net Worth  = Age * Pretax Income / 10 
 
-## Banking
-* KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
-* mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
-* details : postal address (follow ups) , email , contact no , bank a/c ( delay in dividend pmt) , nomination ( handover)
-* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
-  * House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
-  * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
-* Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
-* Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
-* other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
-* Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
-* Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
+**What to Read**
+* ETW formulas , xls Finance fx , TVM
+* ETQ qs
+* Calculator : Tvm , SIP/SWP , Emi, Income tax
+* P Fin IN , P Fin US ,
+* NISM (IA1 2) , NCFM(MF ,Stocks) , yt case study
+* Site : ET Money , Value research , Stock screener
+* Masters : WB , PL , Dr Alexander
 
-## Income tax
-* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
-* 150000 80c - 130000 ELSS , 10000 term ins , 10000 ppf 
-* old and new tax regime
-* Cleartax ITR Filing
-* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
-* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
-* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
-* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
-* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
-
-
-
+**Financial Planning**
+* Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
+* Tax Investment Sec 80C 150000 - 130000 ELSS , 10000 term ins , 10000 ppf 
+* Asset Classes : Equity , Debt , Cash , Gold 
 **Asset allocation**
-* Rebalance Portfolio 6m , 1yr
 * asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
 * Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 * Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
-* Diversified pf asset allocation, rebalance pf year , dont go after extra returns , match investment horizon asset class
+
+**Tips**
+* Diversify  portfolio asset allocation
+* Dont go after extra returns 
+* Rebalance Portfolio 6m , 1yr
+* Match investment horizon asset class
+* Track Investment performance / File Tax returns / Monitor goals / Good record keeping / online p/f tracking
+
+**Basics**
+* Inflation , 
+* Compounding , CAGR chart
+* Returns , Risks , Cost ,Liquidity 
+* Purchasing Power =10,000/ (1+5%) ^10 = 6,139
 
 **Time Value of Money**
-* Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
+* FV , PV , Rate of Int % , Duration (N years) , PMT , 
 * = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
 * How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
 * FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
-* Purchasing Power =10,000/ (1+5%) ^10 = 6,139
 
 **Rule of Thumb**
 * E Fund : 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
@@ -95,15 +88,37 @@
 * 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
 * Rule of 70 ( 1/2x , Inflation)
 * 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
-* Income , Expense , Asset , Liability , Networth
-* Income - Expense = Cash Flow 
-* Assets - Debts = Net Worth
-* Net Worth  = Age * Pretax Income / 10 
 * Savings Ratio = Savings / Gross Income , target 20% savings rate,
 * Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
 * Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
 * Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
 * Payback period = Initial investment amount/value ÷ Cash flow per year
+
+**BBMP**
+* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
+
+**Income tax**
+* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
+* old and new tax regime
+* Cleartax ITR Filing
+* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
+* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
+* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
+* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
+
+## Banking
+* KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
+* mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
+* details : postal address (follow ups) , email , contact no , bank a/c ( delay in dividend pmt) , nomination ( handover)
+* Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
+  * House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
+  * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
+* Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
+* Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
+* other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
+* Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
+* Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
+
 
 **case studies**
 * home loan 9% , auto loan 9.5% , edu 12% , pesonal 12.5% 
@@ -127,9 +142,7 @@
 
 
 **Guidelines**
-* Track Investment performance / File Tax returns / Monitor goals / Good record keeping / online p/f tracking
 * ignore complex plans , inertia 
-* Returns , Risks , Cost ,Liquidity 
 * Steps joint ac , nominee , will , sort docs , list debtors/creditors , keep spouse loop , note pwd , know names docs traceability 
 * slow down & create fin p/f - understand , remove clutter finlife->back to level0,automate (SIP/ECS) , exercise , 2 weeks fin prd , monitor
 * 3 things simplify financial life (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
@@ -142,6 +155,7 @@
 * 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
 * 3-5 yrs , 8-12 stocks ,prune p/f
 * 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
+
 **create a physical or digital folder with the following details**
 * Details and documents related to all your investments. What, where etc.  
 * Details of all your bank accounts.  
@@ -150,6 +164,7 @@
 * Documents of your properties and other assets.  
 * Copies of your identity proofs, educational documents, etc., used to open accounts and purchase products.  
 * A document detailing the claims process for all the assets and investments.
+
 **Automate finances**
 * Invest systematically through SIPs. Create a mandate for your SIPs to automatically debit money from your bank account.  
 * Create a SIP to build up your emergency fund.  
@@ -158,12 +173,17 @@
 * Automate your rent and bill payments.  
 * Have nominees for all your investments and insurance policies. All you have to do is fill out[ a form online or courier it.  
 * Tell your nominees that you’ve nominated them. Otherwise, what’s the point?
+
 **Common mistakes**
 * Not saving enough even though we can.  
 * Inability to balance enjoying today vs. saving for tomorrow.  
 * Leaving money on the table by keeping money in bank accounts, staying invested in costly funds, having a sub-par asset allocation, excessive conservatism, etc.   
 * Sticking to default options even if they are terrible.  
 * Being driven by greed and chasing quick money and other investment fads.  
+
+
+
+
 
 
 **Calcuator**
