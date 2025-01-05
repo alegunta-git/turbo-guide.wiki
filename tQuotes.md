@@ -1,8 +1,10 @@
 **IMP**
-- **Engineer: use notepad(txt) file to track all investments , imp id details , dba : set reminders for 15 min tasks**
-* Minimize **ALL OR NONE** approach 
-* Invert problem , Check Constraints and Assumptions , Occams Razor
-* Leverage OPE OPM OPK , PK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
+- **Engineer:use notepad(txt) file to track ALL investments/imp id(s)**
+- **dba : set reminders for 15 min tasks**
+- Newton :"If I have seen further, it is by standing on the shoulders of giants."
+- Minimize **ALL OR NONE** approach 
+- Invert problem , Check Constraints and Assumptions , Occams Razor
+- Leverage OPE OPM OPK , PK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
 - ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
 
 **Tips**
@@ -51,16 +53,16 @@
 
 **Apple**
 1. **Moola Mantray of Apple : Simplify , Simplify , Simplify**
-1. 'Good artists copy, great artists steal.'
-1. Decide what NOT to do is as imp as what to do (Companies/Products)
-1. Emp retreat : top 100 to 10 , write 100 , cross out 7 , ONLY Do Three
+1. Tim Cook : Ask dist cut Invry 75% , Min Supplrs 100/24 , Closed 10/19 warehouse , reduced invry 2 months, Cut Prd Dev  4/2 mon (Save money) 
+1. Reduce cycle time , Cut down inventory , min no of suppliers and hand offs
 1. 1.Simplify 2.Focus 3.Relentless in execution)
 1. 2 by 2 matrix to prioritize Prd development
-1. Tim Cook : Ask dist cut Invry 75% , Min Supplrs 100/24 , Closed 10/19 warehouse , reduced invry 2 months, Cut Prd Dev  4/2 mon (Save money) 
-- Reduce cycle time , Cut down inventory , min no of suppliers and hand offs
 1. Product Line review ,Eliminate excess Prd lines (70%), Find stuff not to do , Cross off Low ROI prj from List
 1. Launch events(choreograph, backup) -> Direct Responsible Individual ,Long List of Checklist (OEM/Product rollout)
 1. Ask MS "Need Help" , Simple Deal , "these are the things we care about" 
+1. 'Good artists copy, great artists steal.'
+1. Decide what NOT to do is as imp as what to do (Companies/Products)
+1. Emp retreat : top 100 to 10 , write 100 , cross out 7 , ONLY Do Three
 
 **Management**
 - Metrics : Revenue/Sales , New & repeat clients, Employee utilization
