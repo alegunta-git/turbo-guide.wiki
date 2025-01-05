@@ -1,3 +1,6 @@
+**move this**
+* Rent from Tenant (+) monthly payment , Shifting House (-) 
+
 **Market Information**
 * Bse sensex today 
 * m/e sensex change % , +-3% (Check for dips) 
@@ -23,12 +26,6 @@
 
 **Stocks**
 * Value stock , dividend stock
-
-**move this**
-* Rent from Tenant (+) monthly payment , Shifting House (-) 
-
-*amazon*
-* 6 pager narratives , P&G 1 pager memo
 
 **Frameworks**
 * 80/20 Data  
