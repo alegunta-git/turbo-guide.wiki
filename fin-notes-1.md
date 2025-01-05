@@ -15,7 +15,6 @@
 * Calculator : Tvm , SIP/SWP , Emi, Income tax
 
 **Trackers**
-* Get things done 1.0 ^365 = 1 , 1.01 ^ 365 = 37.7
 * last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts) 
 * Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
