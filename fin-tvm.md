@@ -1,31 +1,23 @@
+**Asset allocation**
+* Rebalance Portfolio 6m , 1yr
+* asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
+* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
+* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
+* Diversified pf asset allocation, rebalance pf year , dont go after extra returns , match investment horizon asset class
+
 **Time Value of Money**
 * Inflation , Compounding , FV , PV , Rate of Int , N years , PMT , CAGR chart
 * = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
 * How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
 * FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
 * Purchasing Power =10,000/ (1+5%) ^10 = 6,139
-**Asset allocation**
-* asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
-* Rebalance Portfolio 6m , 1yr
-* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
-* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
-* Diversified pf asset allocation, rebalance pf year , dont go after extra returns , match investment horizon asset class
 
-**Formulas**
-**E Fund**
-* 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
-* 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
-* Rule of 70 ( 1/2x , Inflation)
-* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
+
+**Rule of Thumb**
+* E Fund : 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 * 50/30/20 : monthly income is Rs. 50,000, saving 10000
 * 10/5/3 - 10% equities , 5% bonds , 3% FDs/t bills
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
-* Income , Expense , Asset , Liability , Networth
-* Income - Expense = Cash Flow 
-* Assets - Debts = Net Worth
-* Net Worth  = Age * Pretax Income / 10 
-* Savings Ratio = Savings / Gross Income , target 20% savings rate,
-* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
 * SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
 * S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
 * EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
@@ -40,6 +32,18 @@
 * Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
 * 10X life insurance rule , 10 time annual income
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
+
+
+**Ratios**
+* 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
+* Rule of 70 ( 1/2x , Inflation)
+* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
+* Income , Expense , Asset , Liability , Networth
+* Income - Expense = Cash Flow 
+* Assets - Debts = Net Worth
+* Net Worth  = Age * Pretax Income / 10 
+* Savings Ratio = Savings / Gross Income , target 20% savings rate,
+* Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
 * Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
 * Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
 * Payback period = Initial investment amount/value ÷ Cash flow per year
