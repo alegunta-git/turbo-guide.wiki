@@ -2,16 +2,17 @@
 * [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
 
 **Sample MF p/f** 
-* SHORT TERM GOALS ( 1-3 YRS)  ( 100% DEBT)
-* Buying a Car , Open ended ST Debt Fund : 9.5% , 9500/mo ( 3 yrs) , 4 lac ( 3yrs)
-* Go On Holiday , Short term  Debt Fund : 9.5% , 10,500/mo ( 18mon) , 2 lakh 18 mon
-* MEDIUM TERM GOALS ( 3-7 YRS)  ( 60% DEBT , 40% EQUITY)
-* Child’s Higher education , Monthly Income Plan : 10% , 14,000  / mo (5 years) , 10 lakh ( 5 yrs)
-* Buy House , Equity Oriented Balanced Funds >3 yrs : 14% , 14,000  / mo ( 7 years) , 20 lakh (7 yrs)
-* LONG TERM GOALS ( more than 7 yrs ) 100% EQUITY
-* Child’s Marriage , Diversified Equity Funds  : 15% , 3,700 / mo(15 years ) , 25 Lakh( 15 yrs)
-* Retirement , Diversified Equity Funds : 15% , 3,300  / mo (20 yrs) , 50 Lakh after  20 years
-
+| Goal                          | Mutual Fund                    | Rate  | Notes                                    |
+|-------------------------------|--------------------------------|-------|------------------------------------------|
+| SHORT TERM GOALS ( 1-3 YRS)   |  ( 100% DEBT)                  |       |                                          |
+| Buying a Car                  | Open ended ST Debt Fund        | 9.5%  | 9500/mo ( 3 yrs) , 4 lac ( 3yrs)         |
+| Go On Holiday                 | Short term Debt Fund           | 9.5%  | 10,500/mo ( 18mon) , 2 lakh 18 mon       |
+| MEDIUM TERM GOALS ( 3-7 YRS)  | ( 60% DEBT , 40% EQUITY)       |       |                                          |
+| Child’s Higher education      |  Monthly Income Plan           | 10%   | 14,000 / mo (5 years) , 10 lakh ( 5 yrs) |
+| Buy House                     | Equity  Balanced Funds >3 yrs  | 14%   | 14,000 / mo ( 7 years) , 20 lakh (7 yrs) |
+| LONG TERM GOALS (> 7 yrs )    | 100% EQUITY                    |       |                                          |
+| Child’s Marriage              | Diversified Equity Funds       | 15%   | 3,700 / mo(15 years ) , 25 Lakh( 15 yrs) |
+| Retirement                    | Diversified Equity Funds       | 15%   | 3,300 / mo (20 yrs) , 50 Lakh (20 yrs)   |
 
 ## ETW MF
 **Large cap**
