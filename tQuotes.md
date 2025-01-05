@@ -1,4 +1,5 @@
 **IMP**
+- Get things done 1.0 ^365 = 1 , 1.01 ^ 365 = 37.7
 - **Engineer:use notepad(txt) file to track ALL investments/imp id(s)**
 - **dba : set reminders for 15 min tasks**
 - Newton :"If I have seen further, it is by standing on the shoulders of giants."
@@ -7,6 +8,42 @@
 - Leverage OPK (Other People Knowledge Nothing New Its already solved !!! ) 
 - Leverage OPM Other People Money , OPE 
 - ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
+
+
+**Tech Tips**
+- Embrace technology, simplify life , reduce clutter
+- Learn shortcut keys **:** Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive
+- Maintain a text file/wiki learning/shortcuts/ tips and to dos for key technologies
+- **Use text file to track uid , mf investment**
+- Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
+- Download yt playlist , edx and udemy to view content offline
+- Use 2nd tv for edu purpose , 2nd phone to read blogs
+- Organize yt songs and prayer playlist
+
+**Life Hacker Notes**
+- Master message search , Common Replies (canned response) , quick text , filter low priority msg
+- logical naming scheme (files) , run prompt lifehacker \*.doc , mac spotlight
+- thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
+- use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
+- org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
+- Ctrl + k , lifehacker.com , ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
+- g adv search , site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
+- For tools - know the basic path ,search for hacks and tips , master power user concepts
+
+**Search**
+- Browser : Ctrl K(Search)
+- windows cmd glass(Search)
+- Blog 101 titles(Search content)
+- Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt
+- Learn and Use ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
+
+**Browser**
+- Workspace use tabs (do Left Right cmp) ,
+- learn and use browser extension
+- Print pdf : select custom range to print pages you like
+- Use sumatra pdf / edge to highlight text in pdf
+- Chrome : Click + for new tab, google search , tips
+- Firefox : default search eng , add site keyword , F9 reading , screenshot easy way
 
 **Tips**
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
