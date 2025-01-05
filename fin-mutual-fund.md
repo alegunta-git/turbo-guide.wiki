@@ -1,18 +1,3 @@
-**MF notes**
-* Diversify : Large Cap ( 40%) , Diversified ( 40%) , Midcap ( 10%) , US(10%)
-* 15 15 15 , Invest Rs. 15,000/month for 15 years w/ 15% , build corpus of Rs. 1 crore, 
-* 15 15 30 ,Invest Rs. 15,000/month for 30 years w/ 15% , build corpus of Rs. 10 crore, 
-* 8 4 3  first 8 years  money grows steadily, next 4 years where it accelerates and next 3 years is where the snowball effect takes place.
-* 10% equity 5% debt 3% savings bank a/c
-* Invest approximately ₹1.3 to 1.5 lakhs per month to reach ₹1 Crore in 5 years (15%)
-
-
-**MF Ratios**
-* ALPHA : fund's risk-adjusted return. + alpha fund better than expected, a negative alpha the fund has underperformed.
-* BETA : volatility returns relative mkt index. beta 1.3 , Nifty rises 1%, stock +13%; index falls 1%, -13% , higher beta -> high risk investment.
-* Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
-* Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
-
 **YT**
 * [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
 
