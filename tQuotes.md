@@ -4,7 +4,8 @@
 - Newton :"If I have seen further, it is by standing on the shoulders of giants."
 - Minimize **ALL OR NONE** approach 
 - Invert problem , Check Constraints and Assumptions , Occams Razor
-- Leverage OPE OPM OPK , PK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
+- Leverage OPK (Other People Knowledge Nothing New Its already solved !!! ) 
+- Leverage OPM Other People Money , OPE 
 - ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
 
 **Tips**
