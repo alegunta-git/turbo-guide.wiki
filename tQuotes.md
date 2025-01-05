@@ -13,7 +13,8 @@
 * Search Information/Things : (1) LATCH principle (2) Organize for Findability (3) Easy Accessibility
 * use bullet journal , Templates for repeatable stuff , Checklist Review
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
-* PEEP(Place for everything , everything has its own place) -> Don’t search things twice , When in Doubt Minimize/Throw out
+* PEEP(Place for everything , everything has its own place) -> Don’t search things twice 
+* When in Doubt Minimize/Throw out
 * Start somewhere !!! , Start with what you have 
 * Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
 * Customize good approaches , write sop for working soution
