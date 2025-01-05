@@ -18,22 +18,20 @@
 
 **Trackers**
 * **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
-* Goal Sheet 
-* Cash flow( Income, Expense) 
-* Net worth (assets/liabilities)
-* Income , Expense , Asset , Liability , Networth
-* Income - Expense = Cash Flow 
-* Assets - Debts = Net Worth
+* Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
+* Income , Expense , Asset , Liability  
+* Income - Expense = Cash Flow  , Assets - Debts = Net Worth
 * Net Worth  = Age * Pretax Income / 10 
 
 **What to Read**
 * ETW formulas , xls Finance fx , TVM
-* ETQ qs
+* ETW qs
 * Calculator : Tvm , SIP/SWP , Emi, Income tax
 * P Fin IN , P Fin US ,
 * NISM (IA1 2) , NCFM(MF ,Stocks) , yt case study
 * Site : ET Money , Value research , Stock screener
 * Masters : WB , PL , Dr Alexander
+* https://zerodha.com/varsity/module/personalfinance/
 
 **Financial Planning**
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
@@ -75,31 +73,50 @@
 * How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
 
 **Rule of Thumb**
-* E Fund : 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
-* 50/30/20 : monthly income is Rs. 50,000, saving 10000
-* 10/5/3 - 10% equities , 5% bonds , 3% FDs/t bills
-* SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
-* S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
-* 10X life insurance rule , 10 time annual income
+* Emergency Fund : Salaried : 6 months of expenses , 12mo liquid fund , Self employed : 9x-12x
+* 50/30/20 : monthly income is Rs 100,000, HH Expense : 50000 , Needs : 30000 , Savings 20000
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
-
-
-* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
-* loan 10l ,11%,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
-
-
-**Ratios**
-* 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
+* 10/5/3 - 10% equities , 5% bonds/debt , 3% FDs/t bills/savings bank a/c
+* 10X life insurance rule , 10 time annual income
+* House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
+* Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
+* 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
+* Time taken to double , triple 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
 * Rule of 70 ( 1/2x , Inflation)
 * 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
+* Pay yourself first : 5000 / mo - 8.5% SIP , increase investment 10% every year , after 30yrs , 2.5cr 
+* Where to invest 2 yr : Debt , 3-5 yr : equities/commodities , 5+ ; real est/equity
+* Stocks investment fo 3-5 yrs , 8-12 stocks ,prune p/f
+
+**Ratios**
 * Savings Ratio = Savings / Gross Income , target 20% savings rate,
 * Debt to income r : Monthly Debt Payment / Monthly Income 15000(emi)/50000(sal) DTI : 30% , DTI < 30% ( to get a loan)
 * Solvency ratio = Total assets / Total liabilities , Ideally, the ratio should be more than 1
 * Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
 * Payback period = Initial investment amount/value ÷ Cash flow per year
 
-**BBMP**
-* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
+
+**Mutual Fund**
+* mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
+* details : postal address (follow ups) , email , contact no , bank a/c ( delay in dividend pmt) , nomination ( handover)
+* Diversify : Large Cap ( 40%) , Diversified ( 40%) , Midcap ( 10%) , US(10%)
+* 15 15 15 , Invest Rs. 15,000/month for 15 years w/ 15% , build corpus of Rs. 1 crore, 
+* 15 15 30 ,Invest Rs. 15,000/month for 30 years w/ 15% , build corpus of Rs. 10 crore, 
+* 8 4 3  first 8 years  money grows steadily, next 4 years it accelerates and next 3 years snowball effect
+* Invest approximately ₹1.3 to 1.5 lakhs per month to reach ₹1 Crore in 5 years (15%)
+
+**MF Ratios**
+* SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
+* S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
+* ALPHA : fund's risk-adjusted return. + alpha fund better than expected, a negative alpha the fund has underperformed.
+* BETA : volatility returns relative mkt index. beta 1.3 , Nifty rises 1%, stock +13%; index falls 1%, -13% , higher beta -> high risk investment.
+* Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
+* Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
+
+
+**Home Loan**
+* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
+* loan 10l ,11%,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
 
 **Income tax**
 * Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
@@ -110,20 +127,18 @@
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
 * [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
 
+**BBMP**
+* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
+
 **Health Insurance**
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
-## Banking
+**Banking**
 * KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
-* mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
-* details : postal address (follow ups) , email , contact no , bank a/c ( delay in dividend pmt) , nomination ( handover)
 * Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
-  * House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
-  * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
 * Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
 * Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
 * other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
-
 
 **case studies**
 * home loan 9% , auto loan 9.5% , edu 12% , pesonal 12.5% 
@@ -136,8 +151,6 @@
 * 2015 insurance , 1 cr term plan 12000, 5l family floater 8000, 20l cover personalaccident  cover 4000 ( Ann premium 24000)
 * 50000 / mo ,1yr exp 6l  e fund : bucket1 : 1l 2mon (sweep in FD) , b2 ( 2l - 4 mo , arbitrge/liquid fd) , 3l - 6m ( short debt fund)
 * 6m e fund , 15% liquidity , 50-30-20 budgeting , 20% savings , 50% debt to asset ration , credit score 800 , 
-* store pwd , appoint nominees , buy critical illness cover , complete paperwork , file form 15g , increase amt investment , increase sip 10%
-* review mobile dth plans ,avoid splurging 
 * Personal loan 16% , 3l amt - 2 y - 14689 emi - , auto loan 12% , 8l - 5y - 17795 , home loan 7% - 50l - 20y - 38764 , CC 36% 
 * p loan 12-18 , auto 10-14 , 10-14% ins policies , edu loans 9-10% , home loans 7-8% , 
 * car ( registration 4-8% , road tax 2-12% , insurance , temp regn , handling and logistic charges , no extended warranty) 
@@ -145,26 +158,45 @@
 * tax filing ( 2000 , 4000 , 7000) : salary / pension / interest / rent / capital gains / foreign assets
 * savings bank interest , FD rd  nsc , ins policies , dividends , st capital gains , lt capital gains , gold funds 
 
-
 **Guidelines**
-* Diversify  portfolio asset allocation
-* Dont go after extra returns 
-* Rebalance Portfolio 6m , 1yr
-* Match investment horizon asset class
-* Track Investment performance / File Tax returns / Monitor goals / Good record keeping / online p/f tracking
 * ignore complex plans , inertia 
-* Steps joint ac , nominee , will , sort docs , list debtors/creditors , keep spouse loop , note pwd , know names docs traceability 
-* slow down & create fin p/f - understand , remove clutter finlife->back to level0,automate (SIP/ECS) , exercise , 2 weeks fin prd , monitor
-* 3 things simplify financial life (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
-* NO to every other product 
 * google search - 2 hr research - no action , 2hr /week for pfin review 
 * fear of going wrong while choosing a product is so high that it becomes roadblock for taking actions
-* **complexity** just takes us away from our focus , focus on ACTIONS and dont let little things get in the way 
+* **complexity just takes us away from our focus , focus on ACTIONS and dont let little things get in the way** 
+* slow down & create fin portfolio , understand it 
+* Remove clutter from  financial life->back to level0, automate (SIP/ECS) , exercise , 2 weeks fin prd , monitor
+* Diversify  portfolio asset allocation , Rebalance Portfolio 6m , 1yr
+* Match investment horizon asset class
+* Dont go after extra returns , SAY NO to every other product 
+
+**Tasks**
+* Track Investment performance / File Tax returns / Monitor goals / Good record keeping / online p/f tracking
+* 3 things simplify financial life (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
 * struggle to track p/f - use pf tools ,review 3-4 times / year 
-* pay yourself first : 5000 / mo - 8.5% , increase investment 10% every year , after 30yrs , 2.5cr 
-* 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
-* 3-5 yrs , 8-12 stocks ,prune p/f
-* 2 yr : Debt , 3-5 yr : equities/commod , 5+ ; real est/equity
+* review mobile dth plans ,avoid splurging 
+* store pwd , complete paperwork , file form 15g  
+* **Appoint nominees**
+* _increase amt investment , increase sip 10%_
+* buy critical illness cover
+* Steps joint ac , nominee , will , sort docs , list debtors/creditors , keep spouse loop , note pwd , know names docs traceability 
+
+**Common mistakes**
+* Not saving enough even though we can.  
+* Inability to balance enjoying today vs. saving for tomorrow.  
+* Leaving money on table by 
+  * keeping money in bank accounts, staying invested in costly funds,
+  * having a sub-par asset allocation, excessive conservatism, etc.   
+* Sticking to default options even if they are terrible.  
+* Being driven by greed and chasing quick money and other investment fads.  
+
+**Automate finances**
+* Create a SIP to build up your emergency fund.  
+* Invest systematically through SIPs. Create a mandate for your SIPs to automatically debit money from your bank account.  
+* Automate the payments for your health and life insurance policies.  
+* Automate your rent and bill payments.  
+* Set up automatic repayments for your credit cards and other loans.   
+* Have nominees for all your investments and insurance policies. All you have to do is fill out[ a form online or courier it.  
+* Tell your nominees that you’ve nominated them. Otherwise, what’s the point?
 
 **create a physical or digital folder with the following details**
 * Details and documents related to all your investments. What, where etc.  
@@ -174,26 +206,6 @@
 * Documents of your properties and other assets.  
 * Copies of your identity proofs, educational documents, etc., used to open accounts and purchase products.  
 * A document detailing the claims process for all the assets and investments.
-
-**Automate finances**
-* Invest systematically through SIPs. Create a mandate for your SIPs to automatically debit money from your bank account.  
-* Create a SIP to build up your emergency fund.  
-* Automate the payments for your health and life insurance policies.  
-* Set up automatic repayments for your credit cards and other loans.   
-* Automate your rent and bill payments.  
-* Have nominees for all your investments and insurance policies. All you have to do is fill out[ a form online or courier it.  
-* Tell your nominees that you’ve nominated them. Otherwise, what’s the point?
-
-**Common mistakes**
-* Not saving enough even though we can.  
-* Inability to balance enjoying today vs. saving for tomorrow.  
-* Leaving money on the table by keeping money in bank accounts, staying invested in costly funds, having a sub-par asset allocation, excessive conservatism, etc.   
-* Sticking to default options even if they are terrible.  
-* Being driven by greed and chasing quick money and other investment fads.  
-
-
-
-
 
 
 **Calcuator**
