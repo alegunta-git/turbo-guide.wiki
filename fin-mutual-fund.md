@@ -15,69 +15,42 @@
 
 ## ETW MF
 **Large cap**
-* Kotak equity opportunities*
-* Kotak bluechip
-* Canara robeco bluechip equity*
-* Canara robeco emerging equities
-* Nippon india largecp*
-* Axis blue chip*
-* ICICi prudential bluechip*
-* Quant focused*
-* Bandhan core equity
-* Mirae asset emerging bluechip
-* Sbi bluechip
-* HDFC top100 underp
-* Aditya birla sl equity adv
+* Kotak equity opportunities* , Kotak bluechip
+* Canara robeco bluechip equity* , Canara robeco emerging equities
+* Nippon india largecp*  , * Axis blue chip* , * ICICi prudential bluechip*
+* Quant focused* ,  Aditya birla sl equity adv
+* Bandhan core equity , Mirae asset emerging bluechip , Sbi bluechip , HDFC top100 (under) , 
 
 **Flexicap**
-* Franklin I flexicap*
-* Kotak flexicap*
-* Kotak standard multicap
 * Parag parikh flexicap*
-* SBI focused equity
-* Canara robeco flexicap*
-* Dsp flexicap*
 * Pgim mindia flexicap*
-* Uti flexicap 
-* Nippon india flexicap 
+* Franklin I flexicap* , Canara robeco flexicap* , Dsp flexicap*
+* Kotak flexicap* , Kotak standard multicap
+* SBI focused equity , Uti flexicap  , Nippon india flexicap 
 
 **Hybrid** 
-* Icici pru equity and debt*
-* Kotak balanced advantage*
-* Canbak robeco equity hybrid
-* ICICI Pru balanced advantage
-
-**Midcap** 
-* Kotak emerging equity
-* Pgim india midcap o*
-* SBI magnum midcap
-* Dsp midcap
-* Axis midcap
-* HDFC midcap
-
-**Small** 
-* Sbi small cap
-* Nippon india smallcap
-* Axis smallcap
-* Kotak smallcap
+* Icici pru equity and debt* , Kotak balanced advantage*
+* Canbak robeco equity hybrid , ICICI Pru balanced advantage
 
 **Debt** 
-* Aditya birla sl short term*
-* Bandhan banking psu debt*
-* Sundaram short duration 
-* SBI magnum low duration 
+* Aditya birla sl short term* , Bandhan banking psu debt*
+* Sundaram short duration , SBI magnum low duration 
 * Franklin india short term income plan hols
 
+**Midcap** 
+* Pgim india midcap o*
+* Kotak emerging equity , SBI magnum midcap , 
+* Dsp midcap , Axis midcap , HDFC midcap
+
+**Small** 
+* Sbi small cap ,  Nippon india smallcap
+* Axis smallcap , Kotak smallcap
+
 **Others**
-* ICICI Pru value discovery*
-* ICICI Pru short term
-* Bharat bond etf 
-* Axis long term equity elss
-* Canara robeco equity taxsaver*
-* HDFC dividend yield
-* Motilal Oswal nasdaq 100 fof
-* HDFC nifty50
-* Uti nifty index*
+* ICICI Pru value discovery* , ICICI Pru short term
+* Bharat bond etf  , Axis long term equity elss ,  Canara robeco equity taxsaver*
+* HDFC dividend yield , Motilal Oswal nasdaq 100 fof , 
+* HDFC nifty50 , Uti nifty index*
 
 **Notes**
 * High targets require sip hiked 10% year
@@ -87,9 +60,3 @@
 * Review Investment,  rebalance once year
 * Reduce risk when goal is near so that you dont miss target
 * Stock volatility , invest equity fund
-
-
-
-
-
-
