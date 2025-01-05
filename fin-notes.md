@@ -37,51 +37,55 @@
 
 **Financial Planning**
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
+* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
 * Tax Investment Sec 80C 150000 - 130000 ELSS , 10000 term ins , 10000 ppf 
 * Asset Classes : Equity , Debt , Cash , Gold 
-**Asset allocation**
-* asset alloc: conservative ( equity - 5% , debt - 90% , gold - 5%) moderate( eq 30% , debt 60% , gold 10%) , aggressive( e 75 , dbt 10 , g 15)
-* Equity , 60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
-* Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
-
-**Tips**
-* Diversify  portfolio asset allocation
-* Dont go after extra returns 
-* Rebalance Portfolio 6m , 1yr
-* Match investment horizon asset class
-* Track Investment performance / File Tax returns / Monitor goals / Good record keeping / online p/f tracking
+* Equity  60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
+* Asset allocation
+  * Conservative ( equity - 5% , debt - 90% , gold - 5%) 
+  * Moderate( eq 30% , debt 60% , gold 10%) 
+  * Aggressive( e 75 , dbt 10 , g 15)
+* Financial Goals in Life 
+  * E-Fund / Insurance ( Life , Health ,Vehicle) 
+  * Family Gifting , Charity work , Weddings , Healthcare
+  * Travel (Domestic and International)
+  * Buy Gadgets(Laptop/Mobile) , Car , 2w 
+  * Buy House , Home Renovation
+  * Retirement
+  * Children’s Education , Children’s Marriage 
 
 **Basics**
-* Inflation , 
-* Compounding , CAGR chart
 * Returns , Risks , Cost ,Liquidity 
+* CAGR chart , Compounding 
+* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
+* CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
+* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
 * Purchasing Power =10,000/ (1+5%) ^10 = 6,139
+* Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
+* DCF , IRR
+* XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
+* Inflation 
+* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
+* Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
 
 **Time Value of Money**
 * FV , PV , Rate of Int % , Duration (N years) , PMT , 
-* = a* (1+r) ^ n   |  = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
-* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
 * FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
+* Future cost= a* (1+r) ^ n | = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
+* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
 
 **Rule of Thumb**
 * E Fund : 6X emergency rule (emergency fund equivalent to 6 months of expenses.,salaried : 3x , 6x , self employed : 9x-12x
 * 50/30/20 : monthly income is Rs. 50,000, saving 10000
 * 10/5/3 - 10% equities , 5% bonds , 3% FDs/t bills
-* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
 * SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
 * S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
+* 10X life insurance rule , 10 time annual income
+* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+
+
 * EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
 * loan 10l ,11%,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
-* IRR
-* XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
-* CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
-* [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
-* Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
-* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
-* Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
-* Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
-* 10X life insurance rule , 10 time annual income
-* https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 
 
 **Ratios**
@@ -106,6 +110,9 @@
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
 * [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
 
+**Health Insurance**
+* https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
+
 ## Banking
 * KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
 * mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
@@ -116,8 +123,6 @@
 * Investment : FD (Interest Rate , Tax Deduction , Form 15G/H), MF , RD , SIP , Gold bar , Demat , pension plan , child plan , ULIP 
 * Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
 * other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
-* Major Goals in Life : Children’s Education , Children’s Marriage , Buy House , Retirement
-* Spend areas : Home Renovation , Int Vacations , Buy Car/gadgets , Family Gifting , Charity work , Weddings , Healthcare
 
 
 **case studies**
@@ -142,6 +147,11 @@
 
 
 **Guidelines**
+* Diversify  portfolio asset allocation
+* Dont go after extra returns 
+* Rebalance Portfolio 6m , 1yr
+* Match investment horizon asset class
+* Track Investment performance / File Tax returns / Monitor goals / Good record keeping / online p/f tracking
 * ignore complex plans , inertia 
 * Steps joint ac , nominee , will , sort docs , list debtors/creditors , keep spouse loop , note pwd , know names docs traceability 
 * slow down & create fin p/f - understand , remove clutter finlife->back to level0,automate (SIP/ECS) , exercise , 2 weeks fin prd , monitor
