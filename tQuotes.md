@@ -1,18 +1,21 @@
-**Tips**
+**IMP**
 - **Engineer: use notepad(txt) file to track all investments , imp id details , dba : set reminders for 15 min tasks**
+* Minimize **ALL OR NONE** approach 
+* Invert problem , Check Constraints and Assumptions , Occams Razor
+* Leverage OPE OPM OPK , PK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
+- ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
+
+**Tips**
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 * Search Information/Things : (1) LATCH principle (2) Organize for Findability (3) Easy Accessibility
 * use bullet journal , Templates for repeatable stuff , Checklist Review
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
 * PEEP(Place for everything , everything has its own place) -> Don’t search things twice , When in Doubt Minimize/Throw out
 * Start somewhere !!! , Start with what you have 
-* Minimize **ALL OR NONE** approach 
 * Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
 * Customize good approaches , write sop for working soution
-* Invert problem , Check Constraints and Assumptions , Occams Razor
 * Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs) 
 * Dont REINVENT WHEEL 
-* Leverage OPE OPM OPK , PK (Other People Knowledge Nothing New Its already solved !!! ) , OPM Other People Money , OPE 
 * PM : Communication , Communication , Communication
 - Read FLASH REPORT (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
 - Amazon Working Backwards : Write Press Release (feature/benefits), FAQ , Define Customer Exp(Mockup ,Usecase) , 6p Narratives to SLT
@@ -20,7 +23,6 @@
 - Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
 - JW : 1p task list , MM : Problem , solution analysis essay , PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
 * Gene Kranz:Just relied on orgzn/personal checklists & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
-- ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
 
 
 **Quotes**
