@@ -7,7 +7,12 @@
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
 **Loan Details**
-
+| Loan             | Criteria                  | Rate   | Duration               |
+|------------------|---------------------------|--------|------------------------|
+| Personal Loan    | Age 21-60 , 25000 /month  | 12-18% | 40l , 12-60 months     |
+| Educational Loan | Age 16-35                 | 9-12%  | 50l , 15yr 180 EMIs    |
+| Auto Loan        | Age 21-60 , 3l /yr salary | 9-14%  | 25l , 12-60 months     |
+| Home Loan        | Age 21-65 , 10000 pm      | 7-9%   | 20-30 yr , 240-360 EMI |
 
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
