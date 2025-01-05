@@ -36,7 +36,13 @@
 **Financial Planning**
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
 * Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
+* 6m e fund , 15% liquidity , 50-30-20 budgeting , 20% savings , 50% debt to asset ration , credit score 800 , 
+* save 25% per month , avg bal bk < 1l , understand investment , life ins 5 ann inc , hlth ins > 10L , 
+* car ( registration 4-8% , road tax 2-12% , insurance , temp regn , handling and logistic charges , no extended warranty) 
+* medical checkup (3-5k), fin adviser (10-25k) , start sip (5-20k) , sr citizen a/c (50k-2l) , pm vaya v ( 2-3l) , gold etf(5-10k), health ins 
 * Tax Investment Sec 80C 150000 - 130000 ELSS , 10000 term ins , 10000 ppf 
+* tax filing ( 2000 , 4000 , 7000) : salary / pension / interest / rent / capital gains / foreign assets
+* Src of Income : Savings bank interest , FD rd  nsc , ins policies , dividends , st capital gains , lt capital gains , gold funds 
 * Asset Classes : Equity , Debt , Cash , Gold 
 * Equity  60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
 * Asset allocation
@@ -53,40 +59,16 @@
   * Children’s Education , Children’s Marriage 
 
 **Basics**
-* Returns , Risks , Cost ,Liquidity 
-* CAGR chart , Compounding 
+* Returns , Risks , Cost ,Liquidity , Inflation , CAGR chart , Compounding 
 * [How to calculate compound annual growth rate in Excel?](https://www.blogger.com/blog/post/edit/1882019388501619639/3850429997432530501)
 * CAGR Formula:  CAGR=((FV/PV)^(1/n)) - 1 , ((5,000/1,000)^(1/10)) - 1 = 17.4%
-* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
 * Purchasing Power =10,000/ (1+5%) ^10 = 6,139
 * Compound Interest ,  A = P * (1+r/t) ^ (nt)  = 1,00,000(1+0.1) ^10 = 2,59,374.25
+* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
 * DCF , IRR
 * XIRR ( B14:b15 , A14:a15) , 01-Jan-2010 -1000  , 01-Jan-2012  12000
-* Inflation 
 * Inflation adjusted returns = [(1+ r) / (1+P)}-1]*100, where r is nominal return and P is inflation rate
 * Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
-
-**Time Value of Money**
-* FV , PV , Rate of Int % , Duration (N years) , PMT , 
-* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
-* Future cost= a* (1+r) ^ n | = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
-* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
-
-**Rule of Thumb**
-* Emergency Fund : Salaried : 6 months of expenses , 12mo liquid fund , Self employed : 9x-12x
-* 50/30/20 : monthly income is Rs 100,000, HH Expense : 50000 , Needs : 30000 , Savings 20000
-* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
-* 10/5/3 - 10% equities , 5% bonds/debt , 3% FDs/t bills/savings bank a/c
-* 10X life insurance rule , 10 time annual income
-* House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
-* Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
-* 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
-* Time taken to double , triple 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
-* Rule of 70 ( 1/2x , Inflation)
-* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
-* Pay yourself first : 5000 / mo - 8.5% SIP , increase investment 10% every year , after 30yrs , 2.5cr 
-* Where to invest 2 yr : Debt , 3-5 yr : equities/commodities , 5+ ; real est/equity
-* Stocks investment fo 3-5 yrs , 8-12 stocks ,prune p/f
 
 **Ratios**
 * Savings Ratio = Savings / Gross Income , target 20% savings rate,
@@ -95,6 +77,37 @@
 * Liquidity Ratio = Total liquid assets/Total current debt , The value should be above one. 
 * Payback period = Initial investment amount/value ÷ Cash flow per year
 
+
+**Time Value of Money**
+* FV , PV , Rate of Int % , Duration (N years) , PMT , 
+* FV = PV * (1+inflation rate) ^number of years , = 10,000* (1+5%) ^10 = 16,289
+* Future cost= a* (1+r) ^ n | = 1200000 * ( 1+7% ) ^ 15 = 33 10 838  , 7 % inflation , 15 yr child education , Current Val 12l
+* How much to invest = PMT (RATE, NPER, PV, FV, Type) | = PMT( 12%/12 , 15.12 , 0 , 33 10 838)
+
+**Rule of Thumb**
+* Time taken to double , triple 2x 72 / 9 % = 8y , 3x 114/ 3 % = 38 y , 4x  144/12 % = 12y  
+* Rule of 70 ( 1/2x , Inflation)
+* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
+* Emergency Fund : Salaried : 6 months of expenses , 12mo liquid fund , Self employed : 9x-12x
+* 50/30/20 : monthly income is Rs 100,000, HH Expense : 50000 , Needs : 30000 , Savings 20000
+* 1lakh per mo  Food (18%,15000) , 4% hlth ins , 3% life ins , 20% housing , 8% transport , 20% savings 20000 , 20% discretiornary 
+* 10/5/3 - 10% equities , 5% bonds/debt , 3% FDs/t bills/savings bank a/c
+* 10X life insurance rule , 10 time annual income
+* 2015 insurance , 1 cr term plan 12000, 5l family floater 8000, 20l cover personalaccident  cover 4000 ( Ann premium 24000)
+* House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
+* Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
+* Personal loan 16% , 3l amt - 2 y - 14689 emi - , auto loan 12% , 8l - 5y - 17795 , home loan 7% - 50l - 20y - 38764 , CC 36% 
+* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+* Stocks investment fo 3-5 yrs , 8-12 stocks ,prune p/f
+* Retirement 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
+
+**Where to Invest**
+* Pay yourself first : 5000 / mo - 8.5% SIP , increase investment 10% every year , after 30yrs , 2.5cr 
+* Where to invest 2 yr : Debt , 3-5 yr : equities/commodities , 5+ ; real est/equity
+* Invest 5000/mo , 30y , 8% RD ( 75l) , gold 10% , 1.15cr , debt mf 9%(91l) , equity mf 15%(3.5cr)
+* 5 cr retmt 60y , 10% step up ( 25y - 9073/3172 , 30y - 16229/6262 , 35y - 29374/12706 , 40 - 54356pm/26838 ) 12%  pa 
+* 2cr retmt corpus - 60l debt f(30%), 60l eq f , 80l 40% fully equity 
+* Expense 50000/month ,6l/1yr , E-fund : Bucket1 : 1l 2mon (sweep in FD) , b2 ( 2l - 4 mo , arbitrge/liquid fd) , 3l - 6m ( short debt fund)
 
 **Mutual Fund**
 * mf investor : kyc compliance (id , address , photo , pan) , kra , p info ( em , b info , micr) , nomination , fatca compliance 
@@ -113,8 +126,7 @@
 * Sharpe Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli volatility (v)
 * Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
 
-
-**Home Loan**
+**Loan(Home,Car)**
 * EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
 * loan 10l ,11%,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
 
@@ -140,23 +152,6 @@
 * Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
 * other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
 
-**case studies**
-* home loan 9% , auto loan 9.5% , edu 12% , pesonal 12.5% 
-* 1lakh per mo  Food (18%,15000) , 4% hlth ins , 3% life ins , 20% housing , 8% transport , 20% savings 20000 , 20% discretiornary 
-* save 25% mo , avg bal bk < 1 , asset allocation p/f , fin goals , undstand inv , life ins 5 ann inc , hlth ins > 10L , 
-* 5000/mo , 30y , 8% RD ( 75l) , gold 10% , 1.15cr , debt mf 9%(91l) , equity mf 15%(3.5cr)
-* 2cr retmt corpus - 60l debt f(30%), 60l eq f , 80l 40% fully equity 
-* 10y c cost 20l , 5% inflation , cost later 33l , sip : 15000
-* 5 cr retmt 60y , 10% step up ( 25y - 9073/3172 , 30y - 16229/6262 , 35y - 29374/12706 , 40 - 54356pm/26838 ) 12%  pa 
-* 2015 insurance , 1 cr term plan 12000, 5l family floater 8000, 20l cover personalaccident  cover 4000 ( Ann premium 24000)
-* 50000 / mo ,1yr exp 6l  e fund : bucket1 : 1l 2mon (sweep in FD) , b2 ( 2l - 4 mo , arbitrge/liquid fd) , 3l - 6m ( short debt fund)
-* 6m e fund , 15% liquidity , 50-30-20 budgeting , 20% savings , 50% debt to asset ration , credit score 800 , 
-* Personal loan 16% , 3l amt - 2 y - 14689 emi - , auto loan 12% , 8l - 5y - 17795 , home loan 7% - 50l - 20y - 38764 , CC 36% 
-* p loan 12-18 , auto 10-14 , 10-14% ins policies , edu loans 9-10% , home loans 7-8% , 
-* car ( registration 4-8% , road tax 2-12% , insurance , temp regn , handling and logistic charges , no extended warranty) 
-* medical checkup (3-5k), fin adviser (10-25k) , start sip (5-20k) , sr citizen a/c (50k-2l) , pm vaya v ( 2-3l) , gold etf(5-10k), health ins 
-* tax filing ( 2000 , 4000 , 7000) : salary / pension / interest / rent / capital gains / foreign assets
-* savings bank interest , FD rd  nsc , ins policies , dividends , st capital gains , lt capital gains , gold funds 
 
 **Guidelines**
 * ignore complex plans , inertia 
