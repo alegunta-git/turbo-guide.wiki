@@ -6,14 +6,6 @@
 |        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
-**Loan Details**
-| Loan             | Criteria                  | Rate   | Duration               |
-|------------------|---------------------------|--------|------------------------|
-| Personal Loan    | Age 21-60 , 25000 /month  | 12-18% | 40l , 12-60 months     |
-| Educational Loan | Age 16-35                 | 9-12%  | 50l , 15yr 180 EMIs    |
-| Auto Loan        | Age 21-60 , 3l /yr salary | 9-14%  | 25l , 12-60 months     |
-| Home Loan        | Age 21-65 , 10000 pm      | 7-9%   | 20-30 yr , 240-360 EMI |
-
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
 * Banks : 1-2 Bank A/c , Credit cards 1-2
@@ -31,6 +23,12 @@
 * Income - Expense = Cash Flow  , Assets - Debts = Net Worth
 * Net Worth  = Age * Pretax Income / 10 
 
+**Prasanna Notes**
+**Need to take risk**
+| Fin Goal (Rate %)   | 8 | 9  | 10.5 | 12 | 13.5 | 15  |
+|---------------------|---|----|------|----|------|-----|
+| Equity Allocaiton % | 0 | 20 | 40   | 60 | 80   | 100 |
+
 **What to Read**
 * ETW formulas , xls Finance fx , TVM
 * ETW qs
@@ -40,6 +38,7 @@
 * Site : ET Money , Value research , Stock screener
 * Masters : WB , PL , Dr Alexander
 * https://zerodha.com/varsity/module/personalfinance/
+
 
 **Financial Planning**
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
@@ -137,6 +136,14 @@
 **Loan(Home,Car)**
 * EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
 * loan 10l ,11%,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
+
+**Loan Details**
+| Loan             | Criteria                  | Rate   | Duration               |
+|------------------|---------------------------|--------|------------------------|
+| Personal Loan    | Age 21-60 , 25000 /month  | 12-18% | 40l , 12-60 months     |
+| Educational Loan | Age 16-35                 | 9-12%  | 50l , 15yr 180 EMIs    |
+| Auto Loan        | Age 21-60 , 3l /yr salary | 9-14%  | 25l , 12-60 months     |
+| Home Loan        | Age 21-65 , 10000 pm      | 7-9%   | 20-30 yr , 240-360 EMI |
 
 **Income tax**
 * Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
