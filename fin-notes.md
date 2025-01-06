@@ -5,6 +5,7 @@
 |        | Health Insurance | RD    | PPF       | MF SIP (Hybrid/Equity) | Real Estate | Estate Planning |
 |        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
+* **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
 
 **Simple Portfolio**
 * Goals : Long term view Financial Goals , Retirement Plan
@@ -17,7 +18,6 @@
 * Stocks : Stocks 10-20 , 10% stock , 20% sector
 
 **Trackers**
-* **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
 * Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
 * Income , Expense , Asset , Liability  
 * Income - Expense = Cash Flow  , Assets - Debts = Net Worth
