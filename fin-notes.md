@@ -23,11 +23,23 @@
 * Income - Expense = Cash Flow  , Assets - Debts = Net Worth
 * Net Worth  = Age * Pretax Income / 10 
 
-**Prasanna Notes**
 **Need to take risk**
 | Fin Goal (Rate %)   | 8 | 9  | 10.5 | 12 | 13.5 | 15  |
 |---------------------|---|----|------|----|------|-----|
 | Equity Allocaiton % | 0 | 20 | 40   | 60 | 80   | 100 |
+
+**Tolerable loss and equity exposure**
+| Max Tolerable loss % | 5  | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 50  |
+|----------------------|----|----|----|----|----|----|----|----|-----|
+| Max equity exposure  | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
+
+**asset allocation model**
+|         | Accumulation | Distribution |
+|---------|--------------|--------------|
+| Old Age | 70:30        | 50:50        |
+| Young   | 80:20        | 60:40        |
+
+
 
 **What to Read**
 * ETW formulas , xls Finance fx , TVM
@@ -38,7 +50,6 @@
 * Site : ET Money , Value research , Stock screener
 * Masters : WB , PL , Dr Alexander
 * https://zerodha.com/varsity/module/personalfinance/
-
 
 **Financial Planning**
 * Emergency Fund - term ins - tax savings - Short/Med term goals - long term/retirement - post retirement 
@@ -105,8 +116,29 @@
 * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
 * Personal loan 16% , 3l amt - 2 y - 14689 emi - , auto loan 12% , 8l - 5y - 17795 , home loan 7% - 50l - 20y - 38764 , CC 36% 
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
-* Stocks investment fo 3-5 yrs , 8-12 stocks ,prune p/f
+* Stocks investment for 3-5 yrs , 8-12 stocks ,prune p/f
+* hold no less than 10 stocks and no more than 30 stocks , more stocks - txn and monitoring costs will increase , track co action(dividend)
+* diversify atlest 4 diff sectors with no single sector 40% pf value , no single stock 20% of pf value 
+* do not overexpose small cap cos , 50% in top 200 cos (equity mf)
 * Retirement 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
+* MF diversify 4 schemes , 3 diff fund houses
+* cost of acquiring (entry load) , cost of holding(expense ratio) , cost of exiting(exit load) mf scheme
+* returns of 10 yrs a/z , avoid schemes at top/bottom of performance deck , avoid schemes low corpus < 100 cr 
+
+**bogle 12 pillars of investment wisdom**
+* investing is not nearly as difficult as it looks 
+* when all else fails , fall back on simplicity , occams razor , select simplest solution for multiple options
+* time marches on , magic of compounding , capital accumulation
+* nothing ventured , nothing gained - take reasonable interim risks
+* diversify , diversify , diversify 
+* eternal triangle : risk , return and cost , triangle of investing
+* powerful magnetism of the mean , returns tend to regress towards mean , returns fall after exceeding historical norms
+* do not overestimate your ability to pick superior MF , underestimate ability to pick bond and money market funds 
+* you may have a stable principal value or stable income stream , buy you may not have both (investment choices , trade-offs , compromises)
+* beware of 'fighting the last war'
+* you rarely , if ever , know something that the market does not ( collective wisdom of crowds)
+* think long term , short term volatility , stay the course 
+
 
 **Where to Invest**
 * Pay yourself first : 5000 / mo - 8.5% SIP , increase investment 10% every year , after 30yrs , 2.5cr 
@@ -304,5 +336,6 @@
 
 ## YT
 * [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
+
 
 
