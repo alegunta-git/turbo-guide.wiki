@@ -22,6 +22,8 @@
 * Income , Expense , Asset , Liability  
 * Income - Expense = Cash Flow  , Assets - Debts = Net Worth
 * Net Worth  = Age * Pretax Income / 10 
+* Inflation , Market risk , interest rate risk , credit risk , liquidity risk , reinvestment risk , volatility , risk of fraud 
+* investing = returns , liquidity ,  diversification , costs ,  ease of transaction ,  having the money when you need it.
 
 **Need to take risk**
 | Fin Goal (Rate %)   | 8 | 9  | 10.5 | 12 | 13.5 | 15  |
@@ -156,7 +158,19 @@
 * 15 15 30 ,Invest Rs. 15,000/month for 30 years w/ 15% , build corpus of Rs. 10 crore, 
 * 8 4 3  first 8 years  money grows steadily, next 4 years it accelerates and next 3 years snowball effect
 * Invest approximately ₹1.3 to 1.5 lakhs per month to reach ₹1 Crore in 5 years (15%)
-
+* Equity Debt Hybrid Flexi US , open and closed , lumpsum STP SIP SWP , fund fact sheet , CAS , growth and ICDW (dividend)
+* cost of entry , maintenance expense ratio , exit ,nav , return , benchmark , 
+* Standard Deviation—low , Beta—low | Alpha—high , Sharpe ratio—high , Sortino ratio—high
+* index investing
+* you rebalance when asset allocation changes or when life situation changes.
+* DIY , distributor , RIA
+* MF portfolio
+  * Level one: equity index funds + PF + PPF + FD
+  * Level two: equity index funds + PF + PPF + FDs +debt funds
+  * Level three: equity index funds + active funds + PF + PPF + FDs + debt funds (50% index, 25% aggressive hybrid and 25% large- and mid-cap  
+  * Level four: equity index + active multi-cap funds + PF + PPF + debt funds (50 per cent index, 25 per cent mid-cap and 25 per cent small-cap fund)
+  * Level five: equity index + active multi-cap + foreign funds + PF + PPF + debt funds
+  
 **MF Ratios**
 * SIP Future Value ,  S = R((1+i)^n-1/i) (1+i) , 1,000 each month 10 years(120), 15% pa , 15/12 = 1.25% = 0.0125 , 
 * S = 1,000 * [{(1+ 0.0125) ^120 - 1}/0.0125] *  (1+ 0.0125)  = Rs 2,78,657
