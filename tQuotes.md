@@ -2,6 +2,10 @@
 * [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
 * [billg review](https://grokable.com/2003/04/post-billg-review/)
 * https://www.slideshare.net/slideshow/giving-presentations-to-senior-managers/2707336
+* https://github.com/VGraupera/manager-resources
+* https://randsinrepose.com/archives/
+* https://engineeringbolt.com/tech/meta-facebook-engineering-manager-checklist-maximizing-efficiency-and-productivity/
+
 
 **IMP**
 - Get things done 1.0 ^365 = 1 , 1.01 ^ 365 = 37.7
