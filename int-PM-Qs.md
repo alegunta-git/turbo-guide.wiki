@@ -87,5 +87,41 @@
 * https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
 * [Lean Portfolio Management](https://www.youtube.com/watch?v=LkKv-uOOMIg)
 
+**Agile Blogs**
+* [mountain goat blogs](https://www.mountaingoatsoftware.com/blog/topics)
+* [XP123](https://xp123.com/articles/)
+* [AgileJazz](https://agilejazz.blogspot.com/)
+* [Agile coaching](https://www.responsiveagilecoaching.com/)
+
+**PDM Blogs**
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* [MgrClub](https://www.managersclub.com/rich-archbold/)
+* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+* [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+
+**PM Blogs**
+* PMBOK
+* Estimation : TBD 
+* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
+* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
+* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
+* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
+* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
+* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
+* [PM Role](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
+* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
+* [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
+* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
+* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
+* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+
+
 
 
