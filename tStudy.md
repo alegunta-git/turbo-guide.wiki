@@ -6,6 +6,7 @@
 
 **Calculator**
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
 * 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
 * 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
 * 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
