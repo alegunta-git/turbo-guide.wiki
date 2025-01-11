@@ -15,6 +15,7 @@ Welcome to the turbo-guide wiki!
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 * [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+* [NCERT Books](https://ncert.nic.in/textbook.php)
 
 **Amazon**
 * [Amazon India](https://www.amazon.in/)
@@ -22,7 +23,7 @@ Welcome to the turbo-guide wiki!
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * https://www.croma.com/
 * https://myhpgas.in/myHPGas/QuickPay.aspx
-* [gov voter](https://electoralsearch.eci.gov.in/)
+* [gov voter](https://electoralsearch.eci.go* [NCERT Books](https://ncert.nic.in/textbook.php)v.in/)
 
 **GPT**
 * [bing](https://www.bing.com/)
