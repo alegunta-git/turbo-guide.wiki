@@ -8,11 +8,6 @@ Welcome to the turbo-guide wiki!
 * [Telugu Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 
-**Press release**
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [Google PR](https://blog.google/)
-add this to PDM
-
 **Google**
 * [G Finance](https://www.google.com/finance/?hl=en)
 * [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
@@ -23,6 +18,14 @@ add this to PDM
 * [G books](https://books.google.com/)
 * [G Scholar](https://scholar.google.com/)
 * [YouTube](http://www.youtube.com/results?search_query=android)
+
+**Amazon**
+* [Amazon India](https://www.amazon.in/)
+* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
+* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
+* https://www.croma.com/
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* [gov voter](https://electoralsearch.eci.gov.in/)
 
 **GPT**
 * [bing](https://www.bing.com/)
@@ -36,24 +39,10 @@ add this to PDM
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
 * [wolfram alpha](https://www.wolframalpha.com/)
 
-**Amazon**
-* [Amazon India](https://www.amazon.in/)
-* [Amz US Search](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-
 **jobs**
 * [naukri](https://www.naukri.com/)
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
-
-**utils**
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-* [gov voter](https://electoralsearch.eci.gov.in/)
-* https://www.croma.com/
 
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
