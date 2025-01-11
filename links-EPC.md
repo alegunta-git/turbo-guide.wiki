@@ -60,6 +60,7 @@
 
 ## Travel India
 * [wiki India Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
+* [wiki travel Kerala](https://wikitravel.org/en/Kerala)
 * [Best Places to Visit India](https://soultravelindia.com/best-places-to-visit-india-month/)
 * [India 30](https://www.tourmyindia.com/blog/top-places-in-india-that-every-tourist-must-visit/)
 * [India 15](https://www.travelandleisureasia.com/in/destinations/india/best-places-to-visit-in-india-according-to-travel-experts/)
