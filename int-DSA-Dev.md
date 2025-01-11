@@ -170,3 +170,66 @@
 * [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
 * https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
 
+## Devsites
+* Rem axiom: "good coders code, great coders reuse."
+* DRY , KISS , SOLID , YAGNI 
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
+* Q&A : stackoverflow.com ( code queries) , Quora , Reddit 
+* github.com (issues,readmes,docs,wikis)
+* http://stackechange.com/ 
+* http://stackoverflow.com/
+* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
+* Coding Practice :: hackerrank.com 
+* http://www.angel.co 
+* http://www.startupweekend.org
+* Docs : mdn , nodejs.org , DevDocs
+* https://developer.mozilla.org/
+* Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
+* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
+* Pluralsight 
+* Linkedinlearning
+* MSDN (channel9.msdn.com)
+* [futurelearn.com](http://futurelearn.com/) 
+* [codecademy.com](http://codecademy.com/)
+* Freecodecamp's Blog
+* [swayam.gov.in](http://swayam.gov.in/)
+* [epathshala.nic.in](http://epathshala.nic.in/)
+* Others
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* microblogging (Twitter)
+* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* social gaming (World ofWarcraft),
+* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
+* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
+* [pdf highlight desklamp](https://desklamp.io/)
+* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
+* Codecademy.com (free) , Codeschool.com ( 29$/mo) , teamtreehouse.com ( 25,45 ) bentobox.io
+* Stanfords Developing IOS 8 Apps itunes.apple.com/us/course/developing ios 8 apps swift
+* Learncodethehardway.org Ruby and Python 
+* datasciencemasters.org 
+* courseera introduction to data science 
+* Data Analysis : Edward Tufte , Python for data analysis , ibmbigdatahub.com/blogs
+* SEO : Moz.com/learn/seo ,Cutroni.com  , The art of SEO  enge et al
+* Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
+* Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
+* Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
+* https://sarahrudder.com/
+* tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
+* tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+
+
+
