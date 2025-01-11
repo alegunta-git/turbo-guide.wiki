@@ -418,5 +418,13 @@
 * HDFC dividend yield , Motilal Oswal nasdaq 100 fof , 
 * HDFC nifty50 , Uti nifty index*
 
+**Q&A**
+* https://m.rediff.com/amp/getahead/report/how-to-turn-rs-1-lakh-into-rs-1-crore/20250109.htm
+* https://gurus.rediff.com/question/qdtl/money/fd-19lac-where-how-invest-safely-effectively-utilize-daughters-higher/5188580
+* https://m.rediff.com/getahead/report/retirement-goal-rs-2-cr-possible/20250110.htm
+* https://www.zeebiz.com/personal-finance/photo-gallery-sip-swp-mutual-fund-return-monthly-income-calculator-how-investor-can-get-inr-rs-97000-pension-for-44-years-after-monthly-investment-of-17000-for-20-years-retirement-planning-corpus-320947
+
+
+
 
 
