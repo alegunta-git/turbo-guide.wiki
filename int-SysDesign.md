@@ -4,6 +4,17 @@
 * [High Scalability](http://highscalability.com/all-time-favorites/)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
+**Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
+* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
+* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+
+
+
 ## WhitePapers
 * Google and Amazon whitepapers
 * Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
