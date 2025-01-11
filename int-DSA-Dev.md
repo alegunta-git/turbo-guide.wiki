@@ -162,6 +162,7 @@
 
 
 **Dev Interview**
+* https://maxnoy.com/interviews.html
 * http://katemats.com/interview-questions/
 * http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
 * http://kundansingh.com/interview/
@@ -169,6 +170,9 @@
 * https://www.sanfoundry.com/r-programming-questions-answers-overview/
 * [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
 * https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
+* https://clusterone.blogspot.com/
+* https://www.drdobbs.com/offshore-by-the-numbers/184415074
+
 
 ## Devsites
 * Rem axiom: "good coders code, great coders reuse."
