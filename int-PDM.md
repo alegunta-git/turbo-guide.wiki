@@ -190,6 +190,7 @@
 * [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
 * [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
 * Magento User guide 
+* https://www.sitesaga.com/types-of-websites/
 
 **UI**
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
