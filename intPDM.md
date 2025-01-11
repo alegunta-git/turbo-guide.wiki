@@ -1,3 +1,12 @@
+**Press release**
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [Google PR](https://blog.google/)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
+
 **Unix**
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * taoup : http://www.catb.org/esr/writings/taoup/html/
