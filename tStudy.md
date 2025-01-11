@@ -25,6 +25,8 @@
 * Writing : APA/MLA
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
+* Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
+
 
 **yt links** 
 * Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
