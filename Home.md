@@ -14,10 +14,6 @@ Welcome to the turbo-guide wiki!
 * intitle:index.of?pdf java complete reference
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
-
-**MOOC**
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 * [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
 
 **Amazon**
@@ -62,3 +58,19 @@ Welcome to the turbo-guide wiki!
 * [image to text](https://www.onlineocr.net/)
 * [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
+* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
+
+
+**MOOC**
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* https://react.dev/learn
+* https://www.w3schools.com/html/
+* https://www.geeksforgeeks.org/html-basics/?ref=lbp
+* https://schoolsofweb.com/category/html-for-beginners/
+* https://www.tutorialspoint.com/html/index.htm
+* https://www.tutorialstonight.com/html-tags-list-with-examples
+* http://www.w3schools.com/
+
+
