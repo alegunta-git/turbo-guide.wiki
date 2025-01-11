@@ -1,8 +1,6 @@
 **Roots**
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [billg review](https://grokable.com/2003/04/post-billg-review/)
 
 **Calculator**
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
