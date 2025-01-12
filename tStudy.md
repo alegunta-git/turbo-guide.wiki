@@ -27,6 +27,17 @@
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
 
+**MOOC**
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* https://react.dev/learn
+* https://www.w3schools.com/html/
+* https://www.geeksforgeeks.org/html-basics/?ref=lbp
+* https://schoolsofweb.com/category/html-for-beginners/
+* https://www.tutorialspoint.com/html/index.htm
+* https://www.tutorialstonight.com/html-tags-list-with-examples
+* http://www.w3schools.com/
 
 **yt links** 
 * Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
