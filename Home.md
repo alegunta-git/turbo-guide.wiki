@@ -61,13 +61,3 @@ Welcome to the turbo-guide wiki!
 * [alt sw](https://alternative.me/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
-
-**github IMP Sites**
-* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
-* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
-* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-* https://github.com/karanpratapsingh/system-design
-* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
-* https://github.com/ByteByteGoHq/system-design-101
-
