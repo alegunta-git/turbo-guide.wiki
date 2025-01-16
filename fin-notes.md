@@ -32,6 +32,11 @@
 * MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
 * Stocks : Stocks 10-20 , 10% stock , 20% sector
 
+**Charity**
+* Temple oil , danam(festivals)
+* edu : http://ffe.org
+* Kashi Trust - annadanam 
+
 **Trackers**
 * Goal Sheet , Cash flow( Income, Expense) , Net worth (assets/liabilities)
 * Income , Expense , Asset , Liability  
