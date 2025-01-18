@@ -4,8 +4,7 @@
 |            | Gita                  |
 | 1/10       | Ncert math class 1-11 |
 | 1/12       | Ncert math class 12   |
-| 1/11,12    | wren and martin       |
-| 1/11       | prefixes and suffixes |
+| 1/11,12    | wren and martin , pfx & sfx    |
 | 1/16,17,18 | lonely planet india   |
 |            | ms excel winston      |
 
