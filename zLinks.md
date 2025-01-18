@@ -1,15 +1,3 @@
-**MOOC**
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* https://react.dev/learn
-* https://www.w3schools.com/html/
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-* https://schoolsofweb.com/category/html-for-beginners/
-* https://www.tutorialspoint.com/html/index.htm
-* https://www.tutorialstonight.com/html-tags-list-with-examples
-* http://www.w3schools.com/
-
 **yt links** 
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
