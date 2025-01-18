@@ -1,15 +1,17 @@
-**Roots**
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-* https://www.learnsanskrit.org/guide/
-* https://mgoyal.com/
-
 **Calculator**
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 * [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
 * 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
 * 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
 * 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
+
+**Language**
+* https://www.learnsanskrit.org/guide/
+
+**Roots**
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* https://mgoyal.com/
 
 **Percentage**
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
@@ -26,8 +28,6 @@
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
-
-
 
 **Speed Reading**
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
