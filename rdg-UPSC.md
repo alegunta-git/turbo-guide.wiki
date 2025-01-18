@@ -1,18 +1,32 @@
+**Syllabus** 
+* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern)  , World History  , Indian society , Geography India , Geography World
+* GS2:Constitution ,Polity  , Governance  , Social Justice  , International relations
+* GS3 : Ind economy , Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure ,  Disaster Management  , Internal security
+* GS4 :Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
+
+**To Read**
+* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics
+* Core Books ( Lakshmikanth , IR , Sanjiv Verma)
+* Ans writing : Essays , Toppers Ans scripts , Mind Map 
+* Adv : Imp Reports , ARC Reports , Constitution of India  , vikaspedia , arthapedia
+* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
+
 **Press release**
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+
+**pyq**
 * https://www.upscprep.com/plans/
+* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 
 **NewsPaper**
 * [The Indian Express](https://indianexpress.com/)
 * [IE explained](https://indianexpress.com/section/explained/)
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
-**pyq**
-* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
-* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
 **Notes**
 * https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
@@ -112,18 +126,6 @@
 * Current affairs - Monthly magazine , notes topic wise / date wise ,  newspaper cutouts - gs 1 2 3 4 topics
 * DAR - SWOT analysis 
 
-**Syllabus** 
-* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern)  , World History  , Indian society , Geography India , Geography World
-* GS2:Constitution ,Polity  , Governance  , Social Justice  , International relations
-* GS3 : Ind economy , Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure ,  Disaster Management  , Internal security
-* GS4 :Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
-
-**To Read**
-* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics
-* Core Books ( Lakshmikanth , IR , Sanjiv Verma)
-* Ans writing : Essays , Toppers Ans scripts , Mind Map 
-* Adv : Imp Reports , ARC Reports , Constitution of India  , vikaspedia , arthapedia
-* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
 
 **Topics**
 * Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
