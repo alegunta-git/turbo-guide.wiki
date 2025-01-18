@@ -1,26 +1,77 @@
+## Roadmap
+|      | Jan          | Feb | Mar  | Apr  | May   | Jun   | Jul | Aug   | Sep         | Oct | Nov | Dec    |
+|------|--------------|-----|------|------|-------|-------|-----|-------|-------------|-----|-----|--------|
+| 2024 | sd1 , dsa    | sd2 | upsc | upsc | sb gd | sb gd |     | k bsa | polity      |     |     | pfn in |
+| 2025 | etw , basics |     |      |      |       |       |     |       |             |     |     |        |
+
 ## Basics
 | Date       | Topic                 |
 |------------|-----------------------|
 |            | Gita                  |
-| 1/10,12       | Ncert math class 1-12 |
+| 1/10,12    | Ncert math class 1-12 |
 | 1/11,12    | wren and martin , pfx & sfx    |
 | 1/16,17,18 | lonely planet india   |
 |            | ms excel winston      |
 
-
 ## API
+| Date  | Topic          |
+|-------|----------------|
+| 10/03 | Api glossary   |
+|       | books Rest API |
+|       | yt postman     |
+|       | API Spec eFax  |
+|       | LivePrj reqs   |
+
+
+## P Finance
+**ET Wealth**
+| Date        | Topic                                  |
+|-------------|----------------------------------------|
+| 12/23-27    | P fin clips 3 files , how to clippings |
+| 12/28 , 29  | Snippets ,Insurance                    |
+| 12/30-01/01 | blogs uma , dhirendra                  |
+| 01/02       | The Hindu QA                           |
+| 01/03,4,5,6 | etw qa                                 |
+
+**TVM and NISM
+| Date  | Topic                             |
+|-------|-----------------------------------|
+|       | rvsn xls fx                       |
+| 12/10 | Yt edu infily ( 1 2 5) ( 3 4 TBD) |
+|       | Madhu sinha solved problems       |
+|       | Nism 10 pages                     |
+|       |  NISM 1                           |
+|       |  NISM 2                           |
+
+**mf p/f**
+| Date | Topic                         |
+|------|-------------------------------|
+|      | Dhirendra p/f                 |
+|      | Etw model p/f                 |
+|      |  Gain fin freedom case study  |
+
+**pfin**
+| Date        | Topic                                                             |
+|-------------|-------------------------------------------------------------------|
+| 12/31,01/01 | Zerodha p fin notes QR                                            |
+| 12/09       | The Financial Independence Marathon Vinod Bhat                    |
+| 12/10       | Let's Talk Money - Monika Halan                                   |
+| 12/10       | How to be Your Own Financial Planner in 10 steps , Manish Chauhan |
+| 12/10       | 16 Personal Finance Principles Every Investor Should Know ,MC     |
+| 12/14       | 11 principles to achieve financial freedom , Nandish Desai ,      |
+| 12/14       | Let's Talk Mutual Funds - Monika Halan                            |
+| 12/14       | A Boring Way To Get Rich Dhirendra Kumar ,                        |
+| 12/05       | Gain Your Financial Freedom with the 1% Formula                   |
+| 12/06       | 80-20 Money Makeover Arun Kumar                                   |
+| 12/10       | The Money Guide by Anushka Rathod                                 |
+| 12/22       | What Every Indian Should Know Before Investing , Vinod Pottayil   |
+|             | Retire Rich Invest 40/day , P V Subramanyam                       |
+|             | You Can Be Rich Too : Goal Based Investing , PVS                  |
+|             | From the rat race to Financial Freedom ,Manoj Arora               |
+|             | The Autobiography of a Stock, Manoj Arora                         |
+
+
 
 ## R1-7 
 
-## P Finance
 
-## Roadmap
-|      | Jan          | Feb | Mar  | Apr  | May    | June   |
-|------|--------------|-----|------|------|--------|--------|
-| 2024 | sd1,dsa      | sd2 | upsc | upsc | sb gd1 | sb gd2 |
-| 2025 | etw , basics |     |      |      |        |        |
-
-|      | Jul | Aug        | Sep         | Oct | Nov | Dec     |
-|------|-----|------------|-------------|-----|-----|---------|
-| 2024 | wrk | kindle bsa | upsc polity | wrk | wrk | pfin in |
-| 2025 |     |            |             |     |     |         |
