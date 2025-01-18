@@ -1,16 +1,11 @@
 **Syllabus** 
-* GS1 : 
-* Art and Heritage , History of India (Ancient, Medieval , modern)  , World History
-* Indian society , Geography India , Geography World
-* GS2:
-* Constitution ,Polity  , Governance ,  Social Justice 
-* International relations
-* GS3 : 
-* Ind economy , 
-* Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
-* Disaster Management  , Internal security
-* GS4 
-* Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
+* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
+* GS1 : Indian society , Geography India , Geography World
+* GS2 : Constitution ,Polity  , Governance ,  Social Justice 
+* GS2 : International relations
+* GS3 : Indian economy , Disaster Management  , Internal security
+* GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
+* GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
 
 **To Read**
 * NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics
