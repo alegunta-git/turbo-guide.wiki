@@ -65,6 +65,56 @@
 * **JIRA** , TFS , Junit 
 * Monitoring : Nagios , End to end tracing : New relic
 
+
+## Dev Int Topics
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* OOP Lang ( C++ Java )
+* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
+* Database (SQL) , Scripting (Python) 
+* Text editor (VIM ,NP++) 
+* IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) 
+* Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Integration : Cloud  Native Patterns , EAI
+* Devops patterns , SRE , Scalability , Cybersecurity
+
+**Computer Sci Subjects**
+* DSA , Design , OOAD 
+* DBMS , DWBI , Data Mining 
+* AI , ML , NLP
+* OS(unix Internals) , Networking
+* Stats , Probability
+
+**Dev interview Topics**
+* DSA : Whiteboard Coding , O(n) notation 
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+* Coding Guidelines , Pull Request Code review comments 
+* Solve Leetcode problems
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
+
+**Interview Prep**
+* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 
+* OS : 1-15 
+* DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* Video :  CLRS videos , Sicp , dsa narendra garg
+
+
+
 ## IT Skills
 **Web tech**
 * OOAD/UML , RDBMS/ER 
