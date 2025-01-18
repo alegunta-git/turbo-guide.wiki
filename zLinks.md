@@ -11,8 +11,6 @@
 * http://www.w3schools.com/
 
 **yt links** 
-* Danam  : Rice , bellam , pesara , Sugar , putnal , kandi p
-* manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 rule examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things do bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
@@ -74,6 +72,15 @@
 * [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
 * [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
 
+**Finance data**
+* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
+* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
+
+**wiki data**
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
 
 
