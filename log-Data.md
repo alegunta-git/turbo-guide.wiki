@@ -144,6 +144,8 @@
 | G Docs     | Sheets , Slides , sites        |
 
 **Apps**
+| Tool       | Work items                                              |
+|------------|---------------------------------------------------------|
 | Browser    | Chrome , Edge , Firefox , Chrome dev                                      |
 | Search     | G Search (Images , Lens , voice) , ddg bangs , SEO ,   Bing(ChatGPT)      |
 | News       | Google News , G Finance                                                   |
