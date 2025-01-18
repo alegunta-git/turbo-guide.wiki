@@ -4,6 +4,18 @@
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 * [Popular Keywords | WordStream](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
 
+## Tips
+* [Tips for Reading Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+* [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+* [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
+* [G guide](https://www.googleguide.com/category/query-input/)
+* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
+* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
+* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
+
 **Apple Apps**
 * [culture code things](https://culturedcode.com/things/features/)
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
@@ -12,7 +24,6 @@
 * [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
 
 ## Firefox Browser
-* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [How to Use Firefox](https://www.youtube.com/watch?v=xeFhzM8lepA&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=24)
@@ -20,31 +31,12 @@
 * [Firefox Tips: Screenshots - YouTube](https://www.youtube.com/watch?v=-Rv5MKSBNUM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
 * [Firefox Search bar ](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=5)
 * [yt vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
+* [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
 
-
-## SocialMedia Apps
-* [yt Social nw pl](https://www.youtube.com/@howtechweb/playlists)
-* [Using Twitter](https://help.twitter.com/en/using-twitter)
-* [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
-* [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
-* [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
-* [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
-* Facebook
-* Instagram
-* TikTok
-* SnapChat
-
-**Samsung Native Apps**
-* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
-* Contacts , Phone , Messages , Calendar , Calculator
-* File Explorer ,  Clock /Timer/Alarm ,  Camera ,  Gallery ,  Video 
-* VoiceRecorder , Settings
-
-**Bill Payment**
-* Paytm
-* PhonePe
-* AmazonPay
-* MyGate
+## MS edge Browser
+* [Notepad Tutorial - Lesson 9 - Search with Bing - YouTube](https://www.youtube.com/watch?v=CjYpiEY1IwU)
+* [9 Microsoft Edge Features Chrome Doesn't Have (...yet) - YouTube](https://www.youtube.com/watch?v=-O-10X-HFB0)
+* [Highlight Text In PDF Document Using Edge Browser In Windows 10 - YouTube](https://www.youtube.com/watch?v=u1-wYKnhoNA)
 
 **IM WhatsApp**
 * [yt share PowerPoint Presentation on WA](https://www.youtube.com/watch?v=-1yXbX1u8jY&list=WL&index=26)
@@ -68,6 +60,37 @@
 * Medium
 * Slideshare                                                                                                          
 
+## SocialMedia Apps
+* [yt Social nw pl](https://www.youtube.com/@howtechweb/playlists)
+* [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
+* [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
+* [Using Twitter](https://help.twitter.com/en/using-twitter)
+* [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+* [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
+* Facebook
+* Instagram
+* TikTok
+* SnapChat
+
+**Samsung Native Apps**
+* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
+* Contacts , Phone , Messages , Calendar , Calculator
+* File Explorer ,  Clock /Timer/Alarm ,  Camera ,  Gallery ,  Video 
+* VoiceRecorder , Settings
+
+**Bill Payment**
+* Paytm
+* PhonePe
+* AmazonPay
+* MyGate
+
+**Jobs**
+* Naukri
+* Linkedin
+* Indeed
+* [How to Use Indeed - 10 Ways to Use Indeed Like a Pro - YouTube](https://www.youtube.com/watch?v=1qzEIU8A-6A)
+* [Indeed resume search techniques - YouTube](https://www.youtube.com/watch?v=pQ7q8EvPxmY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
+
 **Streaming**
 * [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
 * [use NF Guide Part 2](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=20)
@@ -83,12 +106,6 @@
 * SoundCloud
 * Amazon Music
 
-**Jobs**
-* Naukri
-* Linkedin
-* Indeed
-* [How to Use Indeed - 10 Ways to Use Indeed Like a Pro - YouTube](https://www.youtube.com/watch?v=1qzEIU8A-6A)
-* [Indeed resume search techniques - YouTube](https://www.youtube.com/watch?v=pQ7q8EvPxmY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
 
 **Meals**
 * Zomato
@@ -140,31 +157,11 @@
 * Practo
 * Urbanclap
 
-## GSuite Help docs
-* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
-* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
-* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
-* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
-* [g sheets](https://support.google.com/a/users/answer/9282959)
-* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
-* [G Seo](https://developers.google.com/search/docs)
-* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
-* G Analytics
-* [Basic browsing | Firefox Help](https://support.mozilla.org/en-US/products/firefox/basic-browsing-firefox)
-* [Firefox: Browsing with Firefox](https://edu.gcfglobal.org/en/firefox/browsing-with-firefox/1/)
-* [How to search IMDB, Wikipedia from the address bar](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
-* [Search Archives - The Den | The Den](https://blog.mozilla.org/theden/tag/search/)
 
 ## Enterprise apps
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 * [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
 * [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
-
-## Shortcut keys
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
-* [800+ g svc](https://www.youtube.com/watch?v=WRepw27cUMc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
 
 ## Chatgpt
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
@@ -199,6 +196,25 @@
 * G Merchant
 * G Photos
 
+## GSuite Help docs
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
+* [800+ g svc](https://www.youtube.com/watch?v=WRepw27cUMc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
+* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
+* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
+* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
+* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
+* [g sheets](https://support.google.com/a/users/answer/9282959)
+* [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
+* [G Seo](https://developers.google.com/search/docs)
+* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
+* G Analytics
+* [Basic browsing | Firefox Help](https://support.mozilla.org/en-US/products/firefox/basic-browsing-firefox)
+* [Firefox: Browsing with Firefox](https://edu.gcfglobal.org/en/firefox/browsing-with-firefox/1/)
+* [How to search IMDB, Wikipedia from the address bar](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+* [Search Archives - The Den | The Den](https://blog.mozilla.org/theden/tag/search/)
+
 ## G Keep
 * [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
 * [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
@@ -215,11 +231,6 @@
 * [How to grab image text with Google Keep - YouTube](https://www.youtube.com/watch?v=fDav0_SJ588&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
 * [Google Keep: Upgrade Your To-Do List! - YouTube](https://www.youtube.com/watch?v=PKMSbBymA70&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=2)
 * [amazing app](https://www.youtube.com/shorts/bEKPDXpyRnc)
-
-## MS edge Browser
-* [Notepad Tutorial - Lesson 9 - Search with Bing - YouTube](https://www.youtube.com/watch?v=CjYpiEY1IwU)
-* [9 Microsoft Edge Features Chrome Doesn't Have (...yet) - YouTube](https://www.youtube.com/watch?v=-O-10X-HFB0)
-* [Highlight Text In PDF Document Using Edge Browser In Windows 10 - YouTube](https://www.youtube.com/watch?v=u1-wYKnhoNA)
 
 
 ## Chrome Extensions
@@ -303,7 +314,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [Secret Fire TV Stick Remote Shortcuts You Didn't Know - YouTube](https://www.youtube.com/watch?v=Gp6z79JrIAA&list=WL&index=29)
 * [Tools required for starting Youtube channel](https://www.youtube.com/watch?v=HlyhDvWEYs4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=29)
 
-
 **Keywords**
 * [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
 * [seo mango](https://mangools.com/blog/seopedia/)
@@ -329,16 +339,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 * [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
-
-## Tips
-* [Tips for Reading Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
-* [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
-* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
-* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
-* [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
-* [G guide](https://www.googleguide.com/category/query-input/)
-
 
 ## Search Operator
 * [Google Search Operators: The Complete List (42 Advanced Operators)](https://ahrefs.com/blog/google-advanced-search-operators/)
@@ -378,13 +378,15 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [Google वर MCQ चे Answers](https://www.youtube.com/watch?v=nTGpmkAzGZ8&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
 
 ## SERP
+* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
+* [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
+* [SearchReSearch](https://searchresearch1.blogspot.com/)
+* [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
 * [What is the Google SERP? Rank High on The Search Engine Results Page](https://ignitevisibility.com/serp/)
 * [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
 * [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
 * [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
 * [Guide to Google’s Search Engine Results Page (SERP) for 2022](https://www.oberlo.in/blog/serp-google-search-engine-results)
-
-## Seo queries
 * [Swati M Lathia](https://swatilathia.wordpress.com/)
 * [10 queries](https://learn.g2.com/types-of-search-queries)
 * [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
@@ -395,15 +397,4 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [50+ Search Engines to Use as Google Alternatives in 2023](https://www.stanventures.com/blog/top-search-engines-list/)
 * [Top 46 SEO Interview Questions and Answers (2022)](https://career.guru99.com/top-35-seo-interview-questions/)
 
-## Dr Dan Russell
-* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
-* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
-* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
-* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
-* [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
-* [SearchReSearch](https://searchresearch1.blogspot.com/)
-* [Dan Russell's Home Page & Site](https://sites.google.com/site/dmrussell/?pli=1)
-* [I'm Dan Russell, GRE, and This Is How I Work](https://lifehacker.com/im-dan-russell-google-research-scientist-and-this-is-1450690468)
-* [Elon University](https://www.elon.edu/u/news/2014/03/11/google-expert-gives-tips-on-internet-searching/)
-* [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
       
