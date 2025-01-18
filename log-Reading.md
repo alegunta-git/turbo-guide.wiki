@@ -88,7 +88,7 @@
 | Aug'24 | JSON      |
 | Aug'24 | SQL       |
 
-**R2 PDM Tech**
+**R4 BSA**
 | Date | Topic                |
 |------|----------------------|
 |      | Tell stories         |
