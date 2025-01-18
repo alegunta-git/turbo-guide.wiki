@@ -1,3 +1,14 @@
+**Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
+* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
+* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
+* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
+
 **github IMP Sites**
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
@@ -15,64 +26,6 @@
 * https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2
 * https://dev.to/somadevtoo/top-15-system-design-resources-for-programming-interviews-1m15
 
-**Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
-* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
-
-
-## Dev Int Topics
-**Dev Essential Skills**
-* Data Structure and Algorithm 
-* OOP Lang ( C++ Java )
-* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
-* Database (SQL) , Scripting (Python) 
-* Text editor (VIM ,NP++) 
-* IDE ( VS Code , IntellijIDEA) 
-* Version Control (Git , github)
-* Jenkins , Containers ( Docker and Kubernetes) 
-* Cloud ( AWS , GCP , Azure)
-* Unix(Linux) ,  Networking basics
-
-**Design**
-* Front End: UI Patterns , Web Design  
-* Mobile : Mobile Patterns (IOS and Android)
-* API Design : API Specification
-* Back End : DB Design ( OLTP/DW) , Query tuning
-* Integration : Cloud  Native Patterns , EAI
-* Devops patterns , SRE , Scalability , Cybersecurity
-
-**Computer Sci Subjects**
-* DSA , Design , OOAD 
-* DBMS , DWBI , Data Mining 
-* AI , ML , NLP
-* OS(unix Internals) , Networking
-* Stats , Probability
-
-**Dev interview Topics**
-* DSA : Whiteboard Coding , O(n) notation 
-* OOAD , Design Patterns (GOF)
-* System Design , High Scalability
-* Coding Guidelines , Pull Request Code review comments 
-* Solve Leetcode problems
-  * Basic (Array20 ,LL10,Tree10 , Str10) 
-  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
-  * Start 10 warm up ,Beginner 20 easy , Med 20 med
-* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
-
-**Interview Prep**
-* Cracking Coding Interview , DSA (Narasimha K) , CLRS Algorithms
-* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34 
-* OS : 1-15 
-* DB Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
-* Video :  CLRS videos , Sicp , dsa narendra garg
 
 ## Coding Patterns & DSA
 **Top 20 Coding Patterns**
