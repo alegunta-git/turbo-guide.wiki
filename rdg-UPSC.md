@@ -1,18 +1,31 @@
 **Syllabus** 
 * GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
 * GS1 : Indian society , Geography India , Geography World
-* GS2 : Constitution ,Polity  , Governance ,  Social Justice 
-* GS2 : International relations
+* GS2 : Constitution ,Polity  , Governance ,  Social Justice , International relations
 * GS3 : Indian economy , Disaster Management  , Internal security
 * GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
 * GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
 
 **To Read**
-* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics
-* Core Books ( Lakshmikanth , IR , Sanjiv Verma)
-* Ans writing : Essays , Toppers Ans scripts , Mind Map 
-* Adv : Imp Reports , ARC Reports , Constitution of India  , vikaspedia , arthapedia
-* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
+* R1 reading (Feb & Mar ) , sabbatical , Yt shorts prep tips , manuj IMP videos , Toppers 71/gamla/Pavneet S
+* Feb 02 wiki reading list table , Download marathon session , fast rdg , mind map
+* Correlate syllabus w np reading , News/CA : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
+* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
+* Reports: Eco Survey , ARC Reports , Constitution of India  , vikaspedia , arthapedia
+* Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , PYQ (upsc site)
+* Weekly Time table(topics/week) , Memorize syllabus ,Know Syllabus(80%) 
+* 5 years Prev Year  Qs (topic wise), PYQs  : Keep it as near as possible
+* FOMO Dont pile up books , DONT be Information Collector 
+* Book Reading (First Reading) should be casual (2nd rdg) Analyse pyq papers (3rd rdg)highlight key section second reading onwards
+* Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
+* Read 1 Standard book 10 times rather than 10 books only 1 time
+* NCERT 3 round reading ,  90days challenge 
+* Note making  : Diagrams , mind maps , Flow charts , Tables , Maps | DAR - SWOT analysis 
+
+**Read Newspaper**
+* events , facts , issues - views/oped , misc,  2.5hrs to 45 min , mark essential topics
+* Current affairs - Monthly magazine , notes topic wise / date wise ,  newspaper cutouts - gs 1 2 3 4 topics
+
 
 **Press release**
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
@@ -105,30 +118,6 @@
 * [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
 
-**R1 Reading (Jan-Mar)**
-* 10d sabbatical ofc work  , Yt shorts prep tips , manuj IMP videos
-* Read toppers prep 71 garima , Pavneet Singh guidance
-* Feb 02 wiki reading list table , Download marathon session , fast rdg
-* Correlate syllabus w np reading 
-
-**Prep Tips**
-* Weekly Time table(topics/week) , Follow the syllabus : Memorize the syllabus ,Know Syllabus(80%) 
-* 5 years Prev Year  Qs (topic wise), Mock Test(sun) , PYQs  : Keep it as near as possible
-* Dont pile up books fomo , DONT Information Collector 
-* Daily News pdf , Mon Current Affairs ,  Reading newspaper
-* Regular reviewing : 1-1-1 (Read 1 newspaper , 1 online res and 1 credible textbook/notes)
-* Read a 1 Standard book 10 times rather than 10 books only 1 time
-* Book Reading (1)  First reading should be casual (2) 2nd  reading Analyse pyq papers (3)3rd rdg highlight key section second reading onwards
-* NCERT 3 round reading ,  90days challenge 
-* summarise paragraphs in your own words(notes,evernote)
-* practice mocks periodically
-* Practice writing skills : Refer to Rathod Mains topics list
-* practice mocks frequently , analyze mistakes , revise weak areas and  src book multiple times
-* Note making  : Diagrams , mind maps , Flow charts , Tables , Maps
-* Reading News Paper : events , facts , issues - views/oped , misc,  2.5hrs to 45 min , mark essential topics
-* Current affairs - Monthly magazine , notes topic wise / date wise ,  newspaper cutouts - gs 1 2 3 4 topics
-* DAR - SWOT analysis 
-
 
 **Topics**
 * Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
@@ -147,41 +136,6 @@
 * Science & Tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
 * Agriculture : Rivers , Lakes, Soil , Vegetation , 
-
-**Books for upsc cse preparation**
-* Indian polity by m Laxmikant 
-* Ancient history by r s sharma
-* Mediaeval history by Satish Chandra 
-* Spectrum modern India
-* Geography Majid Hussain 
-* Culture by nitin singhania
-* Economy by Ramesh Singh 
-* Environment Shankar ias
-* Science and technology Ravi agharri 
-* Sociology ram Ahuja
-* International relations pavneet singh 
-* Internal security Ashok Kumar 
-* Governance by m Laxmikant
-* Ethics lexicon
-* Oxford Atlas
-* Essays disha 151
-* Arihant csat
-* World history by Arjun dev 
-* Disha 26 year pre solved mrunal 
-* Human and physical geography g c Leong 
-* Social problems in India by ram Ahuja
-
-**Prep Mistakes**
-* Starting late , Wasting attempts casually , 
-* no active learning/not producing output 
-* too much time on newspaper , unorganized notes prep,
-* Reading excessive resources/running after more concepts 
-* Not referring to syllabus/Prev year q papers
-* ignoring/postponing test and post-test analysis , lack of revision
-* skip writing practice , learning w/o connecting dots , 
-* not analyzing mistakes , not planning prep in phases ,
-* learning = time focus , achievement = skills efforts ,
-* Habits > goals , Direction > speed , Flow = skill/challenge , Consistency > intensity
 
 **IAS officers**
 * Quora : abhinash mishra , bhavesh mishra
