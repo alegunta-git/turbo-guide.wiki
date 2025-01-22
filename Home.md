@@ -8,6 +8,9 @@ Welcome to the turbo-guide wiki!
 **Press release**
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 * [Google PR](https://blog.google/)
+* [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
+* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+
 
 **Checkout**
 * [Telugu Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
