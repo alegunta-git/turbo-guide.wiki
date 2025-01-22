@@ -1,28 +1,3 @@
-## Roadmap
-|      | Jan          | Feb | Mar  | Apr  | May   | Jun   | Jul | Aug   | Sep         | Oct | Nov | Dec    |
-|------|--------------|-----|------|------|-------|-------|-----|-------|-------------|-----|-----|--------|
-| 2024 | sd1 , dsa    | sd2 | upsc | upsc | sb gd | sb gd |     | k bsa | polity      |     |     | pfn in |
-| 2025 | etw , basics |     |      |      |       |       |     |       |             |     |     |        |
-
-## Basics
-| Date       | Topic                 |
-|------------|-----------------------|
-|            | Gita                  |
-| 1/10,12    | Ncert math class 1-12 |
-| 1/11,12    | wren and martin , pfx & sfx    |
-| 1/16,17,18 | lonely planet india   |
-|            | ms excel winston      |
-
-## API
-| Date  | Topic          |
-|-------|----------------|
-| 10/03 | Api glossary   |
-|       | books Rest API |
-|       | yt postman     |
-|       | API Spec eFax  |
-|       | LivePrj reqs   |
-
-
 ## P Finance
 **ET Wealth**
 | Date        | Topic                                  |
@@ -148,6 +123,4 @@
 |      | Decode            |
 |      | Solve Prd Design  |
 |      | Guesstimation     |
-
-
 
