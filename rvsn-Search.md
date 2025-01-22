@@ -1,6 +1,14 @@
 ##101
-**add dan r cmds**
-*tbd
+**Dan IRE Tipsheet 2016**
+* wikipedia , references , talk page , (site:Wikipedia.org domain database ] ,  CATEGORY Wikipedia entries.
+* language domain : domain glossary , domain dictionary 
+* terminology : Define term , ["childhood * obesity"] , cold * treatment 
+* blogs , forums ,conf, best writers domain , reddit site search , social nw , fb ,tw , association , QA sites Stack Excng
+* g books (toc) , g scholar ,ms research ,  Search for syllabi [site:.edu “machine intelligence” ] 
+* [filetype:pdf domain] , papers , gov reports 
+* youtube videos , images -> “electric motor” motorcycle diagram , shopping 
+* [domain tutorial] or [domain seminar] or [domain training] or [domain lesson] or [domain lecture]
+* domain diagram , domain infographic
 
 **SERP**
 * Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
