@@ -17,6 +17,18 @@
 * Note on a global event like a coup in a country or a major decision taken by a multilateral organization
 * eco : monetary policy, bank rates, inflation, unemployment
 
+**TH layout**
+* Page 1 is generally about the Headlines of the day (one read recommended)
+* Pages 2-5 carry regional news (can be skipped)
+* Pages 6-8 deal with State News (can be skipped)
+* Page 9 deals with National News (Important)
+* Page 10 is Editorial Page (most Important)
+* Page 11 is Op-Ed page (most Important)
+* Pages 12-13 contain news in general (one read recommended)
+* Page 14 is about World affairs (one read recommended)
+* Pages 15-16 focusses on trends, growth parameters, fiscal and monetary policies, socio- economic issues etc. (Important)
+* Page 17 and rest is on Sports etc. (can be skipped)
+
 **Read the hindu**
 * [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 * https://iasabhiyan.in/33122-2/
