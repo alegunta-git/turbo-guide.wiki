@@ -5,8 +5,9 @@ Welcome to the turbo-guide wiki!
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [G Finance](https://www.google.com/finance/?hl=en)
 
-**press release**
-* tbd
+**Press release**
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+* [Google PR](https://blog.google/)
 
 **Checkout**
 * [Telugu Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
@@ -39,6 +40,12 @@ Welcome to the turbo-guide wiki!
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 * https://www.croma.com/
+
+**FAQ**
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **Sites**
 * https://myhpgas.in/myHPGas/QuickPay.aspx
