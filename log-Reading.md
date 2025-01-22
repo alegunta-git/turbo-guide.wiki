@@ -1,28 +1,3 @@
-## P Finance
-**TVM and NISM**
-
-
-**pfin**
-| Date        | Topic                                                             |
-|-------------|-------------------------------------------------------------------|
-| 12/31,01/01 | Zerodha p fin notes QR                                            |
-| 12/09       | The Financial Independence Marathon Vinod Bhat                    |
-| 12/10       | Let's Talk Money - Monika Halan                                   |
-| 12/10       | How to be Your Own Financial Planner in 10 steps , Manish Chauhan |
-| 12/10       | 16 Personal Finance Principles Every Investor Should Know ,MC     |
-| 12/14       | 11 principles to achieve financial freedom , Nandish Desai ,      |
-| 12/14       | Let's Talk Mutual Funds - Monika Halan                            |
-| 12/14       | A Boring Way To Get Rich Dhirendra Kumar ,                        |
-| 12/05       | Gain Your Financial Freedom with the 1% Formula                   |
-| 12/06       | 80-20 Money Makeover Arun Kumar                                   |
-| 12/10       | The Money Guide by Anushka Rathod                                 |
-| 12/22       | What Every Indian Should Know Before Investing , Vinod Pottayil   |
-|             | Retire Rich Invest 40/day , P V Subramanyam                       |
-|             | You Can Be Rich Too : Goal Based Investing , PVS                  |
-|             | From the rat race to Financial Freedom ,Manoj Arora               |
-|             | The Autobiography of a Stock, Manoj Arora                         |
-
-
 ## R1-7 
 **R1 UPSC**
 | Date  | Topic               |
