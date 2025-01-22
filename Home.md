@@ -65,4 +65,9 @@ Welcome to the turbo-guide wiki!
 * [alt sw](https://alternative.me/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
+**reading scorecard**
+|      | Jan          | Feb | Mar  | Apr  | May   | Jun   | Jul | Aug   | Sep         | Oct | Nov | Dec    |
+|------|--------------|-----|------|------|-------|-------|-----|-------|-------------|-----|-----|--------|
+| 2024 | sd1 , dsa    | sd2 | upsc | upsc | sb gd | sb gd |     | k bsa | polity      |     |     | pfn in |
+| 2025 | etw , basics |     |      |      |       |       |     |       |             |     |     |        |
 
