@@ -380,3 +380,66 @@ Interview Questions
 * Google Maps : google maps , satellite view , jewelery
 * Google Translate : google translate river dolphin eng to brazil
 * Google Books : google books - the sherlock homes
+
+## keywords
+* Keyword + "top 10 resources"/"top resources" 
+* Keyword + "top 10 sites/"top sites" 
+* Keyword + "top 10 websites"/"top websites" 
+* Keyword + "top 10 articles"/ "top articles" 
+* Keyword + "top 10 tools"/"top tools" 
+* Keyword + "top 10 web resources"/"top web resources" 
+* Keyword + "recommended resources"/"suggested resources" 
+* Keyword + "useful resources"/"interesting resources" 
+* Keyword + "favorite resources" 
+* Keyword + "recommended sites"/"suggested sites" 
+* Keyword + "useful sites"/"interesting sites" 
+* Keyword + "useful articles"/"interesting articles" Keyword + "favorite articles" 
+* Keyword + "intitle:resources" 
+* "list of + Keyword + sites" 
+* Keyword + "news"/"industry news" 
+* Keyword + "magazine"/"industry magazine" Keyword + "journal"/"industry journal" Keyword + "whitepapers" 
+* Keyword + "videos" 
+* Keyword + "podcasts" 
+* Keyword + "research" 
+* Keyword + site:.edu 
+* Keyword + site:.info 
+* Keyword + filetype:doc/docx/xls/ppt/pdf 
+* Keyword + inurl:links/resources 
+
+## Custom Search Engine
+* [Help:Searching from a web browser - Wikipedia](https://www.blogger.com/blog/post/edit/1882019388501619639/5977878803530405618)
+* [How can I make Chrome search Wikipedia for X when I type 'wp X' into the location bar? - Quora](https://www.blogger.com/blog/post/edit/1882019388501619639/5977878803530405618)
+* g adv site :  https://www.theverge.com/ this exact word or phrase : iphone 15
+* intitle:index.of?pdf  java complete reference
+* Google https://www.google.com/search?q=%s
+* Google Images — https://www.google.com/search?site=imghp&tbm=isch&q=%s
+* Google News — https://www.google.com/search?q=%s&tbm=nws
+* Google Dictionary — https://www.google.com/search?q=define+%s
+* Google Search Limited to Past Year -[ https://www.google.com/search?hl=en&tbo=1&tbs=qdr:y&q=%s]
+* Bing — http://www.bing.com/search?setmkt=en-US&q=%s
+* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
+* YouTube — http://www.youtube.com/results?search_query=%s
+* Wikipedia — https://www.google.com/search?q=site:en.wikipedia.org+%s
+* Reddit — https://www.reddit.com/search?q=%s
+* Facebook — https://www.facebook.com/search/top/?q=%s
+* Twitter — https://twitter.com/search?q=%s&vertical=default&f=tweets
+* Twitter -http://twitter.com/search?q=%s
+* Pinterest — http://www.pinterest.com/search/pins/?q=%s
+* [http://www.linkedin.com/commonSearch?type=people&keywords=%s&search=Search](http://www.linkedin.com/commonSearch?type=people&keywords=%25s&search=Search)
+* [http://www.flickr.com/search/?q=%s&l=cc&ct=0&mt=all&adv=1](http://www.flickr.com/search/?q=%25s&l=cc&ct=0&mt=all&adv=1)
+* [http://giphy.com/search/%s](http://giphy.com/search/%25s)
+* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
+* https://www.amazon.com/s/url=field-keywords=%s
+* Goodreads  	http://www.goodreads.com/search?q=%s
+* Stack Overflow  	https://www.google.co.in/search?q=site:stackoverflow.com+ %s
+* Github 		https://github.com/search?q=%s&ref
+* Quora			http://www.quora.com/search?q=%s
+
+## Seo queries
+* Financial : Spending, budget, balance sheets,  ratios, filing,
+* Demography : Census,population, estimates, projections, survey
+* Public Opinion : Sampling, survey, public opinion, polling
+* Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
+* statistics , numbers , data set ,  fast facts , time series analysis
+
+
