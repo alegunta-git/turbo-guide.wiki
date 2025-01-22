@@ -1,13 +1,4 @@
 ## P Finance
-**ET Wealth**
-| Date        | Topic                                  |
-|-------------|----------------------------------------|
-| 12/23-27    | P fin clips 3 files , how to clippings |
-| 12/28 , 29  | Snippets ,Insurance                    |
-| 12/30-01/01 | blogs uma , dhirendra                  |
-| 01/02       | The Hindu QA                           |
-| 01/03,4,5,6 | etw qa                                 |
-
 **TVM and NISM**
 | Date  | Topic                             |
 |-------|-----------------------------------|
@@ -17,13 +8,6 @@
 |       | Nism 10 pages                     |
 |       |  NISM 1                           |
 |       |  NISM 2                           |
-
-**mf p/f**
-| Date | Topic                         |
-|------|-------------------------------|
-|      | Dhirendra p/f                 |
-|      | Etw model p/f                 |
-|      |  Gain fin freedom case study  |
 
 **pfin**
 | Date        | Topic                                                             |
@@ -123,4 +107,3 @@
 |      | Decode            |
 |      | Solve Prd Design  |
 |      | Guesstimation     |
-
