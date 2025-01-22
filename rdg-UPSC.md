@@ -1,14 +1,12 @@
-**Syllabus** 
-* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
-* GS1 : Indian society , Geography India , Geography World
-* GS2 : Constitution ,Polity  , Governance ,  Social Justice , International relations
-* GS3 : Indian economy , Disaster Management  , Internal security
-* GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
-* GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
-
 **Read Newspaper**
 * events , facts , issues - views/oped , misc,  2.5hrs to 45 min , mark essential topics
-* Current affairs - Monthly magazine , notes topic wise / date wise ,  newspaper cutouts - gs 1 2 3 4 topics
+
+**Read the hindu**
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* https://iasabhiyan.in/33122-2/
+* https://compass.rauias.com/blog/how-read-the-hindu-newspaper-upsc/
+* https://iasbaba.com/how-to-read-the-hindu/
+
 
 **Press release**
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
@@ -19,7 +17,6 @@
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
 
 **NewsPaper**
 * [The Indian Express](https://indianexpress.com/)
@@ -32,16 +29,19 @@
 * [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 * [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
 
-**Polity**
+
+**goi**
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
-* [ARC reports*](https://darpg.gov.in/arc-reports)
 * [Polity - PRS](https://prsindia.org/)
 * [law commission of india](https://lawcommissionofindia.nic.in/)
 
+**Reports**
+* [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
+* [ARC reports*](https://darpg.gov.in/arc-reports)
+* [Economic survey](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
+
 **Economics**
 * [economics mind map](https://igcseaid.com/mind-maps/economics-0455/)
-* [Economic survey](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
 * [vikaspedia](https://vikaspedia.in/InDG)
 * [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
 
@@ -101,24 +101,48 @@
 * [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
 
+**Syllabus** 
+* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
+* GS1 : Indian society , Geography India , Geography World
+* GS2 : Constitution ,Polity  , Governance ,  Social Justice , International relations
+* GS3 : Indian economy , Disaster Management  , Internal security
+* GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
+* GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
 
 **Topics**
+* Reports , Indices
 * Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* History : Ancient Medieval , Harappa ,
-* Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
+* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
 * Geo : NPark , Wild Life R, Wetlands , species , Forest Survey
 * Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains
-* Polity : Preamble , Rights & Duties , President and Governor
-* Parliament and State legislature
-* Polity : federalism , Const bodies(CAG ,ECI , Niti)
+* Polity : Preamble , Rights & Duties , 
+* Polity : President and Governor , Parliament and State legislature ,federalism , Const bodies(CAG ,ECI , Niti)
 * IR : Organization , Conference , Summits , Reports , APEC
-* Reports , Indices
 * Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank
 * Economics : BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
 * Science & Tech : IOT , AI , ML , blockchain , big data , biotech ,
 * Science & Tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
 * Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
 * Agriculture : Rivers , Lakes, Soil , Vegetation , 
+
+**prep Tips**
+* R1 reading (Feb & Mar ) , sabbatical , Yt shorts prep tips , manuj IMP videos , Toppers 71/gamla/Pavneet S
+* Weekly Time table(topics/week) , Memorize syllabus ,Know Syllabus(80%) 
+* 5 years Prev Year  Qs (topic wise), PYQs  : Keep it as near as possible
+* Feb 02 wiki reading list table , Download marathon session , fast rdg , mind map
+* FOMO Dont pile up books , DONT be Information Collector 
+* Correlate syllabus w np reading 
+* News/CA : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
+* Current affairs - Monthly magazine , notes topic wise / date wise ,  newspaper cutouts - gs 1 2 3 4 topics
+* NCERT 3 round reading ,  90days challenge 
+* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , 
+* Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
+* Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
+* Book Reading (First Reading) should be casual (2nd rdg) Analyse pyq papers (3rd rdg)highlight key section second reading onwards
+* Read 1 Standard book 10 times rather than 10 books only 1 time
+* Note making  : Diagrams , mind maps , Flow charts , Tables , Maps | DAR - SWOT analysis 
+* Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , PYQ (upsc site)
+* Reports: Eco Survey , ARC Reports , Constitution of India  , vikaspedia , arthapedia
 
 **IAS officers**
 * Quora : abhinash mishra , bhavesh mishra
@@ -144,20 +168,3 @@
 * Food Processing Industries (MOFPI) ,  Food and Public Distribution (DCA)
 * Culture/Tourism/Rural Development/Tribal Affairs/Social Justice and Empowerment
 
-**To Read**
-* R1 reading (Feb & Mar ) , sabbatical , Yt shorts prep tips , manuj IMP videos , Toppers 71/gamla/Pavneet S
-* Weekly Time table(topics/week) , Memorize syllabus ,Know Syllabus(80%) 
-* 5 years Prev Year  Qs (topic wise), PYQs  : Keep it as near as possible
-* Feb 02 wiki reading list table , Download marathon session , fast rdg , mind map
-* FOMO Dont pile up books , DONT be Information Collector 
-* Correlate syllabus w np reading 
-* News/CA : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
-* NCERT 3 round reading ,  90days challenge 
-* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , 
-* Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
-* Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
-* Book Reading (First Reading) should be casual (2nd rdg) Analyse pyq papers (3rd rdg)highlight key section second reading onwards
-* Read 1 Standard book 10 times rather than 10 books only 1 time
-* Note making  : Diagrams , mind maps , Flow charts , Tables , Maps | DAR - SWOT analysis 
-* Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , PYQ (upsc site)
-* Reports: Eco Survey , ARC Reports , Constitution of India  , vikaspedia , arthapedia
