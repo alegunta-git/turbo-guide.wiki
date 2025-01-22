@@ -20,6 +20,7 @@
 * https://htmlcheatsheet.com/
 * https://htmlcheatsheet.com/js/
 * https://htmlcheatsheet.com/css/
+* https://schoolsofweb.com/category/html-for-beginners/
 
 **Chromedev**
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
