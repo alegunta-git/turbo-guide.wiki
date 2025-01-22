@@ -1,34 +1,17 @@
-**BSA**
-* payroll processing features ,wireframe tutorial
-* Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
-* mobile banking , mobile banking products , oss
-* healthcare regulations in us
-* aml comliance / aml system requirements /aml functionality /aml transaction monitoring 
-* anti fraud system for banks , anti money laundering ,credit appraisal
-* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
-* customer registration form ,  java ui , 
-* meta data/web service example , mainframe systems screen
-
-**Dev SME**
-* Java tutorial (not learn Java) , Try Java course 
-* Cyber security jobs LinkedIn , Check JD -> Search ethical hacking course udemy , check out syllabus 
-* <domain> YouTube videos , courseera , 
-* Intitle: cross site scripting
-* Indexof hacking books , * Computer networking pdf , * Cross site scripting pdf owasp 
-* Python decorators site: stackoverflow.com
-* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
-
+##101
+**add dan r cmds**
+*tbd
 
 **SERP**
+* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
 * Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
 * Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
 * Ads : Google Ads (Paid) , G Shopping  , Apps 
 * Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
-* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
 * Knowledge Panel :  Container , Reviews , Streaming
 * Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
 
-**101 blog titles**
+**blog titles**
 * Beginners/Intermediate/Expert guide
 * 101 basics/courses ,Fundamentals  Know 
 * Cheat sheet on / checklist for / top 10 
@@ -46,41 +29,6 @@
 * do you need / should you invest in / history of / 
 * inspirational quotes , predictions about future of  ,  trends about , new in ...
 * 100 most popular cross-platform free software , List of Resources for
-
-**ddg commands**
-* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* G adv : iphone 15 Site: https://www.theverge.com
-* Search for bangs : !bang , news ios 15 , password 8 , 5 para lorem 
-* **windows cheatsheet** ,video easy recipes , life quotes
-* Google search: !g ostechnix , Bing (!b hadoop)
-* Youtube : !yt dennis ritchie  , !yt cat videos , Wikipedia Search  : !w linux  , !w pizza , !gh github
-* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers , Quora !q , Medium !medium 
-* Facebook (!fb) , Twitter(!tw) 
-* Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
-* Google Image : !gi flowers , Images Instagram (!ig) , Pinterest(!p) , 
-* google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
-* Amazon india , !ain , Amazon Books !books the ascent of money ,  Kindle !kindle the ascent of money , Good Reads !goodreads
-* Amazon USA : !a books  , !a iPhone 15 cases 
-* Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
-* !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
-* Movies : netflix !nf , IMDB !imdb , Travel : !ta trip advisor  , !expedia , 
-* Blogspot !blogspot , Slideshare !slideshare , !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
-* Jobs : !li linkedin  , indeed !jobs software engineer 
-* Study : Khan Academy  !ka algebra  , MIT !mitocw algebra , !ted , !udemy
-* Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
-* best hero in mission impossible !g !w !imdb , !hno hackernoon , !techradar 
-* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
-
-## Google Search
-**Using Google sites**
-* G Maps : travel , buildings , floor plans
-* G News : Customize Topics , Locations , Sources
-* G Finance
-* G Books 
-* G Scholar :  Journals , Patents , Conf Papers 
-* G Patents
-* G Translate :
 
 **Google Images**
 * parts of web page , Anatomy of a Landing Page , cichlid evolution
@@ -107,50 +55,50 @@
 * Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
 * Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
 
-**News**
-* top stories <Place> , 
-* Latest news  , headlines today 
 
-**movies and tv shows**
-* movies near me , star wars release date
-* titanic casts | budget | characters | director
-* parks and recreation episodes  , Full schedules for favorite TV Shows
-* Lyrics , songs by creed , “avatar songs” , books by Tom clancy
+## ddg
+* Google News !gn , The washington Post !twp , BBC !bbc , * Times of india !toi
+* Amazon USA : !a books  , !a iPhone 15 cases 
+* Amazon india , !ain 
+* Amazon Books !books the ascent of money ,  Kindle !kindle the ascent of money 
+* Good Reads !goodreads
+* Youtube : !yt dennis ritchie  , !yt cat videos , Wikipedia Search  : !w linux  , !w pizza , !gh github
+* Google search: !g ostechnix , Bing search (!b hadoop)
+* Google Image : !gi flowers , Images Instagram (!ig) , Pinterest(!p) , 
+* google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
+* Facebook (!fb) , Twitter(!tw) 
+* Reddit : !r news , Sub Reddit !sr ostechnix , !sr wallpapers 
+* Quora !q , Medium !medium 
+* Wolfram Alpha !wa , , !wa solve 8x + 6 = 15x -8
+* !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
+* Movies : netflix !nf , IMDB !imdb , Travel : !ta trip advisor  , !expedia , 
+* Blogspot !blogspot , Slideshare !slideshare , !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
+* Jobs : !li linkedin  , indeed !jobs software engineer 
+* Study : Khan Academy  !ka algebra  , MIT !mitocw algebra , !ted , !udemy
+* Dictionaries : !acro rss , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
+* best hero in mission impossible !g !w !imdb , !hno hackernoon , !techradar 
+* Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
+* Search for bangs : !bang , news ios 15 , password 8 , 5 para lorem 
+* **windows cheatsheet** ,video easy recipes , life quotes
 
-**Health**
-* “headache relief”  ,  list of essential oils for colds  ,  naan recipes site:.in
-* nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
+## Google Search
+**Google sites**
+* G News : Customize Topics , Locations , Sources
+* G Finance
+* G adv : iphone 15 Site: https://www.theverge.com
+* G Maps : travel , buildings , floor plans
+* G Books 
+* G Scholar :  Journals , Patents , Conf Papers 
+* G Patents
+* G Translate :
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
 
-**Shopping**
-* bathroom redesign ideas  , 
-* macbook pro store:amazon.com , laptop rs30000..40000 ,intitle:2022 laptops for students  
-* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
-* google pixel 3 review
-* new york times best sellers , Amazon Recommendations
-* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
-* new york times best sellers , favorite * book 
-* apple source :times of india
-* iphone [site:pcmag.com](about:blank)
-* photos professionally printed on canvas
-* “solar powered air conditioner,”  
-* "circular knitting needles"
-* ifb customer service number , (best | worst) office suite
-
-**How to queries**
-* outlook tips  |  outlook tricks  , “how to paint a room "
-* “I have a flat tire” could be replaced by “repair a flat tire.” , “My head hurts” could be replaced by “headache relief.”
-
-**Trip planner**
-* Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, 
-* airfare and hotel price  comparisons , "best family vacations" , things to do in london ,
-* paris destination guide filetype:pdf
-* new york map  ,  newyork  population , newyork weather
-* distance from Seattle to Taipei |  trains |  flights , flight top things to do in london ,
-* chicago attractions  , Chicago events , Chicago hotels ,
-* restaurants near me  , food joints <pin code>
-* italian restaurant near mumbai
-* hello in abc lang , sunrise place today , festivals <year>
-* vacation package "usa"  discount or deal -cruise
+**FILETYPE**
+* filetype:pdf : search cheat sheet , tax forms , technology trend report 2018 ,  consulting case interview ,
+* filetype:xls : checkbook , excel budget template , "super bowl winners" 
+* filetype:ppt [ high school geometry tutorial]
+* marketing ebook filetype:pdf [site:neilpatel.com](about:blank)
 
 **Maths/Coversion**
 * 978+456 ,   978-456 ,  978*456 ,  978/456  , 
@@ -161,23 +109,9 @@
 * tip calculator - Google Search , 
 * tip for $500 , mortgage calculator
 
-
-**Job Search LI Hash tags**
-* #jobs    #recruitment   #hiring   #careers  #itpm
-* abc jobs site:glassdoor.com
-* developer profile summary examples linkedin 
-* site:linkedin.com "founder we're hiring"
-* site:docs.google.com/spreadsheets intitle:startups
-
-**Xray search queries**
-* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
-* abc jobs site:glassdoor.com
-* top companies to work for in 2022  
-* resume tips intext:summary , resume phone twitter
-
-Interview Questions	
-* site:glassdoor.com Java Developer interview questions 
-* oracle sql queries OR Examples for interviews
+**How to queries**
+* outlook tips  |  outlook tricks  , “how to paint a room "
+* “I have a flat tire” could be replaced by “repair a flat tire.” , “My head hurts” could be replaced by “headache relief.”
 
 **operator**
 * Stemming : electronics + distributing market research , ohio car buyer statistics 2019 ( NOT : statistics )
@@ -196,38 +130,104 @@ Interview Questions
 * allintext:inbound marketing conferences 2019
 
 
-**FILETYPE**
-* filetype:pdf : search cheat sheet , tax forms , technology trend report 2018 ,  consulting case interview ,
-* filetype:xls : checkbook , excel budget template , "super bowl winners" 
-* filetype:ppt [ high school geometry tutorial]
-* marketing ebook filetype:pdf [site:neilpatel.com](about:blank)
-
 **SITE SEARCH**  
 * site:gov tax forms | immigration statistics.
 * site:quora.com  how to get abc
-* site:nytimes.com college admissions 
+* site:org college admissions , site:nytimes.com college admissions 
 * site:stackoverflow.com polymorphism 
 * site:lifehacker.com keyboard shortcuts 
 * site:makeuseof.com  productivity tips , python  , "laptop for students" 
-* site:microsoft.com windows security 
-* site:apple.com iphone 4 scratches
+* site:microsoft.com windows security , site:apple.com iphone 4 scratches
 * site:AMA.com medical malpractice
 * site:kinsta.com "google search operators"  
-* "google search operators" site:kinsta.com
-* site:makeuseof.com  productivity tips 
-* site:filesmoody.com "laptop for students"
 * site:org OR site:edu "single-payer healthcare" 
 * pizza site:tiktok.com OR site:vimeo.com OR Site:youtube.com
 * marketing + site:meetup.com  , blogging + site:quora.com
 * burnout at work site:hbr.org | how to get abc site:quora.com | 
-* site:org college admissions , 
-* [site:nytimes.com](about:blank) college admissions
 * bikes [site:.in](about:blank)  ,  einstein [site:.edu](about:blank)
-* "fairy tales" [site:www.appuseries.com](about:blank)
-* site:gov immigration statistics.
+* "fairy tales" [site:www.appuseries.com]
 * [site:.edu](about:blank) inurl:blog
 
-## Developer
+## Domain Search
+**News**
+* top stories <Place> , 
+* Latest news  , headlines today 
+
+**movies and tv shows**
+* movies near me , star wars release date
+* titanic casts | budget | characters | director
+* parks and recreation episodes  , Full schedules for favorite TV Shows
+* Lyrics , songs by creed , “avatar songs” , books by Tom clancy
+
+**Health**
+* “headache relief”  ,  list of essential oils for colds  ,  naan recipes site:.in
+* nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
+
+**Shopping**
+* new york times best sellers , Amazon Recommendations
+* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
+* new york times best sellers , favorite * book 
+* bathroom redesign ideas  , 
+* macbook pro store:amazon.com , laptop rs30000..40000 ,intitle:2022 laptops for students  
+* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
+* google pixel 3 review
+* apple source :times of india
+* iphone [site:pcmag.com](about:blank)
+* photos professionally printed on canvas
+* “solar powered air conditioner,”  
+* "circular knitting needles"
+* ifb customer service number , (best | worst) office suite
+
+**Trip planner**
+* Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, 
+* airfare and hotel price  comparisons , "best family vacations" , things to do in london ,
+* paris destination guide filetype:pdf
+* new york map  ,  newyork  population , newyork weather
+* distance from Seattle to Taipei |  trains |  flights , flight top things to do in london ,
+* chicago attractions  , Chicago events , Chicago hotels ,
+* restaurants near me  , food joints <pin code>
+* italian restaurant near mumbai
+* hello in abc lang , sunrise place today , festivals <year>
+* vacation package "usa"  discount or deal -cruise
+
+**Job Search LI Hash tags**
+* #jobs    #recruitment   #hiring   #careers  #itpm
+* abc jobs site:glassdoor.com
+* developer profile summary examples linkedin 
+* site:linkedin.com "founder we're hiring"
+* site:docs.google.com/spreadsheets intitle:startups
+
+**Xray search queries**
+* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
+* abc jobs site:glassdoor.com
+* top companies to work for in 2022  
+* resume tips intext:summary , resume phone twitter
+
+Interview Questions	
+* site:glassdoor.com Java Developer interview questions 
+* oracle sql queries OR Examples for interviews
+
+## BSA
+* payroll processing features ,wireframe tutorial
+* Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
+* mobile banking , mobile banking products , oss
+* healthcare regulations in us
+* aml comliance / aml system requirements /aml functionality /aml transaction monitoring 
+* anti fraud system for banks , anti money laundering ,credit appraisal
+* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
+* customer registration form ,  java ui , 
+* meta data/web service example , mainframe systems screen
+
+## Dev
+**Dev SME**
+* Java tutorial (not learn Java) , Try Java course 
+* Cyber security jobs LinkedIn , Check JD -> Search ethical hacking course udemy , check out syllabus 
+* <domain> YouTube videos , courseera , 
+* Intitle: cross site scripting
+* Indexof hacking books , * Computer networking pdf , * Cross site scripting pdf owasp 
+* Python decorators site: stackoverflow.com
+* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
+
 **News**	
 * angular 2 announcement 2013..2015
 * frontend conferences location:DE
@@ -271,7 +271,6 @@ Interview Questions
 * intitle:learn regular expression regex , related:nginx.com
 * inurl:unspalsh.com "keyboard" , allurl:javascript patterns
 * react hooks after 2020 , most starred github project after:2018 before:2019
-
 
 ## Dan R Training
 **Operators**
@@ -318,9 +317,6 @@ Interview Questions
 * filetype:ppt high school geometry tutorial
 * filetype:py regression
 * filetype:py regression [site:github.com](about:blank)
-
-
-
 
 **Define**
 * define remittance / hdmi / pwned / gis
