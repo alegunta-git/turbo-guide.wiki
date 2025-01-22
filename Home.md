@@ -34,15 +34,6 @@ Welcome to the turbo-guide wiki!
 * [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
 * [wolfram alpha](https://www.wolframalpha.com/)
 
-**Books**
-* book summary good to great
-* amazon books best sellers 2024
-* intitle:index.of?pdf java complete reference
-* [G books](https://books.google.com/)
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-* [NCERT Books](https://ncert.nic.in/textbook.php)
-
 **Amazon**
 * [Amz IND](https://www.amazon.in/)
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
@@ -67,12 +58,4 @@ Welcome to the turbo-guide wiki!
 * [alt sw](https://alternative.me/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
-**MOOC**
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-* https://schoolsofweb.com/category/html-for-beginners/
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 
