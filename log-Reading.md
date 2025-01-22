@@ -1,12 +1,3 @@
-## R1-7 
-**R1 UPSC**
-| Date  | Topic               |
-|-------|---------------------|
-|       | The hindu editorial |
-|       | Pib press release   |
-| 01/05 | Economy mind map    |
-| Oct   | ARC report          |
-
 **R2 PDM Tech**
 | Date   | Topic     |
 |--------|-----------|
