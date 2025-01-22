@@ -1,13 +1,6 @@
 ## P Finance
 **TVM and NISM**
-| Date  | Topic                             |
-|-------|-----------------------------------|
-|       | rvsn xls fx                       |
-| 12/10 | Yt edu infily ( 1 2 5) ( 3 4 TBD) |
-|       | Madhu sinha solved problems       |
-|       | Nism 10 pages                     |
-|       |  NISM 1                           |
-|       |  NISM 2                           |
+
 
 **pfin**
 | Date        | Topic                                                             |
