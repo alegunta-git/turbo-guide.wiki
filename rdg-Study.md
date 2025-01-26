@@ -29,6 +29,24 @@
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
 
+**Writing for Business Readers**
+* Think Like a Busy Reader , Spoiler alert: Everyone skims.
+* Principles of Effective Writing
+  * First Principle: Less Is More , more deters readers , more dilutes information 
+  * Second Principle: Make Reading Easy ( “Federal Plain Language Guidelines”[19]
+  * Tell Readers Why They Should Care
+* THE RULES OF “LESS IS MORE”
+  * Rule 1: Use Fewer Words Rule 2: Include Fewer Ideas Rule 3: Make Fewer Requests
+* THE RULES OF READABLE WRITING
+*  1: Use Short and Common Words ,  2: Write Straightforward Sentences , 3: Write Shorter Sentences , 4: Design for Easy Navigation
+* THE RULES OF WELL-DESIGNED WRITING
+* Rule 1: Make Key Information Immediately Visible bottom line up front (BLUF)
+* Rule 2: Separate Distinct Ideas
+* Rule 3: Place Related Ideas Together
+* Rule 4: Order Ideas by Priority
+* Rule 5: Include Headings
+* Rule 6: Consider Using Visuals
+
 **Speed Reading**
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
 * Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
