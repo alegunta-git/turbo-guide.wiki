@@ -1,3 +1,6 @@
+**how to take notes from the hindu**
+* **Issue** : historical background, factual. Content, current status, pros and cons , challenges, conclusion 
+
 **Read Newspaper**
 * events , facts , issues - views/oped , misc,  2.5hrs to 45 min , mark essential topics
 * Understand the developments instead of memorizing. 
