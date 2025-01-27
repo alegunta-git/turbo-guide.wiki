@@ -1,4 +1,5 @@
 Welcome to the turbo-guide wiki!
+* todo : add daily checklist from gd 
 
 **News**
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
