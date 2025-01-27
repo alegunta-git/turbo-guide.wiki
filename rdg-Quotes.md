@@ -56,6 +56,9 @@
 **Speed Reading**
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
 * Book reading : Highlight Imp Points ( Pdf , Paper) , 1st : skim , 2nd : Read book , 3rd : Dont Read Full book , refer to indexed pages
+* What is the point of this sentence, paragraph, or passage?
+* Structure of Paragraph : para 3 parts: topic sentence, supporting sentences, and concluding sentence.
+
 
 **Calculator**
 * 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
