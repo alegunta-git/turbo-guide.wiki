@@ -330,8 +330,10 @@
 * HDFC dividend yield , Motilal Oswal nasdaq 100 fof , 
 * HDFC nifty50 , Uti nifty index*
 
-
-
-
-
-
+**notes from big b rakesh j**
+* Check for Nifty and sensex dividend yield
+* Opportunity and market size move in tandem, runway growth (big change , tirnaround) , learn to value company
+* Investment Checklist :, Corp Governance,  owners runing w frugality , demand exists , competitive advantage,  liquidity imp , not more than 5_10% stick (liquidating difficult) , cash flows matter ( amz , fk) , Great business made w skills and superior budiness models
+* F500 cos built c/lows and profits , not w/ investors money , Rnd 1 and 2 funding fine , 3 & 4 sales growth, f500 pay taxes unlike online players 
+* Value destoryers : Dhfl , ( loans shell cos , round tripping  , A3Z infra , 
+* Small cap universe : murky deals , price manipulation,  forged financial results,  no earnings calls agter qtrly results 
