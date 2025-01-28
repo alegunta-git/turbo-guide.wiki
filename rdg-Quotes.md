@@ -10,6 +10,9 @@
 - Leverage OPM Other People Money , OPE 
 - ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
 
+**Rule of thumb**
+* 7/5/3 rule upsc , answer 7 minutes per question , Write 5 points in ans related to keyword(bullet pts) , Elaborate each point in 3 dimensions 
+
 **Quotes**
 * “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
 * Measure Twice Cut once ,Repetition does not spoil prayer
