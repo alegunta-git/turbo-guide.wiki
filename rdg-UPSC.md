@@ -1,36 +1,7 @@
 **how to take notes from the hindu**
 * **Issue** : historical background, factual. Content, current status, pros and cons , challenges, conclusion 
 
-**Read Newspaper**
-* events , facts , issues - views/oped , misc,  2.5hrs to 45 min , mark essential topics
-* Understand the developments instead of memorizing. 
-* Know what is and what is NOT important , waste of time to study out of syllabus topics
-* First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus. 
-* Don't focus on political news, remarks, local politics, etc. 
-* Less emphasis on sports, entertainment, death, awards etc related news. 
-* Focus on constitution, constitutional amendment, Supreme Court and high court verdict. 
-* Gov policies and schemes ( administrator/policy maker) 
-* knowledge on current and past schemes, their features, weaknesses, strengths, performances etc. 
-* background of a scheme as well and the context in which it is released, (poverty alleviation scheme ,wage employment must be understood)
-* Gov Dept: Women and Child Development, Social Justice, Education, Health and Family Welfare 
-* Environment, Forest and Climate Change, Disaster Management, Science and Technology(challenges we are facing are dealt with by these departments)
-* judiciary, history of revolutionary judgments. rights and duties of citizens
-* keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important
-* International Relations and International news.( India-US relations, changes or events )
-* Note on a global event like a coup in a country or a major decision taken by a multilateral organization
-* eco : monetary policy, bank rates, inflation, unemployment
 
-**TH layout**
-* Page 1 is generally about the Headlines of the day (one read recommended)
-* Pages 2-5 carry regional news (can be skipped)
-* Pages 6-8 deal with State News (can be skipped)
-* Page 9 deals with National News (Important)
-* Page 10 is Editorial Page (most Important)
-* Page 11 is Op-Ed page (most Important)
-* Pages 12-13 contain news in general (one read recommended)
-* Page 14 is about World affairs (one read recommended)
-* Pages 15-16 focusses on trends, growth parameters, fiscal and monetary policies, socio- economic issues etc. (Important)
-* Page 17 and rest is on Sports etc. (can be skipped)
 
 **Read the hindu**
 * [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
