@@ -1,168 +1,3 @@
-
-**Windows 10**
-- Use Windows Virtual Desktop ( Ctrl Windows D )
-- Master shortcut keys for MS Office , G Suite products
-- Use windows breadcrumb address bar , arrows to navigate sub folders
-- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
-- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
-- Visualize Data w/ Dashboard and Line graphs
-- Use sites <www.pricewatch.com>
-- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
-- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
-
-**Tableau Reprorts**
-- Before : Check Manually , Excel Updates , Business count errors
-- After : OneClick , Show user the graphs , Update results , Different Filter
-
-**MS Windows Applications**
-* Core MS ofc : **Onenote** ,  **Powerpoint** , **Excel**  , Word       
-* Others MS ofc: Outlook , MS Project , MS Visio                         
-* Utils 1 : File explorer , MS paint ,MS Photo ,  **Adobe Reader**  
-* Utils2 : notepad++ ,  7 zip , snipit , greenshot                 
-* OS: Win 10 ,Win 11                                          
-
-**Top Apps**
-* Browser : Chrome , Edge 
-* MS ofc : Excel , Word , onenote
-* Win Utils : Notepad , File explorer , MS Photos
-* BASB/Note taking apps :github wiki , Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     
-* Images : GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                          
-* pdf/epub Reader :  Adobe Reader , Apple Books  , Foxit ,Readera , Digital edition                                         
-* Learning :  Notes(google docs) ,ppt(slideshare) , Wordpress , blogger 
-* Recording : Jing , Camtasia , Snagit                                  
-
-**Gcal**
-- Use gcal(web based calendar as tickler file/reminders)
-- use text file(todo.txt) / xls weekly calendar
-- Trello/Bring the milk app ,Todoist / g keep
-
-**Email**
-- short , cut to the chase , use headers Q FYI Req
-- Summary First / Details Body/ Data Appendix
-- gmail : canned responses
-- outlook : templates , boiler plate writeup , checklists ,
-
-**Windows**
-- win : learn cmd names -> win R | use Right click of mouse
-- Work : quick logger script vbs ,
-- blogs **:** copy snippets to wiki , read docs offline (pdfs)
-- Win: use F4 address bar , multiple desktops
-- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
-
-**Images**
-- image tips ( best shot , portrait/landscape , crop , resize , compress
-- send to ms outlook (shrink size)
-- jpg to pdf (1) ilovepdf (2) win print img
-
-**Excel**
-- xls : Arrange All Windows
-- learn shortcut keys for freq used operations
-- Quick access toolbar pin it ,
-
-**MS office**
-- Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
-- Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-- MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
-- Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
-- Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats
-- Word : Document Templates , Styles, S/c keys , Word tips ,
-- Automation : VBA , VB script , batch , selenium , unix shell
-
-**MS Onenote topics**
-* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
-* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
-* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
-* Views , page setup , zoom , window , Table 
-* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
-* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
-
-**ms project**
-* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
-**topcis**
-* Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
-* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
-* View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
-
-**outlook topics**
-* Basics : Email account , QAT , Ribbon 
-* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
-* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
-* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
-* Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
-
-
-**MS Excel topics**
-* Formulas , Chart , Dashboard , Statistics , Finance Modeling
-* Basics
-> * moving around ctrl , shift and arrow keys , toggling relative and absolute reference , editing multiple worksheet
-> * Conditional Formatting  - row level , formula , vl , Custom Formatting (error blank cell value duplciate icon sets )
-> * sort and filter , fill down , fill right  , paste special , autofilter , group , ungroup 
-> * max min countblank , hide and unhide cols and rows , freeze panes , sum max min past 
-> * Time saver tricks , SC - range naviagtion , show formula , remove duplicates , grouping , gridlines , horizontal sorting , 
-> * find and replace - wildcard ? and * , $ lock cell ref , flash fill , sparklines ,GO TO Spl - data cleaning , ctrl enter , fill blank 
-* Formulas
-> * Data cleaning : left , right , mid , value , search , substitute , upper lower proper trim len , MS word find and replace digits and letters 
-> * Logical - AND OR Not IF AND OR ,IFERROR ,ISnumber is text iserror 
-> * Dates - edate , eomonth , text() , text to cols , date cleaning date day month year 
-> * Lookup , HLookup , VLookup - is error , col func , match func , w/ true param  , get vl from left side array tbl 
-> * VL , VL w TRUE (Slabs) , VL vs IF , VL w MATCH 2d , index and 2 match - rev lookup , SUMIFS criteria - text number date , COUNTIFS 
-> * Index and match , Indirect ,  Choose  , Offset - dynamic data list , dependent drown list 
-* Advanced
-> * pivot tables , Named ranges , Find and replace tips , slicer , dashboard , data validation - drop down , sub total 
-> * adv pivot table - grp options( yearly, qtrly,date wise,no slab wise), % option ( % of total/col/row ) ,sum avg count slicer ,100s of report 
-> * Data Forms ,  External Data , text to columns , MIS report
-> * Split windows - freeze panes , protecting cells , sheets
-> * What if analysis  - goal seek , data tables , scenarios , solver addin , scenarios , auditing features
-> * Macros - Selection techniques , looping , worksheets , file object 
-> * fin modeling - offset choose indirect sumproduct small large round form controls , cell protection
-> * locate sample code snippets from google (macros) - index of links , split worksheet , convert nos to words , merge workbooks , extract file name 
-
-**Finance Modelling**
-* Cell ref ($) , index() with 2 match , vl with true , indirect w/ cell 
-* SC , if and or not iferror , edate eomonth , 
-* form buttons , gridlines . grouping , data validation 
-* Income stmt , bal sheet cash flow , ratio analysis , 
-* debt to service coverage , int coverage , 
-* profitability , turnover , terminal value , 
-* npv irr , cost of finance , revenue and cost drivers , operating income and costs 
-* amortization and depreciation schedule , 
-* debt schedules repayment , 
-* working capital schedule 
-* equity debt drawdown fast modeling std
-
-**ms word topics**
-* Word Object Model :  Application - Document - Selection - Range - Bookmark
-* Basics
-> * Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
-> * Format text and para - Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower ,line & para spacing , borders & shading , styles A , find and replace formats , Clear All Formatting , 3 column format , Highlighting Tips
-> * Select , Copy and Paste Text in word document - word , para , page , Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
-> * Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
-> * Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
-> * custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
-> * pictures - crop and resize image , adjust image settings , text wrapping , screen capture 
-* Advanced
-> * Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
-> * page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer , Borders - Page and Table
-> * Prepare Newsletter , Brochure , Forms ,  Merge multiple documents , Styles(APA , Chicago) , spelling grammar , readability stats , word count 
-> * Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
-> * **Templates - text replacement , create templates , quick parts - blocks , auto text** , Macros ,TOC Indexes
-> * **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
-
-
-**ms powerpoint topics** 
-* Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
-* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
-* Align Middle Top Bottom , Distribute Horizontally Vertically
-* Control M = New Slide , Right Click Layout(pictures , title slide , tables , chart), Photos Layout resize
-* Custom Design Templates - slide masters title master , logo , custom bullet points
-* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
-* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes 
-* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
-* Smart art diagrams , Format painter , Eyedropper - Color Picker
-* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
-* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
-
-
 **File Explorer**
 - File : open new window , open shell , help , search options
 - Home : Pin quick access , copy , paste , cut , copy path , past sc , move to , copy to , delete , rename , new folder/item
@@ -192,6 +27,120 @@
 - Create video clipchamp, Resize image , print , Copy
 - Full screen , zoom to size , Crop , Adjustment (Light , color) , Spot fix , Auto enhance ,
 
+**MS Onenote topics**
+* Notebooks , Sections , Section group , merge section ,  Notes , renaming  , move/copy page 
+* Quick launch bar , Tabs , Search bar , delete pages/notes , syncing a/c
+* Draw , Pen , erasers , Shapes , edit , extract text , create notes templates
+* Views , page setup , zoom , window , Table 
+* Formatting notes (text , styles , tags , email) , insert images , audio/video , send onenote
+* Print , Share , Export (doc/pdf) , Send , Account , insert files , pdf ,screen clip , 
+
+**ms project**
+* [Sample Project Plan using MS Project | Project Management Templates](https://www.techno-pm.com/p/sample-it-project-plan.html)
+**topcis**
+* Project schedule : Baseline , Scheduled and actual Values , Review Critical Path
+* Creating Tasks :  Manual , Automatic , Linking  | Creating Resources : Duration , Work and Units , Overallocation
+* View And Report Project Information : View , Project  Status ,  Schedule Progress problems , Cost Problems , Working with Graphical Reports
+
+**outlook topics**
+* Basics : Email account , QAT , Ribbon 
+* Email Messages : reading pane ,  preview email  , Format message , auto correct ,attach files
+* organize email message : mailtips , color categories , flag message , quick steps , folders , contacts  
+* calendar : views , appointments , recurrence , event , categories , schedule meeting , tasks , notes , voting email 
+* Others: multiple sorting ,  find message , filter message , message rules , holiday , add timezone , signatures
+
+**MS Excel topics**
+* Formulas , Chart , Dashboard , Statistics , Finance Modeling
+* Basics
+* moving around ctrl , shift and arrow keys , toggling relative and absolute reference , editing multiple worksheet
+* Conditional Formatting  - row level , formula , vl , Custom Formatting (error blank cell value duplciate icon sets )
+* sort and filter , fill down , fill right  , paste special , autofilter , group , ungroup 
+* max min countblank , hide and unhide cols and rows , freeze panes , sum max min past 
+* Time saver tricks , SC - range naviagtion , show formula , remove duplicates , grouping , gridlines , horizontal sorting , 
+* find and replace - wildcard ? and * , $ lock cell ref , flash fill , sparklines ,GO TO Spl - data cleaning , ctrl enter , fill blank 
+* Formulas
+* Data cleaning : left , right , mid , value , search , substitute , upper lower proper trim len , MS word find and replace digits and letters 
+* Logical - AND OR Not IF AND OR ,IFERROR ,ISnumber is text iserror 
+* Dates - edate , eomonth , text() , text to cols , date cleaning date day month year 
+* Lookup , HLookup , VLookup - is error , col func , match func , w/ true param  , get vl from left side array tbl 
+* VL , VL w TRUE (Slabs) , VL vs IF , VL w MATCH 2d , index and 2 match - rev lookup , SUMIFS criteria - text number date , COUNTIFS 
+* Index and match , Indirect ,  Choose  , Offset - dynamic data list , dependent drown list 
+* Advanced
+* pivot tables , Named ranges , Find and replace tips , slicer , dashboard , data validation - drop down , sub total 
+* adv pivot table - grp options( yearly, qtrly,date wise,no slab wise), % option ( % of total/col/row ) ,sum avg count slicer ,100s of report 
+* Data Forms ,  External Data , text to columns , MIS report
+* Split windows - freeze panes , protecting cells , sheets
+* What if analysis  - goal seek , data tables , scenarios , solver addin , scenarios , auditing features
+* Macros - Selection techniques , looping , worksheets , file object 
+* fin modeling - offset choose indirect sumproduct small large round form controls , cell protection
+* locate sample code snippets from google (macros) - index of links , split worksheet , convert nos to words , merge workbooks , extract file name 
+
+**Finance Modelling**
+* Cell ref ($) , index() with 2 match , vl with true , indirect w/ cell 
+* SC , if and or not iferror , edate eomonth , 
+* form buttons , gridlines . grouping , data validation 
+* Income stmt , bal sheet cash flow , ratio analysis , 
+* debt to service coverage , int coverage , 
+* profitability , turnover , terminal value , 
+* npv irr , cost of finance , revenue and cost drivers , operating income and costs 
+* amortization and depreciation schedule , 
+* debt schedules repayment , 
+* working capital schedule 
+* equity debt drawdown fast modeling std
+
+**ms word topics**
+* Word Object Model :  Application - Document - Selection - Range - Bookmark
+* Basics
+* Customize , QAT , Ribbon ,Compatibility checker , View mode , Print preview
+* Format text and para - Bullets , Indents , Multi Level List  , Sorting , tab stops , para alignment , para indent , Case - upper and lower ,line & para spacing , borders & shading , styles A , find and replace formats , Clear All Formatting , 3 column format , Highlighting Tips
+* Select , Copy and Paste Text in word document - word , para , page , Navigating and Selecting text , move insert copy text , clipboard , undo redo repeat , page section breaks , multiple docs and apps 
+* Table - breaking across the pages (*turn off properties) , Table - distribute rows and columns  , Table autofit to contents ,Text to table 
+* Text flow control - selection and col breaks , Insert Object , text from file , Symbols captions , hyperlinks ,
+* custom graphics - add text boxes , draw shapes , adv shapes a b , word art , Fill shape , outline , color , Formatting 
+* pictures - crop and resize image , adjust image settings , text wrapping , screen capture 
+* Advanced
+* Arrange All , Windows , Reading Pane , Outline view , Split Windows , TOC , citation , cover page , table of figures ,Navigation Pane - move text
+* page appearance - page break , Delete page break , modify doc & layout , page border color , watermark  , header footer , Borders - Page and Table
+* Prepare Newsletter , Brochure , Forms ,  Merge multiple documents , Styles(APA , Chicago) , spelling grammar , readability stats , word count 
+* Word  random text : =rand(1) , =rand(10,10) , lorem(p,l) p paragraphs , l # of lines 
+* **Templates - text replacement , create templates , quick parts - blocks , auto text** , Macros ,TOC Indexes
+* **Adv Find and replace , go to , navigation pane , Text , Digits , Regex, Remove digits ms word:Find what box type ([0-9]) - More >> Wilds Cards**
+
+
+**ms powerpoint topics** 
+* Quick Access Toolbar , Guides , Gridlines and Rulers , Views - Normal , Sorter , outline , notes , slide show 
+* Formatting - Slides , Text , background , para alignment , line spacing , bullets and numbering , format placeholder
+* Align Middle Top Bottom , Distribute Horizontally Vertically
+* Control M = New Slide , Right Click Layout(pictures , title slide , tables , chart), Photos Layout resize
+* Custom Design Templates - slide masters title master , logo , custom bullet points
+* Create Shapes - Hold Shift Key ,  Copy with Ctrl Drag , Duplicate Ctrl Shift Drag , Resize Shift and Drag ,St Line - Hold Shift Key and drag
+* Shapes : Cropping to Shape , Edit Shape Points , Break the Picture into Shapes 
+* Ctrl G Simple Grouping  , Ctrl Shift G Ungroup , Drawing objects , scale and rotate objects autoshapes 
+* Smart art diagrams , Format painter , Eyedropper - Color Picker
+* Consultant deck : Minto Pyramid Principle  , SCQA (Situation , Complication , Question , Answer) , Mckinsey Deck , BCG Deck , Pitch Book
+* Blank Slide for PPT : hold  [Shift] key and click  Insert New Slide icon on your toolbar.
+
+**Tableau Reprorts**
+- Before : Check Manually , Excel Updates , Business count errors
+- After : OneClick , Show user the graphs , Update results , Different Filter
+
+**MS Windows Applications**
+* Core MS ofc : **Onenote** ,  **Powerpoint** , **Excel**  , Word       
+* Others MS ofc: Outlook , MS Project , MS Visio                         
+* Utils 1 : File explorer , MS paint ,MS Photo ,  **Adobe Reader**  
+* Utils2 : notepad++ ,  7 zip , snipit , greenshot                 
+* OS: Win 10 ,Win 11                                          
+
+**Top Apps**
+* Browser : Chrome , Edge 
+* MS ofc : Excel , Word , onenote
+* Win Utils : Notepad , File explorer , MS Photos
+* BASB/Note taking apps :github wiki , Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md     
+* Images : GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                          
+* pdf/epub Reader :  Adobe Reader , Apple Books  , Foxit ,Readera , Digital edition                                         
+* Learning :  Notes(google docs) ,ppt(slideshare) , Wordpress , blogger 
+* Recording : Jing , Camtasia , Snagit                                  
+
 **Adobe reader**
 - File : Open., Reopen Pdfs , Create PDF , Combine Files , Insert Pages , Save As , Convert to Word , Save as Text
 - Compress File , Password Protect , Request e-sign , Share File , Close File , Properties , Print, Exit Application
@@ -204,30 +153,4 @@
 - Sign : Fill and Sign ,Request E-signatures , Managed All Agreements
 - Window : New Window , Cascade Tile , Minimize All Windows
 - Help : Tutorials , About , Plug-ins , Manage Account , Sign In , Repair Installation , Check for Updates
-
-
-
-**YT Topics**
-- Trending , Recently uploaded , World or Local News , Game shows
-- Indian soap operas , Pakistani dramas
-- Music , Game Shows , Sitcomes , Hindi cinema ,  Web series  , Dramedy
-- Trailer and Movie Reactions , Motivational & Inspirational Videos , Comedy , Seminars
-- **Review ,** Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
-- Tech & Gadget , Unboxing , H2 create Videos
-- Gardening , Pets&animals , DIY Crafts, Dance , Music instrument   Makeup , Beauty ,
-- Cooking , Kitchen Hacks ,  Lifestyle Adv , Fashion & Style Tips , Life Hacks ,
-- Helpful Software & Apps , City Tours , Travel Vlogging
-- Health , Fitness Tips , Sports , Yoga,
-- Mutual funds , Stocks , Financial independence
-
-**Youtube**
-- YT ads - Use brave browser
-- Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) ,
-- hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider
-- play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen
-- dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
-- trending , adv search (filters) , official cards , search glass , mic , explore yt ,
-- Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
-- Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
-- Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
 
