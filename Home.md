@@ -27,34 +27,24 @@ Welcome to the turbo-guide wiki!
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **search**
-* [Google Search](https://www.google.com/search?q=economics)
+* G Search , G Images , youtube , bing , define geometry
+* reddit , quora , twitter
 * [G Advanced](https://www.google.com/advanced_search)
-* [Google Images](https://www.google.com/search?site=imghp&tbm=isch&q=hadoop)
-* [YouTube](http://www.youtube.com/results?search_query=android)
-* [Google Dictionary](https://www.google.com/search?q=define+remittance)
 * [G Scholar](https://scholar.google.com/)
 * [Google shopping](https://shopping.google.com/?pli=1)
-* [bing](https://www.bing.com/)
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
-
-**QA**
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
-* https://www.reddit.com/?rdt=35665
-* [Quora](https://www.quora.com/What-is-your-favorite-bash-1-liner-command)
-* [Twitter](https://twitter.com/search?q=elonmusk&vertical=default&f=tweets)
 * [wolfram alpha](https://www.wolframalpha.com/)
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* [gov voter](https://electoralsearch.eci.gov.in/)
+* https://www.croma.com/
+* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
 **jobs**
 * [naukri](https://www.naukri.com/)
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
-
-**Sites**
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-* [gov voter](https://electoralsearch.eci.gov.in/)
-* https://www.croma.com/
-* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
