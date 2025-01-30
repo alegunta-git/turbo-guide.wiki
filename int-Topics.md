@@ -1,4 +1,4 @@
-## Data Structures and Algorithms 
+## DSA 
 * Arrays
 * Strings 
 * ADT Stack 
@@ -48,16 +48,6 @@
 * discrete math v
 * IIT : dsa narendra garg v ( https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv)
 * pgm - mycoding school , 
-
-
-
-**Top 10 whiteboard problems (algorithmic challenges)**
-* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
-* Depth-first Search , Breadth-first search
-* Using Hash Table for quick lookups
-* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
-* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
-* Using a Heap or Priority Queue to keep track of max/min elements
 
 **Top 20 Coding Patterns**
 * Two Pointers , Fast & Slow Pointers 
@@ -160,12 +150,20 @@
 * SVM , NLP (Sentiment analysis) , 
 * Streaming , Data compression(huffman) 
 
+## Dev
 **Programming Tips**
 * Don't Repeat Yourself (DRY) , Duplication is Evil ,Keep it Simple , Stupid
 * YAGNI : You aren't gonna need it  , SOLID 
 * Remember the axiom: "good coders code, great coders reuse."
 * https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
+**Top 10 whiteboard problems (algorithmic challenges)**
+* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
+* Depth-first Search , Breadth-first search
+* Using Hash Table for quick lookups
+* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
+* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
+* Using a Heap or Priority Queue to keep track of max/min elements
 
 
 
