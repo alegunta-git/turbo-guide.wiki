@@ -1,30 +1,55 @@
 ## Data Structures and Algorithms 
-**Linear Data Structures**
-* Arrays , Strings 
-* ADT : Stack , Queue 
-* Linked Lists
-  * Single Linked List , Double Linked List ( Insertion , Deletion and Traversal)
-* Hash Table ( collision mitigation ) , Linked Hash Map
-
-**Non Linear Data Structures**
-* Trees ( binary search tree , Red Black ) 
+* Arrays
+* Strings 
+* ADT Stack 
+* ADT Queue 
+* Linked Lists - Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
+* Hash Table ( collision mitigation ) 
+* Linked Hash Map
+* Trees ( binary tree , binary search tree , Red Black  , AVL ) ( Trees : Insertion , deletion , traversal) 
 * Traversal (inorder/preorder/postorder) 
 * Tries (prefix-tree searches )
-* Directed / Weighted Graphs 
 * Heap 
+* Directed / Undirected / Weighted Graphs 
+* Social network analysis , NW analysis
 
 **Algorithms**
-* Big-o for Insert , Delete , Lookup , Real word examples - explain why this is a best choice Algorithms
-* Sorting 
-  * Bubble , Selection ,  Insertion
-  * Merge , Shell , Heapsort , Radix Sort , comparison and non-comparison sorting
-* Search
-  * Linear , Binary , Interpolation 
-  * Sublist Search , Fibonacci Search
-* Graphs
-  * undirected , directed 
-  * BFS , DFS
-  * Social network analysis , NW analysis
+* Big-o for Insert , Delete , Lookup 
+* Real word examples - explain why this is a best choice Algorithms
+* Sorting : Bubble , Selection ,  Insertion
+* Sorting : Merge , Shell , Heapsort , Radix Sort 
+* Search : Linear , Binary , Interpolation 
+* Search : Sublist Search , Fibonacci Search
+* Algorithms
+  * Sorting Algorithms ( comparison and non-comparison sorting)
+  * Tree Traversals ( memorize inorder , preorder , postorder , level order)
+  * All the prefix-tree searches
+  * Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
+
+**Behavioural**
+* 3 Good , 3 Bad ( What you learned , what you will try differently next time)
+
+**Approach**
+* code interview problems 20-25 min
+* organize your thoughts and figure out the solution
+* validate w/ interview approach is a good one
+
+**Programming Interviews**
+1. Cracking The Coding Interview: 150 Programming Questions And Solutions
+1. Algorithm Design Manual
+1. CLRS Algorithms
+1. Fav Prog Lang effectiveSeries - Java C++ Python
+
+**Textbooks**
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34
+* OS : 1-15
+* Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* MIT : CLRS videos , Sicp ,ADM Skienna
+* discrete math v
+* IIT : dsa narendra garg v ( https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv)
+* pgm - mycoding school , 
+
+
 
 **Top 10 whiteboard problems (algorithmic challenges)**
 * A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
@@ -134,3 +159,14 @@
 * PAC Principal component analysis , Association rules (market basket) 
 * SVM , NLP (Sentiment analysis) , 
 * Streaming , Data compression(huffman) 
+
+**Programming Tips**
+* Don't Repeat Yourself (DRY) , Duplication is Evil ,Keep it Simple , Stupid
+* YAGNI : You aren't gonna need it  , SOLID 
+* Remember the axiom: "good coders code, great coders reuse."
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+
+
+
+
+
