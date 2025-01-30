@@ -28,13 +28,13 @@ Welcome to the turbo-guide wiki!
 
 **search**
 * G Search , G Images , youtube , bing , define geometry
-* reddit , quora , twitter
+* reddit , quora , twitter , wikipedia
+* GPT : perplexity , 
 * [G Advanced](https://www.google.com/advanced_search)
 * [G Scholar](https://scholar.google.com/)
 * [Google shopping](https://shopping.google.com/?pli=1)
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
-* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 * [wolfram alpha](https://www.wolframalpha.com/)
 * https://myhpgas.in/myHPGas/QuickPay.aspx
 * [gov voter](https://electoralsearch.eci.gov.in/)
