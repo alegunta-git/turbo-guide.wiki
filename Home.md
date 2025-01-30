@@ -16,7 +16,11 @@ Welcome to the turbo-guide wiki!
 **Press release**
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+* [The Indian Express](https://indianexpress.com/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+
+
 
 **FAQ**
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
@@ -25,6 +29,17 @@ Welcome to the turbo-guide wiki!
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 * [yelp support topics](https://biz.yelp.com/support-center)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
+**Study**
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+* book summary good to great
+* amazon books best sellers 2024
+* intitle:index.of?pdf java complete reference
+* [G books](https://books.google.com/)
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+* [NCERT Books](https://ncert.nic.in/textbook.php)
+
 
 **search**
 * G Search , G Images , youtube , bing , define geometry
