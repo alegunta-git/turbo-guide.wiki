@@ -7,16 +7,6 @@
 * https://www.calculator.net/sitemap.html
 * http://emicalculator.net/loan-calculator/#
 
-**Gurus**
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-
-**Concepts**
-* [Fin Formulas index](https://financeformulas.net/index.html)
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/module/personalfinance/
-
 **Fin Planning**
 * [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
 * [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
