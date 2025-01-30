@@ -271,3 +271,54 @@
 - Use sumatra pdf / edge to highlight text in pdf
 - Chrome : Click + for new tab, google search , tips
 - Firefox : default search eng , add site keyword , F9 reading , screenshot easy way
+
+
+**Windows 10**
+- Use Windows Virtual Desktop ( Ctrl Windows D )
+- Master shortcut keys for MS Office , G Suite products
+- Use windows breadcrumb address bar , arrows to navigate sub folders
+- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
+- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
+- Visualize Data w/ Dashboard and Line graphs
+- Use sites <www.pricewatch.com>
+- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
+- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
+
+**Gcal**
+- Use gcal(web based calendar as tickler file/reminders)
+- use text file(todo.txt) / xls weekly calendar
+- Trello/Bring the milk app ,Todoist / g keep
+
+**Email**
+- short , cut to the chase , use headers Q FYI Req
+- Summary First / Details Body/ Data Appendix
+- gmail : canned responses
+- outlook : templates , boiler plate writeup , checklists ,
+
+**Windows**
+- win : learn cmd names -> win R | use Right click of mouse
+- Work : quick logger script vbs ,
+- blogs **:** copy snippets to wiki , read docs offline (pdfs)
+- Win: use F4 address bar , multiple desktops
+- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+
+**Images**
+- image tips ( best shot , portrait/landscape , crop , resize , compress
+- send to ms outlook (shrink size)
+- jpg to pdf (1) ilovepdf (2) win print img
+
+**Excel**
+- xls : Arrange All Windows
+- learn shortcut keys for freq used operations
+- Quick access toolbar pin it ,
+
+**MS office**
+- Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
+- Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+- MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+- Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
+- Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats
+- Word : Document Templates , Styles, S/c keys , Word tips ,
+- Automation : VBA , VB script , batch , selenium , unix shell
+
+
