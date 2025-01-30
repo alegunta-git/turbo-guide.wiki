@@ -1,4 +1,4 @@
-**Syllabus** 
+## Syllabus
 * GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
 * GS1 : Indian society , Geography India , Geography World
 * GS2 : Constitution ,Polity  , Governance ,  Social Justice , International relations
@@ -6,26 +6,28 @@
 * GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
 * GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
 
-**Topics**
-* Reports , Indices
-* Culture : Architecture , Classical songs and dance , Paintings , UNESCO WHS
-* History : Ancient Medieval , Harappa , Buddhism jainism Sangam chola maurya Gupta ( eco , admin cultural)
-* Geo : NPark , Wild Life R, Wetlands , species , Forest Survey
-* Geo : Pollution ,Minerals and Industry , Ocean , hills and mountains
-* Polity : Preamble , Rights & Duties , 
-* Polity : President and Governor , Parliament and State legislature ,federalism , Const bodies(CAG ,ECI , Niti)
-* IR : Organization , Conference , Summits , Reports , APEC
-* Economics : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank
-* Economics : BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
-* Science & Tech : IOT , AI , ML , blockchain , big data , biotech ,
-* Science & Tech : Nobel - med , phy , che , space tech and defense ,NASA ISRO
-* Agriculture : Finance , subsidies , MSP , Crop Pattern , Climate , Climate change
-* Agriculture : Rivers , Lakes, Soil , Vegetation , 
+## Topics
+* **Polity** : Preamble , Rights & Duties , Pres and Gov , Parliament and State leg.re ,federalism , Const bodies(CAG ,ECI , Niti)
+* **Economics** : Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank , BoP ,Govt schemes - vision , Sectors of economy - trend , GDP
+* **IR** : * Organization , Conference, Summits , Reports , APEC 
+* **Geo**
+* National Park , Wild Life reserve, Wetlands , New species , Forest Survey , Pollution 
+* Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation 
+* Minerals and Industry , Ocean , hills and mountains , Env & Ecology , Geo , National and Intl Org laws , Reports , Indices , Climate Change
+* **History**
+* Ancient Medieval , Harappa IVC Buddhism jainism Sangam chola maurya Gupta( eco ,admin cultural)
+* Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
+* **Science and tech**
+* IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO
 
-**how to take notes from the hindu**
-* **Issue** : historical background, factual. Content, current status, pros and cons , challenges, conclusion 
+**IAS officers**
+* Quora : abhinash mishra , bhavesh mishra
+* Saurabh Gaur : AP education(cloud based tech for ans scripts evaluation , engage Byju for 8-10 class ) 
+* Divya Mittal : 9m get water UP Village 
+* TN Seshan : reforms in EC , Ashok Kemka : Enquiry of key cases 
 
 **prep Tips**
+* Take notes from The Hindu , **Issue** : historical background, factual. Content, current status, pros and cons , challenges, conclusion 
 * R1 reading (Feb & Mar ) , sabbatical , Yt shorts prep tips , manuj IMP videos , Toppers 71/gamla/Pavneet S
 * Weekly Time table(topics/week) , Memorize syllabus ,Know Syllabus(80%) 
 * 5 years Prev Year  Qs (topic wise), PYQs  : Keep it as near as possible
@@ -43,12 +45,6 @@
 * Note making  : Diagrams , mind maps , Flow charts , Tables , Maps | DAR - SWOT analysis 
 * Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , PYQ (upsc site)
 * Reports: Eco Survey , ARC Reports , Constitution of India  , vikaspedia , arthapedia
-
-**IAS officers**
-* Quora : abhinash mishra , bhavesh mishra
-* Saurabh Gaur : AP education(cloud based tech for ans scripts evaluation , engage Byju for 8-10 class ) 
-* Divya Mittal : 9m get water UP Village 
-* TN Seshan : reforms in EC , Ashok Kemka : Enquiry of key cases 
 
 **Ministry**
 * PMO , Home Affairs (MHA) , External Affairs (MEA)/Defence (MoD)
