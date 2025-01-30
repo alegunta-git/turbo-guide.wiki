@@ -1,3 +1,11 @@
+**Gurus**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Fin Formulas index](https://financeformulas.net/index.html)
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/module/personalfinance/
+
 **github IMP Sites**
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
