@@ -1,3 +1,9 @@
+## seq query types
+* Informational : how , what , who , where , why , guide , tutorial , resource , help , ideas , tips , learn , examples
+* navigational : brand names , name of product , name of service 
+* Investigation : best , top , pricing , review , attribute of product , comparison 
+* txn/shopping : buy , coupon , order , [city] type of store , purchase , cheap , price 
+
 ## 101
 **Dan IRE Tipsheet 2016**
 * wikipedia , references , talk page , (site:Wikipedia.org domain database ] ,  CATEGORY Wikipedia entries.
