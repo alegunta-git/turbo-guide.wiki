@@ -3,6 +3,11 @@
 * navigational : brand names , name of product , name of service 
 * Investigation : best , top , pricing , review , attribute of product , comparison 
 * txn/shopping : buy , coupon , order , [city] type of store , purchase , cheap , price 
+* Financial : Spending, budget, balance sheets,  ratios, filing,
+* Demography : Census,population, estimates, projections, survey
+* Public Opinion : Sampling, survey, public opinion, polling
+* Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
+* statistics , numbers , data set ,  fast facts , time series analysis
 
 ## 101
 **Dan IRE Tipsheet 2016**
@@ -441,11 +446,27 @@ Interview Questions
 * Github 		https://github.com/search?q=%s&ref
 * Quora			http://www.quora.com/search?q=%s
 
-## Seo queries
-* Financial : Spending, budget, balance sheets,  ratios, filing,
-* Demography : Census,population, estimates, projections, survey
-* Public Opinion : Sampling, survey, public opinion, polling
-* Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
-* statistics , numbers , data set ,  fast facts , time series analysis
+**Webseries**
+* Comedy , Romance , Childrens / Tweens , Drama, Science , 
+* Sci Fi , Superhero , Action , Adventure , Thriller , 
+* Crime Drama , Crime , Animated , Asian , Anthology , 
+* Dark Fantasy , Dystopian , Documentary , Experimental Fantasy 
+* Horror fiction , Legal , Literary , LGBT , Martial arts , nonfiction , Prison
+
+**Youtube Niche Ideas**
+* World or Local News , Trailer and Movie Reactions , 
+* Motivational & Inspirational Videos . Lifestyle Advice
+* Unboxing , Tech & Gadget Reviews , Top X Lists , 
+* Helpful Software & Apps , Digital Marketing & Blogging ,
+* How to Create Videos , Educational channel , 
+* Car & bike News/Reviews Book Review , Gaming Videos , Comedy
+* Sports , Fashion & Style Tips , Haircare & Hairstyle Ideas , 
+* Makeup & Beauty Health & Fitness Tips , Yoga , Pets & animals , 
+* Travel Vlogging , City Tours Cooking Videos , 
+* Food & Restaurant Reviews , Gardening Tips & Tricks
+* Life Hacks , Kitchen Hacks , DIY Crafts ,Viral Challenges ,
+* Drawing & sketching tutorials , Music instrument tutorials , Dance tutorials
+
+
 
 
