@@ -446,6 +446,31 @@ Interview Questions
 * Github 		https://github.com/search?q=%s&ref
 * Quora			http://www.quora.com/search?q=%s
 
+## Youtube
+**Youtube Tips**
+- YT ads - Use brave browser
+- Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) ,
+- hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider
+- play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen
+- dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
+- trending , adv search (filters) , official cards , search glass , mic , explore yt ,
+- Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
+- Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
+- Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
+
+**YT Topics**
+- Trending , Recently uploaded , World or Local News , Game shows
+- Indian soap operas , Pakistani dramas
+- Music , Game Shows , Sitcomes , Hindi cinema ,  Web series  , Dramedy
+- Trailer and Movie Reactions , Motivational & Inspirational Videos , Comedy , Seminars
+- **Review ,** Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
+- Tech & Gadget , Unboxing , H2 create Videos
+- Gardening , Pets&animals , DIY Crafts, Dance , Music instrument   Makeup , Beauty ,
+- Cooking , Kitchen Hacks ,  Lifestyle Adv , Fashion & Style Tips , Life Hacks ,
+- Helpful Software & Apps , City Tours , Travel Vlogging
+- Health , Fitness Tips , Sports , Yoga,
+- Mutual funds , Stocks , Financial independence
+
 **Webseries**
 * Comedy , Romance , Childrens / Tweens , Drama, Science , 
 * Sci Fi , Superhero , Action , Adventure , Thriller , 
@@ -466,6 +491,7 @@ Interview Questions
 * Food & Restaurant Reviews , Gardening Tips & Tricks
 * Life Hacks , Kitchen Hacks , DIY Crafts ,Viral Challenges ,
 * Drawing & sketching tutorials , Music instrument tutorials , Dance tutorials
+
 
 
 
