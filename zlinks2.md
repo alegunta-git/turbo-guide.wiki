@@ -1,3 +1,36 @@
+## Google
+* [bing](https://www.bing.com/)
+* [G Images](https://images.google.com/)
+* [youtube](https://www.youtube.com/)
+* [G books](https://books.google.com/)
+* [G Advanced](https://www.google.com/advanced_search)
+* [G Scholar](https://scholar.google.com/)
+* [Google shopping](https://shopping.google.com/?pli=1)
+
+**Study**
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+* [NCERT Books](https://ncert.nic.in/textbook.php)
+
+
+**jobs**
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
+* [it jobs](https://www.itjobswatch.co.uk/)
+
+**utils**
+* https://www.croma.com/
+* [gov voter](https://electoralsearch.eci.gov.in/)
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+
+**Newspaper**
+* [The Indian Express](https://indianexpress.com/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+
+
+## Skills
 **Certification**
 | Role             | Exam                                             |
 |------------------|--------------------------------------------------|
