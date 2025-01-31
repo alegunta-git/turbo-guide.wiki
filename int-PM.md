@@ -4,6 +4,22 @@
 * https://www.slideshare.net/slideshow/giving-presentations-to-senior-managers/2707336
 * https://randsinrepose.com/archives/
 
+**Testing**
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)bsa
+* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* [onecore Test case Archives](https://onecore.net/archives)
+
+**bsa Links**
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [blog aotstudios](https://aoteastudios.com/blog/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
+* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
+
+
 **PM Qs**
 * [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
@@ -82,15 +98,6 @@
 * [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
 * [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
 
-
-**bsa Links**
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [blog aotstudios](https://aoteastudios.com/blog/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
-* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
 
 **Agile Training**
 * [edu scrum alliance](https://www.scrumalliance.org)
