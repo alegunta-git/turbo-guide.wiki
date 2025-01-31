@@ -192,3 +192,68 @@
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 
+## PDM 
+**PDM Interview Prep**
+* Core : Lin , gayle , 
+* AMZ behavioral 
+* Product Design Qs , Estimation Qs
+* Case Math , Mental Math , Frameworks ,
+* Case I/w notes , V Cheng ,Case in point 
+* DSA revision 
+* Sys design , SRE , high scalability 
+* PDM i/w cheat sheet 
+* Cheat sheet - Agile , JIRA ,JQL , API sample doc
+
+**PDM Tech Topics**
+1. NP++(Text editor)
+1. HTML CSS
+1. HTTP , JSON , REST API , API Design
+1. SQL
+1. Python code snippets
+1. Chromedev , G Analytics , e-comm tools
+
+**PDM Handson**
+1. Product Roadmap (gi) 
+1. Product Specification (samples)
+1. Amazon Press Release , Amazon FAQ , 6p narrative
+1. UI Patterns , DB models
+1. IA diagram , UX notes , User Persona  , User Journey 
+
+**PDM Agile**
+* UI Patterns ( Web , Mobile , UI Style guide , Material Design)
+* Product Backlog -> Epics , Features -> UserStories , Acceptance Criteria
+* Personas , Empathy Maps , Wireframes , Story Boards , MVP , Prototype ,  Usability Tests / Sketch Low and HiFi 
+
+**Finance modeling**
+* Budgeting , Pricing  and Financial Models
+* Income Statement , Balance Sheet , Cash flow , Annual Report
+* Business Model (Design , Canvas)  ,  Market research 
+* Key Metrics for Growth and Traffic
+
+**PDM Tools**
+* Roadmap , Issue tracking  , Note Book - To Do List
+* Internal Communication,  Knowledge Sharing  , Feedback
+
+**Practical Skills for PDM**
+* Time Management , Prioritization xls , Asking Q's
+* Platform Know-How , Powerpoint , Keynote , Good Deck Templates - Mck BCG
+* Budgeting , Pricing Models
+* Financial Contracts ( Read Balance Sheet , Cashflow) , key metrics ( net margin , ebidta )
+* Product Canvas - User activities , Features , Impact , Stories
+* Product Brochure , Product Vision , Elevator Pitch
+* Newspaper Ad , A/B Testing , Features ( MVP , Kano , Moscow) , Feature tracking
+* svn/github , HTMLCSS JS , Excel , SQL - Data
+* Adobe Photoshop , Illustrator
+* Usability study , UI Wireframes , seo
+* Web scraping, R IDE syntax commands 
+
+**What is valued at Leading S**
+* Understand business, technology, and customers , Mini-CEO mentality
+* Don’t Waffle , Select Messages Clearly – Top 3 items outline
+* Communication : Ability to frame discussions for execs , engineers , Rehearse before speech
+* Email & Blog (clear , active & succinct notes, elements of style)
+* Willingness to take on unspecified product assignment
+* High tolerance for lots of meetings 
+* Concise email writing , Good external presenter , 
+* Start-up experience , Rapid learning capabilities , Self-directed
+
