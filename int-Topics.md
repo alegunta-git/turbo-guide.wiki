@@ -6,14 +6,21 @@
 |               | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
 
+**Computer Sci Subjects**
+* Data Structures and Algorithms
+* Operating Systems(unix Internals) 
+* DBMS 
+* OOAD 
+* DWBI , Data Mining 
+* AI , ML , NLP
+* Stats , Probability
+* Networking
+
 ## DSA 
-* Arrays
-* Strings 
-* ADT Stack 
-* ADT Queue 
+**DSA**
+* Arrays , Strings  , ADT Stack , Queue 
 * Linked Lists - Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
-* Hash Table ( collision mitigation ) 
-* Linked Hash Map
+* Hash Table ( collision mitigation )  , Linked Hash Map
 * Trees ( binary tree , binary search tree , Red Black  , AVL ) ( Trees : Insertion , deletion , traversal) 
 * Traversal (inorder/preorder/postorder) 
 * Tries (prefix-tree searches )
@@ -34,13 +41,26 @@
   * All the prefix-tree searches
   * Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
 
-**Behavioural**
-* 3 Good , 3 Bad ( What you learned , what you will try differently next time)
+**Dev interview Topics**
+* DSA : Whiteboard Coding , O(n) notation 
+* OOAD , Design Patterns (GOF)
+* System Design , High Scalability
+* Coding Guidelines , Pull Request Code review comments 
+* Solve Leetcode problems
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
+* Approach : problem  20-25 min , organize thoughts and figure out solution 
 
-**Approach**
-* code interview problems 20-25 min
-* organize your thoughts and figure out the solution
-* validate w/ interview approach is a good one
+**Top 10 whiteboard problems (algorithmic challenges)**
+* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
+* Depth-first Search , Breadth-first search
+* Using Hash Table for quick lookups
+* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
+* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
+* Using a Heap or Priority Queue to keep track of max/min elements
 
 **Programming Interviews**
 1. Cracking The Coding Interview: 150 Programming Questions And Solutions
@@ -56,6 +76,7 @@
 * discrete math v
 * IIT : dsa narendra garg v ( https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv)
 * pgm - mycoding school , 
+
 
 **Top 20 Coding Patterns**
 * Two Pointers , Fast & Slow Pointers 
@@ -158,7 +179,6 @@
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 
-
 ## Dev
 **Programming Tips**
 * Don't Repeat Yourself (DRY) , Duplication is Evil ,Keep it Simple , Stupid
@@ -166,13 +186,6 @@
 * Remember the axiom: "good coders code, great coders reuse."
 * https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
-**Top 10 whiteboard problems (algorithmic challenges)**
-* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
-* Depth-first Search , Breadth-first search
-* Using Hash Table for quick lookups
-* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
-* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
-* Using a Heap or Priority Queue to keep track of max/min elements
 
 **Dev Essential Skills**
 * Data Structure and Algorithm 
@@ -193,217 +206,3 @@
 * Back End : DB Design ( OLTP/DW) , Query tuning
 * Integration : Cloud  Native Patterns , EAI
 * Devops patterns , SRE , Scalability , Cybersecurity
-
-**Computer Sci Subjects**
-* DSA , Design , OOAD 
-* DBMS , DWBI , Data Mining 
-* AI , ML , NLP
-* OS(unix Internals) , Networking
-* Stats , Probability
-
-**Dev interview Topics**
-* DSA : Whiteboard Coding , O(n) notation 
-* OOAD , Design Patterns (GOF)
-* System Design , High Scalability
-* Coding Guidelines , Pull Request Code review comments 
-* Solve Leetcode problems
-  * Basic (Array20 ,LL10,Tree10 , Str10) 
-  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
-  * Start 10 warm up ,Beginner 20 easy , Med 20 med
-* Interview Pattern (50 min): Multiple rounds ( frame problem , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral :  3 Good , 3 Bad , What have you learned & what will you try differently next time)
-
-
-## PM
-**PM/TPM Role**
-- Experience
-  - Tech stack worked upon (MS.net , Java , Digital , Cloud)
-  - Project Budget size , Responsibilities , Project Delivery , Challenges faced , Team size
-- Budgets
-  - SLT Funds Approval , HeadCount , Projects for Current Year
-  - Finance (Capex and Opex ) , NPV , IRR , 
-  - Project Charter , Business Case , Objectives ,RFP , SOW 
-- Stakeholder management
-  - Positive and Negative Stakeholders , Sponsor
-  - Expectation Management
-- Project management
-  - Cost , Budget (PLanned , actual)
-  - Scope - CR Process , Change Request , Unplanned work / rework ( WIP : Ready - doing - done) 
-  - Estimations , Schedule ,  Project Plans , WBS , Design , Fixed scope prj
-  - Usage of tools JIRA,Planview , MS project ,Excel , Onenote 
-  - Quality (Defects , Reduce bug count )
-- Risk management
-  - Risks , Issues  
-  - Evaluate the Requirements scope , check for completeness , define User stories
-  - How to address Top 5 delivery risks
-  - How to handle the Delivery Risk
-- Governance/Communication
-  - Steering committee - Presentation and How to drive it
-  - Status report for msr wsr , Weekly Status Report , Dashboard 
-  - Know the Metrics and Numbers inside out
-- People management
-  - Work allocation , Team Management ,Team (Form Storm Norm , allocation and release)
-  - conflict resolution , handle multiple priorities
-  - How did you Grow the team & Getting work done through others
-  - People : Skills , competency , Training , onboarding
-- Agile process
-  - Strong foundation of Agile / Scrum / SAFE Methodologies,
-  - Backlog grooming , Velocity , Sprint Planning
-  - Challenges from SDLC to Agile transition , QA testing
-- Devops
-  - CI and CD - Concepts and Tools : Jenkins and Travis
-  - DevOpsPractices
-  - Test Driven Development(TDD) / Behavioral Driven Development (BDD),
-- Others
-  - Cert : PMP exam , PMBOK , Rita PMP
-  - PMP Exam : Integration , Scope , Schedule , Cost , Quality , HR , comms , Risk , Procurement , Stakeholder 
-  - Quality : Control / Run chart , Flow chart , Pareto , Scatter dia ,statistics formulas
-  - Process : CMM , Six Sigma , QMS/SOP documentation 
-  - Knowledge Management , Release management , Best practices , Agile audit ( Quality and metrics analysis )
-  - System Design / Scalability
-  - Microservices / AWS Cloud /Test Automation (Selenium)
-  - Digital Marketing :  G Analytics , G Adwords , FB , Twitter /YT/Pinterest , CPC 
-
-**Job Aids**
-* WSR : Good Deck templates – Mckinsey BCG 
-* Project financials and cost(s) , PM Anti Patterns
-* Reqs : Reqs Patterns , BSA Artifacts  , User Stories , use cases
-* QA : test cases , automation test suite 
-* SCM : Devops patterns  
-* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
-* Coding guidelines  , PR review comments 
-* Back end : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
-
-**TPM Role Expectations**
-- Monitor and handle risks internally , before client team is aware
-- Quantify Issues with numbers/impact , corrective action(s) taken
-- As a TPM , be aware of CI CD , TDD and BDD
-- Ensure the BDD (Front End components) , Resolution of nfr requirements
-
-## Agile
-**Agile** 
-* Release Plan , MVP , MMF 
-* User Story Mapping : Themes - Features - Epics - User Stories - Tasks
-* Grooming : Backlog grooming (Product/Sprint) , User Stories (INVEST/Acceptance Criteria) ,
-* Sprint Rituals : Sprint Planning / Sprint Review /Demo/ Daily Stand up 
-* Sprint Retro : www/wci,Mad Sad Glad , radial graph
-* Information Radiator : Burndown Chart ,  Scrum Board , Story Points ,Capacity, Velocity 
-* Process : Kanban , Lean , LESS ,SAFE  
-* Personas ,Spike , Timeboxing , DoD , DOR ,Dependency , Impediment , Technical Debt  ,TDD , BDD , FDD 
-* Cert exam : CSM Qs, CSPO qs, SAFE Qs , Agile & SAFE glossary
-* JIRA :  basics , jql , admin              
-* Devops :github , maven , jenkins , docker
-
-**Devops Tools**
-* Continuous Integration and Deployment , Martin Fowler Series
-* CICD Cheat sheet , Devops patterns , DASA Cert
-* pipeline : Dev -> Test -> Prod Environment
-* Build : **Maven,Jenkins**
-* **Github** , **Docker** , Kubernetes
-* Code Configuration : Chef , Puppet , **Ansible**
-* Test Automation  : Selenium , Playwright , Katalon
-* **JIRA** , TFS , Junit 
-* Monitoring : Nagios , End to end tracing : New relic
-
-## QA
-**Testing**
-* Test Plan , Test Scenarios  ,
-* Test Cases ( Functional/Negative/Regression )
-* Test Automation : Selenium , Playwright 
-* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
-
-## BSA
-**BSA**
-* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
-* Knowledge of Req patterns , Interfaces , Data modeling
-* Use cases , User Stories , User Guides , Diagrams ,
-* Cert : BABOK
-
-**BSA Qs**
-* Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
-* Change Req , Handle CR , Process modeling
-* Use case framework , Explain Use cases , User stories , How capture functional reqs , 
-* Test Planning/Test Creation / test execution
-
-**RML Patterns**
-* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
-* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
-* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
-* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
-
-**22 Visual models BSA**
-* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* Activity Diagram , Business Domain Model , Scope Model 
-* Data Flow , Data model ,Use Case , UI Wireframe
-* Stakeholder Map , SWOT Analysis 
-* System Architecture , System Context 
-* Evaluation Criteria , Competitive Comparison Matrix
-* Feature Brainstorming Mind Map , Feature Matrix
-* Feature Prioritization and Stakeholder Matrix , Feature Road map 
-* Process Flow ,  Process Improvement Progress Report 
-* Navigation Map , Org Chart , Performance Report 
-
-## PDM 
-**PDM Interview Prep**
-* Core : Lin , gayle , 
-* AMZ behavioral 
-* Product Design Qs , Estimation Qs
-* Case Math , Mental Math , Frameworks ,
-* Case I/w notes , V Cheng ,Case in point 
-* DSA revision 
-* Sys design , SRE , high scalability 
-* PDM i/w cheat sheet 
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc
-
-**PDM Tech Topics**
-1. NP++(Text editor)
-1. HTML CSS
-1. HTTP , JSON , REST API , API Design
-1. SQL
-1. Python code snippets
-1. Chromedev , G Analytics , e-comm tools
-
-**PDM Handson**
-1. Product Roadmap (gi) 
-1. Product Specification (samples)
-1. Amazon Press Release , Amazon FAQ , 6p narrative
-1. UI Patterns , DB models
-1. IA diagram , UX notes , User Persona  , User Journey 
-
-**PDM Agile**
-* UI Patterns ( Web , Mobile , UI Style guide , Material Design)
-* Product Backlog -> Epics , Features -> UserStories , Acceptance Criteria
-* Personas , Empathy Maps , Wireframes , Story Boards , MVP , Prototype ,  Usability Tests / Sketch Low and HiFi 
-
-**Finance modeling**
-* Budgeting , Pricing  and Financial Models
-* Income Statement , Balance Sheet , Cash flow , Annual Report
-* Business Model (Design , Canvas)  ,  Market research 
-* Key Metrics for Growth and Traffic
-
-**PDM Tools**
-* Roadmap , Issue tracking  , Note Book - To Do List
-* Internal Communication,  Knowledge Sharing  , Feedback
-
-**Practical Skills for PDM**
-* Time Management , Prioritization xls , Asking Q's
-* Platform Know-How , Powerpoint , Keynote , Good Deck Templates - Mck BCG
-* Budgeting , Pricing Models
-* Financial Contracts ( Read Balance Sheet , Cashflow) , key metrics ( net margin , ebidta )
-* Product Canvas - User activities , Features , Impact , Stories
-* Product Brochure , Product Vision , Elevator Pitch
-* Newspaper Ad , A/B Testing , Features ( MVP , Kano , Moscow) , Feature tracking
-* svn/github , HTMLCSS JS , Excel , SQL - Data
-* Adobe Photoshop , Illustrator
-* Usability study , UI Wireframes , seo
-* Web scraping, R IDE syntax commands 
-
-**What is valued at Leading S**
-* Understand business, technology, and customers , Mini-CEO mentality
-* Don’t Waffle , Select Messages Clearly – Top 3 items outline
-* Communication : Ability to frame discussions for execs , engineers , Rehearse before speech
-* Email & Blog (clear , active & succinct notes, elements of style)
-* Willingness to take on unspecified product assignment
-* High tolerance for lots of meetings 
-* Concise email writing , Good external presenter , 
-* Start-up experience , Rapid learning capabilities , Self-directed
