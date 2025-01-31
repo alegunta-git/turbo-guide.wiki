@@ -1,5 +1,13 @@
 * **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
 
+**Gurus**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Fin Formulas index](https://financeformulas.net/index.html)
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/module/personalfinance/
+
 **P Finance**
 | E Fund | Insurance        | Debt  | Debt      | Equity                 | others      | Plan            |
 |--------|------------------|-------|-----------|------------------------|-------------|-----------------|
