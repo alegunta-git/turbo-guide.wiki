@@ -18,7 +18,7 @@
 |                  | Minerals and Industry , Ocean ,mountains , Env & Ecology , National and Int Org laws , Reports , Indices , Climate Change |
 | History          | Ancient Medieval , Harappa IVC Buddhism jainism Sangam chola maurya Gupta( eco ,admin cultural) |
 |                  | Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS  |
-| Science and tech | IOT , AI , ML , blockchain , big data ,  biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO           |
+| Sci and tech | IOT , AI , ML , blockchain , big data ,  biotech , Nobel - med , phy ,space tech and defense ,NASA ISRO           |
 
 **Study Aids**
 * 5 years Prev Year  Qs (topic wise) , PYQs  : Keep it as near as possible
