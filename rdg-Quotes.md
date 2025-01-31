@@ -35,6 +35,8 @@
 * Talk does NOT cook rice  , Journey of thousand miles begins with a single step
 - Newton :"If I have seen further, it is by standing on the shoulders of giants."
 * Start somewhere !!! , Start with what you have 
+* Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
+* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
 
 ## Rule of thumb
 * Dont REINVENT WHEEL 
