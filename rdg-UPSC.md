@@ -25,8 +25,7 @@
 * NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , 
 * Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
 * Reports: Eco Survey , ARC Reports , Constitution of India  , vikaspedia , arthapedia
-* Oxford Atlas , Essays Disha 151, 
-* Review Toppers Ans scripts 
+* Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , Master Ans writing
 * News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
 * DAR - SWOT analysis 
 
