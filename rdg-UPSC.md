@@ -32,8 +32,8 @@
 
 ## Prep work 
 * Know Syllabus(80%)->  Memorize syllabus -> Weekly Time table(topics/week)
-* 2024 Prep Plan : ofc sabbatical , Toppers book(71/gamla/Pavneet) , yt shorts(aspirant) ,manuj jindal select videos , amz kindle sme bks
-* Read core books , wiki reading list (daily tracker) , Download marathon session , view at 1.5x speed , yt recommendations SME ,upsc files
+* Prep Plan : sabbatical 2wk, Toppers bk(71/gamla/Pavneet) , yt shrt(aspirant) ,manuj jindal videos , amz kindle sme bks
+* Read core books , wiki list (daily tracker) , Download long vid , view 1.5x , yt recos, upsc files
 * FOMO Dont pile up books , DONT be Information Collector 
 * Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
 * NCERT 3 round reading ,  90days challenge 
