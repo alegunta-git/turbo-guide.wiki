@@ -10,16 +10,15 @@
 | Subject          | Topics                                                                                                                                      |
 |------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
 |                  |                                                                                                                                             |
-| Polity           | Preamble , Rights & Duties , Pres and Gov , Parliament and State leg.re ,federalism , Const bodies(CAG ,ECI , Niti)                         |
-| Economics        | Banking schemes, CRR SLR MPC ,WTO,IMF , World Bank , BoP ,Govt schemes - vision , Sectors of economy - trend , GDP                          |
-| IR               | Organization , Conference, Summits , Reports , APEC                                                                                         |
-| Geo              | National Park , Wild Life reserve, Wetlands , New species , Forest Survey , Pollution                                                       |
-|                  | Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation                                       |
-|                  | Minerals and Industry , Ocean , hills and mountains , Env & Ecology , Geo , National and Intl Org laws , Reports , Indices , Climate Change |
-| History          | Ancient Medieval , Harappa IVC Buddhism jainism Sangam chola maurya Gupta( eco ,admin cultural)                                             |
-|                  | Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS                                                                 |
-| Science and tech | IOT , AI , ML , blockchain , big data , micro organism and biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO            |
-|                  |                                                                                                                                             |
+| Polity           | Preamble , Rights , Pres and Gov , Parliament and State ,federalism , Const (CAG ,ECI , Niti)                         |
+| Economics        | Bank schemes, CRR SLR MPC ,WTO,IMF, World Bank , BoP ,Gov schemes , Sectors of economy - trend , GDP                  |
+| IR               | Organization , Conference, Summits , Reports , APEC   |
+| Geo              | National Park , Wild Life reserve, Wetlands , New species , Forest Survey , Pollution |
+|                  | Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation  |
+|                  | Minerals and Industry , Ocean ,mountains , Env & Ecology , National and Int Org laws , Reports , Indices , Climate Change |
+| History          | Ancient Medieval , Harappa IVC Buddhism jainism Sangam chola maurya Gupta( eco ,admin cultural) |
+|                  | Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS  |
+| Science and tech | IOT , AI , ML , blockchain , big data ,  biotech , Nobel - med , phy , che , space tech and defense ,NASA ISRO           |
 
 **Study Aids**
 * 5 years Prev Year  Qs (topic wise) , PYQs  : Keep it as near as possible
@@ -44,12 +43,10 @@
 * Note making  : Diagrams , mind maps , Flow charts , Tables , Maps reading
 * Notes from The Hindu , **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
 
-## List of Ministries**
-* PMO 
-* Home Affairs (MHA) , External Affairs (MEA)/Defence (MoD)
+## List of Ministries
+* PMO , Home Affairs (MHA) , External Affairs (MEA)/Defence (MoD)
 * Law and Justice , Parliamentary Affairs (MPA)/Panchayati Raj/Minority Affairs
-* Finance (MoF) 
-* Commerce and Industry/Corporate Affairs (MCA) , Consumer Affairs,Micro, Small and Med Ent (MSME)
+* Finance (MoF) , Commerce and Industry/Corporate Affairs (MCA) , Consumer Affairs,Micro, Small and Med Ent (MSME)
 * Jal Shakti (MoWR) ( Water Res, River Dev& Ganga Rejuvenation)
 * Environment, Forest and Climate Change (MoEFCC) 
 * Civil Aviation/Shipping/Railways/ Road Transport and Highways
