@@ -6,7 +6,7 @@
 * GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
 * GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
 
-## Topics
+**Topics**
 | Subject          | Topics                                                                                                                                      |
 |------------------|----------------------------------------------------------------------------------------------------|
 |                  |                                                                                                           |
@@ -19,7 +19,6 @@
 | History          | Ancient Medieval , Harappa IVC Buddhism jainism Sangam chola maurya Gupta( eco ,admin cultural) |
 |                  | Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS  |
 | Sci and tech | IOT , AI , ML , blockchain , big data ,  biotech , Nobel - med , phy ,space tech and defense ,NASA ISRO           |
-
 
 **prep book notes**
 | Paper | Subject           | Notes                                                                             |
@@ -44,7 +43,6 @@
 * co-op banks , functioning , MDGs and SDGs , Niti ayog report SDG , poverty line 
 * why ax not large bank , parameters large bank , auditors/banking related issues , audit of PSUs , 
 
-
 ## Prep work 
 **Study Aids**
 * 5 years Prev Year  Qs (topic wise) , PYQs  : Keep it as near as possible
@@ -54,6 +52,7 @@
 * Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , Master Ans writing
 * News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
 * DAR - SWOT analysis 
+
 **How to**
 * Know Syllabus(80%)->  Memorize syllabus -> Weekly Time table(topics/week)
 * Prep Plan : sabbatical 2wk, Toppers bk(71/gamla/Pavneet) , yt shrt(aspirant) ,manuj jindal videos , amz kindle sme bks
@@ -64,6 +63,7 @@
 * Read 1 Standard book 10 times rather than 10 books only 1 time
 * Book Reading (First rdg) should be casual (2nd rdg) Analyse pyq papers (3rd rdg)highlight key section , note making
 * Correlate syllabus w np reading , TH NP cutouts gs 1 2 3 4 topics , Take notes topic wise rather than date wise
+
 **Notes**
 * Diagrams , mind maps , Flow charts , Tables , Maps reading
 * from The Hindu , **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
