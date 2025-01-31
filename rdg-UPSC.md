@@ -11,7 +11,7 @@
 |------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
 |                  |                                                                                                                                             |
 | Polity           | Preamble , Rights , Pres and Gov , Parliament and State ,federalism , Const (CAG ,ECI , Niti)                         |
-| Economics        | Bank schemes, CRR SLR MPC ,WTO,IMF, World Bank , BoP ,Gov schemes , Sectors of economy - trend , GDP                  |
+| Economics        | Bank schemes, CRR SLR MPC ,WTO,IMF, World Bank , BoP ,Gov schemes , Sectors  trend , GDP                  |
 | IR               | Organization , Conference, Summits , Reports , APEC   |
 | Geo              | National Park , Wild Life reserve, Wetlands , New species , Forest Survey , Pollution |
 |                  | Agriculture - Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation  |
