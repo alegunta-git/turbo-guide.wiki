@@ -1,7 +1,22 @@
+**Read this**
+* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+
+
+**github IMP Sites**
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+* [gh Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [gh grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* https://github.com/karanpratapsingh/system-design
+* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* https://github.com/ByteByteGoHq/system-design-101
+
+
 ## GTD 
 * https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
 * https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
-* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
 
 ## IT
 * https://srinathramakrishnan.wordpress.com/
