@@ -1,78 +1,57 @@
-## seq query types
-* Informational : how , what , who , where , why , guide , tutorial , resource , help , ideas , tips , learn , examples
-* navigational : brand names , name of product , name of service 
-* Investigation : best , top , pricing , review , attribute of product , comparison 
-* txn/shopping : buy , coupon , order , [city] type of store , purchase , cheap , price 
-* Financial : Spending, budget, balance sheets,  ratios, filing,
-* Demography : Census,population, estimates, projections, survey
-* Public Opinion : Sampling, survey, public opinion, polling
-* Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
-* statistics , numbers , data set ,  fast facts , time series analysis
+**g search tips**
+* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
+* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
+* [Tips for Reading Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
 
-## 101
 **Dan IRE Tipsheet 2016**
-* wikipedia , references , talk page , (site:Wikipedia.org domain database ] ,  CATEGORY Wikipedia entries.
-* language domain : domain glossary , domain dictionary 
-* terminology : Define term , ["childhood * obesity"] , cold * treatment 
-* blogs , forums ,conf, best writers domain , reddit site search , social nw , fb ,tw , association , QA sites Stack Excng
-* g books (toc) , g scholar ,ms research ,  Search for syllabi [site:.edu “machine intelligence” ] 
-* [filetype:pdf domain] , papers , gov reports 
-* youtube videos , images -> “electric motor” motorcycle diagram , shopping 
-* [domain tutorial] or [domain seminar] or [domain training] or [domain lesson] or [domain lecture]
+* wikipedia , references , talk page , CATEGORY Wikipedia entries.
+* define term , ["childhood * obesity"] , cold * treatment 
+* domain glossary , domain dictionary 
+* images -> “electric motor” motorcycle diagram ,
 * domain diagram , domain infographic
+* youtube videos 
+* blogs , forums ,conference ,social nw , fb ,tw , association 
+* QA sites Stack Exchange , reddit site search 
+* g books (toc) , best writers domain  ,  
+* g scholar ,ms research , papers , gov reports 
+* [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
+* [domain tutorial/seminar/training/lesson/lecture]
+* g shopping . amz shopping
 
-**SERP**
-* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
-* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
-* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
-* Ads : Google Ads (Paid) , G Shopping  , Apps 
-* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
-* Knowledge Panel :  Container , Reviews , Streaming
-* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
-
-**blog titles**
-* Beginners/Intermediate/Expert guide
+**101 blog titles**
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* 100 most popular cross-platform free software , List of Resources for
 * 101 basics/courses ,Fundamentals  Know 
-* Cheat sheet on / checklist for / top 10 
-* Quick tips / fast facts / Hacks for 
-* hacks for / anatomy of  / practical guide / how i made
+* beginners/Intermediate/Expert guide
 * best advice / worst advice  , recommendations
+* buyers guide / alternatives for / considerations before../ which is better mac or pc
+* cheat sheet on / checklist for / top 10 
+* do you need / should you invest in / history of / 
+* hacks for / anatomy of  / practical guide / how i made
 * how to right way / how to in wrong way / best way / How to __ in X Steps
-* key benefits , pros and cons , questions to ask
-* videos to watch / podcasts to listen / blogs to read
-* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
 * how to solve biggest problem in / habits of / ideas for / mistakes in 
 * how to troubleshoot / reasons marketing campaign is not working 
-* buyers guide / alternatives for / considerations before../ which is better mac or pc
-* Timeline on , statistics on 
-* do you need / should you invest in / history of / 
 * inspirational quotes , predictions about future of  ,  trends about , new in ...
-* 100 most popular cross-platform free software , List of Resources for
+* key benefits , pros and cons , questions to ask
+* quick tips / fast facts / Hacks for 
+* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
+* timeline on , statistics on 
+* videos to watch / podcasts to listen / blogs to read
 
-**Google Images**
-* parts of web page , Anatomy of a Landing Page , cichlid evolution
-* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
-* domain diagram ( planetary gear diagram , "electric motor" motorcycle diagram)
-* bicycle parts , sailing tutorial ,ship sails diagram
-* Sales funnel png , customer relationship management ,  machine intelligence diagram 
-* cat gifs , "wild animals" , Education icon 
-* pizza  intitle:infographic inurl:infographic , gdpr intitle:infographic OR inurl:infographic 
- 
-**Video Search youtube**
-* Youtube : Filters(PL/Viewcount) , Playlists , Shorts , #youtubetipsandtricks 
-* 1940s passenger trains , python programming , short 
-* movies trailers , latest songs , “avatar songs” , songs by creed , parks and recreation episodes 
-* google hacks , this year ,short |  math tricks , long  , paper tricks 
-* startup , channel | learn german , channel
-* startup ideas short/long , playlist / paper tricks , playlist 
-* allintitle : "beautiful places" 
+**keywords**
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [popular keywords](https://www.wordstream.com/popular-keywords)
 
-**Social media search**
-* google search hacks reel , google search hacks instagram
-* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
-* Instagram : site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
-* Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
-* Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+## ddg
+add the commands here
+
+
+
+
+
 
 
 ## ddg
@@ -101,18 +80,6 @@
 * **windows cheatsheet** ,video easy recipes , life quotes
 
 ## Google Search
-**Google sites**
-* G News : Customize Topics , Locations , Sources
-* G Finance
-* G adv : iphone 15 Site: https://www.theverge.com
-* G Maps : travel , buildings , floor plans
-* G Books 
-* G Scholar :  Journals , Patents , Conf Papers 
-* G Patents
-* G Translate :
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
-
 **FILETYPE**
 * filetype:pdf : search cheat sheet , tax forms , technology trend report 2018 ,  consulting case interview ,
 * filetype:xls : checkbook , excel budget template , "super bowl winners" 
@@ -388,27 +355,11 @@ Interview Questions
 * shopping : hawaii , flights ,
 
 ## keywords
-* Keyword + "top 10 resources"/"top resources" 
-* Keyword + "top 10 sites/"top sites" 
-* Keyword + "top 10 websites"/"top websites" 
-* Keyword + "top 10 articles"/ "top articles" 
-* Keyword + "top 10 tools"/"top tools" 
-* Keyword + "top 10 web resources"/"top web resources" 
-* Keyword + "recommended resources"/"suggested resources" 
-* Keyword + "useful resources"/"interesting resources" 
-* Keyword + "favorite resources" 
-* Keyword + "recommended sites"/"suggested sites" 
-* Keyword + "useful sites"/"interesting sites" 
-* Keyword + "useful articles"/"interesting articles" Keyword + "favorite articles" 
-* Keyword + "intitle:resources" 
-* "list of + Keyword + sites" 
-* Keyword + "news"/"industry news" 
-* Keyword + "magazine"/"industry magazine" Keyword + "journal"/"industry journal" Keyword + "whitepapers" 
-* Keyword + "videos" 
-* Keyword + "podcasts" 
-* Keyword + "research" 
-* Keyword + site:.edu 
-* Keyword + site:.info 
+* Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
+* Keyword + "top 10 tools" "favorite resources" "recommended sites" 
+* Keyword + "whitepapers" "videos"  "podcasts"  "research" 
+* "list of + Keyword + sites" ,  Keyword + site:.edu , Keyword + site:.info 
+* Keyword + "intitle:resources" "news"/"industry news" 
 * Keyword + filetype:doc/docx/xls/ppt/pdf 
 * Keyword + inurl:links/resources 
 
@@ -460,3 +411,49 @@ Interview Questions
 * Drawing & sketching tutorials , Music instrument tutorials , Dance tutorials
 
 
+**SERP**
+* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
+* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
+* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
+* Ads : Google Ads (Paid) , G Shopping  , Apps 
+* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
+
+
+**Google Images**
+* parts of web page , Anatomy of a Landing Page , cichlid evolution
+* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
+* domain diagram ( planetary gear diagram , "electric motor" motorcycle diagram)
+* bicycle parts , sailing tutorial ,ship sails diagram
+* Sales funnel png , customer relationship management ,  machine intelligence diagram 
+* cat gifs , "wild animals" , Education icon 
+* pizza  intitle:infographic inurl:infographic , gdpr intitle:infographic OR inurl:infographic 
+ 
+**Video Search youtube**
+* Youtube : Filters(PL/Viewcount) , Playlists , Shorts , #youtubetipsandtricks 
+* 1940s passenger trains , python programming , short 
+* movies trailers , latest songs , “avatar songs” , songs by creed , parks and recreation episodes 
+* google hacks , this year ,short |  math tricks , long  , paper tricks 
+* startup , channel | learn german , channel
+* startup ideas short/long , playlist / paper tricks , playlist 
+* allintitle : "beautiful places" 
+
+**Social media search**
+* google search hacks reel , google search hacks instagram
+* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram : site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
+* Twitter : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* Twitter: shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+
+## seq query types
+* Informational : how , what , who , where , why , guide , tutorial
+, resource , help , ideas , tips , learn , examples
+* navigational : brand names , name of product , name of service 
+* Investigation : best , top , pricing , review , attribute of product , comparison 
+* txn/shopping : buy , coupon , order , [city] type of store , purchase , cheap , price 
+* Financial : Spending, budget, balance sheets,  ratios, filing,
+* Demography : Census,population, estimates, projections, survey
+* Public Opinion : Sampling, survey, public opinion, polling
+* Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
+* statistics , numbers , data set ,  fast facts , time series analysis
