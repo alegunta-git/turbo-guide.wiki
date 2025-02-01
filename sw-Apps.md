@@ -1,20 +1,9 @@
 **IMP**
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [popular keywords](https://www.wordstream.com/popular-keywords)
-* [Popular Keywords | WordStream](https://www.wordstream.com/popular-keywords?camplink=mainfooter)
 
 ## Tips
-* [Tips for Reading Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
-* [36 G search](https://zapier.com/blog/advanced-google-search-tricks/)
-* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
 * [G guide](https://www.googleguide.com/category/query-input/)
-* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
-* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
-* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
 
 **Apple Apps**
 * [culture code things](https://culturedcode.com/things/features/)
