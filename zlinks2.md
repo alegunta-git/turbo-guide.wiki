@@ -4,15 +4,24 @@
 * [youtube](https://www.youtube.com/)
 * [G books](https://books.google.com/)
 * [G Advanced](https://www.google.com/advanced_search)
+* G Adv : iphone 15 Site: https://www.theverge.com
 * [G Scholar](https://scholar.google.com/)
+* G Scholar :  Journals , Patents , Conf Papers 
+* G Patents
 * [Google shopping](https://shopping.google.com/?pli=1)
+* G News : Customize Topics , Locations , Sources
+* G Finance
+* G Maps : travel , buildings , floor plans
+* G Translate :
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
+
 
 **Study**
 * [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 * [NCERT Books](https://ncert.nic.in/textbook.php)
-
 
 **jobs**
 * [naukri](https://www.naukri.com/)
