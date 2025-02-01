@@ -1,3 +1,12 @@
+**SERP**
+* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
+* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
+* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
+* Ads : Google Ads (Paid) , G Shopping  , Apps 
+* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
+
 **g search tips**
 * [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
@@ -110,7 +119,6 @@
 * "average length" elephant
 * Find Text web page Ctrl F
 
-
 **Google Images**
 * introduction to accounting book , machine intelligence diagram
 * parts of web page , Anatomy of a Landing Page , cichlid evolution
@@ -124,13 +132,11 @@
 * tesla - face , tesla coil – images , Tesla , Type : Face , Photo , clip art
 * football field - green color - images ( filter : blue color) ,
 
-
 **Videos**
 * cats - click tabs for videos images , options more menu
 * how to make a pizza , how do i replace my bike chain
 * how to repair flat tyre , how to paint a room
 * Cichlid evolution - check images / yt videos
-
 
 **Filetype**
 * california condor filetype:pdf
@@ -196,12 +202,9 @@
 
 **Social media search**
 * google search hacks reel , google search hacks instagram
-* Pinterest 
-* Infographics  , paris france , architecture , historical photos , art nouveau 
-* Instagram 
-* site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
-* Twitter 
-* Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram :  site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
+* Twitter  : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
 * shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
 
 **seo queries**
@@ -237,139 +240,83 @@
 * photos professionally printed on canvas , “solar powered air conditioner,”  
 
 **Shopping**
-* google pixel 3 review
-* macbook pro store:amazon.com 
+* google pixel 3 review , apple source :times of india , macbook pro store:amazon.com 
 * laptop rs30000..40000 ,intitle:2022 laptops for students  
 * lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
-* apple source :times of india
 * ifb customer service number , (best | worst) office suite
 
 **Trip planner**
-* Add "destination" or "vacation" (such as "Europe" or "Bangkok") , itineraries, weather reports, 
-* airfare and hotel price  comparisons , "best family vacations" , things to do in london ,
-* paris destination guide filetype:pdf
-* new york map  ,  newyork  population , newyork weather
-* distance from Seattle to Taipei |  trains |  flights , flight top things to do in london ,
+* paris destination guide filetype:pdf , itineraries, weather reports
+* Add "destination" or "vacation" (such as "Europe" or "Bangkok") ,  
+* "best family vacations" , things to do in london ,  top things to do in london 
+* airfare and hotel price  comparisons ,vacation package "usa"  discount or deal -cruise
+* new york map  ,  newyork  population , newyork weather , newyork sunrise
 * chicago attractions  , Chicago events , Chicago hotels ,
-* restaurants near me  , food joints <pin code>
-* italian restaurant near mumbai
-* hello in abc lang , sunrise place today , festivals <year>
-* vacation package "usa"  discount or deal -cruise
+* distance from Seattle to Taipei (distance , trains , flights)
+* restaurants near me  , food joints <pin code> , italian restaurant near abc 
+* hello in abc lang , festivals <year>
 
-**Job Search LI Hash tags**
+**JS and Hashtags**
 * #jobs    #recruitment   #hiring   #careers  #itpm
-* abc jobs site:glassdoor.com
-* developer profile summary examples linkedin 
 * site:linkedin.com "founder we're hiring"
 * site:docs.google.com/spreadsheets intitle:startups
+* top companies to work for in 2022  
 
 **Xray search queries**
 * "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
-* abc jobs site:glassdoor.com
-* top companies to work for in 2022  
-* resume tips intext:summary , resume phone twitter
+* resume tips intext:summary , abc jobs site:glassdoor.com
+* developer profile summary examples linkedin 
 
-**Interview Questions	**
+**Interview Questions**
 * site:glassdoor.com Java Developer interview questions 
 * oracle sql queries OR Examples for interviews
 
 ## SDLC 
-* payroll processing features ,wireframe tutorial
-* Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
+**BSA**
+* wireframe tutorial , java ui , customer registration form 
+* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
+* meta data/web service example , mainframe systems screen
+* payroll processing features , Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
 * mobile banking , mobile banking products , oss
 * healthcare regulations in us
-* aml comliance / aml system requirements /aml functionality /aml transaction monitoring 
-* anti fraud system for banks , anti money laundering ,credit appraisal
-* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
-* customer registration form ,  java ui , 
-* meta data/web service example , mainframe systems screen
+* anti fraud system for banks ,  ,credit appraisal
+* anti money laundering ,aml system requirements , aml functionality , aml transaction monitoring , aml comliance
 
-## Dev
 **Dev SME**
-* Java tutorial (not learn Java) , Try Java course 
-* Cyber security jobs LinkedIn , Check JD -> Search ethical hacking course udemy , check out syllabus 
-* <domain> YouTube videos , courseera , 
-* Intitle: cross site scripting
-* Indexof hacking books , * Computer networking pdf , * Cross site scripting pdf owasp 
+* Java tutorial (not learn Java) , Try Java course , YouTube videos , courseera , 
+* Cyber security jobs LinkedIn -> Check JD -> Search ethical hacking course udemy , check out syllabus 
+* Intitle: cross site scripting , Indexof hacking books , Computer networking pdf , Cross site scripting pdf owasp 
 * Python decorators site: stackoverflow.com
 * Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
 * frontend conferences location:DE
 
 **Site**
-* site:Stackoverflow.com errors in stencil.js
-* site:fireship.io react hooks , 
-* site:developer.mozilla.org  closure javascript
-* related:github.com , nginx.com 
-* site:livecodestream.dev machine learning
-* site:makeuseof.com python
+* site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
+* related:github.com , site:livecodestream.dev machine learning
 
 **Src code** 	
-* linux command line history examples - Google Search
-* bash examples OR programs - Google Search
-* filetype:ppt algorithms
+* linux command line history examples - Google Search , bash examples OR programs - Google Search
+* filetype:ppt algorithms 
 * hello world program filetype:py
 * filetype:py regression site:github.com
 * vuejs cheat sheet filetype:pdf
 
-**Operator**
+**Tutorials**	
+* **javascript course for beginners udemy**
+* react hooks after 2020 , most starred github project after:2018 before:2019
 * vim editor * and replace examples ( “vim editor find|search )
 * Angular or React , data binding syntax -angularjs
-* "css center a div"
-* how to do * in python
-* #100daysofcode
-
-**Tutorials**	
-* "ember.js tutorials"
-* Define inheritance in oops
-* javascript courses for beginners udemy
+* "css center a div" , how to do * in python  , #100daysofcode
+* "ember.js tutorials" ,  Define inheritance in oops
 * frontend conferences location:DE
-
-**Guide**	
-* "guide to install php5 from source" - Google Search
+* "guide to install php5 from source" - Google Search (~tutorial searches for keywords: guide, manual, reference)
 * nagios ~tutorial  (or)  debian installation ~tutorial  
-* ~tutorial searches for keywords: guide, manual, reference etc.
 * “How to install drivers in Ubuntu?” instead of “Troubleshoot driver problems Ubuntu.”
-
-**intitle**	
-* intitle:learn regular expression regex , related:nginx.com
+* intitle:learn regular expression regex 
 * inurl:unspalsh.com "keyboard" , allurl:javascript patterns
-* react hooks after 2020 , most starred github project after:2018 before:2019
 
-
-**SERP**
-* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
-* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
-* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
-* Ads : Google Ads (Paid) , G Shopping  , Apps 
-* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
-* Knowledge Panel :  Container , Reviews , Streaming
-* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
 
 ## Youtube
-**Youtube Tips**
-- YT ads - Use brave browser
-- Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) ,
-- hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider
-- play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen
-- dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
-- trending , adv search (filters) , official cards , search glass , mic , explore yt ,
-- Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
-- Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
-- Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
-
-**YT Topics**
-- Trending , Recently uploaded , World or Local News , Game shows
-- Indian soap operas , Pakistani dramas
-- Music , Game Shows , Sitcomes , Hindi cinema ,  Web series  , Dramedy
-- Trailer and Movie Reactions , Motivational & Inspirational Videos , Comedy , Seminars
-- **Review ,** Food & Restaurant , Car & bike News/Reviews Book Review , Top X Lists
-- Tech & Gadget , Unboxing , H2 create Videos
-- Gardening , Pets&animals , DIY Crafts, Dance , Music instrument   Makeup , Beauty ,
-- Cooking , Kitchen Hacks ,  Lifestyle Adv , Fashion & Style Tips , Life Hacks ,
-- Helpful Software & Apps , City Tours , Travel Vlogging
-- Health , Fitness Tips , Sports , Yoga,
-- Mutual funds , Stocks , Financial independence
-
 **Webseries**
 * Action ,  Adventure  ,  Animated  ,  Anthology  ,   Asian 
 * Childrens / Tweens ,   Crime , Horror fiction , Sci Fi 
@@ -378,16 +325,37 @@
 * Prison ,  Romance  ,,  Science  ,  Superhero 
 * Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy 
 
+**YT Topics**
+* Beauty ,  Fashion & Style Tips  ,  Financial independence
+* Fitness Tips ,  H2 create Videos ,  Kitchen Hacks  ,  Life Hacks 
+* Music instrument   Makeup ,  Pets&animals 
+* Seminars ,  Sports  ,  Stocks  ,   Top X Lists ,  Travel Vlogging
+* Dramedy , Food & Restaurant  , Game Shows  , Gardening 
+* Health , Helpful Software & Apps  , Hindi cinema  Indian soap operas 
+* Lifestyle Adv  , Motivational & Inspirational Videos  , Music 
+* Mutual funds ,  Pakistani dramas , Recently uploaded  , Review 
+* Sitcomes , Tech & Gadget  , Trailer and Movie Reactions 
+* Trending , Web series   , World or Local News 
+
 **Youtube Niche Ideas**
-* World or Local News , Trailer and Movie Reactions , 
+* City Tours  , Cooking Videos  , Comedy , DIY Crafts  , Dance tutorials
+* Digital Marketing & Blogging  , Educational channel  , Fashion & Style Tips 
+* Gaming Videos , Gardening Tips & Tricks , Haircare & Hairstyle Ideas 
+* Kitchen Hacks  , Music instrument tutorials   , Pets & animals 
+* Tech & Gadget Reviews  ,  Top X Lists  ,  Trailer and Movie Reactions 
+* Yoga , Car & bike News/Reviews Book Review  , Drawing & sketching tutorials 
+* Food & Restaurant Reviews , Helpful Software & Apps  , How to Create Videos 
+* Life Hacks , Makeup & Beauty Health & Fitness Tips  , 
 * Motivational & Inspirational Videos . Lifestyle Advice
-* Unboxing , Tech & Gadget Reviews , Top X Lists , 
-* Helpful Software & Apps , Digital Marketing & Blogging ,
-* How to Create Videos , Educational channel , 
-* Car & bike News/Reviews Book Review , Gaming Videos , Comedy
-* Sports , Fashion & Style Tips , Haircare & Hairstyle Ideas , 
-* Makeup & Beauty Health & Fitness Tips , Yoga , Pets & animals , 
-* Travel Vlogging , City Tours Cooking Videos , 
-* Food & Restaurant Reviews , Gardening Tips & Tricks
-* Life Hacks , Kitchen Hacks , DIY Crafts ,Viral Challenges ,
-* Drawing & sketching tutorials , Music instrument tutorials , Dance tutorials
+* Sports  , Travel Vlogging  , Unboxing   ,  Viral Challenges  , World or Local News 
+
+**Youtube menu**
+- YT ads - Use brave browser
+- Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
+- trending , adv search (filters) , official cards , search glass , mic , explore yt ,
+- Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) ,
+- hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider
+- play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen
+- dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
+- Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
+- Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
