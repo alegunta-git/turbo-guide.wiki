@@ -9,6 +9,7 @@
 - **Engineer:use notepad(text) file to track ALL uid , mf investments**
 - Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
 - Maintain a text file/wiki learning/shortcuts/ tips and to dos for key technologies
+- [Never memorize something that you can look up Einstein](https://level88coaching.wordpress.com/2009/09/04/do-you-know-your-own-phone-numbernever-memorize-something-that-you-can-look-up-einstein/)
 
 **PM**
 - Read FLASH REPORT (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
