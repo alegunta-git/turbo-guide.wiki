@@ -1,3 +1,12 @@
+**yt SME playlist**
+* [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
+* [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
+* [yt pl DanGaletta](https://www.youtube.com/@DanGalletta/playlists)
+* [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
+* [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+* VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
+
 **hacks consultant**
 * [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
 * [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
