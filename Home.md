@@ -10,8 +10,13 @@ Welcome to the turbo-guide wiki!
 **Press release**
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+
+**Amazon PR**
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **search**
 * reddit , quora , twitter , wikipedia
@@ -26,15 +31,11 @@ Welcome to the turbo-guide wiki!
 * [Amz IND](https://www.amazon.in/)
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **tools**
 * [table-magic](https://stevecat.net/table-magic/#)
 * [csv to column](https://convert.town/comma-separated-list-to-column)
 * [image to text](https://www.onlineocr.net/)
-* [textise](https://www.textise.net/)
 * [alt sw](https://alternative.me/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
