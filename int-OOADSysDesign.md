@@ -94,3 +94,16 @@
 * [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+**System Design Links**
+* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
+* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
+* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [Latency numbers](https://gist.github.com/jboner/2841832)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
