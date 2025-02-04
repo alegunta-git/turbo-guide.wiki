@@ -1,3 +1,15 @@
+**github SysDesign**
+* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
+* https://github.com/karanpratapsingh/system-design
+* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* https://github.com/ByteByteGoHq/system-design-101
+**github OOAD**
+* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+**github Algorithms**
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+
+
 **Focus areas**
 | PM            | Reqs         | Design             | Coding        | QA              | SCM    |
 |---------------|--------------|--------------------|---------------|-----------------|--------|
