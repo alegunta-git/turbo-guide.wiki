@@ -4,20 +4,6 @@
 * https://www.slideshare.net/slideshow/giving-presentations-to-senior-managers/2707336
 * https://randsinrepose.com/archives/
 
-**Testing**
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-* [artoftesting ecomm](https://artoftesting.com/ecommerce)bsa
-* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* [onecore Test case Archives](https://onecore.net/archives)
-
-**bsa Links**
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [blog aotstudios](https://aoteastudios.com/blog/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
-* [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
 
 
 **PM Qs**
@@ -272,43 +258,7 @@
 * **JIRA** , TFS , Junit 
 * Monitoring : Nagios , End to end tracing : New relic
 
-## QA
-**Testing**
-* Test Plan , Test Scenarios  ,
-* Test Cases ( Functional/Negative/Regression )
-* Test Automation : Selenium , Playwright 
-* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
 
-## BSA
-**BSA**
-* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
-* Knowledge of Req patterns , Interfaces , Data modeling
-* Use cases , User Stories , User Guides , Diagrams ,
-* Cert : BABOK
-
-**BSA Qs**
-* Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
-* Change Req , Handle CR , Process modeling
-* Use case framework , Explain Use cases , User stories , How capture functional reqs , 
-* Test Planning/Test Creation / test execution
-
-**RML Patterns**
-* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
-* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
-* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
-* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
-
-**22 Visual models BSA**
-* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
-* Activity Diagram , Business Domain Model , Scope Model 
-* Data Flow , Data model ,Use Case , UI Wireframe
-* Stakeholder Map , SWOT Analysis 
-* System Architecture , System Context 
-* Evaluation Criteria , Competitive Comparison Matrix
-* Feature Brainstorming Mind Map , Feature Matrix
-* Feature Prioritization and Stakeholder Matrix , Feature Road map 
-* Process Flow ,  Process Improvement Progress Report 
-* Navigation Map , Org Chart , Performance Report 
 
 
 
