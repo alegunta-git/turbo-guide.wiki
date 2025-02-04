@@ -43,31 +43,6 @@
 * co-op banks , functioning , MDGs and SDGs , Niti ayog report SDG , poverty line 
 * why ax not large bank , parameters large bank , auditors/banking related issues , audit of PSUs , 
 
-## Prep work 
-**Study Aids**
-* 5 years Prev Year  Qs (topic wise) , PYQs  : Keep it as near as possible
-* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , 
-* Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
-* Reports: Eco Survey , ARC Reports , Constitution of India  , vikaspedia , arthapedia
-* Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , Master Ans writing
-* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
-* DAR - SWOT analysis 
-
-**How to**
-* Know Syllabus(80%)->  Memorize syllabus -> Weekly Time table(topics/week)
-* Prep Plan : sabbatical 2wk, Toppers bk(71/gamla/Pavneet) , yt shrt(aspirant) ,manuj jindal videos , amz kindle sme bks
-* Read core books , wiki list (daily tracker) , Download long vid , view 1.5x , yt recos, upsc files
-* FOMO Dont pile up books , DONT be Information Collector 
-* Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
-* NCERT 3 round reading ,  90days challenge 
-* Read 1 Standard book 10 times rather than 10 books only 1 time
-* Book Reading (First rdg) should be casual (2nd rdg) Analyse pyq papers (3rd rdg)highlight key section , note making
-* Correlate syllabus w np reading , TH NP cutouts gs 1 2 3 4 topics , Take notes topic wise rather than date wise
-
-**Notes**
-* Diagrams , mind maps , Flow charts , Tables , Maps reading
-* from The Hindu , **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
-
 ## List of Ministries
 * PMO , Home Affairs (MHA) , External Affairs (MEA)/Defence (MoD)
 * Law and Justice , Parliamentary Affairs (MPA)/Panchayati Raj/Minority Affairs
@@ -119,3 +94,95 @@
 * [yt IR2](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
 * [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
 * [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
+
+
+## Subjects
+**pyq**
+* https://www.upscprep.com/plans/
+* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+
+**Reports**
+* [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
+* [ARC reports*](https://darpg.gov.in/arc-reports)
+* [Economic survey](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [Polity - PRS](https://prsindia.org/)
+* [law commission of india](https://lawcommissionofindia.nic.in/)
+
+**Economics**
+* [economics mind map](https://igcseaid.com/mind-maps/economics-0455/)
+* [vikaspedia](https://vikaspedia.in/InDG)
+* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
+
+**Geography**
+* [asia maps](https://www.infoplease.com/atlas/asia)
+
+
+**Current Affairs**
+* [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
+* [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
+* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
+* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
+
+## Toppers
+**Notes**
+* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
+* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
+* [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
+
+
+**Topppers blogs**
+* https://abhijeetsinhaupsc.wordpress.com/2018/06/01/making-notes
+* https://anudeepdurishetty.in/category/essay/
+* https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan/
+* https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan-2/
+* https://abhijeetsinhaupsc.wordpress.com/2018/05/21/economics-strategy/
+* https://anubhokar.wordpress.com/2018/06/06/sociology-strategy-anu-kumari/
+* https://englishagastya.home.blog/interview-daf/
+* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [Sociology notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
+
+
+## Prep work 
+**Study Aids**
+* 5 years Prev Year  Qs (topic wise) , PYQs  : Keep it as near as possible
+* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , 
+* Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
+* Reports: Eco Survey , ARC Reports , Constitution of India  , vikaspedia , arthapedia
+* Oxford Atlas , Essays Disha 151, Review Toppers Ans scripts , Master Ans writing
+* News : The Hindu Editorial  Analysis (2)  , PIB Press releases , vision ias current affairs
+* DAR - SWOT analysis 
+
+**How to**
+* Know Syllabus(80%)->  Memorize syllabus -> Weekly Time table(topics/week)
+* Prep Plan : sabbatical 2wk, Toppers bk(71/gamla/Pavneet) , yt shrt(aspirant) ,manuj jindal videos , amz kindle sme bks
+* Read core books , wiki list (daily tracker) , Download long vid , view 1.5x , yt recos, upsc files
+* FOMO Dont pile up books , DONT be Information Collector 
+* Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
+* NCERT 3 round reading ,  90days challenge 
+* Read 1 Standard book 10 times rather than 10 books only 1 time
+* Book Reading (First rdg) should be casual (2nd rdg) Analyse pyq papers (3rd rdg)highlight key section , note making
+* Correlate syllabus w np reading , TH NP cutouts gs 1 2 3 4 topics , Take notes topic wise rather than date wise
+
+**Notes**
+* Diagrams , mind maps , Flow charts , Tables , Maps reading
+* from The Hindu , **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
+
+## Reference
+**Read the hindu**
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* https://iasabhiyan.in/33122-2/
+* https://compass.rauias.com/blog/how-read-the-hindu-newspaper-upsc/
+* https://iasbaba.com/how-to-read-the-hindu/
+
+**books**
+* [git upsc](https://github.com/utsingh/upsc)
+* [clear ias books](https://www.clearias.com/ias-books/)
+* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
+* [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
+* [upsc med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
+* [IAS Study Material](https://www.clearias.com/ias-study-materials/)
+* [unacademy upsc cse](https://unacademy.com/goal/upsc-civil-services-examination-ias-preparation/KSCGY#about-exam)
+
