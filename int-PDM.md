@@ -1,27 +1,4 @@
 
-## Basics
-**Unix**
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-* taoup : http://www.catb.org/esr/writings/taoup/html/
-
-**Python**
-* Python code snippets
-* [pydocs](https://docs.python.org/3/tutorial/index.html)
-
-**Dev tips**
-* https://cheatography.com/
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Google dev SG](https://developers.google.com/style)
-
-## Front End 
-**html css**
-* https://htmlcheatsheet.com/
-* https://htmlcheatsheet.com/js/
-* https://htmlcheatsheet.com/css/
-* https://schoolsofweb.com/category/html-for-beginners/
-
 **Chromedev**
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
@@ -30,15 +7,8 @@
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 
 
-**Web design**
-* [web style guide](https://webstyleguide.com/wsg3/index.html)
-* [web design guidelines](https://designsystem.digital.gov/)
-* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
-* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
-* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
+
 * Magento User guide 
-* https://www.sitesaga.com/types-of-websites/
 
 **UI**
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
@@ -63,35 +33,6 @@
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 * https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
-
-**SQL**
-* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)*
-* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
-* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
-* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-
-
-**YT links PDM tech**
-* [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
-* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
-* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [rest api sudoku](https://www.youtube.com/playlist?list=PLTCrU9sGybupzS5-3iYTsYUI1emBDKdHu)
-* [postman api](https://www.youtube.com/watch?v=CLG0ha_a0q8)
-* [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
-* yt chromedevtools : https://www.youtube.com/watch?v=oIrDcE4tG5A&list=WL&index=3&pp=gAQBiAQB
-* xls to chrome bookmarks : https://www.youtube.com/shorts/UAfqIbwiXjo
 
 
 ## IT Service Domain
@@ -144,11 +85,6 @@
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
 * [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
-## Mobile
-**Mobile(IOS/Android)**
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-
 
 ## AWS
 * [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
@@ -156,7 +92,6 @@
 * [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 * [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-
 
 
 ## API
@@ -192,69 +127,4 @@
 * [Stripe API](https://stripe.com/docs/api/customers)
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
-
-## PDM 
-**PDM Interview Prep**
-* Core : Lin , gayle , 
-* AMZ behavioral 
-* Product Design Qs , Estimation Qs
-* Case Math , Mental Math , Frameworks ,
-* Case I/w notes , V Cheng ,Case in point 
-* DSA revision 
-* Sys design , SRE , high scalability 
-* PDM i/w cheat sheet 
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc
-
-**PDM Tech Topics**
-1. NP++(Text editor)
-1. HTML CSS
-1. HTTP , JSON , REST API , API Design
-1. SQL
-1. Python code snippets
-1. Chromedev , G Analytics , e-comm tools
-
-**PDM Handson**
-1. Product Roadmap (gi) 
-1. Product Specification (samples)
-1. Amazon Press Release , Amazon FAQ , 6p narrative
-1. UI Patterns , DB models
-1. IA diagram , UX notes , User Persona  , User Journey 
-
-**PDM Agile**
-* UI Patterns ( Web , Mobile , UI Style guide , Material Design)
-* Product Backlog -> Epics , Features -> UserStories , Acceptance Criteria
-* Personas , Empathy Maps , Wireframes , Story Boards , MVP , Prototype ,  Usability Tests / Sketch Low and HiFi 
-
-**Finance modeling**
-* Budgeting , Pricing  and Financial Models
-* Income Statement , Balance Sheet , Cash flow , Annual Report
-* Business Model (Design , Canvas)  ,  Market research 
-* Key Metrics for Growth and Traffic
-
-**PDM Tools**
-* Roadmap , Issue tracking  , Note Book - To Do List
-* Internal Communication,  Knowledge Sharing  , Feedback
-
-**Practical Skills for PDM**
-* Time Management , Prioritization xls , Asking Q's
-* Platform Know-How , Powerpoint , Keynote , Good Deck Templates - Mck BCG
-* Budgeting , Pricing Models
-* Financial Contracts ( Read Balance Sheet , Cashflow) , key metrics ( net margin , ebidta )
-* Product Canvas - User activities , Features , Impact , Stories
-* Product Brochure , Product Vision , Elevator Pitch
-* Newspaper Ad , A/B Testing , Features ( MVP , Kano , Moscow) , Feature tracking
-* svn/github , HTMLCSS JS , Excel , SQL - Data
-* Adobe Photoshop , Illustrator
-* Usability study , UI Wireframes , seo
-* Web scraping, R IDE syntax commands 
-
-**What is valued at Leading S**
-* Understand business, technology, and customers , Mini-CEO mentality
-* Don’t Waffle , Select Messages Clearly – Top 3 items outline
-* Communication : Ability to frame discussions for execs , engineers , Rehearse before speech
-* Email & Blog (clear , active & succinct notes, elements of style)
-* Willingness to take on unspecified product assignment
-* High tolerance for lots of meetings 
-* Concise email writing , Good external presenter , 
-* Start-up experience , Rapid learning capabilities , Self-directed
 
