@@ -116,3 +116,52 @@
 * Concise email writing , Good external presenter , 
 * Start-up experience , Rapid learning capabilities , Self-directed
 
+## IT Service Domain
+* BFSI , Insurance 
+* Healthcare 
+* Telecom
+* Manufacturing , FMCG , Supply Chain , Retail 
+* Travel , Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education , Consumer Govt 
+* CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
+* medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
+
+## Product Domain
+* Search : Google , Bing , Baidu 
+* Social : Facebook , WhatsApp , Twitter , Linkedin
+* e-Commerce : Amazon , Taobao , eBay , PayPal , Craiglist . Alibaba
+* Video : Youtube,Vimeo
+* Photo : Instagram, pinterest
+* IM : Whatsapp
+* News : Reddit,CNN,BBC
+* Movies : IMDB , Netflix , Imgur
+* Portal : Yahoo , MSN , Wordpress , Blogspot 
+* QA : Wikipedia, Quora , Stackoverflow
+* Software : Apple , Microsoft , Oracle , Github
+* AI ML
+* Data Science
+* Generative AI
+* NLP
+* Big Data
+* Computer Vision
+
+**Information Retrieval** 
+* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
+* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
+* [Intro Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
+* [GSearch](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
+
+**Machine learning**
+* [IMP google machine learing](https://developers.google.com/machine-learning)
+* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+
+**Data Science**
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+
