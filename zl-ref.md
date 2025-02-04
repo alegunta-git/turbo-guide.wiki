@@ -13,8 +13,6 @@
 * G Finance
 * G Maps : travel , buildings , floor plans
 * G Translate :
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
 
 
 **Study**
