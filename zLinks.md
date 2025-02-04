@@ -100,6 +100,13 @@
 * [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
+**Syllabus**
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
+* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
+
 
 
 
