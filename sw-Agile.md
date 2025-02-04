@@ -149,3 +149,4 @@
 * [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
 * https://www.slideshare.net/slideshow/giving-presentations-to-senior-managers/2707336
 * https://randsinrepose.com/archives/
+* https://engineeringbolt.com/tech/meta-facebook-engineering-manager-checklist-maximizing-efficiency-and-productivity/
