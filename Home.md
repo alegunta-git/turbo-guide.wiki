@@ -5,6 +5,7 @@ Welcome to the turbo-guide wiki!
 * [Mausam](https://mausam.imd.gov.in)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * [table-magic](https://stevecat.net/table-magic/#)
+* https://github.com/alegunta-git/turbo-guide/wiki/zLinks
 
 **Press release**
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
