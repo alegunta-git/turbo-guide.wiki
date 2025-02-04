@@ -14,15 +14,13 @@
 **charts**
 * [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
 
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-
-
 ## PDM
 **PDM Interview**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
 * [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
 * [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 
 **PDM Interview Prep**
 * Core : Lin , gayle , 
