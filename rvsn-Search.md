@@ -380,3 +380,9 @@
 - dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
 - Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
 - Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
+
+## yt 
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
+
+
