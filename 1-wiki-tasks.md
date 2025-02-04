@@ -1,14 +1,16 @@
+**todos**
+* mv upsc yt links
+* sb ddg notes
+* add tvm fin pbm
 
-
-
+**scrub this**
 !so stackoverflow , stackexchange !sx tuple object is not callable ,  !sx java pointers 
-
-Amazon Books !books the ascent of money ,  Kindle !kindle the ascent of money 
 !a books  , !a iPhone 15 cases (Amazon USA)
 !ain  ( Amazon india)
 !acro rss 
 !bang (bangs),  !blogspot  Blogspot
-
+!books the ascent of money ( amz books 
+!kindle the ascent of money (kindle)
 , Slideshare !slideshare , !howtogeek windows 10 , !makeuseof Windows 10 , !gfaqs Ace Attorney
 Dictionaries : , !t amazing thesaurus, !u chipmunking , !ox grammar (oxford dictionary)
 Facebook !fb facebook , Twitter(!tw) 
@@ -27,3 +29,4 @@ Yelp !yelp , EBAY !e , Etsy !etsy  , Flipkart !fk
 Youtube : !yt dennis ritchie  , !yt cat videos , Wikipedia Search  : !w linux  , !w pizza , !gh github
 best hero in mission impossible !g !w !imdb , !hno hackernoon , !techradar 
 google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
+
