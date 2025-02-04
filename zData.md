@@ -1,50 +1,4 @@
-## Google
-* [bing](https://www.bing.com/)
-* [G Images](https://images.google.com/)
-* [youtube](https://www.youtube.com/)
-* [G books](https://books.google.com/)
-* [G Advanced](https://www.google.com/advanced_search)
-* G Adv : iphone 15 Site: https://www.theverge.com
-* [G Scholar](https://scholar.google.com/)
-* G Scholar :  Journals , Patents , Conf Papers 
-* G Patents
-* [Google shopping](https://shopping.google.com/?pli=1)
-* G News : Customize Topics , Locations , Sources
-* G Finance
-* G Maps : travel , buildings , floor plans
-* G Translate :
-
-
-**Study**
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-* [NCERT Books](https://ncert.nic.in/textbook.php)
-
-**jobs**
-* [naukri](https://www.naukri.com/)
-* [linkedin](https://www.linkedin.com/login)
-* [it jobs](https://www.itjobswatch.co.uk/)
-
-**utils**
-* https://www.croma.com/
-* [gov voter](https://electoralsearch.eci.gov.in/)
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-
-**Newspaper**
-* [The Indian Express](https://indianexpress.com/)
-* [IE explained](https://indianexpress.com/section/explained/)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 ## Study
-**MOOC**
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-
-
 **Language**
 * https://www.learnsanskrit.org/guide/
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
@@ -76,9 +30,6 @@
 * [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
 * [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
 * [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-
-
-
 
 **Note taking**
 * Notetaking : Mindmap , outline 
@@ -112,43 +63,6 @@
 * https://www.scribd.com/document/318490609/Micro-Schedule
 * https://www.vidyalankar.org/iitjee/recommended-books
 * https://mystudycart.com/best-books-for-iit-jee-preparation
-
-
-
-## Books
-**book Summaries**
-* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [billg review](https://grokable.com/2003/04/post-billg-review/)
-* https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
-* https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
-* https://srinathramakrishnan.wordpress.com/
-* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
-* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
-* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
-
-**Suggested reading**
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [70 dev books](https://learntocodewith.me/posts/programming-books/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [bk Investing](https://groww.in/blog/best-books-investing)
-* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-
-## Book download
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
-* [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
-* [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
-* [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
-* [OS](https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf)
-* https://github.com/tdonker/REST-API-books
-* http://github.com/vhf/free-programming-books
-* https://www.freegurukul.org/blog/vedamulu-pdf/
-
 
 **yt links** 
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
