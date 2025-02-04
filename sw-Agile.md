@@ -147,3 +147,5 @@
 * [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
 * [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
 * [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
+* https://www.slideshare.net/slideshow/giving-presentations-to-senior-managers/2707336
+* https://randsinrepose.com/archives/
