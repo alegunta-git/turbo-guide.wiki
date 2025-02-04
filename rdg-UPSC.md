@@ -102,7 +102,6 @@
 * [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt upsc diagrams](https://www.youtube.com/watch?v=KE9V-GejTGE)
 * [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
 * [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
 * [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
