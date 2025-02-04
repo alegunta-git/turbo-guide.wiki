@@ -10,13 +10,8 @@ Welcome to the turbo-guide wiki!
 **Press release**
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-
-**Amazon PR**
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
 
 **search**
 * reddit , quora , twitter , wikipedia
