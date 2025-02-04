@@ -4,8 +4,6 @@
 **Unix**
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * taoup : http://www.catb.org/esr/writings/taoup/html/
-
-**c**
 * https://colorcomputerarchive.com/repo/Documents/Books/The%20C%20Programming%20Language%20%28Kernighan%20Ritchie%29.pdf
 
 **Python**
