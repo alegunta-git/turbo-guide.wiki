@@ -49,3 +49,5 @@ Welcome to the turbo-guide wiki!
 | Agile CSM                |                |                                | *Core subjects*       |
 |                          |                |                                | Int Qs                |
 
+**wiki todos**
+* fin: add tvm fin pbm
