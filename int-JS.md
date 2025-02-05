@@ -3,9 +3,7 @@
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
 * [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [A former Microsoft product manager shares the résumé that helped him land the job | Business Insider India](https://www.businessinsider.in/careers/news/a-former-microsoft-product-manager-shares-the-rsum-that-helped-him-land-the-job/articleshow/112018727.cms)
 * [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
 * [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
 * [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
@@ -22,6 +20,10 @@
 * [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
 * [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
 * [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
+
+**cv**
+* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
+* https://mgoyal.com/
 
 
 ## Skills
