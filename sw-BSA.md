@@ -1,3 +1,13 @@
+**Glossary**
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+* [api glossary](https://rapidapi.com/blog/api-glossary/)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* [SAFE Features](https://scaledagileframework.com/features-and-capabilities/)
+
 ## QA
 **Testing skills**
 * Test Plan , Test Scenarios  ,
@@ -10,12 +20,6 @@
 * [artoftesting ecomm](https://artoftesting.com/ecommerce)
 * [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
 * [onecore Test case Archives](https://onecore.net/archives)
-
-**Amazon PR**
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 
 ## BSA
