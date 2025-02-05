@@ -70,6 +70,10 @@
 * [Firefox Search bar ](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=5)
 * [yt vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+* [Basic browsing | Firefox Help](https://support.mozilla.org/en-US/products/firefox/basic-browsing-firefox)
+* [Firefox: Browsing with Firefox](https://edu.gcfglobal.org/en/firefox/browsing-with-firefox/1/)
+* [How to search IMDB, Wikipedia from the address bar](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
+* [Search Archives - The Den | The Den](https://blog.mozilla.org/theden/tag/search/)
 
 
 **Chrome Extensions**
@@ -240,6 +244,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 ## Google Suite
 **G Docs**
+* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
 * [Google Docs - YouTube](https://www.youtube.com/watch?v=kLLWdvEl77Q&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=22)
 * [Google Docs: Voice Typing - YouTube](https://www.youtube.com/watch?v=LIz9UWi5z4w)
 * [complete productivity system with google - YouTube](https://www.youtube.com/watch?v=I4nd57FQmWE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
@@ -249,15 +254,18 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [adv g sheet](https://www.youtube.com/watch?v=t0B0Tgz0b-0&list=WL&index=9&pp=gAQBiAQB)
 * [Google Sheets - Import Data from Another Sheet](https://www.youtube.com/watch?v=HnIqhnl1F2A)
 
-## G Apps
+**G News**
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+
+** Others**
 * [digital literacy searching online](https://www.youtube.com/watch?v=p0hxhy2C6l0&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=9)
 * [Top Of Google - Search Snippet - YouTube](https://www.youtube.com/watch?v=9MVhnoRnFoE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=26)
 * [What teachers don't want students to know](https://www.youtube.com/watch?v=wVc_ilWtA6g&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=32)
 * [How to Make a Newspaper on Google Docs](https://www.youtube.com/watch?v=P0sAnr2GaY8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=5)
 * [Google Maps Tips and Tricks](https://www.youtube.com/watch?v=CU4dBJk97AI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
-* G Calendar
 * [yt use Google Drive Tutorial](https://www.youtube.com/watch?v=G5B6ksOKlYI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=12)
+* *G mail**
+* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
 * [How to Save Time with Gmail Templates (Canned Responses) - YouTube](https://www.youtube.com/watch?v=W-eg49KPFIk)
 * [Gmail: Managing Email - YouTube](https://www.youtube.com/watch?v=qTeZlPja5N4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
 * [How to Delete All Read, Unread Emails](https://www.youtube.com/watch?v=nwzv0GKl9Gk&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=27)
@@ -267,25 +275,20 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * G Lens
 * G Merchant
 * G Photos
+* G Calendar
+* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
+* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
 
 ## GSuite Help docs
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
 * [800+ g svc](https://www.youtube.com/watch?v=WRepw27cUMc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
-* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
-* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
-* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
 * [g sheets](https://support.google.com/a/users/answer/9282959)
 * [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
 * [G Seo](https://developers.google.com/search/docs)
 * [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 * G Analytics
-* [Basic browsing | Firefox Help](https://support.mozilla.org/en-US/products/firefox/basic-browsing-firefox)
-* [Firefox: Browsing with Firefox](https://edu.gcfglobal.org/en/firefox/browsing-with-firefox/1/)
-* [How to search IMDB, Wikipedia from the address bar](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
-* [Search Archives - The Den | The Den](https://blog.mozilla.org/theden/tag/search/)
 
 ## G Keep
 * [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
