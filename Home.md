@@ -21,6 +21,12 @@ Welcome to the turbo-guide wiki!
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
+**Amazon PR**
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
 **Tools**
 * [table-magic](https://stevecat.net/table-magic/#)
 
