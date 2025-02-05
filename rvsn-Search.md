@@ -1,68 +1,12 @@
-**SERP**
-* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
-* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
-* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
-* Ads : Google Ads (Paid) , G Shopping  , Apps 
-* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
-* Knowledge Panel :  Container , Reviews , Streaming
-* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
-
 **g search tips**
 * [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
-* [Tips for Reading Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
 * [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
+* [Tips Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 
-**keywords**
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [popular keywords](https://www.wordstream.com/popular-keywords)
-* Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
-* Keyword + "top 10 tools" "favorite resources" "recommended sites" 
-* Keyword + "whitepapers" "videos"  "podcasts"  "research" 
-* "list of + Keyword + sites" ,  Keyword + site:.edu , Keyword + site:.info 
-* Keyword + "intitle:resources" "news"/"industry news" 
-* Keyword + filetype:doc/docx/xls/ppt/pdf 
-* Keyword + inurl:links/resources 
-* **windows cheatsheet** ,video easy recipes , life quotes
-
-**Dan IRE Tipsheet 2016**
-* wikipedia , references , talk page , CATEGORY Wikipedia entries.
-* images -> “electric motor” motorcycle diagram ,
-* youtube videos 
-* define term , ["childhood * obesity"] , cold * treatment 
-* domain glossary , domain dictionary 
-* domain diagram , domain infographic
-* blogs , forums ,conference ,social nw , fb ,tw , association 
-* QA sites Stack Exchange , reddit site search 
-* g books (toc) , best writers domain  ,  
-* g scholar ,ms research , papers , gov reports 
-* [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
-* [domain tutorial/seminar/training/lesson/lecture]
-* g shopping . amz shopping
-
-**101 blog titles**
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* 100 most popular cross-platform free software , List of Resources for
-* 101 basics/courses ,Fundamentals  Know 
-* beginners/Intermediate/Expert guide
-* best advice / worst advice  , recommendations
-* buyers guide / alternatives for / considerations before../ which is better mac or pc
-* cheat sheet on / checklist for / top 10 
-* do you need / should you invest in / history of / 
-* hacks for / anatomy of  / practical guide / how i made
-* how to right way / how to in wrong way / best way / How to __ in X Steps
-* how to solve biggest problem in / habits of / ideas for / mistakes in 
-* how to troubleshoot / reasons marketing campaign is not working 
-* inspirational quotes , predictions about future of  ,  trends about , new in ...
-* key benefits , pros and cons , questions to ask
-* quick tips / fast facts / Hacks for 
-* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
-* timeline on , statistics on 
-* videos to watch / podcasts to listen / blogs to read
-
-## ddg
+**ddg**
 * !a books  , !a iPhone 15 cases (Amazon USA) ,   !ain  ( Amazon india) , !acro rss
 * !b hadoop Bing search , !bang (bangs),  !blogspot  Blogspot , !bbc bbc
 * !books the ascent of money ( amz books )
@@ -85,6 +29,53 @@
 * google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
 * news ios 15 , password 8 , 5 para lorem  
 
+**Dan IRE Tipsheet 2016**
+* wikipedia , references , talk page , CATEGORY Wikipedia entries.
+* images -> “electric motor” motorcycle diagram ,
+* youtube videos 
+* define term , ["childhood * obesity"] , cold * treatment 
+* domain glossary , domain dictionary 
+* domain diagram , domain infographic
+* blogs , forums ,conference ,social nw , fb ,tw , association 
+* QA sites Stack Exchange , reddit site search 
+* g books (toc) , best writers domain  ,  
+* g scholar ,ms research , papers , gov reports 
+* [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
+* [domain tutorial/seminar/training/lesson/lecture]
+* g shopping . amz shopping
+
+**keywords**
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [popular keywords](https://www.wordstream.com/popular-keywords)
+* Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
+* Keyword + "top 10 tools" "favorite resources" "recommended sites" 
+* Keyword + "whitepapers" "videos"  "podcasts"  "research" 
+* "list of + Keyword + sites" ,  Keyword + site:.edu , Keyword + site:.info 
+* Keyword + "intitle:resources" "news"/"industry news" 
+* Keyword + filetype:doc/docx/xls/ppt/pdf 
+* Keyword + inurl:links/resources 
+* **windows cheatsheet** ,video easy recipes , life quotes
+
+
+**101 blog titles**
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* 100 most popular cross-platform free software , List of Resources for
+* 101 basics/courses ,Fundamentals  Know 
+* beginners/Intermediate/Expert guide
+* best advice / worst advice  , recommendations
+* buyers guide / alternatives for / considerations before../ which is better mac or pc
+* cheat sheet on / checklist for / top 10 
+* do you need / should you invest in / history of / 
+* hacks for / anatomy of  / practical guide / how i made
+* how to right way / how to in wrong way / best way / How to __ in X Steps
+* how to solve biggest problem in / habits of / ideas for / mistakes in 
+* how to troubleshoot / reasons marketing campaign is not working 
+* inspirational quotes , predictions about future of  ,  trends about , new in ...
+* key benefits , pros and cons , questions to ask
+* quick tips / fast facts / Hacks for 
+* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
+* timeline on , statistics on 
+* videos to watch / podcasts to listen / blogs to read
 
 ## Google Search
 **Google**
@@ -101,6 +92,15 @@
 * automatic import licenses ( people also ask) title URL link
 * reviews "space.com" , **Lateral Browsing : Click command on links**
 * Search for communities; find conference; read proceedings
+
+**SERP pages**
+* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
+* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
+* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
+* Ads : Google Ads (Paid) , G Shopping  , Apps 
+* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
 
 **Define**
 * define remittance / hdmi / pwned / gis
@@ -120,7 +120,7 @@
 * 50% of 100  , 2^10  ,  sqrt(1521)  , 11% of 256
 * tip calculator , tip for $500 , mortgage calculator
 
-**Coversion**
+**Conversion**
 * kg in pound , usd in inr , 5.8 feet in m ,2 USD in Euros
 * convert 5:30 AM GMT to IST”   “convert 1m to cm” , 
 * 32C in F , 45 celsius in Fahrenheit , 400 yards in miles
