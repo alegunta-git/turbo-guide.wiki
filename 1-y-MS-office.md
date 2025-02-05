@@ -1,29 +1,31 @@
-**yt SME playlist**
+## IMP
+* mov this g
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+* VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
+
+**yt SME PL**
 * [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
 * [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
 * [yt pl DanGaletta](https://www.youtube.com/@DanGalletta/playlists)
 * [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
 * [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
 
-**hacks consultant**
-* [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
+**Consultant**
 * [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
-* [How To Use Visual Notes To Prepare For An Interview - YouTube](https://www.youtube.com/watch?
-* [Top 8 PowerPoint Hacks for Consultants - YouTube](https://www.youtube.com/watch?v=-Ab-HYN0WUo&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=30)
-* [14 ppt Hacks](https://www.youtube.com/watch?v=LC_xsbIHg-4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=17)
+* [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
+* [4 PowerPoint Tricks You Don't Know - YouTube](https://www.youtube.com/watch?v=05OW0Ce8rT8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
 * [Top 50 PowerPoint Shortcuts for Consultants - YouTube](https://www.youtube.com/watch?v=pv6kNBYEivc&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
+* [8 ppt hacks for Consultants ](https://www.youtube.com/watch?v=-Ab-HYN0WUo&list=PLmMyXRtEtJEZzUTCRxK__1QNNbOkzysr_&index=30)
+* [14 ppt Hacks](https://www.youtube.com/watch?v=LC_xsbIHg-4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=17)
 * [yt 8 tips](https://www.youtube.com/watch?v=-Ab-HYN0WUo&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
 * [yt ppt 30tips](https://www.youtube.com/watch?v=0GW4vT7d3nc&pp=ygUacG93ZXJwb2ludCB0aXBzIGFuZCB0cmlja3M%3D)
 * [25 PowerPoint 2019 Tips](https://www.youtube.com/watch?v=ux_fBooO33U&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=22)
-* [4 PowerPoint Tricks You Don't Know - YouTube](https://www.youtube.com/watch?v=05OW0Ce8rT8&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=23)
 * [Webinar: Time-Saving Hacks ](https://www.youtube.com/watch?v=SvHv2euLP6c&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=33)
 
 **Finance Modeling**
 * [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
 * [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
-* [Financial Modeling Tutorials - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
+* [Financial Modeling Tut - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
 * [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
 * [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
 * [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
@@ -31,12 +33,6 @@
 * [Core Financial Modeling Part 1 - YouTube](https://www.youtube.com/watch?v=BXP0i1TIvrg&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=13)
 * [Advanced Financial Modeling In Excel - Essentials of Excel Skills in Building a Financial Model - YouTube](https://www.youtube.com/watch?v=IW8Jp4-8q-Y&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=22)
 * [The great Excel-based project plan template explained - tacticalprojectmanager.com - YouTube](https://www.youtube.com/watch?v=gyySngGuWqQ&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=32)
-
-## MS Project
-
-## MS Outlook
-**ms outlook**
-* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
 
 ## MS Excel
 **yt xls**
@@ -129,7 +125,6 @@
 * [Free PowerPoint Tutorial at GCFGlobal](https://edu.gcfglobal.org/en/powerpoint/)
 * [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
 
-
 **yt consultant deck**
 * [10 BEST PRACTICES for Investment Banking Analysts | Investment Banking Excel Shortcuts - YouTube](https://www.youtube.com/watch?v=YHu3nZgaAnE&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
 * [yt deck storytelling](https://youtu.be/CY1Y367KEko?si=ATX7NiDTYEIykFpQ)
@@ -219,6 +214,8 @@
 * [What is an eye dropper in MS Power point | how eye dropper works | PART 04 - YouTube](https://www.youtube.com/watch?v=AddSzsgo51Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
 * bulletp points ppt : https://www.youtube.com/shorts/Np_C3mjHM2Y
 
+## MS Outlook
+**ms outlook**
+* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
 
-
-
+## MS Project
