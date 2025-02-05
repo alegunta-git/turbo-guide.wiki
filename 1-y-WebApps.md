@@ -1,11 +1,48 @@
-
 ## Tips
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
 * [G guide](https://www.googleguide.com/category/query-input/)
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
 * VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
+* [Tips Using Google Chrome's Omnibox - YouTube](https://www.youtube.com/watch?v=3z-0haPgtoo&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=15)
+* [How to make Google Chrome ](https://www.youtube.com/watch?v=C3V0_IAzUGs&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=18)
+* [Searching Google Scholar](https://www.youtube.com/watch?v=sdDEPdMkdo0&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=1)
+* [use Google Scholar to find Research Papers](https://www.youtube.com/watch?v=0Q8A-KnBdrk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
+* [How Autocomplete works on Google Search - YouTube](https://www.youtube.com/watch?v=us9tUY_yN7Y&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=12)
+* [Use Google to Find Anything](https://www.youtube.com/watch?v=bFANqJb7XGo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=20)
+* [How to search smartly at Google](https://www.youtube.com/watch?v=2ZV1S-zNqQ8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=10)
+* ["Google It" like a Senior SW Engr](https://www.youtube.com/watch?v=cEBkvm0-rg0&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
+* [Google Like A Pro: 10 Tips](https://www.youtube.com/watch?v=233YZ6Fh1v4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=22)
+* [Use Google as an Online Dictionary](https://www.youtube.com/watch?v=Ff8K2T8WhxM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=16)
+* [Google Hacking - Hidden Google Tricks - YouTube](https://www.youtube.com/watch?v=Ft5gND96EBk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=16)
+* [Google Search Like a Hacker [Tutorial] - YouTube](https://www.youtube.com/watch?v=z8_qz938wFU&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
+* [How To Find Most Searched Keywords - YouTube](https://www.youtube.com/watch?v=dB6QJrZmV-I&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=23)
+* [Google Search Shortcuts - YouTube](https://www.youtube.com/watch?v=jiyBGmmoLMM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=11)
+* [99% People Don't Know These 7 YouTube Search](https://www.youtube.com/watch?v=pOcIbSWec28&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [get business listed on Google Search](https://www.youtube.com/watch?v=muwk3gGqUZ4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=15)
+* [Top 14 Google Search Tips](https://www.youtube.com/watch?v=DIuo_QL4sAQ&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
+* [Google वर MCQ चे Answers](https://www.youtube.com/watch?v=nTGpmkAzGZ8&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
 
+
+## SERP
+* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
+* [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
+* [SearchReSearch](https://searchresearch1.blogspot.com/)
+* [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
+* [What is the Google SERP? Rank High on The Search Engine Results Page](https://ignitevisibility.com/serp/)
+* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
+* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
+* [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
+* [Guide to Google’s Search Engine Results Page (SERP) for 2022](https://www.oberlo.in/blog/serp-google-search-engine-results)
+* [Swati M Lathia](https://swatilathia.wordpress.com/)
+* [10 queries](https://learn.g2.com/types-of-search-queries)
+* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
+* [22 places content](https://www.searchenginejournal.com/content-marketing/places-to-share/)
+* [SEOpedia by Mangools | Ultimate SEO glossary](https://mangools.com/blog/seopedia/)
+* [The MARION Digital Marketing Blog - MARION Marketing 2](https://www.marion.com/marion-blog/page/2/)
+* [21 Alternative Search Engines To Use in 2022](https://kinsta.com/blog/alternative-search-engines/)
+* [50+ Search Engines to Use as Google Alternatives in 2023](https://www.stanventures.com/blog/top-search-engines-list/)
+* [Top 46 SEO Interview Questions and Answers (2022)](https://career.guru99.com/top-35-seo-interview-questions/)
 
 ## Chatgpt
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
@@ -79,18 +116,20 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [Create Custom Search Engines in Google Chrome! - YouTube]
 
 ## Mobile Apps
-**IM WhatsApp**
+**IM**
+* Telegram
+* Zoom
+* FB Messenger
+
+**WhatsApp**
 * [yt share PowerPoint Presentation on WA](https://www.youtube.com/watch?v=-1yXbX1u8jY&list=WL&index=26)
 * [yt Whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
 * [WA Tips](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
 * [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
 * [The 12 Best WhatsApp Tricks and Tips in 2022](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
 * [How to use WhatsApp: A step-by-step beginner's guide - Android Authority](https://www.androidauthority.com/how-to-use-whatsapp-1097088/)
-* Telegram
-* Zoom
-* FB Messenger
 
-**QA**
+**Q&A**
 * [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)
 * [use Wikipedia - YouTube](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=4)
 * [Search on Wikipedia - YouTube](https://www.youtube.com/watch?v=K6IlAwaC8dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
@@ -103,9 +142,11 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 ## SocialMedia Apps
 * [yt Social nw pl](https://www.youtube.com/@howtechweb/playlists)
+**Twitter**
 * [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
 * [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
 * [Using Twitter](https://help.twitter.com/en/using-twitter)
+**Pinterest**
 * [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
 * [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
 * Facebook
@@ -113,7 +154,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * TikTok
 * SnapChat
 
-**Samsung Native Apps**
+**S Native Apps**
 * [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
 * Contacts , Phone , Messages , Calendar , Calculator
 * File Explorer ,  Clock /Timer/Alarm ,  Camera ,  Gallery ,  Video 
@@ -146,7 +187,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * YT music
 * SoundCloud
 * Amazon Music
-
 
 **Meals**
 * Zomato
@@ -199,12 +239,15 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * Urbanclap
 
 ## Google Suite
+**G Docs**
 * [Google Docs - YouTube](https://www.youtube.com/watch?v=kLLWdvEl77Q&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=22)
 * [Google Docs: Voice Typing - YouTube](https://www.youtube.com/watch?v=LIz9UWi5z4w)
+* [complete productivity system with google - YouTube](https://www.youtube.com/watch?v=I4nd57FQmWE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
+
+**G Sheet**
 * [basic g sheet](https://www.youtube.com/watch?v=_UWPaPer1MY&list=WL&index=10&pp=gAQBiAQB)
 * [adv g sheet](https://www.youtube.com/watch?v=t0B0Tgz0b-0&list=WL&index=9&pp=gAQBiAQB)
 * [Google Sheets - Import Data from Another Sheet](https://www.youtube.com/watch?v=HnIqhnl1F2A)
-* [complete productivity system with google - YouTube](https://www.youtube.com/watch?v=I4nd57FQmWE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
 
 ## G Apps
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
@@ -261,7 +304,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [Google Keep: Upgrade Your To-Do List! - YouTube](https://www.youtube.com/watch?v=PKMSbBymA70&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=2)
 * [amazing app](https://www.youtube.com/shorts/bEKPDXpyRnc)
 
-
 ## G Search
 **Keywords**
 * [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
@@ -280,7 +322,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
 * [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
 
-## Custom Search Enigine
+**Custom Search Engine**
 * w (wikipedia) firefly ( add w as keyword to search)
 * [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
@@ -289,7 +331,7 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 * [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
 
-## Search Operator
+**Search Operator**
 * [Google Search Operators: The Complete List (42 Advanced Operators)](https://ahrefs.com/blog/google-advanced-search-operators/)
 * [Mastering Google Search Operators in 67 Easy Steps - Moz](https://moz.com/blog/mastering-google-search-operators-in-67-steps)
 * [Top Google Query Operators | F5 Buddy](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
@@ -306,45 +348,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [ahrefs seo](https://ahrefs.com/blog/google-advanced-search-operators/)
 * [Link assistant](https://www.link-assistant.com/news/google-search-operators.html)
 
-## Power Search
-* [use Google Scholar to find Research Papers](https://www.youtube.com/watch?v=0Q8A-KnBdrk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
-* [How Autocomplete works on Google Search - YouTube](https://www.youtube.com/watch?v=us9tUY_yN7Y&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=12)
-* [Use Google to Find Anything](https://www.youtube.com/watch?v=bFANqJb7XGo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=20)
-* [How to search smartly at Google](https://www.youtube.com/watch?v=2ZV1S-zNqQ8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=10)
-* ["Google It" like a Senior SW Engr](https://www.youtube.com/watch?v=cEBkvm0-rg0&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
-* [Google Like A Pro: 10 Tips](https://www.youtube.com/watch?v=233YZ6Fh1v4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=22)
-* [Google Hacking - Hidden Google Tricks - YouTube](https://www.youtube.com/watch?v=Ft5gND96EBk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=16)
-* [Use Google as an Online Dictionary](https://www.youtube.com/watch?v=Ff8K2T8WhxM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=16)
-* [Google Search Like a Hacker [Tutorial] - YouTube](https://www.youtube.com/watch?v=z8_qz938wFU&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
-* [How To Find Most Searched Keywords - YouTube](https://www.youtube.com/watch?v=dB6QJrZmV-I&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=23)
-* [Tips Using Google Chrome's Omnibox - YouTube](https://www.youtube.com/watch?v=3z-0haPgtoo&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=15)
-* [How to make Google Chrome ](https://www.youtube.com/watch?v=C3V0_IAzUGs&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=18)
-* [Google Search Shortcuts - YouTube](https://www.youtube.com/watch?v=jiyBGmmoLMM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=11)
-* [99% People Don't Know These 7 YouTube Search](https://www.youtube.com/watch?v=pOcIbSWec28&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [Searching Google Scholar](https://www.youtube.com/watch?v=sdDEPdMkdo0&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=1)
-* [get business listed on Google Search](https://www.youtube.com/watch?v=muwk3gGqUZ4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=15)
-* [Top 14 Google Search Tips](https://www.youtube.com/watch?v=DIuo_QL4sAQ&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
-* [Google वर MCQ चे Answers](https://www.youtube.com/watch?v=nTGpmkAzGZ8&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
-
-## SERP
-* [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
-* [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
-* [SearchReSearch](https://searchresearch1.blogspot.com/)
-* [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
-* [What is the Google SERP? Rank High on The Search Engine Results Page](https://ignitevisibility.com/serp/)
-* [overview](https://www.searchenginejournal.com/serp-search-engine-results-page-features-guide/377094/#close)
-* [SERP Features](https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/)
-* [serp2](https://www.redantsolutions.com/resources/serp-features-guide/)
-* [Guide to Google’s Search Engine Results Page (SERP) for 2022](https://www.oberlo.in/blog/serp-google-search-engine-results)
-* [Swati M Lathia](https://swatilathia.wordpress.com/)
-* [10 queries](https://learn.g2.com/types-of-search-queries)
-* [alt search engine](https://kinsta.com/blog/alternative-search-engines/)
-* [22 places content](https://www.searchenginejournal.com/content-marketing/places-to-share/)
-* [SEOpedia by Mangools | Ultimate SEO glossary](https://mangools.com/blog/seopedia/)
-* [The MARION Digital Marketing Blog - MARION Marketing 2](https://www.marion.com/marion-blog/page/2/)
-* [21 Alternative Search Engines To Use in 2022](https://kinsta.com/blog/alternative-search-engines/)
-* [50+ Search Engines to Use as Google Alternatives in 2023](https://www.stanventures.com/blog/top-search-engines-list/)
-* [Top 46 SEO Interview Questions and Answers (2022)](https://career.guru99.com/top-35-seo-interview-questions/)
 
 ## youtube
 * search video channel : https://www.youtube.com/watch?v=q3D67pVB8as&list=WL&index=11&pp=gAQBiAQB
@@ -368,9 +371,9 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [How to Copy YouTube Playlists - YouTube](https://www.youtube.com/watch?v=ItBTmwdFBtw&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=38)
 * [How to Copy All Youtube Playlist Url and Title without Software in 10 seconds #shorts - YouTube](https://www.youtube.com/watch?v=zj6R9BCNhws)
 * [How to download YouTube playlist videos | Technology Gatherings - YouTube](https://www.youtube.com/watch?v=OsuRpP55QyI)
-* [10 Simple Tricks to Search YouTube Like a Pro! - YouTube](https://www.youtube.com/watch?v=sCddrLwH-fc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
+* [10 Simple Tricks search]https://www.youtube.com/watch?v=sCddrLwH-fc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
 * [5 Tips to Choose Best YouTube Niche](https://vidiq.com/blog/post/youtube-niche/)
-* [5 YouTube Hidden Secrets You Didn't Know Existed! - YouTube](https://www.youtube.com/watch?v=XRrYeC-ZOxQ&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=5)
+* [5 YouTube tips](https://www.youtube.com/watch?v=XRrYeC-ZOxQ&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=5)
 * [Download YouTube Videos with youtube-dl](https://davidwalsh.name/download-youtube-videos)
 * [How to Copy All The Titles, URLs From YouTube ](https://www.youtube.com/watch?v=cwttM41xVBY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=22)
 * [How to Earn Through YouTube](https://www.youtube.com/watch?v=0J1CXoAmGEE&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=11)
