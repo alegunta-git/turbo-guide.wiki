@@ -1,20 +1,21 @@
 ## DSA 
-**ADT,Linear**
+* **Linear**
   * Arrays , Strings
-  * Stack , Queue 
-**Non-Linear**
-* Linked Lists - Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
-* Trees 
-  * Binary tree , Binary search tree , Red Black  , AVL
-  * Operations : Insertion , deletion , traversal
-  * Traversal (inorder/preorder/postorder) 
-* Tries (prefix-tree searches )
-* Graphs
-  * Directed / Undirected / Weighted
-  * Social network analysis , NW analysis
-**Others**
-* Hash Table ( collision mitigation ) ,  Linked Hash Map
-* Heap (min ,max)
+  * Stack , Queue
+* **Non-Linear**
+  * Linked Lists 
+    * Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
+  * Trees 
+    * Binary tree , Binary search tree , Red Black  , AVL
+    * Operations : Insertion , deletion , traversal
+    * Traversal (inorder/preorder/postorder) 
+  * Tries (prefix-tree searches )
+  * Graphs
+    * Directed / Undirected / Weighted
+    * Social network analysis , NW analysis
+* **Others**
+   * Hash Table ( collision mitigation ) ,  Linked Hash Map
+   * Heap (min ,max)
 
 **Algorithms**
 * Real word examples - explain why this is best choice Algorithms ( Big-o for Insert , Delete , Lookup )
@@ -46,14 +47,19 @@
 * [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 
-## Alogrithms
+## Algorithms
+**OS**
+* Round Robin
+* FCFS
+* Shortest Job First
+
 **Recommender Systems**
 * Collaborative filtering
 * Content based filtering
 * Matrix factorization
 * Ranking and learning to rank
 
-**Data mining Algoirthms**
+**Data mining Algorithms**
 * PageRank 
 * Apriori 
 * Naive Bayes 
