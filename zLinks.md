@@ -133,3 +133,124 @@
 * https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 * https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
+
+**Devsites**
+* Rem axiom: "good coders code, great coders reuse."
+* DRY , KISS , SOLID , YAGNI 
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+* Good sites : GitHub , Stack Overflow  ,StackExchange , Quora , Hackernews
+* Q&A : stackoverflow.com ( code queries) , Quora , Reddit 
+* github.com (issues,readmes,docs,wikis)
+* http://stackechange.com/ 
+* http://stackoverflow.com/
+* Interview Prep : Leetcode , geeks for geeks / Job Search : Glassdoor  ,Linkedin  ,Indeed
+* Coding Practice :: hackerrank.com 
+* http://www.angel.co 
+* http://www.startupweekend.org
+* Docs : mdn , nodejs.org , DevDocs
+* https://developer.mozilla.org/
+* Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* MOCS : Udemy , Pluralsight , MIT open courseware  Coursera , linkedinlearning , skillshare
+* Training : Freecodecamp , Codecademy , khanacademy.org , udacity , skillzcafe, edx , harvard , byju , unacademy
+* Pluralsight 
+* Linkedinlearning
+* MSDN (channel9.msdn.com)
+* [futurelearn.com](http://futurelearn.com/) 
+* [codecademy.com](http://codecademy.com/)
+* Freecodecamp's Blog
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* microblogging (Twitter)
+* Instant messaging (Google Talk, Skype, or Yahoo! messenger), 
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* social gaming (World ofWarcraft),
+* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
+* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
+* [pdf highlight desklamp](https://desklamp.io/)
+* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
+* Codecademy.com (free) , Codeschool.com ( 29$/mo) , teamtreehouse.com ( 25,45 ) bentobox.io
+* Stanfords Developing IOS 8 Apps itunes.apple.com/us/course/developing ios 8 apps swift
+* Learncodethehardway.org Ruby and Python 
+* datasciencemasters.org 
+* courseera introduction to data science 
+* Data Analysis : Edward Tufte , Python for data analysis , ibmbigdatahub.com/blogs
+* SEO : Moz.com/learn/seo ,Cutroni.com  , The art of SEO  enge et al
+* Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
+* Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
+* Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
+* https://sarahrudder.com/
+* tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
+* tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+
+**Github Repo**
+* Handbook
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* travisb moparisthebest : https://github.com/moparisthebest
+* Dev Interview
+* https://github.com/ryanoasis/dev-interview-study-guide
+* https://github.com/ashishps1
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* PDM
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* Devops
+* https://github.com/wmariuss/awesome-devops
+* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
+* https://github.com/lorabv/awesome-agile
+* Resources
+* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* https://roadmap.sh/backend/project-ideas
+* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* https://github.com/markodenic/web-development-resources
+* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* https://github.com/elsewhencode/project-guidelines
+* https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+* Tutorial
+* add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
+* https://tylerthetech.com/github-search-tips/
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
+* git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
+* git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
+
+**Cheatsheet**
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* https://www.mountaingoatsoftware.com/blog/topics
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+* https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
+* leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
+* leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
+* [G Intvw](https://www.educative.io/blog/google-coding-interview)
+* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
+* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
+* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
+* 10 algo : https://hbfs.wordpress.com/2008/12/23/the-10-classes-of-algorithms-every-programmer-must-know-about/?utm_source=pocket_shared
