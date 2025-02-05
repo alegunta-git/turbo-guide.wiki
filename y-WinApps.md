@@ -1,9 +1,41 @@
+## macair
 **Apple Apps**
 * [culture code things](https://culturedcode.com/things/features/)
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
 * [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 * [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
 * [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
+
+**basics**
+* [Mac Tutorials (Keyboard Functions) - YouTube](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=31)
+* [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
+* [gestures](https://support.apple.com/en-in/HT204895)
+* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
+* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
+
+**shortcut keys**
+* [mac sc1](https://support.apple.com/en-in/HT201236)
+* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [The best Mac keyboard shortcuts for 2022 | Digital Trends](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [Save time with Mac keyboard shortcuts — Apple Support - YouTube](https://www.youtube.com/watch?v=r2xVvFVp3a4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=30)
+* [Mac Function Key Shortcuts (End, Page Up, Delete, Etc.) - YouTube](https://www.youtube.com/watch?v=tlvNxvluaQI&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=7)
+* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [How To Scroll On a Mac - YouTube](https://www.youtube.com/watch?v=jQSaMw3S9uA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=6)
+* [MacBook How to Drag and Drop Files! - YouTube](https://www.youtube.com/watch?v=qyCaHzXGBwc&list=WL&index=3)
+
+**mac Tips**
+* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
+* [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [3 Ways to Move Files & Folders on Mac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
+* [How to cut-paste (or move) files on Mac OS X - YouTube](https://www.youtube.com/watch?v=Y79pInal6pM)
+* [Moving Files - Mac - YouTube](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=WL&index=5)
+* [How to Copy, Move and Group Files on the Mac - YouTube](https://www.youtube.com/watch?v=Ao9e0cDzMrE&list=WL&index=4)
+* [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [30 Mac / macOS Getting Started Tips! Do you know them all? - YouTube](https://www.youtube.com/watch?v=1qknuwb0LGM&list=WL&index=12)
+* [200 Mac Tips And Tricks - YouTube](https://www.youtube.com/watch?v=cnfBR8mugfE&list=WL&index=11)
+
 
 ## Images
 **MS paint**
@@ -34,7 +66,6 @@
 * [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
 
 ## MS onenote
-**Onenote links**
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
 * [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
@@ -49,15 +80,15 @@
 * [get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
 
 ## Windows 
+**Touchpad**
+* [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
+
 **Windows Explorer**
 * [Navigating with Windows 7 Address Bar - YouTube](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=4)
 * [Windows Explorer Address Bar Tricks You Probably Don't Know | Hindi - YouTube](https://www.youtube.com/watch?v=POkWb83YnjM&list=WL&index=48)
 * [yt Address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
 * [yt Address bar2](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
 * [Quickly create list of folder](https://www.youtube.com/watch?v=A9Z8AzSMAvs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=15)
-
-**Touchpad**
-* [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
 
 **cmd** 
 * [Windows CMD: Drag Path Into Command Prompt - YouTube](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=7)
@@ -85,8 +116,6 @@
 * [Easy way to run favorite app - Add any app to right-click menu in Windows - YouTube](https://www.youtube.com/watch?v=NLtsqm_BPak&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=14)
 * [RPA](https://www.youtube.com/watch?edufilter=NULL&v=MBl-3Yb30FA)
 
-
-
 ## yt Howto
 * [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
 * [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
@@ -110,7 +139,7 @@
 * [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 
 ## Utils
-## Notepad++
+**Notepad++**
 * [Replace new lines with a comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
 * [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
 * [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
@@ -142,33 +171,3 @@ v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
 * [How do I change the highlighter color in Adobe Acrobat Reader DC permanently? - Stack Overflow](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
 * [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
 
-## macair
-**basics**
-* [Mac Tutorials (Keyboard Functions) - YouTube](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=31)
-* [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
-* [gestures](https://support.apple.com/en-in/HT204895)
-* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
-* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
-
-**shortcut keys**
-* [mac sc1](https://support.apple.com/en-in/HT201236)
-* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-* [The best Mac keyboard shortcuts for 2022 | Digital Trends](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-* [Save time with Mac keyboard shortcuts — Apple Support - YouTube](https://www.youtube.com/watch?v=r2xVvFVp3a4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=30)
-* [Mac Function Key Shortcuts (End, Page Up, Delete, Etc.) - YouTube](https://www.youtube.com/watch?v=tlvNxvluaQI&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=7)
-* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
-* [How To Scroll On a Mac - YouTube](https://www.youtube.com/watch?v=jQSaMw3S9uA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=6)
-* [MacBook How to Drag and Drop Files! - YouTube](https://www.youtube.com/watch?v=qyCaHzXGBwc&list=WL&index=3)
-
-**mac Tips**
-* [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
-* [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [mv files1](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [3 Ways to Move Files & Folders on Mac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
-* [How to cut-paste (or move) files on Mac OS X - YouTube](https://www.youtube.com/watch?v=Y79pInal6pM)
-* [Moving Files - Mac - YouTube](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=WL&index=5)
-* [How to Copy, Move and Group Files on the Mac - YouTube](https://www.youtube.com/watch?v=Ao9e0cDzMrE&list=WL&index=4)
-* [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [30 Mac / macOS Getting Started Tips! Do you know them all? - YouTube](https://www.youtube.com/watch?v=1qknuwb0LGM&list=WL&index=12)
-* [200 Mac Tips And Tricks - YouTube](https://www.youtube.com/watch?v=cnfBR8mugfE&list=WL&index=11)
