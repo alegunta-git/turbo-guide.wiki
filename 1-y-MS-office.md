@@ -1,8 +1,4 @@
 ## IMP
-* mov this g
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
-
 **yt SME PL**
 * [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
 * [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
