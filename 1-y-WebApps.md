@@ -3,6 +3,9 @@
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
 * [G guide](https://www.googleguide.com/category/query-input/)
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+* VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
+
 
 ## Firefox Browser
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
