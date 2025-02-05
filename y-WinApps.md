@@ -149,8 +149,7 @@
 * https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad
 * https://www.cathrinewilhelmsen.net/notepad-macros-example/
 * https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/
-* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?
-v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
+* [Text Selection using Ctrl Shift Arrow)](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
 * [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
 * [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
 * [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
