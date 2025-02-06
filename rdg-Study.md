@@ -18,7 +18,7 @@
 
 ## Reading
 **Read Book**
-* Highlight Imp Points ( Pdf , Paper) , Read for Ideas (20% , NOT end to end) , 2nd reading : DONT READ FULL BOOK , **refer to indexed pages**
+* Highlight Imp Points , Rd Ideas(20%, NOT e2e) , rnd 2 : DONT READ FULL BOOK(**refer to indexed pages**)
 * R1 : skim toc , headings , para , R2 : review Qs , summary e_o_chapter , R3 :  highlight & make notes 
 * read book mortimer : https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv
 * mark a book : https://www.youtube.com/watch?v=9ect7YFveEs
