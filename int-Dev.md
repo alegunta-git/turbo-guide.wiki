@@ -1,18 +1,17 @@
 ## DSA 
-* **Linear**
-  * Arrays , Strings
-  * Stack , Queue
+* ADT
+* Arrays , Strings , Stack , Queue
 * **Non-Linear**
-  * Linked Lists 
-    * Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
-  * Trees 
-    * Binary tree , Binary search tree , Red Black  , AVL
-    * Operations : Insertion , deletion , traversal
-    * Traversal (inorder/preorder/postorder) 
-  * Tries (prefix-tree searches )
-  * Graphs
-    * Directed / Undirected / Weighted
-    * Social network analysis , NW analysis
+* Linked Lists 
+* Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
+* Trees 
+* Binary tree , Binary search tree , Red Black  , AVL
+  * Operations : Insertion , deletion , traversal
+  * Traversal (inorder/preorder/postorder) 
+* Tries (prefix-tree searches )
+* Graphs
+  * Directed / Undirected / Weighted
+  * Social network analysis , NW analysis
 * **Others**
    * Hash Table ( collision mitigation ) ,  Linked Hash Map
    * Heap (min ,max)
