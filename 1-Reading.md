@@ -65,3 +65,13 @@
 * [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
 - never-memorize-something-that-you-can-look-up-einstein
 
+**g search tips**
+* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
+* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
+* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
+* [Tips Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+
