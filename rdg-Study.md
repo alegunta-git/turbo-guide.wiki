@@ -23,20 +23,6 @@
 * Level 3 : Read Balance Sheet 
 * Level 5 : Real Estate rule of thumb MF / real est / Pick stocks (Stock Pickup ( P/E , PB , div yield % ))
 
-## yt
-* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
-* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
-* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
-* [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
-* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
-* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
-- [Never memorize](https://level88coaching.wordpress.com/2009/09/04/do-you-know-your-own-phone-numbernever-memorize-something-that-you-can-look-up-einstein/)
-
-
 ## Math
 **calc**
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
