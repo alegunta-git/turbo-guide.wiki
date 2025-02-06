@@ -1,3 +1,9 @@
+**Amazon FAQ**
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+
 **Glossary**
 * [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 * [logistics](https://www.inboundlogistics.com/logistics-glossary/)
