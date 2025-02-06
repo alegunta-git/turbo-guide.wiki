@@ -1,16 +1,23 @@
-**R1**
-|      | upsc               |   | PM           |      | Dev int               |
-|------|--------------------|---|--------------|------|-----------------------|
-| JAw4 | master ans writing |   | pmp guide    | WIP  | Dsa hubbard           |
-| FEw1 | upsc ivw prep      |   | 101 problems |      | ctc 6e                |
-| FEw1 | comittees          |   | rita pmp     |      | string algo Narasimha |
-|      | pyqs               |   | dev mgr      |      |                       |
-|      |                    |   | 300 qs       |      |                       |
-
-**R2**
-|   | consultant    |   | pdm int   |   | p Fin       |
-|---|---------------|---|-----------|---|-------------|
-|   | minto pyramid |   | decode    |   | tvm pbm set |
-|   | xls winston   |   | crack PDM |   | tvm yt      |
-|   |               |   |           |   | nism 1      |
-|   |               |   |           |   | nism 2      |
+**Q1 2025**
+|                       | Jan   | Feb    | Mar |
+|-----------------------|-------|--------|-----|
+| **consultant**        |       |        |     |
+| minto pyramid         |       |        |     |
+| xls winston           |       |        |     |
+| **upsc**              |       |        |     |
+| master ans writing    | w3,w4 |        |     |
+| upsc ivw prep         |       | w1     |     |
+| comittees             |       | w1     |     |
+| pyqs                  |       |        |     |
+| **PM**                |       |        |     |
+| pmp guide             |       |        |     |
+| 101 problems          |       |        |     |
+| 300 qs                |       |        |     |
+| **p fin**             |       |        |     |
+| tvm yt                |       |        |     |
+| nism 1                |       |        |     |
+| nism 2                |       |        |     |
+| **Dev int**           |       |        |     |
+| DSA hubbard           |       | WIP w1 |     |
+| ctc 6e                |       |        |     |
+| string algo Narasimha |       |        |     |
