@@ -299,4 +299,16 @@
 | Dive into action  | Defined SOP             | Innovation                    |
 | Lots of surprises |                         | Automation/ Use of Technology |
 
+**To learn**
+* Basics : Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format
+* UPSC : The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , 
+* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
+* PM : WBS , Project Schedule , Fin modeling
+* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
+* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
+* Case Ivw : 26 Case I Fx , Guesstimate Qs
+* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
+* Design :  UI Patterns , DB Models , IA examples , Web Design
+* Others : SQL Queries , batch prog ,  cmd , Python code snippets
+* manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
 
