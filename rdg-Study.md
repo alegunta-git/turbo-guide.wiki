@@ -1,27 +1,13 @@
-## Basics
-**Roots**
-* https://www.learnsanskrit.org/guide/
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-
-**To learn**
-* Basics : Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format
-* UPSC : The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , 
-* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
-* PM : WBS , Project Schedule , Fin modeling
-* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
-* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
-* Case Ivw : 26 Case I Fx , Guesstimate Qs
-* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
-* Design :  UI Patterns , DB Models , IA examples , Web Design
-* Others : SQL Queries , batch prog ,  cmd , Python code snippets
-* manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
-
 **Levels**
 * Level 1 : xls Formulas Vedic math
 * Level 2 : fin modeling , CFP , TVM problems , Regression 
 * Level 3 : Read Balance Sheet 
 * Level 5 : Real Estate rule of thumb MF / real est / Pick stocks (Stock Pickup ( P/E , PB , div yield % ))
+
+**Roots**
+* https://www.learnsanskrit.org/guide/
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
 
 ## Math
 **calc**
@@ -31,17 +17,16 @@
 * [fast math skills*](https://managementconsulted.com/fast-math/)
 
 ## Reading
+**Read Book**
+* Highlight Imp Points ( Pdf , Paper) , Read for Ideas (20% , NOT end to end) , 2nd reading : DONT READ FULL BOOK , **refer to indexed pages**
+* R1 : skim toc , headings , para , R2 : review Qs , summary e_o_chapter , R3 :  highlight & make notes 
+* read book mortimer : https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv
+* mark a book : https://www.youtube.com/watch?v=9ect7YFveEs
+
 **Speed Reading**
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
 * What is the point of this sentence, paragraph, or passage?
 * Structure of Paragraph : para 3 parts: topic sentence, supporting sentences, and concluding sentence.
-
-**Read Book**
-1 Highlight Imp Points ( Pdf , Paper) , 2nd reading : Dont Read Full book , refer to indexed pages
-1 Round 1 : skim toc , headings , para 
-1 Round 2 : Read book , review Qs , summary e_o_chapter
-1 Round 3 : highlight & make notes 
-1 Read books for ideas , 20% key ideas ( Dont read e2e) 
 
 **Annotation**
 * Circle unknown words and look up the definitions.
@@ -55,7 +40,6 @@
 * Write down questions as they arise. No question is too small!
 * Color code your notes. Use different colors for definitions, questions, thoughts, etc.
 * Give each chapter a title, even if it already has one. Title = Main idea
-
 
 ## Study Skills
 **Note taking**
