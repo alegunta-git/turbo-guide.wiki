@@ -75,3 +75,10 @@
 * g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 
+**Tiago Bujo**
+* [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
+* [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
+* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
+* [bujo guide](https://youtu.be/DRt8j7H1GvE?si=urSpgB2tKbHMWILW)
+
+
