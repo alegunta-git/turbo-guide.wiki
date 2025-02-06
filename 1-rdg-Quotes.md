@@ -1,10 +1,10 @@
 ## Notes
 **notes**
-- **OPK (Other People Knowledge Nothing New Its already solved)** , Leverage OPM Other People Money , OPE 
+- **OPK (Other People Knowledge Nothing New Its already solved)** 
+- Leverage OPM Other People Money , OPE 
 - **Engineer:use notepad(text) file to track ALL uid , mf investments**
-- **dba : set reminders for 15 min tasks**
-* Dont REINVENT WHEEL 
-* Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs) 
+- dba : set reminders for 15 min tasks
+* Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs) 
 * **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
 - Minimize **ALL OR NONE** approach 
 - Invert problem , Check Constraints and Assumptions , Occams Razor
