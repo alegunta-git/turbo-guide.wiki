@@ -1,25 +1,54 @@
 ## Notes
 **notes**
-- Minimize **ALL OR NONE** approach 
 - **OPK (Other People Knowledge Nothing New Its already solved)** , Leverage OPM Other People Money , OPE 
-- Invert problem , Check Constraints and Assumptions , Occams Razor
-- **dba : set reminders for 15 min tasks**
 - **Engineer:use notepad(text) file to track ALL uid , mf investments**
+- **dba : set reminders for 15 min tasks**
+* Dont REINVENT WHEEL 
+* Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs) 
+* **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
+- Minimize **ALL OR NONE** approach 
+- Invert problem , Check Constraints and Assumptions , Occams Razor
 - Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
-- Maintain a text file/wiki learning/shortcuts/ tips and to dos for key technologies
-
-**PM**
-- Read FLASH REPORT (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
+- Maintain wiki/cheat sheet for key technologies/learning areas
+- Read Amazon Press release / FAQ / Google blogs / PIB notes
+- **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
+* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
 - Amazon Working Backwards : Write Press Release (feature/benefits), FAQ , Define Customer Exp(Mockup ,Usecase) , 6p Narratives to SLT
 - Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
-- JW : 1p task list , MM : Problem , solution analysis essay , PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
-- ToDo : Read Amazon Press release / FAQ / Google blogs / PIB notes
+- JW : 1p task list , MM : Problem , solution analysis essay 
+- PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
+* Gene Kranz:Just relied on orgzn/personal checklists & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
+
+**Tech Tips**
+- Embrace technology, simplify life , reduce clutter
+- Learn shortcut keys Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive
+- Use tv for edu purpose , phone to read blogs
+- Download yt playlist , edx and udemy to view content offline
+- Organize yt songs and prayer playlist
+- use Right click of mouse
+- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
+- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
+- blogs : copy snippets to wiki , read docs offline (pdfs)
+- win : learn cmd names -> win R | Work : quick logger script vbs 
+- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
+
+
+**Life Hacker Notes**
+- org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
+- thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
+- Ctrl + k , lifehacker.com , g adv search 
+- ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
+- site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
+- Master message search , Common Replies (canned response) , quick text , filter low priority msg
+- logical naming scheme (files) , run prompt lifehacker \*.doc , mac spotlight
+- use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
+- For tools - know the basic path ,search for hacks and tips , master power user concepts
 
 **KPIs**
-* Tasks : g keep , notes , List of Projects
+* Tasks : g keep/g drive , List of Projects (Status) , WBS
 * Reading : Suggested Reading , Notes (Highlights - book/pdf) , Revision 
-* P fin : List of Tasks , usage of calc , P Fin reading , Trackers(IE AL Inv xls)
-* OFC : Plan for 90d OKRs , review session
+* P fin : List of Tasks , calcuator , P Fin reading , Trackers(IE AL Inv xls)
+* OFC : Plan 90d OKRs , review session
 
 **Others**
 * Danam  : Rice , bellam , pesara , kandi p , Sugar , putnal , (tamala paku , vakka , cash)
@@ -29,44 +58,43 @@
 * Health : BLSD , exercise , checkup
 
 ## Quotes
-* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
-* Talk does NOT cook rice  , Journey of thousand miles begins with a single step
+- 'Good artists copy, great artists steal.'
 - Newton :"If I have seen further, it is by standing on the shoulders of giants."
 * Start somewhere !!! , Start with what you have 
+* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
+* Talk does NOT cook rice  
+* Journey of thousand miles begins with a single step
 * Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.  ( Leverage)
-* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
+* Measure Twice Cut once ,Repetition does not spoil prayer
+* Repetition does not spoil prayer 
 
 ## Rule of thumb
-* Dont REINVENT WHEEL 
-* Dont boil ocean  ( Simplest doable NEXT Step , analyze tradeoffs) 
-* Measure Twice Cut once ,Repetition does not spoil prayer
-* 7/5/3 rule upsc , answer 7 minutes per question , Write 5 points in ans related to keyword(bullet pts) , Elaborate each point in 3 dimensions 
 - Get things done 1.0 ^365 = 1 , 1.01 ^ 365 = 37.7
+* 7/5/3 rule upsc , ans 7 min/Q , Write 5 points in ans , keyword(bullet pts) , Elaborate each point in 3 dimensions 
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * PM : Communication , Communication , Communication
 
 ## Solve Problems
-* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
+- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
 * Steal like an Artist - look for patterns ( Steve J) , Know First principles( Elon M )
-* Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
-* Dont over engineer , Reduce operational burden 
 * Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
 * Customize good approaches , write sop for working soution
-- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
-* Gene Kranz:Just relied on orgzn/personal checklists & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
+* Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
+* Dont over engineer , Reduce operational burden 
+* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
+* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
+* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
-
-## Get Organized
-**GTD** 
-* PEEP(Place for everything , everything has its own place) -> Don’t search things twice 
+## GTD
 * When in Doubt Minimize/Throw out
-* use bullet journal , Templates for repeatable stuff , Checklist Review
-* DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
+* PEEP(Place for everything , everything has its own place) -> Don’t search things twice 
 * Search Information/Things : (1) LATCH principle (2) Organize for Findability (3) Easy Accessibility
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 * GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
-* Time management inside out( Julie Morgenstern ) : https://youtu.be/0f7eSoUPjGc?si=_oGkOvXWQEkR0wOL
-* [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting-started/flying-lessons/routines/#google_vignette)
+* use bullet journal , Templates for repeatable stuff , Checklist Review
+* DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
 
 **Konmari**
 * Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First , Ask Yourself If It Sparks Joy
@@ -75,129 +103,61 @@
 **Japanese Concepts**
 * 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
 * Kaizen , Wabi sabi , Lean Thinking , Minimize Wastage , JIT Supply chain
-* [7 Japanese Concepts For Self-Improvement](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
+* [7 Japanese Concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
 
-## Study
-* **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
+## Tech Tips
+**Search**
+- Search : Ctrl K(Browser) , windows cmd glass , Blog 101 titles(Search content)
+- Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt (set this in browser)
+- Learn and Use ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
 
-**Golden Book - notebook imp points - revision on weekends**
-* Tables till 20, Factorials till 10, Square roots till 10,
-* Squares from 1 to 30, Cubes from 1 to 20,
-* Fractions and their Decimal Notations,
-* Powers of 2, 3 and 5 till 7th power,
+**Browser**
+- Workspace use tabs (do Left Right cmp) , learn and use browser extension
+- **Print pdf : select custom range to print pages you like**
+- Use sumatra pdf / edge to highlight text in pdf
+- Chrome : Click + for new tab
+- Firefox : default search eng , add site keyword , F9 reading , screenshot easy way
 
-**Calculator**
-* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
-* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
-* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
+**Windows 10**
+- Win: use F4 address bar , windows breadcrumb address bar, arrows to navigate sub folders ,multiple desktops ( Ctrl Windows D )
+- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+- Visualize Data w/ Dashboard and Line graphs
+- Use sites <www.pricewatch.com>
+- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
 
+**Gcal**
+- Use gcal(tickler file/reminders)
+- Trello/Bring the milk app ,Todoist 
 
-**Tiago Bujo**
-* [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
-* [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
-* [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
-* [bujo guide](https://youtu.be/DRt8j7H1GvE?si=urSpgB2tKbHMWILW)
+**Email**
+- gmail : canned responses
+- outlook : templates , boiler plate writeup , checklists ,
+- short , cut to the chase , use headers Q FYI Req
+- Summary First / Details Body/ Data Appendix (BUF)
 
-**Speed Reading**
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
-* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+**Images**
+- Tips : portrait/landscape , crop , resize , compress , send to ms outlook (shrink size)
+- jpg to pdf (1) ilovepdf (2) win print img , collage rvsn notes
 
-**problem solving**
-* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
-* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+**Excel**
+- xls : Arrange All Windows , Quick access toolbar pin it ,
+- learn shortcut keys for freq used operations
+- Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
+- Automation : VBA , VB script , batch , selenium , unix shell
 
+**MS PPT**
+- Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+- MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+- Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats
+- Word : Document Templates , Styles, S/c keys , Word tips ,
 
+## Management
 **SME**
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
 * [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+* manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
 
-## Tech Tips
-**Tech Tips**
-- Embrace technology, simplify life , reduce clutter
-- Learn shortcut keys Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive
-- Use tv for edu purpose , phone to read blogs
-- Download yt playlist , edx and udemy to view content offline
-- Organize yt songs and prayer playlist
-
-**Search**
-- Browser : Ctrl K(Search)
-- windows cmd glass(Search)
-- Blog 101 titles(Search content)
-- Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt
-- Learn and Use ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
-
-**Browser**
-- Workspace use tabs (do Left Right cmp) ,
-- learn and use browser extension
-- **Print pdf : select custom range to print pages you like**
-- Use sumatra pdf / edge to highlight text in pdf
-- Chrome : Click + for new tab, google search , tips
-- Firefox : default search eng , add site keyword , F9 reading , screenshot easy way
-
-**Windows 10**
-- Use Windows Virtual Desktop ( Ctrl Windows D )
-- Master shortcut keys for MS Office , G Suite products
-- Use windows breadcrumb address bar , arrows to navigate sub folders
-- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
-- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
-- Visualize Data w/ Dashboard and Line graphs
-- Use sites <www.pricewatch.com>
-- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
-- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
-
-**Gcal**
-- Use gcal(web based calendar as tickler file/reminders)
-- use text file(todo.txt) / xls weekly calendar
-- Trello/Bring the milk app ,Todoist / g keep
-
-**Email**
-- short , cut to the chase , use headers Q FYI Req
-- Summary First / Details Body/ Data Appendix
-- gmail : canned responses
-- outlook : templates , boiler plate writeup , checklists ,
-
-**Windows**
-- win : learn cmd names -> win R | use Right click of mouse
-- Work : quick logger script vbs ,
-- blogs : copy snippets to wiki , read docs offline (pdfs)
-- Win: use F4 address bar , multiple desktops
-- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
-
-**Images**
-- image tips ( best shot , portrait/landscape , crop , resize , compress
-- send to ms outlook (shrink size)
-- jpg to pdf (1) ilovepdf (2) win print img
-
-**Excel**
-- xls : Arrange All Windows
-- learn shortcut keys for freq used operations
-- Quick access toolbar pin it ,
-
-**MS office**
-- Microsoft s/c keys - PPT, Word,Excel,Outlook , Project , onenote
-- Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-- MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
-- Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
-- Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats
-- Word : Document Templates , Styles, S/c keys , Word tips ,
-- Automation : VBA , VB script , batch , selenium , unix shell
-
-**Life Hacker Notes**
-- Master message search , Common Replies (canned response) , quick text , filter low priority msg
-- logical naming scheme (files) , run prompt lifehacker \*.doc , mac spotlight
-- thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
-- use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
-- org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
-- Ctrl + k , lifehacker.com , ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
-- g adv search , site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
-- For tools - know the basic path ,search for hacks and tips , master power user concepts
-
-## Management
 **Management**
 - Metrics : Revenue/Sales , New & repeat clients, Employee utilization
 * Know Your Products , Know Contract Details (T&C) – in and out ,  Understand Revenue and Profit Targets (Mix)
@@ -211,14 +171,13 @@
 
 **Apple**
 1. **Moola Mantray of Apple : Simplify , Simplify , Simplify**
-1. Tim Cook : Ask dist cut Invry 75% , Min Supplrs 100/24 , Closed 10/19 warehouse , reduced invry 2 months, Cut Prd Dev  4/2 mon (Save money) 
-1. Reduce cycle time , Cut down inventory , min no of suppliers and hand offs
 1. 1.Simplify 2.Focus 3.Relentless in execution)
 1. 2 by 2 matrix to prioritize Prd development
+1. Reduce cycle time , Cut down inventory , min no of suppliers and hand offs
+1. Tim Cook : Ask dist cut Invry 75% , Min Supplrs 100/24 , Closed 10/19 warehouse , reduced invry 2 months, Cut Prd Dev  4/2 mon (Save money) 
 1. Product Line review ,Eliminate excess Prd lines (70%), Find stuff not to do , Cross off Low ROI prj from List
 1. Launch events(choreograph, backup) -> Direct Responsible Individual ,Long List of Checklist (OEM/Product rollout)
 1. Ask MS "Need Help" , Simple Deal , "these are the things we care about" 
-1. 'Good artists copy, great artists steal.'
 1. Decide what NOT to do is as imp as what to do (Companies/Products)
 1. Emp retreat : top 100 to 10 , write 100 , cross out 7 , ONLY Do Three
 
@@ -228,13 +187,6 @@
 * Imp Not Urgent : Savings , Investments , Insurance , Capital Inv (Edu , Trg) , Preventive Health , Investment – tools
 * Not imp , urgent : Impulse Spend , Interest loan money , entmnt , Guilt gifts , Extra tools / gadgets , Urgency costs ( overnight shipg charges)
 * Not Imp , not urgent : Waste , Loss from bad judgement , Self destructive habits , gambling , Tools w/ feature you never use , Shopping sprees
-
-**Behavioral Finance ( list of bias)**
-* Anchoring and Adjustment , Availability , Conservatism  , Confirmation 
-* Cognitive Dissonance  , Endowment , Framing , Hindsight , 
-* Illusion of Control  , Mental Accounting , Loss Aversion 
-* Overconfidence , Optimism , Recency , Regret Aversion  , Representativeness 
-* Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
 
 **Warren Buffett**
 * Benjamin Franklin says: "An investment in knowledge pays the best interest".
@@ -250,6 +202,13 @@
 * If you took our top fifteen decisions out, we’d have a pretty average record. It wasn’t hyperactivity, but a hell of a lot of patience. You stuck to your principles and when opportunities came along, you pounced on them with vigor –Charlie Munger
 
 
+**Behavioral Finance ( list of bias)**
+* Anchoring and Adjustment , Availability , Conservatism  , Confirmation 
+* Cognitive Dissonance  , Endowment , Framing , Hindsight , 
+* Illusion of Control  , Mental Accounting , Loss Aversion 
+* Overconfidence , Optimism , Recency , Regret Aversion  , Representativeness 
+* Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
+
 ## Tables
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
@@ -264,15 +223,16 @@
 | Lots of surprises |                         | Automation/ Use of Technology |
 
 **To learn**
-* Basics : Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format
-* UPSC : The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , 
-* AMZ :  Amazon Press Release , Amazon FAQ , Whitepapers
-* PM : WBS , Project Schedule , Fin modeling
-* P Fin : Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb
-* Consultant : Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams
-* Case Ivw : 26 Case I Fx , Guesstimate Qs
-* PDM :  User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples
-* Design :  UI Patterns , DB Models , IA examples , Web Design
-* Others : SQL Queries , batch prog ,  cmd , Python code snippets
-* manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
+| Area         | Topics                                                                                           |
+|--------------|--------------------------------------------------------------------------------------------------|
+| Study Skills | Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format                      |
+| P Fin        | Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb                   |
+| PM :         | WBS , Project Schedule , Fin modeling                                                            |
+| AMZ :        |  Amazon Press Release , Amazon FAQ , Whitepapers                                                 |
+| Consultant   | Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams                                     |
+| Case Ivw     | 26 Case I Fx , Guesstimate Qs                                                                    |
+| PDM          | User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples  |
+| Design       | UI Patterns , DB Models , IA examples , Web Design                                               |
+| Prog         | SQL Queries , batch prog ,  cmd , Python code snippets                                           |
+| UPSC         | The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , |
 
