@@ -1,23 +1,18 @@
 ## Notes
 **notes**
-- **OPK (Other People Knowledge Nothing New Its already solved)** 
-- Leverage OPM Other People Money , OPE 
-- **Engineer:use notepad(text) file to track ALL uid , mf investments**
-- dba : set reminders for 15 min tasks
 * Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs) 
+- Leverage OPM Other People Money , OPE 
+- **OPK (Other People Knowledge Nothing New Its already solved)** 
+- **Engineer:use notepad(text) file to track ALL uid , mf investments**
+- **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
+* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
 * **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
 - Minimize **ALL OR NONE** approach 
 - Invert problem , Check Constraints and Assumptions , Occams Razor
 - Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
+- dba : set reminders for 15 min tasks
 - Maintain wiki/cheat sheet for key technologies/learning areas
 - Read Amazon Press release / FAQ / Google blogs / PIB notes
-- **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
-* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
-- Amazon Working Backwards : Write Press Release (feature/benefits), FAQ , Define Customer Exp(Mockup ,Usecase) , 6p Narratives to SLT
-- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
-- JW : 1p task list , MM : Problem , solution analysis essay 
-- PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
-* Gene Kranz:Just relied on orgzn/personal checklists & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
 
 **Tech Tips**
 - Embrace technology, simplify life , reduce clutter
@@ -31,7 +26,7 @@
 - blogs : copy snippets to wiki , read docs offline (pdfs)
 - win : learn cmd names -> win R | Work : quick logger script vbs 
 - Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
-
+- You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
 
 **Life Hacker Notes**
 - org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
@@ -152,6 +147,12 @@
 - Word : Document Templates , Styles, S/c keys , Word tips ,
 
 ## Management
+**Amazon**
+- Working Backwards : Write Press Release (feature/benefits) , FAQ
+- Define Customer Experience(Mockup ,Usecase) , 6p Narratives to SLT
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+
 **SME**
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
@@ -164,6 +165,10 @@
 * Read Annual Report , Establish KPIs , Learn those who are doing well , Know other key suppliers
 * Practice Presentations ( Clear Short Messages – Summary / Recommendations) , Get Invited to meetings  , Call No News
 * Make recommendations , Don’t be afraid to Sell , Show case success 
+- Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
+- JW : 1p task list , MM : Problem , solution analysis essay 
+- PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
+* Gene Kranz:Just relied on orgzn/personal checklists & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
 
 **Google**
 * G Lazlo Hierarchy :  HR that works , mass Customization , Anticipation , Nirvana 
