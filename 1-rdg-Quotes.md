@@ -13,8 +13,6 @@
 - dba : set reminders for 15 min tasks
 - Maintain wiki/cheat sheet for key technologies/learning areas
 - Read Amazon Press release / FAQ / Google blogs / PIB notes
-- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
-- You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
 
 **Tech Tips**
 - Embrace technology, simplify life , reduce clutter
@@ -52,6 +50,18 @@
 * R : Pujas , Travel Plan (Hols)
 * Home Imp : EPC , PCB , GTD , Declutter
 * Health : BLSD , exercise , checkup
+
+
+## Poems
+* Matthew 7:7 Seek and you will find 
+- "Ask and it will be given to you; seek and you will find; knock and the door will be opened to you. For everyone who asks."
+- You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
+- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
+* Recourse to Shakespeare to emphasize that tomorrow belongs to the people who prepare for it today
+`There is a tide in the affaris of men , which , taken at the flood , leads on to fortune ;`
+`Omitted , all the voyage of their life is bound in shallows and in miseries`
+`On such a full sea ae we now afloat , And we must take the current when it serves , or Lose our ventures`
+
 
 ## Quotes
 - 'Good artists copy, great artists steal.'
