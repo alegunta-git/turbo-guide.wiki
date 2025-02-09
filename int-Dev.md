@@ -1,3 +1,17 @@
+## Int Handbook
+* Handbook
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* https://github.com/ryanoasis/dev-interview-study-guide
+* travis : https://github.com/moparisthebest
+
 ## DSA 
 * ADT : Arrays , Strings 
 * Linear : Stack , Queue
@@ -36,11 +50,6 @@
 * Tree Breadth First Search , Tree Depth First Search 
 * Topological Sort ,  Cyclic Sort
 * Backtracking ,  0/1 Knapsack (DP)
-
-**Leetcode Patterns**
-* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
-* [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
-* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
 
 ## Algorithms
 **OS**
@@ -136,15 +145,6 @@
 * Jenkins , Containers ( Docker and Kubernetes) 
 * Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
-
-
-## Links
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
-* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
-* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
-
 
 ## WhitePapers
 * Google and Amazon whitepapers
@@ -321,3 +321,69 @@
 * E-book management System.
 * Recruitment system
 
+## Links
+**Leetcode Patterns**
+* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+* [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
+
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
+* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
+* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+
+
+**Devsites**
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
+* tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+* Github.com (issues,readmes,docs,wikis)
+* Q&A : Stack Overflow  ,StackExchange ( code queries) , Quora , Reddit 
+* Interview Prep : Leetcode , geeks for geeks , hackerrank.com 
+* Job Search : Glassdoor  ,Linkedin  ,Indeed , www.angel.co , www.startupweekend.org
+* Docs : mdn , nodejs.org , DevDocs , developer.mozilla.org
+* Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* MOOC : Udemy , Pluralsight , Linkedinlearning ,  skillshare , MIT open courseware , Coursera , 
+* MOOC : Freecodecamp's Blog , Codecademy , khanacademy.org , udacity , futurelearn.com
+* MOOC : MSDN (channel9.msdn.com) , skillzcafe, edx , harvard , byju , unacademy
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
+* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
+* [pdf highlight desklamp](https://desklamp.io/)
+* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
+* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
+* Codecademy.com (free) , Codeschool.com ( 29$/mo) , teamtreehouse.com ( 25,45 ) bentobox.io
+* Learncodethehardway.org Ruby and Python , datasciencemasters.org  , courseera introduction to data science 
+* Data Analysis : Edward Tufte , Python for data analysis , ibmbigdatahub.com/blogs
+* SEO : Moz.com/learn/seo ,Cutroni.com  , The art of SEO  enge et al
+* Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
+* Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
+* Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
+
+**Github Repo**
+* https://github.com/ashishps1
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* https://github.com/wmariuss/awesome-devops
+* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
+* https://github.com/lorabv/awesome-agile
+* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* https://roadmap.sh/backend/project-ideas
+* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* https://github.com/markodenic/web-development-resources
+* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* https://github.com/elsewhencode/project-guidelines
+* https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
