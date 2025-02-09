@@ -24,6 +24,7 @@
 * [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
 * [G guide](https://www.googleguide.com/category/query-input/)
+* ict guide : https://sites.google.com/moe.edu.sg/ictguide/video-conference
 
 ## Chatgpt
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
