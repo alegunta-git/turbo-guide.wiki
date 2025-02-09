@@ -192,11 +192,11 @@
 * Page 17 and rest  Sports etc. (can be skipped)
 
 **Read Newspaper**
-**Know what is and what is NOT important , waste of time to study out of syllabus topics**
-**mark essential topics , Understand the developments instead of memorizing. **
-First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus. 
-events , facts , issues - views/oped , 2.5hrs to 45 min , 
-_Don't focus on political news, remarks, local politics, sports , entertainment, d, awards etc related news_. 
+* **Know what is and what is NOT important , waste of time to study out of syllabus topics**
+* **mark essential topics , Understand the developments instead of memorizing. **
+* First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus. 
+* events , facts , issues - views/oped , 2.5hrs to 45 min , 
+* _Don't focus on political news, remarks, local politics, sports , entertainment, d, awards etc related news_. 
 
 **Focus on **
 * _Gov policies and schemes_ ( administrator/policy maker) 
