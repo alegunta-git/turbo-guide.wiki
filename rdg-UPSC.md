@@ -69,7 +69,8 @@
 * co-op banks , functioning , MDGs and SDGs , Niti ayog report SDG , poverty line 
 * why ax not large bank , parameters large bank , auditors/banking related issues , audit of PSUs , 
 
-* Add topics 
+**Add topics**
+* tbd
 
 ## List of Ministries
 * PMO , Home Affairs (MHA) , External Affairs (MEA)/Defence (MoD)
@@ -192,16 +193,17 @@
 * Page 17 and rest  Sports etc. (can be skipped)
 
 **Read Newspaper**
-* **Know what is and what is NOT important , waste of time to study out of syllabus topics**
-* **mark essential topics , Understand the developments instead of memorizing. **
-* First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus. 
 * events , facts , issues - views/oped , 2.5hrs to 45 min , 
+* **Know what is and what is NOT important , waste of time to study out of syllabus topics**
+* **mark essential topics** , Understand the developments instead of memorizing
+* First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus. 
 * _Don't focus on political news, remarks, local politics, sports , entertainment, d, awards etc related news_. 
 
-**Focus on **
+**Focus on**
 * _Gov policies and schemes_ ( administrator/policy maker) 
 * knowledge on current and past schemes, (a)their features, weaknesses, (b)strengths, performances etc. 
-* (c)background of a scheme as well and the context in which it is released, (d)(poverty alleviation scheme ,wage employment must be understood)
+* (c)background of a scheme as well and the context in which it is released, 
+* (d)(poverty alleviation scheme ,wage employment must be understood)
 * _Gov Dept_: Women and Child Development, Social Justice,  Education,  Health and Family Welfare 
 * _Environment_ : Forest and Climate Change,  Disaster Management, 
 * _Science and Technology_(challenges we are facing are dealt with by these departments)
