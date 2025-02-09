@@ -13,6 +13,8 @@
 - dba : set reminders for 15 min tasks
 - Maintain wiki/cheat sheet for key technologies/learning areas
 - Read Amazon Press release / FAQ / Google blogs / PIB notes
+- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
+- You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
 
 **Tech Tips**
 - Embrace technology, simplify life , reduce clutter
@@ -26,7 +28,6 @@
 - blogs : copy snippets to wiki , read docs offline (pdfs)
 - win : learn cmd names -> win R | Work : quick logger script vbs 
 - Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
-- You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
 
 **Life Hacker Notes**
 - org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
