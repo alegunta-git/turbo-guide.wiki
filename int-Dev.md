@@ -1,11 +1,8 @@
 ## DSA 
-* ADT
-* Arrays , Strings , Stack , Queue
-* **Non-Linear**
-* Linked Lists 
-* Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
-* Trees 
-* Binary tree , Binary search tree , Red Black  , AVL
+* ADT : Arrays , Strings 
+* Linear : Stack , Queue
+* Non-Linear : Linked Lists ( Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
+* Trees : Binary tree , Binary search tree , Red Black  , AVL
   * Operations : Insertion , deletion , traversal
   * Traversal (inorder/preorder/postorder) 
 * Tries (prefix-tree searches )
@@ -141,6 +138,15 @@
 * Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
 
+
+## Links
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
+* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
+* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+
+
 ## CSE 
 **Subjects**
 * **Data Structures and Algorithms , Algorithms Design**
@@ -166,10 +172,45 @@
   * Discrete math 
 * DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 
+**TEXT BOOKS:**
+* Data Structures using C ” A. S. Tanenbaum, Y. Langsam, and M. J. Augenstein, PH//Pearson
+* T. Cormen, C. Leiserson, R. Rivest and C. Stein, Introduction to Algorithms, Third Edition, McGraw-Hill, 2009.
+* R. Motwani and P. Raghavan, Randomized Algorithms, Cambridge University Press, 1995.
+* Dasgupta, C. H. Papadimitriou and U. V. Vazirani, Algorithms, McGraw-Hill, 2008.
+* Database System Concepts, Silberschatz, Korth, McGraw Hill, V edition.
+* Operating System Principles- Abraham Silberchatz, Peter B. Galvin, Greg Gagne 7e
+* Advanced programming in the Unix environment, W.R.Stevens, Pearson education.
+* Data Mining Concepts and Techniques, Han, Kamber, 3% Edition, Morgan Kaufmann
+* J. A. Bondy and U. S. R. Murty. Graph Theory with Applications.
+* Machine Learning â€”- Tom M. Mitchell, - MGH
+* Artificial Intelligence A Modern Approach, Third Edition, Stuart Russell and Peter Norvig,Pearson Education.
+* Natural Language Processing and Information Retrieval: Tanvier Siddiqui, U.S. Tiwary
+* Speech and Natural Language Processing - Daniel Jurafsky & James H Martin, Pearson
+* Concepts of Programming Languages Robert. W. Sebesta 10/E, Pearson Education.
+* Information Storage and Retrieval Systems  Theory and Implementation, Gerald J. Kowalski, Mark T. Maybury, Springer
 
-## Links
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
-* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
-* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+**REFERENCE BOOKS:**
+* Mining of Massive Datasets, Jure Leskovec Stanford Univ. Anand 
+* Schaum's Outlines Graph Theory, Balakrishnan, TMH
+* Graph Theory with Applications to Engineering And Computer Science, Narsing Deo, PHI
+* Artificial Intelligence,  E. Rich and K.Knight (TMH)
+* Frakes, W.B., Ricardo Baeza-Yates: Information Retrieval Data Structures and Algorithms,
+* UNIX Programming Environment, Kernighan and Pike, PHI/Pearson Education
+* UNIX Internals: The New Frontiers, U. Vahalia, Pearson Education
+* Fundamentals of Database Systems, Elmasri Navrate, Pearson Education
+* Introduction to Database Systems, C.J. Date, Pearson Education
+* Software Engineering, A practitioner's Approach- Roger S. Pressman, 6" edition, Mc Graw Hill
+* The unified modeling language user guide Grady Booch, James Rambaugh, Ivar Jacobson,
+
+**Sample Projects**
+* Passport automation System
+* Book Bank
+* Online Exam Registration
+* Stock Maintenance System
+* Online course reservation system
+* E-ticketing
+* Software Personnel Management System
+* Credit Card Processing
+* E-book management System.
+* Recruitment system
+
