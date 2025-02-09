@@ -1,30 +1,4 @@
 ## Reading Feb 2025
-**Must Read**
-|                       | Jan   | Feb    | 
-|-----------------------|-------|--------|
-| **consultant**        |       |        |
-| minto pyramid         |       |        |
-| xls winston           |       |        |
-| **p fin**             |       |        |
-| tvm yt                |       |        |
-| nism 1                |       |        |
-| nism 2                |       |        |
-| **PM**                |       |        |
-| pmp guide             |       |        |
-| 101 problems          |       |        |
-| 300 qs                |       |        |
-| **Dev int**           |       |        |
-| DSA hubbard           |       | WIP w1 |
-| ctc 6e                |       |        |
-| string algo Narasimha |       |        |
-
-**API**
-* _Api glossary_
-* yt postman
-* books Rest API
-* API Spec eFax
-* LivePrj reqs
-
 **Wishlist**
 * Gita
 * Pedda bala sikhsa
@@ -34,6 +8,26 @@
 * Atlas
 * Ms excel Winston
 * 101 Things I Learned® in Business School 
+* minto pyramid
+
+**PM**                             
+* pmp guide                          
+* 101 problems                       
+* 300 qs                             
+
+**Dev int**                        
+* DSA hubbard (WIP Feb w1 ,w2) 
+* string algo Narasimha              
+* ctc 6e                             
+
+
+**API**
+* _Api glossary_
+* yt postman
+* books Rest API
+* API Spec eFax
+* LivePrj reqs
+
 
 ## P Finance
 **model p/f**
@@ -44,10 +38,10 @@
 **TVM and NISM**
 * rvsn xls fx
 * Yt edu infily ( 1 2 3 4 5)
-* Nism 10 pages/TVM
-* Madhu sinha solved problems
 * NISM 1
 * NISM 2
+* Nism 10 pages/TVM
+* Madhu sinha solved problems
 
 **ETW QA**
 * _P fin clips 3, how to clips_
