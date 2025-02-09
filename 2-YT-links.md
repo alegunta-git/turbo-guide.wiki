@@ -39,6 +39,16 @@
 * [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
 * [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 
+**git**
+* https://tylerthetech.com/github-search-tips/
+* git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
+* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
+* add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
+* https://github.com/lifeparticle/Markdown-Cheatsheet
+
+
 **How to organize**
 * [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
 * [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
