@@ -26,8 +26,7 @@
   * Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
 * All the prefix-tree searches
 
-## Leetcode
-**Top Coding Patterns**
+**Leetcode Top Coding Patterns**
 * Bitwise XOR , Modified Binary Search , Monotonic Stack ,
 * Two Pointers , Fast & Slow Pointers , 
 * Merge Intervals , Sliding Window
