@@ -1,7 +1,7 @@
 Welcome to the turbo-guide wiki!
 
 **Checkout**
-* [Telugu Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
+* [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 
