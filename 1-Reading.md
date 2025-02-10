@@ -1,15 +1,4 @@
 ## Reading Feb 2025
-**Wishlist**
-* Gita
-* Pedda bala sikhsa
-* _Lonely planet india_
-* _wren and martin , pfx & sfx_
-* _Ncert maths class 1-12_
-* Atlas
-* Ms excel Winston
-* 101 Things I Learned® in Business School 
-* minto pyramid
-
 **PM**                             
 * pmp guide                          
 * 101 problems                       
@@ -20,14 +9,23 @@
 * string algo Narasimha              
 * ctc 6e                             
 
-
 **API**
-* _Api glossary_
 * yt postman
 * books Rest API
 * API Spec eFax
 * LivePrj reqs
+* _Api glossary_
 
+**Wishlist**
+* Gita
+* Pedda bala sikhsa
+* Atlas
+* Ms excel Winston
+* 101 Things I Learned® in Business School 
+* minto pyramid
+* _Lonely planet india_
+* _wren and martin , pfx & sfx_
+* _Ncert maths class 1-12_
 
 ## P Finance
 **model p/f**
@@ -36,12 +34,12 @@
 * Gain fin freedom case study
 
 **TVM and NISM**
-* rvsn xls fx
 * Yt edu infily ( 1 2 3 4 5)
-* NISM 1
-* NISM 2
 * Nism 10 pages/TVM
 * Madhu sinha solved problems
+* NISM 1
+* NISM 2
+* _rvsn xls fx_
 
 **ETW QA**
 * _P fin clips 3, how to clips_
@@ -83,5 +81,17 @@
 | oct |                   |            |
 | nov |                   |            |
 | dec | Pfin in* , etw    |            |
+
+## links
+**MOOC**
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
+
+**Tutorials**
+* http://www.w3schools.com/
+* https://www.tutorialspoint.com/
+* https://www.geeksforgeeks.org/html-basics/?ref=lbp
 
 
