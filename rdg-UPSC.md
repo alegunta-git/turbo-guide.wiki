@@ -227,7 +227,7 @@
 * co-op banks , functioning , MDGs and SDGs , Niti ayog report SDG , poverty line 
 * why axis not large bank , parameters large bank , auditors/banking related issues , audit of PSUs , 
 
-**Essay PYQ **
+**Essay PYQ**
 * “The simplest acts of kindness are by far more powerful than a thousand heads bowing in prayer.”– Mahatma Gandhi
 * “Every work has to pass through hundreds of difficulties before succeeding. Those that persevere will see the light, sooner or later.
 * “We can never obtain peace in the outer world until and unless we obtain peace within ourselves.” (Answer in 150 words) (10 Marks)
