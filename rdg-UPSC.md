@@ -195,20 +195,28 @@
 * _Don't focus on political news, remarks, local politics, sports , entertainment, d, awards etc related news_. 
 
 **Focus on**
-| NP Themes                                              | Notes                                                                                                |
-|--------------------------------------------------------|------------------------------------------------------------------------------------------------------|
-| Gov policies and schemes ( administrator/policy maker) | knowledge on current and past schemes                                                                |
-|                                                        | (a)their features, weaknesses, (b)strengths, performances etc.                                       |
-|                                                        | (c)background of a scheme as well and the context in which it is released,                           |
-|                                                        | (d)(poverty alleviation scheme ,wage employment must be understood)                                  |
-| Gov Dept                                               | Women and Child Development, Social Justice,  Education,  Health and Family Welfare                  |
-| Environment                                            | Forest and Climate Change,  Disaster Management,                                                     |
-| Economics                                              | Monetary policy, bank rates , inflation, unemployment                                                |
-| Science and Technology                                 | challenges we are facing are dealt with by these departments                                         |
-| Supreme Court and high court verdict                   | constitution, const amendment, judiciary,                                                            |
-|                                                        | rights and duties of citizens,history of revolutionary judgments                                     |
-|                                                        | keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important |
-| Int Relations and Int news                             |  India-US relations, changes or events , Note  global event , coup in a country, MNC  major decision |
+**NP Themes**
+* _Gov policies and schemes ( administrator/policy maker)_
+  * knowledge on current and past schemes
+  * their features, weaknesses, strengths, performances etc.
+  * background of a scheme as well and the context in which it is released,
+  * (poverty alleviation scheme ,wage employment must be understood)
+* _Gov Dept_	
+  * Women and Child Development, Social Justice, Education, Health and Family Welfare
+* _Environment_	
+  * Forest and Climate Change, Disaster Management,
+* _Economics_
+  * Monetary policy, bank rates , inflation, unemployment
+* _Science and Technology_	
+  * challenges we are facing are dealt with by these departments
+* _Supreme Court and high court verdict_	
+  * constitution, const amendment, judiciary,
+  * rights and duties of citizens,
+  * history of revolutionary judgments
+  * keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important
+* _Int Relations and Int news_	
+  * India-US relations, changes or events , 
+  * Note global event , coup in a country, MNC major decision
 
 
 ## PYQ 
