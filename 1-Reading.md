@@ -21,8 +21,8 @@
 * Pedda bala sikhsa
 * Atlas
 * Ms excel Winston
-* 101 Things I Learned® in Business School 
 * minto pyramid
+* 101 Things I Learned® in Business School 
 * _Lonely planet india_
 * _wren and martin , pfx & sfx_
 * _Ncert maths class 1-12_
@@ -94,4 +94,9 @@
 * https://www.tutorialspoint.com/
 * https://www.geeksforgeeks.org/html-basics/?ref=lbp
 
-
+**books**
+* book summary good to great
+* amazon books best sellers 2024
+* intitle:index.of?pdf java complete reference
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
