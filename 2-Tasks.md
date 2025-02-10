@@ -1,6 +1,4 @@
 ## wiki
-* upsc table 
-* upsc add pyqs
 * sb zlinks add to JS 
 
 ## gd
@@ -17,7 +15,7 @@
 ## completed
 * _Reading pfin IN , ETW_
 * _Reading UPSC ( master ans 2w , ivw prep 1w , comittees 1w , pyqs)_
-
+* _wi upsc add pyqs_
 
 
 
