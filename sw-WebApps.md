@@ -26,6 +26,18 @@
 * [G guide](https://www.googleguide.com/category/query-input/)
 * ict guide : https://sites.google.com/moe.edu.sg/ictguide/video-conference
 
+**tools**
+* [image to text](https://www.onlineocr.net/)
+* [alt sw](https://alternative.me/)
+* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+
+**utils**
+* [gov voter](https://electoralsearch.eci.gov.in/)
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* https://www.croma.com/
+
+
+
 ## Chatgpt
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
 * [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
