@@ -1,3 +1,15 @@
+**Google**
+* [bing](https://www.bing.com/)
+* [G Images](https://images.google.com/)
+* G News : Customize Topics , Locations , Sources
+* G Adv : iphone 15 Site: https://www.theverge.com
+* [G Scholar](https://scholar.google.com/)
+* G Scholar :  Journals , Patents , Conf Papers 
+* [Google shopping](https://shopping.google.com/?pli=1)
+* G Patents
+* G Maps : travel , buildings , floor plans
+* G Translate :
+
 **g search tips**
 * [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
