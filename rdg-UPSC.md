@@ -151,6 +151,12 @@
 * [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
 
+**Newspaper**
+* [The Indian Express](https://indianexpress.com/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+
+
 ** Toppers Notes**
 * https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
 * [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
@@ -200,16 +206,18 @@
 * _Don't focus on political news, remarks, local politics, sports , entertainment, d, awards etc related news_. 
 
 **Focus on**
-* _Gov policies and schemes_ ( administrator/policy maker) 
-* knowledge on current and past schemes, (a)their features, weaknesses, (b)strengths, performances etc. 
-* (c)background of a scheme as well and the context in which it is released, 
-* (d)(poverty alleviation scheme ,wage employment must be understood)
-* _Gov Dept_: Women and Child Development, Social Justice,  Education,  Health and Family Welfare 
-* _Environment_ : Forest and Climate Change,  Disaster Management, 
-* _Science and Technology_(challenges we are facing are dealt with by these departments)
-* _Supreme Court and high court verdict_ : constitution, const amendment, judiciary, histry of revolutionary judgments , rights and duties of citizens
-* keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important
-* _Int Relations and Int news_ : India-US relations, changes or events , Note  global event , coup in a country, MNC  major decision 
-* _Economics_ : monetary policy, bank rates , inflation, unemployment
-
+| NP Themes                                              | Notes                                                                                                |
+|--------------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| Gov policies and schemes ( administrator/policy maker) | knowledge on current and past schemes                                                                |
+|                                                        | (a)their features, weaknesses, (b)strengths, performances etc.                                       |
+|                                                        | (c)background of a scheme as well and the context in which it is released,                           |
+|                                                        | (d)(poverty alleviation scheme ,wage employment must be understood)                                  |
+| Gov Dept                                               | Women and Child Development, Social Justice,  Education,  Health and Family Welfare                  |
+| Environment                                            | Forest and Climate Change,  Disaster Management,                                                     |
+| Economics                                              | Monetary policy, bank rates , inflation, unemployment                                                |
+| Science and Technology                                 | challenges we are facing are dealt with by these departments                                         |
+| Supreme Court and high court verdict                   | constitution, const amendment, judiciary,                                                            |
+|                                                        | rights and duties of citizens,history of revolutionary judgments                                     |
+|                                                        | keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important |
+| Int Relations and Int news                             |  India-US relations, changes or events , Note  global event , coup in a country, MNC  major decision |
 
