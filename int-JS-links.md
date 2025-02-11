@@ -26,27 +26,11 @@
 * https://mgoyal.com/
 
 **Dev Interview**
-* http://katemats.com/interview-questions/
-* https://maxnoy.com/interviews.html
-* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
-* http://kundansingh.com/interview/
-* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
 * https://www.sanfoundry.com/r-programming-questions-answers-overview/
 * [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
 * https://clusterone.blogspot.com/
 * https://www.drdobbs.com/offshore-by-the-numbers/184415074
 * https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
-
-**Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
-* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
 
 
 ## Qs
