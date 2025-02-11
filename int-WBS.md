@@ -22,17 +22,22 @@
 | UPSC         | The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , |
 
 **Job Aids**
-* Project Management
-  * WSR : Good Deck templates – Mckinsey BCG 
-  * Project financials and cost(s) 
+* _Project Management_
   * PM Anti Patterns
-* Reqs : Reqs Patterns , BSA Artifacts  , User Stories , use cases
-* QA : test cases , automation test suite 
-* SCM : Devops patterns  
-* Design : UI Patterns (web) , Mobile Patterns , API Guidelines
-* Coding guidelines  , PR review comments 
-* Back end : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
-
+  * Project financials and cost(s) 
+  * WSR : Good Deck templates – Mckinsey BCG 
+* _BSA_ 
+  * Reqs Patterns 
+  * BSA Artifacts (User Stories , use cases)
+* _QA_
+  * Test cases 
+  * Automation test suite 
+* SCM 
+  * Devops patterns  
+* Developer
+  * Design : UI Patterns (web) , Mobile Patterns , API Guidelines
+  * Coding guidelines  , PR review comments 
+  * Back end : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
 
 ## SDLC Roles
 **TPM Role Expectations**
