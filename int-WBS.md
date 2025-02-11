@@ -7,6 +7,20 @@
 |               |              | mobile ios/Android | DP            |                 |        |
 
 
+**To learn**
+| Area         | Topics                                                                                           |
+|--------------|--------------------------------------------------------------------------------------------------|
+| Study Skills | Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format                      |
+| P Fin        | Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb                   |
+| PM :         | WBS , Project Schedule , Fin modeling                                                            |
+| AMZ :        |  Amazon Press Release , Amazon FAQ , Whitepapers                                                 |
+| Consultant   | Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams                                     |
+| Case Ivw     | 26 Case I Fx , Guesstimate Qs                                                                    |
+| PDM          | User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples  |
+| Design       | UI Patterns , DB Models , IA examples , Web Design                                               |
+| Prog         | SQL Queries , batch prog ,  cmd , Python code snippets                                           |
+| UPSC         | The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , |
+
 **Job Aids**
 * Project Management
   * WSR : Good Deck templates – Mckinsey BCG 
@@ -129,6 +143,45 @@
 * Cloud ( AWS , GCP , Azure)
 * Unix(Linux) ,  Networking basics
 
+
+**QA Testing skills**
+* Test Plan , Test Scenarios  ,
+* Test Cases ( Functional/Negative/Regression )
+* Test Automation : Selenium , Playwright 
+* API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+
+**BSA skills**
+* Reqs ,Requirements Elicitation/Workshop , Document Reqs 
+* Knowledge of Req patterns , Interfaces , Data modeling
+* Use cases , User Stories , User Guides , Diagrams ,
+* Cert : BABOK
+
+**BSA Qs**
+* Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
+* Change Req , Handle CR , Process modeling
+* Use case framework , Explain Use cases , User stories , How capture functional reqs , 
+* Test Planning/Test Creation / test execution
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+
+**RML Patterns**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
+
+**22 Visual models BSA**
+* [22 BSA Visual Models](https://www.bridging-the-gap.com/22-visual-models-used-by-business-analysts/)
+* Activity Diagram , Business Domain Model , Scope Model 
+* Data Flow , Data model ,Use Case , UI Wireframe
+* Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context 
+* Evaluation Criteria , Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Process Flow ,  Process Improvement Progress Report 
+* Navigation Map , Org Chart , Performance Report 
+
+
 ## CSE 
 **Subjects**
 * **Data Structures and Algorithms , Algorithms Design** 
@@ -219,6 +272,38 @@
 * Web Apps : MS Web RDBMS DWBI
 * Enterprise Apps : ERP , CRM , EAI
 
+**IT Frameworks** 
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
+|                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
+| Mobile           | IOS , Android                                                               |
+| Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
+| Database NOSQL   | mongodb , Cassandra                                                         |
+| Messaging        | AMPQ , Kafka                                                                |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery , Javascript , NodeJS                               |
+| Web Frameworks   | React LAMP , MERN , Angular JS |
+| Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap  |
+| Java Frameworks  | Spring , Struts , Hibernate                                                 |
+| Prog Lang        | Javascript , Java , PHP , Python , Rust   |
+| Prog Lang        | Ruby , C C++ Haskell/Erlang, Scala   |
+
+**IT Components**
+| Tech             | Notes                                                                       |
+|------------------|-----------------------------------------------------------------------------|
+| WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
+| Caching          | Redis , memcache                                                            |
+| Microservices    | Spring Bot                                                                  |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
+| Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
+| Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
+| Networking       | HTTPS , TCPIP                                                               |
+| Operating System | Windows , macOS ,  Unix , Linux                                             |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+
 **Certification**
 | Role             | Exam                                             |
 |------------------|--------------------------------------------------|
@@ -235,6 +320,71 @@
 | Networking       | CompTIA , ITIL , CEH , Cisco                     |
 
 
+## Tables
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
 
 
+## PDM 
+**PDM Tech Topics**
+1. NP++(Text editor)
+1. HTML CSS
+1. HTTP , JSON , REST API , API Design
+1. SQL
+1. Python code snippets
+1. Chromedev , G Analytics , e-comm tools
+
+**PDM Handson**
+1. Product Roadmap (gi) 
+1. Product Specification (samples)
+1. Amazon Press Release , Amazon FAQ , 6p narrative
+1. UI Patterns , DB models
+1. IA diagram , UX notes , User Persona  , User Journey 
+
+**PDM Agile**
+* UI Patterns ( Web , Mobile , UI Style guide , Material Design)
+* Product Backlog -> Epics , Features -> UserStories , Acceptance Criteria
+* Personas , Empathy Maps , Wireframes , Story Boards , MVP , Prototype ,  Usability Tests / Sketch Low and HiFi 
+
+**Finance modeling**
+* Budgeting , Pricing  and Financial Models
+* Income Statement , Balance Sheet , Cash flow , Annual Report
+* Business Model (Design , Canvas)  ,  Market research 
+* Key Metrics for Growth and Traffic
+
+**PDM Tools**
+* Roadmap , Issue tracking  , Note Book - To Do List
+* Internal Communication,  Knowledge Sharing  , Feedback
+
+**Practical Skills for PDM**
+* Time Management , Prioritization xls , Asking Q's
+* Platform Know-How , Powerpoint , Keynote , Good Deck Templates - Mck BCG
+* Budgeting , Pricing Models
+* Financial Contracts ( Read Balance Sheet , Cashflow) , key metrics ( net margin , ebidta )
+* Product Canvas - User activities , Features , Impact , Stories
+* Product Brochure , Product Vision , Elevator Pitch
+* Newspaper Ad , A/B Testing , Features ( MVP , Kano , Moscow) , Feature tracking
+* svn/github , HTMLCSS JS , Excel , SQL - Data
+* Adobe Photoshop , Illustrator
+* Usability study , UI Wireframes , seo
+* Web scraping, R IDE syntax commands 
+
+**What is valued at Leading S**
+* Understand business, technology, and customers , Mini-CEO mentality
+* Don’t Waffle , Select Messages Clearly – Top 3 items outline
+* Communication : Ability to frame discussions for execs , engineers , Rehearse before speech
+* Email & Blog (clear , active & succinct notes, elements of style)
+* Willingness to take on unspecified product assignment
+* High tolerance for lots of meetings 
+* Concise email writing , Good external presenter , 
+* Start-up experience , Rapid learning capabilities , Self-directed
 
