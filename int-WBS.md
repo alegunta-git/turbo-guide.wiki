@@ -101,6 +101,94 @@
 * **JIRA** , TFS , Junit 
 * Monitoring : Nagios , End to end tracing : New relic
 
+## Dev Skills
+**Tips**
+* Remember the axiom: "good coders code, great coders reuse."
+* Don't Repeat Yourself (DRY) , Duplication is Evil ,Keep it Simple , Stupid
+* YAGNI : You aren't gonna need it  
+* SOLID 
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End : DB Design ( OLTP/DW) , Query tuning
+* Integration : Cloud  Native Patterns , EAI
+* Devops patterns , SRE , Scalability , Cybersecurity
+
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* OOP Lang ( C++ Java )
+* Data analysis : R , Python , SQL | Web : HTML , CSS , JS 
+* Database (SQL) , Scripting (Python) 
+* Text editor (VIM ,NP++) 
+* IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github)
+* Jenkins , Containers ( Docker and Kubernetes) 
+* Cloud ( AWS , GCP , Azure)
+* Unix(Linux) ,  Networking basics
+
+## CSE 
+**Subjects**
+* **Data Structures and Algorithms , Algorithms Design** 
+* **Operating Systems(unix Internals)**
+* **DBMS**
+* OOAD ,  DWBI  , Data Mining 
+* **Machine Learning** , AI , NLP
+* Statistics ,Probability
+* Discrete Math 
+* Networking
+
+**Textbooks**
+* SICP
+* CLRS 3e : 1-4 , 6-8 , 10-12 , 15, 16 , 22-24 , 34
+* OS : 1-15
+* Korth : 1-4 , 6-8 , 10 , 11 , 14 , 15
+* MIT : CLRS videos , Sicp , Algorithms Design Skienna
+
+**TEXT BOOKS:**
+* Data Structures using C ” A. S. Tanenbaum, Y. Langsam, and M. J. Augenstein, PH//Pearson
+* T. Cormen, C. Leiserson, R. Rivest and C. Stein, Introduction to Algorithms, Third Edition, McGraw-Hill, 2009.
+* R. Motwani and P. Raghavan, Randomized Algorithms, Cambridge University Press, 1995.
+* Dasgupta, C. H. Papadimitriou and U. V. Vazirani, Algorithms, McGraw-Hill, 2008.
+* Database System Concepts, Silberschatz, Korth, McGraw Hill, V edition.
+* Operating System Principles- Abraham Silberchatz, Peter B. Galvin, Greg Gagne 7e
+* Advanced programming in the Unix environment, W.R.Stevens, Pearson education.
+* Data Mining Concepts and Techniques, Han, Kamber, 3% Edition, Morgan Kaufmann
+* J. A. Bondy and U. S. R. Murty. Graph Theory with Applications.
+* Machine Learning â€”- Tom M. Mitchell, - MGH
+* Artificial Intelligence A Modern Approach, Third Edition, Stuart Russell and Peter Norvig,Pearson Education.
+* Natural Language Processing and Information Retrieval: Tanvier Siddiqui, U.S. Tiwary
+* Speech and Natural Language Processing - Daniel Jurafsky & James H Martin, Pearson
+* Concepts of Programming Languages Robert. W. Sebesta 10/E, Pearson Education.
+* Information Storage and Retrieval Systems  Theory and Implementation, Gerald J. Kowalski, Mark T. Maybury, Springer
+
+**REFERENCE BOOKS:**
+* Mining of Massive Datasets, Jure Leskovec Stanford Univ. Anand 
+* Schaum's Outlines Graph Theory, Balakrishnan, TMH
+* Graph Theory with Applications to Engineering And Computer Science, Narsing Deo, PHI
+* Artificial Intelligence,  E. Rich and K.Knight (TMH)
+* Frakes, W.B., Ricardo Baeza-Yates: Information Retrieval Data Structures and Algorithms,
+* UNIX Programming Environment, Kernighan and Pike, PHI/Pearson Education
+* UNIX Internals: The New Frontiers, U. Vahalia, Pearson Education
+* Fundamentals of Database Systems, Elmasri Navrate, Pearson Education
+* Introduction to Database Systems, C.J. Date, Pearson Education
+* Software Engineering, A practitioner's Approach- Roger S. Pressman, 6" edition, Mc Graw Hill
+* The unified modeling language user guide Grady Booch, James Rambaugh, Ivar Jacobson,
+
+**Sample Projects**
+* Passport automation System
+* Book Bank
+* Online Exam Registration
+* Stock Maintenance System
+* Online course reservation system
+* E-ticketing
+* Software Personnel Management System
+* Credit Card Processing
+* E-book management System.
+* Recruitment system
+
 
 ## Skills
 **Adv Tech**
