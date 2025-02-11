@@ -76,14 +76,13 @@
 * [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
 * [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
 * [notion](https://nira.com/how-to-use-notion/)
+* https://www.xda-developers.com/i-turned-my-note-taking-overload-to-an-efficient-pkm-system-heres-what-i-learned/ 
 
 **Study skills**
 * [learning strategies](https://lsc.cornell.edu/notes.html)
 * [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 * [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
-
-**Study Skills **
 * Organize Study Environment Manage Time – Home and College
 * Manage Materials :Use Binder , Filing System , Color Code
 * Priortize what to study (IMP)
