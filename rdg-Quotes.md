@@ -225,30 +225,5 @@
 * Overconfidence , Optimism , Recency , Regret Aversion  , Representativeness 
 * Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
 
-## Tables
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
 
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
-
-**To learn**
-| Area         | Topics                                                                                           |
-|--------------|--------------------------------------------------------------------------------------------------|
-| Study Skills | Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format                      |
-| P Fin        | Excel Functions ( Finance Imp) , TVM Word Pbm set , CFP Inv Fx , Rule of thumb                   |
-| PM :         | WBS , Project Schedule , Fin modeling                                                            |
-| AMZ :        |  Amazon Press Release , Amazon FAQ , Whitepapers                                                 |
-| Consultant   | Issue tree , Mynto Pyramid , Mckinsey deck , Top 10 diagrams                                     |
-| Case Ivw     | 26 Case I Fx , Guesstimate Qs                                                                    |
-| PDM          | User Journey ,  User Persona, User Stories , UX Examples , Roadmap examples , Prd Spec examples  |
-| Design       | UI Patterns , DB Models , IA examples , Web Design                                               |
-| Prog         | SQL Queries , batch prog ,  cmd , Python code snippets                                           |
-| UPSC         | The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , |
 
