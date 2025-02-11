@@ -1,4 +1,4 @@
-## DSA and Dev Interview
+## DSA
 * ADT : Arrays , Strings 
 * Linear : Stack , Queue
 * Non-Linear : Linked Lists ( Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
@@ -13,6 +13,24 @@
    * Hash Table ( collision mitigation ) ,  Linked Hash Map
    * Heap (min ,max)
 
+## Dev Interview
+**Dev Interview Topics**
+1. DSA : Whiteboard Coding , O(n) notation
+1. High Scalability/WhitePapers  
+1. System Design
+1. OOAD/GoF/RDBMS
+1. Coding Guidelines 
+1. Pull Request Code review comments 
+* Solve Leetcode problems
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+* Interview Pattern (50 min) , Multiple rounds
+  * Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral 
+  * 3 Good , 3 Bad 
+  * What have you learned & what will you try differently next time)
+
 **Top 10 whiteboard challenges**
 * A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
 * Depth-first Search ,
@@ -22,27 +40,13 @@
 * Using a Heap or Priority Queue to keep track of max/min elements
 * Using Hash Table for quick lookups
 
-**Dev Interview Topics**
-* (1) DSA : Whiteboard Coding , O(n) notation  (2)High Scalability/WhitePapers  (3) System Design (4) OOAD/GoF/RDBMS
-* Coding Guidelines , Pull Request Code review comments 
-* Solve Leetcode problems
-  * Start 10 warm up ,Beginner 20 easy , Med 20 med
-  * Basic (Array20 ,LL10,Tree10 , Str10) 
-  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
-* Interview Pattern (50 min)
-  * Multiple rounds
-  * Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral 
-  * 3 Good , 3 Bad 
-  * What have you learned & what will you try differently next time)
-
 **Prep Books**
-1. Fav Prog Lang effectiveSeries - Java C++ Python
 1. **Cracking The Coding Interview: 150 Programming Questions And Solutions**
 1. Elements of Programming Interview
+1. System Design Vol1 , Vol2 
 1. Algorithm Design Manual
 1. CLRS Algorithms
-1. System Design Vol1 , Vol2 
+1. Fav Prog Lang effectiveSeries - Java C++ Python
 
 **Leetcode Top Coding Patterns**
 * Bitwise XOR , Modified Binary Search , Monotonic Stack ,
@@ -97,8 +101,6 @@
 * SVM , NLP (Sentiment analysis) , 
 * Streaming , Data compression(huffman) 
 
-
-
 ## OOAD
 **OOAD Topics**
 * Design an ATM 
@@ -119,12 +121,6 @@
 * Design Facebook - a social network 
 
 ## SysDesign
-**github SysDesign**
-* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
-* https://github.com/karanpratapsingh/system-design
-* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
-* https://github.com/ByteByteGoHq/system-design-101
-
 **System Design Topics**
 **Functional**
 * Security (OAuth , Encryption)
@@ -170,33 +166,34 @@
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 
-
-**System Design Links**
-* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-* https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2
-* https://dev.to/somadevtoo/top-15-system-design-resources-for-programming-interviews-1m15
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
-* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
-* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
-* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
-* [Latency numbers](https://gist.github.com/jboner/2841832)
-* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
-* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
-
-
-
 ## Links
-**NPTEL videos**
+**Cheatsheet**
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* 10 algo : https://hbfs.wordpress.com/2008/12/23/the-10-classes-of-algorithms-every-programmer-must-know-about/
+* coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
+
+**DSA**
 * DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* DSA narendra garg v :  https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv
+* NPTEL DSA narendra garg v :  https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv
 * Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 * Discrete math 
 
-**github OOAD**
-* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+**Leetcode Patterns**
+* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+* [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
+* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
+* yt leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
+* leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
+
+
+**gfg**
+* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
+* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
+* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+
 
 **Scalability**
 * Scalability : Sys Design , SRE , High Scalability 
@@ -216,21 +213,59 @@
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 
-**Leetcode Patterns**
-* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
-* [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
-* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
-* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
-* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+## Int Prep
+**Course prep**
+* [G Intvw](https://www.educative.io/blog/google-coding-interview)
+* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
 
+**blogs**
+* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
+* [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
+* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
+* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
+* https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
+
+
+**System Design Links**
+* [Latency numbers](https://gist.github.com/jboner/2841832)
+* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
+* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
+* https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2
+* https://dev.to/somadevtoo/top-15-system-design-resources-for-programming-interviews-1m15
+* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+
+
+## github
+**github OOAD**
+* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+
+**github SysDesign**
+* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
+* https://github.com/karanpratapsingh/system-design
+* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* https://github.com/ByteByteGoHq/system-design-101
+
+* Handbook
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 
 **Github Repo**
+* travis : https://github.com/moparisthebest
 * https://github.com/ashishps1
 * pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
 * [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* https://github.com/ryanoasis/dev-interview-study-guide
 * https://github.com/wmariuss/awesome-devops
 * https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
 * https://github.com/lorabv/awesome-agile
@@ -243,31 +278,16 @@
 * https://github.com/sindresorhus/awesome?tab=readme-ov-file
 * https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
 
-
-## Int Handbook
-* Handbook
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
-* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
-* https://github.com/ryanoasis/dev-interview-study-guide
-* travis : https://github.com/moparisthebest
-
-
-
-**Devsites**
-* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
-* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
-* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
-* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+**tech writer**
 * tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
 * tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
+
+**Devsites**
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
 * Github.com (issues,readmes,docs,wikis)
 * Q&A : Stack Overflow  ,StackExchange ( code queries) , Quora , Reddit 
 * Interview Prep : Leetcode , geeks for geeks , hackerrank.com 
@@ -297,3 +317,20 @@
 * Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
 * Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
 * Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
+
+## Qs
+**Qs**
+* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
+* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+* https://www.mountaingoatsoftware.com/blog/topics
+* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+
+
