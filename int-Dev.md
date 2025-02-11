@@ -1,27 +1,4 @@
-## Int Handbook
-* Handbook
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
-* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
-* https://github.com/ryanoasis/dev-interview-study-guide
-* travis : https://github.com/moparisthebest
-
-
-
-
-* NPTEL videos
-* DSA narendra garg v :  https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv
-* Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* Discrete math 
-* DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-
-## DSA 
+## DSA and Dev Interview
 * ADT : Arrays , Strings 
 * Linear : Stack , Queue
 * Non-Linear : Linked Lists ( Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
@@ -36,67 +13,16 @@
    * Hash Table ( collision mitigation ) ,  Linked Hash Map
    * Heap (min ,max)
 
-**Algorithms**
-* Real word examples - explain why this is best choice Algorithms ( Big-o for Insert , Delete , Lookup )
-* Sorting Algorithms ( comparison and non-comparison sorting)
-  * Bubble , Selection ,  Insertion
-  * Merge , Shell , Heapsort , Radix Sort 
-* Search
-  * Linear , Binary , Interpolation 
-  * Sublist Search , Fibonacci Search
-* Tree Traversals
-  * memorize inorder , preorder , postorder , level order
-  * Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
-* All the prefix-tree searches
+**Top 10 whiteboard challenges**
+* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
+* Depth-first Search ,
+* Breadth-first search
+* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
+* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
+* Using a Heap or Priority Queue to keep track of max/min elements
+* Using Hash Table for quick lookups
 
-**Leetcode Top Coding Patterns**
-* Bitwise XOR , Modified Binary Search , Monotonic Stack ,
-* Two Pointers , Fast & Slow Pointers , 
-* Merge Intervals , Sliding Window
-* Top 'K' Elements , K-way Merge
-* Island (Matrix Traversal) ,  In-place Reversal LL 
-* Two Heaps , Subsets , Trie 
-* Tree Breadth First Search , Tree Depth First Search 
-* Topological Sort ,  Cyclic Sort
-* Backtracking ,  0/1 Knapsack (DP)
-
-## Algorithms
-**OS**
-* Round Robin
-* FCFS
-* Shortest Job First
-
-**Recommender Systems**
-* Collaborative filtering
-* Content based filtering
-* Matrix factorization
-* Ranking and learning to rank
-
-**Data mining Algorithms**
-* PageRank 
-* Apriori 
-* Naive Bayes 
-* K-means /  kNN- K Nearest Neighbor 
-* SVM Support Vector machines 
-* Linear Prog (capacity planning) 
-* EM /  C4.5  / CART - Classification and Regression Trees 
-* Gradient boosting algorithm and AdaBoosting algorithm
-
-**Machine Learning Algorithms**
-* Linear regression 
-* Logistic regression 
-* Decision tree , classifiers
-* Random forest algorithm
-* Dimensionality reduction algorithms 
-* Unsupervised learning ,  Supervised learning
-* Clustering , euclidean/manhattan/cosine/k-means 
-* hierarchial c , Neural network (ANN)
-* PAC Principal component analysis , Association rules (market basket) 
-* SVM , NLP (Sentiment analysis) , 
-* Streaming , Data compression(huffman) 
-
-## Dev Interview
-**Topics**
+**Dev Interview Topics**
 * (1) DSA : Whiteboard Coding , O(n) notation  (2)High Scalability/WhitePapers  (3) System Design (4) OOAD/GoF/RDBMS
 * Coding Guidelines , Pull Request Code review comments 
 * Solve Leetcode problems
@@ -118,38 +44,62 @@
 1. CLRS Algorithms
 1. System Design Vol1 , Vol2 
 
-**Top 10 whiteboard challenges**
-* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
-* Depth-first Search ,
-* Breadth-first search
-* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
-* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
-* Using a Heap or Priority Queue to keep track of max/min elements
-* Using Hash Table for quick lookups
+**Leetcode Top Coding Patterns**
+* Bitwise XOR , Modified Binary Search , Monotonic Stack ,
+* Two Pointers , Fast & Slow Pointers , 
+* Merge Intervals , Sliding Window
+* Top 'K' Elements , K-way Merge
+* Island (Matrix Traversal) ,  In-place Reversal LL 
+* Two Heaps , Subsets , Trie 
+* Tree Breadth First Search , Tree Depth First Search 
+* Topological Sort ,  Cyclic Sort
+* Backtracking ,  0/1 Knapsack (DP)
+
+## Algorithms
+**Algorithms**
+* Real word examples - explain why this is best choice Algorithms ( Big-o for Insert , Delete , Lookup )
+* Sorting Algorithms ( comparison and non-comparison sorting)
+  * Bubble , Selection ,  Insertion
+  * Merge , Shell , Heapsort , Radix Sort 
+* Search
+  * Linear , Binary , Interpolation 
+  * Sublist Search , Fibonacci Search
+* Tree Traversals
+  * memorize inorder , preorder , postorder , level order
+  * Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
+* All the prefix-tree searches
+
+**OS**
+* Round Robin , FCFS , Shortest Job First
+
+**Reccommender Systems**
+* Collaborative filtering , Content based filtering
+* Matrix factorization ,  Ranking and learning to rank
+
+**Data mining Algorithms**
+* PageRank , Apriori  , Naive Bayes 
+* K-means /  kNN- K Nearest Neighbor 
+* SVM Support Vector machines 
+* Linear Prog (capacity planning) 
+* EM /  C4.5  / CART - Classification and Regression Trees 
+* Gradient boosting algorithm and AdaBoosting algorithm
+
+**Machine Learning Algorithms**
+* Linear regression 
+* Logistic regression 
+* Decision tree , classifiers
+* Random forest algorithm
+* Dimensionality reduction algorithms 
+* Unsupervised learning ,  Supervised learning
+* Clustering , euclidean/manhattan/cosine/k-means 
+* hierarchial c , Neural network (ANN)
+* PAC Principal component analysis , Association rules (market basket) 
+* SVM , NLP (Sentiment analysis) , 
+* Streaming , Data compression(huffman) 
 
 
-## WhitePapers
-* Google and Amazon whitepapers
-* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
-* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-
-## Scalability
-* Scalability : Sys Design , SRE , High Scalability 
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
 ## OOAD
-**github OOAD**
-* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-
 **OOAD Topics**
 * Design an ATM 
 * Design Blackjack and a Deck of Cards 
@@ -239,6 +189,33 @@
 
 
 ## Links
+**NPTEL videos**
+* DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
+* DSA narendra garg v :  https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv
+* Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
+* Discrete math 
+
+**github OOAD**
+* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+
+**Scalability**
+* Scalability : Sys Design , SRE , High Scalability 
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+**WhitePapers**
+* Google and Amazon whitepapers
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
 * [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
@@ -248,6 +225,39 @@
 * [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
 * [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
 * [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+
+
+**Github Repo**
+* https://github.com/ashishps1
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* https://github.com/wmariuss/awesome-devops
+* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
+* https://github.com/lorabv/awesome-agile
+* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* https://roadmap.sh/backend/project-ideas
+* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* https://github.com/markodenic/web-development-resources
+* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* https://github.com/elsewhencode/project-guidelines
+* https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+
+
+## Int Handbook
+* Handbook
+* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
+* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
+* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* https://github.com/ryanoasis/dev-interview-study-guide
+* travis : https://github.com/moparisthebest
+
 
 
 **Devsites**
@@ -287,19 +297,3 @@
 * Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
 * Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
 * Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
-
-**Github Repo**
-* https://github.com/ashishps1
-* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
-* [gh Open PDM](https://github.com/ProductHired/open-product-management)
-* https://github.com/wmariuss/awesome-devops
-* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
-* https://github.com/lorabv/awesome-agile
-* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
-* https://roadmap.sh/backend/project-ideas
-* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
-* https://github.com/markodenic/web-development-resources
-* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
-* https://github.com/elsewhencode/project-guidelines
-* https://github.com/sindresorhus/awesome?tab=readme-ov-file
-* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
