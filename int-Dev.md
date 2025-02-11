@@ -254,7 +254,7 @@
 * https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
 * https://github.com/ByteByteGoHq/system-design-101
 
-* Handbook
+**Handbook**
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
