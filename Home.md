@@ -30,4 +30,4 @@ Welcome to the turbo-guide wiki!
 * https://www.perplexity.ai/
 * [table-magic](https://stevecat.net/table-magic/#)
 * [csv to column](https://convert.town/comma-separated-list-to-column)
-
+* https://www.ilovepdf.com/jpg_to_pdf
