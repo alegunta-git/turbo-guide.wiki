@@ -35,3 +35,13 @@
 
 ## Books 
 * add notes from minto pyramid
+
+**Frameworks**
+* 80/20 Data , 2 by 2 Matrix
+* Zipfs Law (1/x) , Power Curve , Long Tail ,
+* Pro-cons-Fixes 
+* Sorting/Chronologies/Timelines 
+* Decision Matrix/Probability tree
+* Anti-Patterns : Procrastrination , too many choices , Analysis Paralysis
+
+
