@@ -44,4 +44,11 @@
 * Decision Matrix/Probability tree
 * Anti-Patterns : Procrastrination , too many choices , Analysis Paralysis
 
+**Metrics-Svc Industry**
+* Company :  Financial P&L Statements , Revenue,  number of new & repeat clients, 
+* Costs like salaries of employees and overall profitability.
+* Employee - utilization, (percentage of time spent on work that is paid for by the client). 
+* Seniors  : sales ,business that is generated for the company is the primary responsibility.
+* Project :  Project revenue, project profit and collections (AR )
+
 
