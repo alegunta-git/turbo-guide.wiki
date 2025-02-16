@@ -16,6 +16,32 @@
 |                 | Modal Window , Palette window                                                        |
 | Others          | File viewer , Layout manager ,  Look and feel , Mouse over , WIMP                    |
 
+
+**Web Design**
+* IA blue print site ,  top level navigation ( tabs , menu bar , links , buttons ) 
+* sketches / mock ups focus on functionality 
+* text scannable ( intro , header - section , bold and italics , short paras easier to read than text , bullet points to give facts ) 
+* visual metaphor for page elements ( main navigation , sub navigation , sidebar ,  white space , content , footer )
+* user persona , story boards , keep your site organized with IA ( Card sorting )
+* grid , golden ration , 2/3 , 1/3 (1.66 ratio )
+* color wheel , base color , typography , fonts , css style sheets for media 
+* web copy , text present in inverted pyramid ( main heading , sub heading , provide gist , add detail afterward , user can skip low level details)
+* web accessibility ( screen reader , audio. , alt text ) 
+
+**Deliverables**
+* Detailed description of site content
+* Wireframes and prototypes demonstrating site architecture
+* validated through user research and usability testing
+* Taxonomies representing categories and tags
+* Text, edited and proofread
+* Graphic design specifications for all page types
+* Header and footer graphics, logos, buttons, backgrounds
+* Detailed page comps or finished examples of key pages
+* Site graphic standards ,  master page grid templates completed 
+* Finished html template pages , SEO
+* cms templates , content structures , JavaScript scripts , Database tables 
+
+
 **HTML**
 * Web2.0 : Search , Links , Author , Tags , Signals
 * Links:,href , name , target
