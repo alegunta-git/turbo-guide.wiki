@@ -65,7 +65,6 @@
 * _What Every Indian Should Know Before Investing , Vinod Pottayil_
 * _Zerodha p fin notes QR_
 
-
 ## YOY SC reading
 |     | 2024              | 2025       |
 |-----|-------------------|------------|
@@ -81,22 +80,3 @@
 | oct |                   |            |
 | nov |                   |            |
 | dec | Pfin in* , etw    |            |
-
-## links
-**MOOC**
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
-
-**Tutorials**
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* https://www.geeksforgeeks.org/html-basics/?ref=lbp
-
-**books**
-* book summary good to great
-* amazon books best sellers 2024
-* intitle:index.of?pdf java complete reference
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
