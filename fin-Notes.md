@@ -379,6 +379,7 @@
 * [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
 * [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
 * [valueresearchonline.com](http://valueresearchonline.com/)
+* https://gurus.rediff.com/question/qdtl/money/which-best-mutual-funds-india-january-2025-long-term-wealth/5192323
 
 **Stock market links**
 * [moneycontrol.com](http://moneycontrol.com/)
