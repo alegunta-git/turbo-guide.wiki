@@ -11,6 +11,15 @@
 | string algo Narasimha   | _DSA hubbard  ( Feb w1 ,w2)_ |
 | ctc 6e                  |                              |
 
+## Wishlist
+| In progress                                | Done                          |
+|--------------------------------------------|-------------------------------|
+| Gita                                       | _Lonely planet india_         |
+| Ms excel Winston                           | _wren and martin , pfx & sfx_ |
+| minto pyramid                              | _Ncert maths class 1-12_      |
+|  101 Things I Learned® in Business School  |                               |
+| Pedda bala sikhsa                          |                               |
+| Atlas                                      |                               |
 
 ## API
 * yt postman
@@ -19,14 +28,6 @@
 * LivePrj reqs
 * _Api glossary_
 
-
-## Wishlist
-* Gita
-* Ms excel Winston
-* minto pyramid
-* 101 Things I Learned® in Business School 
-* Pedda bala sikhsa
-* Atlas
 
 ## P Finance
 **model p/f**
@@ -41,12 +42,6 @@
 * Madhu sinha solved problems
 * NISM 1
 * NISM 2
-
-
-**Wishlist Done**
-* _Lonely planet india_
-* _wren and martin , pfx & sfx_
-* _Ncert maths class 1-12_
 
 **ETW QA**
 * _P fin clips 3, how to clips_
