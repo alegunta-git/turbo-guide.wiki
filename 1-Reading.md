@@ -1,7 +1,24 @@
 ## PM                             
-* pmp guide                          
-* 101 problems                       
-* 300 qs                             
+| In Progress                             | Done |
+|-----------------------------------------|------|
+| pmp guide                               |      |
+| 101 problems                            |      |
+| 300 qs                                  |      |
+
+## Dev
+| In Progress             | Done                         |
+|-------------------------|------------------------------|
+| string algo Narasimha   | _DSA hubbard  ( Feb w1 ,w2)_ |
+| ctc 6e                  |                              |
+
+
+## API
+* yt postman
+* books Rest API
+* API Spec eFax
+* LivePrj reqs
+* _Api glossary_
+
 
 ## Wishlist
 * Gita
@@ -11,17 +28,6 @@
 * Pedda bala sikhsa
 * Atlas
 
-## API
-* yt postman
-* books Rest API
-* API Spec eFax
-* LivePrj reqs
-* _Api glossary_
-
-## Dev
-* string algo Narasimha              
-* ctc 6e                  
-
 ## P Finance
 **model p/f**
 * Dhirendra p/f                
@@ -29,16 +35,13 @@
 * Gain fin freedom case study
 
 **TVM and NISM**
+* _rvsn xls fx_
 * Yt edu infily ( 1 2 3 4 5)
 * Nism 10 pages/TVM
 * Madhu sinha solved problems
 * NISM 1
 * NISM 2
-* _rvsn xls fx_
 
-***
-**Dev Done**
-* _DSA hubbard  ( Feb w1 ,w2)_ 
 
 **Wishlist Done**
 * _Lonely planet india_
@@ -68,7 +71,6 @@
 * _The Money Guide by Anushka Rathod_
 * _What Every Indian Should Know Before Investing , Vinod Pottayil_
 * _Zerodha p fin notes QR_
-
 
 ***
 
