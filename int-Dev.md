@@ -1,4 +1,5 @@
 ## DSA
+* prep : https://dev.to/somadevtoo/10-must-read-data-structures-and-algorithms-books-for-developers-39f1
 * ADT : Arrays , Strings 
 * Linear : Stack , Queue
 * Non-Linear : Linked Lists ( Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
