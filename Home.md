@@ -3,7 +3,6 @@ Welcome to the turbo-guide wiki!
 **Checkout**
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
-* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 
 **News**
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
@@ -20,14 +19,18 @@ Welcome to the turbo-guide wiki!
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
-**Sites**
+**Google**
 * [youtube](https://www.youtube.com/)
 * [G Advanced](https://www.google.com/advanced_search)
 * [G books](https://books.google.com/)
+
+**QA**
 * reddit , quora , twitter , wikipedia
 * [wolfram alpha](https://www.wolframalpha.com/)
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
+
+**Tools**
 * [table-magic](https://stevecat.net/table-magic/#)
 * [csv to column](https://convert.town/comma-separated-list-to-column)
 * https://www.ilovepdf.com/jpg_to_pdf
@@ -49,9 +52,7 @@ Welcome to the turbo-guide wiki!
 * intitle:index.of?pdf java complete reference
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
-
-
-
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 
 
 
