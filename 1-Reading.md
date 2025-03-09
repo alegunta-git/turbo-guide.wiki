@@ -1,9 +1,11 @@
+**To Do**
+* Add r1 to r8 reading
+
+
 ## PM                             
-| In Progress                             | Done |
-|-----------------------------------------|------|
-| pmp guide                               |      |
-| 101 problems                            |      |
-| 300 qs                                  |      |
+* pmp guide
+* 300 qs
+* 101 problems
 
 ## Dev
 | In Progress             | Done                         |
