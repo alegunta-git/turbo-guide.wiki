@@ -21,13 +21,23 @@
 * [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
 * [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
 
-
 **basics**
 * never-memorize-something-that-you-can-look-up-einstein
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+
+**SME**
+* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+
 
 ## GTD
 **Tiago Bujo**
@@ -44,12 +54,6 @@
 * [Simplify Space PL](https://www.youtube.com/@SimplifyYourSpace/playlists)
 * [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting-started/flying-lessons/routines/#google_vignette)
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
-* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 * pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
 * [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
