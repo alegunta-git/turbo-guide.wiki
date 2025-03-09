@@ -1,2 +1,1 @@
-* abcasd
-* asdcasda
+abc
