@@ -43,6 +43,18 @@
 * [org documents easily in malayalam](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=12)
 * [Simplify Space PL](https://www.youtube.com/@SimplifyYourSpace/playlists)
 * [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting-started/flying-lessons/routines/#google_vignette)
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
+* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
+* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
+* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
+
+
 
 ## PDM Tech
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
