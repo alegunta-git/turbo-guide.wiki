@@ -39,7 +39,6 @@
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)
 
 ## Frontend
-## UI Patterns
 **eCommerce Site UI Controls**
 * About page , Accepted payment methods , 
 * Added to basket , Alternatives to buying
