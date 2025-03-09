@@ -1,6 +1,6 @@
 ## Notes
 **notes**
-* Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs) 
+- Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs) 
 - Leverage OPM Other People Money , OPE 
 - **OPK (Other People Knowledge Nothing New Its already solved)** 
 - **Engineer:use notepad(text) file to track ALL uid , mf investments**
@@ -51,17 +51,14 @@
 * Home Imp : EPC , PCB , GTD , Declutter
 * Health : BLSD , exercise , checkup
 
-
 ## Poems
 * Matthew 7:7 Seek and you will find 
 - "Ask and it will be given to you; seek and you will find; knock and the door will be opened to you. For everyone who asks."
 - You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
-- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
 * Recourse to Shakespeare to emphasize that tomorrow belongs to the people who prepare for it today
 `There is a tide in the affaris of men , which , taken at the flood , leads on to fortune ;`
 `Omitted , all the voyage of their life is bound in shallows and in miseries`
 `On such a full sea ae we now afloat , And we must take the current when it serves , or Lose our ventures`
-
 
 ## Quotes
 - 'Good artists copy, great artists steal.'
@@ -87,17 +84,11 @@
 * Customize good approaches , write sop for working soution
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
 * Dont over engineer , Reduce operational burden 
-* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
-* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
-* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
 
 ## GTD
 * When in Doubt Minimize/Throw out
 * PEEP(Place for everything , everything has its own place) -> Don’t search things twice 
 * Search Information/Things : (1) LATCH principle (2) Organize for Findability (3) Easy Accessibility
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 * GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
 * use bullet journal , Templates for repeatable stuff , Checklist Review
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
@@ -161,14 +152,7 @@
 **Amazon**
 - Working Backwards : Write Press Release (feature/benefits) , FAQ
 - Define Customer Experience(Mockup ,Usecase) , 6p Narratives to SLT
-- https://www.allthingsdistributed.com/2006/11/working_backwards.html
-- https://fibery.io/blog/product-management/amazon-6-pager/
-
-**SME**
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-* manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
+* SME : manish chokani , louis yamada , Jamie Dimon , wa 4:35 am , Washington Post ed , nyt , wsj front , ft  , the economist 
 
 **Management**
 - Metrics : Revenue/Sales , New & repeat clients, Employee utilization
@@ -217,13 +201,11 @@
 * We read and think. Warren and I do more reading and thinking and less doing than most people in business. That is very uncommon –Charlie Munger
 * If you took our top fifteen decisions out, we’d have a pretty average record. It wasn’t hyperactivity, but a hell of a lot of patience. You stuck to your principles and when opportunities came along, you pounced on them with vigor –Charlie Munger
 
-
 **Behavioral Finance ( list of bias)**
 * Anchoring and Adjustment , Availability , Conservatism  , Confirmation 
 * Cognitive Dissonance  , Endowment , Framing , Hindsight , 
 * Illusion of Control  , Mental Accounting , Loss Aversion 
-* Overconfidence , Optimism , Recency , Regret Aversion  , Representativeness 
+* Overconfidence , Optimism , Recency , Regret Aversion  , Representatives 
 * Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
-
 
 
