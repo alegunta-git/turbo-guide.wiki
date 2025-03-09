@@ -1,14 +1,20 @@
+## Notes
+**Golden Book - notebook imp points - revision on weekends**
+* Tables till 20, Factorials till 10, Square roots till 10,
+* Squares from 1 to 30, Cubes from 1 to 20,
+* Fractions and their Decimal Notations,
+* Powers of 2, 3 and 5 till 7th power,
+
 **Levels**
 * Level 1 : xls Formulas Vedic math
 * Level 2 : fin modeling , CFP , TVM problems , Regression 
 * Level 3 : Read Balance Sheet 
 * Level 5 : Real Estate rule of thumb MF / real est / Pick stocks (Stock Pickup ( P/E , PB , div yield % ))
 
-**Golden Book - notebook imp points - revision on weekends**
-* Tables till 20, Factorials till 10, Square roots till 10,
-* Squares from 1 to 30, Cubes from 1 to 20,
-* Fractions and their Decimal Notations,
-* Powers of 2, 3 and 5 till 7th power,
+**Sanskrit**
+* https://www.learnsanskrit.org/guide/
+* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
 
 **calc**
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
@@ -21,8 +27,15 @@
 * 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
 * 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
 
-## Reading
+**Roots**
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+
+## Study Skills
 **Speed Reading**
+* Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
+* What is the point of this sentence, paragraph, or passage?
+* Structure of Paragraph : para 3 parts: topic sentence, supporting sentences, and concluding sentence.
 * [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
 * [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
 * [eff reading](https://jamesclear.com/reading-comprehension-strategies)
@@ -31,13 +44,6 @@
 **Read Book**
 * Highlight Imp Points , Rd Ideas(20%, NOT e2e) , rnd 2 : DONT READ FULL BOOK(**refer to indexed pages**)
 * R1 : skim toc , headings , para , R2 : review Qs , summary e_o_chapter , R3 :  highlight & make notes 
-* read book mortimer : https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv
-* mark a book : https://www.youtube.com/watch?v=9ect7YFveEs
-
-**Speed Reading**
-* Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
-* What is the point of this sentence, paragraph, or passage?
-* Structure of Paragraph : para 3 parts: topic sentence, supporting sentences, and concluding sentence.
 
 **Annotation**
 * Circle unknown words and look up the definitions.
@@ -52,7 +58,6 @@
 * Color code your notes. Use different colors for definitions, questions, thoughts, etc.
 * Give each chapter a title, even if it already has one. Title = Main idea
 
-## Study Skills
 **Note taking**
 * Notetaking : Mindmap , outline 
 * [billgnotes](https://decidingbetter.com/?p=611)
@@ -77,8 +82,6 @@
 * "site:edu production possibilities curve exam"
 * Web Sites Online edu : Toppr. Meritnation smart gurukul , Byju
 
-
-
 ## Writing
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
@@ -96,22 +99,17 @@
 * **Rule 3: Place Related Ideas Together , Order Ideas by Priority , Include Headings , 6 : Consider Using Visuals**
 
 ## Exam Prep
-**Exam Prep**
-* Know Syllabus ( 80%) > Time Mgmt > Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky > Do Mock Exams ( Time )
+**School Exam Prep**
+* Know Syllabus ( 80%) > Time Mgmt 
+* Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky 
+* Do Mock Exams ( Time limit)
 
 **upsc prep tips**
-* Reading newspaper ( must , helpful) , 
-* Newspaper clipping – 6 files ( Categories)
-* Make brief notes for Key news items 
-* Focus / Editorials / View Points
+* Reading newspaper ( must , helpful) , Newspaper clipping – 6 files ( Categories)
+* Make brief notes for Key news items  , Focus / Editorials / View Points
 * Essay Writing – Prewriting / Refine / Revise
 * GK : follow news , read n/p no tv and audio
 * Map Reading : good
-
-**iit prep links**
-* https://www.scribd.com/document/318490609/Micro-Schedule
-* https://www.vidyalankar.org/iitjee/recommended-books
-* https://mystudycart.com/best-books-for-iit-jee-preparation
 
 **IIT Book – Som Paul**
 * 6m – Maths , Daily 40 problems , Vedic maths , Brilliant Tutorials
@@ -133,12 +131,6 @@
 * Note taking , Notes1(rough) , underline , Notes2(topic summaries, formulas, doubts to clarify(online/classroom)) , 
 * Sample problem , re-read , active recall , star tough q's  , Do mock exams (2/3hr slot) 
 * Review mistakes , identify weak areas/mistakes/complex topics
-
-**NEET links**
-* https://www.pw.live/exams/neet/neet-2025-preparation/
-* https://www.pw.live/exams/neet/neet-2024//
-* https://www.pw.live/exams/neet/neet-result-2023/
-* [Books in MBBS from 1st Year to Final Year!😱| MBBS Syllabus - YouTube](https://www.youtube.com/watch?v=4FitjW6BIMk&list=WL&index=2)
 
 **THE ULTIMATE GUIDE TO USE PHYSICS WALLAH APP**
 * Syllabus of various examinations
@@ -167,19 +159,19 @@
 1. Rather who can remember physics/chemistry 60/60% and biology 80 per- cent will get better rank.
 1. If you are not able to understand something just cram or leave it , you are not supposed to do research(rca fail : overenthusiasm)
 
-## Data
-**Finance data**
-* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
-* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
+## Links
+**iit prep links**
+* https://www.scribd.com/document/318490609/Micro-Schedule
+* https://www.vidyalankar.org/iitjee/recommended-books
+* https://mystudycart.com/best-books-for-iit-jee-preparation
 
-**wiki data**
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
-* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
+**NEET links**
+* https://www.pw.live/exams/neet/neet-2025-preparation/
+* https://www.pw.live/exams/neet/neet-2024//
+* https://www.pw.live/exams/neet/neet-result-2023/
+* [Books in MBBS from 1st Year to Final Year!😱| MBBS Syllabus - YouTube](https://www.youtube.com/watch?v=4FitjW6BIMk&list=WL&index=2)
 
-## Books
-**Suggested reading**
+**books Suggested reading**
 * [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
 * [70 dev books](https://learntocodewith.me/posts/programming-books/)
 * [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
@@ -202,7 +194,6 @@
 * [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
-
 **Book download**
 * [NCERT Books](https://ncert.nic.in/textbook.php)
 * [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
@@ -214,23 +205,26 @@
 * http://github.com/vhf/free-programming-books
 * https://www.freegurukul.org/blog/vedamulu-pdf/
 
+**Syllabus**
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
+* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
 
-**git**
-* https://tylerthetech.com/github-search-tips/
-* git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
-* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
-* add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
-* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-* git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
-* https://github.com/lifeparticle/Markdown-Cheatsheet
+**sample papers**
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
 
-**work**
-* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
-* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
-* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
-* [7 Years of Learning in 10 Minutes](https://www.youtube.com/watch?v=eOUcRYHukwk)
+**Finance data**
+* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
+* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
+
+**wiki data**
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
 **data visualization**
 * [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
@@ -239,21 +233,10 @@
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
 
-**Roots**
-* https://www.learnsanskrit.org/guide/
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
-
-**Syllabus**
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-
-
-**sample papers**
-* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
-* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
+**work**
+* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
+* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
+* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
+* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+* [7 Years of Learning in 10 Minutes](https://www.youtube.com/watch?v=eOUcRYHukwk)
