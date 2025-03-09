@@ -4,12 +4,22 @@
 * https://compass.rauias.com/blog/how-read-the-hindu-newspaper-upsc/
 * https://iasbaba.com/how-to-read-the-hindu/
 
-## Subjects
+**Toppers Notes**
+* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
+* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
+* [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
+
+**Newspaper**
+* [The Indian Express](https://indianexpress.com/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+
+
 **pyq**
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * https://www.upscprep.com/plans/
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
 **Reports**
 * [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
@@ -33,16 +43,7 @@
 * [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
 
-**Newspaper**
-* [The Indian Express](https://indianexpress.com/)
-* [IE explained](https://indianexpress.com/section/explained/)
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
 
-
-** Toppers Notes**
-* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
-* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
-* [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
 
 **Topppers blogs**
 * https://abhijeetsinhaupsc.wordpress.com/2018/06/01/making-notes
