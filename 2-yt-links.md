@@ -23,7 +23,7 @@
 
 
 **basics**
-- never-memorize-something-that-you-can-look-up-einstein
+* never-memorize-something-that-you-can-look-up-einstein
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
@@ -73,3 +73,16 @@
 * [yt IR2](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
 * [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
 * [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
+
+
+## YT JS
+* [yt indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
+* [yt recruiter cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
+* [yt cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
+* [yt resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
+* [Prep Your Resume for Consulting Applications - YouTub](https://www.youtube.com/watch?v=qbkLns3tP7U&list=WL&index=10)
+* [yt Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
+* [Best job-hunting process? (Google Advanced Search + Outbound) - YouTube](https://www.youtube.com/watch?v=7um92PMzd3E&list=WL&index=8)
+* [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
+* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
+* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
