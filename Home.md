@@ -48,6 +48,14 @@ Welcome to the turbo-guide wiki!
 * [table-magic](https://stevecat.net/table-magic/#)
 * [csv to column](https://convert.town/comma-separated-list-to-column)
 * https://www.ilovepdf.com/jpg_to_pdf
+* [image to text](https://www.onlineocr.net/)
+* [alt sw](https://alternative.me/)
+* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+
+**utils**
+* [gov voter](https://electoralsearch.eci.gov.in/)
+* https://myhpgas.in/myHPGas/QuickPay.aspx
+* https://www.croma.com/
 
 **Google**
 * [bing](https://www.bing.com/)
