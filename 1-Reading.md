@@ -21,16 +21,15 @@
 
 
 ## Wishlist
-| In progress                                | Done                          |
-|--------------------------------------------|-------------------------------|
-| Gita                                       | _Lonely planet india_         |
-| Ms excel Winston                           | _wren and martin , pfx & sfx_ |
-| minto pyramid                              | _Ncert maths class 1-12_      |
-|  101 Things I Learned® in Business School  |                               |
-| Pedda bala sikhsa                          |                               |
-| Atlas                                      |                               |
-
-
+* Gita			
+* Pedda bala sikhsa	
+* Atlas	
+* 101 Things I Learned® in Business School	
+* Ms excel Winston		
+* minto pyramid		
+* _Lonely planet india_  
+* _wren and martin , pfx & sfx_
+* _Ncert maths class 1-12_
 
 ## P Finance
 **model p/f**
