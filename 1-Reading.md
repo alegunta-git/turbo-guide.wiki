@@ -1,17 +1,24 @@
 **To Do**
 * Add r1 to r8 reading
 
-
 ## PM                             
 * pmp guide
 * 300 qs
 * 101 problems
 
 ## Dev
-| In Progress             | Done                         |
-|-------------------------|------------------------------|
-| string algo Narasimha   | _DSA hubbard  ( Feb w1 ,w2)_ |
-| ctc 6e                  |                              |
+**DSA**
+* _DSA hubbard  ( Feb w1 ,w2)_
+* string algo Narasimha
+* ctc 6e
+
+**API**
+* yt postman
+* books Rest API
+* API Spec eFax
+* LivePrj reqs
+* _Api glossary_
+
 
 ## Wishlist
 | In progress                                | Done                          |
@@ -23,12 +30,6 @@
 | Pedda bala sikhsa                          |                               |
 | Atlas                                      |                               |
 
-## API
-* yt postman
-* books Rest API
-* API Spec eFax
-* LivePrj reqs
-* _Api glossary_
 
 
 ## P Finance
