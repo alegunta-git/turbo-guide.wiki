@@ -1,25 +1,29 @@
-**Google**
-* [bing](https://www.bing.com/)
-* [G Images](https://images.google.com/)
-* G News : Customize Topics , Locations , Sources
-* G Adv : iphone 15 Site: https://www.theverge.com
-* [G Scholar](https://scholar.google.com/)
-* G Scholar :  Journals , Patents , Conf Papers 
-* [Google shopping](https://shopping.google.com/?pli=1)
-* G Patents
-* G Maps : travel , buildings , floor plans
-* G Translate :
-
 **g search tips**
+* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
+* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
-* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
-* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
-* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
 * [Tips Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [popular keywords](https://www.wordstream.com/popular-keywords)
 
+**Dan IRE Tipsheet 2016**
+* wikipedia , references , talk page , CATEGORY Wikipedia entries.
+* images -> “electric motor” motorcycle diagram ,
+* youtube videos 
+* define term , ["childhood * obesity"] , cold * treatment 
+* domain glossary , domain dictionary 
+* domain diagram , domain infographic
+* blogs , forums ,conference ,social nw , fb ,tw , association 
+* QA sites Stack Exchange , reddit site search 
+* g books (toc) , best writers domain  ,  
+* g scholar ,ms research , papers , gov reports 
+* [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
+* [domain tutorial/seminar/training/lesson/lecture]
+* g shopping . amz shopping
 
 **ddg**
 * !a books  , !a iPhone 15 cases (Amazon USA) ,   !ain  ( Amazon india) , !acro rss
@@ -44,24 +48,7 @@
 * google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
 * news ios 15 , password 8 , 5 para lorem  
 
-**Dan IRE Tipsheet 2016**
-* wikipedia , references , talk page , CATEGORY Wikipedia entries.
-* images -> “electric motor” motorcycle diagram ,
-* youtube videos 
-* define term , ["childhood * obesity"] , cold * treatment 
-* domain glossary , domain dictionary 
-* domain diagram , domain infographic
-* blogs , forums ,conference ,social nw , fb ,tw , association 
-* QA sites Stack Exchange , reddit site search 
-* g books (toc) , best writers domain  ,  
-* g scholar ,ms research , papers , gov reports 
-* [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
-* [domain tutorial/seminar/training/lesson/lecture]
-* g shopping . amz shopping
-
 **keywords**
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [popular keywords](https://www.wordstream.com/popular-keywords)
 * Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
 * Keyword + "top 10 tools" "favorite resources" "recommended sites" 
 * Keyword + "whitepapers" "videos"  "podcasts"  "research" 
@@ -70,7 +57,6 @@
 * Keyword + filetype:doc/docx/xls/ppt/pdf 
 * Keyword + inurl:links/resources 
 * **windows cheatsheet** ,video easy recipes , life quotes
-
 
 **101 blog titles**
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
