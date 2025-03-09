@@ -9,6 +9,7 @@
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
 
 **Dan IRE Tipsheet 2016**
 * wikipedia , references , talk page , CATEGORY Wikipedia entries.
@@ -59,7 +60,6 @@
 * **windows cheatsheet** ,video easy recipes , life quotes
 
 **101 blog titles**
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * 100 most popular cross-platform free software , List of Resources for
 * 101 basics/courses ,Fundamentals  Know 
 * beginners/Intermediate/Expert guide
