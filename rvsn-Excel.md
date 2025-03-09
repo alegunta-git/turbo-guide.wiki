@@ -1,5 +1,11 @@
-## TVM
-* add the fx for tvm here
+**HTML**
+* Web2.0 : Search , Links , Author , Tags , Signals
+* Links:,href , name , target
+* Text : Formatting , Section , List(ol,ul,dt) , Block(div,hr,p) , inline(span,a,img)
+* Img:src,url,alt,align,ht,wt
+* Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
+* Forms(Form,action,method,input,name,value,size,text area, select , options)
+
 
 ## UI Patterns
 | Type            | UI elements                                                                          |
@@ -28,7 +34,7 @@
 * web copy , text present in inverted pyramid ( main heading , sub heading , provide gist , add detail afterward , user can skip low level details)
 * web accessibility ( screen reader , audio. , alt text ) 
 
-**Deliverables**
+**Web Design Deliverables**
 * Detailed description of site content
 * Wireframes and prototypes demonstrating site architecture
 * validated through user research and usability testing
@@ -41,14 +47,6 @@
 * Finished html template pages , SEO
 * cms templates , content structures , JavaScript scripts , Database tables 
 
-
-**HTML**
-* Web2.0 : Search , Links , Author , Tags , Signals
-* Links:,href , name , target
-* Text : Formatting , Section , List(ol,ul,dt) , Block(div,hr,p) , inline(span,a,img)
-* Img:src,url,alt,align,ht,wt
-* Tables:border,cell padg ,tr,td,th,colspan | Frames | Style(bgcolor,text color,fonts,size,txt algin)
-* Forms(Form,action,method,input,name,value,size,text area, select , options)
 
 **eCommerce Site UI Controls**
 * About page , Accepted payment methods , 
