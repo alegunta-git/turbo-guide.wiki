@@ -10,22 +10,6 @@
 * Fractions and their Decimal Notations,
 * Powers of 2, 3 and 5 till 7th power,
 
-**Roots**
-* https://www.learnsanskrit.org/guide/
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
-
-**Syllabus**
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-
-
-## Math
 **calc**
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 * [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
@@ -96,12 +80,9 @@
 
 
 ## Writing
-**APA and MLA Format**
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
-
-**Writing**
-* [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
+* [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 
 **Writing for Business Readers**
 * Think Like a Busy Reader , Spoiler alert: Everyone skims.
@@ -114,14 +95,9 @@
 * THE RULES OF WELL-DESIGNED WRITING  : Rule 1: Make Key Information Immediately Visible bottom line up front (BLUF) , 2: Separate Distinct Ideas
 * **Rule 3: Place Related Ideas Together , Order Ideas by Priority , Include Headings , 6 : Consider Using Visuals**
 
-
 ## Exam Prep
 **Exam Prep**
 * Know Syllabus ( 80%) > Time Mgmt > Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky > Do Mock Exams ( Time )
-
-**sample papers**
-* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
-* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
 
 **upsc prep tips**
 * Reading newspaper ( must , helpful) , 
@@ -238,8 +214,6 @@
 * http://github.com/vhf/free-programming-books
 * https://www.freegurukul.org/blog/vedamulu-pdf/
 
-## yt links
-
 
 **git**
 * https://tylerthetech.com/github-search-tips/
@@ -249,7 +223,6 @@
 * https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 * git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
 * https://github.com/lifeparticle/Markdown-Cheatsheet
-
 
 **work**
 * [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
@@ -265,3 +238,22 @@
 * [economist chart of day](https://www.economist.com/graphic-detail)
 * [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
 
+
+**Roots**
+* https://www.learnsanskrit.org/guide/
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
+
+**Syllabus**
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
+* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
+
+
+**sample papers**
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
