@@ -188,3 +188,8 @@
 * https://randsinrepose.com/archives/
 * https://engineeringbolt.com/tech/meta-facebook-engineering-manager-checklist-maximizing-efficiency-and-productivity/
 
+
+**Sql qs**
+* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
+* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
+
