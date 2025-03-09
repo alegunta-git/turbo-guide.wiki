@@ -1,22 +1,4 @@
-**Web Apps**
-* Web Search : Google , Bing , Duck Duck go                              
-* Video Search : Youtube                                                      
-* Image Search : Instagram , Pinterest                                        
-* Movie Search :  IMDB                                                        
-* Social Media : Facebook , Twitter , Tik Tok                                 
-* Portal: Yahoo , MSN , Wordpress , Blogspot                           
-* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
-* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
-* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
-* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
-* Jobs : Linked In , Indeed , Naukri                                  
-* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
-* Maps : G Maps                                                       
-* Storage : G Drive , Dropbox , Onedrive                                 
-* Email : Gmail ,Outlook , Omegle                                      
-* Products : Apple , Microsoft , Samsung , Oracle        
-* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
-* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,             
+     
 
 ## Tips
 * VA 10 google search hacks:https://www.youtube.com/watch?v=Bp1AdmiMHn4
@@ -25,18 +7,6 @@
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
 * [G guide](https://www.googleguide.com/category/query-input/)
 * ict guide : https://sites.google.com/moe.edu.sg/ictguide/video-conference
-
-**tools**
-* [image to text](https://www.onlineocr.net/)
-* [alt sw](https://alternative.me/)
-* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
-
-**utils**
-* [gov voter](https://electoralsearch.eci.gov.in/)
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-* https://www.croma.com/
-
-
 
 ## Chatgpt
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
@@ -427,3 +397,24 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * 1mgapp 
 * Practo
 * Urbanclap
+
+
+**Web Apps**
+* Web Search : Google , Bing , Duck Duck go                              
+* Video Search : Youtube                                                      
+* Image Search : Instagram , Pinterest                                        
+* Movie Search :  IMDB                                                        
+* Social Media : Facebook , Twitter , Tik Tok                                 
+* Portal: Yahoo , MSN , Wordpress , Blogspot                           
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
+* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
+* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
+* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
+* Jobs : Linked In , Indeed , Naukri                                  
+* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
+* Maps : G Maps                                                       
+* Storage : G Drive , Dropbox , Onedrive                                 
+* Email : Gmail ,Outlook , Omegle                                      
+* Products : Apple , Microsoft , Samsung , Oracle        
+* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,  
