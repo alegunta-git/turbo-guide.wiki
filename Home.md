@@ -19,21 +19,11 @@ Welcome to the turbo-guide wiki!
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
-**Google**
-* [youtube](https://www.youtube.com/)
-* [G Advanced](https://www.google.com/advanced_search)
-* [G books](https://books.google.com/)
-
 **QA**
 * reddit , quora , twitter , wikipedia
 * [wolfram alpha](https://www.wolframalpha.com/)
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
-
-**Tools**
-* [table-magic](https://stevecat.net/table-magic/#)
-* [csv to column](https://convert.town/comma-separated-list-to-column)
-* https://www.ilovepdf.com/jpg_to_pdf
 
 **MOOC**
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
@@ -54,5 +44,23 @@ Welcome to the turbo-guide wiki!
 * [crossword](https://www.crossword.in/collections/books)
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 
+**Tools**
+* [table-magic](https://stevecat.net/table-magic/#)
+* [csv to column](https://convert.town/comma-separated-list-to-column)
+* https://www.ilovepdf.com/jpg_to_pdf
 
+**Google**
+* [bing](https://www.bing.com/)
+* [youtube](https://www.youtube.com/)
+* [G Advanced](https://www.google.com/advanced_search)
+* [G books](https://books.google.com/)
+* [G Images](https://images.google.com/)
+* G News : Customize Topics , Locations , Sources
+* G Adv : iphone 15 Site: https://www.theverge.com
+* [G Scholar](https://scholar.google.com/)
+* G Scholar :  Journals , Patents , Conf Papers 
+* [Google shopping](https://shopping.google.com/?pli=1)
+* G Patents
+* G Maps : travel , buildings , floor plans
+* G Translate :
 
