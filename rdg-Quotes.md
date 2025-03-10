@@ -32,7 +32,6 @@
 * Customize good approaches , write sop for working soution
 * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
 * Dont over engineer , Reduce operational burden 
-
 * When in Doubt Minimize/Throw out
 * PEEP(Place for everything , everything has its own place) -> Don’t search things twice 
 * Search Information/Things : (1) LATCH principle (2) Organize for Findability (3) Easy Accessibility
@@ -204,3 +203,18 @@
 * 7/5/3 rule upsc , ans 7 min/Q , Write 5 points in ans , keyword(bullet pts) , Elaborate each point in 3 dimensions 
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * PM : Communication , Communication , Communication
+
+**Frameworks**
+* 80/20 Data , 2 by 2 Matrix
+* Zipfs Law (1/x) , Power Curve , Long Tail ,
+* Pro-cons-Fixes 
+* Sorting/Chronologies/Timelines 
+* Decision Matrix/Probability tree
+* Anti-Patterns : Procrastrination , too many choices , Analysis Paralysis
+
+**Metrics-Svc Industry**
+* Company :  Financial P&L Statements , Revenue,  number of new & repeat clients, 
+* Costs like salaries of employees and overall profitability.
+* Employee - utilization, (percentage of time spent on work that is paid for by the client). 
+* Seniors  : sales ,business that is generated for the company is the primary responsibility.
+* Project :  Project revenue, project profit and collections (AR )
