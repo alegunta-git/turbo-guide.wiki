@@ -132,3 +132,16 @@
 * [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
 * [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
 * [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
+* [Job portals](https://www.keka.com/best-job-portals-in-india)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
+* https://github.com/VGraupera/manager-resources
+* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
+* https://mgoyal.com/
+* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
+* https://clusterone.blogspot.com/
+* https://www.drdobbs.com/offshore-by-the-numbers/184415074
+
+
