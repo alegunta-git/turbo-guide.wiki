@@ -100,9 +100,10 @@
 
 ## Exam Prep
 **School Exam Prep**
-* Know Syllabus ( 80%) > Time Mgmt 
-* Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky 
-* Do Mock Exams ( Time limit)
+* Board Syllabus (CBSE/State) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
+* School (Pvt/Govt) , Classes , school dress uniform , lesson plan , Home Wrk , Class wrk , Exams , Attendance , Sports 
+* Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky > Do Mock Exams ( Time limit)
+* https://entdata.co.in/NMMS25T26/RESULT/result.html
 
 **upsc prep tips**
 * Reading newspaper ( must , helpful) , Newspaper clipping – 6 files ( Categories)
@@ -132,6 +133,17 @@
 * Sample problem , re-read , active recall , star tough q's  , Do mock exams (2/3hr slot) 
 * Review mistakes , identify weak areas/mistakes/complex topics
 
+**How to crack NEET**
+**Remember for competitive exam, time is limited and one can't afford to waste it here and there.(8am to 10pm)**
+1. Study Schedule , Study plan , freq revision session, Solve numerical pbm , draw diagram , mnemonics 
+1. PYQ :check hidden info , eliminate incorrect option, Id weak area , review mistakes 
+1. Skim entire q paper, prioritize qs , id easy qs , Skip difficult qs initially , use shortcuts approx , avoid overthinking second guessing 
+1. There is none who can pay you for your hours spent sitting on table and chair with the book.
+1. _You will be only paid for the pages read and remembered and that too pages selected carefully and not interestingly_.
+1. If a person selects one subject and read all the books written on one subject, he can not clear a competitive exam. 
+1. Rather who can remember physics/chemistry 60/60% and biology 80 per- cent will get better rank.
+1. If you are not able to understand something just cram or leave it , you are not supposed to do research(rca fail : overenthusiasm)
+
 **THE ULTIMATE GUIDE TO USE PHYSICS WALLAH APP**
 * Syllabus of various examinations
 * Test series , Previous Year’s Question Paper , Mock Tests . MCQs
@@ -140,6 +152,7 @@
 * Basics First: Start w/ basics reading NCERT textbooks all subjects. Dive deep into text, diagrams, captions, summaries, points to ponder, and tables.
 * Consistent Revision: Regularly revise topics to reinforce learning.
 * Practice Previous Years’ Questions: Solve past NEET questions to understand exam patterns.
+
 
 **HOW TO SUCCEED AT MEDICAL SCHOOL - AN ESSENTIAL GUIDE TO LEARNING**
 * What to Read : Blooms Taxonomy ,Concept Notes
@@ -151,13 +164,6 @@
 * Clinical Skills : Practice , Simulation , Practice w/ Patients ,
 * Ask for specific feedback Learning Ops : Drug Charts , Drug Rounds , Check Pulse BP, Physio , Radiology
 
-**How to crack NEET**
-**Remember for competitive exam, time is limited and one can't afford to waste it here and there.(8am to 10pm)**
-1. There is none who can pay you for your hours spent sitting on table and chair with the book.
-1. _You will be only paid for the pages read and remembered and that too pages selected carefully and not interestingly_.
-1. If a person selects one subject and read all the books written on one subject, he can not clear a competitive exam. 
-1. Rather who can remember physics/chemistry 60/60% and biology 80 per- cent will get better rank.
-1. If you are not able to understand something just cram or leave it , you are not supposed to do research(rca fail : overenthusiasm)
 
 ## Links
 **iit prep links**
