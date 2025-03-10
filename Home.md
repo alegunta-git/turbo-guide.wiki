@@ -19,6 +19,12 @@ Welcome to the turbo-guide wiki!
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
+**JS**
+* [naukri](https://www.naukri.com/)
+* [linkedin](https://www.linkedin.com/login)
+* [it jobs](https://www.itjobswatch.co.uk/)
+
+
 **QA**
 * reddit , quora , twitter , wikipedia
 * [wolfram alpha](https://www.wolframalpha.com/)
