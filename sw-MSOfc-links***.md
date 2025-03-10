@@ -1,15 +1,22 @@
-## macair
-**Apple Apps**
+## Key items
 * [culture code things](https://culturedcode.com/things/features/)
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
+* [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
+* [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
+* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
+
+## SME Playlist
+* TBD
+
+
+## macair
+* [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
+* [gestures](https://support.apple.com/en-in/HT204895)
 * [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
 * [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
 * [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
-
-**basics**
 * [Mac Tutorials (Keyboard Functions) - YouTube](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=31)
-* [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
-* [gestures](https://support.apple.com/en-in/HT204895)
 * [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
 * [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
 
@@ -66,10 +73,7 @@
 * [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
 
 ## MS onenote
-* [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
-* [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
 * [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
-* [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
 * [on hyperlinks](https://youtu.be/BVUmf4Y-fLA?si=FZT7N5DxUQcvGphS)
 * [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
@@ -80,7 +84,6 @@
 * [get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
 
 ## Windows 
-**Touchpad**
 * [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
 
 **Windows Explorer**
@@ -116,27 +119,6 @@
 * [Easy way to run favorite app - Add any app to right-click menu in Windows - YouTube](https://www.youtube.com/watch?v=NLtsqm_BPak&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=14)
 * [RPA](https://www.youtube.com/watch?edufilter=NULL&v=MBl-3Yb30FA)
 
-## yt Howto
-* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
-* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
-* [[Hindi] WhatsApp tutorial for Beginners part 1 (All tips and tricks about WhatsApp) - YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
-* [How To Read A Paper Quickly & Effectively | Easy Research Reading Technique - YouTube](https://www.youtube.com/watch?v=Gv5ku0eoY6k)
-* [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
-* [Bypass Quora login like a Pro l Quora Best Tip - YouTube](https://www.youtube.com/watch?v=6dLvjxliEwE&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
-* [Part 1: A Quick Intro to Wolfram|Alpha by Stephen Wolfram (low res) - YouTube](https://www.youtube.com/watch?v=iYUGqX-qO_8&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
-* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
-* [How to make Teaching Videos at home | How I record my videos | My Youtube Setup Tour (in Hindi) - YouTube](https://www.youtube.com/watch?v=G3AMepxb5us&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
-* [How to create a Microsoft Account? - YouTube](https://www.youtube.com/watch?v=68jGI6aXKfI&list=WL&index=16)
-* [How to Convert Scanned Image to Editable Text without using any software - YouTube](https://www.youtube.com/watch?v=O9nfRXDrwA4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=14)
-* [E-Learning | How to make video using Power point presentation, with Audio. (2020) - YouTube](https://www.youtube.com/watch?v=PWGT5-kELKQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-* [How to Deregister Amazon Device - YouTube](https://www.youtube.com/watch?v=moZIhH-9Pqw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=8)
-* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
-* [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
-* [How to buy cheap BOOKS in India?📚[Best websites to buy books online💻] Wisewithgrace✨ - YouTube](https://www.youtube.com/watch?v=XcoTM9WKltg&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
-* [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
-* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
-* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 
 ## Utils
 **Notepad++**
@@ -388,5 +370,26 @@
 
 ## MS Project
 
+
+## yt Howto
+* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
+* [[Hindi] WhatsApp tutorial for Beginners part 1 (All tips and tricks about WhatsApp) - YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
+* [How To Read A Paper Quickly & Effectively | Easy Research Reading Technique - YouTube](https://www.youtube.com/watch?v=Gv5ku0eoY6k)
+* [Export highlighted text from pdf using free pdf Exchange Viewer - YouTube](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+* [Bypass Quora login like a Pro l Quora Best Tip - YouTube](https://www.youtube.com/watch?v=6dLvjxliEwE&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
+* [Part 1: A Quick Intro to Wolfram|Alpha by Stephen Wolfram (low res) - YouTube](https://www.youtube.com/watch?v=iYUGqX-qO_8&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
+* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+* [How to make Teaching Videos at home | How I record my videos | My Youtube Setup Tour (in Hindi) - YouTube](https://www.youtube.com/watch?v=G3AMepxb5us&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
+* [How to create a Microsoft Account? - YouTube](https://www.youtube.com/watch?v=68jGI6aXKfI&list=WL&index=16)
+* [How to Convert Scanned Image to Editable Text without using any software - YouTube](https://www.youtube.com/watch?v=O9nfRXDrwA4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=14)
+* [E-Learning | How to make video using Power point presentation, with Audio. (2020) - YouTube](https://www.youtube.com/watch?v=PWGT5-kELKQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+* [How to Deregister Amazon Device - YouTube](https://www.youtube.com/watch?v=moZIhH-9Pqw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=8)
+* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
+* [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
+* [How to buy cheap BOOKS in India?📚[Best websites to buy books online💻] Wisewithgrace✨ - YouTube](https://www.youtube.com/watch?v=XcoTM9WKltg&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
+* [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 
 
