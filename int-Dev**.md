@@ -1,4 +1,4 @@
-## Data Structures and Algorithms
+## DSA
 **DSA**
 * Arrays , Strings 
 * Stack , Queue
