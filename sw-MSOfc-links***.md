@@ -6,10 +6,6 @@
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
 
-## SME Playlist
-* TBD
-
-
 ## macair
 * [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
 * [gestures](https://support.apple.com/en-in/HT204895)
