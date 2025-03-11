@@ -1,66 +1,17 @@
-## DSA
-* prep : https://dev.to/somadevtoo/10-must-read-data-structures-and-algorithms-books-for-developers-39f1
-* ADT : Arrays , Strings 
-* Linear : Stack , Queue
-* Non-Linear : Linked Lists ( Single Linked List , Double Linked List  ( Lists : Insertion , Deletion and Traversal )
+## Data Structures and Algorithms
+**DSA**
+* Arrays , Strings 
+* Stack , Queue
+* Linked Lists ( Single Linked List , Double Linked List  ( List Ops : Insertion , Deletion and Traversal )
 * Trees : Binary tree , Binary search tree , Red Black  , AVL
-  * Operations : Insertion , deletion , traversal
-  * Traversal (inorder/preorder/postorder) 
+* Tree Operations : Insertion , deletion , traversal
+* Tree Traversal (inorder/preorder/postorder) 
+* Graphs : Directed / Undirected / Weighted
+* Social network analysis , NW analysis
+* Hash Table ( collision mitigation ) ,  Linked Hash Map
+* Heap (min ,max)
 * Tries (prefix-tree searches )
-* Graphs
-  * Directed / Undirected / Weighted
-  * Social network analysis , NW analysis
-* **Others**
-   * Hash Table ( collision mitigation ) ,  Linked Hash Map
-   * Heap (min ,max)
 
-## Dev Interview
-**Dev Interview Topics**
-1. DSA : Whiteboard Coding , O(n) notation
-1. High Scalability/WhitePapers  
-1. System Design
-1. OOAD/GoF/RDBMS
-1. Coding Guidelines 
-1. Pull Request Code review comments 
-* Solve Leetcode problems
-  * Start 10 warm up ,Beginner 20 easy , Med 20 med
-  * Basic (Array20 ,LL10,Tree10 , Str10) 
-  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
-* Interview Pattern (50 min) , Multiple rounds
-  * Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral 
-  * 3 Good , 3 Bad 
-  * What have you learned & what will you try differently next time)
-
-**Top 10 whiteboard challenges**
-* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
-* Depth-first Search ,
-* Breadth-first search
-* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
-* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
-* Using a Heap or Priority Queue to keep track of max/min elements
-* Using Hash Table for quick lookups
-
-**Prep Books**
-1. **Cracking The Coding Interview: 150 Programming Questions And Solutions**
-1. Elements of Programming Interview
-1. System Design Vol1 , Vol2 
-1. Algorithm Design Manual
-1. CLRS Algorithms
-1. Fav Prog Lang effectiveSeries - Java C++ Python
-
-**Leetcode Top Coding Patterns**
-* Bitwise XOR , Modified Binary Search , Monotonic Stack ,
-* Two Pointers , Fast & Slow Pointers , 
-* Merge Intervals , Sliding Window
-* Top 'K' Elements , K-way Merge
-* Island (Matrix Traversal) ,  In-place Reversal LL 
-* Two Heaps , Subsets , Trie 
-* Tree Breadth First Search , Tree Depth First Search 
-* Topological Sort ,  Cyclic Sort
-* Backtracking ,  0/1 Knapsack (DP)
-
-## Algorithms
 **Algorithms**
 * Real word examples - explain why this is best choice Algorithms ( Big-o for Insert , Delete , Lookup )
 * Sorting Algorithms ( comparison and non-comparison sorting)
@@ -74,10 +25,10 @@
   * Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
 * All the prefix-tree searches
 
-**OS**
+**OS Algo**
 * Round Robin , FCFS , Shortest Job First
 
-**Reccommender Systems**
+**Recommender Systems**
 * Collaborative filtering , Content based filtering
 * Matrix factorization ,  Ranking and learning to rank
 
@@ -180,7 +131,7 @@
 * DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 * NPTEL DSA narendra garg v :  https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv
 * Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* Discrete math 
+
 
 **Leetcode Patterns**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
@@ -194,8 +145,6 @@
 * [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
 * [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
 
-
-## Int Prep
 **Roadmap**
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
@@ -204,15 +153,7 @@
 * [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
 * [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
-* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
 
-**Course prep**
-* [G Intvw](https://www.educative.io/blog/google-coding-interview)
-* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
-* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
-* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
-* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
 
 **blogs**
 * [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
@@ -296,3 +237,60 @@
 * Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
 * Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
 
+
+## Dev Interview
+**Dev Interview Topics**
+1. DSA : Whiteboard Coding , O(n) notation
+1. High Scalability/WhitePapers  
+1. System Design
+1. OOAD/GoF/RDBMS
+1. Coding Guidelines 
+1. Pull Request Code review comments 
+* Solve Leetcode problems
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+* Interview Pattern (50 min) , Multiple rounds
+  * Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral 
+  * 3 Good , 3 Bad 
+  * What have you learned & what will you try differently next time)
+
+**Top 10 whiteboard challenges**
+* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
+* Depth-first Search ,
+* Breadth-first search
+* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
+* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
+* Using a Heap or Priority Queue to keep track of max/min elements
+* Using Hash Table for quick lookups
+
+**Leetcode Top Coding Patterns**
+* Bitwise XOR , Modified Binary Search , Monotonic Stack ,
+* Two Pointers , Fast & Slow Pointers , 
+* Merge Intervals , Sliding Window
+* Top 'K' Elements , K-way Merge
+* Island (Matrix Traversal) ,  In-place Reversal LL 
+* Two Heaps , Subsets , Trie 
+* Tree Breadth First Search , Tree Depth First Search 
+* Topological Sort ,  Cyclic Sort
+* Backtracking ,  0/1 Knapsack (DP)
+
+**Prep Books**
+1. **Cracking The Coding Interview: 150 Programming Questions And Solutions**
+1. Elements of Programming Interview
+1. System Design Vol1 , Vol2 
+1. Algorithm Design Manual
+1. CLRS Algorithms
+1. Fav Prog Lang effectiveSeries - Java C++ Python
+* prep : https://dev.to/somadevtoo/10-must-read-data-structures-and-algorithms-books-for-developers-39f1
+* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
+* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
+
+
+**Course prep**
+* [G Intvw](https://www.educative.io/blog/google-coding-interview)
+* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
+* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
