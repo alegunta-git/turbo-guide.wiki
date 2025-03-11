@@ -1,4 +1,5 @@
 ## Key items
+* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
 * [culture code things](https://culturedcode.com/things/features/)
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
@@ -6,8 +7,9 @@
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
 * [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
-* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
-* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
+* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [yt Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
 * [yt copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 * [Windows Explorer Address Bar Tricks](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=2&t=1s)
@@ -28,6 +30,8 @@
 * [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
 * [How to make a timeline in powerpoint - YouTube](https://www.youtube.com/watch?v=fMC-Bn86Q4w&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
 * [How to use Eyedropper Tool in PowerPoint - YouTube](https://www.youtube.com/watch?v=N1alsSRGr58&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 
 
 ## IMP
