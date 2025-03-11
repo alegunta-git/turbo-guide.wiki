@@ -78,6 +78,52 @@
 * timeline on , statistics on 
 * videos to watch / podcasts to listen / blogs to read
 
+
+## SDLC 
+**BSA**
+* wireframe tutorial , java ui , customer registration form 
+* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
+* meta data/web service example , mainframe systems screen
+* payroll processing features , Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
+* mobile banking , mobile banking products , oss
+* healthcare regulations in us
+* anti fraud system for banks ,  ,credit appraisal
+* anti money laundering ,aml system requirements , aml functionality , aml transaction monitoring , aml comliance
+
+**Dev SME**
+* Java tutorial (not learn Java) , Try Java course , YouTube videos , courseera , 
+* Cyber security jobs LinkedIn -> Check JD -> Search ethical hacking course udemy , check out syllabus 
+* Intitle: cross site scripting , Indexof hacking books , Computer networking pdf , Cross site scripting pdf owasp 
+* Python decorators site: stackoverflow.com
+* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
+* frontend conferences location:DE
+
+**Site**
+* site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
+* related:github.com , site:livecodestream.dev machine learning
+
+**Src code** 	
+* linux command line history examples - Google Search , bash examples OR programs - Google Search
+* filetype:ppt algorithms 
+* hello world program filetype:py
+* filetype:py regression site:github.com
+* vuejs cheat sheet filetype:pdf
+
+**Tutorials**	
+* **javascript course for beginners udemy**
+* react hooks after 2020 , most starred github project after:2018 before:2019
+* vim editor * and replace examples ( “vim editor find|search )
+* Angular or React , data binding syntax -angularjs
+* "css center a div" , how to do * in python  , #100daysofcode
+* "ember.js tutorials" ,  Define inheritance in oops
+* frontend conferences location:DE
+* "guide to install php5 from source" - Google Search (~tutorial searches for keywords: guide, manual, reference)
+* nagios ~tutorial  (or)  debian installation ~tutorial  
+* “How to install drivers in Ubuntu?” instead of “Troubleshoot driver problems Ubuntu.”
+* intitle:learn regular expression regex 
+* inurl:unspalsh.com "keyboard" , allurl:javascript patterns
+
+
 ## Google Search
 **Google**
 * Google Tab search : ferrets | ferrets pictures | ferrests videos | ferrets news
@@ -293,60 +339,10 @@
 * site:glassdoor.com Java Developer interview questions 
 * oracle sql queries OR Examples for interviews
 
-## SDLC 
-**BSA**
-* wireframe tutorial , java ui , customer registration form 
-* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
-* meta data/web service example , mainframe systems screen
-* payroll processing features , Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
-* mobile banking , mobile banking products , oss
-* healthcare regulations in us
-* anti fraud system for banks ,  ,credit appraisal
-* anti money laundering ,aml system requirements , aml functionality , aml transaction monitoring , aml comliance
 
-**Dev SME**
-* Java tutorial (not learn Java) , Try Java course , YouTube videos , courseera , 
-* Cyber security jobs LinkedIn -> Check JD -> Search ethical hacking course udemy , check out syllabus 
-* Intitle: cross site scripting , Indexof hacking books , Computer networking pdf , Cross site scripting pdf owasp 
-* Python decorators site: stackoverflow.com
-* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
-* frontend conferences location:DE
-
-**Site**
-* site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
-* related:github.com , site:livecodestream.dev machine learning
-
-**Src code** 	
-* linux command line history examples - Google Search , bash examples OR programs - Google Search
-* filetype:ppt algorithms 
-* hello world program filetype:py
-* filetype:py regression site:github.com
-* vuejs cheat sheet filetype:pdf
-
-**Tutorials**	
-* **javascript course for beginners udemy**
-* react hooks after 2020 , most starred github project after:2018 before:2019
-* vim editor * and replace examples ( “vim editor find|search )
-* Angular or React , data binding syntax -angularjs
-* "css center a div" , how to do * in python  , #100daysofcode
-* "ember.js tutorials" ,  Define inheritance in oops
-* frontend conferences location:DE
-* "guide to install php5 from source" - Google Search (~tutorial searches for keywords: guide, manual, reference)
-* nagios ~tutorial  (or)  debian installation ~tutorial  
-* “How to install drivers in Ubuntu?” instead of “Troubleshoot driver problems Ubuntu.”
-* intitle:learn regular expression regex 
-* inurl:unspalsh.com "keyboard" , allurl:javascript patterns
 
 
 ## Youtube
-**Webseries**
-* Action ,  Adventure  ,  Animated  ,  Anthology  ,   Asian 
-* Childrens / Tweens ,   Crime , Horror fiction , Sci Fi 
-* Documentary ,  Drama ,  Dystopian  ,  Experimental Fantasy 
-* LGBT ,  Legal  ,  Literary  ,  Martial arts 
-* Prison ,  Romance  ,,  Science  ,  Superhero 
-* Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy 
-
 **YT Topics**
 * Beauty ,  Fashion & Style Tips  ,  Financial independence
 * Fitness Tips ,  H2 create Videos ,  Kitchen Hacks  ,  Life Hacks 
@@ -370,6 +366,14 @@
 * Life Hacks , Makeup & Beauty Health & Fitness Tips  , 
 * Motivational & Inspirational Videos . Lifestyle Advice
 * Sports  , Travel Vlogging  , Unboxing   ,  Viral Challenges  , World or Local News 
+
+**Webseries**
+* Action ,  Adventure  ,  Animated  ,  Anthology  ,   Asian 
+* Childrens / Tweens ,   Crime , Horror fiction , Sci Fi 
+* Documentary ,  Drama ,  Dystopian  ,  Experimental Fantasy 
+* LGBT ,  Legal  ,  Literary  ,  Martial arts 
+* Prison ,  Romance  ,,  Science  ,  Superhero 
+* Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy 
 
 **Youtube menu**
 - YT ads - Use brave browser
