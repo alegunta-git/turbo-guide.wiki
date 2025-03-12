@@ -18,6 +18,9 @@
 * [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 * pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
+* [timebox](https://youtu.be/GBXpSr1TXgk?si=6pZI0zlh34m_b_pX)
+* [bujo](https://youtu.be/fm15cmYU0IM?si=Kj_G8bhiOyx6jSeA)
+* [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
 
 **Study Skills**
 * [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
