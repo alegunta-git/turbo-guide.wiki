@@ -21,6 +21,10 @@
 * [timebox](https://youtu.be/GBXpSr1TXgk?si=6pZI0zlh34m_b_pX)
 * [bujo](https://youtu.be/fm15cmYU0IM?si=Kj_G8bhiOyx6jSeA)
 * [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
+* [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
+* [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
+* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+
 
 **Study Skills**
 * [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
