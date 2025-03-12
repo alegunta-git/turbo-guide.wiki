@@ -339,9 +339,6 @@
 * site:glassdoor.com Java Developer interview questions 
 * oracle sql queries OR Examples for interviews
 
-
-
-
 ## Youtube
 **YT Topics**
 * Beauty ,  Fashion & Style Tips  ,  Financial independence
@@ -375,13 +372,3 @@
 * Prison ,  Romance  ,,  Science  ,  Superhero 
 * Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy 
 
-**Youtube menu**
-- YT ads - Use brave browser
-- Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
-- trending , adv search (filters) , official cards , search glass , mic , explore yt ,
-- Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) ,
-- hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider
-- play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen
-- dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
-- Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
-- Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
