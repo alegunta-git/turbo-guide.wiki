@@ -1,60 +1,48 @@
 ## Basics
-* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
-* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
-* [yt read book mortimer](https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv)
-* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
-
-**github**
-* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
-* https://github.com/lifeparticle/Markdown-Cheatsheet
-* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-* https://tylerthetech.com/github-search-tips/
-* yt git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
-* yt add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
-* yt git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
-* https://youtube.com/playlist?list=PLBfufR7vyJJ4uRXqarjPKqxYq4_Pexj1V&si=1DwDxsoGRNLEAcM1
-
-**Notes**
-* [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
-* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
-* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
-* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-
-**Read**
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
-* [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
-* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
-* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
-* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
-
-**basics**
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
 * never-memorize-something-that-you-can-look-up-einstein
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
+* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* [yt read book mortimer](https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv)
+* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
+* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
+* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
+
+**Study Skills**
+* [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
+* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
+* [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
+
 
 **SME**
 * [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
 * [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
 * [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-- https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
-* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
 * [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-- https://www.allthingsdistributed.com/2006/11/working_backwards.html
-- https://fibery.io/blog/product-management/amazon-6-pager/
-
 
 ## GTD
 **Tiago Bujo**
+* Inside out Julie Morgenstern : https://youtu.be/0f7eSoUPjGc?si=_oGkOvXWQEkR0wOL
 * [tiago blog](https://www.goodreads.com/author/show/17177938.Tiago_Forte/blog?page=2)
 * [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
 * [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
 * [bujo guide](https://youtu.be/DRt8j7H1GvE?si=urSpgB2tKbHMWILW)
-* Inside out Julie Morgenstern : https://youtu.be/0f7eSoUPjGc?si=_oGkOvXWQEkR0wOL
 
 **How to organize**
 * [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
@@ -62,11 +50,8 @@
 * [org documents easily in malayalam](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=12)
 * [Simplify Space PL](https://www.youtube.com/@SimplifyYourSpace/playlists)
 * [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting-started/flying-lessons/routines/#google_vignette)
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
-* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
 * [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-
 
 ## PDM Tech
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
@@ -91,7 +76,6 @@
 * [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
-
 
 
 ## yt UPSC
@@ -143,5 +127,3 @@
 * [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
 * https://clusterone.blogspot.com/
 * https://www.drdobbs.com/offshore-by-the-numbers/184415074
-
-
