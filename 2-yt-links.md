@@ -4,6 +4,7 @@
 - https://www.poetryfoundation.org/articles/89511/robert-frost-the-road-not-taken
 * [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
 * never-memorize-something-that-you-can-look-up-einstein
+* [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
