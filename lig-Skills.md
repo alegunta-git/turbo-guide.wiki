@@ -15,7 +15,7 @@
 * kundapura saaru : https://youtu.be/gZyhTSdBdEw?si=D-m0uMVdpSBD2tiX
 * [yt nisha m](https://www.youtube.com/watch?v=kRjU6rZ0ni4&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
 * [yt shravani](https://www.youtube.com/watch?v=S1aPK4QwfAU&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
-
+* pongal : https://youtube.com/shorts/cbofLjYSHV8?si=HnJehRkjRVKCX8lR
 
 ## EPC
 **YT**
