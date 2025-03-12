@@ -1,10 +1,27 @@
-**Tips**
+## Help docs
+* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 
+
+
+
+
+## Reference
 **Enterprise apps**
 * [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)
 * [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
 * [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
 
+**github**
+* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
+* https://github.com/lifeparticle/Markdown-Cheatsheet
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* https://tylerthetech.com/github-search-tips/
+* yt git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
+* yt add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
+* yt git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
+* https://youtube.com/playlist?list=PLBfufR7vyJJ4uRXqarjPKqxYq4_Pexj1V&si=1DwDxsoGRNLEAcM1
+
+## ddg
 **ddg bangs tutorial**
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 * [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
@@ -15,6 +32,9 @@
 * [ddg Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
 * [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
 * [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+* [100 Best YouTube Video Ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
+* [Most Visited Websites - Top Websites Ranking for October 2022 | Similarweb](https://www.similarweb.com/top-websites/)
+
 
 ## Browser
 **MS edge**
@@ -29,7 +49,6 @@
 * [Firefox Quick Search ](https://www.youtube.com/watch?v=pmtRBE5iFzY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=8)
 * [Firefox Tips: Screenshots - YouTube](https://www.youtube.com/watch?v=-Rv5MKSBNUM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
 * [FF Search keyword](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
-* [Basic browsing | Firefox Help](https://support.mozilla.org/en-US/products/firefox/basic-browsing-firefox)
 * [Firefox: Browsing with Firefox](https://edu.gcfglobal.org/en/firefox/browsing-with-firefox/1/)
 * [How to search IMDB, Wikipedia from the address bar](https://support.mozilla.org/en-US/kb/how-search-from-address-bar)
 * [Search Archives - The Den | The Den](https://blog.mozilla.org/theden/tag/search/)
@@ -81,7 +100,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 
 ## Google Suite
 **G Keep**
-* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [amazing app](https://www.youtube.com/shorts/bEKPDXpyRnc)
 * [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
 * [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
@@ -150,8 +168,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 **Keywords**
 * [seo tutorial](https://www.f5buddy.com/top-google-query-operators-that-every-seo-expert-should-know/)
 * [seo mango](https://mangools.com/blog/seopedia/)
-* [100 Best YouTube Video Ideas](https://www.simplilearn.com/tutorials/social-media-marketing-tutorial/youtube-video-ideas)
-* [Most Visited Websites - Top Websites Ranking for October 2022 | Similarweb](https://www.similarweb.com/top-websites/)
 
 **Custom Search Engine**
 * w (wikipedia) firefly ( add w as keyword to search)
@@ -401,5 +417,16 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [Download edx courses to your computer - YouTube](https://www.youtube.com/watch?v=AvAS835JiTI)
 * [How to download YouTube playlist videos | Technology Gatherings - YouTube](https://www.youtube.com/watch?v=OsuRpP55QyI)
 * [Download YouTube Videos with youtube-dl](https://davidwalsh.name/download-youtube-videos)
+
+**Youtube menu**
+- YT ads - Use brave browser
+- Explore menu (Gaming, News, Music, Movies, Fashion & Beauty, Learning, Sports, Podcasts, and Shopping)
+- trending , adv search (filters) , official cards , search glass , mic , explore yt ,
+- Watch Videos ( find videos , change settings , diff devices , comment/subscribe , save/share playlist , purchase movies/tv shows) ,
+- hashtags , playlists (long/short create , add/remove videos , save , edit , explore you tab) , watch later , captions ,slider
+- play/pause , next , prev , mute/unmute , vol slider , cc ,annotations , playback speed , quality , theater mode , full screen
+- dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
+- Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
+- Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
 
 
