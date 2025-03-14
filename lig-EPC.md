@@ -1,0 +1,37 @@
+House Construction
+* [Blog House construction](https://houseconstructiontips.com/)
+* [House Plan](https://www.homeplansindia.com/stages-of-house-construction-in-india.html)
+
+Plumbing
+* [yt skilltrain - plumbing](https://www.youtube.com/watch?v=-YCp-msm3oM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=9&pp=gAQBiAQB)
+
+Vendors
+* [UrbanFix](https://urbanfix.co.in/ac-installation-service-bangalore/)
+* [Gapoon Svc](https://www.gapoon.com/bangalore/electrician)
+
+Scooter
+* [Driving license test](https://www.youtube.com/watch?v=i0h0h0Vvk4I&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=10&pp=gAQBiAQB)
+* [motor cycle checklist](https://www.team-bhp.com/forum/motorbikes/180937-my-pdi-checklist-gearless-scooters.html)
+* [bike problem](https://bikeadvice.in/common-problems-bikes-solutions/)
+
+Car
+* [Hand signals](https://www.youtube.com/watch?v=rx5MfkfSYQQ&list=WL&index=4&pp=gAQBiAQB)
+* [Car Left and right](https://www.youtube.com/watch?v=pm-XV0JkYU4&list=WL&index=3&pp=gAQBiAQB)
+
+Yoga
+* https://timesofindia.indiatimes.com/blogs/small-changes-big-differences/18-a-lifestyle-approach-to-improving-hba1c-and-sustainable-weight-loss/
+* [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
+* [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
+
+T2DM
+* [Diabetes Mellitus Treatment USMLE - YouTube](https://www.youtube.com/watch?v=fVSMzcQfeSM&list=WL&index=3)
+* [OMed](https://www.youtube.com/watch?v=MLmLr0KW3f0&list=PLmMyXRtEtJEbk1k9YhlP1QfnGJ2AhLK_-&index=11)
+* [yt dandelion med](https://youtu.be/s-Xpa5UZAZs?si=fAjvDKb5A6MOtQ-a)
+
+Ortho
+* [lower back pain ex](https://www.youtube.com/shorts/R9XTmO8DnEo)
+
+
+## Misc
+* [Jewellery Shopping for Ozy’s Wedding 🌟| Ishaani Krishna. - YouTube](https://www.youtube.com/watch?v=2cJC6OXsvV0&list=WL&index=11&pp=gAQBiAQB)
+* [yt dress well](https://www.youtube.com/watch?v=R9BP1loyA7Y&list=PLmMyXRtEtJEbpcDHcySTAefGOFKPA_e_z&index=4&pp=gAQBiAQB)
