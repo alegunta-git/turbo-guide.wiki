@@ -3,6 +3,7 @@ study tips
 * [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
 * [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
 * [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
 
 **writing**
 * [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
