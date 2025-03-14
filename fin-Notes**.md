@@ -4,7 +4,6 @@
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* YT TVM : https://youtube.com/playlist?list=PLaszgMtgc9pnzmIQWYSEqPU6tU2fMnltp&si=reuqypiDOTjPJRiD
 
 **zerodha**
 * [zerodha varsity](https://zerodha.com/varsity/)
@@ -421,16 +420,11 @@
 * [networth](https://freefincal.com/how-i-learnt-to-keep-it-simple-and-build-a-net-worth-19-times-my-annual-expenses/)
 * Equity MF screener : https://freefincal.com/equity-mutual-fund-screener-july-2024-shortlist-consistent-performers/
 
-**YT**
-* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
-* [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
-
 **Q&A**
 * https://m.rediff.com/amp/getahead/report/how-to-turn-rs-1-lakh-into-rs-1-crore/20250109.htm
 * https://gurus.rediff.com/question/qdtl/money/fd-19lac-where-how-invest-safely-effectively-utilize-daughters-higher/5188580
 * https://m.rediff.com/getahead/report/retirement-goal-rs-2-cr-possible/20250110.htm
 * https://www.zeebiz.com/personal-finance/photo-gallery-sip-swp-mutual-fund-return-monthly-income-calculator-how-investor-can-get-inr-rs-97000-pension-for-44-years-after-monthly-investment-of-17000-for-20-years-retirement-planning-corpus-320947
-* bbmp e-khata : https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl
 * https://www.cnbctv18.com/personal-finance/how-much-health-insurance-should-you-buy-and-when--an-age-wise-breakup-16377221.htm
 * [Retire 40s](https://www.timesnownews.com/web-stories/business/early-retirement-10-expert-financial-tips-to-help-you-retire-in-your-40s/photostory/106979868.cms)
 * https://www.businesstoday.in/entrepreneurship/story/if-i-had-rs-100-i-would-invest-in-zerodhas-nikhil-kamath-reveals-his-investment-preference-354463-2022-11-28
