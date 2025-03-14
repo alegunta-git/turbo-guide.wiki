@@ -118,27 +118,7 @@
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 
-## github
-**Github Repo**
-* travis : https://github.com/moparisthebest
-* https://github.com/ashishps1
-* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
-* [gh Open PDM](https://github.com/ProductHired/open-product-management)
-* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
-* https://github.com/ryanoasis/dev-interview-study-guide
-* https://github.com/wmariuss/awesome-devops
-* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
-* https://github.com/lorabv/awesome-agile
-* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
-* https://roadmap.sh/backend/project-ideas
-* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
-* https://github.com/markodenic/web-development-resources
-* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
-* https://github.com/elsewhencode/project-guidelines
-* https://github.com/sindresorhus/awesome?tab=readme-ov-file
-* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
-
-## Links
+## Links 
 **algo**
 * [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
 * coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
@@ -270,22 +250,3 @@
 * [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
 * https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
 
-**Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
-
-
-**yt**
-* DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* NPTEL DSA narendra garg v :  https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv
-* Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* yt leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
-* yt leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
-* tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
-* tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
-* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
