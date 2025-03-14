@@ -3,15 +3,17 @@ Welcome to the turbo-guide wiki!
 **Checkout**
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
+* [G Finance](https://www.google.com/finance/?hl=en)
 
 **News**
-* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [G Finance](https://www.google.com/finance/?hl=en)
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [DD yadagiri](https://www.youtube.com/@DoordarshanYADAGIRI/featured)
 
 **Press release**
 * [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
 * [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
+* [yt TH March](https://www.youtube.com/playlist?list=PLJxZBt-LTVo8SGo8uuq4NON5D53f3R9eD)
 * [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 
 **Amazon**
