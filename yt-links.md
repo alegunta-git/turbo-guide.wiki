@@ -14,14 +14,14 @@
 * [tiago process](https://www.youtube.com/watch?v=C7MP2yQs0xk&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=27&pp=gAQBiAQB)
 * [use chatgpt effectively](https://www.youtube.com/watch?v=IKkwyPQwdBg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=31&pp=gAQBiAQB)
 * [meal planning](https://www.youtube.com/watch?v=-fQ6mn-ABPQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=42&pp=gAQBiAQB)
-* use yt : https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB
-* use chatgpt learn : https://www.youtube.com/watch?v=MnDudvCyWpc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=21&pp=gAQBiAQB
-* firefox features : https://www.youtube.com/watch?v=HlHwB7KOTOc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=17&pp=gAQBiAQB
-* read web articles safari : https://www.youtube.com/watch?v=QiboqS86hQo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=37&pp=gAQBiAQB
-* gmap trick : https://www.youtube.com/watch?v=tlbsKEsYSWU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=22&pp=gAQBiAQB
-* reqs template gpt : https://www.youtube.com/watch?v=cDEgHCWhP-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=39&pp=gAQBiAQB
-* sm books : https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB
-* study chet : https://www.youtube.com/watch?v=jjev1sePDAo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=19&pp=gAQBiAQB
+* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
+* [use chatgpt learn](https://www.youtube.com/watch?v=MnDudvCyWpc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=21&pp=gAQBiAQB)
+* [firefox features](https://www.youtube.com/watch?v=HlHwB7KOTOc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=17&pp=gAQBiAQB)
+* [read web articles safari](https://www.youtube.com/watch?v=QiboqS86hQo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=37&pp=gAQBiAQB)
+* [gmap trick](https://www.youtube.com/watch?v=tlbsKEsYSWU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=22&pp=gAQBiAQB)
+* [reqs template gpt](https://www.youtube.com/watch?v=cDEgHCWhP-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=39&pp=gAQBiAQB)
+* [sm books[(https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
+* [study chet](https://www.youtube.com/watch?v=jjev1sePDAo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=19&pp=gAQBiAQB)
 
 
 **amz**
