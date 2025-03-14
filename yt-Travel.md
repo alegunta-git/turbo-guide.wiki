@@ -42,7 +42,10 @@
 
 ### Sikkim
 ### Tamil Nadu
+
 ### Telangana
+* [Ramappa Temple](https://maverickonthemove.wordpress.com/2016/11/29/ramappa-temple-the-living-example-of-kakatiya-architecture/)
+
 ### Tripura
 ### Uttar Pradesh
 ### Uttarakhand
