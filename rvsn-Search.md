@@ -1,15 +1,22 @@
+**yt**
+* [g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
+* [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
+* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [yt gn](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
+* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
+
 **g search tips**
-* g search reunion : https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc
-* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
 * [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
-* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
-* [Tips Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
 
 ## ddg
 **ddg bangs tutorial**
@@ -26,8 +33,6 @@
 * [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
 
 **Custom Search Engine**
-* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
 * [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
 * [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
 * [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
