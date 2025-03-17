@@ -28,6 +28,7 @@
 * [if i had to start over](https://www.youtube.com/watch?v=qj5XkVoOGn4&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=18&pp=gAQBiAQB)
 * [master inflation and taxes](https://www.youtube.com/watch?v=SDdFMcC2iUQ&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=21&pp=gAQBiAQB)
 * [1% club](https://www.youtube.com/watch?v=dUYRdW6fYTk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=22&pp=gAQBiAQB)
+* Wint wealth PL : https://www.youtube.com/@WintWealthYT/playlists
 
 ## Ratios
 * [11 thumb rules](https://www.youtube.com/watch?v=w3Y0-Keho9Y&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=6&pp=gAQBiAQB)
