@@ -1,21 +1,9 @@
-NPTEL
-* NPTEL DSA narendra garg v :  https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv
-* Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-
-bsa
+## PDM Tech
+SDLC
 * [yt BA tutorials for beginners](https://www.youtube.com/playlist?list=PL5nViEmyYI0ZpbH5jjFPvMZVDDPqvd080)
 * [yt bsa domain k tip](https://www.youtube.com/shorts/Jceh6MW1WdQ)
+* Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 
-**Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* fe roadmap : https://www.youtube.com/watch?v=lH1bGIEHboI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=35&pp=gAQBiAQB
-
-
-## PDM Tech
 back end
 * [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
 * [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
@@ -56,7 +44,16 @@ tools
 * [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
 
 ## Yt Dev Int
+**Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
+* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* fe roadmap : https://www.youtube.com/watch?v=lH1bGIEHboI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=35&pp=gAQBiAQB
+
 DSA
+* [NPTEL DSA narendra garg](https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv)
 * DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 * [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
 * [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
@@ -88,7 +85,6 @@ tech writer
 * tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
 * tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
 
-
 ## YT JS
 mock int
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
@@ -115,10 +111,6 @@ cv
 * dev cv : https://www.youtube.com/watch?v=KUoHNaQ7RDo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=15&pp=gAQBiAQB
 * cv prep : https://www.youtube.com/watch?v=wEwaHjbcxD4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=38&pp=gAQBiAQB
 
-
-
-
-
 ## github
 **Github Repo**
 * travis : https://github.com/moparisthebest
@@ -138,5 +130,4 @@ cv
 * https://github.com/elsewhencode/project-guidelines
 * https://github.com/sindresorhus/awesome?tab=readme-ov-file
 * https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
-
 
