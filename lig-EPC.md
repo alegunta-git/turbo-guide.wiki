@@ -32,7 +32,9 @@ T2DM
 Ortho
 * [lower back pain ex](https://www.youtube.com/shorts/R9XTmO8DnEo)
 
+## Devices
+* [refill inverter battery water}(https://youtu.be/GaNQqmKY5UE?si=ky1CyrInkHFl2MXH)
 
 ## Misc
-* [Jewellery Shopping for Ozy’s Wedding 🌟| Ishaani Krishna. - YouTube](https://www.youtube.com/watch?v=2cJC6OXsvV0&list=WL&index=11&pp=gAQBiAQB)
+* [J Shopping](https://www.youtube.com/watch?v=2cJC6OXsvV0&list=WL&index=11&pp=gAQBiAQB)
 * [yt dress well](https://www.youtube.com/watch?v=R9BP1loyA7Y&list=PLmMyXRtEtJEbpcDHcySTAefGOFKPA_e_z&index=4&pp=gAQBiAQB)
