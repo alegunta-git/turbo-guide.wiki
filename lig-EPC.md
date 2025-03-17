@@ -33,7 +33,7 @@ Ortho
 * [lower back pain ex](https://www.youtube.com/shorts/R9XTmO8DnEo)
 
 ## Devices
-* [refill inverter battery water}(https://youtu.be/GaNQqmKY5UE?si=ky1CyrInkHFl2MXH)
+* [refill inverter battery water](https://youtu.be/GaNQqmKY5UE?si=ky1CyrInkHFl2MXH)
 
 ## Misc
 * [J Shopping](https://www.youtube.com/watch?v=2cJC6OXsvV0&list=WL&index=11&pp=gAQBiAQB)
