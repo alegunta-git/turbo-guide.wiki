@@ -165,6 +165,7 @@
 
 ## Mobile
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+* [mobile app features](https://attractgroup.com/blog/most-comprehensive-list-of-mobile-app-features-while-developing-a-mobile-application/)
 
 ## API
 **HTTP**
