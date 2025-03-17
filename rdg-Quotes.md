@@ -218,3 +218,22 @@
 * Employee - utilization, (percentage of time spent on work that is paid for by the client). 
 * Seniors  : sales ,business that is generated for the company is the primary responsibility.
 * Project :  Project revenue, project profit and collections (AR )
+
+
+## Book Notes
+**101 Things I Learned in Business School**
+* Quality, price, service: pick two.
+* Write it once.Say it twice. Do fewer things, but do them better.
+* Quantify the variables , A decision is the beginning of a process, not the end of one.
+* Form, storm, norm, perform.
+* If your thinking is sloppy, your business will be sloppy. If you are disorganized, your business will be disorganized
+* Experts know a lot, but often it is better to know how to organize, structure, and contextualize knowledge than to simply have knowledge. 
+* Innovative thinkers don’t merely retain and retrieve lots of information; often they identify and create new patterns and connections that reorient or reframe what others know.
+* Focus on the need, not the solution.A benefit is how it helps the customer
+* One ad, one message.Do your marketing while you’re busy.
+* Compete in existing markets and anticipate new ones
+* What does the audience already know , What is at stake for the audience? , What does the audience need? 
+* A successful entry into a bad venture may be far worse than missing out entirely on a good venture. There’s a trolley every 15 minutes
+
+
+
