@@ -6,6 +6,8 @@
 * _wren and martin , pfx & sfx_
 * _Ncert maths class 1-12_
 * 101 Things I Learned® in Business School	
+* The Hundred-Page Language Models Book
+
 
 ## R1 UPSC
 * The Hindu editorial
