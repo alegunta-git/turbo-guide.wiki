@@ -3,9 +3,6 @@
 * Pedda bala sikhsa	
 * Atlas	
 * _Lonely planet india_  
-* _wren and martin , pfx & sfx_
-* _Ncert maths class 1-12_
-* 101 Things I Learned® in Business School	
 * The Hundred-Page Language Models Book
 
 
