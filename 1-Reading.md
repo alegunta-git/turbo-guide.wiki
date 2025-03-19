@@ -1,82 +1,51 @@
+# R18 Reading 
+* Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+
+| R1 UPSC             | R5 Search / xls           | R5 mck ppt         |
+|---------------------|---------------------------|--------------------|
+| The hindu editorial | _G Search operator(danR)_ | minto pyramid      |
+| PIB press release   | xls fin fx                | mck deck           |
+|                     | xls Fin modeling          |                    |
+| **R2 pdm tech**     | **R3 pdm handson**        | **R7 design**      |
+| HTML                | amz press release         | _Design Interface_ |
+| JSON                | amz white papers          | _UI Patterns_      |
+| SQL                 |                           | _Mobile Patterns_  |
+| NP++                |                           | _Web Design_       |
+|                     |                           | _DB Models_        |
+|                     |                           | API Design         |
+
+
+
+| R7 Dev Int  | R7 PDM Int      | R7 Case Int    |
+|-------------|-----------------|----------------|
+| _DSA_       | Decode          | case wharton   |
+| _Grok OOAD_ | Crack PDM       | case in point  |
+| _SD1_       |  Product Design |  guesstimation |
+
+| R8 P Fin        | R8 PFin Adv |   |
+|-----------------|-------------|---|
+| NISM IA1        | p fin india |   |
+| NISM IA2        | etw mf      |   |
+| online calc     | etw qs      |   |
+| yt case studies |             |   |
+
+
+
 ## Wishlist
 * Gita			
 * Pedda bala sikhsa	
 * Atlas	
-* _Lonely planet india_  
+* string algo Narasimha
+* ctc 6e
 * The Hundred-Page Language Models Book
-
-
-## R1 UPSC
-* The Hindu editorial
-* PIB press release
-* _Economy mind maps_ 
-* _ARC reports_
-
-## R2 PDM tech
-* _Html/web design_
+* _Lonely planet india_  
 * Api design 
   * yt postman
   * books Rest API
   * API Spec eFax
   * LivePrj reqs
   * _Api glossary_
-* Json
-* Sql
-* Np++
 
-## R3 pdm handson 
-* Amz whitepapers 
-* UI Patterns
-* Db models
-
-## R4 BSA
-* _Yt bsa_
-* _Tell stories_
-* _RML Patterns (MS press)_
-* User Stories mountain goat
-* Use case book (Alistair)
-
-## R4 PM
-* Prcl WBS/Estmn 
-* pmp guide
-* 300 qs
-* 101 problems
-* Rita PMP book / pmbok
-* Glassdoor Scrum 
-* Glassdoor PM Qs
-
-## R5 search
-* G search operator
-* Mck deck
-* Minto pyramid
-* Xls fin modeling
-  * Ms excel Winston
-
-## R6 devops
-* CICD
-* Github
-* Jenkins
-
-## R7 Design
-* _Design interface_
-* _web patterns_
-* _mobile patterns_
-
-## R7 Dev Interview
-* _DSA_
-  * _DSA hubbard(Feb w1 ,w2)_
-  * string algo Narasimha
-  * ctc 6e
-* _Grok ooad_
-* _Sd1_
-* _Sd2_
-
-## R7 PDM Interview 
-* guessstimation
-* Case wharton 
-* Crack pdm
-* Decode
-* Product Design
 
 ## R8 P fin
 * **model p/f**
