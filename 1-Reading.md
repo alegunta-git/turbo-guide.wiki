@@ -1,35 +1,100 @@
-# R18 Reading 
+## R18 Reading 
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-| R1 UPSC             | R5 Search / xls           | R5 mck ppt         |
-|---------------------|---------------------------|--------------------|
-| The hindu editorial | _G Search operator(danR)_ | minto pyramid      |
-| PIB press release   | xls fin fx                | mck deck           |
-|                     | xls Fin modeling          |                    |
-| **R2 pdm tech**     | **R3 pdm handson**        | **R7 design**      |
-| HTML                | amz press release         | _Design Interface_ |
-| JSON                | amz white papers          | _UI Patterns_      |
-| SQL                 |                           | _Mobile Patterns_  |
-| NP++                |                           | _Web Design_       |
-|                     |                           | _DB Models_        |
-|                     |                           | API Design         |
+### R1 UPSC
+* The hindu editorial
+* PIB press release
+
+### R5 Search / xls
+* Dan R pdf 2d
+* _G Search operator_
+* xls fin fx 
+* xls Fin modeling
+
+### R5 mck ppt
+* minto pyramid
+* mck deck 
+
+### R2 pdm tech
+* HTML 
+* JSON
+* SQL
+* NP++
+
+### R3 pdm handson
+* amz press release
+* amz white papers
+
+### R7 design ,
+* UI Mar 3d , DB 3d , Web Dec 2d
+* _Design Interface_
+* _UI Patterns_
+* _Mobile Patterns_
+* _Web Design_
+* _DB Models_
+* API Design
+
+### R4 BSA
+* yt 3d , tell 1d , RML 3d 
+* _yt bsa_
+* _tell stories_
+* _RML patterns_
+* user stories m goat
+* use case alistair
+* Test cases
+
+### R4 PM
+* WBS
+* Estimation (prcl)
+* PMBOK
+* Rita PMP 
+* Glassdoor Qs PM 
+* 300 qs 
 
 
-
-| R7 Dev Int  | R7 PDM Int      | R7 Case Int    |
-|-------------|-----------------|----------------|
-| _DSA_       | Decode          | case wharton   |
-| _Grok OOAD_ | Crack PDM       | case in point  |
-| _SD1_       |  Product Design |  guesstimation |
-
-| R8 P Fin        | R8 PFin Adv |   |
-|-----------------|-------------|---|
-| NISM IA1        | p fin india |   |
-| NISM IA2        | etw mf      |   |
-| online calc     | etw qs      |   |
-| yt case studies |             |   |
+### R6 Devops
+* CICD
+* Github
+* Jenkins
 
 
+### R7 Dev Int 
+* DSA Feb 2wk , OOAD Dec 1wk , SD1 1 mon , SD2 1mon
+* _DSA_
+* _Grok OOAD_
+* _SD1_
+* _SD2_
+
+### R7 PDM Int
+* Decode
+* Crack PDM
+* Product Design
+
+### R7 Case Int 
+* case wharton
+* case in point
+* guesstimation
+
+
+### R8 P Fin 
+* NISM IA1
+* NISM IA2
+* online calc
+* yt case studies
+
+### R8 PFin Adv
+* Dec pfin 5d , etw mf 3d , etw qs 5d
+* _p fin india_
+* _etw mf_
+* _etw qs_
+
+
+## Api design 
+* yt postman
+* books Rest API
+* API Spec eFax
+* LivePrj reqs
+* _Api glossary_
 
 ## Wishlist
 * Gita			
@@ -39,12 +104,6 @@
 * ctc 6e
 * The Hundred-Page Language Models Book
 * _Lonely planet india_  
-* Api design 
-  * yt postman
-  * books Rest API
-  * API Spec eFax
-  * LivePrj reqs
-  * _Api glossary_
 
 
 ## R8 P fin
