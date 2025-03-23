@@ -1,18 +1,36 @@
-## Handbook
+## Info
+Handbook
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+
+scalability
 * Scalability : Sys Design , SRE , High Scalability 
 * [High Scalability](http://highscalability.com/all-time-favorites/)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* http://www.catb.org/esr/writings/taoup/html/
+
+
+**Amazon FAQ**
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
+**Pdm**
+* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
+
+## BSA
+* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
+* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
+* [blog aotstudios](https://aoteastudios.com/blog/)
+* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
+* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
 
 ## Github
 Key repo
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* https://www.mountaingoatsoftware.com/blog/topics
 * [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
 * https://github.com/karanpratapsingh/system-design
@@ -24,19 +42,6 @@ Qs
 * [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
 * [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
 * [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-
-**WhitePapers**
-* Google and Amazon whitepapers
-* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
-* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
-* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
-* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
-* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
-* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
-* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
-* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
-* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-
 
 ## PM
 **yt pm**
@@ -77,14 +82,40 @@ Dev Qs
 * [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
 * [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 
+**WhitePapers**
+* Google and Amazon whitepapers
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* [G Search Arch](https://www.spyfu.com/blog/how-do-search-engines-work/)
+* [G Mapreduce](https://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf)
+* [G BigTable](https://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf) 
+* [G ProtocolBuffers](https://spline.de/talks/protobuf.pdf) 
+* [G sawzall](https://static.googleusercontent.com/media/research.google.com/en//archive/sawzall-sciprog.pdf)
+* [FB Thrift](https://www.ijedr.org/papers/IJEDR2102030.pdf)
+* [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
+* [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+
+
 ## Tech Int
-**Sql**
+**Sql qs**
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 * https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
 
 R
 * https://www.sanfoundry.com/r-programming-questions-answers-overview/
+
+## Backend
+**Database design**
+* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
+* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
+* https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
+
+**SQL**
+* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
+* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
+* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)
+
 
 ## PDM
 **PDM Int Prep**
@@ -103,6 +134,7 @@ R
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
 * [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
+## Case
 **CaseInt**
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
