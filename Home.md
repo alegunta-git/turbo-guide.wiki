@@ -19,7 +19,6 @@ Welcome to the turbo-guide wiki!
 **Amazon**
 * [Amz IND](https://www.amazon.in/)
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-* [Amazon in best seller](https://www.amazon.in/gp/bestsellers/kitchen/ref=pd_zg_ts_kitchen##)
 
 **JS**
 * [naukri](https://www.naukri.com/)
@@ -62,21 +61,13 @@ Welcome to the turbo-guide wiki!
 
 **utils**
 * [gov voter](https://electoralsearch.eci.gov.in/)
-* https://myhpgas.in/myHPGas/QuickPay.aspx
-* https://www.croma.com/
 
 **Google**
-* [bing](https://www.bing.com/)
-* [youtube](https://www.youtube.com/)
 * [G Advanced](https://www.google.com/advanced_search)
 * [G books](https://books.google.com/)
 * [G Images](https://images.google.com/)
-* G News : Customize Topics , Locations , Sources
 * G Adv : iphone 15 Site: https://www.theverge.com
 * [G Scholar](https://scholar.google.com/)
-* G Scholar :  Journals , Patents , Conf Papers 
 * [Google shopping](https://shopping.google.com/?pli=1)
-* G Patents
 * G Maps : travel , buildings , floor plans
-* G Translate :
 
