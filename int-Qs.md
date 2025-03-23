@@ -154,3 +154,58 @@ R
 * How do you split large epic stories? Give an example.
 * have you ever moved a Team to start using agile? If so describe the experience and the hurdles you faced.
 * How do you prioritize when you groom your backlog or Take stories into your sprint?
+
+
+## YT Int Prep
+pm
+* [t50 qs](https://www.youtube.com/watch?v=aMk60NnwLoo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=2&pp=gAQBiAQB)
+* [108 qs](https://www.youtube.com/watch?v=C6_Abkok55Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=3&pp=gAQBiAQB)
+* [amz tpm](https://www.youtube.com/watch?v=8EOWgSsk3yM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=4&pp=gAQBiAQB)
+* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+
+**Roadmap**
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
+* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* fe roadmap : https://www.youtube.com/watch?v=lH1bGIEHboI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=35&pp=gAQBiAQB
+
+dev int
+* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
+* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
+* [tips from recruiter*](https://www.youtube.com/watch?v=nw0m3-N9G5Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=1&pp=gAQBiAQB)
+
+leetcode
+* [solve ctc timer](https://www.youtube.com/watch?v=dTOyWh0YlJk&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=32&pp=gAQBiAQB)
+* [70 ltc](https://www.youtube.com/watch?v=lvO88XxNAzs&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=6&pp=gAQBiAQB)
+* [solve ltc tip](https://www.youtube.com/watch?v=IrWwsfHWl_M&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=40&pp=gAQBiAQB)
+* [start ltc ](https://www.youtube.com/watch?v=G5_Q2_yRFsY&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=34&pp=gAQBiAQB)
+* [ltc strategy](https://www.youtube.com/watch?v=l0FvnARfGKg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=33&pp=gAQBiAQB)
+* yt leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
+* yt leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
+
+js sites
+* [yt indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
+* [yt Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
+* [Best job-hunting process? (Google Advanced Search + Outbound) - YouTube](https://www.youtube.com/watch?v=7um92PMzd3E&list=WL&index=8)
+* [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
+* [Job portals](https://www.keka.com/best-job-portals-in-india)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
+
+cv
+* https://mgoyal.com/
+* https://github.com/VGraupera/manager-resources
+* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
+* [yt recruiter cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
+* [yt cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
+* [yt resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
+* [Prep Your Resume for Consulting Applications - YouTub](https://www.youtube.com/watch?v=qbkLns3tP7U&list=WL&index=10)
+* find cos hiring : https://www.youtube.com/watch?v=TzGL1rNm05Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=14&pp=gAQBiAQB
+* dev cv : https://www.youtube.com/watch?v=KUoHNaQ7RDo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=15&pp=gAQBiAQB
+* cv prep : https://www.youtube.com/watch?v=wEwaHjbcxD4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=38&pp=gAQBiAQB
+
+
