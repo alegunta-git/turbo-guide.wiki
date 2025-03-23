@@ -6,8 +6,7 @@
 * PIB press release
 
 ### R5 Search / xls
-* Dan R pdf 2d
-* _G Search operator_
+* _G Search operator(Dan R 3 pdf)_2d
 * xls fin fx 
 * xls Fin modeling
 
@@ -145,8 +144,6 @@
   * _The Money Guide by Anushka Rathod_
   * _What Every Indian Should Know Before Investing , Vinod Pottayil_
   * _Zerodha p fin notes QR_
-
-***
 
 ## YOY SC reading
 |     | 2024              | 2025       |
