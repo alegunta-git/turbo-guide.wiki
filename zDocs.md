@@ -31,8 +31,33 @@
 * Testing glossary : https://www.lambdatest.com/learning-hub/glossary
 * [api glossary](https://rapidapi.com/blog/api-glossary/)
 
+## Design FE BE API Mobile
+**FE Web design links**
+* https://schoolsofweb.com/category/html-for-beginners/
+* https://www.sitesaga.com/types-of-websites/
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [web design guidelines](https://designsystem.digital.gov/)
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
 
-## Design
+**FE UI elements**
+* https://getbootstrap.com/docs/4.0/components/buttons/
+* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
+* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
+* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
+* [UI Patterns](https://ui-patterns.com/patterns)
+* [UI patterns list](https://design.mindsphere.io/patterns/button.html)
+
+**FE UX**
+* UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
+* [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
+* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
+* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+
+
 **BE scalability**
 * Scalability : Sys Design , SRE , High Scalability 
 * [High Scalability](http://highscalability.com/all-time-favorites/)
@@ -52,11 +77,57 @@
 * [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)
 
 ## API
+**API Topics**
+1. API Directory , API Catalog , API Collaboration , API Governance ,API Analytics 
+1. API Integration , Internal APIs ,External APIs ,API Versioning 
+1. API Gateway , Rate Limiter , Request Timeout , CORS (Cross-Origin Resource Sharing)
+1. REST Client , RESTful API ,  SOAP API , GraphQ , Webhooks
+1. API Authentication , API Security , API Credentials ,  , API Key
+1. API Endpoint , HTTP Verbs , CRUD , Payload(JSON) , Idempotency , Stateful vs Stateless
+1. API Development ( API Request , API Response , API Error Codes , Parameters ( Path Parameters , Query Parameters )
+1. API Documentation , Developer Portal , SDK
+1. API Testing
+1. Popular API : Facebook , Amazon WebServices
+1. Tools ( JSON schema , API Dev : cURL , API Testing : Postman , API Documentation : Swagger )
+
 **HTTP**
 * HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
 * https://rapidapi.com/blog/api-glossary/
 * https://www.javatpoint.com/http-request
 * https://developer.mozilla.org/en-US/docs/Web/HTTP
+
+**API Design**
+* [REST API tutorial](https://www.restapitutorial.com/)
+* [rest api sudoku](https://www.youtube.com/playlist?list=PLTCrU9sGybupzS5-3iYTsYUI1emBDKdHu)
+* https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
+* https://owasp.org/www-project-api-security/
+* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
+* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
+
+**postman**
+* https://learning.postman.com/docs/introduction/overview/
+* https://www.postman.com/api-platform/
+* [postman api](https://www.youtube.com/watch?v=CLG0ha_a0q8)
+
+**API Documentation**
+* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
+* [Parse API](https://docs.parseplatform.org/rest/guide/)
+* [Stripe API](https://stripe.com/docs/api/customers)
+* [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
+* [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
+
+## Mobile
+* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
+* [mobile app features](https://attractgroup.com/blog/most-comprehensive-list-of-mobile-app-features-while-developing-a-mobile-application/)
+* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
+
+## AWS
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
 
 ## PDM
@@ -103,8 +174,27 @@
 * https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
 
 ## YT
-ML
+**Data Science**
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
+
+**Information Retrieval** 
+* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
+* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
+* [Intro Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
+* [GSearch](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
+
+**Machine learning**
 * Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
+* [IMP google machine learing](https://developers.google.com/machine-learning)
+* [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [Machine Learning notes](https://mrcet.com/downloads/digital_notes/CSE/IV%20Year/MACHINE%20LEARNING(R17A0534).pdf)
+* [ML slides](http://www.cs.cmu.edu/~tom/mlbook-chapter-slides.html)
+* [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
+
+
+
 
 bytebytego
 * [webapps](https://www.youtube.com/watch?v=_higfXfhjdo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=8&pp=gAQBiAQB)
@@ -135,9 +225,6 @@ api
 * [upi](https://www.youtube.com/watch?v=iI2NaN_QVTI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=11&pp=gAQBiAQB)
 * [api pagination](https://www.youtube.com/watch?v=14K_a2kKTxU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=9&pp=gAQBiAQB)
 
-mobile
-* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
 
 DSA
 * [NPTEL DSA narendra garg](https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv)
@@ -153,6 +240,10 @@ tools
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
 * yt chromedevtools : https://www.youtube.com/watch?v=oIrDcE4tG5A&list=WL&index=3&pp=gAQBiAQB
 * xls to chrome bookmarks : https://www.youtube.com/shorts/UAfqIbwiXjo
+* [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
+* [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
+* [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
+
 
 tech writer
 * tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
