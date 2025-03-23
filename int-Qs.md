@@ -128,7 +128,7 @@ R
 ## PM Career
 ## Soft Skills
 
-# Agile
+## Agile
 **Agile Questions**
 * What are the different types of agile methodologies that you have used and know about?
 * What are the core components of Scrum that you think are most valuable and what things do you feel are not so valuable?
@@ -154,6 +154,31 @@ R
 * How do you split large epic stories? Give an example.
 * have you ever moved a Team to start using agile? If so describe the experience and the hurdles you faced.
 * How do you prioritize when you groom your backlog or Take stories into your sprint?
+
+**Agile Qs**
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+
+**CSM** 
+* https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
+* https://scrumtrainingseries.com/
+* https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt
+* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
+
+**CSPO**
+* https://www.scrum.org/pathway/product-owner-learning-path
+* https://training-course-material.com/training/Scrum_Product_Owner
+* http://aqqurite.se/material-from-certified-scrum-product-owner-training
+* https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
+* https://www.andycleff.com/2021/10/resources-for-product-owners/
+* https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/
+* https://umarani.com/how-pass-leading-safe-40-exam)
+* https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
+* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
+
 
 
 ## YT Int Prep
