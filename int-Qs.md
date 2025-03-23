@@ -1,116 +1,29 @@
-## PM
-**Tech PM Qs**
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-* http://katemats.com/interview-questions/
-* https://maxnoy.com/interviews.html
-* http://kundansingh.com/interview/
-* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
-* https://www.mountaingoatsoftware.com/blog/topics
-
-
-**Handbook**
+## Handbook
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* Scalability : Sys Design , SRE , High Scalability 
+* [High Scalability](http://highscalability.com/all-time-favorites/)
+* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
 
-**github OOAD**
-* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-
-**github SysDesign**
+## Github
+Key repo
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+* https://www.mountaingoatsoftware.com/blog/topics
 * [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
+* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
 * https://github.com/karanpratapsingh/system-design
 * https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
 * https://github.com/ByteByteGoHq/system-design-101
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
 
-
-**PM Qs**
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
-* [glassdoor Qs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
-)
-
-**yt pm**
-* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
-* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
-* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
-
-**Behavioral**
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
-* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-* https://projectbliss.net/project-manager-behavioral-interview-questions/
-* [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
-
-## Agile
-**Agile Questions**
-* What are the different types of agile methodologies that you have used and know about?
-* What are the core components of Scrum that you think are most valuable and what things do you feel are not so valuable?
-* How would you describe the most effective standup?
-* What are the best methods of sizing during a planning meeting
-* What kind of preparation is necessary before you start a sprint planning meeting?
-* How would you decide your sprint length?
-* How do you calculate velocity? And how important is this? Where does calculating velocity not make sense?
-* Have you ever used Kanban? Describe the situation where kanban makes sense and what are its advantages?
-* Differentiate between cycle time vs Lead time?
-* What are the key components of having a successful Agile team?
-* Difference between a burn-up and a burndown chart?
-* Various Agile tools you have used?
-* How would you describe a spike in scrum?
-* Why is CI, CD important?
-* What is your take on documentation within a Scrum team?
-* How do you manage dependencies within an agile development team?
-* What is your take on the SAFe framework?
-* What is your take on MVP?
-* When does a scrum team fail and why?
-* What are the primary advantages of using Scrum?
-* Common problems of estimation during a planning session.
-* How do you split large epic stories? Give an example.
-* have you ever moved a Team to start using agile? If so describe the experience and the hurdles you faced.
-* How do you prioritize when you groom your backlog or Take stories into your sprint?
-
-
-## PDM
-**PDM Interview Prep**
-* Core : Lin , gayle , 
-* AMZ behavioral 
-* Product Design Qs , Estimation Qs
-* Case Math , Mental Math , Frameworks ,
-* Case I/w notes , V Cheng ,Case in point 
-* DSA revision 
-* Sys design , SRE , high scalability 
-* PDM i/w cheat sheet 
-* Cheat sheet - Agile , JIRA ,JQL , API sample doc
-
-**PDM**
-* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
-* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-* [100 G Interview](https://gist.github.com/KWMalik/3734578)
-
-**CaseInt**
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-
-
-## DSA
-**DSA**
-* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
-* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-
-## SystemDesign
-**Qs**
-* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [hn t10 sdqs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+Qs
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
 
 **WhitePapers**
 * Google and Amazon whitepapers
@@ -124,25 +37,77 @@
 * [FB Hive](https://web.cse.ohio-state.edu/~zhang.574/Hive-ICDE10.pdf)
 * [FB Tao](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 
-**Scalability**
-* Scalability : Sys Design , SRE , High Scalability 
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
+
+## PM
+**yt pm**
+* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
+* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
+* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
+
+**Behavioral**
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* https://projectbliss.net/project-manager-behavioral-interview-questions/
+* [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
+
+**Tech PM Qs**
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+* http://katemats.com/interview-questions/
+
+**PM Qs**
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+* [glassdoor Qs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
+)
+
+## Dev Interview
+Dev Qs
+* https://maxnoy.com/interviews.html
+* http://kundansingh.com/interview/
+* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
+
+**DSA**
+* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+
+## SystemDesign
+**Qs**
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
+* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 
 ## Tech Int
-**Sql qs**
+**Sql**
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-* https://www.sanfoundry.com/r-programming-questions-answers-overview/
 * https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
 
-**Front End**
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+R
+* https://www.sanfoundry.com/r-programming-questions-answers-overview/
 
-**Back-end**
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+## PDM
+**PDM Int Prep**
+* Core : Lin , gayle , AMZ behavioral 
+* Product Design Qs , Estimation Qs
+* Case Math , Mental Math , Frameworks ,
+* Case I/w notes , V Cheng ,Case in point 
+* DSA revision 
+* Sys design , SRE , high scalability 
+* Cheat sheet - PDM ivw , Agile , JIRA ,JQL , API sample doc
 
+**PDM**
+* [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
+* [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [100 G Interview](https://gist.github.com/KWMalik/3734578)
+* [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
+**CaseInt**
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 
