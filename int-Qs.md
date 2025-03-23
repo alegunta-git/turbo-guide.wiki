@@ -1,47 +1,17 @@
 ## Info
-Handbook
+**Handbook**
 * [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 
-scalability
-* Scalability : Sys Design , SRE , High Scalability 
-* [High Scalability](http://highscalability.com/all-time-favorites/)
-* [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* http://www.catb.org/esr/writings/taoup/html/
-
-
-**Amazon FAQ**
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-
-**Pdm**
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
-
-## BSA
-* [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
-* [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
-* [blog aotstudios](https://aoteastudios.com/blog/)
-* [blog modernanalyst](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2687/Enhancing-the-A-in-Business-Analysis.aspx)
-* [Domain K](https://www.businessanalystlearnings.com/blog/2015/2/2/improve-your-domain-knowledge-with-this-list-of-free-courses?expand_article=1)
-
-## Github
-Key repo
+**github Key repo**
 * [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
 * https://github.com/karanpratapsingh/system-design
 * https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
 * https://github.com/ByteByteGoHq/system-design-101
 * https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-
-Qs
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
 
 ## PM
 **yt pm**
@@ -96,6 +66,11 @@ Dev Qs
 
 
 ## Tech Int
+gh qs
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+
 **Sql qs**
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
@@ -103,19 +78,6 @@ Dev Qs
 
 R
 * https://www.sanfoundry.com/r-programming-questions-answers-overview/
-
-## Backend
-**Database design**
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
-* https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
-
-**SQL**
-* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
-* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
-* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
-* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)
-
 
 ## PDM
 **PDM Int Prep**
@@ -143,3 +105,52 @@ R
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 
+
+
+# PM Qs
+## Project Management
+## Communication Management
+## SDLC
+## Change Request/Estimation
+## SLT 
+## Interaction with Senior Management:
+* How does the senior management review your prnject's progress?
+* How do you track the technical activities in your project? 
+* How the status Of the project communicated to the team?
+* What actions are required for successful executive sponsorship of a project?
+* How does the interface between line management & Project work - Can the PM negotiate with Middle and Sr resource managers when interests conflict,
+
+## Teams
+## Process Improvement
+## KM
+## Tools
+## Leadership
+## PM Career
+## Soft Skills
+
+# Agile
+**Agile Questions**
+* What are the different types of agile methodologies that you have used and know about?
+* What are the core components of Scrum that you think are most valuable and what things do you feel are not so valuable?
+* How would you describe the most effective standup?
+* What are the best methods of sizing during a planning meeting
+* What kind of preparation is necessary before you start a sprint planning meeting?
+* How would you decide your sprint length?
+* How do you calculate velocity? And how important is this? Where does calculating velocity not make sense?
+* Have you ever used Kanban? Describe the situation where kanban makes sense and what are its advantages?
+* Differentiate between cycle time vs Lead time?
+* What are the key components of having a successful Agile team?
+* Difference between a burn-up and a burndown chart?
+* Various Agile tools you have used?
+* How would you describe a spike in scrum?
+* Why is CI, CD important?
+* What is your take on documentation within a Scrum team?
+* How do you manage dependencies within an agile development team?
+* What is your take on the SAFe framework?
+* What is your take on MVP?
+* When does a scrum team fail and why?
+* What are the primary advantages of using Scrum?
+* Common problems of estimation during a planning session.
+* How do you split large epic stories? Give an example.
+* have you ever moved a Team to start using agile? If so describe the experience and the hurdles you faced.
+* How do you prioritize when you groom your backlog or Take stories into your sprint?
