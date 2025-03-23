@@ -194,8 +194,6 @@
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 
 
-
-
 bytebytego
 * [webapps](https://www.youtube.com/watch?v=_higfXfhjdo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=8&pp=gAQBiAQB)
 * [scalability](https://www.youtube.com/watch?v=EWS_CIxttVw&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=12&pp=gAQBiAQB)
@@ -243,7 +241,6 @@ tools
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
-
 
 tech writer
 * tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
