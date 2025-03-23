@@ -1,3 +1,10 @@
+## Wishlist
+* Gita			
+* Pedda bala sikhsa	
+* Atlas	
+* The Hundred-Page Language Models Book
+* _Lonely planet india_  
+
 ## R18 Reading 
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
@@ -6,7 +13,7 @@
 * PIB press release
 
 ### R5 Search / xls
-* _G Search operator(Dan R 3 pdf)_2d
+* _G Search operator_ DanR 2d
 * xls fin fx 
 * xls Fin modeling
 
@@ -25,19 +32,22 @@
 * amz white papers
 
 ### R7 design ,
-* UI Mar 3d , DB 3d , Web Dec 2d
-* _Design Interface_
-* _UI Patterns_
-* _Mobile Patterns_
-* _Web Design_
-* _DB Models_
-* API Design
-
+* _Design Interface_ 3d 
+* _UI Patterns_ 1d
+* _Mobile Patterns_ 1d
+* _Web Design_ 1d
+* _DB Models_ 1wk
+* **API Design**
+  * _Api glossary_
+  * yt postman
+  * books Rest API
+  * API Spec eFax
+  * LivePrj reqs
+  
 ### R4 BSA
-* yt 3d , tell 1d , RML 3d 
-* _yt bsa_
-* _tell stories_
-* _RML patterns_
+* _yt bsa_ 1 wk
+* _tell stories_ 1d
+* _RML patterns_ 2d
 * user stories m goat
 * use case alistair
 * Test cases
@@ -45,24 +55,24 @@
 ### R4 PM
 * WBS
 * Estimation (prcl)
-* PMBOK
+* _PMBOK_ 5e 1d 
 * Rita PMP 
 * Glassdoor Qs PM 
 * 300 qs 
-
 
 ### R6 Devops
 * CICD
 * Github
 * Jenkins
 
-
 ### R7 Dev Int 
-* DSA Feb 2wk , OOAD Dec 1wk , SD1 1 mon , SD2 1mon
-* _DSA_
-* _Grok OOAD_
-* _SD1_
-* _SD2_
+* _DSA_ 2wk
+  * _DSA Hubbard_
+  * string algo Narasimha
+  * ctc 6e
+* _Grok OOAD_ 1wk
+* _SD1_ 4 wk
+* _SD2_ 4 wk
 
 ### R7 PDM Int
 * Decode
@@ -70,42 +80,14 @@
 * Product Design
 
 ### R7 Case Int 
-* case wharton
 * case in point
+* case wharton
 * guesstimation
 
-
-### R8 P Fin 
-* NISM IA1
-* NISM IA2
-* online calc
-* yt case studies
-
-### R8 PFin Adv
-* Dec pfin 5d , etw mf 3d , etw qs 5d
-* _p fin india_
-* _etw mf_
-* _etw qs_
-
-
-## Api design 
-* yt postman
-* books Rest API
-* API Spec eFax
-* LivePrj reqs
-* _Api glossary_
-
-## Wishlist
-* Gita			
-* Pedda bala sikhsa	
-* Atlas	
-* string algo Narasimha
-* ctc 6e
-* The Hundred-Page Language Models Book
-* _Lonely planet india_  
-
-
 ## R8 P fin
+* _p fin india_4 wk
+* _etw mf_3d
+* _etw qs_5d
 * **model p/f**
   * Dhirendra p/f                
   * Etw model p/f                
@@ -113,6 +95,7 @@
 * **Fin Cert**
   * Nism IA1
   * Nism IA2
+  * yt case study
 * **TVM and NISM**
   * online calc
   * _rvsn xls fx_
@@ -127,7 +110,6 @@
   * _Snippets ,Insurance_
   * _blogs uma , dhirendra_
   * _The Hindu QA_
-  * _etw qa_
 * **Pfin IN books**
   * _11 principles to achieve financial freedom , Nandish Desai ,_
   * _16 Personal Finance Principles Every Investor Should Know ,MC_
@@ -146,14 +128,14 @@
   * _Zerodha p fin notes QR_
 
 ## YOY SC reading
+|      | Jan      | Feb | Mar  | Apr  | May    | Jun    |
+|------|----------|-----|------|------|--------|--------|
+| 2024 | sd1,dsa  | sd2 | upsc | upsc | sb gd1 | sb gd2 |
+| 2025 | etw,upsc | dsa |      |      |        |        |
+
+
 |     | 2024              | 2025       |
 |-----|-------------------|------------|
-| Jan | Sd1 , dsa         | ETW , upsc |
-| Feb | sd2               | DSA        |
-| Mar | upsc              |            |
-| Apr | upsc              |            |
-| May | Sb gd1            |            |
-| Jun | Sb gd2            |            |
 | Jul |                   |            |
 | Aug | Amz bsa           |            |
 | sep | Polity , amz misc |            |
