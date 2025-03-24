@@ -118,6 +118,67 @@
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
 
+
+
+## Dev Interview
+**Dev Interview Topics**
+1. DSA : Whiteboard Coding , O(n) notation
+1. High Scalability/WhitePapers  
+1. System Design
+1. OOAD/GoF/RDBMS
+1. Coding Guidelines 
+1. Pull Request Code review comments 
+* Solve Leetcode problems
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+* Interview Pattern (50 min) , Multiple rounds
+  * Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral 
+  * 3 Good , 3 Bad 
+  * What have you learned & what will you try differently next time)
+
+**Top 10 whiteboard challenges**
+* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
+* Depth-first Search ,
+* Breadth-first search
+* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
+* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
+* Using a Heap or Priority Queue to keep track of max/min elements
+* Using Hash Table for quick lookups
+
+**Leetcode Top Coding Patterns**
+* Bitwise XOR , Modified Binary Search , Monotonic Stack ,
+* Two Pointers , Fast & Slow Pointers , 
+* Merge Intervals , Sliding Window
+* Top 'K' Elements , K-way Merge
+* Island (Matrix Traversal) ,  In-place Reversal LL 
+* Two Heaps , Subsets , Trie 
+* Tree Breadth First Search , Tree Depth First Search 
+* Topological Sort ,  Cyclic Sort
+* Backtracking ,  0/1 Knapsack (DP)
+
+**Prep Books**
+1. **Cracking The Coding Interview: 150 Programming Questions And Solutions**
+1. Elements of Programming Interview
+1. System Design Vol1 , Vol2 
+1. Algorithm Design Manual
+1. CLRS Algorithms
+1. Fav Prog Lang effectiveSeries - Java C++ Python
+* prep : https://dev.to/somadevtoo/10-must-read-data-structures-and-algorithms-books-for-developers-39f1
+* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
+* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
+* https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
+
+**Course prep**
+* [G Intvw](https://www.educative.io/blog/google-coding-interview)
+* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
+* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
+* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
+* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
+
+
+
 ## Links 
 **algo**
 * [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
@@ -192,61 +253,3 @@
 * Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
 * Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
 * Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
-
-## Dev Interview
-**Dev Interview Topics**
-1. DSA : Whiteboard Coding , O(n) notation
-1. High Scalability/WhitePapers  
-1. System Design
-1. OOAD/GoF/RDBMS
-1. Coding Guidelines 
-1. Pull Request Code review comments 
-* Solve Leetcode problems
-  * Start 10 warm up ,Beginner 20 easy , Med 20 med
-  * Basic (Array20 ,LL10,Tree10 , Str10) 
-  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
-* Interview Pattern (50 min) , Multiple rounds
-  * Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer ) 
-* Behavioral 
-  * 3 Good , 3 Bad 
-  * What have you learned & what will you try differently next time)
-
-**Top 10 whiteboard challenges**
-* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
-* Depth-first Search ,
-* Breadth-first search
-* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
-* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
-* Using a Heap or Priority Queue to keep track of max/min elements
-* Using Hash Table for quick lookups
-
-**Leetcode Top Coding Patterns**
-* Bitwise XOR , Modified Binary Search , Monotonic Stack ,
-* Two Pointers , Fast & Slow Pointers , 
-* Merge Intervals , Sliding Window
-* Top 'K' Elements , K-way Merge
-* Island (Matrix Traversal) ,  In-place Reversal LL 
-* Two Heaps , Subsets , Trie 
-* Tree Breadth First Search , Tree Depth First Search 
-* Topological Sort ,  Cyclic Sort
-* Backtracking ,  0/1 Knapsack (DP)
-
-**Prep Books**
-1. **Cracking The Coding Interview: 150 Programming Questions And Solutions**
-1. Elements of Programming Interview
-1. System Design Vol1 , Vol2 
-1. Algorithm Design Manual
-1. CLRS Algorithms
-1. Fav Prog Lang effectiveSeries - Java C++ Python
-* prep : https://dev.to/somadevtoo/10-must-read-data-structures-and-algorithms-books-for-developers-39f1
-* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
-* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
-* https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
-
-**Course prep**
-* [G Intvw](https://www.educative.io/blog/google-coding-interview)
-* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
-* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
-* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
-* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
-
