@@ -150,7 +150,7 @@ yt reading
 * https://mystudycart.com/best-books-for-iit-jee-preparation
 
 **How to crack NEET**
-**Remember for competitive exam, time is limited and one can't afford to waste it here and there.(8am to 10pm)**
+1. **Remember for competitive exam, time is limited and one can't afford to waste it here and there.(8am to 10pm)**
 1. Study Schedule , Study plan , freq revision session, Solve numerical pbm , draw diagram , mnemonics 
 1. PYQ :check hidden info , eliminate incorrect option, Id weak area , review mistakes 
 1. Skim entire q paper, prioritize qs , id easy qs , Skip difficult qs initially , use shortcuts approx , avoid overthinking second guessing 
