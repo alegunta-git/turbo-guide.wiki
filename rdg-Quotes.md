@@ -221,3 +221,11 @@
 - learn shortcut keys for freq used operations
 - Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
 - MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+
+**Dev Tips**
+* Remember the axiom: "good coders code, great coders reuse."
+* Don't Repeat Yourself (DRY) , Duplication is Evil ,Keep it Simple , Stupid
+* YAGNI : You aren't gonna need it  
+* SOLID 
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+
