@@ -19,6 +19,14 @@
 * [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
 * [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
 
+**BSA Qs**
+* Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
+* Change Req , Handle CR , Process modeling
+* Use case framework , Explain Use cases , User stories , How capture functional reqs , 
+* Test Planning/Test Creation / test execution
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
+
+
 **Behavioral**
 * [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
 * [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
