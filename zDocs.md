@@ -43,13 +43,15 @@
 * [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
 
 **FE UI elements**
-* https://getbootstrap.com/docs/4.0/components/buttons/
+* [ui control guidelines*](https://balsamiq.com/learn/ui-control-guidelines/)
+* [ui controls balasmiq](https://balsamiq.com/learn/courses/intro-to-ui-design/ui-controls/)
+* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
 * [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
 * [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
-* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UI patterns list](https://design.mindsphere.io/patterns/button.html)
+* https://getbootstrap.com/docs/4.0/components/buttons/
 
 **FE UX**
 * UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
@@ -69,6 +71,7 @@
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 * https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
+* [yt DB Design PL](https://youtube.com/playlist?list=PLZDOU071E4v6epq3GS0IqZicZc3xwwBN_&si=oRGQtHil9Jhwgkmn)
 
 **BE SQL**
 * [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
