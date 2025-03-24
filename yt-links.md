@@ -2,14 +2,13 @@
 * scrub links
 
 **yt**
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
+* [yt gn](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
 * [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [yt gn](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
-
 
 **tips**
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
@@ -42,7 +41,7 @@
 * [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 
-## EPC 
+## 
 org at home
 * [Simplify Space PL](https://www.youtube.com/@SimplifyYourSpace/playlists)
 * [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
@@ -58,6 +57,8 @@ bujo
 * [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
 * [BASB Mia Lang yt](https://mialiang.com/building-a-second-brain/)
 
+
+
 **productivity**
 * pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
 * [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
@@ -65,7 +66,6 @@ bujo
 * [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 * [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-
 
 ## Study Skills
 study tips
@@ -104,15 +104,20 @@ mark book
 * [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
 * [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
 
+
+
+
+
+
 ## yt UPSC
+* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
+* [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
 * [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
 * [yt studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
 * [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
-* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
-* [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
 * [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
 * [yt Geo Amit Sengupta](https://www.youtube.com/@amitsengupta01/playlists) Read Class 11 Phy Geo
 * [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
