@@ -6,6 +6,7 @@
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 
 **github Key repo**
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
 * [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
 * https://github.com/karanpratapsingh/system-design
