@@ -1,4 +1,3 @@
-* do sections
 * scrub links
 
 **yt**
@@ -14,9 +13,6 @@
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * [rem what you read](https://www.youtube.com/watch?v=pmHXXXH5DmI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=26&pp=gAQBiAQB)
 * [upsc prep org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
-* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
 * [org home docs*](https://www.youtube.com/watch?v=vwOidq7QQ-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=23&pp=gAQBiAQB)
 * [more overwhelm](https://www.youtube.com/watch?v=KpzlaTMw2L4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=25&pp=gAQBiAQB)
@@ -32,7 +28,6 @@
 * [gmap trick](https://www.youtube.com/watch?v=tlbsKEsYSWU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=22&pp=gAQBiAQB)
 * [reqs template gpt](https://www.youtube.com/watch?v=cDEgHCWhP-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=39&pp=gAQBiAQB)
 * [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
-* [study chet](https://www.youtube.com/watch?v=jjev1sePDAo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=19&pp=gAQBiAQB)
 * Inside out Julie Morgenstern : https://youtu.be/0f7eSoUPjGc?si=_oGkOvXWQEkR0wOL
 
 **amz**
@@ -66,47 +61,6 @@ bujo
 * [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 * [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-
-## Study Skills
-study tips
-* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
-* [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
-* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
-* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
-
-**writing**
-* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
-* [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
-* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
-
-upsc prep tips
-* yt notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
-* [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
-* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
-* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
-
-note taking
-* [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
-* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-
-mark book
-* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
-* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
-* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
-* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
-* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
-
-**reading**
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [yt read book mortimer](https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv)
-* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
-* [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
-
-
-
-
 
 
 ## yt UPSC
