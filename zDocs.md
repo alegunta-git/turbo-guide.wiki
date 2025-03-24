@@ -1,4 +1,3 @@
-* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 ## Revision
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
@@ -6,6 +5,7 @@
 * [edu scrum alliance](https://www.scrumalliance.org)
 * [edu scrum org](https://www.scrum.org/)
 * [Agile Jottings Srinath](https://srinathramakrishnan.wordpress.com/)*
+
 
 ## SDLC
 **QA Testing**
