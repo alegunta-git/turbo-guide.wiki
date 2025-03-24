@@ -1,42 +1,3 @@
-**yt**
-* [g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
-* [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
-* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [yt gn](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
-* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
-
-**g search tips**
-* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
-* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
-* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [popular keywords](https://www.wordstream.com/popular-keywords)
-* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
-* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
-
-## ddg
-**ddg bangs tutorial**
-* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
-* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
-* w (wikipedia) firefly ( add w as keyword to search)
-* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
-* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
-* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
-* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
-* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
-* [ddg Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
-* [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
-* [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-
-**Custom Search Engine**
-* [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
-* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
-* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
-
 **Dan IRE Tipsheet 2016**
 * wikipedia , references , talk page , CATEGORY Wikipedia entries.
 * images -> “electric motor” motorcycle diagram ,
@@ -51,6 +12,36 @@
 * [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
 * [domain tutorial/seminar/training/lesson/lecture]
 * g shopping . amz shopping
+
+**keywords**
+* Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
+* Keyword + "top 10 tools" "favorite resources" "recommended sites" 
+* Keyword + "whitepapers" "videos"  "podcasts"  "research" 
+* "list of + Keyword + sites" ,  Keyword + site:.edu , Keyword + site:.info 
+* Keyword + "intitle:resources" "news"/"industry news" 
+* Keyword + filetype:doc/docx/xls/ppt/pdf 
+* Keyword + inurl:links/resources 
+* **windows cheatsheet** ,video easy recipes , life quotes
+
+**101 blog titles**
+* beginners/Intermediate/Expert guide
+* best advice / worst advice  , recommendations
+* buyers guide / alternatives for / considerations before../ which is better mac or pc
+* cheat sheet on / checklist for / top 10 
+* 100 most popular cross-platform free software , List of Resources for
+* 101 basics/courses ,Fundamentals  Know 
+* do you need / should you invest in / history of / 
+* hacks for / anatomy of  / practical guide / how i made
+* how to right way / how to in wrong way / best way / How to __ in X Steps
+* how to solve biggest problem in / habits of / ideas for / mistakes in 
+* how to troubleshoot / reasons marketing campaign is not working 
+* inspirational quotes , predictions about future of  ,  trends about , new in ...
+* key benefits , pros and cons , questions to ask
+* quick tips / fast facts / Hacks for 
+* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
+* timeline on , statistics on 
+* videos to watch / podcasts to listen / blogs to read
+
 
 **ddg**
 * !a books  , !a iPhone 15 cases (Amazon USA) ,   !ain  ( Amazon india) , !acro rss
@@ -74,36 +65,6 @@
 * best hero in mission impossible !g !w !imdb , !hno hackernoon , !techradar 
 * google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
 * news ios 15 , password 8 , 5 para lorem  
-
-**keywords**
-* Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
-* Keyword + "top 10 tools" "favorite resources" "recommended sites" 
-* Keyword + "whitepapers" "videos"  "podcasts"  "research" 
-* "list of + Keyword + sites" ,  Keyword + site:.edu , Keyword + site:.info 
-* Keyword + "intitle:resources" "news"/"industry news" 
-* Keyword + filetype:doc/docx/xls/ppt/pdf 
-* Keyword + inurl:links/resources 
-* **windows cheatsheet** ,video easy recipes , life quotes
-
-**101 blog titles**
-* 100 most popular cross-platform free software , List of Resources for
-* 101 basics/courses ,Fundamentals  Know 
-* beginners/Intermediate/Expert guide
-* best advice / worst advice  , recommendations
-* buyers guide / alternatives for / considerations before../ which is better mac or pc
-* cheat sheet on / checklist for / top 10 
-* do you need / should you invest in / history of / 
-* hacks for / anatomy of  / practical guide / how i made
-* how to right way / how to in wrong way / best way / How to __ in X Steps
-* how to solve biggest problem in / habits of / ideas for / mistakes in 
-* how to troubleshoot / reasons marketing campaign is not working 
-* inspirational quotes , predictions about future of  ,  trends about , new in ...
-* key benefits , pros and cons , questions to ask
-* quick tips / fast facts / Hacks for 
-* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
-* timeline on , statistics on 
-* videos to watch / podcasts to listen / blogs to read
-
 
 ## SDLC 
 **BSA**
@@ -149,17 +110,30 @@
 * intitle:learn regular expression regex 
 * inurl:unspalsh.com "keyboard" , allurl:javascript patterns
 
+**JS and Hashtags**
+* #jobs    #recruitment   #hiring   #careers  #itpm
+* site:linkedin.com "founder we're hiring"
+* site:docs.google.com/spreadsheets intitle:startups
+* top companies to work for in 2022  
+
+**Xray search queries**
+* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
+* resume tips intext:summary , abc jobs site:glassdoor.com
+* developer profile summary examples linkedin 
+
+**Interview Questions**
+* site:glassdoor.com Java Developer interview questions 
+* oracle sql queries OR Examples for interviews
+
 
 ## Google Search
 **Google**
 * Google Tab search : ferrets | ferrets pictures | ferrests videos | ferrets news
 * single result - title , url , snippet , links into site
-* sagittarria : web images videos news shopping
-
-**SERP**
+* sagittarria : web images videos news shopping 
+* oranges - refer to related searches
 * learn SERP page , suggestions as you type
 * sagittaria , suggestions as you type
-* oranges - refer to related searches
 * resume - images , people ask , **click PDF at top**
 * resume - web , images , related searches
 * automatic import licenses ( people also ask) title URL link
@@ -192,20 +166,15 @@
 * 978+456 ,   978-456 ,  978*456 ,  978/456  , 
 * 50% of 100  , 2^10  ,  sqrt(1521)  , 11% of 256
 * tip calculator , tip for $500 , mortgage calculator
-
-**Conversion**
 * kg in pound , usd in inr , 5.8 feet in m ,2 USD in Euros
 * convert 5:30 AM GMT to IST”   “convert 1m to cm” , 
 * 32C in F , 45 celsius in Fahrenheit , 400 yards in miles
 * 9AM in Mountain View , time in London
 
-**constants**
-* r_sun m_sun ln9 log 9 . m_earth ,
-* speed of sound , gravitational constant location of india
-
 **General Knowledge**
 * circumference of the earth , diameter of earth
-* gravitational constant , m_earth , r_jupiter
+* r_sun m_sun ln9 log 9 . m_earth ,r_jupiter ,gravitational constant
+* speed of sound , gravitational constant location of india
 * population of japan capital of Mongolia
 * what is the longest riiver , how long is the ganges river in km ,
 * how many countries are there
@@ -269,12 +238,38 @@
 * allintitle: best thai food in chicago ,healthy snacks , science projects
 * inurl:resources , ranking websites , startups , allinURL:seo competitor research
 
-
 ## Domain Search
 **News**
 * top stories <Place> , Latest news  , headlines today 
-* Google News : Time range , fugu laws , timerange , japan news , presidents 1800.1900 , creative  writing
 * shopping : hawaii , flights ,
+* Google News : Time range , fugu laws , timerange , japan news , presidents 1800.1900 , creative  writing
+
+**movies and tv shows**
+* movies near me , star wars release date
+* titanic casts | budget | characters | director
+* Lyrics , songs by creed , “avatar songs” , 
+
+**Health**
+* “headache relief”  ,  list of essential oils for colds  ,  
+* nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
+
+**recipes**
+* naan recipes site:.in
+
+**books**
+* books by Tom clancy , favorite * book 
+* new york times best sellers , Amazon Recommendations
+* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
+
+**ideas**
+* bathroom redesign ideas  , "circular knitting needles"
+* photos professionally printed on canvas , “solar powered air conditioner,”  
+
+**Shopping**
+* google pixel 3 review , apple source :times of india , macbook pro store:amazon.com 
+* laptop rs30000..40000 ,intitle:2022 laptops for students  
+* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
+* ifb customer service number , (best | worst) office suite
 
 **Tutorial**
 * quadratic equation tutorial , sailing tutorial
@@ -312,33 +307,6 @@
 * Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
 * statistics , numbers , data set ,  fast facts , time series analysis
 
-**movies and tv shows**
-* movies near me , star wars release date
-* titanic casts | budget | characters | director
-* Lyrics , songs by creed , “avatar songs” , 
-
-**Health**
-* “headache relief”  ,  list of essential oils for colds  ,  
-* nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
-
-**recipes**
-* naan recipes site:.in
-
-**books**
-* books by Tom clancy , favorite * book 
-* new york times best sellers , Amazon Recommendations
-* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
-
-**ideas**
-* bathroom redesign ideas  , "circular knitting needles"
-* photos professionally printed on canvas , “solar powered air conditioner,”  
-
-**Shopping**
-* google pixel 3 review , apple source :times of india , macbook pro store:amazon.com 
-* laptop rs30000..40000 ,intitle:2022 laptops for students  
-* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
-* ifb customer service number , (best | worst) office suite
-
 **Trip planner**
 * paris destination guide filetype:pdf , itineraries, weather reports
 * Add "destination" or "vacation" (such as "Europe" or "Bangkok") ,  
@@ -349,21 +317,6 @@
 * distance from Seattle to Taipei (distance , trains , flights)
 * restaurants near me  , food joints <pin code> , italian restaurant near abc 
 * hello in abc lang , festivals <year>
-
-**JS and Hashtags**
-* #jobs    #recruitment   #hiring   #careers  #itpm
-* site:linkedin.com "founder we're hiring"
-* site:docs.google.com/spreadsheets intitle:startups
-* top companies to work for in 2022  
-
-**Xray search queries**
-* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
-* resume tips intext:summary , abc jobs site:glassdoor.com
-* developer profile summary examples linkedin 
-
-**Interview Questions**
-* site:glassdoor.com Java Developer interview questions 
-* oracle sql queries OR Examples for interviews
 
 ## Youtube
 **YT Topics**
@@ -399,6 +352,35 @@
 * Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy 
 
 ## G Search
+**g search tips**
+* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
+* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
+* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [popular keywords](https://www.wordstream.com/popular-keywords)
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+
+**ddg bangs tutorial**
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
+* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
+* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
+* [ddg Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
+* [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
+* [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+
+**Custom Search Engine**
+* w (wikipedia) firefly ( add w as keyword to search)
+* [Search from Browser](https://en.wikipedia.org/wiki/Help:Searching_from_a_web_browser)
+* [CSE Wiki string](https://www.quora.com/How-can-I-make-Chrome-search-Wikipedia-for-X-when-I-type-wp-X-into-the-location-bar)
+* [CSE Tips](https://www.androidpolice.com/2021/07/10/the-ultimate-guide-to-custom-search-engines-on-chrome/)
+* [CSE Marketing](https://zapier.com/blog/best-chrome-setup-marketers/#custom-search-engines)
+
 **Powersearch**
 * [Power Search](https://www.amttraining.com/knowledgebank/productivity-enhancers/power-searching-with-google/)
 * [Power Searching with Google - Course](https://coursebuilder.withgoogle.com/sample/course?use_last_location=true)
@@ -463,7 +445,4 @@
 * [Google वर MCQ चे Answers](https://www.youtube.com/watch?v=nTGpmkAzGZ8&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=3)
 * [Search Better (2012): Google Search Tips](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/)
 * [SearchReSearch](https://searchresearch1.blogspot.com/)
-
-
-
 
