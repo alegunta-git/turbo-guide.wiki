@@ -1,24 +1,15 @@
-## Notes
-**Golden Book - notebook imp points - revision on weekends**
-* Tables till 20, Factorials till 10, Square roots till 10,
-* Squares from 1 to 30, Cubes from 1 to 20,
-* Fractions and their Decimal Notations,
-* Powers of 2, 3 and 5 till 7th power,
-
-**Levels**
-* Level 1 : xls Formulas Vedic math
-* Level 2 : fin modeling , CFP , TVM problems , Regression 
-* Level 3 : Read Balance Sheet 
-* Level 5 : Real Estate rule of thumb MF / real est / Pick stocks (Stock Pickup ( P/E , PB , div yield % ))
-
+## Language
 **Sanskrit**
 * https://www.learnsanskrit.org/guide/
 * [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
 * [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
 
-**calc**
-* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
-* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
+**Roots**
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+
+## Maths
+**math skills**
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
 * [fast math skills*](https://managementconsulted.com/fast-math/)
 
@@ -26,66 +17,15 @@
 * 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
 * 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
 * 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
-
-**Roots**
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-
-## Study Skills
-**Speed Reading**
-* Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
-* What is the point of this sentence, paragraph, or passage?
-* Structure of Paragraph : para 3 parts: topic sentence, supporting sentences, and concluding sentence.
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
-* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-
-**Read Book**
-* Highlight Imp Points , Rd Ideas(20%, NOT e2e) , rnd 2 : DONT READ FULL BOOK(**refer to indexed pages**)
-* R1 : skim toc , headings , para , R2 : review Qs , summary e_o_chapter , R3 :  highlight & make notes 
-
-**Annotation**
-* Circle unknown words and look up the definitions.
-* Put question marks next to areas of uncertainty or parts that are unclear.
-* Put a star next to any text that you think is important.
-* Put an exclamation point next to key turning points or something you want to come back to.
-* Circle or mark any character names the first time they are introduced.
-* Keep a running list of characters and their traits.
-* Write your notes somewhere accessible: a) in book; b) on sticky notes; c) in separate notebook.
-* Paraphrase each chapter right after you read it. Write only a few sentences.
-* Write down questions as they arise. No question is too small!
-* Color code your notes. Use different colors for definitions, questions, thoughts, etc.
-* Give each chapter a title, even if it already has one. Title = Main idea
-
-**Note taking**
-* Notetaking : Mindmap , outline 
-* [billgnotes](https://decidingbetter.com/?p=611)
-* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
-* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
-* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
-* [notion](https://nira.com/how-to-use-notion/)
-* https://www.xda-developers.com/i-turned-my-note-taking-overload-to-an-efficient-pkm-system-heres-what-i-learned/ 
-
-**Study skills**
-* [learning strategies](https://lsc.cornell.edu/notes.html)
-* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
-* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
-* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
-* Organize Study Environment Manage Time – Home and College
-* Manage Materials :Use Binder , Filing System , Color Code
-* Priortize what to study (IMP)
-* Time Utilization (Pie Chart) , w/e Schedule -> Set Goals
-* To Do List , Task / Planner Active Listening
-* Ask  Q's , Summarize what has been said 
-* Note taking : Cornell , Mind Mapping (Cohort) , Use Abbreviations Test preparation
-* "site:edu production possibilities curve exam"
-* Web Sites Online edu : Toppr. Meritnation smart gurukul , Byju
+* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
 
 ## Writing
+**Writing**
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
+* [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
 
 **Writing for Business Readers**
 * Think Like a Busy Reader , Spoiler alert: Everyone skims.
@@ -98,12 +38,83 @@
 * THE RULES OF WELL-DESIGNED WRITING  : Rule 1: Make Key Information Immediately Visible bottom line up front (BLUF) , 2: Separate Distinct Ideas
 * **Rule 3: Place Related Ideas Together , Order Ideas by Priority , Include Headings , 6 : Consider Using Visuals**
 
+## Study Skills
+**Levels**
+* Level 1 : xls Formulas Vedic math
+* Level 2 : fin modeling , CFP , TVM problems , Regression 
+* Level 3 : Read Balance Sheet 
+* Level 5 : Real Estate rule of thumb MF / real est / Pick stocks (Stock Pickup ( P/E , PB , div yield % ))
+
+**Golden Book - notebook imp points - revision on weekends**
+* Tables till 20, Factorials till 10, Square roots till 10,
+* Squares from 1 to 30, Cubes from 1 to 20,
+* Fractions and their Decimal Notations,
+* Powers of 2, 3 and 5 till 7th power,
+
+**Study skills**
+* Organize Study Environment Manage Time – Home and College
+* Manage Materials :Use Binder , Filing System , Color Code
+* Priortize what to study (IMP)
+* Time Utilization (Pie Chart) , w/e Schedule -> Set Goals
+* To Do List , Task / Planner Active Listening
+* Ask  Q's , Summarize what has been said 
+* Note taking : Cornell , Mind Mapping (Cohort) , Use Abbreviations Test preparation
+* "site:edu production possibilities curve exam"
+* Web Sites Online edu : Toppr. Meritnation smart gurukul , Byju
+* [learning strategies](https://lsc.cornell.edu/notes.html)
+* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
+
+## Reading
+**Read Book**
+* Highlight Imp Points , Rd Ideas(20%, NOT e2e) , rnd 2 : DONT READ FULL BOOK(**refer to indexed pages**)
+* R1 : skim toc , headings , para , R2 : review Qs , summary e_o_chapter , R3 :  highlight & make notes 
+* Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
+* What is the point of this sentence, paragraph, or passage?
+* Structure of Paragraph : para 3 parts: topic sentence, supporting sentences, and concluding sentence.
+
+yt reading
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
+* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
+* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+
+**Annotate book**
+* Circle unknown words and look up the definitions.
+* Put question marks next to areas of uncertainty or parts that are unclear.
+* Put a star next to any text that you think is important.
+* Put an exclamation point next to key turning points or something you want to come back to.
+* Circle or mark any character names the first time they are introduced.
+* Keep a running list of characters and their traits.
+* Write your notes somewhere accessible: a) in book; b) on sticky notes; c) in separate notebook.
+* Paraphrase each chapter right after you read it. Write only a few sentences.
+* Write down questions as they arise. No question is too small!
+* Color code your notes. Use different colors for definitions, questions, thoughts, etc.
+* Give each chapter a title, even if it already has one. Title = Main idea
+
+## Notes
+**Note taking**
+* Notetaking : Mindmap , outline 
+* [billgnotes](https://decidingbetter.com/?p=611)
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
+* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
+* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
+* [notion](https://nira.com/how-to-use-notion/)
+* https://www.xda-developers.com/i-turned-my-note-taking-overload-to-an-efficient-pkm-system-heres-what-i-learned/ 
+
 ## Exam Prep
+**sample papers**
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
+
 **School Exam Prep**
 * Board Syllabus (CBSE/State) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
 * School (Pvt/Govt) , Classes , school dress uniform , lesson plan , Home Wrk , Class wrk , Exams , Attendance , Sports 
 * Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky > Do Mock Exams ( Time limit)
-* https://entdata.co.in/NMMS25T26/RESULT/result.html
 
 **upsc prep tips**
 * Reading newspaper ( must , helpful) , Newspaper clipping – 6 files ( Categories)
@@ -133,6 +144,11 @@
 * Sample problem , re-read , active recall , star tough q's  , Do mock exams (2/3hr slot) 
 * Review mistakes , identify weak areas/mistakes/complex topics
 
+**iit prep links**
+* https://www.scribd.com/document/318490609/Micro-Schedule
+* https://www.vidyalankar.org/iitjee/recommended-books
+* https://mystudycart.com/best-books-for-iit-jee-preparation
+
 **How to crack NEET**
 **Remember for competitive exam, time is limited and one can't afford to waste it here and there.(8am to 10pm)**
 1. Study Schedule , Study plan , freq revision session, Solve numerical pbm , draw diagram , mnemonics 
@@ -153,6 +169,11 @@
 * Consistent Revision: Regularly revise topics to reinforce learning.
 * Practice Previous Years’ Questions: Solve past NEET questions to understand exam patterns.
 
+**NEET links**
+* https://www.pw.live/exams/neet/neet-2025-preparation/
+* https://www.pw.live/exams/neet/neet-2024//
+* https://www.pw.live/exams/neet/neet-result-2023/
+* [Books in MBBS from 1st Year to Final Year!😱| MBBS Syllabus - YouTube](https://www.youtube.com/watch?v=4FitjW6BIMk&list=WL&index=2)
 
 **HOW TO SUCCEED AT MEDICAL SCHOOL - AN ESSENTIAL GUIDE TO LEARNING**
 * What to Read : Blooms Taxonomy ,Concept Notes
@@ -164,19 +185,14 @@
 * Clinical Skills : Practice , Simulation , Practice w/ Patients ,
 * Ask for specific feedback Learning Ops : Drug Charts , Drug Rounds , Check Pulse BP, Physio , Radiology
 
+## Syllabus
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [cse jntu](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
+* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
+* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
 
-## Links
-**iit prep links**
-* https://www.scribd.com/document/318490609/Micro-Schedule
-* https://www.vidyalankar.org/iitjee/recommended-books
-* https://mystudycart.com/best-books-for-iit-jee-preparation
-
-**NEET links**
-* https://www.pw.live/exams/neet/neet-2025-preparation/
-* https://www.pw.live/exams/neet/neet-2024//
-* https://www.pw.live/exams/neet/neet-result-2023/
-* [Books in MBBS from 1st Year to Final Year!😱| MBBS Syllabus - YouTube](https://www.youtube.com/watch?v=4FitjW6BIMk&list=WL&index=2)
-
+## Books
 **books Suggested reading**
 * [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
 * [70 dev books](https://learntocodewith.me/posts/programming-books/)
@@ -187,62 +203,21 @@
 * [bk Investing](https://groww.in/blog/best-books-investing)
 * [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
 
-**book Summaries**
-* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [billg review](https://grokable.com/2003/04/post-billg-review/)
-* https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
-* https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
-* https://srinathramakrishnan.wordpress.com/
-* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
-* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
-* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
-
 **Book download**
 * [NCERT Books](https://ncert.nic.in/textbook.php)
-* [Art of Unix Prog](http://www.catb.org/~esr/writings/taoup/html/)
 * [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
 * [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
 * [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
-* [OS](https://os.ecci.ucr.ac.cr/slides/Abraham-Silberschatz-Operating-System-Concepts-10th-2018.pdf)
 * https://github.com/tdonker/REST-API-books
 * http://github.com/vhf/free-programming-books
 * https://www.freegurukul.org/blog/vedamulu-pdf/
 
-**Syllabus**
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [jntu cse](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-
-**sample papers**
-* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
-* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
-
-**Finance data**
-* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
-* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
-
-**wiki data**
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
-* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-
-**data visualization**
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [economist chart of day](https://www.economist.com/graphic-detail)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
-
-
-**work**
-* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
-* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
-* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
-* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
-* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
-* [7 Years of Learning in 10 Minutes](https://www.youtube.com/watch?v=eOUcRYHukwk)
+**book Summaries**
+* https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
+* https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
+* https://srinathramakrishnan.wordpress.com/
+* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
+* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
+* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
+* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
+* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
