@@ -330,3 +330,28 @@ Manager
 **JIRA Admin**
 * [yt jira cloud admin](https://www.youtube.com/watch?v=WScAjiGdz48&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=55&pp=gAQBiAQB)
 * [Jira admin dump](https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html)
+
+
+## Work
+* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
+* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
+* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
+* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+* [7 Years of Learning in 10 Minutes](https://www.youtube.com/watch?v=eOUcRYHukwk)
+
+
+## Data
+**wiki data**
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
+
+**data visualization**
+* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
+* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
