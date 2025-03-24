@@ -1,5 +1,4 @@
 Welcome to the turbo-guide wiki!
-* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 
 **Checkout**
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
@@ -61,3 +60,4 @@ Welcome to the turbo-guide wiki!
 * image to text
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
+* https://entdata.co.in/NMMS25T26/RESULT/result.html
