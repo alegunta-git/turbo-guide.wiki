@@ -6,6 +6,7 @@
 * [Excel Formula List - Which formulas you must learn - 100+ examples](https://chandoo.org/wp/excel-formula-list/)
 
 **Formulas*
+* [Google sheets fn list](https://support.google.com/docs/table/25273?hl=en-GB&ref_topic=1361471)
 * [xls fn](https://www.excelfunctions.net/excel-functions-list.html)
 * [xls function](https://excelx.com/formulas-functions/)
 * [xlsJet 350](https://exceljet.net/functions)
