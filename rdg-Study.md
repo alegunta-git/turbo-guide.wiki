@@ -8,6 +8,16 @@
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
 
+**Common placebook**
+* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
+* [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
+* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+
+
 ## Maths
 **math skills**
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
@@ -19,6 +29,7 @@
 * 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
 * [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
 * [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
 
 ## Writing
 **Writing**
@@ -26,6 +37,10 @@
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
+* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
+* [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
+* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+
 
 **Writing for Business Readers**
 * Think Like a Busy Reader , Spoiler alert: Everyone skims.
@@ -66,9 +81,14 @@
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 * [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
 
-yt study
+**yt study tips**
 * [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
-
+* yt notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
+* [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+* [study chet](https://www.youtube.com/watch?v=jjev1sePDAo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=19&pp=gAQBiAQB)
 
 
 ## Reading
@@ -79,13 +99,22 @@ yt study
 * What is the point of this sentence, paragraph, or passage?
 * Structure of Paragraph :para 3 parts: topic sentence, supporting sentences, and concluding sentence.
 
-yt reading
+**yt reading**
 * [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
 * [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
 * [eff reading](https://jamesclear.com/reading-comprehension-strategies)
 * [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [yt read book mortimer](https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv)
+* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
+* [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
+
+**yt mark book**
+* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
+* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
 
 **Annotate book**
 * Circle unknown words and look up the definitions.
@@ -101,6 +130,12 @@ yt reading
 * Give each chapter a title, even if it already has one. Title = Main idea
 
 ## Notes
+**yt note taking**
+* [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
+* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
+
+
 **Note taking**
 * Notetaking : Mindmap , outline 
 * [billgnotes](https://decidingbetter.com/?p=611)
@@ -115,6 +150,8 @@ yt reading
 **sample papers**
 * [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
 * [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
+* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
+
 
 **School Exam Prep**
 * Board Syllabus (CBSE/State) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
