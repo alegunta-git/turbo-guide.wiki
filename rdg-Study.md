@@ -66,13 +66,18 @@
 * [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
 * [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
 
+yt study
+* [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
+
+
+
 ## Reading
 **Read Book**
 * Highlight Imp Points , Rd Ideas(20%, NOT e2e) , rnd 2 : DONT READ FULL BOOK(**refer to indexed pages**)
 * R1 : skim toc , headings , para , R2 : review Qs , summary e_o_chapter , R3 :  highlight & make notes 
 * Reading : SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords
 * What is the point of this sentence, paragraph, or passage?
-* Structure of Paragraph : para 3 parts: topic sentence, supporting sentences, and concluding sentence.
+* Structure of Paragraph :para 3 parts: topic sentence, supporting sentences, and concluding sentence.
 
 yt reading
 * [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
