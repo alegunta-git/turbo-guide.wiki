@@ -22,7 +22,7 @@
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 
 **Reports**
-* [Constitution of India*](https://lddashboard.legislative.gov.in/sites/default/files/COI...pdf)
+* [Constitution of India*](https://legislative.gov.in/constitution-of-india/)
 * [ARC reports*](https://darpg.gov.in/arc-reports)
 * [Economic survey](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
