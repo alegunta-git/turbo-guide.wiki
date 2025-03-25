@@ -1,4 +1,8 @@
-* Danam  : Rice , bellam , pesara , kandi p , Sugar , putnal , (tamala paku , vakka , cash)
+**amz**
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+* [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 
 ## Quotes
 * Leverage : Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.
