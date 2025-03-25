@@ -1,8 +1,8 @@
 ## Prayer
 **Calendar**
 * todo : almanac ( Check out Pournami , Amavasya , Pradosha )
-* ratha saptami (3 wk pongal , 7 leaves , milk and rice to Sun God ) , 108 asthotram
-* Danam : Sankranti , mouni amavasya ( rice , pulses , bag handover , tamala paku vakka)
+* Ratha saptami (3 wk pongal , Bath : 7 leaves , offer milk and rice to Sun God ) , 108 asthotram
+* Danam : Sankranti , Mouni amavasya ( Rice , Pesara p , Kandi P , Bellam , Wt in Kg | Bag h/o | Tamala paku vakka cash g pranam ) (Oil , Donne)
 
 **Namame**
 * [Vishnu Sahasranamam - Hindupedia, the Hindu Encyclopedia](https://www.hindupedia.com/en/Vishnu_Sahasranamam)
