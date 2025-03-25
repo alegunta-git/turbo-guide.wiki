@@ -8,16 +8,6 @@
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
 
-**Common placebook**
-* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
-* [Manage daily notes IMP](https://www.youtube.com/shorts/q0FhJpO1keI)
-* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-
-
 ## Maths
 **math skills**
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
