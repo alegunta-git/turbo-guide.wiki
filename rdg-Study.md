@@ -5,6 +5,10 @@
 * tips gdocs : https://www.youtube.com/watch?v=-fd2FLwlnkg
 * DSA how to prep : https://www.youtube.com/watch?v=QD7m7NMCfrY
 
+**org study material**
+* [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
+* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+
 
 **yt note taking**
 * [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
@@ -12,7 +16,9 @@
 * [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
 
 **yt reading**
+* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
 * [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
 * [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
 * [eff reading](https://jamesclear.com/reading-comprehension-strategies)
 * [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
