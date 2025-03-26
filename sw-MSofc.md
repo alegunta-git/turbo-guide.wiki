@@ -1,3 +1,6 @@
+## MS Project
+* [ms prj tutorial](https://www.youtube.com/watch?v=BYR_S6ktoFc)
+
 ## IMP
 **yt SME PL**
 * [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
@@ -329,8 +332,6 @@
 ## MS Outlook
 **ms outlook**
 * [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
-
-## MS Project
 
 
 ## yt Howto
