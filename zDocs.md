@@ -294,6 +294,14 @@ Manager
 * https://randsinrepose.com/archives/
 * https://engineeringbolt.com/tech/meta-facebook-engineering-manager-checklist-maximizing-efficiency-and-productivity/
 
+**Work blog**
+* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
+* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
+* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
+* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+* [7 Years of Learning in 10 Minutes](https://www.youtube.com/watch?v=eOUcRYHukwk)
+
 
 **Devsites**
 * [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
