@@ -1,3 +1,4 @@
+scrub this later key items , tech tips topci wise
 ## Concepts
 **Common placebook**
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
@@ -22,42 +23,6 @@
 * [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
-
-## Study
-**yt mark book**
-* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
-* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
-* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
-* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
-* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
-
-**Writing**
-* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
-* [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
-
-**yt note taking**
-* [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
-* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-* [yt Clinical Practice notes](https://www.youtube.com/watch?v=GxumhC3C1ss&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-
-
-**yt study tips**
-* [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
-* [rem what you read](https://www.youtube.com/watch?v=pmHXXXH5DmI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=26&pp=gAQBiAQB)
-* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
-* [study chet](https://www.youtube.com/watch?v=jjev1sePDAo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=19&pp=gAQBiAQB)
-
-**yt reading**
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
-* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [yt read book mortimer](https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv)
-* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
-* [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
-
 
 ## GTD
 **org at home**
@@ -143,12 +108,81 @@
 * [use chatgpt learn](https://www.youtube.com/watch?v=MnDudvCyWpc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=21&pp=gAQBiAQB)
 * [reqs template gpt](https://www.youtube.com/watch?v=cDEgHCWhP-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=39&pp=gAQBiAQB)
 
-## blogs
-* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-* https://clusterone.blogspot.com/
-* https://www.drdobbs.com/offshore-by-the-numbers/184415074
-* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
+
+
+## Tech Tips
+- Embrace technology, simplify life , reduce clutter
+- Learn shortcut keys Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive
+- Use tv for edu purpose , phone to read blogs
+- Download yt playlist , edx and udemy to view content offline
+- Organize yt songs and prayer playlist
+- use Right click of mouse
+- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
+- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
+- blogs : copy snippets to wiki , read docs offline (pdfs)
+- win : learn cmd names -> win R | Work : quick logger script vbs 
+- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
+
+**Life Hacker Notes**
+- org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
+- thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
+- Ctrl + k , lifehacker.com , g adv search 
+- ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
+- site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
+- Master message search , Common Replies (canned response) , quick text , filter low priority msg
+- logical naming scheme (files) , run prompt lifehacker \*.doc , mac spotlight
+- use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
+- For tools - know the basic path ,search for hacks and tips , master power user concepts
+
+**Search**
+- Search : Ctrl K(Browser) , windows cmd glass , Blog 101 titles(Search content)
+- Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt (set this in browser)
+- Learn and Use ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
+
+**Browser**
+- Chrome : Click + for new tab
+- Firefox : default search eng , add site keyword , F9 reading , screenshot easy way
+- Use sumatra pdf / edge to highlight text in pdf
+- Workspace use tabs (do Left Right cmp) , learn and use browser extension
+- **Print pdf : select custom range to print pages you like**
+
+**Windows 10**
+- Win: use F4 address bar , windows breadcrumb address bar, arrows to navigate sub folders ,multiple desktops ( Ctrl Windows D )
+- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+- Visualize Data w/ Dashboard and Line graphs
+- Use sites <www.pricewatch.com>
+- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
+
+**Gcal**
+- Use gcal(tickler file/reminders)
+- Trello/Bring the milk app ,Todoist 
+
+**Email**
+- gmail : canned responses
+- outlook : templates , boiler plate writeup , checklists ,
+- short , cut to the chase , use headers Q FYI Req
+- Summary First / Details Body/ Data Appendix (BUF)
+
+**Images**
+- Tips : portrait/landscape , crop , resize , compress , send to ms outlook (shrink size)
+- jpg to pdf (1) ilovepdf (2) win print img , collage rvsn notes
+
+**Excel**
+- xls : Arrange All Windows , Quick access toolbar pin it ,
+- Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
+- Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats
+- Word : Document Templates , Styles, S/c keys , Word tips ,
+- Automation : VBA , VB script , batch , selenium , unix shell
+
+**MS PPT**
+- learn shortcut keys for freq used operations
+- Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
+- MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
+
+**Dev Tips**
+* Remember the axiom: "good coders code, great coders reuse."
+* Don't Repeat Yourself (DRY) , Duplication is Evil ,Keep it Simple , Stupid
+* YAGNI : You aren't gonna need it  
+* SOLID 
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+
