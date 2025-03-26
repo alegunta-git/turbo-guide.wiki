@@ -2,6 +2,9 @@
 **Writing**
 * [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
 * [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
+* tips gdocs : https://www.youtube.com/watch?v=-fd2FLwlnkg
+* DSA how to prep : https://www.youtube.com/watch?v=QD7m7NMCfrY
+
 
 **yt note taking**
 * [*AWESOME* Notes NEET Anuj Pachhel YouTube](https://www.youtube.com/watch?v=-FaFlDKdzT8&list=WL&index=5&pp=gAQBiAQB)
@@ -28,8 +31,9 @@
 
 **yt study tips**
 * [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
+* [read medical book](https://www.youtube.com/shorts/h7rBsehUz0M)
 * yt pl chet : https://www.youtube.com/@ChetChat101/playlists
-
+* [LBCC Study skills](https://www.youtube.com/watch?v=QLjip0wygAI)
 
 ## Language
 **Sanskrit**
