@@ -2,7 +2,6 @@
 - https://www.allthingsdistributed.com/2006/11/working_backwards.html
 - https://fibery.io/blog/product-management/amazon-6-pager/
 * [The Importance of Having a Business Playbook - Sterling Woods Group](https://sterlingwoods.com/blog/business-playbook/)
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 
 ## Quotes
 * Leverage : Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.
@@ -26,6 +25,7 @@
 * Search Information/Things : (1) LATCH principle (2) Organize for Findability (3) Easy Accessibility
   * When in Doubt Minimize/Throw out
   * PEEP(Place for everything , everything has its own place) -> Don’t search things twice 
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 
 ## Notes
 - dba : set reminders for 15 min tasks
@@ -98,8 +98,7 @@
 * Overconfidence , Optimism , Recency , Regret Aversion  , Representatives 
 * Self-Attribution (Self-Serving)  , Self-Control  , Status Quo 
 
-## Book Notes
-**Rule of thumb**
+## Rule of thumb
 - Get things done 1.0 ^365 = 1 , 1.01 ^ 365 = 37.7
 * Real est : Location , Location , Location , Renovation , Renovation (aka maintenance)
 * PM : Communication , Communication , Communication
@@ -116,12 +115,18 @@
 * Seniors  : sales ,business that is generated for the company is the primary responsibility.
 * Project :  Project revenue, project profit and collections (AR )
 
-**Management**
-* Know Your Products , Know Contract Details (T&C) – in and out ,  Understand Revenue and Profit Targets (Mix)
-* Read Annual Report , Establish KPIs , Learn those who are doing well , Know other key suppliers
-* Practice Presentations ( Clear Short Messages – Summary / Recommendations) , Get Invited to meetings  , Call No News
-* Make recommendations , Don’t be afraid to Sell , Show case success 
+## blogs
+* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* https://clusterone.blogspot.com/
+* https://www.drdobbs.com/offshore-by-the-numbers/184415074
+* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
 
+
+## Book Summaries
 **Amazon**
 - Working Backwards : Write Press Release (feature/benefits) , FAQ
 - Define Customer Experience(Mockup ,Usecase) , 6p Narratives to SLT
@@ -143,6 +148,12 @@
 1. Decide what NOT to do is as imp as what to do (Companies/Products)
 1. Emp retreat : top 100 to 10 , write 100 , cross out 7 , ONLY Do Three
 
+**Dont argue w Client**
+* Know Your Products , Know Contract Details (T&C) – in and out ,  Understand Revenue and Profit Targets (Mix)
+* Read Annual Report , Establish KPIs , Learn those who are doing well , Know other key suppliers
+* Practice Presentations ( Clear Short Messages – Summary / Recommendations) , Get Invited to meetings  , Call No News
+* Make recommendations , Don’t be afraid to Sell , Show case success 
+
 **101 Things I Learned in Business School**
 * Innovative thinkrs don’t retain & retrieve lots of info;they identify & create new patterns/connections that reorient/reframe what others know.
 * Quality, price, service: pick two.
@@ -157,79 +168,16 @@
 * What does the audience already know , What is at stake for the audience? , What does the audience need? 
 * A successful entry into a bad venture may be far worse than missing out entirely on a good venture. There’s a trolley every 15 minutes
 
-## Tech Tips
-- Embrace technology, simplify life , reduce clutter
-- Learn shortcut keys Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive
-- Use tv for edu purpose , phone to read blogs
-- Download yt playlist , edx and udemy to view content offline
-- Organize yt songs and prayer playlist
-- use Right click of mouse
-- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
-- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
-- blogs : copy snippets to wiki , read docs offline (pdfs)
-- win : learn cmd names -> win R | Work : quick logger script vbs 
-- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
+**Agile coach**
+* https://srinathramakrishnan.wordpress.com/
+* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
+* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
+* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
 
-**Life Hacker Notes**
-- org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
-- thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
-- Ctrl + k , lifehacker.com , g adv search 
-- ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
-- site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
-- Master message search , Common Replies (canned response) , quick text , filter low priority msg
-- logical naming scheme (files) , run prompt lifehacker \*.doc , mac spotlight
-- use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
-- For tools - know the basic path ,search for hacks and tips , master power user concepts
+**SW engg**
+* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
+* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 
-**Search**
-- Search : Ctrl K(Browser) , windows cmd glass , Blog 101 titles(Search content)
-- Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt (set this in browser)
-- Learn and Use ddg bangs-> Customize for chrome(Custome search engines) (!gi image)
-
-**Browser**
-- Chrome : Click + for new tab
-- Firefox : default search eng , add site keyword , F9 reading , screenshot easy way
-- Use sumatra pdf / edge to highlight text in pdf
-- Workspace use tabs (do Left Right cmp) , learn and use browser extension
-- **Print pdf : select custom range to print pages you like**
-
-**Windows 10**
-- Win: use F4 address bar , windows breadcrumb address bar, arrows to navigate sub folders ,multiple desktops ( Ctrl Windows D )
-- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
-- Visualize Data w/ Dashboard and Line graphs
-- Use sites <www.pricewatch.com>
-- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
-
-**Gcal**
-- Use gcal(tickler file/reminders)
-- Trello/Bring the milk app ,Todoist 
-
-**Email**
-- gmail : canned responses
-- outlook : templates , boiler plate writeup , checklists ,
-- short , cut to the chase , use headers Q FYI Req
-- Summary First / Details Body/ Data Appendix (BUF)
-
-**Images**
-- Tips : portrait/landscape , crop , resize , compress , send to ms outlook (shrink size)
-- jpg to pdf (1) ilovepdf (2) win print img , collage rvsn notes
-
-**Excel**
-- xls : Arrange All Windows , Quick access toolbar pin it ,
-- Excel : xls Formulas, xls macros , 101 tricks , pivot ,charts , Tips , Data Analysis
-- Excel : Formulas (100) Finance Modelling, Statistics , Graphs ,Dashboard , 101 tips , Quality , Stats
-- Word : Document Templates , Styles, S/c keys , Word tips ,
-- Automation : VBA , VB script , batch , selenium , unix shell
-
-**MS PPT**
-- learn shortcut keys for freq used operations
-- Consulting : mckinsey deck , minto pyramid , PST , Story telling , Charts (Waterfall , gantt)
-- MS PPT : ppt tips , smart art , ghost deck , pitch/ibank deck layout , MCK Deck , Tips , Diagrams smart art , bar pie waterfall gantt
-
-**Dev Tips**
-* Remember the axiom: "good coders code, great coders reuse."
-* Don't Repeat Yourself (DRY) , Duplication is Evil ,Keep it Simple , Stupid
-* YAGNI : You aren't gonna need it  
-* SOLID 
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-
+**self help**
+* https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
+* https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
