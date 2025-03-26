@@ -115,17 +115,6 @@
 * Seniors  : sales ,business that is generated for the company is the primary responsibility.
 * Project :  Project revenue, project profit and collections (AR )
 
-## blogs
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-* https://clusterone.blogspot.com/
-* https://www.drdobbs.com/offshore-by-the-numbers/184415074
-* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
-* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
-
-
 ## Book Summaries
 **Amazon**
 - Working Backwards : Write Press Release (feature/benefits) , FAQ
