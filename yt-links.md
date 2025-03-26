@@ -4,7 +4,6 @@
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
-* [upsc prep org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
 
 **80 20**
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
@@ -23,13 +22,6 @@
 * [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
-
-**upsc prep tips**
-* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
-* [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
-* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
-* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
-* yt notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
 
 ## Study
 **yt mark book**
@@ -150,34 +142,6 @@
 * [use chatgpt effectively](https://www.youtube.com/watch?v=IKkwyPQwdBg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=31&pp=gAQBiAQB)
 * [use chatgpt learn](https://www.youtube.com/watch?v=MnDudvCyWpc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=21&pp=gAQBiAQB)
 * [reqs template gpt](https://www.youtube.com/watch?v=cDEgHCWhP-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=39&pp=gAQBiAQB)
-
-## yt UPSC
-**the hindu analysis**
-* TH nov 2024 : https://www.youtube.com/watch?v=HwR-QhY7-k8&list=PLmMyXRtEtJEYsY_jrggO7h4rFKvQB9Tmq&index=3&pp=gAQBiAQB
-* TH Jan 2025 : https://www.youtube.com/watch?v=XWv6afUPVtI&list=PLmMyXRtEtJEYsY_jrggO7h4rFKvQB9Tmq&index=4&pp=gAQBiAQB
-
-**Others**
-* [mind map polity](https://www.youtube.com/clip/UgkxgVnuzqgszPMJaUsuClhRyTFJwWHuTC8A)
-* [yt mm polity](https://youtu.be/XPsg5HJBjNU?si=QlFVnGczRGc1mO2x)
-* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
-* [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
-* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
-* [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
-* [yt polity](https://www.youtube.com/playlist?list=PLyJOCsfjaYTx5KtDcTR3fODRdxrnLaqIC)
-* [yt Geo Amit Sengupta](https://www.youtube.com/@amitsengupta01/playlists) Read Class 11 Phy Geo
-* [yt mrunal geo](https://www.youtube.com/watch?v=SMPO60DOTKQ&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3&pp=gAQBiAQB)
-* [yt pl geo](https://www.youtube.com/clip/UgkxFjAVtgVMKepIWUYEMZgeKJjRElYCHSHB)
-* [yt rivers](https://www.youtube.com/watch?v=B-M6-sjXBCw&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy)
-* [yt mapping](https://www.youtube.com/watch?v=buUtYhRrG-M)
-* [yt mrunal eco](https://www.youtube.com/@TheMrunalPatel/playlists)
-* [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
-* [yt indian a&c](https://www.youtube.com/playlist?list=PLpuxPG4TUOR70G1tUjk4ibxuP4js8BQlj)
-* [yt IR1](https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=4&pp=gAQBiAQB)
-* [yt IR2](https://www.youtube.com/watch?v=29NuyPR8KbY&list=WL&index=6&pp=gAQBiAQB)
-* [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
-* [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
-* British Mughal empire : https://www.youtube.com/watch?v=4-f21r6KvJQ
 
 ## blogs
 * [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
