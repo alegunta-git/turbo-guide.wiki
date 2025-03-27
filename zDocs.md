@@ -180,6 +180,14 @@ Cheatsheet
 * medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
 
 ## Prd Domain
+**Product Domain**
+* Generative AI
+* AI ML
+* Data Science
+* NLP
+* Big Data
+* Computer Vision
+
 ### AWS
 * [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
 * [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
