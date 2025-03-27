@@ -1,5 +1,5 @@
 **PMP Exam**
-* PMBOK
+* PMBOK , https://prothoughts.co.in/wp-content/uploads/2022/06/a-guide-to-the-project-management-body-of-knowledge-6e.pdf
 * [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
 * [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
 * WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
