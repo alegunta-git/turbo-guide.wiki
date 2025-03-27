@@ -164,6 +164,21 @@ Cheatsheet
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Google dev SG](https://developers.google.com/style)
 
+### IT Service Domain
+* BFSI(Banking/Financial Svc,Insurance)
+* Fintech 
+* Healthcare 
+* Telecom
+* Manufacturing
+* FMCG , Supply Chain , Retail 
+* Travel 
+* Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education 
+* Consumer Govt 
+* CDM Training : https://www.youtube.com/watch?v=4iDTcjlisSI&list=WL&index=4&pp=gAQBiAQB
+* medical coding tut : https://www.youtube.com/watch?v=D9STdvwJVQY&list=WL&index=5&pp=gAQBiAQB
+
 ## Prd Domain
 ### AWS
 * [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
