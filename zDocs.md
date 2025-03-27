@@ -1,3 +1,19 @@
+## PDM HO
+**Amazon FAQ**
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+
+**FAQ**
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
+**Roadmap**
+* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
+* [blog Matrix Prioritization](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
+
+tech writer
+* tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
+* tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+
 ## Front End
 **FE Web design links**
 * https://schoolsofweb.com/category/html-for-beginners/
@@ -26,7 +42,6 @@
 * [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
 * [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
-
 
 **BE scalability**
 * Scalability : Sys Design , SRE , High Scalability 
@@ -75,11 +90,6 @@
 * [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
 * [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
 
-**postman**
-* https://learning.postman.com/docs/introduction/overview/
-* https://www.postman.com/api-platform/
-* [postman api](https://www.youtube.com/watch?v=CLG0ha_a0q8)
-
 **API Documentation**
 * [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
 * [Parse API](https://docs.parseplatform.org/rest/guide/)
@@ -92,24 +102,6 @@
 * [mobile app features](https://attractgroup.com/blog/most-comprehensive-list-of-mobile-app-features-while-developing-a-mobile-application/)
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
-
-## AWS
-* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
-* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
-* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
-
-
-## PDM
-**Amazon FAQ**
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-
-**Pdm**
-* [prd Vision](https://www.yegor256.com/2014/10/20/how-we-write-product-vision.html)
-* [blog Matrix Prioritiation](https://www.mindtheproduct.com/enter-matrix-lean-prioritisation/)
 
 
 ## Cheatsheet
@@ -124,27 +116,15 @@
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Google dev SG](https://developers.google.com/style)
 
-## github
-**Github Repo**
-* travis : https://github.com/moparisthebest
-* https://github.com/ashishps1
-* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
-* [gh Open PDM](https://github.com/ProductHired/open-product-management)
-* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
-* https://github.com/ryanoasis/dev-interview-study-guide
-* https://github.com/wmariuss/awesome-devops
-* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
-* https://github.com/lorabv/awesome-agile
-* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
-* https://roadmap.sh/backend/project-ideas
-* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
-* https://github.com/markodenic/web-development-resources
-* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
-* https://github.com/elsewhencode/project-guidelines
-* https://github.com/sindresorhus/awesome?tab=readme-ov-file
-* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+## Prd Domain
+### AWS
+* [yt aws tiny tech](https://www.youtube.com/watch?v=DVc9VRt-7IQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=10&pp=gAQBiAQB)
+* [yt learn aws](https://www.youtube.com/watch?v=LTH9m4HkeYY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
+* [yt amz search](https://www.youtube.com/watch?v=NLrhmn-EZ88&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
-## YT
+### YT
 **Data Science**
 * [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
 * [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
@@ -195,32 +175,55 @@ api
 * [api pagination](https://www.youtube.com/watch?v=14K_a2kKTxU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=9&pp=gAQBiAQB)
 
 
-DSA
-* [NPTEL DSA narendra garg](https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv)
-* DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
-* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
-* [big o](https://www.youtube.com/watch?v=x2CRZaN2xgM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=10&pp=gAQBiAQB)
-* [djistrika algo](https://www.youtube.com/watch?v=EFg3u_E6eHU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=43&pp=gAQBiAQB)
-* [master dsa](https://www.youtube.com/watch?v=F-ao3Q6I2Fc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=36&pp=gAQBiAQB)
-
-tools
+## Tools
+### Chromedev
 * [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
 * [yt chrome dev tools](https://www.youtube.com/watch?v=wcFnnxfA70g&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* yt chromedevtools : https://www.youtube.com/watch?v=oIrDcE4tG5A&list=WL&index=3&pp=gAQBiAQB
-* xls to chrome bookmarks : https://www.youtube.com/shorts/UAfqIbwiXjo
 * [chrome browser](https://developer.chrome.com/blog/inside-browser-part1/#at_the_core_of_the_computer_are_the_cpu_and_gpu)
 * [Chrome Dev Tools](https://techbrij.com/chrome-developer-tools-inspect-json-path-query)
 * [Chromedev](https://blittle.github.io/chrome-dev-tools/sources/editing-content.html)
 
-tech writer
-* tech writer notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
-* tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+### github tutorial
+* https://github.com/lifeparticle/Markdown-Cheatsheet
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* https://tylerthetech.com/github-search-tips/
+* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
+* yt git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
+* yt add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
+* yt git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
+* yt git cert : https://youtube.com/playlist?list=PLBfufR7vyJJ4uRXqarjPKqxYq4_Pexj1V&si=1DwDxsoGRNLEAcM1
+* yt gh search : https://www.youtube.com/watch?v=qBTmygWBvIA
 
+### postman
+* https://learning.postman.com/docs/introduction/overview/
+* https://www.postman.com/api-platform/
+* [postman api](https://www.youtube.com/watch?v=CLG0ha_a0q8)
 
+## Misc
+**wiki data**
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
 
+**data visualization**
+* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
+* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
 
-## Blog
+**sme blogs**
+* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* https://clusterone.blogspot.com/
+* https://www.drdobbs.com/offshore-by-the-numbers/184415074
+* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
+
 
 **Devsites**
 * [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
@@ -258,40 +261,53 @@ tech writer
 * Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
 
 
-sme blogs
-* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
-* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
-* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
-* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
-* https://clusterone.blogspot.com/
-* https://www.drdobbs.com/offshore-by-the-numbers/184415074
-* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
-* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
+## Syllabus
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
+* [cse jntu](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
+* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
+* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+
+## Books
+**Suggested reading**
+* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+* [70 dev books](https://learntocodewith.me/posts/programming-books/)
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
+* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
+* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
+* [bk Investing](https://groww.in/blog/best-books-investing)
+* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+
+**download**
+* [NCERT Books](https://ncert.nic.in/textbook.php)
+* [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
+* [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
+* [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
+* https://www.freegurukul.org/blog/vedamulu-pdf/
+
+**gh**
+* http://github.com/vhf/free-programming-books
+* https://github.com/tdonker/REST-API-books
+* https://github.com/SoumyaMukhija/head_first_series_books/blob/master/OReilly.Head.First.Web.Design.Jan.2009.pdf
+* https://github.com/baoozuma/Head-First-All-Series-PDF
 
 
-## Data
-**wiki data**
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
-* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
-
-**data visualization**
-* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
-* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
-* [economist chart of day](https://www.economist.com/graphic-detail)
-* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
-* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
-* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
-
-## github
-* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
-* https://github.com/lifeparticle/Markdown-Cheatsheet
-* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-* https://tylerthetech.com/github-search-tips/
-* yt git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
-* yt add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
-* yt git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
-* yt git cert : https://youtube.com/playlist?list=PLBfufR7vyJJ4uRXqarjPKqxYq4_Pexj1V&si=1DwDxsoGRNLEAcM1
-* yt gh search : https://www.youtube.com/watch?v=qBTmygWBvIA
-
+**Github Repo**
+* travis : https://github.com/moparisthebest
+* https://github.com/ashishps1
+* pdm guide : https://github.com/vipl0ve/product-management-guide?tab=readme-ov-file
+* [gh Open PDM](https://github.com/ProductHired/open-product-management)
+* https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
+* https://github.com/ryanoasis/dev-interview-study-guide
+* https://github.com/wmariuss/awesome-devops
+* https://github.com/schoolofdevops/ansible-playbook-essentials/tree/master
+* https://github.com/lorabv/awesome-agile
+* https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
+* https://roadmap.sh/backend/project-ideas
+* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* https://github.com/markodenic/web-development-resources
+* https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs
+* https://github.com/elsewhencode/project-guidelines
+* https://github.com/sindresorhus/awesome?tab=readme-ov-file
+* https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
