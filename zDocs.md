@@ -284,3 +284,14 @@ sme blogs
 * https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
 * https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
 
+## github
+* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
+* https://github.com/lifeparticle/Markdown-Cheatsheet
+* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* https://tylerthetech.com/github-search-tips/
+* yt git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
+* yt add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
+* yt git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
+* yt git cert : https://youtube.com/playlist?list=PLBfufR7vyJJ4uRXqarjPKqxYq4_Pexj1V&si=1DwDxsoGRNLEAcM1
+* yt gh search : https://www.youtube.com/watch?v=qBTmygWBvIA
+
