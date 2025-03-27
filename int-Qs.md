@@ -1,9 +1,12 @@
-## PM
-**yt pm**
-* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
-* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
-* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
+## Behavioral
+**Behavioral**
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
+* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* https://projectbliss.net/project-manager-behavioral-interview-questions/
+* [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
 
+
+## BSA
 **BSA Qs**
 * Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
 * Change Req , Handle CR , Process modeling
@@ -12,15 +15,13 @@
 * [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
 
 
-**Behavioral**
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
-* [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
-* https://projectbliss.net/project-manager-behavioral-interview-questions/
-* [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
-
+## PM
 **Tech PM Qs**
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
 * http://katemats.com/interview-questions/
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
 
 **PM Qs**
 * [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
@@ -28,36 +29,13 @@
 * [glassdoor Qs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
 )
 
-## Dev Interview
-Dev Qs
-* https://maxnoy.com/interviews.html
-* http://kundansingh.com/interview/
-* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
-
-**DSA**
-* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
-
-## SystemDesign
-**Qs**
-* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-
-## Tech Int
-gh qs
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-
-**Sql qs**
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-* https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
-
-R
-* https://www.sanfoundry.com/r-programming-questions-answers-overview/
+**yt pm**
+* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
+* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
+* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
+* [t50 qs](https://www.youtube.com/watch?v=aMk60NnwLoo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=2&pp=gAQBiAQB)
+* [108 qs](https://www.youtube.com/watch?v=C6_Abkok55Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=3&pp=gAQBiAQB)
+* [amz tpm](https://www.youtube.com/watch?v=8EOWgSsk3yM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=4&pp=gAQBiAQB)
 
 ## PDM
 **PDM Int Prep**
@@ -77,7 +55,6 @@ R
 * [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
 ## Case
-**CaseInt**
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
 * [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
@@ -86,13 +63,44 @@ R
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 
 
-# PM Qs
-## Project Management
-## Communication Management
-## SDLC
-## Change Request/Estimation
-## SLT 
-## Interaction with Senior Management:
+
+## Dev Interview
+Dev Qs
+* https://maxnoy.com/interviews.html
+* http://kundansingh.com/interview/
+* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
+
+**DSA**
+* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+
+## SystemDesign
+**Qs**
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
+* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
+
+gh qs
+* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
+* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
+* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
+
+**Sql qs**
+* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
+* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
+* https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
+
+R
+* https://www.sanfoundry.com/r-programming-questions-answers-overview/
+
+## PM Qs
+### Project Management
+### Communication Management
+### SDLC
+### Change Request/Estimation
+### SLT 
+### Interaction with Senior Management:
 * How does the senior management review your prnject's progress?
 * How do you track the technical activities in your project? 
 * How the status Of the project communicated to the team?
@@ -160,14 +168,6 @@ R
 
 
 ## YT Int Prep
-pm
-* [t50 qs](https://www.youtube.com/watch?v=aMk60NnwLoo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=2&pp=gAQBiAQB)
-* [108 qs](https://www.youtube.com/watch?v=C6_Abkok55Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=3&pp=gAQBiAQB)
-* [amz tpm](https://www.youtube.com/watch?v=8EOWgSsk3yM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=4&pp=gAQBiAQB)
-* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-
 **Roadmap**
 * [Dev Roadmap](https://roadmap.sh/)
 * [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
