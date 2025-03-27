@@ -1,4 +1,8 @@
 ## PDM HO
+**6 Pager**
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+
 **Amazon FAQ**
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 
