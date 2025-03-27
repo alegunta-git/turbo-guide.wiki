@@ -9,8 +9,8 @@
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
 ### R1 UPSC
-- [ ][The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
-- [ ][PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) 
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
  
 ### R5 Search / xls
 * _G Search operator_ DanR 2d
