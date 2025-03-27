@@ -223,33 +223,3 @@
 * Clinical Skills : Practice , Simulation , Practice w/ Patients ,
 * Ask for specific feedback Learning Ops : Drug Charts , Drug Rounds , Check Pulse BP, Physio , Radiology
 
-## Syllabus
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [cse jntu](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
-
-## Books
-**Suggested reading**
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [70 dev books](https://learntocodewith.me/posts/programming-books/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [bk Investing](https://groww.in/blog/best-books-investing)
-* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-
-**download**
-* [NCERT Books](https://ncert.nic.in/textbook.php)
-* [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
-* [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
-* [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
-* https://www.freegurukul.org/blog/vedamulu-pdf/
-
-**gh**
-* http://github.com/vhf/free-programming-books
-* https://github.com/tdonker/REST-API-books
-* https://github.com/SoumyaMukhija/head_first_series_books/blob/master/OReilly.Head.First.Web.Design.Jan.2009.pdf
-* https://github.com/baoozuma/Head-First-All-Series-PDF
