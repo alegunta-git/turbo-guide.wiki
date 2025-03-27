@@ -1,10 +1,3 @@
-**online tutorials**
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* book summary good to great
-* amazon books best sellers 2024
-
 ## Wishlist
 * Gita			
 * Pedda bala sikhsa	
@@ -12,13 +5,13 @@
 * The Hundred-Page Language Models Book
 * _Lonely planet india_  
 
-## R18 Reading 
+# R18 Reading
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
 ### R1 UPSC
-* The hindu editorial
-* PIB press release
-
+- [ ][The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [ ][PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) 
+ 
 ### R5 Search / xls
 * _G Search operator_ DanR 2d
 * xls fin fx 
@@ -134,35 +127,34 @@
   * _What Every Indian Should Know Before Investing , Vinod Pottayil_
   * _Zerodha p fin notes QR_
 
-## YOY SC reading
+## YOY Reading
 |      | Jan      | Feb | Mar  | Apr  | May    | Jun    |
 |------|----------|-----|------|------|--------|--------|
 | 2024 | sd1,dsa  | sd2 | upsc | upsc | sb gd1 | sb gd2 |
 | 2025 | etw,upsc | dsa |      |      |        |        |
 
+|      | Jul | Aug     | Sep              | Oct | Nov | Dec             |
+|------|-----|---------|------------------|-----|-----|-----------------|
+| 2024 |     | Amz bsa | amz misc ,polity |     |     | Pfin in* , etw  |
+| 2025 |     |         |                  |     |     |                 |
 
-|     | 2024              | 2025       |
-|-----|-------------------|------------|
-| Jul |                   |            |
-| Aug | Amz bsa           |            |
-| sep | Polity , amz misc |            |
-| oct |                   |            |
-| nov |                   |            |
-| dec | Pfin in* , etw    |            |
-
+## Resources
+**online tutorials**
+* http://www.w3schools.com/
+* https://www.tutorialspoint.com/
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 
 **booksearch**
+* book summary good to great
+* amazon books best sellers 2024
 * intitle:index.of?pdf java complete reference
 * [G books](https://books.google.com/)
 * [G Scholar](https://scholar.google.com/)
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 
-**mooc**
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-
 **syllabus**
 * [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
 * https://entdata.co.in/NMMS25T26/RESULT/result.html
 * [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-
