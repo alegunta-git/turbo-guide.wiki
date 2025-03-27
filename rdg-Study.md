@@ -246,7 +246,10 @@
 * [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf) 
 * [Data mining](https://sves.org.in/ecap/Resources/_53.pdf)
 * [Machine Learning](https://www.cin.ufpe.br/~cavmj/Machine%20-%20Learning%20-%20Tom%20Mitchell.pdf)
-* https://github.com/tdonker/REST-API-books
-* http://github.com/vhf/free-programming-books
 * https://www.freegurukul.org/blog/vedamulu-pdf/
 
+**gh**
+* http://github.com/vhf/free-programming-books
+* https://github.com/tdonker/REST-API-books
+* https://github.com/SoumyaMukhija/head_first_series_books/blob/master/OReilly.Head.First.Web.Design.Jan.2009.pdf
+* https://github.com/baoozuma/Head-First-All-Series-PDF
