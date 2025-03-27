@@ -15,42 +15,54 @@ tech writer
 * tech writer portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
 
 ## Front End
-**FE Web design links**
-* https://schoolsofweb.com/category/html-for-beginners/
-* https://www.sitesaga.com/types-of-websites/
-* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
-* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
-* [web style guide](https://webstyleguide.com/wsg3/index.html)
-* [web design guidelines](https://designsystem.digital.gov/)
-* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
-* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
-
-**FE UI elements**
+UI Guidelines
 * [ui control guidelines*](https://balsamiq.com/learn/ui-control-guidelines/)
-* [ui controls balasmiq](https://balsamiq.com/learn/courses/intro-to-ui-design/ui-controls/)
-* https://www.patternfly.org/components/accordion
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
-* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
 * [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
-* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
+
+Patterns
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UI patterns list](https://design.mindsphere.io/patterns/button.html)
+* https://www.patternfly.org/components/accordion
+
+UI Elements
+* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
+* [ui controls balasmiq](https://balsamiq.com/learn/courses/intro-to-ui-design/ui-controls/)
+* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
 * https://getbootstrap.com/docs/4.0/components/buttons/
 
-**FE UX**
+UX
 * UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
 * [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
 * [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
-* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
 
-**BE scalability**
+**Web design links**
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [web design guidelines](https://designsystem.digital.gov/)
+* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+* https://www.sitesaga.com/types-of-websites/
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
+
+yt front end
+* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
+
+## Scalability
 * Scalability : Sys Design , SRE , High Scalability 
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
 * [High Scalability](http://highscalability.com/all-time-favorites/)
 * [Twitter engg blog](https://blog.twitter.com/engineering/en_us)
-* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
-* http://www.catb.org/esr/writings/taoup/html/
+* [webapps](https://www.youtube.com/watch?v=_higfXfhjdo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=8&pp=gAQBiAQB)
+* [scalability](https://www.youtube.com/watch?v=EWS_CIxttVw&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=12&pp=gAQBiAQB)
+* [so arch](https://www.youtube.com/watch?v=TWaLeC-kmyU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=7&pp=gAQBiAQB)
+* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
 
-**BE Database design**
+## BE Database
+**Database design**
 * [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
 * [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
 * https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
@@ -58,9 +70,12 @@ tech writer
 
 **BE SQL**
 * [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
+* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)
 * [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
 * [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
-* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)
+* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
+* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 
 ## API
 **API Topics**
@@ -78,24 +93,35 @@ tech writer
 
 **HTTP**
 * HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
-* https://rapidapi.com/blog/api-glossary/
-* https://www.javatpoint.com/http-request
 * https://developer.mozilla.org/en-US/docs/Web/HTTP
+* https://www.javatpoint.com/http-request
 
 **API Design**
+* https://rapidapi.com/blog/api-glossary/
 * [REST API tutorial](https://www.restapitutorial.com/)
 * [rest api sudoku](https://www.youtube.com/playlist?list=PLTCrU9sGybupzS5-3iYTsYUI1emBDKdHu)
 * https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
-* https://owasp.org/www-project-api-security/
 * [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
+
+API Security
+* https://owasp.org/www-project-api-security/
 
 **API Documentation**
+* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
 * [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
 * [Parse API](https://docs.parseplatform.org/rest/guide/)
 * [Stripe API](https://stripe.com/docs/api/customers)
 * [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
+
+yt api
+* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
+* [upi](https://www.youtube.com/watch?v=iI2NaN_QVTI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=11&pp=gAQBiAQB)
+* [api pagination](https://www.youtube.com/watch?v=14K_a2kKTxU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=9&pp=gAQBiAQB)
 
 ## Mobile
 * [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
@@ -103,15 +129,29 @@ tech writer
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
 
+## PDM Tech
+HTML
+* https://schoolsofweb.com/category/html-for-beginners/
+* https://htmlcheatsheet.com/
+* https://htmlcheatsheet.com/css/
+* [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
 
-## Cheatsheet
+Javascript
+* https://htmlcheatsheet.com/js/
+* [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+
+Unix
+* http://www.catb.org/esr/writings/taoup/html/
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+
+Python
 * [pydocs](https://docs.python.org/3/tutorial/index.html)
+
+Cheatsheet
 * https://cheatography.com/
-* https://htmlcheatsheet.com/
-* https://htmlcheatsheet.com/js/
-* https://htmlcheatsheet.com/css/
 * [Google Java](https://google.github.io/styleguide/javaguide.html)
 * [Google Test](https://testing.googleblog.com/search/label/TotT)
 * [Google dev SG](https://developers.google.com/style)
@@ -124,19 +164,7 @@ tech writer
 * [yt amz similar products](https://www.youtube.com/watch?v=ruFDOjqN2M8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [AWS devops cert](https://aws.amazon.com/certification/certified-devops-engineer-professional/)
 
-### YT
-**Data Science**
-* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
-* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
-* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
-
-**Information Retrieval** 
-* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
-* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
-* [Intro Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
-* [GSearch](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
-
-**Machine learning**
+### Machine learning
 * Machine learning : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 * [IMP google machine learing](https://developers.google.com/machine-learning)
 * [IMP yt machine learning iit](https://www.youtube.com/watch?v=qg_M37WGKG8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
@@ -145,34 +173,16 @@ tech writer
 * [ML bookclub](https://www.youtube.com/live/spFsPbDw7Lg?si=XMlQYE-OUvLcpIcz)
 
 
-bytebytego
-* [webapps](https://www.youtube.com/watch?v=_higfXfhjdo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=8&pp=gAQBiAQB)
-* [scalability](https://www.youtube.com/watch?v=EWS_CIxttVw&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=12&pp=gAQBiAQB)
-* [so arch](https://www.youtube.com/watch?v=TWaLeC-kmyU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=7&pp=gAQBiAQB)
-* [yt scaler sysdesign](https://www.youtube.com/watch?v=P_eh1b6vE-4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=12&pp=gAQBiAQB)
+### Data Science
+* [Data Mining](https://www-users.cse.umn.edu/~kumar001/dmbook/firsted.php#item4)
+* [T5 Data sci](https://www.coursejoiner.com/uncategorized/top-5-free-data-science-courses/)
+* [Data visualization geeks](https://www.geeksforgeeks.org/12-useful-ways-to-visualize-your-data-with-examples/)
 
-back end
-* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
-* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-
-front end
-* [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
-* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
-
-api
-* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
-* [upi](https://www.youtube.com/watch?v=iI2NaN_QVTI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=11&pp=gAQBiAQB)
-* [api pagination](https://www.youtube.com/watch?v=14K_a2kKTxU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=9&pp=gAQBiAQB)
+### Information Retrieval
+* [IRE-2015.pdf - Google Drive](https://drive.google.com/file/d/0BxlpTzK9iG-2dy1jYnpVeWdBV1k/view?resourcekey=0-ofoPWNjYnbLn6knsNewIjg)
+* [Information Retrieval – Karthik S](https://srikarthiks.wordpress.com/information-retrieval/)
+* [Intro Search Engines](https://srikarthiks.files.wordpress.com/2016/07/t4-an-introduction-to-search-engines-and-web-navigation-2nd.pdf)
+* [GSearch](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
 
 
 ## Tools
@@ -223,7 +233,6 @@ api
 * https://www.drdobbs.com/offshore-by-the-numbers/184415074
 * [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
 * [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
-
 
 **Devsites**
 * [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
