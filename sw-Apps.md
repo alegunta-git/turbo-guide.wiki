@@ -1,9 +1,35 @@
-## docs Help
-**keys**
+**Web Apps**
+* Web Search : Google , Bing , Duck Duck go                              
+* Video Search : Youtube                                                      
+* Image Search : Instagram , Pinterest                                        
+* Movie Search :  IMDB                                                        
+* Social Media : Facebook , Twitter , Tik Tok                                 
+* Portal: Yahoo , MSN , Wordpress , Blogspot                           
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
+* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
+* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
+* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
+* Jobs : Linked In , Indeed , Naukri                                  
+* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
+* Maps : G Maps                                                       
+* Storage : G Drive , Dropbox , Onedrive                                 
+* Email : Gmail ,Outlook , Omegle                                      
+* Products : Apple , Microsoft , Samsung , Oracle        
+* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,  
+
+## Chatgpt
+* [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
+* [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
+* AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
+* Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
+* [best ai tools](https://youtu.be/eFy8tepEByw?si=U13WBIEPfgUUyNdy)
+
+## keys
 * https://ss64.com/nt/
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 
-**docs**
+## help docs 
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
 * [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
@@ -18,28 +44,17 @@
 * [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)
 * [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)
 
-## github
-* https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
-* https://github.com/lifeparticle/Markdown-Cheatsheet
-* https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
-* https://tylerthetech.com/github-search-tips/
-* yt git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
-* yt add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
-* yt git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
-* yt git cert : https://youtube.com/playlist?list=PLBfufR7vyJJ4uRXqarjPKqxYq4_Pexj1V&si=1DwDxsoGRNLEAcM1
-* yt gh search : https://www.youtube.com/watch?v=qBTmygWBvIA
-
 ## Browser
 **MS edge**
-* [Notepad Tutorial - Lesson 9 - Search with Bing - YouTube](https://www.youtube.com/watch?v=CjYpiEY1IwU)
-* [Highlight Text In PDF Document Using Edge Browser In Windows 10 - YouTube](https://www.youtube.com/watch?v=u1-wYKnhoNA)
 * [9 Microsoft Edge Features Chrome Doesn't Have (...yet) - YouTube](https://www.youtube.com/watch?v=-O-10X-HFB0)
+* [Highlight Text In PDF Document Using Edge Browser In Windows 10 - YouTube](https://www.youtube.com/watch?v=u1-wYKnhoNA)
+* [Notepad Tutorial - Lesson 9 - Search with Bing - YouTube](https://www.youtube.com/watch?v=CjYpiEY1IwU)
 
 **Firefox**
 * [Basic browsing | Firefox Help](https://support.mozilla.org/en-US/products/firefox/basic-browsing-firefox)
-* [How to Use Firefox](https://www.youtube.com/watch?v=xeFhzM8lepA&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=24)
 * [Firefox: Browsing with Firefox](https://edu.gcfglobal.org/en/firefox/browsing-with-firefox/1/)
-* [Firefox Tips: Screenshots - YouTube](https://www.youtube.com/watch?v=-Rv5MKSBNUM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
+* [How to Use Firefox](https://www.youtube.com/watch?v=xeFhzM8lepA&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=24)
+* [Firefox Tips: Screenshots](https://www.youtube.com/watch?v=-Rv5MKSBNUM&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=4)
 * [ff contextmenu](https://www.youtube.com/watch?v=zcoFOk7vRrE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)
 * [ff search bar](https://www.youtube.com/watch?v=3vgza48s5Xw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
 * [Firefox Quick Search ](https://www.youtube.com/watch?v=pmtRBE5iFzY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=8)
@@ -48,48 +63,57 @@
 * [Search Archives - The Den | The Den](https://blog.mozilla.org/theden/tag/search/)
 * [yt vivaldi multiple charts](https://www.youtube.com/watch?v=0r2xNBij0aM&list=WL&index=20)
 
-
 **Chrome**
-* [Browser Basics - YouTube](https://www.youtube.com/watch?v=FxirRVJWUTs&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=7)
-* [Chrome: Browsing in Chrome - YouTube](https://www.youtube.com/watch?v=ntmhwxCqHzI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=8)
-* [Google Chrome Tutorial](https://www.youtube.com/watch?v=dZBZaBcaUcg&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=18)
-* [search inside page](https://www.youtube.com/watch?v=1amad7zdQBw)
-* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
-* [Become Chrome Omnibox Power User - YouTube](https://www.youtube.com/watch?v=9gz0kfjDZDo&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=4)
-* [Become an Chrome Omnibox Power User - YouTube](https://www.youtube.com/watch?v=9gz0kfjDZDo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=9)
-* [Tab Tips for Chrome - YouTube](https://www.youtube.com/watch?v=wqh42oPHnOY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=3)
-* [fast right click search in Google - YouTube](https://www.youtube.com/watch?v=IbIAvgIfm0I&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=4)
-* [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
-* [yt ContextMenuSearch](https://youtu.be/Phr5sxyjj6k?si=AKudrx9H4gZee6jh)
-* [yt right click](https://www.youtube.com/watch?v=pZzkAVGTT50&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=27&pp=gAQBiAQB)
-* [11ways rt click Chrome](https://www.webnots.com/11-ways-to-use-right-click-context-menu-in-google-chrome/)
-* [Tips to navigate web pages efficiently with keyboard](https://www.youtube.com/watch?v=neQTWdPVxh0&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=6)
+bookmarks
 * [yt export bkmrk txt](https://www.youtube.com/watch?v=pAB0sDpL-ls&list=WL&index=18)
 * [yt export bkmrk gmail](https://www.youtube.com/watch?v=yLJTARAfN1o&list=WL&index=18&pp=gAQBiAQB)
 * [yt export bookmarks](https://www.youtube.com/watch?v=rhdNwFPRsC8&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+
+right click
+* [fast right click search in Google - YouTube](https://www.youtube.com/watch?v=IbIAvgIfm0I&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=4)
+* [yt ContextMenuSearch](https://youtu.be/Phr5sxyjj6k?si=AKudrx9H4gZee6jh)
+* [yt right click](https://www.youtube.com/watch?v=pZzkAVGTT50&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=27&pp=gAQBiAQB)
+* [11ways rt click Chrome](https://www.webnots.com/11-ways-to-use-right-click-context-menu-in-google-chrome/)
+
+basics
+* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
+* [search inside page](https://www.youtube.com/watch?v=1amad7zdQBw)
+* [Tab Tips for Chrome - YouTube](https://www.youtube.com/watch?v=wqh42oPHnOY&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=3)
+* [Tips to navigate web pages efficiently with keyboard](https://www.youtube.com/watch?v=neQTWdPVxh0&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=6)
+* [Browser Basics - YouTube](https://www.youtube.com/watch?v=FxirRVJWUTs&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=7)
+* [Chrome: Browsing in Chrome - YouTube](https://www.youtube.com/watch?v=ntmhwxCqHzI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=8)
+* [Google Chrome Tutorial](https://www.youtube.com/watch?v=dZBZaBcaUcg&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=18)
+* [Become Chrome Omnibox Power User - YouTube](https://www.youtube.com/watch?v=9gz0kfjDZDo&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=4)
+* [Become an Chrome Omnibox Power User - YouTube](https://www.youtube.com/watch?v=9gz0kfjDZDo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=9)
 * [Manage Chrome Bookmarks Like a Pro ](https://www.youtube.com/watch?v=llqUNWs3qz8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
+
+tips
 * [18 Essential Chrome Shortcuts YouTube](https://www.youtube.com/watch?v=3Ky2qWDSflo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=19)
 * [5 great tips on Google Chrome](https://www.youtube.com/watch?v=wnuaZIlTwWk&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=27)
 * [Top 8 Productivity Tips for Google Chrome - YouTube](https://www.youtube.com/watch?v=KXY-2fIAksY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
 * [Download all images YouTube](https://www.youtube.com/watch?v=Z-s0zBp1szc&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=30)
 * [Downloading all images from google image search](https://www.youtube.com/watch?v=fRmGqxOEBi4&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=17)
-* [Must Have Chrome Extensions for Every Blogger](https://www.youtube.com/watch?v=flTU5qck6jA&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=7)
 * [Productivity Tips for Google Chrome - YouTube](https://www.youtube.com/watch?v=ytT8GU1ywgE&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=18)
-* [Google Chrome Dev Tools: 12 Tricks](https://www.youtube.com/watch?v=nOEw9iiopwI&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
-* [how to open google chrome in desktop mode on mobile permanently - YouTube]
-* [Create Custom Search Engines in Google Chrome! - YouTube]
-* [How to open link in new tab with single click - YouTube](https://www.youtube.com/watch?v=9joTzG8xIAw&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=22)
+
+link
+* [How to open link in new tab with single click](https://www.youtube.com/watch?v=9joTzG8xIAw&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=22)
+* [yt Open Link w Control Click](https://www.youtube.com/watch?v=LXAZRxQXpL0)
 * [yt Linkclump](https://www.youtube.com/watch?v=ahj9xuBHGTo&pp=ygUUbGlua2NsdW1wIGhvdyB0byB1c2U%3D)
 v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [How to open multiple links with LinkClump and Multi Links | video tutorial by TechyV.com - YouTube](https://www.youtube.com/watch?v=JHsDPRpV5xw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=6)
 * [LinkClump uses - YouTube](https://www.youtube.com/watch?v=6Di77JpxVa0&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=7)
 * [Link Clump Copy Links From Webpages into Spreadsheet - YouTube](https://www.youtube.com/watch?v=6_XiUMpFdj8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=20)
 
-**Chrome Extensions**
+Chrome Dev
+* [Google Chrome Dev Tools: 12 Tricks](https://www.youtube.com/watch?v=nOEw9iiopwI&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
+
+Chrome Extensions
 * Video Adblocker , Adblock Plus , AutoCopy , Copy All URLs , Copy Tables , GetThemAll 
 * Awesome screenshot  ,  ShortKeys , Print Friendly & PDF  , R-Fiddle
 * [seo ext1](https://www.blurbpoint.com/seo-chrome-extensions/)
 * [Seo ext2](https://ahrefs.com/blog/seo-chrome-extensions/)
+* [Must Have Chrome Extensions for Every Blogger](https://www.youtube.com/watch?v=flTU5qck6jA&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=7)
+
 
 ## Google Suite
 **g news**
@@ -133,14 +157,14 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * TBD
 
 **gsuite**
+* [G guide](https://www.googleguide.com/category/query-input/)
+* ict guide : https://sites.google.com/moe.edu.sg/ictguide/video-conference
 * [digital literacy searching online](https://www.youtube.com/watch?v=p0hxhy2C6l0&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=9)
 * [Top Of Google - Search Snippet - YouTube](https://www.youtube.com/watch?v=9MVhnoRnFoE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=26)
 * [What teachers don't want students to know](https://www.youtube.com/watch?v=wVc_ilWtA6g&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=32)
 * [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
 * [complete productivity system with google - YouTube](https://www.youtube.com/watch?v=I4nd57FQmWE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=13)
 * [800+ g svc](https://www.youtube.com/watch?v=WRepw27cUMc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=23)
-* [G guide](https://www.googleguide.com/category/query-input/)
-* ict guide : https://sites.google.com/moe.edu.sg/ictguide/video-conference
 
 **G Keep**
 * [Google Keep 101 - YouTube](https://www.youtube.com/watch?v=r7wV16oWE0g&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=17)
@@ -193,13 +217,6 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [Download YouTube Videos with youtube-dl](https://davidwalsh.name/download-youtube-videos)
 
 ## Mobile Apps
-**Chatgpt**
-* [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
-* [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
-* AI Utils : Remove.bg , 12ft.io , Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com (AI vs human text) ,
-* Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
-* [best ai tools](https://youtu.be/eFy8tepEByw?si=U13WBIEPfgUUyNdy)
-
 **WhatsApp**
 * [yt share PowerPoint Presentation on WA](https://www.youtube.com/watch?v=-1yXbX1u8jY&list=WL&index=26)
 * [yt Whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)
@@ -208,18 +225,9 @@ v=LlVb3ngFouo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=17)
 * [How to use WhatsApp: A step-by-step beginner's guide - Android Authority](https://www.androidauthority.com/how-to-use-whatsapp-1097088/)
 * [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
 
-
-**Jobs**
-* Naukri
-* Linkedin
-
-Indeed
-* [How to Use Indeed - 10 Ways to Use Indeed Like a Pro - YouTube](https://www.youtube.com/watch?v=1qzEIU8A-6A)
-* [Indeed resume search techniques - YouTube](https://www.youtube.com/watch?v=pQ7q8EvPxmY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
-
 **Twitter**
-* [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
 * [yt Social nw pl](https://www.youtube.com/@howtechweb/playlists)
+* [How To Use Twitter (2022) - YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)
 * [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)
 * [Using Twitter](https://help.twitter.com/en/using-twitter)
 
@@ -236,43 +244,26 @@ Indeed
 * [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
 * [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
 
-**Q&A**
-* Quora
-* StackOverflow
-* Medium
-* Slideshare                                                                                                          
-
-**Social**
-* Facebook
-* Instagram
-* TikTok
-* SnapChat
-
-**Samsung Apps**
-* Contacts , Phone , Messages , Calendar , Calculator
-* File Explorer 
-* Clock /Timer/Alarm 
-* Camera ,  Gallery ,  Video 
-* VoiceRecorder , Settings
-
-**Bill Payment**
-* Paytm
-* PhonePe
-* AmazonPay
-* MyGate
-
-**IM**
-* Telegram
-* Zoom
-* FB Messenger
-
-**Streaming**
+Netflix
 * [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
 * [use NF Guide Part 2](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=20)
+
+Amazon prime
 * [yt Amz Primemovies](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
-* [Search Movies Amaz Prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=13)
+* [Search Movies Amz Prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=13)
+
 * Youtube 
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
+
+**Jobs**
+* Naukri
+* Linkedin
+
+Indeed
+* [How to Use Indeed - 10 Ways to Use Indeed Like a Pro - YouTube](https://www.youtube.com/watch?v=1qzEIU8A-6A)
+* [Indeed resume search techniques - YouTube](https://www.youtube.com/watch?v=pQ7q8EvPxmY&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=27)
+
+**Streaming**
 * Disney+Hotstar
 * Jiocinema
 * Spotify
@@ -287,7 +278,6 @@ Indeed
 * Myntra 
 * BigBasket
 * Blinkit 
-* Supr
 * DailyNinja
 * Lazada
 * Walmart                                 
@@ -297,7 +287,37 @@ Indeed
 * Zomato
 * Swiggy
 * McDonalds
-* Ubereats 
+* Ubereats **Samsung Apps**
+* Contacts , Phone , Messages , Calendar , Calculator
+* File Explorer 
+* Clock /Timer/Alarm 
+* Camera ,  Gallery ,  Video 
+* VoiceRecorder , Settings
+
+**Q&A**
+* Quora
+* StackOverflow
+* Medium
+* Slideshare                                                                                                          
+
+**Social**
+* Facebook
+* Instagram
+* TikTok
+* SnapChat
+
+
+**Bill Payment**
+* Paytm
+* PhonePe
+* AmazonPay
+* MyGate
+
+**IM**
+* Telegram
+* Zoom
+* FB Messenger
+
 * Starbucks
 * Grab , Foodpanda                                        
 
@@ -327,39 +347,6 @@ Indeed
 * 1mgapp 
 * Practo
 * Urbanclap
-
-**Web Apps**
-* Web Search : Google , Bing , Duck Duck go                              
-* Video Search : Youtube                                                      
-* Image Search : Instagram , Pinterest                                        
-* Movie Search :  IMDB                                                        
-* Social Media : Facebook , Twitter , Tik Tok                                 
-* Portal: Yahoo , MSN , Wordpress , Blogspot                           
-* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
-* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
-* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
-* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
-* Jobs : Linked In , Indeed , Naukri                                  
-* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
-* Maps : G Maps                                                       
-* Storage : G Drive , Dropbox , Onedrive                                 
-* Email : Gmail ,Outlook , Omegle                                      
-* Products : Apple , Microsoft , Samsung , Oracle        
-* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
-* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,  
-
-
-**G Suite**
-* s/c keys : chrome , g search , yt search , g gmail , win explorer , 
-* ppt , excel , github , docker ,  gdocs tips , ghseets tricks
-* Search : Dr Russell , G Search operators , tips ,ddg bangs
-* Tips and hacks gmail , chrome , g search , youtube
-* youtube search tips #tags ,long & short videos  , playlist filters).
-* SEO : keywords , basics
-* Digital Marketing: G Analytics, G Adwords ,Facebook , Twitter / YT / Pinterest , CPC
-
-**G Image**
-* G Image (drag and drop img) / G Voice ( Click mic)
 
 **G News**
 * save Stories , how news works , personalize news , 
@@ -414,32 +401,14 @@ Indeed
 * File : New , open , make a copy , share , email , download , rename , move to trash , version , offline , details , page setup , print
 * Edit : Undo , redo , cut , copy , paste , paste w/o format , select all , delete , find and replace
 * View : mode , show print layout , ruler , outline , eq toolbar , non print chars
-* Insert : image , table , drawing , chart , hline , emoji , smart chips , dropdown , footnote , building blocks , dropdown , footnote , watermark , headers and footers , page no's , break , link , comment , bookmark , toc
-* Format : text , para styles , align and indent , spacing , cols , bullets and numbering , headers and footers , page nos , page orientation ,clear formatting , borders and lines
-* Tools : spelling , word count , review edits , cmp docs , citations , line no , explore , linked obj , dictionary , translate doc , voice typing, notification , preference, accessibility
+* Insert : image , table , drawing , chart , hline , emoji , smart chips , dropdown , footnote , building blocks 
+* dropdown , footnote , watermark , headers and footers , page no's , break , link , comment , bookmark , toc
+* Format : text , para styles , align and indent , spacing , cols , bullets and numbering , headers and footers 
+* page nos , page orientation ,clear formatting , borders and lines
+* Tools : spelling , word count , review edits , cmp docs , citations , line no , explore , linked obj 
+* dictionary , translate doc , voice typing, notification , preference, accessibility
 * Extensions : Add on , app script
 * Help : search menus , help , training , updates , privacy policy , terms of svc , kb sc
-
-**Chrome**
-* Address Bar : Use Icons on Menu Bar for copy paste
-* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn), Edit Search Engines
-* Back , Forward, Reload , Save as, Print , Cast , Translate to English , View Page source (Ctrl U) , Inspect
-* Undo , Cut , Copy, Copy URL ,  Paste , Paste and Go , Delete , Select All
-* Open link (New tab , new win , incog win) , Send link to devices , Save link as , Copy link address , Inspect (CSI)
-* Open image in new tab , Save image as , Copy img , Copy img address , Create QR Code , search img w/ G Lens
-* Tabs : New Tab , New Window , Incognito Window  |  Pin , Mute Site , Close , Close tabs to right
-* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
-* Duplicate ( Alt+D Alt+Enter  in quick succession )
-* Right click : Copy link to highlight , Search Google for , print , inspect
-* Open All (NW,IW) , Rename , Add Page , Add Folder ,Bookmark Manager , Show Apps , Show Bookmarks bar
-* Find , Zoom :Make Text Smaller , larger , Full Screen
-* History , Downloads , Cast  : Looking for devices
-* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar )
-* Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
-* More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
-* Settings : Autofill , Privacy & Security , Appearance ,SearchEngine , Default Browser , OnStartup, Lang, Downloads
-* Settings : Accessibility , System , Reset and Clean-up , WebStore , Extensions
-* Guest profile , password Manager , Dev tools
 
 **G Photos**
 * Search by people , places , HDR , default gallery , featured memories
@@ -467,3 +436,24 @@ Indeed
 - dark theme , pic in pic , mini player , pinch to zoom , control video volume , chapter/grabber , location setting , siri
 - Accounts settings , supervised experience , yt premium , billing , policies , ads monetization , loop videos
 - Channel ( upload/edit videos , shorts , yt create , manage channel , analytics , subtitles , captions , live stream
+
+**Chrome**
+* Address Bar : Use Icons on Menu Bar for copy paste
+* Manage Search Engine(Custom Search Engine) to launch web apps ( yt , gc ,gn), Edit Search Engines
+* Back , Forward, Reload , Save as, Print , Cast , Translate to English , View Page source (Ctrl U) , Inspect
+* Undo , Cut , Copy, Copy URL ,  Paste , Paste and Go , Delete , Select All
+* Open link (New tab , new win , incog win) , Send link to devices , Save link as , Copy link address , Inspect (CSI)
+* Open image in new tab , Save image as , Copy img , Copy img address , Create QR Code , search img w/ G Lens
+* Tabs : New Tab , New Window , Incognito Window  |  Pin , Mute Site , Close , Close tabs to right
+* Right Click Tab ( New Tab to the right , Add tab to reading list , new group , Move tab to new window )
+* Duplicate ( Alt+D Alt+Enter  in quick succession )
+* Right click : Copy link to highlight , Search Google for , print , inspect
+* Open All (NW,IW) , Rename , Add Page , Add Folder ,Bookmark Manager , Show Apps , Show Bookmarks bar
+* Find , Zoom :Make Text Smaller , larger , Full Screen
+* History , Downloads , Cast  : Looking for devices
+* Bookmarks ( Bookmark Current Tab , All Tabs , Show Bookmarks bar )
+* Bookmark Manager( Import Bookmarks and Settings , Mobile bookmarks)
+* More Tools / Print /Print custom Pages( HL imp points , print custom range , jpg to pdf , merge pdf )
+* Settings : Autofill , Privacy & Security , Appearance ,SearchEngine , Default Browser , OnStartup, Lang, Downloads
+* Settings : Accessibility , System , Reset and Clean-up , WebStore , Extensions
+* Guest profile , password Manager , Dev tools
