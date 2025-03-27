@@ -38,9 +38,14 @@
 * Overleaf : Cv prep | Quilbot : Paraphrase  | Insta : Search with hash | Pint : Search ai tools
 * [best ai tools](https://youtu.be/eFy8tepEByw?si=U13WBIEPfgUUyNdy)
 
-## keys
+## shortcut keys
 * https://ss64.com/nt/
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* **xls Shortcuts**
+* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
+* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
+
 
 ## help docs 
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
