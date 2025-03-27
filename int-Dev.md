@@ -78,6 +78,14 @@
 * https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
+YT DSA
+* [NPTEL narendra garg](https://youtu.be/zWg7U0OEAoE?si=Co_42DXjZOcOxMSv)
+* DSA - mycoding school : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
+* [big o](https://www.youtube.com/watch?v=x2CRZaN2xgM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=10&pp=gAQBiAQB)
+* [djistrika algo](https://www.youtube.com/watch?v=EFg3u_E6eHU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=43&pp=gAQBiAQB)
+* [master dsa](https://www.youtube.com/watch?v=F-ao3Q6I2Fc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=36&pp=gAQBiAQB)
+* [yt algo sylbs](https://www.youtube.com/watch?v=BchPukWb0CU&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=3&pp=gAQBiAQB)
+* [yt dsa sheet](https://www.youtube.com/watch?v=Az3kEDm5b_k&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=4&pp=gAQBiAQB)
 
 ## DSA
 * Arrays , Strings 
