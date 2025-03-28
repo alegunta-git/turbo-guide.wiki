@@ -257,25 +257,6 @@ Others
 * [Use Greenshot for Taking Screenshots](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
 * [Batch Rotate Photos with Actions](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
 
-**Notepad++**
-* [Replace new lines with a comma delimiter](https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad)
-* [How to extract only text data from HTML pages - Quora](https://www.quora.com/How-can-I-extract-only-text-data-from-HTML-pages)
-* [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
-* [select the entire line in Np++](https://superuser.com/questions/947296/is-there-a-keyboard-shortcut-to-select-the-entire-current-line-in-notepad)
-* [How to Add Firefox and Google Chrome Web browser in Notepad++ on Windows 10? - YouTube](https://www.youtube.com/watch?v=neUPiV2DiA8)
-* [Tips and Tricks in Notepad++ - Perficient Blogs](https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/)
-* https://stackoverflow.com/questions/15740853/replace-new-lines-with-a-comma-delimiter-with-notepad
-* https://www.cathrinewilhelmsen.net/notepad-macros-example/
-* https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/
-* [Text Selection using Ctrl Shift Arrow)](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=35)
-* [Notepad++: How to Autocomplete Brackets, Quotes, and HTML Tags - YouTube](https://www.youtube.com/watch?v=cwbkl75itX8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=16)
-* [How to view two documents side by side in Notepad ++ ? - YouTube](https://www.youtube.com/watch?v=9Ztvzkf9Hzg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=17)
-* [Notepad++ Tutorial: Create HTML Ordered List Macro Automation - YouTube](https://www.youtube.com/watch?v=lYB_1wYuxTA&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=18)
-* [Notepad++ Tutorial How to find and replace in files using Notepad++ - YouTube](https://www.youtube.com/watch?v=rC-HRRPxhbo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=12)
-* [yt np bookmark](https://youtu.be/g3sOIqs1Ifw?si=i5dv8yN89IYqR0hH)
-* [yt np space removal](https://youtu.be/y3rNhoHQCQU?si=ZLDeGf8_mwsjdD71)
-* [Using Notepad++ Macros to save time with text manipulation - YouTube](https://www.youtube.com/watch?v=Dgmhb8k1whs)
-* [How to make and use Notepad++ Macros ? || Macro Feature in Notepad++ - YouTube](https://www.youtube.com/watch?v=3FNmecjZ86w)
 
 **AdobeReader/pdf**
 * [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
@@ -285,8 +266,6 @@ Others
 * [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
 * [How do I change the highlighter color in Adobe Acrobat Reader DC permanently? - Stack Overflow](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
 * [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
-
-
 
 ## MS Excel
 **yt xls**
