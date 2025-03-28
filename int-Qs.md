@@ -59,56 +59,20 @@
 * [t50 qs](https://www.youtube.com/watch?v=aMk60NnwLoo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=2&pp=gAQBiAQB)
 * [108 qs](https://www.youtube.com/watch?v=C6_Abkok55Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=3&pp=gAQBiAQB)
 
+**PMP Exam**
+* [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
+* [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
+* WBS PMI : https://www.pmi.org/learning/library/work-breakdown-structure-basic-principles-4883
+* [PMI Library](https://www.pmi.org/learning/library/challenges-fixed-price-contracts-9640)
+* [PMBOK 6e](https://prothoughts.co.in/wp-content/uploads/2022/06/a-guide-to-the-project-management-body-of-knowledge-6e.pdf)
+
+## Agile
 **Agile Qs**
 * [Agile Int](https://mindmajix.com/agile-interview-questions)
 * [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
 * [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
 * [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
 * [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-
-## DSA and SD
-Dev Qs
-* https://maxnoy.com/interviews.html
-* http://kundansingh.com/interview/
-* http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
-* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
-* [tips from recruiter*](https://www.youtube.com/watch?v=nw0m3-N9G5Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=1&pp=gAQBiAQB)
-
-leetcode
-* [solve ctc timer](https://www.youtube.com/watch?v=dTOyWh0YlJk&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=32&pp=gAQBiAQB)
-* [solve ltc tip](https://www.youtube.com/watch?v=IrWwsfHWl_M&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=40&pp=gAQBiAQB)
-* [start ltc ](https://www.youtube.com/watch?v=G5_Q2_yRFsY&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=34&pp=gAQBiAQB)
-* [ltc strategy](https://www.youtube.com/watch?v=l0FvnARfGKg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=33&pp=gAQBiAQB)
-* yt leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
-* yt leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
-* [70 ltc](https://www.youtube.com/watch?v=lvO88XxNAzs&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=6&pp=gAQBiAQB)
-
-
-**DSA**
-* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
-
-**System Design**
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-
-## Tech Interview
-gh qs
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-
-**Sql qs**
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
-* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-
-R
-* https://www.sanfoundry.com/r-programming-questions-answers-overview/
 
 ## Exam Prep
 **Roadmap**
