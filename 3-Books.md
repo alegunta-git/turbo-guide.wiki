@@ -98,3 +98,67 @@ mooc
 * https://github.com/elsewhencode/project-guidelines
 * https://github.com/sindresorhus/awesome?tab=readme-ov-file
 * https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
+
+
+## Misc
+**wiki data**
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_area
+* https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns
+
+**data visualization**
+* [angel vc 1p slide](http://christophjanz.blogspot.com/2014/12/introducing-one-slide-update-deck.html)
+* [meckko graphics](https://www.mekkographics.com/wp-content/uploads/2013/10/Examples-of-Strategy-Consulting-Firm-Client-Presentations.pdf)
+* [economist chart of day](https://www.economist.com/graphic-detail)
+* [PPT Templates](https://flevy.com/browse/business-document/sales-battlecard-template-78)
+* https://www.moneyworks4me.com/best-index/bse-stocks/top-100-companies-in-india/page/1
+* https://www.visualcapitalist.com/the-price-of-entertainment-subscription-services/
+
+**sme blogs**
+* [Manoj Bhargava](https://youtu.be/x46-XiMOoJE?si=BPuUtz0rl5OMnXgM)
+* [Karan Bajaj blog](https://www.karanbajaj.com/how-to-take-major-risks-after-kids/)
+* [Neil Kakkar blog](https://neilkakkar.com/things-I-learnt-from-a-senior-dev.html)
+* [Cold calling scripts](https://www.pipedrive.com/en/blog/cold-calling-scripts)
+* https://clusterone.blogspot.com/
+* https://www.drdobbs.com/offshore-by-the-numbers/184415074
+* [https://data-flair.training/blogs/input-output-features-in-r/#](https://data-flair.training/blogs/input-output-features-in-r/)
+* [yt free courses](https://www.youtube.com/watch?v=uoW8t2WTVhs&t=17s)  
+
+**Devsites**
+* [MM repeatable process](https://docs.mattermost.com/guides/repeatable-processes.html)
+* [Dev Top sites](https://hashnode.com/post/what-are-top-10-developer-websites-you-visit-everyday-cj12216d1009xlh53bsooaams)
+* [Dev sites](https://dev.to/envoy_/best-websites-every-programmer-should-visit-540a)
+* [dev sites2](https://stackify.com/18-websites-every-developer-should-visit-right-now/)
+* Github.com (issues,readmes,docs,wikis)
+* Q&A : Stack Overflow  ,StackExchange ( code queries) , Quora , Reddit 
+* Interview Prep : Leetcode , geeks for geeks , hackerrank.com 
+* Job Search : Glassdoor  ,Linkedin  ,Indeed , www.angel.co , www.startupweekend.org
+* Docs : mdn , nodejs.org , DevDocs , developer.mozilla.org
+* Latest News : hackernews (timepass) , Twitter  , Telegram  , Medium (writeups , dev stories)
+* Dev Blogs : Reddit Programming , Medium(blogs) ,Dev.to  ,DevDocs.IO ,
+* MOOC : Udemy , Pluralsight , Linkedinlearning ,  skillshare , MIT open courseware , Coursera , 
+* MOOC : Freecodecamp's Blog , Codecademy , khanacademy.org , udacity , futurelearn.com
+* MOOC : MSDN (channel9.msdn.com) , skillzcafe, edx , harvard , byju , unacademy
+* Social networking (Facebook or LinkedIn)
+* Social search (Google, Bing, or Ask.com)
+* photo sharing (Flickr, Photobucket, or Picasa)
+* video sharing (YouTube,  MetaCafe) , livecasting (Ustream or Justin.TV),
+* News aggregation (Google reader, StumbleUpon, or Feedburner)
+* YT Data sci : StatQuest with John Starmer , krish naik , Simplilearn , freeCodeCamp , Edureka! , Corey Schafer , Joma Tech
+* YT ChatGPT : OpenAI , sentdex , Two Minute Papers , CodeEmporium , Yann LeCun
+* Niche : Kaggle , google digital unlocked , apple itunes ,  The Interaction Design Foundation Community 
+* [yt 55 free sw](https://youtu.be/ocqvRdcM_pk?si=VJQsYXHdyqKanbzv)
+* [pdf highlight desklamp](https://desklamp.io/)
+* [Free for Dev](https://github.com/ripienaar/free-for-dev/)
+* [Code search](https://blogs.bing.com/search-quality-insights/2018-07/Intelligent-search-Coding-answers-at-your-fingertips)
+* Codecademy.com (free) , Codeschool.com ( 29$/mo) , teamtreehouse.com ( 25,45 ) bentobox.io
+* Learncodethehardway.org Ruby and Python , datasciencemasters.org  , courseera introduction to data science 
+* Data Analysis : Edward Tufte , Python for data analysis , ibmbigdatahub.com/blogs
+* SEO : Moz.com/learn/seo ,Cutroni.com  , The art of SEO  enge et al
+* Front End : Blog.jenniferdewalt.com , Joshuakemp.blogspot.com,Html and css – John duckett 
+* Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
+* Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
+
+
+
