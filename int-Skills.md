@@ -6,26 +6,33 @@
 | prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
 
-* Others
+**PDM Tech**
+* NP++(Text editor)
+* HTML CSS
+* HTTP 
+* JSON 
+* REST API , API Design
+* SQL
+* Python code snippets
+* Chromedev 
+* G Analytics , e-comm tools
 * Coding guidelines and Pull Request Review comments 
 * Back end : Effective SQL/Perf Tuning , DB Models OLTP , DWBI
 
-## PDM 
-**PDM Tech Topics**
-1. NP++(Text editor)
-1. HTML CSS
-1. HTTP , JSON , REST API , API Design
-1. SQL
-1. Python code snippets
-1. Chromedev , G Analytics , e-comm tools
-
 **PDM Handson**
-1. Product Roadmap (gi) 
-1. Product Specification (samples)
-1. Amazon Press Release , Amazon FAQ , 6p narrative
-1. UI Patterns , DB models
-1. IA diagram , UX notes , User Persona  , User Journey 
+* Amazon Press Release 
+* Amazon FAQ 
+* 6p narrative
+* UI Patterns 
+* DB models
+* IA diagram 
+* UX notes 
+* User Persona  
+* User Journey 
+* Product Roadmap (gi) 
+* Product Specification (samples)
 
+## PDM 
 **PDM Agile**
 * UI Patterns ( Web , Mobile , UI Style guide , Material Design)
 * Product Backlog -> Epics , Features -> UserStories , Acceptance Criteria
