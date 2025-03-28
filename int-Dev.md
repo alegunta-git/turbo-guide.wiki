@@ -1,12 +1,8 @@
 ## Links
-**gh OOAD**
+**gh**
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-
-**gh DSA**
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-
-**gh SD**
 * [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
 * https://github.com/karanpratapsingh/system-design
 * https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
