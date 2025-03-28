@@ -1,3 +1,21 @@
+**online tutorials**
+* http://www.w3schools.com/
+* https://www.tutorialspoint.com/
+* https://entdata.co.in/NMMS25T26/RESULT/result.html
+
+mooc
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+
+**booksearch**
+* book summary good to great
+* amazon books best sellers 2024
+* intitle:index.of?pdf java complete reference
+* [G books](https://books.google.com/)
+* [G Scholar](https://scholar.google.com/)
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+
 **Amazon**
 - https://www.allthingsdistributed.com/2006/11/working_backwards.html
 - https://fibery.io/blog/product-management/amazon-6-pager/
@@ -32,13 +50,15 @@
 
 
 ## Syllabus
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
+* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
 * [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
 * [cse jntu](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
 * [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
 * [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
 
 ## Suggested reading
+* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
 * [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
 * [70 dev books](https://learntocodewith.me/posts/programming-books/)
 * [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
