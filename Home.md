@@ -15,7 +15,7 @@ Welcome to the turbo-guide wiki!
 **Press release**
 - [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
 - [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 
 **Amazon**
 * [Amz IND](https://www.amazon.in/)
