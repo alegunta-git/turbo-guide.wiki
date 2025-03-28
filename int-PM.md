@@ -7,7 +7,6 @@
 * [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 
-
 ## QA
 **Test Cases**
 * [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
