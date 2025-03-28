@@ -9,21 +9,19 @@ Welcome to the turbo-guide wiki!
 **News**
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-
-**Press release**
-* [pib press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1)
-* [Chahal The Hindu Editorial Analysis](https://chahalacademy.com/the-hindu-editorial-analysis)
-* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-
-**Google**
 * [G Finance](https://www.google.com/finance/?hl=en)
 * [G Advanced](https://www.google.com/advanced_search)(Use iphone 15 Site: https://www.theverge.com )
-* G Maps : travel , buildings , floor plans
+
+**Press release**
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+* [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 
 **Amazon**
 * [Amz IND](https://www.amazon.in/)
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * [Google shopping](https://shopping.google.com/?pli=1)
+* G Maps : travel , buildings , floor plans
 
 **JS**
 * [naukri](https://www.naukri.com/)
