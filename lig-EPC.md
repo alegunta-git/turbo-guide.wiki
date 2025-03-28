@@ -47,64 +47,52 @@ Ortho
 * [lower back pain ex](https://www.youtube.com/shorts/R9XTmO8DnEo)
 
 ## Travel
-### Andhra Pradesh
-### Arunachal Pradesh
-### Assam
-### Bihar
-### Chhattisgarh
-### Goa
-
-### Gujarat
+* Andhra Pradesh
+* Arunachal Pradesh
+* Assam
+* Bihar
+* Chhattisgarh
+* Goa
+* Gujarat
 * [vlog Guj](https://thewanderingcore.com/places-to-see-in-gujarat-itinerary/)
 * [Guj Tour](https://www.indovacations.net/Gujarat-tour-Package/Best_Gujarat_Tour.htm)
-
-### Haryana
-### Himachal Pradesh
-### Jharkhand
-
-### Karnataka
+* Haryana
+* Himachal Pradesh
+* Jharkhand
+* Karnataka
 * [Hampi](https://www.youtube.com/watch?v=75DfBrSe_CI&list=PLmMyXRtEtJEYAvlKVsRygD-t-CwJ9plvE&index=2&pp=gAQBiAQB)
 * [2d chikmagalur](https://chikmagalurtourism.org.in/2-days-chikmagalur-top-places-to-visit)
-
-### Kerala
+* Kerala
 * [Kerala](https://www.backpacknxplore.com/flexible-kerala-itinerary)
 * [wiki travel Kerala](https://wikitravel.org/en/Kerala)
-
-
-### Madhya Pradesh
-### Maharashtra
-### Manipur
-### Meghalaya
-### Mizoram
-### Nagaland
-### Odisha
-### Punjab
-
-### Rajasthan
-* [YT Udaipur](https://www.youtube.com/watch?v=L2sMbBtOpA4)
-
-### Sikkim
-### Tamil Nadu
-
-### Telangana
+* Madhya Pradesh
+* Maharashtra
+* Manipur
+* Meghalaya
+* Mizoram
+* Nagaland
+* Odisha
+* Punjab
+* Rajasthan
+* * [YT Udaipur](https://www.youtube.com/watch?v=L2sMbBtOpA4)
+* Sikkim
+* Tamil Nadu
+* Telangana
 * [Ramappa Temple](https://maverickonthemove.wordpress.com/2016/11/29/ramappa-temple-the-living-example-of-kakatiya-architecture/)
-
-### Tripura
-### Uttar Pradesh
-### Uttarakhand
-### West Bengal.
-
-## Union T
-### National Capital Territory of Delhi.
+* Tripura
+* Uttar Pradesh
+* Uttarakhand
+* West Bengal.
+* National Capital Territory of Delhi.
 * [Red Fort](https://www.youtube.com/watch?v=B_Jz3x5LcHw&list=PLmMyXRtEtJEYAvlKVsRygD-t-CwJ9plvE&index=1&pp=gAQBiAQB)
-### Dadra and Nagar Haveli 
-### Daman and Diu
-### Jammu and Kashmir
-### Ladakh
-### Andaman and Nicobar Islands
-### Lakshadweep
-### Puducherry
-### Chandigarh
+* Dadra and Nagar Haveli 
+* Daman and Diu
+* Jammu and Kashmir
+* Ladakh
+* Andaman and Nicobar Islands
+* Lakshadweep
+* Puducherry
+* Chandigarh
 
 ## blogs
 * [wiki India Tourism state](https://en.m.wikipedia.org/wiki/Tourism_in_India_by_state)
