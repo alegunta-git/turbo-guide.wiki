@@ -1,7 +1,20 @@
+## Toppers Notes
+* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
+* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
+* [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
+* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
+* [Sociology notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
+
 ## YT
 **the hindu analysis**
-* TH Jan 2025 : https://www.youtube.com/watch?v=XWv6afUPVtI&list=PLmMyXRtEtJEYsY_jrggO7h4rFKvQB9Tmq&index=4&pp=gAQBiAQB
-* TH nov 2024 : https://www.youtube.com/watch?v=HwR-QhY7-k8&list=PLmMyXRtEtJEYsY_jrggO7h4rFKvQB9Tmq&index=3&pp=gAQBiAQB
+* [TH Jan 2025](https://www.youtube.com/watch?v=XWv6afUPVtI&list=PLmMyXRtEtJEYsY_jrggO7h4rFKvQB9Tmq&index=4&pp=gAQBiAQB)
+* [TH nov 2024](https://www.youtube.com/watch?v=HwR-QhY7-k8&list=PLmMyXRtEtJEYsY_jrggO7h4rFKvQB9Tmq&index=3&pp=gAQBiAQB)
+
+**The hindu NP**
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* https://iasabhiyan.in/33122-2/
+* https://compass.rauias.com/blog/how-read-the-hindu-newspaper-upsc/
+* https://iasbaba.com/how-to-read-the-hindu/
 
 **upsc prep tips**
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
@@ -34,18 +47,6 @@
 * [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
 * British Mughal empire : https://www.youtube.com/watch?v=4-f21r6KvJQ
 
-## Notes
-**The hindu NP**
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* https://iasabhiyan.in/33122-2/
-* https://compass.rauias.com/blog/how-read-the-hindu-newspaper-upsc/
-* https://iasbaba.com/how-to-read-the-hindu/
-
-**Toppers Notes**
-* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
-* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
-* [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
-
 **Newspaper**
 * [The Indian Express](https://indianexpress.com/)
 * [IE explained](https://indianexpress.com/section/explained/)
@@ -53,7 +54,6 @@
 * https://www.livelaw.in/
 
 **pyq**
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * https://www.upscprep.com/plans/
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
@@ -80,8 +80,6 @@
 * [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
 
-
-
 **Topppers blogs**
 * https://abhijeetsinhaupsc.wordpress.com/2018/06/01/making-notes
 * https://anudeepdurishetty.in/category/essay/
@@ -90,8 +88,6 @@
 * https://abhijeetsinhaupsc.wordpress.com/2018/05/21/economics-strategy/
 * https://anubhokar.wordpress.com/2018/06/06/sociology-strategy-anu-kumari/
 * https://englishagastya.home.blog/interview-daf/
-* [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
-* [Sociology notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
 
 **books**
 * [git upsc](https://github.com/utsingh/upsc)
