@@ -170,7 +170,6 @@ GTD tools
 * Seniors  : sales ,business that is generated for the company is the primary responsibility.
 * Project :  Project revenue, project profit and collections (AR )
 
-## Book Summaries
 **Amazon**
 - Working Backwards : Write Press Release (feature/benefits) , FAQ
 - Define Customer Experience(Mockup ,Usecase) , 6p Narratives to SLT
@@ -212,16 +211,4 @@ GTD tools
 * What does the audience already know , What is at stake for the audience? , What does the audience need? 
 * A successful entry into a bad venture may be far worse than missing out entirely on a good venture. There’s a trolley every 15 minutes
 
-**Agile coach**
-* https://srinathramakrishnan.wordpress.com/
-* [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
-* [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-* [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
 
-**SW engg**
-* [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
-* [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
-
-**self help**
-* https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
-* https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
