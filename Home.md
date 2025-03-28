@@ -1,5 +1,10 @@
 Welcome to the turbo-guide wiki!
 
+**Press release**
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+
 **Checkout**
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
@@ -12,10 +17,6 @@ Welcome to the turbo-guide wiki!
 * [G Finance](https://www.google.com/finance/?hl=en)
 * [G Advanced](https://www.google.com/advanced_search)(Use iphone 15 Site: https://www.theverge.com )
 
-**Press release**
-- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
-- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
-- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 
 **Amazon**
 * [Amz IND](https://www.amazon.in/)
@@ -61,5 +62,4 @@ Welcome to the turbo-guide wiki!
 * image to text
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
-
 
