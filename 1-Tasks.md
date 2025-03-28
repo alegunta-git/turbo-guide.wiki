@@ -1,7 +1,4 @@
-Wiki
-
-
-
+## Tasks
 GTD
 * sb home files 
 
@@ -13,11 +10,13 @@ Errands
 * vst syed shop ( Btry , Strip)
 
 ***
-Next
-Yt db design ecomm
-kindle PO book
 
-## R18 Reading
+## Reading
+Next
+* Yt db design ecomm
+* kindle PO book
+
+Tools
 * minto pyramid
 * mck deck 
 * JSON
