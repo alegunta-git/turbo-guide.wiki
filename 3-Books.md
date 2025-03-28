@@ -1,11 +1,12 @@
-**online tutorials**
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* https://entdata.co.in/NMMS25T26/RESULT/result.html
+**Amazon**
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+- https://aws.amazon.com/whitepapers/
 
-mooc
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+**Gurus**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 
 **booksearch**
 * book summary good to great
@@ -16,14 +17,14 @@ mooc
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
 
-**Amazon**
-- https://www.allthingsdistributed.com/2006/11/working_backwards.html
-- https://fibery.io/blog/product-management/amazon-6-pager/
+**online tutorials**
+* http://www.w3schools.com/
+* https://www.tutorialspoint.com/
+* https://entdata.co.in/NMMS25T26/RESULT/result.html
 
-**Gurus**
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+mooc
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 
 **zerodha**
 * [zerodha varsity](https://zerodha.com/varsity/)
