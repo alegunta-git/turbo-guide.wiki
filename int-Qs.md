@@ -28,6 +28,8 @@
 * [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
 ## Case
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
 * [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 * [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
