@@ -1,41 +1,15 @@
 ## Behavioral
-**Behavioral**
-* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
 * [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
+* [101 behavioral qs](https://cleverism.com/102-behavioral-interview-questions-including-answers/)
 * https://projectbliss.net/project-manager-behavioral-interview-questions/
 * [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
 
-
 ## BSA
-**BSA Qs**
+* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
 * Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
 * Change Req , Handle CR , Process modeling
 * Use case framework , Explain Use cases , User stories , How capture functional reqs , 
 * Test Planning/Test Creation / test execution
-* [BSA Qs](https://www.mygreatlearning.com/blog/business-analyst-interview-questions/)
-
-
-## PM
-**Tech PM Qs**
-* http://katemats.com/interview-questions/
-* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
-* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
-* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-
-**PM Qs**
-* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
-* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
-* [glassdoor Qs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
-)
-
-**yt pm**
-* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
-* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
-* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
-* [t50 qs](https://www.youtube.com/watch?v=aMk60NnwLoo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=2&pp=gAQBiAQB)
-* [108 qs](https://www.youtube.com/watch?v=C6_Abkok55Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=3&pp=gAQBiAQB)
-* [amz tpm](https://www.youtube.com/watch?v=8EOWgSsk3yM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=4&pp=gAQBiAQB)
 
 ## PDM
 **PDM Int Prep**
@@ -50,37 +24,77 @@
 **PDM**
 * [PDM Kunal](https://qz.com/india/1691250/kunal-shah-asked-twitter-for-product-manager-interview-questions)
 * [38 Prd Design](https://www.pathrise.com/guides/70-product-design-interview-questions-and-tips/)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
 * [100 G Interview](https://gist.github.com/KWMalik/3734578)
 * [160 Interview Qs](https://www.impactinterview.com/2010/01/160-consulting-case-interview-questions/)
 
 ## Case
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 * [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
 * [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
 * [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
 * [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
 
+## PM
+**Tech PM Qs**
+* http://katemats.com/interview-questions/
+* [Tech PM Qs](https://www.mariogerard.com/interview-questions-for-a-technical-program-manager-tpm/)
+* [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
+* [amz tpm](https://www.youtube.com/watch?v=8EOWgSsk3yM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=4&pp=gAQBiAQB)
 
+**PM Qs**
+* [57 Qs](https://www.greycampus.com/blog/project-management/top-thirty-project-management-interview-questions-and-answers)
+* [PM 70qs](https://pwskills.com/blog/project-manager-interview-questions/)
+* [glassdoor Qs](https://www.google.com/search?ei=JaMgXpfKHsq7rQGVhLbgBA&q=site%3Aglassdoor.com+project+manager+interview+questions&oq=site%3Aglassdoor.com+project+manager+interview+questions&gs_l=psy-ab.3...35980.35980..36351...0.2..0.108.108.0j1......0....2j1..gws-wiz.......0i71.q0YnuI7n0NY&ved=0ahUKEwjX8KuL2IjnAhXKXSsKHRWCDUwQ4dUDCAs&uact=5
+)
 
-## Dev Interview
+**yt pm**
+* [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
+* [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
+* [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
+* [t50 qs](https://www.youtube.com/watch?v=aMk60NnwLoo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=2&pp=gAQBiAQB)
+* [108 qs](https://www.youtube.com/watch?v=C6_Abkok55Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=3&pp=gAQBiAQB)
+
+**Agile Qs**
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+
+## DSA and SD
 Dev Qs
 * https://maxnoy.com/interviews.html
 * http://kundansingh.com/interview/
 * http://noop.nl/2009/01/100-interview-questions-for-software-developers.html
+* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
+* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
+* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
+* [tips from recruiter*](https://www.youtube.com/watch?v=nw0m3-N9G5Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=1&pp=gAQBiAQB)
+
+leetcode
+* [solve ctc timer](https://www.youtube.com/watch?v=dTOyWh0YlJk&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=32&pp=gAQBiAQB)
+* [solve ltc tip](https://www.youtube.com/watch?v=IrWwsfHWl_M&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=40&pp=gAQBiAQB)
+* [start ltc ](https://www.youtube.com/watch?v=G5_Q2_yRFsY&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=34&pp=gAQBiAQB)
+* [ltc strategy](https://www.youtube.com/watch?v=l0FvnARfGKg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=33&pp=gAQBiAQB)
+* yt leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
+* yt leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
+* [70 ltc](https://www.youtube.com/watch?v=lvO88XxNAzs&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=6&pp=gAQBiAQB)
+
 
 **DSA**
 * https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
 * [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
 * [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
 
-## SystemDesign
-**Qs**
-* 5 artiles coding : https://youtu.be/Bq48TgQfHBU?si=qwTxLeufbkFWXoI_
+**System Design**
 * [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
 * [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 
+## Tech Interview
 gh qs
 * [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
 * [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
@@ -88,32 +102,80 @@ gh qs
 
 **Sql qs**
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 * https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
+* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 
 R
 * https://www.sanfoundry.com/r-programming-questions-answers-overview/
 
+## Exam Prep
+**Roadmap**
+* [Ref passit](https://passit.bg/en/certification-roadmaps/)
+* [Dev Roadmap](https://roadmap.sh/)
+* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
+* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
+* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
+* fe roadmap : https://www.youtube.com/watch?v=lH1bGIEHboI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=35&pp=gAQBiAQB
+
+**CSM** 
+* https://scrumtrainingseries.com/
+* https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
+* https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt
+* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
+
+**CSPO**
+* https://www.scrum.org/pathway/product-owner-learning-path
+* https://training-course-material.com/training/Scrum_Product_Owner
+* http://aqqurite.se/material-from-certified-scrum-product-owner-training
+* https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
+* https://www.andycleff.com/2021/10/resources-for-product-owners/
+* https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/
+* https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
+
+Safe
+* https://umarani.com/how-pass-leading-safe-40-exam)
+
+aws
+* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
+
+Int Prep work
+* [yt indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
+* [yt Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
+* [Best job-hunting process? (Google Advanced Search + Outbound) - YouTube](https://www.youtube.com/watch?v=7um92PMzd3E&list=WL&index=8)
+* [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
+* [Job portals](https://www.keka.com/best-job-portals-in-india)
+* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
+* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
+* https://mgoyal.com/
+* https://github.com/VGraupera/manager-resources
+* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
+* [yt recruiter cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
+* [yt cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
+* [yt resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
+* [Prep Resume Consulting Applications - YouTub](https://www.youtube.com/watch?v=qbkLns3tP7U&list=WL&index=10)
+* find cos hiring : https://www.youtube.com/watch?v=TzGL1rNm05Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=14&pp=gAQBiAQB
+* dev cv : https://www.youtube.com/watch?v=KUoHNaQ7RDo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=15&pp=gAQBiAQB
+* cv prep : https://www.youtube.com/watch?v=wEwaHjbcxD4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=38&pp=gAQBiAQB
+
 ## PM Qs
-### Project Management
-### Communication Management
-### SDLC
-### Change Request/Estimation
-### SLT 
-### Interaction with Senior Management:
+* Project Management
+* Communication Management
+* SDLC
+* Change Request/Estimation
+* SLT 
+* Interaction with Senior Management:
 * How does the senior management review your prnject's progress?
 * How do you track the technical activities in your project? 
 * How the status Of the project communicated to the team?
 * What actions are required for successful executive sponsorship of a project?
 * How does the interface between line management & Project work - Can the PM negotiate with Middle and Sr resource managers when interests conflict,
-
-## Teams
-## Process Improvement
-## KM
-## Tools
-## Leadership
-## PM Career
-## Soft Skills
+* Teams
+* Process Improvement
+* KM
+* Tools
+* Leadership
+* PM Career
+* Soft Skills
 
 ## Agile
 **Agile Questions**
@@ -141,76 +203,4 @@ R
 * How do you split large epic stories? Give an example.
 * have you ever moved a Team to start using agile? If so describe the experience and the hurdles you faced.
 * How do you prioritize when you groom your backlog or Take stories into your sprint?
-
-**Agile Qs**
-* [Agile Int](https://mindmajix.com/agile-interview-questions)
-* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
-* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
-* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
-* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
-
-**CSM** 
-* https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
-* https://scrumtrainingseries.com/
-* https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt
-* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
-
-**CSPO**
-* https://www.scrum.org/pathway/product-owner-learning-path
-* https://training-course-material.com/training/Scrum_Product_Owner
-* http://aqqurite.se/material-from-certified-scrum-product-owner-training
-* https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
-* https://www.andycleff.com/2021/10/resources-for-product-owners/
-* https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/
-* https://umarani.com/how-pass-leading-safe-40-exam)
-* https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
-* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
-
-
-## YT Int Prep
-**Roadmap**
-* [Dev Roadmap](https://roadmap.sh/)
-* [System Design Roadmap](https://whimsical.com/system-design-roadmap-31C9vnRRATGW5Q95Krdciu)
-* [Ref passit](https://passit.bg/en/certification-roadmaps/)
-* [EP128: The Ultimate Software Architect Knowledge Map](https://blog.bytebytego.com/p/ep128-the-ultimate-software-architect)
-* [yt hld lld roadmap](https://www.youtube.com/watch?v=rliSgjoOFTs&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=5&pp=gAQBiAQB)
-* fe roadmap : https://www.youtube.com/watch?v=lH1bGIEHboI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=35&pp=gAQBiAQB
-
-dev int
-* [yt g mock i](https://www.youtube.com/watch?v=S1DvEdR0iUo&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=13&pp=gAQBiAQB)
-* [yt g staff engr](https://www.youtube.com/watch?v=OeWLeEiqMhQ)
-* [tips from recruiter*](https://www.youtube.com/watch?v=nw0m3-N9G5Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=1&pp=gAQBiAQB)
-
-leetcode
-* [solve ctc timer](https://www.youtube.com/watch?v=dTOyWh0YlJk&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=32&pp=gAQBiAQB)
-* [70 ltc](https://www.youtube.com/watch?v=lvO88XxNAzs&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=6&pp=gAQBiAQB)
-* [solve ltc tip](https://www.youtube.com/watch?v=IrWwsfHWl_M&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=40&pp=gAQBiAQB)
-* [start ltc ](https://www.youtube.com/watch?v=G5_Q2_yRFsY&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=34&pp=gAQBiAQB)
-* [ltc strategy](https://www.youtube.com/watch?v=l0FvnARfGKg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=33&pp=gAQBiAQB)
-* yt leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
-* yt leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
-
-js sites
-* [yt indeed](https://www.youtube.com/watch?v=1qzEIU8A-6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=8&pp=gAQBiAQB)
-* [yt Sourcing Ninja](https://www.youtube.com/watch?v=7Dt3WJzGorU&list=PLmMyXRtEtJEaOVBqTSCVWg--SR7Jn3Ea7&index=5)
-* [Best job-hunting process? (Google Advanced Search + Outbound) - YouTube](https://www.youtube.com/watch?v=7um92PMzd3E&list=WL&index=8)
-* [yt gs job](https://www.youtube.com/watch?v=mSVx-rMNwbI&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=6&pp=gAQBiAQB)
-* [Job portals](https://www.keka.com/best-job-portals-in-india)
-* [5 phrases](https://www.theladders.com/career-advice/5-phrases-that-make-you-appear-powerful-in-a-job-interview)
-* [Boolean search](https://resources.workable.com/find-graphic-designer-boolean-search-strings)
-
-cv
-* https://mgoyal.com/
-* https://github.com/VGraupera/manager-resources
-* [PM CV samples](https://resumeworded.com/project-manager-resume-examples)
-* [yt recruiter cv](https://www.youtube.com/watch?v=xFngomrq58o&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=7&pp=gAQBiAQB)
-* [yt cv rewrite](https://www.youtube.com/watch?v=ut90408hjhc&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=10&pp=gAQBiAQB)
-* [yt resume](https://www.youtube.com/watch?v=I12R4MwRM6A&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=9&pp=gAQBiAQB)
-* [Prep Your Resume for Consulting Applications - YouTub](https://www.youtube.com/watch?v=qbkLns3tP7U&list=WL&index=10)
-* find cos hiring : https://www.youtube.com/watch?v=TzGL1rNm05Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=14&pp=gAQBiAQB
-* dev cv : https://www.youtube.com/watch?v=KUoHNaQ7RDo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=15&pp=gAQBiAQB
-* cv prep : https://www.youtube.com/watch?v=wEwaHjbcxD4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=38&pp=gAQBiAQB
-
-
-
 
