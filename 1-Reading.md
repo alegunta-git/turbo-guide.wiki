@@ -3,17 +3,11 @@
 * Pedda bala sikhsa	
 * Atlas	
 * The Hundred-Page Language Models Book
-* _Lonely planet india_  
 
 # R18 Reading
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-### R1 UPSC
-- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
-- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
- 
 ### R5 Search / xls
-* _G Search operator_ DanR 2d
 * xls fin fx 
 * xls Fin modeling
 
@@ -22,31 +16,17 @@
 * mck deck 
 
 ### R2 pdm tech
-* HTML 
 * JSON
 * SQL
 * NP++
 
-### R3 pdm handson
-* amz press release
-* amz white papers
-
-### R7 design ,
-* _Design Interface_ 3d 
-* _UI Patterns_ 1d
-* _Mobile Patterns_ 1d
-* _Web Design_ 1d
-* _DB Models_ 1wk
-* **API Design**
-  * _Api glossary_
-  * yt postman
-  * books Rest API
-  * API Spec eFax
-  * LivePrj reqs
+### API Design
+* yt postman
+* books Rest API
+* API Spec eFax
+* LivePrj reqs
   
 ### R4 BSA
-* _yt bsa_ 1 wk
-* _tell stories_ 1d
 * _RML patterns_ 2d
 * user stories m goat
 * use case alistair
@@ -63,7 +43,6 @@
 ### R6 Devops
 * CICD
 * Github
-* Jenkins
 
 ### R7 Dev Int 
 * _DSA_ 2wk
@@ -137,24 +116,3 @@
 |------|-----|---------|------------------|-----|-----|-----------------|
 | 2024 |     | Amz bsa | amz misc ,polity |     |     | Pfin in* , etw  |
 | 2025 |     |         |                  |     |     |                 |
-
-## Resources
-**online tutorials**
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-
-**booksearch**
-* book summary good to great
-* amazon books best sellers 2024
-* intitle:index.of?pdf java complete reference
-* [G books](https://books.google.com/)
-* [G Scholar](https://scholar.google.com/)
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-
-**syllabus**
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
-* https://entdata.co.in/NMMS25T26/RESULT/result.html
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
