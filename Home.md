@@ -43,7 +43,7 @@ Welcome to the turbo-guide wiki!
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
-## YOY Reading
+**YOY Reading**
 |      | Jan      | Feb | Mar  | Apr  | May    | Jun    |
 |------|----------|-----|------|------|--------|--------|
 | 2024 | sd1,dsa  | sd2 | upsc | upsc | sb gd1 | sb gd2 |
