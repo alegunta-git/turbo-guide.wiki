@@ -145,9 +145,9 @@
 
 ## Exam Prep
 **sample papers**
-* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
 * [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
-
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* cbse parent handbook : https://www.cbse.gov.in/cbsenew/documents/Parents_Handbook_Careers_2025.pdf
 
 **School Exam Prep**
 * Board Syllabus (CBSE/State) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
