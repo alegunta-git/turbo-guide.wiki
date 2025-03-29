@@ -71,6 +71,7 @@ Custom Search Engine//ddg bangs
 - Use tv for edu purpose , phone to read blogs
 - Download yt playlist , edx and udemy to view content offline
 - Organize yt songs and prayer playlist
+- evernote webclipper : https://youtu.be/q-iToNm6XH4?si=Y4wSZiLbhvh6zQqq
 
 **Life Hacker Notes**
 - org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
