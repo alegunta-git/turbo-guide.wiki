@@ -7,6 +7,11 @@
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Fin Formulas index](https://financeformulas.net/index.html)
+
+**zerodha**
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/module/personalfinance/
 
 **booksearch**
 * book summary good to great
@@ -26,13 +31,6 @@ mooc
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 
-**zerodha**
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/module/personalfinance/
-
-**revision**
-* [Fin Formulas index](https://financeformulas.net/index.html)
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
 ## Book Summaries
 **Agile coach**
@@ -160,5 +158,41 @@ mooc
 * Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
 * Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
 
+## blogs
+Manager
+* [Sincera Metrics](https://www.sincera.in/five-sales-performance-metrics-key-to-successful-business-operations/)
+* [MgrClub](https://www.managersclub.com/rich-archbold/)
+* https://www.slideshare.net/slideshow/giving-presentations-to-senior-managers/2707336
+* https://randsinrepose.com/archives/
+* https://engineeringbolt.com/tech/meta-facebook-engineering-manager-checklist-maximizing-efficiency-and-productivity/
+
+**PDM Blogs**
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* [DeptPrd Blog](https://www.departmentofproduct.com/blog/)
+* [DeptPrd Metrics PDM](https://www.departmentofproduct.com/blog/metrics-matter-product-managers/)
+* [Scott H Blog](https://www.hanselman.com/blog/a-coder-a-programmer-a-hacker-a-developer-and-a-computer-scientist-walk-into-a-venn-diagram)
+
+**Work blog**
+* [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
+* [billg work](https://money.cnn.com/2006/03/30/news/newsmakers/gates_howiwork_fortune/)
+* [expert field](https://www.sqlservercentral.com/blogs/how-to-become-an-expert-in-your-field)
+* [100ways](https://www.dragosroua.com/100-ways-to-live-a-better-life/#at_pco=smlrebh-1.0&at_si=5512be859a79f80b&at_ab=per-12&at_pos=1&at_tot=auto)
+* [smart](https://www.youtube.com/watch?v=BDoiZLkUCQw&list=WL&index=3)
+* [7 Years of Learning in 10 Minutes](https://www.youtube.com/watch?v=eOUcRYHukwk)
+
+**PM blog**
+* [1page Plan](https://www.brightwork.com/blog/project-management-101-one-page-plan-project-basics)
+* [Status Report CL](https://www.softwareadvice.com/resources/project-status-report-checklist/)
+* [Status Report](https://www.brightwork.com/blog/do-you-know-how-to-create-a-good-quality-successful-project-status-report#.WDVrnh597IU)
+* [PM Role](https://www.viget.com/articles/on-a-project-without-a-project-manager-heres-what-to-do/)
+* [No Surprise PM](https://donmcalister.com/2012/04/16/striving-for-no-surprise-project-management/)
+* [Phoenix Prj](https://blog.iil.com/devops-simulation-phoenix-project/)
+* [T10 Prj Failure](https://stafiz.com/10-reasons-for-project-management-failure/)
+* [T10 PM Hacks](https://www.entrepreneur.com/leadership/10-project-management-hacks-that-will-help-new-project/369013)
+* [Prj Politics](https://www.projectmanagement.com/blog-post/4823/the-politics-of-projects#_=_)
+* [Fixed price](https://atomicobject.com/client-resources/fixed-budget-scope-controlled)
+* [Fixed price](http://anurajsoni.blogspot.com/2013/02/engagement-models-in-it-services.html)
+* [Delivery Manager](https://itsadeliverything.com/delivery-manager-a-new-role-for-an-agile-world)
 
 
