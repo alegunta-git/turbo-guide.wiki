@@ -1,48 +1,14 @@
-**T20 Apps**
-* Search : Google , Bing , Baidu 
-* Social : Facebook , WhatsApp , Twitter , Linkedin
-* e-Commerce : Amazon , Taobao , eBay , PayPal , Craiglist . Alibaba
-* Video : Youtube,Vimeo
-* Photo : Instagram, pinterest
-* IM : Whatsapp
-* News : Reddit,CNN,BBC
-* Movies : IMDB , Netflix , Imgur
-* Portal : Yahoo , MSN , Wordpress , Blogspot 
-* QA : Wikipedia, Quora , Stackoverflow
-* Software : Apple , Microsoft , Oracle , Github
-
-**Web Apps**
-* Web Search : Google , Bing , Duck Duck go                              
-* Video Search : Youtube                                                      
-* Image Search : Instagram , Pinterest                                        
-* Movie Search :  IMDB                                                        
-* Social Media : Facebook , Twitter , Tik Tok                                 
-* Portal: Yahoo , MSN , Wordpress , Blogspot                           
-* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
-* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
-* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
-* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
-* Jobs : Linked In , Indeed , Naukri                                  
-* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
-* Maps : G Maps                                                       
-* Storage : G Drive , Dropbox , Onedrive                                 
-* Email : Gmail ,Outlook , Omegle                                      
-* Products : Apple , Microsoft , Samsung , Oracle        
-* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
-* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,  
-
-
 ## Tools
 **github tutorial**
 * https://github.com/lifeparticle/Markdown-Cheatsheet
 * https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 * https://tylerthetech.com/github-search-tips/
+* yt gh search : https://www.youtube.com/watch?v=qBTmygWBvIA
 * https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts
 * yt git data:https://www.youtube.com/watch?v=kAUS7YIi7Fk&list=WL&index=4&pp=gAQBiAQB
 * yt add gif to repo : https://www.youtube.com/watch?v=EF6fqnnl3Uk&list=WL&index=9&pp=gAQBiAQB
 * yt git tutorial:https://www.youtube.com/watch?v=LbanWJyLMnA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB
 * yt git cert : https://youtube.com/playlist?list=PLBfufR7vyJJ4uRXqarjPKqxYq4_Pexj1V&si=1DwDxsoGRNLEAcM1
-* yt gh search : https://www.youtube.com/watch?v=qBTmygWBvIA
 
 **postman**
 * https://learning.postman.com/docs/introduction/overview/
@@ -387,6 +353,7 @@ Chrome Extensions
 * [The 12 Best WhatsApp Tricks and Tips in 2022](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)
 * [How to use WhatsApp: A step-by-step beginner's guide - Android Authority](https://www.androidauthority.com/how-to-use-whatsapp-1097088/)
 * [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)
+* [All tips and tricks about WhatsApp) - YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
 
 **Twitter**
 * [yt Social nw pl](https://www.youtube.com/@howtechweb/playlists)
@@ -406,6 +373,7 @@ Chrome Extensions
 **Pinterest**
 * [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
 * [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
+* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
 
 Netflix
 * [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)
@@ -414,6 +382,12 @@ Netflix
 Amazon prime
 * [yt Amz Primemovies](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=30&pp=gAQBiAQB)
 * [Search Movies Amz Prime](https://www.youtube.com/watch?v=ztcxcg9Zeb4&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=13)
+* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
+* [How to Deregister Amazon Device - YouTube](https://www.youtube.com/watch?v=moZIhH-9Pqw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=8)
+* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
+* [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
+* [How to buy cheap BOOKS in India?📚[Best websites to buy books online💻] Wisewithgrace✨ - YouTube](https://www.youtube.com/watch?v=XcoTM9WKltg&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
+* [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
 
 * Youtube 
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)
@@ -458,10 +432,13 @@ Indeed
 * VoiceRecorder , Settings
 
 **Q&A**
-* Quora
 * StackOverflow
 * Medium
 * Slideshare                                                                                                          
+* Quora
+* [Bypass Quora](https://www.youtube.com/watch?v=6dLvjxliEwE&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
+* Wolfram
+* [A Quick Intro to Wolfram](https://www.youtube.com/watch?v=iYUGqX-qO_8&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
 
 **Social**
 * Facebook
@@ -620,3 +597,37 @@ Indeed
 * Settings : Autofill , Privacy & Security , Appearance ,SearchEngine , Default Browser , OnStartup, Lang, Downloads
 * Settings : Accessibility , System , Reset and Clean-up , WebStore , Extensions
 * Guest profile , password Manager , Dev tools
+
+**Web Apps**
+* Web Search : Google , Bing , Duck Duck go                              
+* Video Search : Youtube                                                      
+* Image Search : Instagram , Pinterest                                        
+* Movie Search :  IMDB                                                        
+* Social Media : Facebook , Twitter , Tik Tok                                 
+* Portal: Yahoo , MSN , Wordpress , Blogspot                           
+* Sports : espn cric , nba , premier league , formula 1 , ipl ,  nfl    
+* News: G news , g fin ,  nytimes , cnn , bbc , Eenadu , toi , economic times ,abn                           
+* Finance : Zerodha , moneycontrol , valueresearch ,fin yahoo , screener 
+* Edu : MIT , Udemy , Coursera , Stanford , Citehr , ScrumAlliance , Github wiki pages                   
+* Jobs : Linked In , Indeed , Naukri                                  
+* Travel : MakeMyTrip ,Trip Advisor ,irctc , ksrtc , redbus , Airbnb , Expedia                                             
+* Maps : G Maps                                                       
+* Storage : G Drive , Dropbox , Onedrive                                 
+* Email : Gmail ,Outlook , Omegle                                      
+* Products : Apple , Microsoft , Samsung , Oracle        
+* ecommerce : Amazon , Flipkart ,Walmart ,eBay , CraigList , Target ,                                 
+* ecommerce : Zara , Costco , nike , etsy , starbucks , lowes ,Best Buy , Ikea , Home Depot ,  
+
+
+**T20 Apps**
+* Search : Google , Bing , Baidu 
+* Social : Facebook , WhatsApp , Twitter , Linkedin
+* e-Commerce : Amazon , Taobao , eBay , PayPal , Craiglist . Alibaba
+* Video : Youtube,Vimeo
+* Photo : Instagram, pinterest
+* IM : Whatsapp
+* News : Reddit,CNN,BBC
+* Movies : IMDB , Netflix , Imgur
+* Portal : Yahoo , MSN , Wordpress , Blogspot 
+* QA : Wikipedia, Quora , Stackoverflow
+* Software : Apple , Microsoft , Oracle , Github
