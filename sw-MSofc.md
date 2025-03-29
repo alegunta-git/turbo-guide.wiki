@@ -7,9 +7,8 @@
 * [read web articles safari](https://www.youtube.com/watch?v=QiboqS86hQo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=37&pp=gAQBiAQB)
 * [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
-* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
 * [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
-* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)
+* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
 
 **G Search**
 - Search : Ctrl K(Browser) , windows cmd glass , Blog 101 titles(Search content)
@@ -100,13 +99,6 @@ PDF
 * [How to merge multiple imagesinto one PDF file](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
 * [change color](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
 
-
-**Word**
-* [How to Combine Multiple Word File to Single One - YouTube](https://www.youtube.com/watch?v=TWVW3tZR0l0&list=WL&index=30)
-* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=24)
-* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
-
-
 **Excel**
 - xls : Arrange All Windows , Quick access toolbar pin it ,
 - Excel : Formulas 100, xls macros , 101 tips/tricks , pivot ,charts , Tips , Data Analysis
@@ -136,10 +128,6 @@ Gmails/Emails
 gmap
 * [gmap trick](https://www.youtube.com/watch?v=tlbsKEsYSWU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=22&pp=gAQBiAQB)
 
-Others
-* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
-* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
-- Trello/Bring the milk app ,Todoist 
 
 
 ## MS Project
@@ -172,8 +160,8 @@ Others
 **Finance Modeling**
 * [How to Build a Financial Model in Excel - Full Tutorial for Beginners - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=-ivpFNCU4CY)
 * [How to Build a Basic Financial Model in Excel - YouTube](https://www.youtube.com/watch?edufilter=NULL&v=Wws6T9uPVfA)
-* [Financial Modeling Tut - Quantitative Portfolio Management | Quant 101 - YouTube](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
-* [Financial Modeling - CMU - Compton 2-2-18.pdf](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
+* [Financial Modeling Tut - Quantitative Portfolio Management ](https://www.youtube.com/playlist?list=PL6YwPExkSESoghM_-FoS0VVI7elc4dLVB)
+* [Financial Modeling CMU](https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/connects-spring-2018/Financial%20Modeling%20-%20CMU%20-%20Compton%202-2-18.pdf)
 * [Financial Modelling Best Practices - YouTube](https://www.youtube.com/watch?v=lvVfN6uFrrM&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=15)
 * [Financial Modeling Skills - The Top 10 Skills You Must Have!](https://corporatefinanceinstitute.com/resources/knowledge/modeling/financial-modeling-skills/)
 * [Top 5 Excel Features for Financial Modellers - YouTube](https://www.youtube.com/watch?v=HGlYRbxpVJU&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=12)
@@ -183,41 +171,42 @@ Others
 
 ## Note taking
 **MS onenote**
-* [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
-* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
 * [on hyperlinks](https://youtu.be/BVUmf4Y-fLA?si=FZT7N5DxUQcvGphS)
-* [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
+* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
 * [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
-* [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
+* [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
 * [How to use OneNote effectively & be more organized - YouTube](https://www.youtube.com/watch?v=I725xySvwug&list=WL&index=43)
 * [Use OneNote Effectively and Stay Organized - YouTube](https://www.youtube.com/watch?v=ZridMFj3Rzc&list=WL&index=20)
 * [get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
+* [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
+* [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
 
 **Evernote**
-* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
 * [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
 * [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
 * [Evernote 5 for Mac](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
 * [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
+* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
+
 
 ## macair
+basics
 * [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
-* [gestures](https://support.apple.com/en-in/HT204895)
-* [mac sc1](https://support.apple.com/en-in/HT201236)
-* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
-* [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
-* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
-* [Mac Tutorials (Keyboard Functions) - YouTube](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=31)
-* [The best Mac keyboard shortcuts for 2022 | Digital Trends](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
-
-**mac Tips**
 * [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
 * [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
-* [Save time with Mac keyboard shortcuts — Apple Support - YouTube](https://www.youtube.com/watch?v=r2xVvFVp3a4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=30)
-* [Mac Function Key Shortcuts (End, Page Up, Delete, Etc.) - YouTube](https://www.youtube.com/watch?v=tlvNxvluaQI&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=7)
-* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+
+sc keys
+* [gestures](https://support.apple.com/en-in/HT204895)
 * [How To Scroll On a Mac - YouTube](https://www.youtube.com/watch?v=jQSaMw3S9uA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=6)
+* [yt mac tut kb](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=8&pp=gAQBiAQB)
+* [mac sc1](https://support.apple.com/en-in/HT201236)
+* [mac sc2](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [Mac Function Key Shortcuts (End, Page Up, Delete, Etc.) - YouTube](https://www.youtube.com/watch?v=tlvNxvluaQI&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=7)
+* [Mac Tutorials (Keyboard Functions) - YouTube](https://www.youtube.com/watch?v=OWicuVXhgvI&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=31)
+* [The best Mac keyboard shortcuts for 2022 | Digital Trends](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [Save time with Mac keyboard shortcuts — Apple Support - YouTube](https://www.youtube.com/watch?v=r2xVvFVp3a4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=30)
+
+Files
 * [MacBook How to Drag and Drop Files! - YouTube](https://www.youtube.com/watch?v=qyCaHzXGBwc&list=WL&index=3)
 * [mv filesmac](https://osxdaily.com/2021/08/09/how-move-files-folders-mac/)
 * [mv files](https://www.youtube.com/watch?v=Y79pInal6pM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=9&pp=gAQBiAQB)
@@ -226,39 +215,76 @@ Others
 * [How to cut-paste (or move) files on Mac OS X - YouTube](https://www.youtube.com/watch?v=Y79pInal6pM)
 * [Moving Files - Mac - YouTube](https://www.youtube.com/watch?v=N4bKr_AFSCs&list=WL&index=5)
 * [How to Copy, Move and Group Files on the Mac - YouTube](https://www.youtube.com/watch?v=Ao9e0cDzMrE&list=WL&index=4)
+
+tips
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
 * [27 mac tips](https://www.youtube.com/watch?v=yJZtcxeyRuI&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
 * [30 mac tips](https://www.youtube.com/watch?v=1qknuwb0LGM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
 * [30 Mac / macOS Getting Started Tips! Do you know them all? - YouTube](https://www.youtube.com/watch?v=1qknuwb0LGM&list=WL&index=12)
 * [200 Mac Tips And Tricks - YouTube](https://www.youtube.com/watch?v=cnfBR8mugfE&list=WL&index=11)
 
+
 ## Windows 
-**Windows Explorer**
-* [yt Address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
-* [yt Address bar2](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
+**address bar**
 * [Navigating with Windows 7 Address Bar - YouTube](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=4)
 * [Windows Explorer Address Bar Tricks You Probably Don't Know | Hindi - YouTube](https://www.youtube.com/watch?v=POkWb83YnjM&list=WL&index=48)
+* [yt Address bar](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=41&pp=gAQBiAQB)
+* [yt Address bar2](https://www.youtube.com/watch?v=0F9PDzYAtfs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=36&pp=gAQBiAQB)
+
+folder
 * [Quickly create list of folder](https://www.youtube.com/watch?v=A9Z8AzSMAvs&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=15)
+* [Export list of file](https://www.youtube.com/watch?v=JN65g-0k534&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=15)
+* [Rename Any File using Batch Commands - YouTube](https://www.youtube.com/watch?v=nDbmWhJwYdM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=35)
 
 **cmd** 
 * [Windows CMD: Drag Path Into Command Prompt - YouTube](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=7)
 * [CMD Tips & Tricks -Part 11-Drag and Drop to CMD for Easy Path Location - YouTube](https://www.youtube.com/watch?v=F5Wctl8DBgI&list=WL&index=24)
-* [10 FREE PROGRAMS](https://www.youtube.com/watch?v=ODO5iqNkXts&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=21)
-* [Export list of file](https://www.youtube.com/watch?v=JN65g-0k534&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=15)
 * [how to create simple batch file ](https://www.youtube.com/watch?v=TzhtTSIOnmg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=24)
 * [How To Open Websites With A Batch File - YouTube](https://www.youtube.com/watch?v=Rcwz9CM9I_E&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=8)
-* [Rename Any File using Batch Commands - YouTube](https://www.youtube.com/watch?v=nDbmWhJwYdM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=35)
 * [Batch files 1: open multiple URL](https://www.youtube.com/watch?v=m6toSwPewo8&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=9)
 
-**Windows Tips**
+**Tips**
 * [How to Clean C Drive In Windows 10 (Make Your PC Faster) - YouTube](https://www.youtube.com/watch?v=DHq3bqowzW0)
+* [Windows 10 Tips - Clear Run History in Windows 10 - YouTube](https://www.youtube.com/watch?v=mhusTE7c-78&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=13)
 * [How to Use Windows Security App on Windows 10 (Beginners Guide) - YouTube](https://www.youtube.com/watch?v=1tl4eLB_sHY)
 * [Windows 10: Security and Maintenance](https://edu.gcfglobal.org/en/windows10/security-and-maintenance/1/)
-* [Windows 10 Tips - Clear Run History in Windows 10 - YouTube](https://www.youtube.com/watch?v=mhusTE7c-78&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=13)
 * [Best Download Manager to download large files on PC. - YouTube](https://www.youtube.com/watch?v=w_r7coUs4Mo&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=28)
 * [How to Add a Program to the Right Click Menu - YouTube](https://www.youtube.com/watch?v=5nX7Iy6JJZg&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=12)
 * [Regedit Trick Add Google Link in Right Click menu - YouTube](https://www.youtube.com/watch?v=ucHWVyQvb1g&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=10)
 * [Easy way to run favorite app - Add any app to right-click menu in Windows - YouTube](https://www.youtube.com/watch?v=NLtsqm_BPak&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=14)
 * [RPA](https://www.youtube.com/watch?edufilter=NULL&v=MBl-3Yb30FA)
+* [10 FREE PROGRAMS](https://www.youtube.com/watch?v=ODO5iqNkXts&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=21)
+
+
+
+## MS Word
+**text**
+* [Create an attractive article in Microsoft Word 2010 - YouTube](https://www.youtube.com/watch?v=Pouh8iOmsmY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=7)
+* [Shortcut key to Delete Many Words at One time in MS Word - YouTube](https://www.youtube.com/watch?v=mi4gsb1wvdI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=25)
+* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=6)
+* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=7)
+* [Five useful MS Word tricks (MS word tips #1) - YouTube](https://www.youtube.com/watch?v=KJ2_2_xiIic&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=10)
+* [Learn Hidden Microsoft Word Tricks to Become 4x Faster At Work! - YouTube](https://www.youtube.com/watch?v=Pf_VWc34IyE&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=28)
+* [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
+* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=4)
+* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=24)
+* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
+
+**format**
+* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=4)
+* [How to copy and paste table retaining the style and format in word 2016 - YouTube](https://www.youtube.com/watch?v=YL_XDKCGK0o&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=8)
+* [MS Word Standard Page Setup for Project, Seminar, Thesis, Assignment - YouTube](https://www.youtube.com/watch?v=XiOzTTXB9kk&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=13)
+* [MS Word Skills - Document Formatting Skills & Hacks - YouTube](https://www.youtube.com/watch?v=Ss2lPz7m0GY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=26)
+* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=5)
+
+**tips**
+* [How to Combine Multiple Word File to Single One - YouTube](https://www.youtube.com/watch?v=TWVW3tZR0l0&list=WL&index=30)
+* [How to merge two or more word documents into one document - YouTube](https://www.youtube.com/watch?v=Yzl9GKhZLSI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=6)
+* [How to Combine Multiple Word Documents into One Document | Merge Word Documents - YouTube](https://www.youtube.com/watch?v=SnKE3SR7dYs&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=18)
+* [How to Create 'Frequently Asked Questions' Documents using Microsoft Word Custom Styles - YouTube](https://www.youtube.com/watch?v=5PGb12t8_vo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=3)
+* [Affordance Comparison: Microsoft OneNote and Google Keep - YouTube](https://www.youtube.com/watch?v=D3MM1kjyCx0)
 
 
 ## MS Excel
@@ -317,27 +343,7 @@ Others
 * [Statistics 101: Population vs Sample Data - YouTube](https://www.youtube.com/watch?v=8X2xfwBP4uo&list=PLmMyXRtEtJEZ4Mt2eOzcARIIqjF4DrwEO&index=1)
 
 
-## MS Word
-**ms word links**
-* [How to copy and paste table retaining the style and format in word 2016 - YouTube](https://www.youtube.com/watch?v=YL_XDKCGK0o&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=36)
-* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=4)
-* [How to merge two or more word documents into one document - YouTube](https://www.youtube.com/watch?v=Yzl9GKhZLSI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=6)
-* [Create an attractive article in Microsoft Word 2010 - YouTube](https://www.youtube.com/watch?v=Pouh8iOmsmY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=7)
-* [How to copy and paste table retaining the style and format in word 2016 - YouTube](https://www.youtube.com/watch?v=YL_XDKCGK0o&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=8)
-* [Five useful MS Word tricks (MS word tips #1) - YouTube](https://www.youtube.com/watch?v=KJ2_2_xiIic&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=10)
-* [How to Combine Multiple Word Documents into One Document | Merge Word Documents - YouTube](https://www.youtube.com/watch?v=SnKE3SR7dYs&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=18)
-* [Shortcut key to Delete Many Words at One time in MS Word - YouTube](https://www.youtube.com/watch?v=mi4gsb1wvdI&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=25)
-* [MS Word Skills - Document Formatting Skills & Hacks - YouTube](https://www.youtube.com/watch?v=Ss2lPz7m0GY&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=26)
-* [Learn Hidden Microsoft Word Tricks to Become 4x Faster At Work! - YouTube](https://www.youtube.com/watch?v=Pf_VWc34IyE&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=28)
-* [Advanced Find & Replace with wildcards in Microsoft Word - YouTube](https://www.youtube.com/watch?v=xeP9yyg6lF4&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=29)
-* [How to Create 'Frequently Asked Questions' Documents using Microsoft Word Custom Styles - YouTube](https://www.youtube.com/watch?v=5PGb12t8_vo&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=3)
-* [Text Selection using Shortcut Keys (Ctrl + Shift + Arrow) - YouTube](https://www.youtube.com/watch?v=ove9izWW_W8&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=4)
-* [5 neat tips for formatting Microsoft Word tables - Part 1 - YouTube](https://www.youtube.com/watch?v=3VI7GIDaBvY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=5)
-* [How to merge two or more word documents into one document - YouTube](https://www.youtube.com/watch?v=Yzl9GKhZLSI&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=5)
-* [How to Select, Copy and Paste all Highlighted Text in a Word Document - YouTube](https://www.youtube.com/watch?v=uih6JDLVRnY&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=6)
-* [MS Word Standard Page Setup for Project, Seminar, Thesis, Assignment - YouTube](https://www.youtube.com/watch?v=XiOzTTXB9kk&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=13)
-* [Export Highlighted Text from Word 2007 document - YouTube](https://www.youtube.com/watch?v=OGJ84O5iWV4&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=7)
-* [Affordance Comparison: Microsoft OneNote and Google Keep - YouTube](https://www.youtube.com/watch?v=D3MM1kjyCx0)
+
 
 ## MS Powerpoint
 **ppt basics**
@@ -432,23 +438,16 @@ Others
 * [What is an eye dropper in MS Power point | how eye dropper works | PART 04 - YouTube](https://www.youtube.com/watch?v=AddSzsgo51Q&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=8)
 * bulletp points ppt : https://www.youtube.com/shorts/Np_C3mjHM2Y
 
-
 ## yt Howto
-* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
-* [[Hindi] WhatsApp tutorial for Beginners part 1 (All tips and tricks about WhatsApp) - YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
-* [How To Read A Paper Quickly & Effectively | Easy Research Reading Technique - YouTube](https://www.youtube.com/watch?v=Gv5ku0eoY6k)
 * [Export text using free pdf](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
-* [Bypass Quora](https://www.youtube.com/watch?v=6dLvjxliEwE&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)
-* [Part 1: A Quick Intro to Wolfram|Alpha by Stephen Wolfram (low res) - YouTube](https://www.youtube.com/watch?v=iYUGqX-qO_8&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
-* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
-* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
+* [How To Read A Paper Quickly & Effectively | Easy Research Reading Technique - YouTube](https://www.youtube.com/watch?v=Gv5ku0eoY6k)
 * [How to make Teaching Videos at home | How I record my videos | My Youtube Setup Tour (in Hindi) - YouTube](https://www.youtube.com/watch?v=G3AMepxb5us&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)
 * [How to create a Microsoft Account? - YouTube](https://www.youtube.com/watch?v=68jGI6aXKfI&list=WL&index=16)
-* [How to Convert Scanned Image to Editable Text without using any software - YouTube](https://www.youtube.com/watch?v=O9nfRXDrwA4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=14)
-* [E-Learning | How to make video using Power point presentation, with Audio. (2020) - YouTube](https://www.youtube.com/watch?v=PWGT5-kELKQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
-* [How to Deregister Amazon Device - YouTube](https://www.youtube.com/watch?v=moZIhH-9Pqw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=8)
-* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
-* [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
-* [How to buy cheap BOOKS in India?📚[Best websites to buy books online💻] Wisewithgrace✨ - YouTube](https://www.youtube.com/watch?v=XcoTM9WKltg&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
-* [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
+* [How to Convert Scanned Image to Editable Text](https://www.youtube.com/watch?v=O9nfRXDrwA4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=14)
+* [How to make video using Power point presentation](https://www.youtube.com/watch?v=PWGT5-kELKQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
+- Trello/Bring the milk app ,Todoist 
+* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)
+* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)
 
