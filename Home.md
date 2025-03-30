@@ -14,6 +14,16 @@ Welcome to the turbo-guide wiki!
 **Press release**
 - [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
 - [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+
+Google
+* [G Advanced](https://www.google.com/advanced_search)(Use iphone 15 Site: https://www.theverge.com )
+* [Google shopping](https://shopping.google.com/?pli=1)
+* G Maps : travel , buildings , floor plans
+* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
+
+**Amazon**
+* [Amz IND](https://www.amazon.in/)
+* [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 - [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 - [amz whitepapers](https://aws.amazon.com/whitepapers/)
 - https://www.allthingsdistributed.com/2006/11/working_backwards.html
@@ -25,25 +35,18 @@ Welcome to the turbo-guide wiki!
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 * [Fin Formulas index](https://financeformulas.net/index.html)
 
-**Amazon**
-* [Amz IND](https://www.amazon.in/)
-* [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
+**gpt**
+* [chatgpt](https://chatgpt.com/)
+* https://www.perplexity.ai/
 
-Google
-* [Google shopping](https://shopping.google.com/?pli=1)
-* [G Advanced](https://www.google.com/advanced_search)(Use iphone 15 Site: https://www.theverge.com )
-* G Maps : travel , buildings , floor plans
+**QA**
+* reddit , quora , twitter , wikipedia
+* [wolfram alpha](https://www.wolframalpha.com/)
 
 **JS**
 * [naukri](https://www.naukri.com/)
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
-
-**QA**
-* reddit , quora , twitter , wikipedia
-* [wolfram alpha](https://www.wolframalpha.com/)
-* [chatgpt](https://chatgpt.com/)
-* https://www.perplexity.ai/
 
 **Tools**
 * [table-magic](https://stevecat.net/table-magic/#)
