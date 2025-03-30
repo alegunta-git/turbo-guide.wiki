@@ -280,13 +280,6 @@ Sugg reading
 * Topological Sort ,  Cyclic Sort
 * Backtracking ,  0/1 Knapsack (DP)
 
-**Prep Books**
-1. **Cracking The Coding Interview: 150 Programming Questions And Solutions**
-1. Elements of Programming Interview
-1. System Design Vol1 , Vol2 
-1. Algorithm Design Manual
-1. CLRS Algorithms
-1. Fav Prog Lang effectiveSeries - Java C++ Python
 
 **html code**
 * https://entdata.co.in/NTT_ADM_2024_2025/homresult.html
