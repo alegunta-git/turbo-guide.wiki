@@ -1,3 +1,70 @@
+## Reading
+Next
+* Yt db design ecomm
+* Github docs
+
+mck
+* minto pyramid
+* mck deck 
+
+Fin fx
+* xls fin fx 
+* xls Fin modeling
+
+Tools
+* JSON
+* NP++
+* SQL
+
+BSA
+* user stories m goat
+* use case alistair
+
+PM
+* WBS
+* Estimation (prcl)
+* Rita PMP 
+* 300 qs 
+
+R7 Dev Int 
+* string algo Narasimha
+* ctc 6e
+
+PDM
+* Decode
+* Crack PDM
+* Product Design
+
+Case Int
+* case in point
+* case wharton
+
+API Design
+* CICD
+* yt postman
+* books Rest API
+* API Spec eFax
+* LivePrj reqs
+
+R8 P fin
+* online calc
+* Yt edu infily ( 1 2 3 4 5)
+* Nism IA1
+* Nism IA2
+* Nism 10 pages/TVM
+* Madhu sinha solved problems
+* yt case study
+
+Model p/f
+* Dhirendra p/f                
+* Etw model p/f                
+* Gain fin freedom case study
+
+Wish list
+* The Hundred-Page Language Models Book
+
+***
+
 **booksearch**
 * book summary good to great
 * amazon books best sellers 2024
