@@ -287,3 +287,8 @@ Sugg reading
 1. Algorithm Design Manual
 1. CLRS Algorithms
 1. Fav Prog Lang effectiveSeries - Java C++ Python
+
+**html code**
+* https://entdata.co.in/NTT_ADM_2024_2025/homresult.html
+* <td width="184" height="45" align="center" bgcolor="#FFFFCC"><font size="2"><a href="N01_G_merged.pdf">A.S.K </a><br></font></td>
+
