@@ -279,6 +279,42 @@ UPSC prep
 * G Sangla
 
 ## P Finance
+ETW
+* ETW Qs
+* ETW MF list
+* MF Value research (Select MF)
+* ET wealth - Dhirendra
+* ET wealth - Uma Sashikant articles
+* Stock picking rules 
+* Stock Screener 
+* Technical Analysis 
+* Chart Patterns
+
+Formulas 
+* Excel Finance Fx 
+* Cfp formulas
+* Online TVM Calculator PV  FV 
+* online Loan calculator
+
+Basics
+* NISM IA1 - nov
+* NISM IA2 - nov
+* IMS 30 pdf
+
+Problem set
+* Tvm pdf
+* Yt edu infily
+* Yt case studies 3
+* Nism workbook
+* Madhu sinha
+* Income Tax booklet
+
+blogs
+* fincal
+* bemoneyaware
+* mc blog
+* cleartax
+
 Masters
 * WB Letters to Share holders
 * Come into my Trading Room – Dr Alexander
@@ -349,5 +385,4 @@ Misc
 * Big Bull of Dalal Street: How Rakesh Jhunjhunwala Made His Fortune , Neil Borate
 * The Industry Handbook(Zebra Learn)
 * Zebra Learn Series books on Stocks , Trading , P Finance
-* blogs ( Clertax ,fincal)
 
