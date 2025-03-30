@@ -1,5 +1,7 @@
 Notes
 * R1-8 reading : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+* G search : books business analyst / data structures and algorithms / devops / project management / agile 
+* amz - amazon services in aciton - customers also viewed
 
 ## Reading
 Next
