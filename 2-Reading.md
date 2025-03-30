@@ -1,3 +1,6 @@
+Notes
+* R1-8 reading : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+
 ## Reading
 Next
 * Yt db design ecomm
