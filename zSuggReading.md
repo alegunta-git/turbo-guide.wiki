@@ -1,3 +1,7 @@
+G Search
+* books business analyst / data structures and algorithms / devops / project management / agile 
+* amz - amazon services in aciton - customers also viewed
+
 ## Product Domain
 Machine Learning
 * Tom Mitchell, Machine Learning, McGraw-Hill.
