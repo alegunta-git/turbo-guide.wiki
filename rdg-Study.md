@@ -3,7 +3,6 @@
 * [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
 * [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
 * tips gdocs : https://www.youtube.com/watch?v=-fd2FLwlnkg
-* DSA how to prep : https://www.youtube.com/watch?v=QD7m7NMCfrY
 
 **org study material**
 * [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
