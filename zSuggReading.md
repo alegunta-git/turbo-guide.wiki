@@ -35,16 +35,11 @@ Scalability
 * Architecting for Scale
 * Designing Data-Intensive Applications
 
-
-
 ## IT
-Assorted
+Management
 * The Mythical Man Month , 39
 * Hackers & Painters
 * Working effectively with legacy code
-* Code/Dev        :  Software Engineering at Google
-* SysEng/Infra   :  Site Reliability Engineering
-* Sec Engr         :  Building Secure and Reliable Systems
 * Show-Stopper!: The Breakneck Race to Create Windows NT  Next Generation
 * Microsoft secrets ,  
 * Code Complete   , 
@@ -60,7 +55,27 @@ Assorted
 * The effective engineer 30  ,  
 * Engineer Survival Guide  , 
 * Practices of an Effective Technical Leader 22 
+* Growing Software - Louis Testa  , 
+* Startup Engineering Management 44 
+* Making it big in Software  54 , 
 
+Google
+* Code/Dev        :  Software Engineering at Google
+* SysEng/Infra   :  Site Reliability Engineering
+* Sec Engr         :  Building Secure and Reliable Systems
+* The phoenix Project 18  , 
+* The Hard Things about Hard Things 15 , 
+* Getting Real 10  
+* Rework 14
+* Staff Engineer 24  
+* The Pragmatic Programmer
+* Sprint , Zero to One 
+* Lean Startup 
+* the Managers Path 18 , 
+
+* Soft Skills
+* Managing Humans 33  , 
+* Joel on Software 30
 
 Agile
 * Agile Project Management for Dummies *
@@ -78,80 +93,5 @@ BSA
 * Don’t make me think 
 * The design of everyday things
 
-## Self Help
-GTD 
-* Getting Things done
-* PARA method Tiago Forte
-* Building Second Brain Tiago Forte
-* Time Management Sysadmin ( Thomas A Limoncelli)
 
-Self Help 
-* This is your life(Donovan)
-* Be a Sales SuperStar ( Brian Tracy)
-* Eat That Frog (Brian Tracy)
-* Life Leverage (rob moore) 
-* Effective Immediately
-* Atomic Habits James Clear
-* The Almanac of Naval Ravikant
-* Ikigai
-* The Art of Discarding: How to Get Rid of Clutter and Find Joy - Nagisa Tatsumi
-* The life Changing Habit of Tidying Up Kondo Mari
-
-Misc
-* The Blueprint Programmer: How Write Great Code Fast & Prevent RSI
-* Auto Repair and Maintenance: Easy Lessons for Maintaining Your Car
-* Diabetes with Delight: A Joyful Guide to Managing Diabetes in India by Anoop Misra
-* Make Epic Money Ankur W
-* William barlymple books
-* The Women Who Ruled India: Leaders. Warriors.
-* The Wealthy Consultant: Welch, Taylor A.
-* The Engineer's Guide to Law School: Law School Made Easy 
-* Rapid Problem Solving Postit notes
-* Be a Kickass Assistant (Heather Beckel  ) 
-
-Management
-* The Everything Store ,  
-* Amazon Unbound ,
-* Working Backwards ,
-* Made in America - Sam Walton
-* Steve Jobs - Walter I ,  
-* Inside Apple - Adam L ,  
-* Insanely Simple - Ken Segall 
-* Information Rules  , 
-* Essays of Warren Buffett  ,  
-* Only the Paranoid Survive 
-* Crowdsourcing 
-* Innovator’s Dilemma  ,  Crossing the Chasm  , Inside Tornado 
-* Making Things Happen: Mastering Project Management
-* High Output Management 14 
-* Get Your Next Promotion ( Manbir Kaur)
-* In the Plex - Steven Levy  , 
-* The Google Story  , The Search 
-* Executives      :  How Google Works
-* Growing Software - Louis Testa  , 
-* Startup Engineering Management 44 
-* Making it big in Software  54 , 
-* The phoenix Project 18  , 
-* The Hard Things about Hard Things 15 , 
-* Execution - The Discipline of Getting Things Done -  Ram Charan
-* What the Customer wants to Know , What the CEO wants to Know
-* Game of Sales (David Perry)
-* Make It Happen Before Lunch: 50 Cut-to-the-Chase Strategies for Getting the Business Results You Want(Stephan Schiffman)
-* Managing Humans 33  , 
-* Joel on Software 30
-* Radical Candor , 
-* the Managers Path 18 , 
-* Soft Skills
-* Getting Real 10  
-* Rework 14
-* Staff Engineer 24  
-* The Pragmatic Programmer
-* Sprint , Zero to One 
-* Lean Startup 
-* Naked Statistics , 
-* Measure What Matters
-
-Journalism
-* Investigative Reporter's Handbook Book Online 
-* The newspaper designers Handbook  Tim Harrower
 
