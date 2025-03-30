@@ -42,12 +42,9 @@ Case Int
 * case in point
 * case wharton
 
-API Design
 * CICD
-* yt postman
-* books Rest API
-* API Spec eFax
-* LivePrj reqs
+
+API Design
 
 R8 P fin
 * online calc
