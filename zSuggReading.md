@@ -40,11 +40,17 @@ Data Science
 * Ace the Data Science Interview
 * ML Design Patterns
 
-Coding Interview
-* Cracking the coding Interview ( gayle)
-* Elements of Programming Interview
-* Daily Coding Problem
-* Dynamic Programming for coding interview
+**Coding Interview**
+1. **Cracking The Coding Interview: 150 Programming Questions And Solutions** gayle
+1. Elements of Programming Interview
+1. System Design Vol1 Alex Xu 
+1. System Design Vol2 
+
+Others
+1. Daily Coding Problem
+1. Coding Interview Patterns
+1. Dynamic Programming for coding interview
+1. Fav Prog Lang effectiveSeries - Java C++ Python
 
 Algorithms
 * Algorithm Design Manual ( S Skiena)
@@ -54,10 +60,6 @@ Algorithms
 * J. Kleinberg and E. Tardos, Algorithm Design, Addison-Wesley.
 * Michael T. Goodrich and Roberto Tamassia, Algorithm Design:
 * Udi Manber, Introduction to Algorithms: A Creative Approach, Addison-Wesley.
-
-System Design
-* System Design V1 Alex Xu 
-* System Design V2 
 
 Scalability
 * Philip and Alex's Guide to Web Publishing, P. Greenspun. Lecture notes, 
