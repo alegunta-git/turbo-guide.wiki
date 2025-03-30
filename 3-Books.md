@@ -1,18 +1,3 @@
-**Amazon**
-- https://www.allthingsdistributed.com/2006/11/working_backwards.html
-- https://fibery.io/blog/product-management/amazon-6-pager/
-- https://aws.amazon.com/whitepapers/
-
-**Gurus**
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Fin Formulas index](https://financeformulas.net/index.html)
-
-**zerodha**
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/module/personalfinance/
-
 **booksearch**
 * book summary good to great
 * amazon books best sellers 2024
@@ -96,7 +81,7 @@ mooc
 * https://github.com/elsewhencode/project-guidelines
 * https://github.com/sindresorhus/awesome?tab=readme-ov-file
 * https://github.com/WhiteHouse/api-standards?tab=readme-ov-file
-
+* https://github.com/kettanaito/naming-cheatsheet
 
 ## Misc
 **wiki data**
