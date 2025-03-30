@@ -1,8 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-Notes
-* R1-8 reading : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
-
 **Checkout**
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
