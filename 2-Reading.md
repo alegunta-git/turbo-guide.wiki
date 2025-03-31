@@ -3,18 +3,7 @@ Notes
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * amz - amazon services in aciton - customers also viewed
 
-## PDM Reading
-**PDM Tech**
-* NP++(Text editor)
-* Chromedev 
-* HTML CSS
-* HTTP 
-* JSON 
-* REST API , API Design
-* SQL
-* Python code snippets
-* e-comm tools
-* G Analytics 
+
 
 
 ## Reading
