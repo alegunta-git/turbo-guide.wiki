@@ -1,3 +1,23 @@
+## github
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
+* https://github.com/karanpratapsingh/system-design
+* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* https://github.com/ByteByteGoHq/system-design-101
+
+## Tutorials
+* http://www.w3schools.com/
+* https://www.w3schools.com/html/
+* https://www.w3schools.com/css/default.asp
+* https://www.w3schools.com/js/default.asp
+* https://www.w3schools.com/sql/default.asp
+* https://www.w3schools.com/react/default.asp
+* https://www.tutorialspoint.com/
+* https://www.tutorialspoint.com/json/json_quick_guide.htm
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
 
 **Leetcode**
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
