@@ -29,6 +29,3 @@ Welcome to the turbo-guide wiki!
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 * [Fin Formulas index](https://financeformulas.net/index.html)
 
-**Others**
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
-* https://www.livelaw.in/
