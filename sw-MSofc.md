@@ -1,12 +1,3 @@
-
-## IMP
-**yt SME PL**
-* [yt smartart](https://www.youtube.com/playlist?list=PLtcVLF1AuAwCC1VrXptiKpwgNaIYvtPF-)
-* [yt pl FirmLearning](https://www.youtube.com/@FirmLearning/playlists)
-* [yt pl DanGaletta](https://www.youtube.com/@DanGalletta/playlists)
-* [yt pl Analyst Academy](https://www.youtube.com/@AnalystAcademy/playlists)
-* [yt pl Strategy U](https://www.youtube.com/@StrategyU/playlists)
-
 **Consultant**
 * [Basic Consultant Diagrams - The Art of Gig](https://artofgig.substack.com/p/basic-consultant-diagrams)
 * [yt ibank](https://www.youtube.com/playlist?list=PLD14Rz0JtYhhJfYbUAjE2IbX5Wc6F1HUD)
