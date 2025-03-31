@@ -16,19 +16,6 @@ Notes
 * e-comm tools
 * G Analytics 
 
-**PDM Handson**
-* Amazon Press Release 
-* Amazon FAQ 
-* Product Roadmap (gi) 
-* Product Specification (samples)
-* 6p narrative
-* UI Patterns 
-* DB models
-* IA diagram 
-* UX notes 
-* User Persona  
-* User Journey 
-
 
 ## Reading
 Next
