@@ -1,3 +1,8 @@
+## MS Project
+* [ms prj tutorial](https://www.youtube.com/watch?v=BYR_S6ktoFc)
+
+## MS Outlook
+* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
 
 **Common place book**
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
