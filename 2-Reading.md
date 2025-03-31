@@ -1,13 +1,25 @@
 Notes
 * R1-8 reading : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-## Reading
+**amazon**
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- [amz whitepapers](https://aws.amazon.com/whitepapers/)
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+
+**Masters**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Fin Formulas index](https://financeformulas.net/index.html)
+
 Next
 * Yt db design ecomm
 * Github docs
-
-mck
 * minto pyramid
+
+## R18 Reading
+mck
 * mck deck 
 
 Fin fx
@@ -60,9 +72,17 @@ Model p/f
 * Etw model p/f                
 * Gain fin freedom case study
 
-Wish list
+## Wishlist
 * The Hundred-Page Language Models Book
 
-
-
-
+## Tutorials
+* http://www.w3schools.com/
+* https://www.w3schools.com/html/
+* https://www.w3schools.com/css/default.asp
+* https://www.w3schools.com/js/default.asp
+* https://www.w3schools.com/sql/default.asp
+* https://www.w3schools.com/react/default.asp
+* https://www.tutorialspoint.com/
+* https://www.tutorialspoint.com/json/json_quick_guide.htm
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
