@@ -6,5 +6,23 @@ Welcome to the turbo-guide wiki!
 * gold price today
 * sensex this week
 
-**Tools**
-* [table-magic](https://stevecat.net/table-magic/#)
+**News**
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
+
+**Press release**
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+
+**amazon**
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- [amz whitepapers](https://aws.amazon.com/whitepapers/)
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+
+**Masters**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Fin Formulas index](https://financeformulas.net/index.html)
