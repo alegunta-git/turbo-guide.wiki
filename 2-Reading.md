@@ -23,6 +23,21 @@ Notes
 * https://github.com/ByteByteGoHq/system-design-101
 
 
+## Tutorials
+* http://www.w3schools.com/
+* https://www.w3schools.com/html/
+* https://www.w3schools.com/css/default.asp
+* https://www.w3schools.com/js/default.asp
+* https://www.w3schools.com/sql/default.asp
+* https://www.w3schools.com/react/default.asp
+* https://www.tutorialspoint.com/
+* https://www.tutorialspoint.com/json/json_quick_guide.htm
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+
+## Wishlist
+* The Hundred-Page Language Models Book
+
 Next
 * Yt db design ecomm
 * Github docs
@@ -82,17 +97,4 @@ Model p/f
 * Etw model p/f                
 * Gain fin freedom case study
 
-## Wishlist
-* The Hundred-Page Language Models Book
 
-## Tutorials
-* http://www.w3schools.com/
-* https://www.w3schools.com/html/
-* https://www.w3schools.com/css/default.asp
-* https://www.w3schools.com/js/default.asp
-* https://www.w3schools.com/sql/default.asp
-* https://www.w3schools.com/react/default.asp
-* https://www.tutorialspoint.com/
-* https://www.tutorialspoint.com/json/json_quick_guide.htm
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
