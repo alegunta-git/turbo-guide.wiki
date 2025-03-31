@@ -40,3 +40,10 @@ Google
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 * https://entdata.co.in/NMMS25T26/RESULT/result.html
+
+## shortcut keys
+* https://ss64.com/nt/
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
+* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
+* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
