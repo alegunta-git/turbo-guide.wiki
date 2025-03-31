@@ -51,6 +51,11 @@
 * [unacademy upsc cse](https://unacademy.com/goal/upsc-civil-services-examination-ias-preparation/KSCGY#about-exam)
 * [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
 
+**Others**
+* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
+* https://www.livelaw.in/
+
+
 ## The Hindu
 **the hindu analysis**
 * [TH Jan 2025](https://www.youtube.com/watch?v=XWv6afUPVtI&list=PLmMyXRtEtJEYsY_jrggO7h4rFKvQB9Tmq&index=4&pp=gAQBiAQB)
