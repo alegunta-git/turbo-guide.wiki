@@ -1,4 +1,29 @@
-**Common placebook**
+**PDM Tech**
+* NP++(Text editor)
+* Chromedev 
+* HTML CSS
+* HTTP 
+* JSON 
+* REST API , API Design
+* SQL
+* Python code snippets
+* e-comm tools
+* G Analytics 
+
+**PDM Handson**
+* Amazon Press Release 
+* Amazon FAQ 
+* Product Roadmap (gi) 
+* Product Specification (samples)
+* 6p narrative
+* UI Patterns 
+* DB models
+* IA diagram 
+* UX notes 
+* User Persona  
+* User Journey 
+
+**Common place book**
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
