@@ -1,10 +1,9 @@
 ## Today
 * sb software
-* sb upsc 
 * sb dev
+* flour mill
+* sb files at home
 
 ## This week
-* flour mill
 * dhb
-* sb files at home
 
