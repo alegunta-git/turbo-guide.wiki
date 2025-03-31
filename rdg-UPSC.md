@@ -1,7 +1,5 @@
-**Syllabus**
+**previous year qs**
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
-
-**pyq**
 * https://www.upscprep.com/plans/
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
@@ -31,8 +29,6 @@
 
 **Economics**
 * [economics mind map](https://igcseaid.com/mind-maps/economics-0455/)
-
-**Wiki**
 * [vikaspedia](https://vikaspedia.in/InDG)
 * [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
 
@@ -68,7 +64,8 @@
 
 **TH newspaper layout**
 * Page 1 is generally about the Headlines of the day (one read recommended)
-* Pages 2-5 regional news (can be skipped)  Pages 6-8 State News (can be skipped)
+* Pages 2-5 regional news (can be skipped)  
+* Pages 6-8 State News (can be skipped)
 * Page 9 National News (Important) 
 * Page 10 is Editorial Page (most Important) , Page 11 is Op-Ed page (most Important)
 * Pages 12-13 contain news in general (one read recommended)
