@@ -3,6 +3,33 @@ Notes
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * amz - amazon services in aciton - customers also viewed
 
+## PDM Reading
+**PDM Tech**
+* NP++(Text editor)
+* Chromedev 
+* HTML CSS
+* HTTP 
+* JSON 
+* REST API , API Design
+* SQL
+* Python code snippets
+* e-comm tools
+* G Analytics 
+
+**PDM Handson**
+* Amazon Press Release 
+* Amazon FAQ 
+* Product Roadmap (gi) 
+* Product Specification (samples)
+* 6p narrative
+* UI Patterns 
+* DB models
+* IA diagram 
+* UX notes 
+* User Persona  
+* User Journey 
+
+
 ## Reading
 Next
 * Yt db design ecomm
