@@ -13,6 +13,16 @@ Notes
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 * [Fin Formulas index](https://financeformulas.net/index.html)
 
+**github**
+* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
+* https://github.com/karanpratapsingh/system-design
+* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
+* https://github.com/ByteByteGoHq/system-design-101
+
+
 Next
 * Yt db design ecomm
 * Github docs
