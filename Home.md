@@ -17,15 +17,7 @@ Welcome to the turbo-guide wiki!
 * [The Indian Express](https://indianexpress.com/)
 * [IE explained](https://indianexpress.com/section/explained/)
 
-**amazon**
-- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-- [amz whitepapers](https://aws.amazon.com/whitepapers/)
-- https://www.allthingsdistributed.com/2006/11/working_backwards.html
-- https://fibery.io/blog/product-management/amazon-6-pager/
-
-**Masters**
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Fin Formulas index](https://financeformulas.net/index.html)
+**wiki**
+* [new page](https://github.com/alegunta-git/turbo-guide/wiki/_new)
+* [gh table](http://table-magic.guntrip.co.uk/)
 
