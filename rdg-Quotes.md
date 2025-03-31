@@ -1,3 +1,6 @@
+
+
+
 ## Quotes
 * Leverage : Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.
   - Leverage OPM Other People Money/OPEnergy/OPK (Other People Knowledge Nothing New Its already solved) 
@@ -50,19 +53,6 @@
   * Customize good approaches , write sop for working soution
   * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
   * Dont over engineer , Reduce operational burden 
-
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
-
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
-
 
 ## GTD
 **Konmari**
