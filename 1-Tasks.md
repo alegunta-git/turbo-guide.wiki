@@ -1,6 +1,4 @@
 ## Today
-
-
 * sb files at home 
 * take away pages , file imp ones as per usage
 
@@ -23,4 +21,3 @@ Home
 
 ## Ideas
 * what cb does sop
-
