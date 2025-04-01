@@ -7,6 +7,10 @@
 * https://github.com/ByteByteGoHq/system-design-101
 * https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
 
+**crack coding intvw**
+* src code : https://github.com/careercup/CtCI-6th-Edition/tree/master/Java
+* res : https://www.crackingthecodinginterview.com/resources.html
+
 ## Tutorials
 * http://www.w3schools.com/
 * https://www.w3schools.com/html/
@@ -21,7 +25,6 @@
 
 ## DSA
 Cheatsheet
-* [crack the coding res](https://www.crackingthecodinginterview.com/resources.html)
 * https://www.bigocheatsheet.com/
 * https://algs4.cs.princeton.edu/cheatsheet/
 * coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
