@@ -1,16 +1,30 @@
+**amazon**
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- [amz whitepapers](https://aws.amazon.com/whitepapers/)
+- https://www.allthingsdistributed.com/2006/11/working_backwards.html
+- https://fibery.io/blog/product-management/amazon-6-pager/
+
+**Masters**
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Fin Formulas index](https://financeformulas.net/index.html)
+
+**books**
+* [crossword](https://www.crossword.in/collections/books)
+* [goodreads](https://www.goodreads.com/)
+* [G books](https://books.google.com/)
+
 **booksearch**
 * book summary good to great
 * amazon books best sellers 2024
 * intitle:index.of?pdf java complete reference
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * amz - amazon services in action - customers also viewed
 
 ## Search
 Google
 * [G Advanced](https://www.google.com/advanced_search)(Use iphone 15 Site: https://www.theverge.com )
-* [G books](https://books.google.com/)
 * [G Scholar](https://scholar.google.com/)
 * [Google shopping](https://shopping.google.com/?pli=1)
 * G Maps : travel , buildings , floor plans
@@ -39,7 +53,6 @@ Google
 * [alt sw](https://alternative.me/)
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
-* https://entdata.co.in/NMMS25T26/RESULT/result.html
 
 ## shortcut keys
 * https://ss64.com/nt/
