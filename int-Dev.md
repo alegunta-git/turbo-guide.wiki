@@ -7,10 +7,6 @@
 * https://github.com/ByteByteGoHq/system-design-101
 * https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
 
-**crack coding intvw**
-* src code : https://github.com/careercup/CtCI-6th-Edition/tree/master/Java
-* res : https://www.crackingthecodinginterview.com/resources.html
-
 ## Tutorials
 * http://www.w3schools.com/
 * https://www.w3schools.com/html/
@@ -19,7 +15,6 @@
 * https://www.w3schools.com/sql/default.asp
 * https://www.w3schools.com/react/default.asp
 * https://www.tutorialspoint.com/
-* https://www.tutorialspoint.com/json/json_quick_guide.htm
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
 
@@ -33,6 +28,10 @@ List of DSA
 * https://en.wikipedia.org/wiki/List_of_data_structures
 * https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
 * 10 algo : https://hbfs.wordpress.com/2008/12/23/the-10-classes-of-algorithms-every-programmer-must-know-about/
+
+**crack coding intvw**
+* src code : https://github.com/careercup/CtCI-6th-Edition/tree/master/Java
+* res : https://www.crackingthecodinginterview.com/resources.html
 
 **Qs**
 * https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
@@ -54,6 +53,7 @@ List of DSA
 
 ## System Design
 **System Design**
+* https://blog.algomaster.io/p/30-system-design-concepts
 * https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2
 * https://dev.to/somadevtoo/top-15-system-design-resources-for-programming-interviews-1m15
 * [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
@@ -100,12 +100,6 @@ blogs
 * https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
-**html code**
-* https://entdata.co.in/NTT_ADM_2024_2025/homresult.html
-```
-* <td width="184" height="45" align="center" bgcolor="#FFFFCC"><font size="2"><a href="N01_G_merged.pdf">A.S.K </a><br></font></td>
-```
-
 ## Int Qs
 gh qs
 * [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
@@ -125,3 +119,10 @@ Dev Qs
 
 R
 * https://www.sanfoundry.com/r-programming-questions-answers-overview/
+
+## CheatSheet
+* html code :  https://entdata.co.in/NTT_ADM_2024_2025/homresult.html
+```
+* <td width="184" height="45" align="center" bgcolor="#FFFFCC"><font size="2"><a href="N01_G_merged.pdf">A.S.K </a><br></font></td>
+```
+* https://webreference.com/
