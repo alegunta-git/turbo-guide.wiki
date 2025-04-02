@@ -20,4 +20,5 @@ Welcome to the turbo-guide wiki!
 **wiki**
 * [new page](https://github.com/alegunta-git/turbo-guide/wiki/_new)
 * [gh table](http://table-magic.guntrip.co.uk/)
+* https://github.com/alegunta-git/turbo-guide
 
