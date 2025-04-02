@@ -1,5 +1,3 @@
-
-
 ## R18 Reading
 * Daily 1 hr rdg ,2-3x revision , yt videos backup
 
@@ -8,11 +6,12 @@ Next
 * mck deck
 * user stories m goat
 * use case alistair  
-* github docs   
 * Notepad++
 * string algo Narasimha 
-* ctc 6e  
 
+Hard
+* ctc 6e  
+* github docs   
 
 **Fin fx**
 - [ ] xls fin fx 
@@ -24,16 +23,9 @@ Next
 - [ ] Rita PMP 
 - [ ] 300 qs 
 
-**PDM**
-- [ ] Decode
-- [ ] Crack PDM
-- [ ] Product Design
-
-**Case Int**
+**Int**
 - [ ] case in point
 - [ ] case wharton
-
-**Devops**
 - [ ] CICD
 
 **R8 P fin**
