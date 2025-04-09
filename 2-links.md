@@ -35,8 +35,12 @@
 - https://fibery.io/blog/product-management/amazon-6-pager/
 
 **Masters**
+* https://philip.greenspun.com/síte-map
+
+**Masters**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+
 
 ## Revision
 **Fx**
@@ -48,6 +52,9 @@
 * [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
 * [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
 * [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+
+**Writing**
+* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
 
 ## Search
 Google
