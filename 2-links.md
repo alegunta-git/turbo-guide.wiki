@@ -1,3 +1,7 @@
+## Reading Backlog
+* Gita
+* The Hundred-Page Language Models Book
+
 ## News
 **Radio**
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
