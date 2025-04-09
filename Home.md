@@ -7,7 +7,6 @@ Welcome to the turbo-guide wiki!
 * sensex this week
 * https://github.com/alegunta-git/turbo-guide
 
-
 **Press release**
 - [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
 - [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
