@@ -1,7 +1,3 @@
-## Reading Backlog
-* Gita
-* The Hundred-Page Language Models Book
-
 ## News
 **Radio**
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
@@ -40,11 +36,8 @@
 
 **Masters**
 * https://philip.greenspun.com/síte-map
-
-**Masters**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-
 
 ## Revision
 **Fx**
@@ -61,13 +54,10 @@
 * https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
 
 ## Search
-Google
 * [G Advanced](https://www.google.com/advanced_search)(Use iphone 15 Site: https://www.theverge.com )
 * [G Scholar](https://scholar.google.com/)
 * [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
 * G Maps : travel , buildings , floor plans
-
-**gpt**
 * [chatgpt](https://chatgpt.com/)
 * https://www.perplexity.ai/
 * reddit , quora , twitter , wikipedia
@@ -78,12 +68,11 @@ Google
 * [naukri](https://www.naukri.com/)
 * [linkedin](https://www.linkedin.com/login)
 * [it jobs](https://www.itjobswatch.co.uk/)
+* [alt sw](https://alternative.me/)
+* [gov voter](https://electoralsearch.eci.gov.in/)
+* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
 **Tools**
 * [csv to column](https://convert.town/comma-separated-list-to-column)
 
-**misc**
-* [alt sw](https://alternative.me/)
-* [gov voter](https://electoralsearch.eci.gov.in/)
-* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
