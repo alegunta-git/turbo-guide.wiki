@@ -18,7 +18,7 @@
 * [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
 
 **dev**
-* travis : https://github.com/moparisthebest
+* https://github.com/moparisthebest
 * https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
 * https://github.com/ryanoasis/dev-interview-study-guide
 
