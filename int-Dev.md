@@ -1,19 +1,6 @@
-## github
-* [gh starred repo](https://github.com/alegunta-git?tab=stars)***
-* [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
-* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
-* https://github.com/karanpratapsingh/system-design
-* https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
-* https://github.com/ByteByteGoHq/system-design-101
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
 
-## Tutorials
+## mooc
 * http://www.w3schools.com/
-* https://www.w3schools.com/html/
-* https://www.w3schools.com/css/default.asp
-* https://www.w3schools.com/js/default.asp
-* https://www.w3schools.com/sql/default.asp
-* https://www.w3schools.com/react/default.asp
 * https://www.tutorialspoint.com/
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
@@ -63,9 +50,6 @@ List of DSA
 * [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
 * [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
 
-qs
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 
 blogs
 * [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
@@ -101,23 +85,18 @@ blogs
 * [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
 ## Int Qs
-gh qs
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-
 Dev Qs
 * https://maxnoy.com/interviews.html
 * http://kundansingh.com/interview/
 * https://planetjai.blogspot.com/2012/04/100-interview-questions-for-software.html
 * https://katemats.com/blog/interview-questions
+* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
+* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 
 **Sql qs**
 * [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
 * [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
 * https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
-
-R
 * https://www.sanfoundry.com/r-programming-questions-answers-overview/
 
 ## CheatSheet
