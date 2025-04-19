@@ -1,107 +1,149 @@
-
-## mooc
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-
 ## DSA
-Cheatsheet
-* https://www.bigocheatsheet.com/
-* https://algs4.cs.princeton.edu/cheatsheet/
-* coding interview cheatsheet : https://youtu.be/3l8FY_L0_ic?si=_DJP-Kr_7Wcei60B
+* Arrays , Strings 
+* Stack , Queue
+* Linked Lists
+* Single Linked List , Double Linked List
+* List Operations : Insertion , Deletion and Traversal
+* Trees : Binary tree 
+  * Binary search tree , Red Black  , AVL 
+  * Tries (prefix-tree searches )
+  * Tree Operations : Insertion , deletion , traversal
+  * Tree Traversal (* memorize inorder , preorder , postorder , level order)
+* Graphs 
+  * Directed / Undirected / Weighted
+  * Traversals - Dijikstra , A* , BFS , DFS ( code recursively and own )
+  * Social network analysis , NW analysis
+* Others
+  * Hash Table ( collision mitigation ) ,  Linked Hash Map
+  * Heap (min ,max)
+* Sorting Algorithms (comparison and non-comparison)
+  * Bubble , Selection ,  Insertion
+  * Merge , Shell , Heapsort , Radix Sort 
+  * Real word examples - explain why this is best choice Algorithms ( Big-o for Insert , Delete , Lookup )
+* Search
+  * Linear , Binary , Interpolation 
+  * Sublist Search , Fibonacci Search
 
-List of DSA
-* https://en.wikipedia.org/wiki/List_of_data_structures
-* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
-* 10 algo : https://hbfs.wordpress.com/2008/12/23/the-10-classes-of-algorithms-every-programmer-must-know-about/
+## Algorithms
 
-**crack coding intvw**
-* src code : https://github.com/careercup/CtCI-6th-Edition/tree/master/Java
-* res : https://www.crackingthecodinginterview.com/resources.html
+**Operating System**
+* Round Robin
+* FCFS
+* Shortest Job First
 
-**Qs**
-* https://www.techiedelight.com/top-100-liked-data-structures-and-algorithm-problems/
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [must do qs](https://www.codingninjas.com/studio/library/must-do-coding-interview-questions-for-product-based-companies)
+**Recommender Systems**
+* Collaborative filtering
+* Content based filtering
+* Matrix factorization 
+* Ranking and learning to rank
 
-**geeks for geeks**
-* [geeks top 10 algo](https://www.google.com/amp/s/www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/amp/)
-* [geeks Top 10 DSA](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/10-most-important-data-structures-for-coding-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16988658261801&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2F10-most-important-data-structures-for-coding-interviews%2F)
-* [Algo interview](https://www-geeksforgeeks-org.cdn.ampproject.org/v/s/www.geeksforgeeks.org/algorithms-for-interviews/amp/?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=16955687995518&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.geeksforgeeks.org%2Falgorithms-for-interviews%2F)
+**Data mining Algorithms**
+* PageRank , Apriori  , Naive Bayes 
+* K-means /  kNN- K Nearest Neighbor 
+* SVM Support Vector machines 
+* Linear Prog (capacity planning) 
+* EM /  C4.5  / CART - Classification and Regression Trees 
+* Gradient boosting algorithm and AdaBoosting algorithm
 
-**Leetcode**
-* [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
-* [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
-* [Top Leetcode Ptrns](https://dev.to/arslan_ah/top-leetcode-patterns-for-faang-coding-interviews-1on4)
-* yt leet code patterns : https://youtu.be/RYT08CaYq6A?si=0OZ-meWDAr4WdsPz
-* yt leetcode 5 hrs : https://youtu.be/lvO88XxNAzs?si=O5_ThoA1yMlREAlp
-* [yt 70 ltc](https://www.youtube.com/watch?v=lvO88XxNAzs&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=6&pp=gAQBiAQB)
+**Machine Learning Algorithms**
+* Linear regression 
+* Logistic regression 
+* Decision tree , classifiers
+* Random forest algorithm
+* Dimensionality reduction algorithms 
+* Unsupervised learning ,  Supervised learning
+* Clustering , euclidean/manhattan/cosine/k-means 
+* hierarchial c , Neural network (ANN)
+* PAC Principal component analysis , Association rules (market basket) 
+* SVM , NLP (Sentiment analysis) , 
+* Streaming , Data compression(huffman) 
 
-## System Design
-**System Design**
-* https://blog.algomaster.io/p/30-system-design-concepts
-* https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2
-* https://dev.to/somadevtoo/top-15-system-design-resources-for-programming-interviews-1m15
-* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
-* [Scaler Articles](https://www.scaler.com/topics/articles/)
-* [Latency numbers](https://gist.github.com/jboner/2841832)
-* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
-* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
-* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+## Dev Skills
+**Dev Essential Skills**
+* Data Structure and Algorithm 
+* OOP Lang ( C++ Java )
+* Web : HTML , CSS , JS 
+* Database (SQL) , Scripting (Python) 
+* Data analysis : R , Python , SQL
+* Text editor (VIM ,NP++) 
+* IDE ( VS Code , IntellijIDEA) 
+* Version Control (Git , github)
+* Jenkins
+* Containers ( Docker and Kubernetes) 
+* Cloud ( AWS , GCP , Azure)
+* Unix(Linux)
+* Networking basics
+* Coding guidelines and Pull Request Review comments 
+* Naming Conventions
+
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End
+  * DB Design , DB Models OLTP , DWBI
+  * Effective Effective SQL Query and Performance Tuning 
+* Integration : Cloud  Native Patterns , EAI
+* Devops patterns
+* SRE Site Reliability Engineering
+* Scalability
+* Cybersecurity
+
+**Sample Projects**
+* Passport automation System
+* Book Bank
+* Online Exam Registration
+* Stock Maintenance System
+* Online course reservation system
+* E-ticketing
+* Software Personnel Management System
+* Credit Card Processing
+* E-book management System.
+* Recruitment system
 
 
-blogs
-* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
-* https://dev.to/somadevtoo/the-software-design-system-design-interview-preparation-roadmap-with-resources-1no0
-* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
+## Dev Interview
+**Dev Interview Topics**
+1. DSA : Whiteboard Coding , O(n) notation
+1. System Design(High Scalability/WhitePapers)
+1. OOAD/GoF/RDBMS
+1. Coding Guidelines 
+1. Pull Request Code review comments 
+* Solve Leetcode problems
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+* Interview Pattern (50 min) , Multiple rounds
+  * Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer ) 
+* Behavioral 
+  * 3 Good , 3 Bad 
+  * What have you learned & what will you try differently next time)
+
+**Top 10 whiteboard challenges**
+* A majority of questions boil down to these. , If you’re not good at all of them, you’re probably not ready for interviews.
+* Depth-first Search ,
+* Breadth-first search
+* Recursion , Memoization (with Recursion) , Backtracking (with Recursion)
+* Binary Search ,  Traversing a Binary Tree , Searching a Binary Search Tree
+* Using a Heap or Priority Queue to keep track of max/min elements
+* Using Hash Table for quick lookups
+
+**Leetcode Top Coding Patterns**
+* Bitwise XOR , Modified Binary Search , Monotonic Stack ,
+* Two Pointers , Fast & Slow Pointers , 
+* Merge Intervals , Sliding Window
+* Top 'K' Elements , K-way Merge
+* Island (Matrix Traversal) ,  In-place Reversal LL 
+* Two Heaps , Subsets , Trie 
+* Tree Breadth First Search , Tree Depth First Search 
+* Topological Sort ,  Cyclic Sort
+* Backtracking ,  0/1 Knapsack (DP)
 
 
-## Int prep
-**Handbook**
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
 
-**blogs**
-* https://fpcastle.com/2021/10/03/coding-interviews.html
-* [Answer Tech Qs](https://www.dice.com/career-advice/answer-technical-interview-question)
-* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
-* [Interview prep](https://hackernoon.com/how-not-to-succeed-in-your-45-minute-coding-interview-2eebd46bd6ec)
-* [Reddit links](https://www.reddit.com/r/e/comments/2lzc4h/big_collection_of_interview_preparation_links/?rdt=58725)
 
-**Courses**
-* [G Intvw](https://www.educative.io/blog/google-coding-interview)
-* [Courses](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.p3wx5d6ii3r8)
-* [zhia course design](https://docs.google.com/document/d/1PeK69h4H82rwKjhactiE_sAIorCcZgXgXTY7k-nXpnE/edit#heading=h.90hg31r85qlt)
-* [DSA Course](https://docs.google.com/spreadsheets/d/1O_qwBKEESxXos-4auFjiU56RemuF2Fic--Mm7ABPvHA/edit#gid=0)
-* https://docs.google.com/document/d/1PUDQ_LD95iYp8YLDB1yeiUvs7LWlgca-5e9zQ8I1cE8/edit
-* prep : https://dev.to/somadevtoo/10-must-read-data-structures-and-algorithms-books-for-developers-39f1
-* https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
-* https://www.analyticsinsight.net/amp/story/tech-news/top-10-books-to-learn-data-structures-and-algorithms
-* https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
-* [Splunk Style guide](https://docs.splunk.com/Documentation/StyleGuide/current/StyleGuide/Howtouse)
 
-## Int Qs
-Dev Qs
-* https://maxnoy.com/interviews.html
-* http://kundansingh.com/interview/
-* https://planetjai.blogspot.com/2012/04/100-interview-questions-for-software.html
-* https://katemats.com/blog/interview-questions
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
 
-**Sql qs**
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-* https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
-* https://www.sanfoundry.com/r-programming-questions-answers-overview/
 
-## CheatSheet
-* html code :  https://entdata.co.in/NTT_ADM_2024_2025/homresult.html
-```
-* <td width="184" height="45" align="center" bgcolor="#FFFFCC"><font size="2"><a href="N01_G_merged.pdf">A.S.K </a><br></font></td>
-```
-* https://webreference.com/
+
+
