@@ -22,4 +22,22 @@ Welcome to the turbo-guide wiki!
 * New issue : https://github.com/alegunta-git/turbo-guide/issues/new
 * [csv to column](https://convert.town/comma-separated-list-to-column)
 
+**Market Information**
+- sensex today 
+- sensex this week
+- m/e sensex change % , Check for +-3% dips
+- gold price today 
+- silver price today
+- Brent Oil
+- Inflation rate this month
+- Last 10 years inflation rate
+
+**Finance**
+- Home loan Interest rates , 
+- Car loan interest rates , 
+- Personal Loan interest rates
+- Old Regime 
+- New Regime
+- Large cap , Flexicap , multicap , Midcap , Smallcap
+- Dividend stock
 
