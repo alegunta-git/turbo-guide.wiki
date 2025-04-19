@@ -1,3 +1,39 @@
+## Agile
+**Agile Qs**
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
+
+**Questions**
+* What are the different types of agile methodologies that you have used and know about?
+* What are the core components of Scrum that you think are most valuable and what things do you feel are not so valuable?
+* How would you describe the most effective standup?
+* What are the best methods of sizing during a planning meeting
+* What kind of preparation is necessary before you start a sprint planning meeting?
+* How would you decide your sprint length?
+* How do you calculate velocity? And how important is this? Where does calculating velocity not make sense?
+* Have you ever used Kanban? Describe the situation where kanban makes sense and what are its advantages?
+* Differentiate between cycle time vs Lead time?
+* What are the key components of having a successful Agile team?
+* Difference between a burn-up and a burndown chart?
+* Various Agile tools you have used?
+* How would you describe a spike in scrum?
+* Why is CI, CD important?
+* What is your take on documentation within a Scrum team?
+* How do you manage dependencies within an agile development team?
+* What is your take on the SAFe framework?
+* What is your take on MVP?
+* When does a scrum team fail and why?
+* What are the primary advantages of using Scrum?
+* Common problems of estimation during a planning session.
+* How do you split large epic stories? Give an example.
+* have you ever moved a Team to start using agile? If so describe the experience and the hurdles you faced.
+* How do you prioritize when you groom your backlog or Take stories into your sprint?
+
+
+
 ## OOAD
 * Design an ATM 
 * Design Blackjack and a Deck of Cards 
@@ -16,6 +52,8 @@
 * Design Amazon - Online Shopping System 
 * Design Facebook - a social network
 
+
+## System Design Interview Questions
 **Steps on Tackling a System Design Interview**
 * Ask as many questions as possible to get a clear understanding of the requirements.
 * Write them down the main use cases on the whiteboard.
@@ -28,7 +66,7 @@
 * Detailing what kind of cache you would use and where.
 * Talk about scaling, Redundancy, DR.
 
-## System Design Interview Questions
+**Qs System Design**
 * Designing an elevator system
 * Design a Parking lot system
 * Shopping cart – How do you store this information when you use multiple servers that are load balanced.
@@ -121,6 +159,28 @@
 * Logging Service ( High throughput , Low latency , Easily Searchable)
 * Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 * Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization) 
+
+## CSM Exam Prep
+Safe
+* https://umarani.com/how-pass-leading-safe-40-exam)
+
+aws
+* https://dev.to/aws-builders/how-i-passed-both-aws-professional-exams-in-6-months-tips-on-how-you-can-too-32em
+
+**CSM** 
+* https://scrumtrainingseries.com/
+* https://mlapshin.com/index.php/scrum-quizzes/sm-learning-mode/
+* https://www.scrum.org/pathway/scrum-master/developing-and-delivering-products-professionally/technical-debt
+* [PSM1](https://www.scrum.org/forum/scrum-forum/7198/passes-psm1-938-first-attempt-experience-share-tips)
+
+**CSPO**
+* https://www.scrum.org/pathway/product-owner-learning-path
+* https://training-course-material.com/training/Scrum_Product_Owner
+* http://aqqurite.se/material-from-certified-scrum-product-owner-training
+* https://www.scrum.org/forum/scrum-forum/6745/pspo-i-study-materials-help-needed)
+* https://www.andycleff.com/2021/10/resources-for-product-owners/
+* https://qaiglobalinstitute.com/product/certified-scrum-product-owner-cspo-live-virtual-training-online/
+* https://scrumcrazy.wordpress.com/2018/09/22/scrumcrazy-com-is-moving/
 
 
 
