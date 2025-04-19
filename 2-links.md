@@ -41,6 +41,7 @@
 * [G Scholar](https://scholar.google.com/)
 * [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
 * G Maps : travel , buildings , floor plans
+* https://gdoc.io/checklist-templates/new-hire-checklist-free-google-docs-template/
 
 **gpt**
 * [chatgpt](https://chatgpt.com/)
