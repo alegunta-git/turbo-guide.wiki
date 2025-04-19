@@ -57,4 +57,6 @@
 * [gov voter](https://electoralsearch.eci.gov.in/)
 * [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)
 
-
+**tools**
+* https://speechify.com/voice-cloning/?srsltid=AfmBOopLU-GT2YxzqOuoGJak8RmLIDkFm3HTWM7ITOFR9vyniHM3nbjm
+* https://www.howtogeek.com/customize-finder-on-your-mac-for-a-more-productive-experience/
