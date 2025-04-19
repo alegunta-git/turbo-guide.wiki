@@ -15,6 +15,12 @@ Welcome to the turbo-guide wiki!
 - [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
 - [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
 
+**mooc**
+* http://www.w3schools.com/
+* https://www.tutorialspoint.com/
+* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+
 
 **git tools**
 * [gh table](http://table-magic.guntrip.co.uk/)
