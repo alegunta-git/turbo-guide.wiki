@@ -10,6 +10,7 @@ Welcome to the turbo-guide wiki!
 * [G Finance](https://www.google.com/finance/?hl=en)
 * [The Indian Express](https://indianexpress.com/)
 * [IE explained](https://indianexpress.com/section/explained/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
 
 **Press release**
 - [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
