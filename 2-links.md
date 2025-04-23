@@ -1,7 +1,4 @@
 ## Read
-**philip**
-* https://philip.greenspun.com/síte-map
-
 **zerodha**
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
@@ -12,12 +9,6 @@
 * https://www.geeksforgeeks.org/100-days-of-code-a-complete-guide-for-beginners-and-experienced/
 * https://www.geeksforgeeks.org/top-50-searching-coding-problems-for-interviews/
 
-**amz**
-- [amz whitepapers](https://aws.amazon.com/whitepapers/)
-- [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-- https://www.allthingsdistributed.com/2006/11/working_backwards.html
-- https://fibery.io/blog/product-management/amazon-6-pager/
-* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
 
 **Shortcut keys**
 * [Fin Formulas index](https://financeformulas.net/index.html)
