@@ -22,23 +22,17 @@
 |        |        | PMP guide       |
 |        |        | Rita PMP        |
 
-**Done**
-| Date                | Topic                 |
-|---------------------|-----------------------|
-|                     | **UPSC**              |
-| Jan 30-31 , Feb 1-3 | Master Ans writing    |
-| Feb 1-2             | upsc interview prep   |
-| Feb 3               | committe report       |
-| Feb 4-7             | kindle pyqs           |
-|                     | **Consultant**        |
-| Apr 1-2             | Minto Pyramid         |
-| Apr 6               | xls winston           |
-|                     | **Dev Ivw**           |
-| Feb 2-6             | DSA hubbard           |
-| Apr 9               | String algo Narasimha |
-| Apr 10-19           | crack coding int 6e   |
-
 ## Reading Log
+**Jan**
+* W1-3 : etw articles
+* 30-31 :Master Ans writing 
+
+**Feb**
+* 1-2 :  upsc interview prep 
+* 2-6 : DSA Hubbard
+* 3 :  committe report   
+* 4-7 : kindle pyqs 
+
 **March**
 * 7 neet , ui ptrns
 * 16 yt db 13v
@@ -54,16 +48,14 @@
 
 **April**
 * 1 html , json , minto , pdm , yt json , misc
+* 1-2: Minto Pyramid
 * 2 vb ms press
 * 5 ctc 200p
-* 6 xls fin mdlg , ctc 
+* 6 xls fin mdlg , ctc , xls winston
 * 7 xls fin dummies , fin mdlg 
 * 8 rvw pm qs 
 * 9 str algo 2h , art unix prog 
 * 10 101 pm pbm
-* 10-19 ctc 6e
+* 10-19 crack coding int 6e 
 * 22 devdutt ptnk bks 
 * 23 rvsn lifehack 
-
-
-
