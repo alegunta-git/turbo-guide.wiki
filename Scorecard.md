@@ -1,6 +1,3 @@
-**add sensex m/e**
-* tbd
-
 **wish list**
 * Gita
 * The Hundred-Page Language Models Book
