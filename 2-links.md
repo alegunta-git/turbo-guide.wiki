@@ -79,6 +79,7 @@ Sites
 * https://speechify.com/voice-cloning/?srsltid=AfmBOopLU-GT2YxzqOuoGJak8RmLIDkFm3HTWM7ITOFR9vyniHM3nbjm
 * https://www.howtogeek.com/customize-finder-on-your-mac-for-a-more-productive-experience/
 * https://gdoc.io/checklist-templates/new-hire-checklist-free-google-docs-template/
+* https://github.com/dotproject/dotProject/wiki/Module-Development
 
 ## Data
 **Finance**
