@@ -59,3 +59,20 @@
 * 10-19 crack coding int 6e 
 * 22 devdutt ptnk bks 
 * 23 rvsn lifehack 
+
+## yoy rdg
+|     | 2024             | 2025       |
+|-----|------------------|------------|
+| Jan | sd1 , dsa        | etw , upsc |
+| Feb | sd2              | dsa , r18  |
+| Mar | upsc             |            |
+| Apr | upsc             | dsa        |
+| May | Sb gd1           |            |
+| Jun | Sb gd2           |            |
+| Jul |                  |            |
+| Aug | K bsa            |            |
+| Sep | k misc , polity  |            |
+| Oct |                  |            |
+| Nov |                  |            |
+| Dec | etw , pfin in    |            |
+
