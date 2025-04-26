@@ -46,6 +46,7 @@
 * 23 rvsn lifehack 
 * 24 py for data management
 * 25 yt upsc topper pdf , yt chrome , yt browser, yt internet basics
+* APA Format 6e , APA yt 
 * 26 
 
 ## R1-8 reading
