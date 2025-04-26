@@ -2,16 +2,6 @@
 * [Amz IND](https://www.amazon.in/)
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 
-## online news
-Indian express
-* [The Indian Express](https://indianexpress.com/)
-* [IE explained](https://indianexpress.com/section/explained/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-
-AMZ Press Release
-- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-- https://blog.google/intl/en-in/
-
 ## Read
 **mit python trg**
 * https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
@@ -81,15 +71,5 @@ Sites
 * https://gdoc.io/checklist-templates/new-hire-checklist-free-google-docs-template/
 * https://github.com/dotproject/dotProject/wiki/Module-Development
 
-## Data
-**Finance**
-- Inflation rate this month
-- Last 10 years inflation rate
-- Large cap , Flexicap , multicap , Midcap , Smallcap
-- Dividend stock
-- Home loan Interest rates , 
-- Car loan interest rates , 
-- Personal Loan interest rates
-- Tax : Old Regime , New Regime
 
 
