@@ -24,3 +24,14 @@ Welcome to the turbo-guide wiki!
 - gold price today 
 - silver price today
 - Brent Oil
+
+**Finance**
+- Inflation rate this month
+- Last 10 years inflation rate
+- Large cap , Flexicap , multicap , Midcap , Smallcap
+- Dividend stock
+- Home loan Interest rates , 
+- Car loan interest rates , 
+- Personal Loan interest rates
+- Tax : Old Regime , New Regime
+
