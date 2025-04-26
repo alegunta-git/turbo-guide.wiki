@@ -4,6 +4,8 @@
 * India’s Fight Against Anemia : https://pib.gov.in/PressReleasePage.aspx?PRID=2122623
 * Trainee ias officer : https://pib.gov.in/PressReleasePage.aspx?PRID=2123043
 * CHGS change of id card  sop : https://pib.gov.in/PressReleasePage.aspx?PRID=2123696
+* India’s Record Cargo Movement on Inland Waterways : https://pib.gov.in/PressReleasePage.aspx?PRID=2124061
+* telecom sector perf : https://pib.gov.in/PressReleasePage.aspx?PRID=2124056
 
 
 ## Investment
