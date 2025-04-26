@@ -1,21 +1,7 @@
-## R1-8 reading
-**In Progress**
-| Status | Date   | Topic           |
-|--------|--------|-----------------|
-|        |        | **P Finance**   |
-|        |        | NISM 1          |
-|        |        | NISM 2          |
-|        |        | TVM Problem set |
-|        |        | YT case study   |
-|        |        | **Case Invw**   |
-|        |        | Case in point   |
-|        |        | Wharton         |
-|        |        | mck case study  |
-|        |        | **PM Invw**     |
-| Done   | Apr 11 | Dev Mgr qs      |
-|        |        | pm 300 qs       |
-|        |        | PMP guide       |
-|        |        | Rita PMP        |
+## yt homework
+* ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1-qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
+* g sheets : https://youtube.com/playlist?list=PL0ydrIIRidUJ-cnjJQzvKBAwhCa0rOubz&si=cUg3MSNSsPeEgQYc
+
 
 ## wish list
 * Gita
@@ -61,6 +47,25 @@
 * 24 py for data management
 * 25 yt upsc topper pdf , yt chrome , yt browser, yt internet basics
 * 26 
+
+## R1-8 reading
+**In Progress**
+| Status | Date   | Topic           |
+|--------|--------|-----------------|
+|        |        | **P Finance**   |
+|        |        | NISM 1          |
+|        |        | NISM 2          |
+|        |        | TVM Problem set |
+|        |        | YT case study   |
+|        |        | **Case Invw**   |
+|        |        | Case in point   |
+|        |        | Wharton         |
+|        |        | mck case study  |
+|        |        | **PM Invw**     |
+| Done   | Apr 11 | Dev Mgr qs      |
+|        |        | pm 300 qs       |
+|        |        | PMP guide       |
+|        |        | Rita PMP        |
 
 
 ## yoy rdg
