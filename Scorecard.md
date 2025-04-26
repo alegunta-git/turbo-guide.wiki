@@ -1,7 +1,3 @@
-**wish list**
-* Gita
-* The Hundred-Page Language Models Book
-
 ## R1-8 reading
 **In Progress**
 | Status | Date   | Topic           |
@@ -16,11 +12,14 @@
 |        |        | Wharton         |
 |        |        | mck case study  |
 |        |        | **PM Invw**     |
-| Done   | Apr 10 | 101 pm problem  |
 | Done   | Apr 11 | Dev Mgr qs      |
 |        |        | pm 300 qs       |
 |        |        | PMP guide       |
 |        |        | Rita PMP        |
+
+## wish list
+* Gita
+* The Hundred-Page Language Models Book
 
 ## Reading Log
 **Jan**
@@ -55,10 +54,14 @@
 * 7 xls fin dummies , fin mdlg 
 * 8 rvw pm qs 
 * 9 str algo 2h , art unix prog 
-* 10 101 pm pbm
-* 10-19 crack coding int 6e 
+* 10 101 **pm problem**
+* 10-19 **crack coding int 6e **
 * 22 devdutt ptnk bks 
 * 23 rvsn lifehack 
+* 24 py for data management
+* 25 yt upsc topper pdf , yt chrome , yt browser, yt internet basics
+* 26 
+
 
 ## yoy rdg
 |     | 2024             | 2025       |
