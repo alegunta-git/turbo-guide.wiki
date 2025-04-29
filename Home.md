@@ -9,6 +9,11 @@ Welcome to the turbo-guide wiki!
 * [gh table](http://table-magic.guntrip.co.uk/)
 * New issue : https://github.com/alegunta-git/turbo-guide/issues/new
 
+**eow**
+- fin xls 
+- reading backlog for week 
+- task backlog for week
+- ofc tasks , okr 
 
 **Market Information**
 - sensex today 
