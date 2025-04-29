@@ -5,6 +5,10 @@ Welcome to the turbo-guide wiki!
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * [Mausam](https://mausam.imd.gov.in)
 
+**git tools**
+* [gh table](http://table-magic.guntrip.co.uk/)
+* New issue : https://github.com/alegunta-git/turbo-guide/issues/new
+
 
 **Market Information**
 - sensex today 
