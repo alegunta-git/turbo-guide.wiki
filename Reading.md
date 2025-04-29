@@ -2,7 +2,6 @@
 * ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1-qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
 * g sheets : https://youtube.com/playlist?list=PL0ydrIIRidUJ-cnjJQzvKBAwhCa0rOubz&si=cUg3MSNSsPeEgQYc
 
-
 ## wish list
 * Gita
 * The Hundred-Page Language Models Book
