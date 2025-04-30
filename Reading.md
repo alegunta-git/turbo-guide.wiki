@@ -14,6 +14,11 @@ PM intvw
 * PMP guide
 * Rita PMP
 
+Wish list
+* Gita
+* 100p Lang model 
+
+
 ## Reading Log
 **Jan**
 * W1-3 : etw articles
