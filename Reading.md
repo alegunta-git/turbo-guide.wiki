@@ -23,13 +23,14 @@ Wish list
 * ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1-qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
 * g sheets : https://youtube.com/playlist?list=PL0ydrIIRidUJ-cnjJQzvKBAwhCa0rOubz&si=cUg3MSNSsPeEgQYc
 
-## mooc
-* https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
-
 ## DSA
+* https://leetcode.com/studyplan/top-interview-150/
 * https://www.geeksforgeeks.org/top-100-data-structure-and-algorithms-dsa-interview-questions-topic-wise/
 * https://www.geeksforgeeks.org/100-days-of-code-a-complete-guide-for-beginners-and-experienced/
 * https://www.geeksforgeeks.org/top-50-searching-coding-problems-for-interviews/
+
+## mooc
+* https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
 
 ## Fin reading
 * [Fin Formulas index](https://financeformulas.net/index.html)
