@@ -162,6 +162,11 @@
 - Jail Service.
 - Service of Engineers.
     
-
+## IAS Officers
+* TN Seshan : Bought Reforms in Indian Election Commission and SOP for elections
+* Saurabh Gaur : edu(cloud based tech ans scripts evaluation , engage Byju for 8-10 class ) 
+* Ashok Kemka : Enquiry of key cases , most transferrred
+* Divya Mittal : 9m get water UP Village 
+* Toppers tips : Abhinash mishra , bhavesh mishra (Quora) 
 
 
