@@ -1,5 +1,8 @@
-## Skills
-**skills**
+pdm book
+* use Freemind2, which is an open source mind map drawing software.
+* (*.mm) on GitHub here : https://github.com/shaileshbhat/PM-Mind-Maps
+
+## PDM HO Skills
 * Amazon Press Release 
 * Amazon FAQ 
 * Product Roadmap (gi) 
