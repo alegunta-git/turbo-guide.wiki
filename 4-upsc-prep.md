@@ -1,12 +1,13 @@
 ## Reference
+**Toppers Answers**
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+
 **the hindu analysis**
 * [TH nov 2024](https://www.youtube.com/watch?v=HwR-QhY7-k8&list=PLmMyXRtEtJEYsYjrggO7h4rFKvQB9Tmq&index=3&pp=gAQBiAQB)
 * [TH Jan 2025](https://www.youtube.com/watch?v=XWv6afUPVtI&list=PLmMyXRtEtJEYsYjrggO7h4rFKvQB9Tmq&index=4&pp=gAQBiAQB)
 
+**Magazine**
 * [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
-
-**Toppers Answers**
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
 
 ## How to read The Hindu newspaper
