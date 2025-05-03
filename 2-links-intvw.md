@@ -1,3 +1,9 @@
+## yt homework
+* ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1-qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
+* g sheets : https://youtube.com/playlist?list=PL0ydrIIRidUJ-cnjJQzvKBAwhCa0rOubz&si=cUg3MSNSsPeEgQYc
+* https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
+
+
 ## PMP Exam
 * [PMP formulas](https://www.whizlabs.com/blog/pmp-formulas-for-pmp-certification-exam/)
 * [WBS](https://www.brighthubpm.com/project-planning/2940-tips-for-building-a-work-breakdown-structure/)
