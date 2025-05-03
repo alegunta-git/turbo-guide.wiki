@@ -9,6 +9,7 @@
 * [get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
 * [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
 * [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
+* https://www.xda-developers.com/reasons-finally-uninstalling-notion-what-replacing-it-with/
 
 **Evernote**
 * [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
