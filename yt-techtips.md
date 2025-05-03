@@ -6,6 +6,11 @@ Apple things
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 
+**YT SME**
+* Jeff Su :  https://www.youtube.com/@JeffSu/playlists
+* Tiago Forte : https://www.youtube.com/@TiagoForte/playlists
+* Trevor Shipp : https://www.youtube.com/@TrevorShipp/playlists
+
 Tips
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
