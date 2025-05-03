@@ -22,6 +22,22 @@ Welcome to the turbo-guide wiki!
 * [IE explained](https://indianexpress.com/section/explained/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 
+## R1-8 reading
+P Finance
+* NISM 1
+* NISM 2
+* TVM Problem set
+* YT case study
+
+Case Invw
+* Case in point
+* Wharton
+* mck case study
+
+PM intvw
+* PMP guide
+* Rita PMP
+
 ## Data 
 **eow**
 - fin xls 
