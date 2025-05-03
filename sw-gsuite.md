@@ -1,3 +1,10 @@
+**Shortcut keys**
+* https://ss64.com/nt/
+* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
+* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+
 ## help docs 
 * [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
 * [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
