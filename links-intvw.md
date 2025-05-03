@@ -10,6 +10,17 @@
 * [Amazon interview](https://helloacm.com/how-to-prepare-for-an-amazon-interview-my-amazon-interview-experience/)
 * [amz tpm](https://www.youtube.com/watch?v=8EOWgSsk3yM&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=4&pp=gAQBiAQB)
 
+## DSA
+**leetcode**
+* https://leetcode.com/studyplan/top-interview-150/
+
+**geeksforgeeks**
+* https://www.geeksforgeeks.org/top-100-data-structure-and-algorithms-dsa-interview-questions-topic-wise/
+* https://www.geeksforgeeks.org/100-days-of-code-a-complete-guide-for-beginners-and-experienced/
+* https://www.geeksforgeeks.org/top-50-searching-coding-problems-for-interviews/
+
+
+
 ## Scrum Certification 
 **CSM** 
 * https://umarani.com/how-pass-leading-safe-40-exam)
