@@ -9,6 +9,19 @@ Welcome to the turbo-guide wiki!
 * [gh table](http://table-magic.guntrip.co.uk/)
 * New issue : https://github.com/alegunta-git/turbo-guide/issues/new
 
+## Press release
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- https://blog.google/intl/en-in/
+
+## News
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
+* [The Indian Express](https://indianexpress.com/)
+* [IE explained](https://indianexpress.com/section/explained/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+
 **eow**
 - fin xls 
 - reading backlog for week 
@@ -32,6 +45,4 @@ Welcome to the turbo-guide wiki!
 - Car loan interest rates , 
 - Personal Loan interest rates
 - Tax : Old Regime , New Regime
-
-
 
