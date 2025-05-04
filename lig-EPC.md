@@ -54,3 +54,24 @@ Others
 * [OMed](https://www.youtube.com/watch?v=MLmLr0KW3f0&list=PLmMyXRtEtJEbk1k9YhlP1QfnGJ2AhLK_-&index=11)
 * [yt dandelion med](https://youtu.be/s-Xpa5UZAZs?si=fAjvDKb5A6MOtQ-a)
 
+
+
+###  List of Doctor
+- General physician 
+- Endocrinology 
+- Dentist 
+- Orthopedic 
+  - Back , Neck , Joint Pain , Osteoarthritis , Bone fractures  
+  - Carpal Tunnel Syndrome , Gout ,  
+  - Sciatica , Frozen Shoulder , Cervical Spondylosis  
+- ENT 
+- Eye Specialist 
+- Gynecology 
+- Pediatrics 
+- Gastroentrologist
+- Urologist 
+- Pulmonologist 
+- Cardiologist  
+- Radiology
+- Neuro (Anxiety , Stress , Depression ) 
+
