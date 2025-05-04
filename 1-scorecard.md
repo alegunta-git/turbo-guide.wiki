@@ -48,11 +48,11 @@ PM intvw
 * 8 rvw pm qs 
 * 9 str algo 2h , art unix prog 
 * 10 101 **pm problem**
-* 10-19 **crack coding int 6e **
+* 10-19 **crack coding int 6e**
 * 22 devdutt ptnk bks 
 * 23 rvsn lifehack 
 * 24 py for data management
-* 25 yt upsc topper pdf , yt chrome , yt browser, yt internet basics , APA Format 6e , APA yt 
+* 25 yt upsc topper ,chrome , browser, internet basics , APA Format 6e , APA yt 
 * 26 TBD
 * 27 40p leetcode 
 * 28 qr k art of mgmt , pdm 
@@ -61,7 +61,6 @@ PM intvw
 
 **May*
 * 03 : 
-
 
 ## Wiki and gd cleanup
 * **April**
@@ -74,4 +73,14 @@ PM intvw
 * 02-may : links misc , list books , quotes , yt tec tips  , sw apps , lig , ms ofc suite
 * 03-may : Gd sb fin , Blsd t , Sb temp , Mv dsa to wiki  , Sb svc  , dvc , bills  , fin
 * 04-may : Fin old data , Svc epc log
+
+## Movies
+April
+* 25 : bullet train 
+* 26 : kushi
+
+May
+* 1 : hindi mv , jamnapaar
+* 2 : jamnapaar 
+* 3 : hidden figures
 
