@@ -157,6 +157,15 @@ Patterns
 |                 | Modal Window , Palette window                                                        |
 | Others          | File viewer , Layout manager ,  Look and feel , Mouse over , WIMP                    |
 
+**Developing User Interfaces for Microsoft Windows-Microsoft Press (1999)**
+- The Windows Interface Guidelines for Software Design
+- Microsoft Manual of Style for Technical Publications
+- About Face: The Essentials of User Interface Design
+- Donald A. Norman's The Design of Everyday Things
+- Macintosh Human Interface Guidelines
+- Easy to learn , configurability , beginning vs advanced users ,Information at Your Fingertips.
+- Users Perform Tasks, Not Features
+
 
 ### eCommerce Site UI Controls
 * About page , Accepted payment methods , 
