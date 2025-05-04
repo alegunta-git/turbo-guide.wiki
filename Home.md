@@ -30,22 +30,25 @@ Welcome to the turbo-guide wiki!
 - ofc tasks , okr 
 
 **Market Information**
-- sensex today 
-- sensex this week
+- sensex today , sensex this week
 - m/e sensex change % , Check for +-3% dips
-- gold price today 
-- silver price today
+- gold price today , silver price today
 - Brent Oil
+- us dollar
 
 **Finance**
 - Inflation rate this month
 - Last 10 years inflation rate
 - Large cap , Flexicap , multicap , Midcap , Smallcap
 - Dividend stock
-- Home loan Interest rates , 
-- Car loan interest rates , 
-- Personal Loan interest rates
+- Interest rates : Home loan , car loan , Personal Loan 
+- Interest Rate trend
 - Tax : Old Regime , New Regime
 
-
+**Calculator**
+- Stock Screener , 
+- SIP Calculator , EMI Calculator ,
+- PPF calc, RD and FD Calculator
+- Income Tax Calculator
+- IFSC Code Search
 
