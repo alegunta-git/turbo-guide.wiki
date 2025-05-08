@@ -1,4 +1,5 @@
-# Quotes
+## Quotes
+* **Get perfect later. Fail forward fast. Think big, start small. Start now**
 * Leverage : Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.
   - Leverage OPM Other People Money/OPEnergy/OPK (Other People Knowledge Nothing New Its already solved) 
   - Newton :"If I have seen further, it is by standing on the shoulders of giants."
