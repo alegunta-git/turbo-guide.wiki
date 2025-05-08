@@ -43,3 +43,12 @@
 * [yt wear dhoti](https://www.youtube.com/watch?v=6Q_HzOlp8eM)
 * Ratha saptami (3 wk pongal , Bath : 7 leaves , offer milk and rice to Sun God ) , 108 asthotram
 * Danam : Sankranti , Mouni amavasya ( Rice , Pesara p , Kandi P , Bellam , Wt in Kg | Bag h/o | Tamala paku vakka cash g pranam ) (Oil , Donne)
+
+## Mantras
+* 40-verse hymn Hanuman Chalisa for strength and courage and give strength to face any problems and obstacles.
+* Gayatri Mantra - For mental peace and clarity 
+* Mahamrityunjaya mantra - For good health and life 
+* Kanakdhara stotram : For wealth and prosperity in life
+* Kaalbhairav Ashtakam : for spiritual growth 
+
+
