@@ -1,63 +1,15 @@
-## Reference
-**Toppers Answers**
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-
-
-**Magazine**
-* [better india](https://www.thebetterindia.com/topics/civil-service/?_gl=1*1u7mbwj*_ga*YW1wLTdHYWVTZlI0eHZiRTd0QUU3RzdBbUpneTItZFcxZlhPWnhqZkVPTUVSTWRJRDBhOVBLMk4taTdVWjNUYTdDQVI.*_ga_DV4F4CDLZQ*MTcwNjk1MjQ2Mi4xLjEuMTcwNjk1MjQ2My4wLjAuMA..)
-
-
-## How to read The Hindu newspaper
-**Key Sections of NP**
-| Page #           | Topic                                                     | Notes                |
-|------------------|-----------------------------------------------------------|----------------------|
-| Page 1           | The Headlines of the day                                  | one read recommended |
-| Pages 2-5        | Regional news                                             | can be skipped       |
-| Pages 6-8        | State News                                                | can be skipped       |
-| Page 9           | National News                                             | Important            |
-| Page 10          | **Editorial Page**                                        | most Important       |
-| Page 11          | **Op-Ed page**                                            | most Important       |
-| Pages 12-13      | News in general                                           | one read recommended |
-| Page 14          | World affairs                                             | one read recommended |
-| Pages 15-16      | trends, growth params , fiscal policies, socio eco issues | Important            |
-| Page 17 and rest | Sports etc.                                               | can be skipped       |
-
-**Waht to Read**
-* events , facts , issues - views/oped , 2.5hrs to 45 min , 
-* **Know what is and what is NOT important , waste of time to study out of syllabus topics**
-* **mark essential topics** , Understand the developments instead of memorizing
-* First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus. 
-* Don't focus on political news, remarks, local politics, sports , entertainment, d, awards etc related news. 
-
-**Focus on following NP Themes**
-* Gov policies and schemes ( administrator/policy maker)
-  * knowledge on current and past schemes
-  * their features, weaknesses, strengths, performances etc.
-  * background of a scheme as well and the context in which it is released,
-  * (poverty alleviation scheme ,wage employment must be understood)
-* Gov Dept	
-  * Women and Child Development, Social Justice, Education, Health and Family Welfare
-* Environment	
-  * Forest and Climate Change, Disaster Management,
-* Economics
-  * Monetary policy, bank rates , inflation, unemployment
-* Science and Technology	
-  * challenges we are facing are dealt with by these departments
-* Supreme Court and high court verdict	
-  * constitution, const amendment, judiciary,
-  * rights and duties of citizens,
-  * history of revolutionary judgments
-  * keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important
-* Int Relations and Int news	
-  * India-US relations, changes or events , 
-  * Note global event , coup in a country, MNC major decision
-
-
-**Tips Read The hindu NP**
-* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
-* https://iasabhiyan.in/33122-2/
-* https://compass.rauias.com/blog/how-read-the-hindu-newspaper-upsc/
-* https://iasbaba.com/how-to-read-the-hindu/
+## Prep Tips
+* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
+* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
+* [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
+* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
+* Notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
+* use gdocs for CA : https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv
+* cp content g keep : https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB
+* yt Niveditha : https://www.youtube.com/@nivedithashetty_upsc/videos
 
 **upsc prep tips**
 * Know Syllabus(80%) : Memorize syllabus
@@ -113,30 +65,17 @@
   * Read core books , track reading in  wiki list (daily tracker)
   * Download yt marathon videos , view 1.5x , yt recos,
 
-## Syllabus
-**Syllabus**
-* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
-* GS1 : Indian society , Geography India , Geography World
-* GS2 : Constitution ,Polity  , Governance ,  Social Justice , International relations
-* GS3 : Indian economy , Disaster Management  , Internal security
-* GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
-* GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
-* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
-
-Prep Plans
-* https://www.upscprep.com/plans/
-
-**previous year qs**
+## PYQ
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
-**List of Books**
+## Reference
+* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* https://www.upscprep.com/plans/
+* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
+* [yt studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
+* [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
 * [git upsc](https://github.com/utsingh/upsc)
-* [clear ias books](https://www.clearias.com/ias-books/)
-* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
-* [upsc med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
-* [IAS Study Material](https://www.clearias.com/ias-study-materials/)
-* [unacademy upsc cse](https://unacademy.com/goal/upsc-civil-services-examination-ias-preparation/KSCGY#about-exam)
-* [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
 
 
 **Toppers Notes**
@@ -146,38 +85,12 @@ Prep Plans
 * [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
 
 
-**Topppers blogs**
-* https://abhijeetsinhaupsc.wordpress.com/2018/06/01/making-notes
-* https://anudeepdurishetty.in/category/essay/
-* https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan/
-* https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan-2/
-* https://abhijeetsinhaupsc.wordpress.com/2018/05/21/economics-strategy/
-* https://anubhokar.wordpress.com/2018/06/06/sociology-strategy-anu-kumari/
-* https://englishagastya.home.blog/interview-daf/
-
-
-## Prep Tips
-* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
-* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
-* [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
-* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
-* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
-* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
-* [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
-* Notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
-* use gdocs for CA : https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv
-* cp content g keep : https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB
-* yt Niveditha : https://www.youtube.com/@nivedithashetty_upsc/videos
-* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [yt studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
-* [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
-
-## Links 
 **Current Affairs**
 * [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
 * [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
 * [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
+
 
 Reports
 * [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
@@ -195,7 +108,6 @@ Reports
 * [ARC reports*](https://darpg.gov.in/arc-reports)
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 
-
 **Geography**
 * [asia maps](https://www.infoplease.com/atlas/asia)
 * [yt Geo Amit Sengupta](https://www.youtube.com/@amitsengupta01/playlists) Read Class 11 Phy Geo
@@ -210,7 +122,6 @@ Reports
 * [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
 * [yt mrunal eco](https://www.youtube.com/@TheMrunalPatel/playlists)
 * [Economic survey*](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
-
 
 art and culture
 * [yt art and culture](https://www.youtube.com/watch?v=VxG4MgN7P7k&list=WL&index=5&pp=gAQBiAQB)
@@ -227,32 +138,38 @@ sci and tech
 * [yt sci & tech](https://www.youtube.com/watch?v=B-z8dVzbCXc&list=WL&index=3&pp=gAQBiAQB)
 * [yt Disaster Mgmt](https://youtu.be/r5Xk6OIoxwo?si=nwK9tgfvNLVm0V5J)
 
+**Topppers blogs**
+* https://abhijeetsinhaupsc.wordpress.com/2018/06/01/making-notes
+* https://anudeepdurishetty.in/category/essay/
+* https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan/
+* https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan-2/
+* https://abhijeetsinhaupsc.wordpress.com/2018/05/21/economics-strategy/
+* https://anubhokar.wordpress.com/2018/06/06/sociology-strategy-anu-kumari/
+* https://englishagastya.home.blog/interview-daf/
+
+**Books**
+* [clear ias books](https://www.clearias.com/ias-books/)
+* [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
+* [upsc med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
+* [IAS Study Material](https://www.clearias.com/ias-study-materials/)
+
+**unacademy**
+* [unacademy upsc cse](https://unacademy.com/goal/upsc-civil-services-examination-ias-preparation/KSCGY#about-exam)
+* [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
 
 
-## Fix this later
+## Subjects
+* GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
+* GS1 : Indian society , Geography India , Geography World
+* GS2 : Constitution ,Polity  , Governance ,  Social Justice , International relations
+* GS3 : Indian economy , Disaster Management  , Internal security
+* GS3 : Agriculture & Food  , Environment & Biodiversity  , Science and Tech, Infrastructure 
+* GS4 : Ethics , Integrity , moral thinkers , Emotional intelligence  , Probity in governance
+
 **GS1**
 - Ind Art & Culture : ncert 11 and 12 , chronology , mind map , tables spectrum , st and lt impact
 - World History	new ncert , pyq ,
 - Geography	ncert class 6-12 , map work , rivers , mntn , draw maps*
-
-**GS2**
-- Polity	: ncert 11 and 12 , news (admin) , SC judgements , const amendments
-- Governance	: gov schemes , pib /google , CA (TH/IE)
-- Economy : Ind eco survey ( past 2 yrs) , Budget analysis , eco bodies , indices
-
-**GS3**
-- Eco and Env	CA , COPs , Int Convention , booklet CA , ramsar sites , nat parks , WLS , flora
-- Sci and tech	pyq trend , tech innovations AI , policy impl
-- Int security	gov sites , CA
-- Disaster mgmt	CA
-
-**GS4**
-- Ethics :famous quotes key issues , collection quotes , pyq case studies
-
-**Topics**
-- Polity : Preamble , Rights , Pres and Gov , Parliament and State ,federalism , Const (CAG ,ECI , Niti)
-- Economics	: Bank schemes, CRR SLR MPC ,WTO,IMF, World Bank , BoP ,Gov schemes , Sectors trend , GDP
-- IR : Organization , Conference, Summits , Reports , APEC
 - Geo : 
 - National Park , Wild Life reserve, Wetlands , New species , Forest Survey , Pollution
 - Agriculture , Finance , subsidies , MSP , Pattern crops , Climate , Rivers , Lakes, Soil , Vegetation
@@ -260,9 +177,76 @@ sci and tech
 - History
 - Ancient Medieval , Harappa IVC Buddhism jainism Sangam chola maurya Gupta( eco ,admin cultural)
 - Culture - Architecture , Classical songs and dance , Paintings , UNESCO WHS
+
+**GS2**
+- Polity	: ncert 11 and 12 , news (admin) , SC judgements , const amendments
+- Governance	: gov schemes , pib /google , CA (TH/IE)
+- Economy : Ind eco survey ( past 2 yrs) , Budget analysis , eco bodies , indices
+- Polity : Preamble , Rights , Pres and Gov , Parliament and State ,federalism , Const (CAG ,ECI , Niti)
+- Economics	: Bank schemes, CRR SLR MPC ,WTO,IMF, World Bank , BoP ,Gov schemes , Sectors trend , GDP
+
+**GS3**
+- Eco and Env	CA , COPs , Int Convention , booklet CA , ramsar sites , nat parks , WLS , flora
+- Sci and tech	pyq trend , tech innovations AI , policy impl
+- Int security	gov sites , CA
+- Disaster mgmt	CA
+- IR : Organization , Conference, Summits , Reports , APEC
 - Sci and tech	
 - IOT , AI , ML , blockchain , big data , biotech , Nobel - med , phy ,space tech and defense ,NASA ISRO
 
+**GS4**
+- Ethics :famous quotes key issues , collection quotes , pyq case studies
+
+## How to read The Hindu newspaper
+**Tips Read The hindu NP**
+* [NP How to read Hindu](https://iassquad.in/how-to-read-the-hindu-newspaper-upsc/)
+* https://iasabhiyan.in/33122-2/
+* https://compass.rauias.com/blog/how-read-the-hindu-newspaper-upsc/
+* https://iasbaba.com/how-to-read-the-hindu/
+
+**Key Sections of NP**
+| Page #           | Topic                                                     | Notes                |
+|------------------|-----------------------------------------------------------|----------------------|
+| Page 1           | The Headlines of the day                                  | one read recommended |
+| Pages 2-5        | Regional news                                             | can be skipped       |
+| Pages 6-8        | State News                                                | can be skipped       |
+| Page 9           | National News                                             | Important            |
+| Page 10          | **Editorial Page**                                        | most Important       |
+| Page 11          | **Op-Ed page**                                            | most Important       |
+| Pages 12-13      | News in general                                           | one read recommended |
+| Page 14          | World affairs                                             | one read recommended |
+| Pages 15-16      | trends, growth params , fiscal policies, socio eco issues | Important            |
+| Page 17 and rest | Sports etc.                                               | can be skipped       |
+
+**What to Read**
+* events , facts , issues - views/oped , 2.5hrs to 45 min , 
+* **Know what is and what is NOT important , waste of time to study out of syllabus topics**
+* **mark essential topics** , Understand the developments instead of memorizing
+* First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus. 
+* Don't focus on political news, remarks, local politics, sports , entertainment, d, awards etc related news. 
+
+**Focus on following NP Themes**
+* Gov policies and schemes ( administrator/policy maker)
+  * knowledge on current and past schemes
+  * their features, weaknesses, strengths, performances etc.
+  * background of a scheme as well and the context in which it is released,
+  * (poverty alleviation scheme ,wage employment must be understood)
+* Gov Dept	
+  * Women and Child Development, Social Justice, Education, Health and Family Welfare
+* Environment	
+  * Forest and Climate Change, Disaster Management,
+* Economics
+  * Monetary policy, bank rates , inflation, unemployment
+* Science and Technology	
+  * challenges we are facing are dealt with by these departments
+* Supreme Court and high court verdict	
+  * constitution, const amendment, judiciary,
+  * rights and duties of citizens,
+  * history of revolutionary judgments
+  * keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important
+* Int Relations and Int news	
+  * India-US relations, changes or events , 
+  * Note global event , coup in a country, MNC major decision
 
 ## IAS Officers
 * TN Seshan : Bought Reforms in Indian Election Commission and SOP for elections
@@ -270,8 +254,3 @@ sci and tech
 * Ashok Kemka : Enquiry of key cases , most transferrred
 * Divya Mittal : 9m get water UP Village 
 * Toppers tips : Abhinash mishra , bhavesh mishra (Quora) 
-
-
-
-
-
