@@ -18,7 +18,6 @@ Welcome to the turbo-guide wiki!
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 
 ## yt homework
-* ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1-qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
 * g sheets : https://youtube.com/playlist?list=PL0ydrIIRidUJ-cnjJQzvKBAwhCa0rOubz&si=cUg3MSNSsPeEgQYc
 * https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
 
