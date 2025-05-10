@@ -63,22 +63,6 @@ PM intvw
 * 03 : 
 * 04 : ms edge , sh bk , upsc ivw 
 
-## Wiki and gd cleanup
-* **April**
-* 26 (sat ) :gd2  sb ebooks for 6h
-* 28 : sb mgmt. 1h , sb revision 
-* 29 : sb wiki , rdg log
-* 30 : sb pm , int qs , sb checklist 
-* **May**
-* 02 : move pages from wi site , q bank, q dev int , pdm * , sdlc links
-* 02 : links misc , list books , quotes , yt tec tips  , sw apps , lig , ms ofc suite
-* 03 : Gd sb fin , Blsd t , Sb temp , Mv dsa to wiki  , Sb svc  , dvc , bills  , fin
-* 04 : Fin old data , Svc epc log
-* 05 : sb files 6h , vst bk store , sb med bills 1h
-* 06 : sb files , binding 2 files 
-* 07 : binding 5 files 
-* 08 : sb files , binding 
-
 ## Movies
 April
 * 25 : bullet train 
