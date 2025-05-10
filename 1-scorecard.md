@@ -1,19 +1,3 @@
-## R1-8 reading
-P Finance
-* NISM 1
-* NISM 2
-* TVM Problem set
-* YT case study
-
-Case Invw
-* Case in point
-* Wharton
-* mck case study
-
-PM intvw
-* PMP guide
-* Rita PMP
-
 ## Log Reading
 **Jan**
 * W1-3 : etw articles
@@ -62,14 +46,3 @@ PM intvw
 **May*
 * 03 : 
 * 04 : ms edge , sh bk , upsc ivw 
-
-## Movies
-April
-* 25 : bullet train 
-* 26 : kushi
-
-May
-* 1 : hindi mv , jamnapaar
-* 2 : jamnapaar 
-* 3 : hidden figures
-
