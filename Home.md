@@ -22,33 +22,5 @@ Welcome to the turbo-guide wiki!
 * [IE explained](https://indianexpress.com/section/explained/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 
-## Data 
-**eow**
-- fin xls 
-- reading backlog for week 
-- task backlog for week
-- ofc tasks , okr 
 
-**Market Information**
-- sensex today , sensex this week
-- m/e sensex change % , Check for +-3% dips
-- gold price today , silver price today
-- Brent Oil
-- us dollar
-
-**Finance**
-- Inflation rate this month
-- Last 10 years inflation rate
-- Large cap , Flexicap , multicap , Midcap , Smallcap
-- Dividend stock
-- Interest rates : Home loan , car loan , Personal Loan 
-- Interest Rate trend
-- Tax : Old Regime , New Regime
-
-**Calculator**
-- Stock Screener , 
-- SIP Calculator , EMI Calculator ,
-- PPF calc, RD and FD Calculator
-- Income Tax Calculator
-- IFSC Code Search
 
