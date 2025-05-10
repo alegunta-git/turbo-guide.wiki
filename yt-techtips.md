@@ -1,73 +1,62 @@
-Apple things
-* [culture code things](https://culturedcode.com/things/features/)
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
 
+## GTD Tips
 **Common place book**
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-
-Tips
-* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
 
-GTD tools
-* [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
-* [IMP gkeep repo](https://www.youtube.com/shorts/q0FhJpO1keI)
-* [meal planning](https://www.youtube.com/watch?v=-fQ6mn-ABPQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=42&pp=gAQBiAQB)
+**Tools**
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
+* [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
-
-**BASB**
-* [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
-* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
-
+* [meal planning](https://www.youtube.com/watch?v=-fQ6mn-ABPQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=42&pp=gAQBiAQB)
 
 **Todo List**
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 * [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
 * [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
 * pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
+* [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
+* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
 
-**Dev Tips**
-* Remember the axiom: "good coders code, great coders reuse."
-* Don't Repeat Yourself (DRY) 
-* Duplication is Evil ,Keep it Simple , Stupid
-* YAGNI : You aren't gonna need it  
-* SOLID 
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+## MS Tools
+**Windows 10**
+- Win: use F4 address bar , multiple desktops ( Ctrl Windows D )
+- windows breadcrumb address bar, arrows to navigate sub folders ,
+- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
+- win : learn cmd names -> win R | Work : quick logger script vbs 
+- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
+* [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
+* [Windows Explorer Address Bar Tricks](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=2&t=1s)
+* [Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
+* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+* [Space Remove and Replace Notepad file1](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
 
-Google docs
-- **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
-- Gdocs translate: https://youtube.com/watch?v=1dDyPc0frw0&si=vLoIxWXiD3bLyUeZ
-- Add comments : https://youtu.be/7kMNAwJZKrc?si=Ii3wLHQO0_BDKTl0
-- Gdocs notion : https://youtu.be/Za81Z6eQ51I?si=jPryhTxnkOxn7hHR
-- apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
-- track reading : https://www.youtube.com/shorts/H3f-HFmU_88
-- checkbox g sheets : https://www.youtube.com/shorts/lRsOSob9HYQ
-- relace text word : https://www.youtube.com/watch?v=yV11BU7vLxo&list=WL&index=26&pp=gAQBiAQB
-- open multipe docs : https://www.youtube.com/watch?v=OApaYrB9wKM&list=WL&index=8&pp=gAQBiAQB
-- qtrly review : https://www.youtube.com/watch?v=Z_8aYbCx7zg&list=WL&index=12&t=55s&pp=gAQBiAQB
 
-pdf
-- all books gdrive : https://www.youtube.com/watch?v=sBO8jxf4GPM&list=WL&index=23&pp=gAQBiAQB
-- read ebooks tablet : https://www.youtube.com/watch?v=gRPa-n3MHNA&list=WL&index=22&pp=gAQBiAQB
-- extract bold text ; https://www.youtube.com/watch?v=lWjK_fMArDM&list=WL&index=27&pp=gAQBiAQB
-- **Print pdf : select custom range to print pages you like**
-- [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
-- Use sumatra pdf for lt weight tool read pdf 
-- Use MS edge to highlight text in pdf
-- [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
-* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
-* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
-* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
-* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
-* [Extract Highlight Text](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
-* [How to merge multiple imagesinto one PDF file](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
-* [change color](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
+**Excel**
+- xls : Arrange All Windows , Quick access toolbar pin it ,
+- Excel : Formulas 100, xls macros , 101 tips/tricks , pivot ,charts , Tips , Data Analysis
+- Excel : Finance Modelling, Statistics , Graphs ,Dashboard , Quality , Stats
+- Word : Document Templates , Styles, S/c keys , Word tips ,
+- Automation : VBA , VB script , batch , selenium , unix shell
+* [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
 
- 
+**MS PPT**
+- learn shortcut keys for freq used operations
+- Consulting : Mckinsey deck , ghost deck , pitch/ibank deck layout , minto pyramid , Story telling , 
+- ppt tips , Diagrams smart art , bar pie waterfall gantt ,Charts (Waterfall , gantt)
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+* [How to make a timeline in powerpoint - YouTube](https://www.youtube.com/watch?v=fMC-Bn86Q4w&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
+* [How to use Eyedropper Tool in PowerPoint - YouTube](https://www.youtube.com/watch?v=N1alsSRGr58&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
+
+## G Suite
 **Browser**
 - Chrome : Click + for new tab , cross to close tab
 - Firefox : default search eng , add site keyword , F9 for clean reading , right click screenshot easy way
@@ -94,19 +83,39 @@ Custom Search Engine//ddg bangs
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
 * [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
 
-**Windows 10**
-- Win: use F4 address bar , multiple desktops ( Ctrl Windows D )
-- windows breadcrumb address bar, arrows to navigate sub folders ,
-- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
-- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
-- win : learn cmd names -> win R | Work : quick logger script vbs 
-- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
-* [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
-* [Windows Explorer Address Bar Tricks](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=2&t=1s)
-* [Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
-* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-* [Space Remove and Replace Notepad file1](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
+Google docs
+- **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
+- Gdocs translate: https://youtube.com/watch?v=1dDyPc0frw0&si=vLoIxWXiD3bLyUeZ
+- Add comments : https://youtu.be/7kMNAwJZKrc?si=Ii3wLHQO0_BDKTl0
+- Gdocs notion : https://youtu.be/Za81Z6eQ51I?si=jPryhTxnkOxn7hHR
+- apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
+- track reading : https://www.youtube.com/shorts/H3f-HFmU_88
+- checkbox g sheets : https://www.youtube.com/shorts/lRsOSob9HYQ
+- relace text word : https://www.youtube.com/watch?v=yV11BU7vLxo&list=WL&index=26&pp=gAQBiAQB
+- open multipe docs : https://www.youtube.com/watch?v=OApaYrB9wKM&list=WL&index=8&pp=gAQBiAQB
+- qtrly review : https://www.youtube.com/watch?v=Z_8aYbCx7zg&list=WL&index=12&t=55s&pp=gAQBiAQB
 
+gmap
+* [gmap trick](https://www.youtube.com/watch?v=tlbsKEsYSWU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=22&pp=gAQBiAQB)
+
+## Utils
+pdf
+- all books gdrive : https://www.youtube.com/watch?v=sBO8jxf4GPM&list=WL&index=23&pp=gAQBiAQB
+- read ebooks tablet : https://www.youtube.com/watch?v=gRPa-n3MHNA&list=WL&index=22&pp=gAQBiAQB
+- extract bold text ; https://www.youtube.com/watch?v=lWjK_fMArDM&list=WL&index=27&pp=gAQBiAQB
+- **Print pdf : select custom range to print pages you like**
+- [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
+- Use sumatra pdf for lt weight tool read pdf 
+- Use MS edge to highlight text in pdf
+- [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
+* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
+* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
+* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
+* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
+* [Extract Highlight Text](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
+* [How to merge multiple imagesinto one PDF file](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
+* [change color](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
+ 
 **Images**
 - Tips : portrait/landscape , crop , resize , Collage rvsn notes
 - Compress , send to ms outlook (shrink size)
@@ -130,17 +139,23 @@ Custom Search Engine//ddg bangs
 * [How to take Screenshot of Drop-Down Menu or Popup in Win 10](https://www.youtube.com/watch?v=pfCM45iXvaI&list=WL&index=24)
 * [Batch Rotate Photos with Actions](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
 
-**Tech Tips**
+## Tech Tips
 - Embrace technology, simplify life , reduce clutter
-- Learn shortcut keys Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive
-- use Right click of mouse
-- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
-- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
-- blogs : copy snippets to wiki , read docs offline (pdfs)
 - Use tv for edu purpose , phone to read blogs
 - Download yt playlist , edx and udemy to view content offline
 - Organize yt songs and prayer playlist
+- use Right click of mouse
+- Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)
+- Learn shortcut keys Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive
+- Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
+- blogs : copy snippets to wiki , read docs offline (pdfs)
 - evernote webclipper : https://youtu.be/q-iToNm6XH4?si=Y4wSZiLbhvh6zQqq
+* Remember the axiom: "good coders code, great coders reuse."
+* Don't Repeat Yourself (DRY) 
+* Duplication is Evil ,Keep it Simple , Stupid
+* YAGNI : You aren't gonna need it  
+* SOLID 
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
 **Life Hacker Notes**
 - org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
@@ -154,37 +169,8 @@ Custom Search Engine//ddg bangs
 - For tools - know the basic path ,search for hacks and tips , master power user concepts
 - Visualize Data w/ Dashboard and Line graphs
 - Use sites <www.pricewatch.com>
-
-**Excel**
-- xls : Arrange All Windows , Quick access toolbar pin it ,
-- Excel : Formulas 100, xls macros , 101 tips/tricks , pivot ,charts , Tips , Data Analysis
-- Excel : Finance Modelling, Statistics , Graphs ,Dashboard , Quality , Stats
-- Word : Document Templates , Styles, S/c keys , Word tips ,
-- Automation : VBA , VB script , batch , selenium , unix shell
-* [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
-* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
-
-PPT
-**MS PPT**
-- learn shortcut keys for freq used operations
-- Consulting : Mckinsey deck , ghost deck , pitch/ibank deck layout , minto pyramid , Story telling , 
-- ppt tips , Diagrams smart art , bar pie waterfall gantt ,Charts (Waterfall , gantt)
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* [How to make a timeline in powerpoint - YouTube](https://www.youtube.com/watch?v=fMC-Bn86Q4w&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
-* [How to use Eyedropper Tool in PowerPoint - YouTube](https://www.youtube.com/watch?v=N1alsSRGr58&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
-
-gcal
 - Use gcal(tickler file/reminders)
-
-Gmails/Emails
 - Use canned responses in gmail
 - outlook : templates , boiler plate writeup , checklists ,
 - BUF Format : Summary First / Details in the Body/ Data Appendix (short , cut to the chase , use headers Q FYI Req)
-
-gmap
-* [gmap trick](https://www.youtube.com/watch?v=tlbsKEsYSWU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=22&pp=gAQBiAQB)
-
-
-
-
 
