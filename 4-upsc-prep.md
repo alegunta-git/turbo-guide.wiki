@@ -1,17 +1,17 @@
 ## Prep Tips
 * [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
-* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
 * [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
 * [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
 * [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
 * [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
-* Notes micro themes  https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO
-* use gdocs for CA : https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv
-* cp content g keep : https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB
-* yt Niveditha : https://www.youtube.com/@nivedithashetty_upsc/videos
+* [Notes micro themes](https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO)
+* [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
+* [cp content g keep](https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB)
+* [yt Niveditha](https://www.youtube.com/@nivedithashetty_upsc/videos)
+* https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
 
-**upsc prep tips**
+**SOP prep work**
 * Know Syllabus(80%) : Memorize syllabus
 * PYQs
   * Refer to 5 years Prev Year  Qs (topic wise)
@@ -66,34 +66,29 @@
   * Download yt marathon videos , view 1.5x , yt recos,
 
 ## PYQ
+* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
 ## Reference
-* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
+* [git upsc](https://github.com/utsingh/upsc)
 * https://www.upscprep.com/plans/
 * [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
 * [yt studyq iq courses](https://www.youtube.com/@studyiqofficial/courses)
 * [yt main src](https://youtu.be/tkuvdHodmEA?si=euwL9LGumL0p5VaB)
-* [git upsc](https://github.com/utsingh/upsc)
-
+* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
+* [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
 
 **Toppers Notes**
 * [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
 * [Toppers notes](https://www.insightsonindia.com/2020/08/14/toppers-notes-e-notes-of-rushikesh-reddy-rank-95-cse-2020/)
 * [Sociology notes](https://handwrittennotes.in/2020/08/17/kshitij-tyagi-sociology-notes-pdf/)
-* [tw insights ias](https://twitter.com/Insights_ias?t=CvtraKnDg7U3Xu4upDNvcw&s=08)
-
 
 **Current Affairs**
 * [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
 * [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
 * [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
 * [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
-
-
-Reports
-* [yt reports and indices](https://youtu.be/RHcf2tDe1As?si=oZKC5HU91nL9f46i)
 
 **Bills**
 * [Polity - PRS](https://prsindia.org/)
