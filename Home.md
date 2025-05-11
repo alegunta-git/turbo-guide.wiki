@@ -12,14 +12,13 @@ Welcome to the turbo-guide wiki!
 
 ## News
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [G Finance](https://www.google.com/finance/?hl=en)
 * [The Indian Express](https://indianexpress.com/)
-* [IE explained](https://indianexpress.com/section/explained/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 
-## yt homework
-* g sheets : https://youtube.com/playlist?list=PL0ydrIIRidUJ-cnjJQzvKBAwhCa0rOubz&si=cUg3MSNSsPeEgQYc
-* https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
+## Finance
+* [G Finance](https://www.google.com/finance/?hl=en)
+* https://economictimes.indiatimes.com/
+
 
 ## Sites
 **Amazon Shopping**
@@ -28,11 +27,6 @@ Welcome to the turbo-guide wiki!
 * [crossword](https://www.crossword.in/collections/books)
 * [goodreads](https://www.goodreads.com/)
 
-**mooc**
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
 
 **booksearch**
 * book summary good to great
