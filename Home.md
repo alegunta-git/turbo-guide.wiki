@@ -73,6 +73,13 @@ Sites
 |        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
 |        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
 
+**Sensex Data**
+|               | Jan | Feb | Mar   | Apr   | May   | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---------------|-----|-----|-------|-------|-------|-----|-----|-----|-----|-----|-----|-----|
+| Sensex-bse    |     |     | 77606 | 79805 | 80501 |     |     |     |     |     |     |     |
+| Gold 10kg 24k |     |     |       | 99180 | 96575 |     |     |     |     |     |     |     |
+| US Dollar     |     |     |       | 85.35 | 84.58 |     |     |     |     |     |     |     |
+| Brent         |     |     |       | 66.42 | 61.43 |     |     |     |     |     |     |     |
 
 
 
