@@ -1,69 +1,17 @@
+## IMp
+* [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
+* [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
+* [Notes micro themes](https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO)
+* [cp content g keep](https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB)
+
 ## Prep Tips
 * [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
 * [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
 * [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
-* [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
-* [Notes micro themes](https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO)
-* [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
-* [cp content g keep](https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB)
 * [yt Niveditha](https://www.youtube.com/@nivedithashetty_upsc/videos)
 * https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
-
-**SOP prep work**
-* Know Syllabus(80%) : Memorize syllabus
-* PYQs
-  * Refer to 5 years Prev Year  Qs (topic wise)
-  * Keep it as near as possible
-* Study Aids
-  * Weekly Time table(topics/week)
-* Books
-  * NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , 
-  * Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
-  * Geography : Oxford Atlas ( Map Reading)
-  * History : Timelines
-* SOP reading
-  * NCERT 3 round reading ,  90days challenge 
-  * Read 1 Standard book 10 times rather than 10 books only 1 time
-    * First rdg: should be casual
-    * 2nd rdg : Analyse pyq papers
-    * 3rd rdg : highlight key section , note making
-* Reports & Reference
-  * Eco Survey
-  * ARC Reports
-  * Constitution of India
-  * vikaspedia , arthapedia
-* Essay Writing
-  * Prewriting / Refine / Revise
-  * Essays Disha 151
-* Toppers Answers
-  * Review Toppers Ans scripts
-  * Refer to Master Ans writing
-* News
-  * The Hindu Editorial  Analysis (2)
-  * **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
-  * PIB Press releases
-  * Vision ias current affairs
-* DAR
-  * SWOT analysis 
-* Tips
-  * Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
-  * FOMO Dont pile up books , DONT be Information Collector 
-  * Reading newspaper ( must , helpful) , CA : follow news , read n/p no tv and audio
-  * Correlate syllabus w np reading ,
-  * Newspaper clipping – 6 files ( Categories) : TH NP cutouts gs 1 2 3 4 topics ,
-  * Take notes topic wise rather than date wise
-  * Make brief notes for Key news items  , Focus / Editorials / View Points
-  * Note taking
-    * Diagrams , mind maps , Flow charts , Tables , Maps reading
-* Notes 2024 Prep Plan
-  * sabbatical 2wk,
-  * Read Toppers bk(71/gamla/Pavneet)
-  * Refer to yt shrt(aspirant) ,manuj jindal videos
-  * Read amz kindle sme bks , upsc files
-  * Read core books , track reading in  wiki list (daily tracker)
-  * Download yt marathon videos , view 1.5x , yt recos,
 
 ## PYQ
 * [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
@@ -153,6 +101,59 @@ sci and tech
 * [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
 
 
+**SOP prep work**
+* Know Syllabus(80%) : Memorize syllabus
+* PYQs
+  * Refer to 5 years Prev Year  Qs (topic wise)
+  * Keep it as near as possible
+* Study Aids
+  * Weekly Time table(topics/week)
+* Books
+  * NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics , 
+  * Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
+  * Geography : Oxford Atlas ( Map Reading)
+  * History : Timelines
+* SOP reading
+  * NCERT 3 round reading ,  90days challenge 
+  * Read 1 Standard book 10 times rather than 10 books only 1 time
+    * First rdg: should be casual
+    * 2nd rdg : Analyse pyq papers
+    * 3rd rdg : highlight key section , note making
+* Reports & Reference
+  * Eco Survey
+  * ARC Reports
+  * Constitution of India
+  * vikaspedia , arthapedia
+* Essay Writing
+  * Prewriting / Refine / Revise
+  * Essays Disha 151
+* Toppers Answers
+  * Review Toppers Ans scripts
+  * Refer to Master Ans writing
+* News
+  * The Hindu Editorial  Analysis (2)
+  * **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
+  * PIB Press releases
+  * Vision ias current affairs
+* DAR
+  * SWOT analysis 
+* Tips
+  * Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
+  * FOMO Dont pile up books , DONT be Information Collector 
+  * Reading newspaper ( must , helpful) , CA : follow news , read n/p no tv and audio
+  * Correlate syllabus w np reading ,
+  * Newspaper clipping – 6 files ( Categories) : TH NP cutouts gs 1 2 3 4 topics ,
+  * Take notes topic wise rather than date wise
+  * Make brief notes for Key news items  , Focus / Editorials / View Points
+  * Note taking
+    * Diagrams , mind maps , Flow charts , Tables , Maps reading
+* Notes 2024 Prep Plan
+  * sabbatical 2wk,
+  * Read Toppers bk(71/gamla/Pavneet)
+  * Refer to yt shrt(aspirant) ,manuj jindal videos
+  * Read amz kindle sme bks , upsc files
+  * Read core books , track reading in  wiki list (daily tracker)
+  * Download yt marathon videos , view 1.5x , yt recos,
 ## Subjects
 * GS1 : Art and Heritage , History of India (Ancient, Medieval , modern), World History
 * GS1 : Indian society , Geography India , Geography World
