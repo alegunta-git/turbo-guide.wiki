@@ -31,6 +31,11 @@ Welcome to the turbo-guide wiki!
 | US Dollar     |     |     |       | 85.35 | 84.58 |     |     |     |     |     |     |     |
 | Brent         |     |     |       | 66.42 | 61.43 |     |     |     |     |     |     |     |
 
+w/e expense 
+- online stmt
+- upi1 
+- upi2 
+- cash txn diary
 
 
 
