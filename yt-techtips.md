@@ -26,32 +26,17 @@
 
 ## MS Tools
 **Windows 10**
-- Win: use F4 address bar , multiple desktops ( Ctrl Windows D )
-- windows breadcrumb address bar, arrows to navigate sub folders ,
-- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
-- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
-- win : learn cmd names -> win R | Work : quick logger script vbs 
-- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
 * [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
 * [Windows Explorer Address Bar Tricks](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=2&t=1s)
 * [Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
 * [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 * [Space Remove and Replace Notepad file1](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
 
-
 **Excel**
-- xls : Arrange All Windows , Quick access toolbar pin it ,
-- Excel : Formulas 100, xls macros , 101 tips/tricks , pivot ,charts , Tips , Data Analysis
-- Excel : Finance Modelling, Statistics , Graphs ,Dashboard , Quality , Stats
-- Word : Document Templates , Styles, S/c keys , Word tips ,
-- Automation : VBA , VB script , batch , selenium , unix shell
 * [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
 * [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
 
 **MS PPT**
-- learn shortcut keys for freq used operations
-- Consulting : Mckinsey deck , ghost deck , pitch/ibank deck layout , minto pyramid , Story telling , 
-- ppt tips , Diagrams smart art , bar pie waterfall gantt ,Charts (Waterfall , gantt)
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
 * [How to make a timeline in powerpoint - YouTube](https://www.youtube.com/watch?v=fMC-Bn86Q4w&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
 * [How to use Eyedropper Tool in PowerPoint - YouTube](https://www.youtube.com/watch?v=N1alsSRGr58&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
@@ -140,6 +125,9 @@ pdf
 * [Batch Rotate Photos with Actions](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
 
 ## Tech Tips
+- learn shortcut keys for freq used operations
+- Consulting : Mckinsey deck , ghost deck , pitch/ibank deck layout , minto pyramid , Story telling , 
+- ppt tips , Diagrams smart art , bar pie waterfall gantt ,Charts (Waterfall , gantt)
 - Embrace technology, simplify life , reduce clutter
 - Use tv for edu purpose , phone to read blogs
 - Download yt playlist , edx and udemy to view content offline
@@ -150,14 +138,12 @@ pdf
 - Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)
 - blogs : copy snippets to wiki , read docs offline (pdfs)
 - evernote webclipper : https://youtu.be/q-iToNm6XH4?si=Y4wSZiLbhvh6zQqq
-* Remember the axiom: "good coders code, great coders reuse."
-* Don't Repeat Yourself (DRY) 
-* Duplication is Evil ,Keep it Simple , Stupid
-* YAGNI : You aren't gonna need it  
-* SOLID 
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-
-**Life Hacker Notes**
+- Win: use F4 address bar , multiple desktops ( Ctrl Windows D )
+- windows breadcrumb address bar, arrows to navigate sub folders ,
+- np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+- %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,
+- win : learn cmd names -> win R | Work : quick logger script vbs 
+- Windows 11 : Use tabs feature , Snipit 11 : Text extractor , quick readact ,screen recorder
 - org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , simplenote app , evernote , rdg (instapaper)
 - thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
 - Ctrl + k , lifehacker.com , g adv search 
@@ -173,4 +159,18 @@ pdf
 - Use canned responses in gmail
 - outlook : templates , boiler plate writeup , checklists ,
 - BUF Format : Summary First / Details in the Body/ Data Appendix (short , cut to the chase , use headers Q FYI Req)
+- xls : Arrange All Windows , Quick access toolbar pin it ,
+- Excel : Formulas 100, xls macros , 101 tips/tricks , pivot ,charts , Tips , Data Analysis
+- Excel : Finance Modelling, Statistics , Graphs ,Dashboard , Quality , Stats
+- Word : Document Templates , Styles, S/c keys , Word tips ,
+- Automation : VBA , VB script , batch , selenium , unix shell
+
+
+Dev Tips
+* Remember the axiom: "good coders code, great coders reuse."
+* Don't Repeat Yourself (DRY) 
+* Duplication is Evil ,Keep it Simple , Stupid
+* YAGNI : You aren't gonna need it  
+* SOLID 
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
