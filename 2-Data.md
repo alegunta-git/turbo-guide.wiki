@@ -5,6 +5,12 @@
 - Reviews Tasks for Week and Month
 - Check OKR for Qtr , review ofc tasks week
 
+**read newspaper**
+- scan headlines
+- underline key items
+- clip articles
+- ref to yt videos TH for detailed analysis
+
 **Market Information**
 - sensex today , sensex this week
 - m/e sensex change % , Check for +-3% dips
