@@ -1,9 +1,9 @@
 ## Data 
-**eow**
-- fin xls 
-- reading backlog for week 
-- task backlog for week
-- ofc tasks , okr 
+**End of Week**
+- w/e expense , update fin.xls w/  1) online stmt 2) upi1 3) amz 4) cash txn
+- reading for Current week  , backlog items for Next week
+- Reviews Tasks for Week and Month
+- Check OKR for Qtr , review ofc tasks week
 
 **Market Information**
 - sensex today , sensex this week
@@ -29,6 +29,15 @@
 - IFSC Code Search
 
 ## Tables
+**P Finance**
+| E Fund | Insurance        | Debt  | Debt      | Equity                 | others      | Plan            |
+|--------|------------------|-------|-----------|------------------------|-------------|-----------------|
+| E Fund | Life Insurance   | FD    | EPF       | MF SIP (Debt)          | Gold/ETF    | Will            |
+|        | Health Insurance | RD    | PPF       | MF SIP (Hybrid/Equity) | Real Estate | Estate Planning |
+|        | 2w/4w Insurance  | Bonds | PNS       | ELSS                   |             | Investment Plan |
+|        |                  |       | POMIS/NSC | Stocks                 |             | Tax Plan        |
+
+
 **Analyze Problem**
 | Problem Statement | Why RCA        | What done/changes | How to fix     |
 |-------------------|----------------|-------------------|----------------|
