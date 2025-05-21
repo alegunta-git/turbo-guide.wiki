@@ -72,6 +72,9 @@ Finance
 - check bank statement , sal slip ( income tax ) , hols balance
 - review month on month spend , current month spend areas % 
 - review top 10 spend areas , A/L update 
+- identify 3 mf for 2025 investment sip 
+- Min PPF pmt  : int rate 7% , reduce investment from 1.5l to 60k"
+- Find new tax advisor file returns , minimize dependency on ct vendor
 
 
 
