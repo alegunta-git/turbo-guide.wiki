@@ -13,6 +13,15 @@ Welcome to the turbo-guide wiki!
 * https://economictimes.indiatimes.com/
 * https://www.nytimes.com/
 
+## Press release
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- https://thebetterindia.com/
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- https://blog.google/intl/en-in/
+* May 2025 : https://www.youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt
+
+
 **Sensex Data**
 |               | Jan | Feb | Mar   | Apr   | May   | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---------------|-----|-----|-------|-------|-------|-----|-----|-----|-----|-----|-----|-----|
