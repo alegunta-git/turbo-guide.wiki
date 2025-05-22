@@ -2,7 +2,7 @@ Welcome to the turbo-guide wiki!
 
 **Calendar**
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
-* https://www.google.com/advanced_search ( use * ga (Use iphone 15 Site: https://www.theverge.com )
+* https://www.google.com/advanced_search ( use : iphone 15 Site: https://www.theverge.com )
 
 Weather
 * [Mausam](https://mausam.imd.gov.in)
