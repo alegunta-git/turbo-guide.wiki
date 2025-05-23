@@ -24,15 +24,6 @@
 * https://www.scrum.org/
 * https://www.scrumalliance.org/
 
-## Newspaper
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.nytimes.com/
-* https://thebetterindia.com/
-
-## UPSC prep
-- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
-- May 2025 : https://www.youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt
 
 ## Soc Nw
 * twitter 
