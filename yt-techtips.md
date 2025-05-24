@@ -1,22 +1,14 @@
 ## GTD
-common place book
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-
-80 20 tips
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 
-**Apple**
-* [culture code things](https://culturedcode.com/things/features/)
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-
 **Github**
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
-
 
 **onenote**
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
@@ -27,8 +19,6 @@ common place book
 * [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
 * [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
 * pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
-
-**checklist**
 * [meal planning](https://www.youtube.com/watch?v=-fQ6mn-ABPQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=42&pp=gAQBiAQB)
 * [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
 * [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
@@ -37,7 +27,6 @@ common place book
 *basics**
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
 * copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
-* [read web articles safari](https://www.youtube.com/watch?v=QiboqS86hQo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=37&pp=gAQBiAQB)
 * [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
 
@@ -53,24 +42,10 @@ common place book
 * collections : https://www.youtube.com/watch?v=qd8uoezy27w&list=WL&index=7&pp=gAQBiAQB0gcJCYsJAYcqIYzv
 * debloat edge : https://www.youtube.com/watch?v=J4k6o-6PToQ&list=WL&index=4&pp=gAQBiAQB
 
-
 ## G Suite
-**G Search**
-* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
-* [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
-* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
-* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
-* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
-* [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
-
-**ddg bangs**
-* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
-
 **apa**
 - apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
 - outline : https://www.youtube.com/watch?v=3ifS9c8I-so&list=WL&index=2&pp=gAQBiAQB
-
 
 **Google docs**
 - **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
@@ -83,11 +58,6 @@ common place book
 - qtrly review : https://www.youtube.com/watch?v=Z_8aYbCx7zg&list=WL&index=12&t=55s&pp=gAQBiAQB
 - Gdocs translate: https://youtube.com/watch?v=1dDyPc0frw0&si=vLoIxWXiD3bLyUeZ
 
-gphotos
-* extract text : https://www.youtube.com/shorts/fKlWCUBomdk
-
-gmap
-* [gmap trick](https://www.youtube.com/watch?v=tlbsKEsYSWU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=22&pp=gAQBiAQB)
 
 ## MS Windows
 **cmd and win10**
