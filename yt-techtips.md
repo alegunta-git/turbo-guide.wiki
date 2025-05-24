@@ -1,53 +1,30 @@
-## GTD
+## Tips
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
-
-**Github**
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
-* md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
-
-**onenote**
+* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+* copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
-
-**Todo List**
-* [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
-* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
-* [meal planning](https://www.youtube.com/watch?v=-fQ6mn-ABPQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=42&pp=gAQBiAQB)
-* [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
-* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
-
-## Browser
-*basics**
-* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
-* copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
-
-**Samsung**
-* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
-* [firefox features](https://www.youtube.com/watch?v=HlHwB7KOTOc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=17&pp=gAQBiAQB)
-
-**UX**
-* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
-
-**edge browser**
-* pdf editing : https://www.youtube.com/watch?v=42tXxHrkgxE&list=WL&index=6&pp=gAQBiAQB
-* collections : https://www.youtube.com/watch?v=qd8uoezy27w&list=WL&index=7&pp=gAQBiAQB0gcJCYsJAYcqIYzv
-* debloat edge : https://www.youtube.com/watch?v=J4k6o-6PToQ&list=WL&index=4&pp=gAQBiAQB
-
-## G Suite
-**apa**
-- apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
+* [Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
+* [Space Remove and Replace Notepad file1](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
+* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+* [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
 - outline : https://www.youtube.com/watch?v=3ifS9c8I-so&list=WL&index=2&pp=gAQBiAQB
+- apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
+- [Tech Support: How to crop a Photo in Microsoft Paint - YouTube](https://www.youtube.com/watch?v=U0xEoBBBZZ0&list=WL&index=20)
+- [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
+- [Mark Up Screenshots with MS Word - YouTube](https://www.youtube.com/watch?v=R5r9OHgBN6U&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=19)
+
 
 **Google docs**
+* md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
 - **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
 - Gdocs notion : https://youtu.be/Za81Z6eQ51I?si=jPryhTxnkOxn7hHR
 - track reading : https://www.youtube.com/shorts/H3f-HFmU_88
@@ -57,70 +34,6 @@
 - open multipe docs : https://www.youtube.com/watch?v=OApaYrB9wKM&list=WL&index=8&pp=gAQBiAQB
 - qtrly review : https://www.youtube.com/watch?v=Z_8aYbCx7zg&list=WL&index=12&t=55s&pp=gAQBiAQB
 - Gdocs translate: https://youtube.com/watch?v=1dDyPc0frw0&si=vLoIxWXiD3bLyUeZ
-
-
-## MS Windows
-**cmd and win10**
-* [Laptop Touchpad TRICKS every user should know! [TOUCHPAD GESTURES] - YouTube](https://www.youtube.com/watch?v=d3Nh3fJZpy4&list=WL&index=33)
-* [Windows Explorer Address Bar Tricks](https://www.youtube.com/watch?v=POkWb83YnjM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=2&t=1s)
-* change file extn : https://www.youtube.com/shorts/7nkRrbHRkrg
-
-**Text selection**
-* [Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
-* [Space Remove and Replace Notepad file1](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
-* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-
-**Excel**
-* [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
-* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
-
-**MS PPT**
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-* [How to make a timeline in powerpoint - YouTube](https://www.youtube.com/watch?v=fMC-Bn86Q4w&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=4)
-* [How to use Eyedropper Tool in PowerPoint - YouTube](https://www.youtube.com/watch?v=N1alsSRGr58&list=PLmMyXRtEtJEbAOUmcI4oSwy9OEKcaH7GC&index=7)
-
-## Utils
-**Kindle**
-* search kindle : https://www.youtube.com/watch?v=q6WJwFoGhHY&list=WL&index=5&pp=gAQBiAQB
-
-
-**Crop Annotate**
-- [Tech Support: How to crop a Photo in Microsoft Paint - YouTube](https://www.youtube.com/watch?v=U0xEoBBBZZ0&list=WL&index=20)
-- [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
-- [Mark Up Screenshots with MS Word - YouTube](https://www.youtube.com/watch?v=R5r9OHgBN6U&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=19)
-
-**Images**
-- [How to Copy and Paste Pictures from Google](https://www.youtube.com/watch?v=Q9X0bZ76avQ&list=WL&index=10)
-- [How to quickly resize multiple images in Windows](https://www.youtube.com/watch?v=19GbI6oFrW0&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
-- [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
-* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
-* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
-* [Batch Rotate Photos with Actions](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
-
-**Snipping tool**
-* [How to Use the Snipping Tool](https://www.howtogeek.com/207754/how-to-use-the-snipping-tool-in-windows-to-take-screenshots/)
-* [How to Screenshot on Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/)
-* [How to Take a Screen Shot](https://www.youtube.com/watch?v=InW_AXV8Dc4&list=WL&index=22)
-* [Take a Screenshot of a Drop Down Menu](https://www.youtube.com/watch?v=qFa7Dpwm89M&list=WL&index=18)
-* [How to take Screenshot of Drop-Down Menu or Popup in Win 10](https://www.youtube.com/watch?v=pfCM45iXvaI&list=WL&index=24)
-* [How to Use Greenshot for Windows - YouTube](https://www.youtube.com/watch?v=j45VKCrNYBE)
-* [Use Greenshot for Taking Screenshots](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
-
-**ebooks**
-- all books gdrive : https://www.youtube.com/watch?v=sBO8jxf4GPM&list=WL&index=23&pp=gAQBiAQB
-- read ebooks tablet : https://www.youtube.com/watch?v=gRPa-n3MHNA&list=WL&index=22&pp=gAQBiAQB
-
-**pdf**
-- [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
-- [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
-* [How to merge multiple imagesinto one PDF file](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
-* [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
-* [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
-- extract bold text ; https://www.youtube.com/watch?v=lWjK_fMArDM&list=WL&index=27&pp=gAQBiAQB
-* [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
-* [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
-* [Extract Highlight Text](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
-* [change color](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
 
 ## Tech Tips
 - BUF Format : Summary First / Details in the Body/ Data Appendix (short , cut to the chase , use headers Q FYI Req)
