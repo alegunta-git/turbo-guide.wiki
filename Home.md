@@ -4,15 +4,15 @@ Welcome to the turbo-guide wiki!
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [G Finance](https://www.google.com/finance/?hl=en)
 
 ## Press release
+- [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+- [G Finance](https://www.google.com/finance/?hl=en)
 - [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
 - [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 - https://blog.google/intl/en-in/
 
-## UPSC prep
+## TH editorial
 - [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
 - May 2025 : https://www.youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt
 
@@ -41,24 +41,17 @@ Welcome to the turbo-guide wiki!
 
 
 **Market Information**
-- sensex today , sensex this week
-- m/e sensex change % , Check for +-3% dips
+- sensex today , sensex this week , m/e sensex change % , Check for +-3% dips
 - gold price today , silver price today
-- Brent Oil
 - us dollar
+- Brent Oil
 
 **Finance**
-- Inflation rate this month
-- Last 10 years inflation rate
-- Large cap , Flexicap , multicap , Midcap , Smallcap
+- Inflation : Rate this month , Last 10 years trend
+- Interest Rate : Trend , Home loan , car loan , Personal Loan 
+- Tax : Old Regime , New Regime , Income Tax Calculator
+- MF : Large cap , Flexicap , multicap , Midcap , Smallcap
 - Dividend stock
-- Interest rates : Home loan , car loan , Personal Loan 
-- Interest Rate trend
-- Tax : Old Regime , New Regime
-
-**Calculator**
 - Stock Screener , 
-- SIP Calculator , EMI Calculator ,
-- PPF calc, RD and FD Calculator
-- Income Tax Calculator
+- Calculator : SIP , EMI , PPF , RD and FD 
 - IFSC Code Search
