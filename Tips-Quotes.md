@@ -3,13 +3,13 @@
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
-
-## 
-* Less is More 
-**Moola Mantray of Apple : Simplify , Simplify , Simplify**
-* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
+* Veda Vyas : Document the Vedas (Minimize Oral Knowledge) , Palm Leaves | Scriptures : Organized Knowledge 
 
 ## IMP
+* Less is More 
+* **Moola Mantray of Apple : Simplify , Simplify , Simplify** , Reduce Complexity
+* Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
+* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 * **Get perfect later. Fail forward fast. Think big, start small. Start now**
 * **Engineer:use notepad(text) file to track ALL uid , mf investments**
 * **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
