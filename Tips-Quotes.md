@@ -1,20 +1,27 @@
-## PKM
-* https://www.xda-developers.com/productivity-hacks-discovered-after-testing-dozens-of-personal-knowledge-management-tools/
-* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
-* [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
-* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
-* Veda Vyas : Document the Vedas (Minimize Oral Knowledge) , Palm Leaves | Scriptures : Organized Knowledge 
-
 ## IMP
-* Less is More 
-* **Moola Mantray of Apple : Simplify , Simplify , Simplify** , Reduce Complexity
-* Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
+* **Moola Mantray of Apple : Simplify , Simplify , Simplify** 
+* Reduce Complexity , Less is More
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 * **Get perfect later. Fail forward fast. Think big, start small. Start now**
 * **Engineer:use notepad(text) file to track ALL uid , mf investments**
 * **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
 * **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
+* dba : set reminders for 15 min tasks
+* The Importance of Having a Business Playbook - Sterling Woods Group
+* OFC : Plan 90d OKRs , review session
+* Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
+* Maintain wiki/cheat sheet for key technologies/learning areas
+* Read Amazon Press release / FAQ / Google blogs / PIB notes
+* GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
+* use bullet journal , Templates for repeatable stuff , Checklist Review
+* DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
+* Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
+* JW : 1p task list , MM : Problem , solution analysis essay 
+* PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
+* Gene Kranz: Relied on orgzn/personal Chklst & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
 * John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
+* Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
+
 
 ## Quotes
 * Leverage : Give me a lever long enough and a fulcrum on which to place it, and I shall move the world.
@@ -40,40 +47,34 @@
   * PEEP(Place for everything , everything has its own place) -> Don’t search things twice 
 * [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/) , Location/AZ/Time/Category/Hierarchy 
 
-# Notes
-- dba : set reminders for 15 min tasks
-- The Importance of Having a Business Playbook - Sterling Woods Group
-* OFC : Plan 90d OKRs , review session
-- Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
-- Maintain wiki/cheat sheet for key technologies/learning areas
-- Read Amazon Press release / FAQ / Google blogs / PIB notes
-* GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
-* use bullet journal , Templates for repeatable stuff , Checklist Review
-* DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
-  - Product Roadmap , Yearly : Top Dept goals , Quarterly priorities , List of actions / Focus areas ( 2 weeks) , Scorecard
-  - JW : 1p task list , MM : Problem , solution analysis essay 
-  - PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
-  * Gene Kranz:Just relied on orgzn/personal Chklst & trg,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
 
 ## Solve Problems
 - Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
 - Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs) 
 - Invert problem , Check Constraints and Assumptions , Occams Razor
 - Minimize **ALL OR NONE** approach 
-  * Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
-  * Customize good approaches , write sop for working soution
-  * Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
-  * Dont over engineer , Reduce operational burden 
+* Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
+* Customize good approaches , write sop for working soution
+* Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
+* Dont over engineer , Reduce operational burden 
 
 ## GTD
 **Konmari**
-  * Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First , Ask Yourself If It Sparks Joy
-  * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
+* Konmari : Commit Yourself , Imagine  Ideal Lifestyle , Finish Discarding First , Ask Yourself If It Sparks Joy
+* Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
 **Japanese Concepts**
-  * 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
-  * Kaizen , Wabi sabi , Lean Thinking , Minimize Wastage , JIT Supply chain
-  * [7 Japanese Concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
+* 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
+* Kaizen , Wabi sabi , Lean Thinking , Minimize Wastage , JIT Supply chain
+* [7 Japanese Concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
+
+## PKM
+* https://www.xda-developers.com/productivity-hacks-discovered-after-testing-dozens-of-personal-knowledge-management-tools/
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
+* [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
+* Veda Vyas : Document the Vedas (Minimize Oral Knowledge) , Palm Leaves | Scriptures : Organized Knowledge 
+
 
 
 ## Tech Tips
@@ -135,7 +136,6 @@
 - evernote webclipper : https://youtu.be/q-iToNm6XH4?si=Y4wSZiLbhvh6zQqq
 - np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
 - Use sites <www.pricewatch.com>
-
 
 ## Dev Tips
 * Remember the axiom: "good coders code, great coders reuse."
