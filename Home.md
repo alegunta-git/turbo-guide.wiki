@@ -36,6 +36,9 @@ Welcome to the turbo-guide wiki!
 | US Dollar     |     |     |       | 85.35 | 85.17 |     |     |     |     |     |     |     |
 | Brent         |     |     |       | 66.42 | 65.02 |     |     |     |     |     |     |     |
 
+**Key Fin**
+* **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
+
 
 **Market Information**
 - sensex today , sensex this week
