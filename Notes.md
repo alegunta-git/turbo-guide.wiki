@@ -42,16 +42,16 @@
 * Book Reading : **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
 
 ## Problem Solving
-* Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
+- Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
 - Minimize **ALL OR NONE** approach 
-* [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) That WORKS !!
+- [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) That WORKS !!
 - Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
 - Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs) 
-* Customize good approaches , **write SOP for working soution**
-* Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
+- Customize good approaches , **write SOP for working soution**
+- Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
 - Invert problem (Charlie Munger), Check Constraints and Assumptions , Occams Razor
-* Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
-* Dont over engineer , Reduce operational burden 
+- Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
+- Dont over engineer , Reduce operational burden 
 
 ## Management
 * **Get perfect later. Fail forward fast. Think big, start small. Start now**
@@ -67,7 +67,9 @@
 
 ## Poems 
 * Robert Frost
-* Matthew 7:7 "Ask and it will be given to you; seek and you will find; knock and the door will be opened to you.For everyone who asks."
+* Matthew 7:7 
+  * "Ask and it will be given to you; seek and you will find; 
+  * knock and the door will be opened to you.For everyone who asks."
 * Recourse to Shakespeare to emphasize that tomorrow belongs to the people who prepare for it today
   * There is a tide in the affaris of men , which , taken at the flood , leads on to fortune 
   * Omitted , all the voyage of their life is bound in shallows and in miseries
