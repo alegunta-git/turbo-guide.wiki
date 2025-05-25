@@ -1,10 +1,11 @@
 ## Fin reading
 * [Fin Formulas index](https://financeformulas.net/index.html)
+* [zerodha varsity](https://zerodha.com/varsity/)
 * https://zerodha.com/varsity/modules/
+* https://zerodha.com/varsity/module/personalfinance/
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/module/personalfinance/
+
 
 ## MOOC
 ### NPTEL
