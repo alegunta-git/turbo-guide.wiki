@@ -23,6 +23,7 @@
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
 * [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) 
 * md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
+* https://www.xda-developers.com/productivity-hacks-discovered-after-testing-dozens-of-personal-knowledge-management-tools/
 
 ## Tech Tips
 **LIG**
