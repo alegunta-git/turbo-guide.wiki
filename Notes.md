@@ -1,3 +1,21 @@
+## Tools
+* **Moola Mantray of Apple : Simplify , Simplify , Simplify** , LESS IS MORE
+* **Engineer:use notepad(text) file to track ALL uid , mf investments**
+* DBA : set reminders for 15 min tasks
+* Maintain wiki/cheat sheet for key technologies/learning areas
+* Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
+* **Leverage OPM Other People Money/OPEnergy/OPK (Other People Knowledge Nothing New Its already solved)**
+* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
+* Start somewhere !!! , Start with what you have 
+* You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
+
+## How to Organize Information / Things 
+* **PEEP(Place for everything , everything has its own place) -> Don’t search things twice**
+* When in Doubt Minimize/Throw out
+* (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
+* LATCH == Location/AZ/Time/Category/Hierarchy 
+
 ## Quotes
 * _Give me a lever long enough and a fulcrum on which to place it, and I shall move the world._
 * Newton :"If I have seen further, it is by standing on the shoulders of giants."
@@ -18,23 +36,6 @@
 * Veda Vyas : Document the Vedas , Palm Leaves , Scriptures : Organized Knowledge
 * Blooms Taxonomy
 
-## Tools
-* **Moola Mantray of Apple : Simplify , Simplify , Simplify** , LESS IS MORE
-* **Engineer:use notepad(text) file to track ALL uid , mf investments**
-* DBA : set reminders for 15 min tasks
-* Maintain wiki/cheat sheet for key technologies/learning areas
-* Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
-* **Leverage OPM Other People Money/OPEnergy/OPK (Other People Knowledge Nothing New Its already solved)**
-* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
-* Start somewhere !!! , Start with what you have 
-* You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
-
-## How to Organize Information / Things 
-* **PEEP(Place for everything , everything has its own place) -> Don’t search things twice**
-* When in Doubt Minimize/Throw out
-* (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
-* LATCH == Location/AZ/Time/Category/Hierarchy 
 
 ## Bujo
 * use bullet journal , Templates for repeatable stuff , Review Checklist
