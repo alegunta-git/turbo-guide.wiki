@@ -32,19 +32,4 @@ Welcome to the turbo-guide wiki!
 | US Dollar     |     |     |       | 85.35 | 85.17 |     |     |     |     |     |     |     |
 | Brent         |     |     |       | 66.42 | 65.02 |     |     |     |     |     |     |     |
 
-**Market Information**
-- sensex today , sensex this week , m/e sensex change % , Check for +-3% dips
-- gold price today , silver price today
-- us dollar
-- Brent Oil
 
-**Finance**
-* **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
-- Inflation : Rate this month , Last 10 years trend
-- Interest Rate : Trend , Home loan , car loan , Personal Loan 
-- Tax : Old Regime , New Regime , Income Tax Calculator
-- MF : Large cap , Flexicap , multicap , Midcap , Smallcap
-- Dividend stock
-- Stock Screener , 
-- Calculator : SIP , EMI , PPF , RD and FD 
-- IFSC Code Search
