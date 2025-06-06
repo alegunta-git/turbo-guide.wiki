@@ -24,12 +24,5 @@ Welcome to the turbo-guide wiki!
 * [gh table](http://table-magic.guntrip.co.uk/)
 * https://github.com/alegunta-git/turbo-guide
 
-**Sensex Data**
-|               | Jan | Feb | Mar   | Apr   | May   | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
-|---------------|-----|-----|-------|-------|-------|-----|-----|-----|-----|-----|-----|-----|
-| Sensex-bse    |     |     | 77606 | 79805 | 81721 |     |     |     |     |     |     |     |
-| Gold 10kg 24k |     |     |       | 99180 | 99460 |     |     |     |     |     |     |     |
-| US Dollar     |     |     |       | 85.35 | 85.17 |     |     |     |     |     |     |     |
-| Brent         |     |     |       | 66.42 | 65.02 |     |     |     |     |     |     |     |
 
 
