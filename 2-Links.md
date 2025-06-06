@@ -1,9 +1,13 @@
-## Tools
-* https://www.ilovepdf.com/jpg_to_pdf
+**github**
+* [gh table](http://table-magic.guntrip.co.uk/)
+* https://github.com/alegunta-git/turbo-guide
+
+**Tools**
 * https://textcleaner.net/
+* https://www.ilovepdf.com/jpg_to_pdf
 * [alt sw](https://alternative.me/)
 
-## Shopping
+**Shopping**
 * [Amz IND](https://www.amazon.in/)
 * [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
 * https://www.flipkart.com/books-store
