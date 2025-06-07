@@ -21,9 +21,6 @@ Welcome to the turbo-guide wiki!
 - [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 - https://blog.google/intl/en-in/
 
-## Editorials
-- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
-- May 2025 : https://www.youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt
 
 
 
