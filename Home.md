@@ -3,7 +3,6 @@ Welcome to the turbo-guide wiki!
 ## Checkout
 - [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 - [Mausam](https://mausam.imd.gov.in)
-- https://github.com/alegunta-git/turbo-guide
 
 ## News
 - [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
@@ -16,10 +15,7 @@ Welcome to the turbo-guide wiki!
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://thebetterindia.com/
 
-## Press release
-- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
-- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-- https://blog.google/intl/en-in/
+
 
 
 
