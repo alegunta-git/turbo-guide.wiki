@@ -22,3 +22,9 @@
 - Pmo resource tracker 
 - P api docs
 - latest sal docs
+
+## Prj
+**Projects on Hold**
+* Update cv 
+* Update li
+
