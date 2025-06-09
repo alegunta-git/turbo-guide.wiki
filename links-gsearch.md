@@ -1,16 +1,18 @@
 ## YT
-
 ### 1
 * github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l-H7GyQs4gpEv&t=14
-* PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC-Y37bl2l2
 * gtd 2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
+* PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC-Y37bl2l2
 * DSA : https://www.youtube.com/watch?v=wDgQL8sOgjM&t=418s
 * tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
-* gkeep : https://youtu.be/ZPovcDlJ64k?si=LX204fCpHTSRD9CI&t=150
 * radio ex : https://www.youtube.com/watch?v=I6ZRH9Mraqw&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
 * dd yadagiri : https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
 
 ### 2
+* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
+* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+* gkeep : https://youtu.be/ZPovcDlJ64k?si=LX204fCpHTSRD9CI&t=150
 * **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
 * copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
@@ -21,42 +23,13 @@
 * [yt paint annotation](https://youtu.be/4wM4IJh3Ruk?si=3Yzl2HUsXCb5O-Uy)
 * [Mark Up Screenshots with MS Word - YouTube](https://www.youtube.com/watch?v=R5r9OHgBN6U&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=19)
 * [Drag and drop](https://www.youtube.com/watch?v=q494i9RH8NE&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=37&pp=gAQBiAQB)
-* [Space Remove and Replace Notepad file1](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
-* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-* [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
-* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
 * outline : https://www.youtube.com/watch?v=3ifS9c8I-so&list=WL&index=2&pp=gAQBiAQB
 * apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
-* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
-* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
 * md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
-
-
-
-
-**G Search imp**
-* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
-* [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
-* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
-* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
-* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
-* [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
-
-**ddg bangs**
-* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
-
-**edge browser**
-* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
-* pdf editing : https://www.youtube.com/watch?v=42tXxHrkgxE&list=WL&index=6&pp=gAQBiAQB
-* collections : https://www.youtube.com/watch?v=qd8uoezy27w&list=WL&index=7&pp=gAQBiAQB0gcJCYsJAYcqIYzv
-* debloat edge : https://www.youtube.com/watch?v=J4k6o-6PToQ&list=WL&index=4&pp=gAQBiAQB
-* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
-* [firefox features](https://www.youtube.com/watch?v=HlHwB7KOTOc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=17&pp=gAQBiAQB)
-* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-
+* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+* [Space Remove and Replace Notepad file1](https://www.youtube.com/watch?v=y3rNhoHQCQU&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=19)
+* [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
+* [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
 
 ## Chatgpt
 - [chatgpt](#Chatgpt)
@@ -358,3 +331,26 @@ gmap
 * [How to download YouTube playlist videos | Technology Gatherings - YouTube](https://www.youtube.com/watch?v=OsuRpP55QyI)
 * [Download YouTube Videos with youtube-dl](https://davidwalsh.name/download-youtube-videos)
 
+
+
+**G Search imp**
+* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+* [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
+* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
+* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
+* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
+* [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
+
+**ddg bangs**
+* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+
+**edge browser**
+* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
+* pdf editing : https://www.youtube.com/watch?v=42tXxHrkgxE&list=WL&index=6&pp=gAQBiAQB
+* collections : https://www.youtube.com/watch?v=qd8uoezy27w&list=WL&index=7&pp=gAQBiAQB0gcJCYsJAYcqIYzv
+* debloat edge : https://www.youtube.com/watch?v=J4k6o-6PToQ&list=WL&index=4&pp=gAQBiAQB
+* [Samsung Internet Browser](https://www.youtube.com/watch?v=LyEyLPhsEf0&pp=ygUhc2Ftc3VuZyBpbnRlcm5ldCBicm93c2VyIHR1dG9yaWFs)
+* [firefox features](https://www.youtube.com/watch?v=HlHwB7KOTOc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=17&pp=gAQBiAQB)
+* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
