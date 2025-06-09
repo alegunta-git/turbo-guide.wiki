@@ -6,15 +6,7 @@
 * [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
 * [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 
-## YT
-* github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l-H7GyQs4gpEv&t=14
-* PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC-Y37bl2l2
-* gtd 2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
-* DSA : https://www.youtube.com/watch?v=wDgQL8sOgjM&t=418s
-* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
-* gkeep : https://youtu.be/ZPovcDlJ64k?si=LX204fCpHTSRD9CI&t=150
-* radio ex : https://www.youtube.com/watch?v=I6ZRH9Mraqw&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
-* dd yadagiri : https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
+
 
 
 **Roots**
