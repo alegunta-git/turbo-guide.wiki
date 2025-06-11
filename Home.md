@@ -9,21 +9,22 @@ Welcome to the turbo-guide wiki!
 - [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 - [G Finance](https://www.google.com/finance/?hl=en)
 
+
+## Press release
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- https://blog.google/intl/en-in/
+
+## The Hindu Editorial Analysis
+- Master List : https://www.youtube.com/playlist?list=PLJxZBt-LTVo-j3UilMmrcTBxY_U-XS6Ti
+- Nov 2024 : https://www.youtube.com/watch?v=HwR-QhY7-k8&list=PLmMyXRtEtJEYsYjrggO7h4rFKvQB9Tmq&index=3&pp=gAQBiAQB
+
 ## Newspaper
 * https://www.nytimes.com/
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://thebetterindia.com/
-
-**Sensex Data**
-|               | Jan | Feb | Mar   | Apr   | May   | Jun      | Jul | Aug | Sep | Oct | Nov | Dec |
-|---------------|-----|-----|-------|-------|-------|-----     |-----|-----|-----|-----|-----|-----|
-| Sensex-bse    |     |     | 77606 | 79805 | 81721 | 82541    |     |     |     |     |     |     |
-| Gold 10kg 24k |     |     |       | 99180 | 99460 | 99160    |     |     |     |     |     |     |
-| US Dollar     |     |     |       | 85.35 | 85.17 | 85.65     |     |     |     |     |     |     |
-| Brent         |     |     |       | 66.42 | 65.02 | 64.61     |     |     |     |     |     |     |
-
-
 
 
 
