@@ -18,6 +18,11 @@
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
 
+**org study material**
+* [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
+* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+
+
 ## g keep
 * gkeep : https://youtu.be/ZPovcDlJ64k?si=LX204fCpHTSRD9CI&t=150
 * **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
