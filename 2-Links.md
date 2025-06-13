@@ -17,7 +17,6 @@
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * amz - amazon services in action - customers also viewed
 * intitle:index.of?pdf java complete reference
-* https://www.google.com/search?q=book+summary+good+to+great&rlz=1C1CHBF_enIN1097IN1097&oq=book+summary+good+to+great&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yCAgCEAAYFhgeMggIAxAAGBYYHjIICAQQABgWGB4yCAgFEAAYFhgeMggIBhAAGBYYHjIICAcQABgWGB4yDQgIEAAYhgMYgAQYigUyCggJEAAYogQYiQXSAQcyODNqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8
 
 
 
