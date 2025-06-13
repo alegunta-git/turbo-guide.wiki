@@ -179,3 +179,12 @@
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * Veda Vyas : Document the Vedas , Palm Leaves , Scriptures : Organized Knowledge
 * Blooms Taxonomy
+
+**notion AI**
+* Create a business plan for a subscription-based AI tutoring platform.
+* Draft a business proposal for an AI-powered customer service chatbot.
+* Create a project plan for launching an online course
+* Create a to-do list for launching a new website
+
+
+
