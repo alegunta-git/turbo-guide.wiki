@@ -22,6 +22,11 @@
 * [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
 * [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
 
+## gdocs
+* [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
+* tips gdocs : https://www.youtube.com/watch?v=-fd2FLwlnkg
+* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
+
 
 ## g keep
 * gkeep : https://youtu.be/ZPovcDlJ64k?si=LX204fCpHTSRD9CI&t=150
