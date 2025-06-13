@@ -2,6 +2,22 @@
 * radio ex : https://www.youtube.com/watch?v=I6ZRH9Mraqw&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
 * dd yadagiri : https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
 
+
+**Roots**
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+
+**Calculator**
+* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
+* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
+* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
+* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* [fast math skills*](https://managementconsulted.com/fast-math/)
+
+
 ## Key items
 * github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l-H7GyQs4gpEv&t=14
 * gtd 2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
