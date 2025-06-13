@@ -23,7 +23,6 @@
 * gtd 2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
 * PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC-Y37bl2l2
 * DSA : https://www.youtube.com/watch?v=wDgQL8sOgjM&t=418s
-* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
 * [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
 * https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
 * [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
@@ -37,6 +36,13 @@
 **org study material**
 * [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
 * [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+
+
+
+## Kindle
+* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
+* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+
 
 ## gdocs
 * [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb-KkUxxv)
