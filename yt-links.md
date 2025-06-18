@@ -3,9 +3,6 @@
 * dd yadagiri : https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
 
 
-**Roots**
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
 
 **Calculator**
 * 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
