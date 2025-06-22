@@ -1,41 +1,3 @@
-
-**To be done**
-* _PMP guide_
-* _TVM Pbm set_
-* _YT Case study_
-
-**Case Interview**
-* _case in point_
-* _wharton_
-* _mck case study_
-
-### Done
-**UPSC**
-* Master Ans Writing , Feb 5d
-* upsc interview prep , Feb 2d 
-* comitte report , Feb 2d 
-* kindle pyqs , Feb 3d 
-
-**Consultant**
-* Minto Pyramid , Apr 2d 
-* xls Winston , Apr 1d 
-
-**Dev Interview**
-* DSA Hubbard , Feb 5d
-* String Algo Narasimha, Apr 1d
-* Crack Coding Int , Apr 10d
-
-**PM Interview**
-* 101 PM Problem , Apr
-* Dev Mgr Qs , Apr
-* PM 300 qs , Apr
-* Rita PMP , May 1d
-
-**P Finance**
-* NISM 1, May 1d
-* NISM 2 , May 1d
-
-
 ## May
 - 1 upsc dl 
 - 5 ms edge , pr , slef help, upsc ivw 
@@ -65,3 +27,36 @@
 - 12 rework , kindle 3 , black money , evernote
 - 13 NRN murthy
 - 15 th analysis yt , np 
+
+
+
+## R18 reading
+| Category       | Timeline | Topic                 |
+|----------------|----------|-----------------------|
+| P Finance      | May 1d   | NISM 1                |
+|                | May 1d   | NISM 2                |
+|                |          | TVM Pbm set           |
+|                |          | yt case study         |
+|                |          |                       |
+| Consultant     | Apr 2d   | Minto Pyramid         |
+|                | Apr 1d   | xls Winston           |
+|                |          |                       |
+| Case Interview |          | case in point         |
+|                |          | wharton               |
+|                |          | mck case study        |
+|                |          |                       |
+| PM Interview   | Apr 1d   | 101 PM Problem        |
+|                | Apr 1d   | Dev Mgr Qs            |
+|                | Apr 1d   | PM 300 qs             |
+|                | May 1d   | Rita PMP (repeat)     |
+|                |          | PMP guide (repeat)    |
+|                |          |                       |
+| Dev Interview  | Feb 5d   | DSA Hubbard           |
+|                | Apr 2d   | String Algo Narasimha |
+|                | Apr 10d  | Crack Coding In       |
+|                |          |                       |
+| UPSC           | Feb 5d   | Master Ans Writing    |
+|                | Feb 2d   | upsc interview prep   |
+|                | Feb 2d   | comitte report        |
+|                | Feb 3d   | kindle pyqs           |
+|                |          |                       |
