@@ -62,6 +62,7 @@
 * [Advanced Find & Replace with wildcards](https://www.youtube.com/watch?v=xeP9yyg6lF4)
 * [Advanced Find & Replace | Part 1 | Find & Replace - YouTube](https://www.youtube.com/watch?v=ZDuM2oQAiLw)
 
-
+## Finance 
+* fin literacy : https://www.youtube.com/watch?v=vJabNEwZIuc&list=WL&index=2&pp=gAQBiAQB
 
 
