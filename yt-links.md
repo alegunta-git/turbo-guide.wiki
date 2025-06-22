@@ -14,6 +14,7 @@
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
+* apple note : https://youtu.be/0DYGBXO12Jc?si=05h_beGYQ1Kn7WYU
 
 **org study material**
 * [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
