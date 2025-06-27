@@ -1,14 +1,40 @@
-## Apple products
+**Apple Things**
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+
+## Apple Notes
 * apple note : https://youtu.be/0DYGBXO12Jc?si=05h_beGYQ1Kn7WYU
 * apple books : https://www.youtube.com/watch?v=WAfZBNbHVCw&list=WL&index=9&pp=gAQBiAQB
+* [Apple notes](https://www.youtube.com/watch?v=zdoKysc1ttk)
+* [apple notes2 imp](https://youtu.be/9NNCsdpZKn8?si=vk-10DyNvO34D3Ki)
+* [yt Voice Dictation on Macbook](https://www.youtube.com/shorts/VfWygO5nH84)
 
-**kindle**
+
+## Apple products
+basics
+* [MacBook Air Essentials](https://help.apple.com/macbookair/early-2016/)
+* [The best Mac keyboard shortcuts for 2022 | Digital Trends](https://www.digitaltrends.com/computing/mac-keyboard-shortcuts/)
+* [Save time with Mac keyboard shortcuts — Apple Support - YouTube](https://www.youtube.com/watch?v=r2xVvFVp3a4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=30)
+* https://www.howtogeek.com/customize-finder-on-your-mac-for-a-more-productive-experience/
+
+new to mac
+* [new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U&list=WL&index=2)
+* macbook prodvty : https://www.youtube.com/watch?v=7CXmAzZWGyg&list=WL&index=6&pp=gAQBiAQB
+* [yt new to mac](https://www.youtube.com/watch?v=3jeeFc2Vo1U)
+* [How To Scroll On a Mac - YouTube](https://www.youtube.com/watch?v=jQSaMw3S9uA&list=PLmMyXRtEtJEbe9jHvxCL08o6pHnKWJRQ3&index=6)
+
+**macmost**
+* [read web articles safari](https://www.youtube.com/watch?v=QiboqS86hQo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=37&pp=gAQBiAQB)
+* notes tips : https://www.youtube.com/watch?v=yeypOg858NU
+* mac finder : https://www.youtube.com/watch?v=TY_ViHj4gFU
+
+
+## kindle
 * send docs to kindle : https://www.youtube.com/watch?v=ZnE3UJVX8fs&list=WL&index=7&pp=gAQBiAQB
 * export highlights to kindle : https://www.youtube.com/watch?v=nU9Po_hrf5k&list=WL&index=4&pp=gAQBiAQB
 * kindle hl to word : https://www.youtube.com/watch?v=C2FcorU_VHk&list=WL&index=3&pp=gAQBiAQB
 * save kindle hl : https://www.youtube.com/watch?v=S9MrgLNBeJk&list=WL&index=2&pp=gAQBiAQB
 * [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-
 
 ## Browser
 * [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
