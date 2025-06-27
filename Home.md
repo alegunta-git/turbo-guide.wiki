@@ -6,8 +6,8 @@ Welcome to the turbo-guide wiki!
 - [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 
 ## Newspaper
-- [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-- [G Finance](https://www.google.com/finance/?hl=en)
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
 * https://www.nytimes.com/
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
