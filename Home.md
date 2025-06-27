@@ -14,6 +14,12 @@ Welcome to the turbo-guide wiki!
 * https://thebetterindia.com/
 
 
+## github
+* [gh table](http://table-magic.guntrip.co.uk/)
+* https://github.com/alegunta-git/turbo-guide
+* https://github.com/dotproject/dotProject/wiki/Module-Development
+* https://www.ilovepdf.com/jpg_to_pdf
+* https://textcleaner.net/
 
 ## R18 reading
 | Category       | Timeline | Topic                 |
