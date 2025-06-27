@@ -1,25 +1,48 @@
-## Key items
-* radio ex : https://www.youtube.com/watch?v=I6ZRH9Mraqw&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
-* dd yadagiri : https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
-* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
-* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
-* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
-* github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l-H7GyQs4gpEv&t=14
-* gtd 2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
-* PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC-Y37bl2l2
-* DSA : https://www.youtube.com/watch?v=wDgQL8sOgjM&t=418s
-* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
+## Apple products
+* apple note : https://youtu.be/0DYGBXO12Jc?si=05h_beGYQ1Kn7WYU
+
+
+
+## Browser
+* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
+* copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
+* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+
 
 ## onenote
 * [How to Use One-Note for Time Management - YouTube](https://www.youtube.com/watch?v=Bnmr06KXq4Q&list=WL&index=12)
 * [on lesson plans*](https://www.youtube.com/watch?v=n_-30ZXRHeg&list=WL&index=3&pp=gAQBiAQB)
 * [5 hacks onenote sundog*](https://youtu.be/TzRWKoSgRvU?si=rkuPUldUvvCuKp11)
-* apple note : https://youtu.be/0DYGBXO12Jc?si=05h_beGYQ1Kn7WYU
+* [How I summarize note pages in each section to a Summary Page (OneNote) - YouTube](https://www.youtube.com/watch?v=eeUNhOVBdQU&list=WL&index=46)
+* [on tables](https://www.youtube.com/watch?v=Ir9nJo_N2g8&list=WL&index=6&pp=gAQBiAQB)
+* [on hyperlinks](https://youtu.be/BVUmf4Y-fLA?si=FZT7N5DxUQcvGphS)
+* [adv onenote](https://www.youtube.com/watch?v=ESYRCgh4BFY&list=WL&index=5&pp=gAQBiAQB)
+* [How to use OneNote effectively & be more organized - YouTube](https://www.youtube.com/watch?v=I725xySvwug&list=WL&index=43)
+* [get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
+* [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
+* [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
+* https://www.xda-developers.com/reasons-finally-uninstalling-notion-what-replacing-it-with/
 
-**org study material**
+## Evernote
+* [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
+* [evernote hacks](https://www.youtube.com/watch?v=9_nnVaa5UMQ&list=WL&index=7&pp=gAQBiAQB)
+* [Evernote 5 for Mac](https://www.youtube.com/watch?v=7QgB1u0oMAA&list=PLEaqAN8MdyCxVX6AHs82GXbBYukB6XfI8)
+* [How To Use Evernote for CSE Note Making | How to Make UPSC Notes on Evernote - YouTube](https://www.youtube.com/watch?v=hz41-BU6wUw)
+* [yt pl evernote](https://www.youtube.com/playlist?list=PL4I5cq2DfrSrvYFyGDWcQ-VFf9j5qKKPf)
+
+
+## MS Project
+* [ms prj tutorial](https://www.youtube.com/watch?v=BYR_S6ktoFc)
+
+## MS Outlook
+* [How To Create Email Templates in Outlook | My Templates & Quick Parts - YouTube](https://www.youtube.com/watch?v=RSlfhjbIoK8)
+
+## Study 
 * [sm books](https://www.youtube.com/watch?v=AAI6-zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
 * [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
 * tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
+
+
 
 
 ## g keep
@@ -32,21 +55,6 @@
 * [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
 * outline : https://www.youtube.com/watch?v=3ifS9c8I-so&list=WL&index=2&pp=gAQBiAQB
 * apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
-
-## Browser
-* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
-* copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
-* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
-
-## google search
-* [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
-* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
-* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
-* [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
-* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
-* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 
 
 ## Win Utils
@@ -65,4 +73,41 @@
 ## Finance 
 * fin literacy : https://www.youtube.com/watch?v=vJabNEwZIuc&list=WL&index=2&pp=gAQBiAQB
 
+## google search
+* [Google Search Results Page - Overview - YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
+* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
+* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
+* [g search reunion](https://youtu.be/gHGDN9-oFJE?si=Ddl0Rez84DM5OYNc)
+* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
+* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 
+
+## Images
+- [How to Copy and Paste Pictures from Google](https://www.youtube.com/watch?v=Q9X0bZ76avQ&list=WL&index=10)
+- [How to quickly resize multiple images in Windows](https://www.youtube.com/watch?v=19GbI6oFrW0&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=3)
+- [How to merge multiple images (jpeg, png, gif) into one PDF file in Windows 10 - YouTube](https://www.youtube.com/watch?v=bBQe7cAkOfw)
+* [gcf image](https://edu.gcfglobal.org/en/imageediting101/)
+* [ms picture](https://freewindowsvistatutorials.com/workingWithPicturesInWindows7.php)
+* [Batch Rotate Photos with Actions](https://www.youtube.com/watch?v=tf80sF3_0L4&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=26)
+* [How to Use the Snipping Tool](https://www.howtogeek.com/207754/how-to-use-the-snipping-tool-in-windows-to-take-screenshots/)
+* [How to Screenshot on Windows 10](https://www.howtogeek.com/226280/how-to-take-screenshots-in-windows-10/)
+* [How to Take a Screen Shot](https://www.youtube.com/watch?v=InW_AXV8Dc4&list=WL&index=22)
+* [Take a Screenshot of a Drop Down Menu](https://www.youtube.com/watch?v=qFa7Dpwm89M&list=WL&index=18)
+* [How to take Screenshot of Drop-Down Menu or Popup in Win 10](https://www.youtube.com/watch?v=pfCM45iXvaI&list=WL&index=24)
+* [How to Use Greenshot for Windows - YouTube](https://www.youtube.com/watch?v=j45VKCrNYBE)
+* [Use Greenshot for Taking Screenshots](https://www.youtube.com/watch?v=UdeYSC2ZZso&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=20)
+
+
+## Key items scrub this later
+* radio ex : https://www.youtube.com/watch?v=I6ZRH9Mraqw&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
+* dd yadagiri : https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEaEIyRAS-Slt7I1wbfar0tt&index=3&pp=gAQBiAQB
+* https://www.thegoodtrade.com/features/what-is-a-commonplace-book/
+* [80 20 examples](https://www.thelangelfirm.com/debt-collection-defense-blog/2018/august/100-examples-of-the-80-20-rule/)
+* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a-_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+* github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l-H7GyQs4gpEv&t=14
+* gtd 2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
+* PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC-Y37bl2l2
+* DSA : https://www.youtube.com/watch?v=wDgQL8sOgjM&t=418s
+* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
