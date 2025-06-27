@@ -1,12 +1,7 @@
-## github
-* [gh table](http://table-magic.guntrip.co.uk/)
-* https://github.com/alegunta-git/turbo-guide
-* https://github.com/dotproject/dotProject/wiki/Module-Development
-
-## Tools
-* https://textcleaner.net/
-* https://www.ilovepdf.com/jpg_to_pdf
-* [alt sw](https://alternative.me/)
+## Kindle
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+* https://mail.rediff.com/cgi-bin/login.cgi
 
 **Shopping**
 * [Amz IND](https://www.amazon.in/)
@@ -14,16 +9,18 @@
 * https://www.flipkart.com/books-store
 * [Google shopping](https://shopping.google.com/?pli=1)
 
-## Book Catalog
+## Books
 * [goodreads](https://www.goodreads.com/)
 * [crossword](https://www.crossword.in/collections/books)
-
-## Book Search
 * intitle:index.of?pdf java complete reference
 * book summary good to great
 * amazon books best sellers 2024
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * amz - amazon services in action - customers also viewed
+
+## gpt
+* https://chatgpt.com/
+* https://www.perplexity.ai/
 
 ## Google
 * https://www.google.com/advanced_search ( use : iphone 15 Site: https://www.theverge.com )
@@ -40,9 +37,6 @@
 * indeed
 * glassdoor
 
-## gpt
-* https://chatgpt.com/
-* https://www.perplexity.ai/
 
 ## QA
 * https://en.wikipedia.org/wiki/Main_Page
@@ -71,13 +65,10 @@
 * https://ocw.mit.edu/
 * https://www.citehr.com/
 
-## Email
+## Drive
 * gm
-* https://mail.rediff.com/cgi-bin/login.cgi
 * ol
 * Wa
-
-## Drive
 * dpb
 * gd
 * od
@@ -86,7 +77,7 @@
 * nfl
 * amz prime
 * hotstar
-* yt music
+* https://music.youtube.com/
 
 ## Travel 
 * uber
@@ -95,4 +86,7 @@
 * g flights
 * redbus
 
+
+## Tools
+* [alt sw](https://alternative.me/)
 
