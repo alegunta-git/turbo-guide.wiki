@@ -1,3 +1,14 @@
+## Press release
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- https://blog.google/intl/en-in/
+
+## The Hindu Editorial Analysis
+- Master List : https://www.youtube.com/playlist?list=PLJxZBt-LTVo-j3UilMmrcTBxY_U-XS6Ti
+- Nov 2024 : https://www.youtube.com/watch?v=HwR-QhY7-k8&list=PLmMyXRtEtJEYsYjrggO7h4rFKvQB9Tmq&index=3&pp=gAQBiAQB
+
+
 ## NP snippets
 ### June
 * Gdp 6.5%,iip 2.7%,
