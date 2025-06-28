@@ -1,13 +1,45 @@
+## Device
+* Lenovo
+* HP
+* Apple pc 
+* Apple cloud
+* Kindle
+* Android
+
+## provider
+* ACT
+* Jio
+* airtel
+
+## Email
+* gm
+* https://mail.rediff.com/cgi-bin/login.cgi
+* outlook
+
+## Drive
+* dropbox
+* g drive
+* onedrive
+
+## Streaming
+* https://www.netflix.com/in/
+* https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root
+* https://www.hotstar.com/in/home?ref=%2Fin
+
+
+## Shopping
+* https://www.amazon.in/
+* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
+* https://www.flipkart.com/books-store
+* https://shopping.google.com/?pli=1)
+
+
 ## Kindle
 * https://www.amazon.com/sendtokindle
 * https://read.amazon.in/landing
-* https://mail.rediff.com/cgi-bin/login.cgi
 
-**Shopping**
-* [Amz IND](https://www.amazon.in/)
-* [Amz USA](https://www.amazon.com/s?k=pixel&ref=nb_sb_noss)
-* https://www.flipkart.com/books-store
-* [Google shopping](https://shopping.google.com/?pli=1)
+
+
 
 ## Books
 * [goodreads](https://www.goodreads.com/)
