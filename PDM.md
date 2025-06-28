@@ -110,6 +110,7 @@
 * [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
 
 ## UX
+* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
 * 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
 * [UI Patterns](https://ui-patterns.com/patterns)
 * [UI patterns list](https://design.mindsphere.io/patterns/button.html)
@@ -125,6 +126,21 @@
 * https://getbootstrap.com/docs/4.0/components/buttons/
 * tw notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
 * tw portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+
+
+## System Design
+* [blog SD prep](https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/)
+* https://dev.to/somadevtoo/the-software-design-system-design-interview-preparation-roadmap-with-resources-1no0
+* [hn t10 sysdia](https://hackernoon.com/10-tips-for-using-diagrams-to-ace-the-system-design-interview-906p3609)
+* https://blog.algomaster.io/p/30-system-design-concepts
+* https://dev.to/alexr/14-case-studies-master-system-design-in-a-month-2jk2
+* https://dev.to/somadevtoo/top-15-system-design-resources-for-programming-interviews-1m15
+* [Dist sys patterns](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+* [Latency numbers](https://gist.github.com/jboner/2841832)
+* [Back of envelope](https://www.codementor.io/@robinpalotai/back-of-the-envelope-calculation-for-system-design-interviews-z4ljbsp5l)
+* [dt Calc Capacity](https://dev.to/ievolved/how-i-calculate-capacity-for-systems-design-3477)
+* [Caching](https://dzone.com/articles/introducing-amp-assimilating-caching-quick-read-fo)
+* [Scaler Articles](https://www.scaler.com/topics/articles/)
 
 
 ## PDM Hands on
