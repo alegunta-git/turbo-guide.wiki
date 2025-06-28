@@ -109,23 +109,23 @@
 * [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
 * [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
 
+## UX
+* 3 30 300 rule : https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/
+* [UI Patterns](https://ui-patterns.com/patterns)
+* [UI patterns list](https://design.mindsphere.io/patterns/button.html)
+* https://www.patternfly.org/components/accordion
+* UX Case Study : https://dribbble.com/shots/20950832-UX-Case-Study
+* [Case study behance Furniture app](https://www.behance.net/gallery/132194189/Furniture-App-UIUX-Case-Study)
+* [UX KB](https://uxknowledgebase.com/table-of-contents-4d24ed5114ac)
+* [UI Elements](https://www.usability.gov/how-to-and-tools/methods/user-interface-elements.html)
+* [40 ui elements](https://blog.logrocket.com/ux-design/40-essential-ui-elements/)
+* [ui control guidelines*](https://balsamiq.com/learn/ui-control-guidelines/)
+* [ui controls balasmiq](https://balsamiq.com/learn/courses/intro-to-ui-design/ui-controls/)
+* [UI codecademy](https://www.codecademy.com/resources/docs/uiux/button)
+* https://getbootstrap.com/docs/4.0/components/buttons/
+* tw notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
+* tw portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
 
-## Shortcut keys
-* https://ss64.com/nt/
-* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
-* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
-* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
-* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
-
-## help docs 
-* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
-* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
-* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
-* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
-* [G Seo](https://developers.google.com/search/docs)
-* [g sheets](https://support.google.com/a/users/answer/9282959)
-* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
-* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 
 ## PDM Hands on
 **Skills**
@@ -398,6 +398,22 @@ sql
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
+## Shortcut keys
+* https://ss64.com/nt/
+* [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
+* [Chrome SC Keys](https://support.google.com/chrome/answer/157179?hl=en&co=GENIE.Platform%3DDesktop)
+* [xls short cut2](https://www.myonlinetraininghub.com/excel-shortcuts)
+* [xls Shortcuts](https://shortcutworld.com/Excel/win/Microsoft-Excel_Shortcuts)
+
+## help docs 
+* [G Keep help](https://support.google.com/keep/?hl=en#topic=6262468)
+* [G Calendar help](https://support.google.com/calendar/?hl=en#topic=10509740)
+* [G Drive help](https://support.google.com/drive/?hl=en#topic=14940)
+* [G Mail help](https://support.google.com/mail/?hl=en#topic=7065107)
+* [G Seo](https://developers.google.com/search/docs)
+* [g sheets](https://support.google.com/a/users/answer/9282959)
+* [g docs](https://support.google.com/a/users/answer/9282664?visit_id=638558829940772340-4019882282&hl=en&rd=1)
+* [G Merchant Center](https://support.google.com/merchants/answer/7052112?visit_id=638486059717068181-155628677&hl=en&rd=1)
 
 
 
