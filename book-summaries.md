@@ -7,18 +7,18 @@
 * [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
 
 
+## Letters
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 
-## Suggested reading
-* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
-* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
-* [70 dev books](https://learntocodewith.me/posts/programming-books/)
-* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
-* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
-* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
-* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
-* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
-* [bk Investing](https://groww.in/blog/best-books-investing)
+## Fin reading
+* [Fin Formulas index](https://financeformulas.net/index.html)
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
 
+## Zerodha uni
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/modules/
+* https://zerodha.com/varsity/module/personalfinance/
 
 ## Agile
 * https://srinathramakrishnan.wordpress.com/
@@ -35,3 +35,14 @@
 * https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
 * https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
 
+
+## Suggested reading
+* [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
+* [fromdev](https://www.fromdev.com/2013/10/Best-Python-Books.html)
+* [70 dev books](https://learntocodewith.me/posts/programming-books/)
+* [Agile ICPCAT book list](https://agilemania.com/icp-cat-books-list)
+* [21 Devops books](https://www.plutora.com/devops-at-scale/books)
+* [Amz MgrGuide](https://www.amazon.com/dp/B0BTBJZMVH?&linkCode=sl1&tag=vdggroup-20&linkId=3e5ff4108967f03da0927d6590e759ab&language=en_US&ref_=as_li_ss_tl)
+* [10 investment books](https://tradebrains.in/10-must-read-books-for-stock-market-investors/)
+* [15 investment books](https://groww.in/blog/books-investing-stock-markets-trading)
+* [bk Investing](https://groww.in/blog/best-books-investing)
