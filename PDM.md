@@ -96,6 +96,20 @@
 * [GSearch](https://static.googleusercontent.com/media/www.google.com/en//support/enterprise/static/gsa/docs/admin/current/gsa_doc_set/xml_reference/xml_reference.pdf)
 
 
+## Web design links
+* [web style guide](https://webstyleguide.com/wsg3/index.html)
+* [web design guidelines](https://designsystem.digital.gov/)
+* [Wireframes](https://webdesign.tutsplus.com/a-beginners-guide-to-wireframing--webdesign-7399a)
+* https://www.sitesaga.com/types-of-websites/
+* [9 types websites](https://99designs.com/blog/web-digital/types-of-websites/)
+* [Local Navigation](https://www.nngroup.com/articles/local-navigation/)
+* [25 pages ecomm](https://www.barrelny.com/posts/25-must-have-pages-for-your-ecommerce-website)
+* [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/)  
+* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
+
+
 ## Shortcut keys
 * https://ss64.com/nt/
 * [IMP shortcut keys](https://shortcutworld.com/Shortcuts)
