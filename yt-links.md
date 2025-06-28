@@ -1,3 +1,11 @@
+**PKM**
+* https://www.xda-developers.com/productivity-hacks-discovered-after-testing-dozens-of-personal-knowledge-management-tools/
+* [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
+* [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
+* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
+* Veda Vyas : Document the Vedas , Palm Leaves , Scriptures : Organized Knowledge
+* Blooms Taxonomy
+
 ## Language
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
