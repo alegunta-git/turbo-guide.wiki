@@ -13,6 +13,7 @@
 * [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
 * [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
+* 10 best investing books : https://www.youtube.com/watch?v=ON6H-BmL50g&list=WL&index=4&pp=gAQBiAQB0gcJCd4JAYcqIYzv
 
 ## blogs
 * https://www.basunivesh.com/am-i-rich-or-poor/
