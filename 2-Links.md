@@ -1,15 +1,3 @@
-## Device
-* Lenovo
-* HP
-* Apple pc 
-* Apple cloud
-* Kindle
-* Android
-
-## provider
-* ACT
-* Jio
-* airtel
 
 ## Email
 * gm
