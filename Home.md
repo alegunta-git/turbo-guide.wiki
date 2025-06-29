@@ -13,6 +13,9 @@ Welcome to the turbo-guide wiki!
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://thebetterindia.com/
 
+## The Hindu Editorial Analysis
+- Master List : https://www.youtube.com/playlist?list=PLJxZBt-LTVo-j3UilMmrcTBxY_U-XS6Ti
+- Nov 2024 : https://www.youtube.com/watch?v=HwR-QhY7-k8&list=PLmMyXRtEtJEYsYjrggO7h4rFKvQB9Tmq&index=3&pp=gAQBiAQB
 
 ## github
 * [gh table](http://table-magic.guntrip.co.uk/)
