@@ -1,10 +1,4 @@
-## Press release
-- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
-- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
-- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-- https://blog.google/intl/en-in/
-
-### April
+## April
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
 * India’s Fight Against Anemia : https://pib.gov.in/PressReleasePage.aspx?PRID=2122623
 * Trainee ias officer : https://pib.gov.in/PressReleasePage.aspx?PRID=2123043
@@ -15,6 +9,6 @@
 * gyan post : https://pib.gov.in/PressReleasePage.aspx?PRID=2124967
 * roadmap : https://pib.gov.in/PressReleasePage.aspx?PRID=2124961
 
-### May
+## May
 * UIDAI Face authentication pilot NEET :https://pib.gov.in/PressReleasePage.aspx?PRID=2127017
 * “Phulera Ka Panchayati Raj” : https://pib.gov.in/PressReleasePage.aspx?PRID=2126985
