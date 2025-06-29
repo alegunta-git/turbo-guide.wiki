@@ -2,8 +2,6 @@
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
-* Veda Vyas : Document the Vedas , Palm Leaves , Scriptures : Organized Knowledge
-* Blooms Taxonomy
 
 **Apple Things**
 * [culture code things](https://culturedcode.com/things/features/)
