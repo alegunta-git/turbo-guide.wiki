@@ -1,35 +1,18 @@
 **PKM**
-
 * [common place book](https://ryanholiday.net/how-and-why-to-keep-a-commonplace-book/)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30-things-to-do-when-you-are-bored-and-have-a-computer/)
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * Veda Vyas : Document the Vedas , Palm Leaves , Scriptures : Organized Knowledge
 * Blooms Taxonomy
 
-
-
-## Apple
-
 **Apple Things**
 * [culture code things](https://culturedcode.com/things/features/)
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-
-
-
-
 * [cp content g keep](https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB)
-
-
-
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-
-
 * [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
 * [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
-
-
-
 * [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
 * copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
