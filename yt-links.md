@@ -37,7 +37,7 @@
 * [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing-templates-for-google-docs-pack-of-3)
 * [Write book summary](https://copywritingcourse.com/how-to-write-a-book-summary/)
-
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
 
 ## MS Office
 * [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
