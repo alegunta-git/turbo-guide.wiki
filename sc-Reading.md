@@ -1,3 +1,24 @@
+## Wishlist
+* LIG : Cooking , Driving 2w 4w , Device O&M , EPC
+* BSA : Reqs , use case , user stories , babok
+* PDM ivw : Lin . Gayle , prd design , guesstimation
+* PDM Hands on : Roadmap , IA , UX , UI , U Persona , u Stories , wireframes , U Journey , Press release , FAQ , spec , DB models
+* PDM Tech : HTML CSS  SQL python HTTP API JSON NP++ chromedev 
+* P fin : IMS summary , NCFM MF , NISM , P fin USA , P fin IN , etw Qs , yt case study , Masters WB PL Dr Alexander JAIIB income tax
+* UpSC : NP TH Analysis , press release , Toppers ans scripts
+* Agile : CSM CSPO SAFE
+* JIRA : basics JQL admin 
+* Devops : GitHub Jenkins docker 
+* Scalability : Sys design , high scalability blogs 
+* prd domain : IR Search ML 
+* Svc domain : ecomm magento , CMS PHP , cloud AWS , mobile IOS Android , API 
+* Search : g search , gpt 
+* excel : fx , fin modeling 
+* PPT : tips , sc , minto pyramid , mck deck
+* case ivw : fx , case in pt , Wharton deck , case math 
+* PM : case studies , pmbok/pmp exam , wbs , estimation , ms project , ab prj financials , quality tools run c 
+
+
 ## R18 reading
 | Category       | Timeline | Topic                 |
 |----------------|----------|-----------------------|
