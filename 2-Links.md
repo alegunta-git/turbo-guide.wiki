@@ -1,8 +1,18 @@
-## Devices
-* a 
+## Newspaper
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [The Indian Express](https://indianexpress.com/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+* https://www.andhrajyothy.com/
+* https://www.nytimes.com/
 
-## wifi
-* a 
+## Fin News
+* [G Finance](https://www.google.com/finance/?hl=en)
+* https://economictimes.indiatimes.com/?from=mdr
+
+## Amazon PR
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- https://blog.google/intl/en-in/
+* https://thebetterindia.com/
 
 ## Email
 * gm
