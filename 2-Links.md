@@ -12,7 +12,7 @@
 ## Amazon PR
 - [Amazon PR](https://press.aboutamazon.com/press-release-archive)
 - https://blog.google/intl/en-in/
-* https://thebetterindia.com/
+- https://thebetterindia.com/
 
 ## Email
 * gm
