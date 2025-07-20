@@ -1,6 +1,7 @@
 **Apple**
 * [culture code things](https://culturedcode.com/things/features/)
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Get organized with Apple notes](https://youtube.com/playlist?list=PLOnPAtTlmNT9JIYljWOS7QQMtkBDcFt4o&si=0RwRS7QoLODIDyic)
 
 **GTD**
 * gtd2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
