@@ -28,7 +28,6 @@
 * [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
 * [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
 * 10 best investing books : https://www.youtube.com/watch?v=ON6H-BmL50g&list=WL&index=4&pp=gAQBiAQB0gcJCd4JAYcqIYzv
-**Fin Planning**
 * [6 fin tools](https://www.youtube.com/watch?v=_ZvK35NlI8Q&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=30&pp=gAQBiAQB)
 * [6 fin rules](https://www.youtube.com/watch?v=RdVyjKRxZfs&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=25&pp=gAQBiAQB)
 * [Fin planning 1](https://www.youtube.com/watch?v=xOhbfd0qANI&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=31&pp=gAQBiAQB)
