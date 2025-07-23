@@ -41,6 +41,7 @@
 * amazon books best sellers 2024
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * amz - amazon services in action - customers also viewed
+* https://libgen.is/
 
 ## gpt
 * https://chatgpt.com/
