@@ -7,6 +7,14 @@
 * https://www.calculator.net/sitemap.html
 * http://emicalculator.net/loan-calculator/#
 
+
+
+## NISM and TVM
+* [excel tvm](https://www.youtube.com/watch?v=TDpuYH7d7Nc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)
+* [TVM CFP Rahul A](https://www.youtube.com/watch?v=XxJcfe5uppY&list=PLaszgMtgc9pnzmIQWYSEqPU6tU2fMnltp)
+* [NISM Cert](https://www.youtube.com/playlist?list=PLHZhh8OWIA9S1GvYPCSuZTDuVo6ycPC-j)
+
+
 **Fin Planning**
 * [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
 * [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
@@ -41,12 +49,12 @@
 * Equity MF screener : https://freefincal.com/equity-mutual-fund-screener-july-2024-shortlist-consistent-performers/
 
 
-**MF links**
+**MF Tracker**
 * [morning star](https://www.morningstar.in/funds.aspx)
 * [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
 * [MF MoneyControl](https://www.moneycontrol.com/mutual-funds/find-fund/)
 * [valueresearchonline.com](http://valueresearchonline.com/)
-* https://gurus.rediff.com/question/qdtl/money/which-best-mutual-funds-india-january-2025-long-term-wealth/5192323
+
 
 **Stock market links**
 * [moneycontrol.com](http://moneycontrol.com/)
@@ -64,10 +72,7 @@
 
 
 
-## NISM and TVM
-* [excel tvm](https://www.youtube.com/watch?v=TDpuYH7d7Nc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)
-* [TVM CFP Rahul A](https://www.youtube.com/watch?v=XxJcfe5uppY&list=PLaszgMtgc9pnzmIQWYSEqPU6tU2fMnltp)
-* [NISM Cert](https://www.youtube.com/playlist?list=PLHZhh8OWIA9S1GvYPCSuZTDuVo6ycPC-j)
+
 
 
 ## Formula
@@ -81,9 +86,7 @@
 ## Ratios
 * [11 thumb rules](https://www.youtube.com/watch?v=w3Y0-Keho9Y&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=6&pp=gAQBiAQB)
 * [10 rules investing](https://www.youtube.com/watch?v=rfScEFtcx3s&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=34&pp=gAQBiAQB)
-* [5 ratio mf](https://www.youtube.com/watch?v=X1rbN1VRaxc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=37&pp=gAQBiAQB)
-* [sip 8 4 3 ](https://www.youtube.com/watch?v=dzzC8i0reUw&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=52&pp=gAQBiAQB)
-* [15 65 20](https://www.youtube.com/watch?v=NEzqHbtGa9U&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=10&pp=gAQBiAQB)
+
 * [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
 
 ## Fin Planning
@@ -106,7 +109,7 @@
 * Wint wealth PL : https://www.youtube.com/@WintWealthYT/playlists
 
 
-## MF
+** yt MF**
 * [How to consolidate your mutual funds](https://www.youtube.com/watch?v=nTFOwFmsyA4)
 * [5 mf pf](https://www.youtube.com/watch?v=H0q-JnF1gh4&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=13&pp=gAQBiAQB)
 * [invest lump sum mf*](https://www.youtube.com/watch?v=A01OtTSq3wg&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=3&pp=gAQBiAQB)
@@ -120,6 +123,20 @@
 * [mf screener](https://www.youtube.com/watch?v=Y4NTACsUn6Y&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=12&pp=gAQBiAQB)
 * [mf p/f](https://www.youtube.com/watch?v=_RYyyCcpyaA&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)
 * [mf ram prasad](https://www.youtube.com/watch?v=dt60T00CHh4&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=11&pp=gAQBiAQB)
+* [5 ratio mf](https://www.youtube.com/watch?v=X1rbN1VRaxc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=37&pp=gAQBiAQB)
+* [sip 8 4 3 ](https://www.youtube.com/watch?v=dzzC8i0reUw&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=52&pp=gAQBiAQB)
+* [15 65 20](https://www.youtube.com/watch?v=NEzqHbtGa9U&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=10&pp=gAQBiAQB)
+
+**MF Links**
+* [MF glossary](https://cafemutual.com/glossary)
+* [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
+* [top mf 2022](https://bemoneyaware.com/top-mutual-funds/)
+* [MF jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
+* [MF crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
+* [MF best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
+* [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
+* [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
+* [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
 
 ## Stocks
 * [sec howto](https://www.youtube.com/watch?v=MMtd5BXcNnM&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)
@@ -175,15 +192,5 @@
 * https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-apartments-struggle-with-governance/articleshow/120847122.cms
 * https://www.businesstoday.in/personal-finance/investment/story/sips-alone-wont-secure-your-future-says-this-financial-planner-heres-why-goal-based-investing-matters-481190-2025-06-20
 * https://www.businesstoday.in/personal-finance/real-estate/story/when-you-book-an-under-construction-flat-in-india-a-wealth-advisor-flags-the-silent-risks-480786-2025-06-18
+* https://gurus.rediff.com/question/qdtl/money/which-best-mutual-funds-india-january-2025-long-term-wealth/5192323
 
-
-## Links
-* [MF glossary](https://cafemutual.com/glossary)
-* [Index funds](https://in.investing.com/analysis/2-nifty-50-index-funds-with-lowest-expense-ratio-200593101)
-* [top mf 2022](https://bemoneyaware.com/top-mutual-funds/)
-* [MF jago](https://www.jagoinvestor.com/2012/05/mutual-funds-performance-vs-benchmark.html)
-* [MF crisil](https://www.crisil.com/en/home/what-we-do/financial-products/mf-ranking.html)
-* [MF best sip](https://www.etmoney.com/mutual-funds/featured/best-sip-funds/18)
-* [rediff best sip](https://m.rediff.com/amp/getahead/report/the-best-sip-for-long-term-investment/20231031.htm)
-* [Track MF](https://www.personalfn.com/dwl/Mutual-Funds/5-effective-ways-to-track-your-mutual-fund-investment-performance)
-* [MF Retirement](https://economictimes.indiatimes.com/markets/expert-view/can-one-retire-just-by-investing-in-mutual-funds-atul-shinghal-explains/articleshow/98532487.cms)
