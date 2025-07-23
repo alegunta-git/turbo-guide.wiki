@@ -156,6 +156,9 @@
 * [mf screener](https://freefincal.com/equity-mutual-fund-screener-april-2024-shortlist-consistent-performers/)
 * [networth](https://freefincal.com/how-i-learnt-to-keep-it-simple-and-build-a-net-worth-19-times-my-annual-expenses/)
 * Equity MF screener : https://freefincal.com/equity-mutual-fund-screener-july-2024-shortlist-consistent-performers/
+* https://freefincal.com/revised-capital-gains-taxation-rules-ready-reckoner-for-fy-2025-2026/
+* https://freefincal.com/i-lost-six-months-income-in-fo-and-ditched-it-for-systematic-investing/
+
 
 ## Q and A
 * https://m.rediff.com/amp/getahead/report/how-to-turn-rs-1-lakh-into-rs-1-crore/20250109.htm
@@ -173,3 +176,6 @@
 * https://www.ndtvprofit.com/personal-finance/rs-1-lakh-monthly-salary-here-are-your-best-possible-investment-bets-today
 * https://www.livemint.com/money/personal-finance/my-dad-asked-me-how-should-i-invest-10-lakh-i-gave-him-ai-instead-what-happened-next-shocked-me-retirement-11752212531014.html
 * https://www.newtraderu.com/2025/07/20/people-who-build-real-wealth-dont-waste-time-on-these-5-activities/
+* https://www-ndtvprofit-com.cdn.ampproject.org/v/s/www.ndtvprofit.com/amp/personal-finance/girls-just-wanna-have-funds-why-gendered-money-mindsets-need-to-go?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=17524179224472&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fwww.ndtvprofit.com%2Fpersonal-finance%2Fgirls-just-wanna-have-funds-why-gendered-money-mindsets-need-to-go
+* https://m-economictimes-com.cdn.ampproject.org/v/s/m.economictimes.com/magazines/panache/ca-says-you-dont-need-rs-50-lakh-in-bank-to-invest-like-the-rich-suggests-a-3-small-steps-to-start-with/amp_articleshow/122735538.cms?amp_gsa=1&amp_js_v=a9&usqp=mq331AQGsAEggAID#amp_tf=From%20%251%24s&aoh=17528989643316&csi=0&referrer=https%3A%2F%2Fwww.google.com&ampshare=https%3A%2F%2Fm.economictimes.com%2Fmagazines%2Fpanache%2Fca-says-you-dont-need-rs-50-lakh-in-bank-to-invest-like-the-rich-suggests-a-3-small-steps-to-start-with%2Farticleshow%2F122735538.cms
+
