@@ -10,7 +10,12 @@
 
 ### API Test
 
-## BSA
+## BSA 
+- Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
+- Change Req , Handle CR , Process modeling 
+- Use case framework , Explain Use cases , User stories , How capture functional reqs , 
+- Test Planning/Test Creation / test execution 
+
 **BSA blogs**
 * [BSA Tools](https://www.softwaretestinghelp.com/business-analysis-tools/)
 * [BSA docs](https://thebusinessanalystjobdescription.com/documents-created-by-a-business-analyst/)
