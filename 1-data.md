@@ -1,3 +1,13 @@
+## Week end checklist
+| DAILY         | WEEK END      | LOG         | BUJO          | OFC            | LIST          |
+|---------------|---------------|-------------|---------------|----------------|---------------|
+| Diary notes   | Sensex        | Reading log | Monthly task  | Ofc okr        | Uid           |
+| Blsd exercise | Income        | Epc log     | Tasks home    | Ofc leave plan | 101 Vendor    |
+| Sleep wakeup  | Expense xls   | Doc vst log | Tasks office  |                | Contacts list |
+| Meal prep     | Investment 1p | Travel log  | Ideas         |                |               |
+|               |               |             | Projects      |                |               |
+
+
 
 **P Finance**
 | E Fund | Insurance        | Debt  | Debt      | Equity                 | others      | Plan            |
