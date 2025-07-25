@@ -20,6 +20,8 @@
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 * [Google Search Results Page * Overview * YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
 * [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [art og googling](https://www.youtube.com/watch?v=bNbPtThW2fM&list=WL&index=2&pp=gAQBiAQB)
+* [Browser basics](https://www.youtube.com/watch?v=FxirRVJWUTs&list=WL&index=13&pp=gAQBiAQB0gcJCcwJAYcqIYzv)
 
 ## GTD
 **Apple**
@@ -30,6 +32,7 @@
 **wiki repo**
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l*H7GyQs4gpEv&t=14
+* [how to sell](https://www.youtube.com/watch?v=_1HEIe7sU0I&list=WL&index=8&pp=gAQBiAQB)
 
 
 **PKM**
@@ -41,6 +44,7 @@
 * [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a*_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30*things*to*do*when*you*are*bored*and*have*a*computer/)
 * [80 20 examples](https://www.thelangelfirm.com/debt*collection*defense*blog/2018/august/100*examples*of*the*80*20*rule/)
+* [BASB](https://www.youtube.com/watch?v=SjZSy8s2VEE&list=WL&index=3&pp=gAQBiAQB)
 
 **org at home**
 * [org home docs*](https://www.youtube.com/watch?v=vwOidq7QQ*k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=23&pp=gAQBiAQB)
