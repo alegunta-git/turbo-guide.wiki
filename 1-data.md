@@ -55,7 +55,7 @@
 | UPSC         | The Hindu editorials , Identify Key message in np article , Press release PIB , Ind Eco survey , |
 
 ## Reading Topics
-* **LIG** : Cooking , Driving 2w 4w , Device O&M , EPC
+
 * **UPSC** : NP TH Analysis , press release , Toppers ans scripts
 * **P fin** 
   * IMS summary , NCFM MF , NISM , P fin USA , P fin IN , 
