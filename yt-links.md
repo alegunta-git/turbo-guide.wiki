@@ -1,70 +1,33 @@
-**Apple**
-* [culture code things](https://culturedcode.com/things/features/)
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-* [Get organized with Apple notes](https://youtube.com/playlist?list=PLOnPAtTlmNT9JIYljWOS7QQMtkBDcFt4o&si=0RwRS7QoLODIDyic)
-
-
 ## google search
-* [Google Search Results Page * Overview * YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
 * [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
 * [g search reunion](https://youtu.be/gHGDN9*oFJE?si=Ddl0Rez84DM5OYNc)
 * [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+* [Google Search Results Page * Overview * YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 
-**GTD**
-* gtd2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
-* PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC*Y37bl2l2
-* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a*_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
-* [30 Things bored](https://www.thegeekstuff.com/2010/03/30*things*to*do*when*you*are*bored*and*have*a*computer/)
-* [80 20 examples](https://www.thelangelfirm.com/debt*collection*defense*blog/2018/august/100*examples*of*the*80*20*rule/)
+## GTD
+**Apple**
+* [culture code things](https://culturedcode.com/things/features/)
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+* [Get organized with Apple notes](https://youtube.com/playlist?list=PLOnPAtTlmNT9JIYljWOS7QQMtkBDcFt4o&si=0RwRS7QoLODIDyic)
+
+**wiki repo**
+* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
+* github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l*H7GyQs4gpEv&t=14
+
 
 **PKM**
 * [common place book](https://ryanholiday.net/how*and*why*to*keep*a*commonplace*book/)
 * https://www.thegoodtrade.com/features/what*is*a*commonplace*book/
-* [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
-* github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l*H7GyQs4gpEv&t=14
 * DSA : https://www.youtube.com/watch?v=wDgQL8sOgjM&t=418s
-
-
-## Study 
-* [sm books](https://www.youtube.com/watch?v=AAI6*zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
-* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
-* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
-* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
-* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
-* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
-
-## G Suite
-* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
-* copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
-* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
-* [cp content g keep](https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB)
-* gkeep : https://youtu.be/ZPovcDlJ64k?si=LX204fCpHTSRD9CI&t=150
-* **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
-* [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb*KkUxxv)
-* tips gdocs : https://www.youtube.com/watch?v=*fd2FLwlnkg
-* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
-* [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing*templates*for*google*docs*pack*of*3)
-* [Write book summary](https://copywritingcourse.com/how*to*write*a*book*summary/)
-* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
-
-## MS Office
-* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-* md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
-* fin literacy : https://www.youtube.com/watch?v=vJabNEwZIuc&list=WL&index=2&pp=gAQBiAQB
-* outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
-* apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
-
-
-**bujo**
-* [bujo](https://youtu.be/fm15cmYU0IM?si=Kj_G8bhiOyx6jSeA)
-* [bujo guide](https://youtu.be/DRt8j7H1GvE?si=urSpgB2tKbHMWILW)
-* [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
-* [timebox](https://youtu.be/GBXpSr1TXgk?si=6pZI0zlh34m_b_pX)
-
+* PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC*Y37bl2l2
+* gtd2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
+* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a*_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+* [30 Things bored](https://www.thegeekstuff.com/2010/03/30*things*to*do*when*you*are*bored*and*have*a*computer/)
+* [80 20 examples](https://www.thelangelfirm.com/debt*collection*defense*blog/2018/august/100*examples*of*the*80*20*rule/)
 
 **org at home**
 * [org home docs*](https://www.youtube.com/watch?v=vwOidq7QQ*k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=23&pp=gAQBiAQB)
@@ -73,6 +36,12 @@
 * [org documents easily in malayalam](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E*sI8KPcC6Ds&index=12)
 * [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting*started/flying*lessons/routines/#google_vignette)
 
+
+**bujo**
+* [bujo](https://youtu.be/fm15cmYU0IM?si=Kj_G8bhiOyx6jSeA)
+* [bujo guide](https://youtu.be/DRt8j7H1GvE?si=urSpgB2tKbHMWILW)
+* [Bujo](https://youtu.be/fm15cmYU0IM?si=mcn0gGFj0SSeAD9V)
+* [timebox](https://youtu.be/GBXpSr1TXgk?si=6pZI0zlh34m_b_pX)
 
 **Tiago Forte**
 * Tiago Forte : https://www.youtube.com/@TiagoForte/playlists
@@ -83,7 +52,38 @@
 * [tiago ai bk smry](https://www.youtube.com/watch?v=l8oAZBBFG6k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=30&pp=gAQBiAQB)
 * [tiago process](https://www.youtube.com/watch?v=C7MP2yQs0xk&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=27&pp=gAQBiAQB)
 
+## Tools
+**Browser**
+* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
+* copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
+* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
 
+**g keep**
+* [cp content g keep](https://www.youtube.com/watch?v=4hK_y24T8BI&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=2&pp=gAQBiAQB)
+* gkeep : https://youtu.be/ZPovcDlJ64k?si=LX204fCpHTSRD9CI&t=150
+* **save docs to g keep** : https://www.youtube.com/watch?v=LtBsIohTe5Y&list=WL&index=7&pp=gAQBiAQB
+
+**g docs**
+* [gdocs android](https://youtu.be/xV3PahIZmNs?si=pD7978Vlb*KkUxxv)
+* tips gdocs : https://www.youtube.com/watch?v=*fd2FLwlnkg
+* [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
+* [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing*templates*for*google*docs*pack*of*3)
+* [Write book summary](https://copywritingcourse.com/how*to*write*a*book*summary/)
+* [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
+
+**ms excel**
+* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+* md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
+* fin literacy : https://www.youtube.com/watch?v=vJabNEwZIuc&list=WL&index=2&pp=gAQBiAQB
+
+**ms word**
+* outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
+* apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
+
+**projects**
+* py projects : https://www.youtube.com/watch?v=8ext9G7xspg&list=WL&index=25&pp=gAQBiAQB
+
+## YT SME
 **Ankur Warikoo**
 * [warikoo time mgmt](https://www.youtube.com/watch?v=op_jwGT6Bvc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=16&pp=gAQBiAQB)
 
@@ -94,7 +94,6 @@
 * Trevor Shipp : https://www.youtube.com/@TrevorShipp/playlists
 * ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1*qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
 
-
 **sahil and sarra**
 * learn web gpt : https://youtu.be/FGbeQ4*Kj8Q?si=JvYomuLx6lwfcmcE
 * kb shortcuts : https://www.youtube.com/shorts/2Zg0pzOSVr0
@@ -104,15 +103,19 @@
 * sysdesign : https://www.youtube.com/shorts/0JSg44zuUTw
 * yt ideas : https://www.youtube.com/watch?v=RGDQaJgvZJk&list=WL&index=17&pp=gAQBiAQB
 
-
-**projects**
-* py projects : https://www.youtube.com/watch?v=8ext9G7xspg&list=WL&index=25&pp=gAQBiAQB
-
 **Sagar pl**
 * [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
 * [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 
 
-**Travel vlogs**
+## Travel vlogs
 * nandas journey : https://www.youtube.com/watch?v=1lsiIXQBaag&list=WL&index=2&pp=gAQBiAQB
 * namaste america : https://www.youtube.com/watch?v=mvC7*m8q5hk&list=WL&index=7&pp=gAQBiAQB
+
+## Study 
+* [sm books](https://www.youtube.com/watch?v=AAI6*zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
+* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
+* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
+* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
+* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
