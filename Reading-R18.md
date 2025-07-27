@@ -1,4 +1,3 @@
-## R18 Reading
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
 ### LIG
