@@ -107,4 +107,38 @@
 - [ ] guesstimation
 
 
+## Q1 Reading
+**Consultant**
+* Minto Pyramid (Apr 2d)
+* xls Winston ( Apr 1d)
+
+**P Finance**
+* NISM 1 ( May 1d)
+* NISM 2 (May 1d)
+* TVM Pbm set
+* yt case study
+
+**UPSC**
+* Master Ans Writing(Feb 5d)
+* upsc interview prep(Feb 2d)
+* comitte report(Feb 2d)
+* kindle pyqs(Feb 3d)
+
+**PM Interview**
+* 101 PM Problem(Apr 1d)
+* Dev Mgr Qs ( Apr 1d)
+* PM 300 qs (Apr 1d)
+* Rita PMP (repeat) May 1d
+* PMP guide (repeat)
+
+**Case Interview**
+* case in point
+* wharton
+* mck case study
+
+**Dev Interview**
+* DSA Hubbard ( Feb 5d)
+* String Algo Narasimha (Apr 2d)
+* Crack Coding In (Apr 10d)
+
 
