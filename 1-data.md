@@ -1,3 +1,4 @@
+**Tasks**
 | Task   | P Finance    | Reading      | ofc work   |
 |--------|--------------|--------------|------------|
 | g keep | Task         | reading list | 90d OKRs   |
@@ -6,6 +7,7 @@
 |        | docs / bills |              |            |
 
 
+**CRF**
 | Career         | R           | Finance         | Home | Health | Task    |
 |----------------|-------------|-----------------|------|--------|---------|
 | skillset       | Pujas       | Income expense  | EPC  | walk   | Tracker |
@@ -13,12 +15,7 @@
 | jobs           |             | Investment      |      |        |         |
 
 
-### w/e review
-- 1P : BLSD , slp wa , exercise 
-- Reading Log
-- Diary : Tasks , Expense , w/e review , Investment
-
-## Week end checklist
+**Week end checklist**
 | DAILY         | WEEK END      | LOG         | BUJO          | OFC            | LIST          |
 |---------------|---------------|-------------|---------------|----------------|---------------|
 | Diary notes   | Sensex        | Reading log | Monthly task  | Ofc okr        | Uid           |
@@ -26,7 +23,9 @@
 | Sleep wakeup  | Expense xls   | Doc vst log | Tasks office  |                | Contacts list |
 | Meal prep     | Investment 1p | Travel log  | Ideas         |                |               |
 |               |               |             | Projects      |                |               |
-
+- 1P : BLSD , slp wa , exercise 
+- Reading Log
+- Diary : Tasks , Expense , w/e review , Investment
 
 **P Finance**
 | E Fund | Insurance        | Debt  |Equity                 | others      | Plan            |
@@ -39,12 +38,13 @@
 |        |                  | POMIS/NSC                      |             |                 |
 
 
-### To learn
+**To learn**
 | Consultant | PM               | PdM     |
 |------------|------------------|---------|
 | Mck Deck   | WBS              | Roadmap |
 | Issue tree | Finance modeling |         |
 
+**Office KFAs**
 | Delivery ( 90d OKR's)                   | Process Imp            |
 |-----------------------------------------|------------------------|
 | Knowledge Management ( wiki , training) | Collaboration w/ Peers |
