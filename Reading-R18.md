@@ -13,7 +13,6 @@
 * PPT : tips , shortcuts
 
 ### R1 UPSC
-### Topics
 * News Paper The Hindu editorials , Identify Key message in np article 
 * Press release PIB , Toppers ans scripts , Ind Eco survey
 - [ ] The hindu editorial
@@ -28,7 +27,6 @@
 - [ ] NP++
 
 ### R3 pdm handson
-### PDM 
 * User Persona, wireframes , User Stories  
 * AMZ : Amazon Press Release , Amazon FAQ , Whitepapers
 * Product spec  , Roadmap examples ,User Journey 
@@ -36,7 +34,6 @@
 - [ ] amz white papers
 
 ### R4 BSA
-### BSA
 * Core : Reqs , use case , user stories , babok
 * Tech Domain : Front end , BE (Database) , API , Mobile IOS Android 
 * IT Svc domain : CMS PHP , cloud AWS ,ecomm magento 
@@ -49,7 +46,6 @@
 - [ ] use case alistair
 
 ### R4 PM
-### PM
 * WBS , Estimation , Risk monitoring ,  Project Schedule , 
 * Project Financials , quality tools Run Charts , case studies
 * Cert : Agile (CSM CSPO SAFE), PMBOK , PMP Exam 
@@ -61,6 +57,7 @@
 - [ ] 300 qs 
 - [ ] PMBOK
 - [ ] Rita PMP 
+
 
 ### R5 Search / xls
 - [ ] G Search operator
