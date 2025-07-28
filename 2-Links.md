@@ -1,47 +1,13 @@
-## Newspaper
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.andhrajyothy.com/
-* https://www.nytimes.com/
-
-## Fin News
-* [G Finance](https://www.google.com/finance/?hl=en)
-* https://economictimes.indiatimes.com/?from=mdr
-
-## Amazon PR
-- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
-- https://blog.google/intl/en-in/
-- https://thebetterindia.com/
-
 ## Email
-* gm
 * https://mail.rediff.com/cgi-bin/login.cgi
-* outlook
-* Whatsapp
 
-## Drive
-* g drive
-* onedrive
-* dropbox
-
-## Amazon
-* https://www.amazon.in/
-* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
-* https://www.flipkart.com/books-store
-* https://shopping.google.com/?pli=1)
-* https://www.amazon.com/sendtokindle
-* https://read.amazon.in/landing
-
-## Books
-* book summary good to great
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-* intitle:index.of?pdf java complete reference
-* amazon books best sellers 2024
-* G search : books business analyst / data structures and algorithms / devops / project management / agile 
-* amz - amazon services in action - customers also viewed
-* https://libgen.is/
+## Google
+* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
+* [G books](https://books.google.com/)
+* [G Scholar](https://scholar.google.com/)
+* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
+* https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
+* [alt sw](https://alternative.me/)
 
 ## gpt
 * https://chatgpt.com/
@@ -53,6 +19,26 @@
 * https://www.slideshare.net/
 * https://medium.com/
 * https://stackoverflow.com/questions
+
+
+## Amazon
+* https://www.amazon.in/
+* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
+* https://www.flipkart.com/books-store
+* https://shopping.google.com/?pli=1)
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+
+## Books
+* book summary good to great
+* intitle:index.of?pdf java complete reference
+* amazon books best sellers 2024
+* G search : books business analyst / data structures and algorithms / devops / project management / agile 
+* amz - amazon services in action - customers also viewed
+* https://libgen.is/
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+
 
 ## JS
 * [it jobs](https://www.itjobswatch.co.uk/)
@@ -97,21 +83,13 @@
 * https://music.youtube.com/
 * https://open.spotify.com/
 
-## Tools
-* [alt sw](https://alternative.me/)
-
-## Google
-* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
-* [G books](https://books.google.com/)
-* [G Scholar](https://scholar.google.com/)
-* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
-* https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
 
 ## Utils
 * hpgas
 * https://www.tataplay.com/
 * https://www.bescom.co.in/bescom/main/quick-payment
 * https://www.bbmp.gov.in/home
+* https://bbmptax.karnataka.gov.in/
 
 ## Apps
 * paytm
