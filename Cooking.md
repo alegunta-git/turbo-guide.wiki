@@ -25,4 +25,24 @@
 ## NI
 * [roti](https://www.cookwithmanali.com/roti-recipe/)
 
+## tbd
+* sandwich
+* gongura rice
+* curd
+* pappu , daal 
+* rasam
+* tomato chutney
+* coconut chutney
+* palli chutney
+* onion dosa
+* allam chutney 
+* mango chutney 
+* paddu
+* Pongal 
+* cabbage
+* brinjal curry
+* upma
+* poha 
+* bhindi fry 
+* 
 
