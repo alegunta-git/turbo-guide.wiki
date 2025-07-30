@@ -110,6 +110,22 @@
 |        |                  | EPF/PPF                        |             |                 |
 |        |                  | POMIS/NSC                      |             |                 |
 
+Notes
+* E Fund : to be done , liquid funds
+* Life Insurance : NA , term Insurance
+* Health Insurance : WIP , to be renewed 
+* 2w Insurance : In progress 
+* 4w Insurance : NA , No car , savings 
+* FD : min this
+* NPS : NA
+* Office EPF : map the amt 
+* Ofc HI, Food C , Form 16  : yearly renewal , 
+* RD : NA 
+* Bonds : NA , paper work 
+* PPF : WIP 
+* POMIS : check this out 
+* Gold : TBD
+
 
 **Charity**
 * identify top 3 areas to contribute , What should be the monthly %
