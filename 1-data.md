@@ -127,6 +127,9 @@
 **Tax**
 * Find new tax advisor file returns , minimize dependency on ct vendor
 
+**Retirement**
+* 3.5 crore needed for comfortable and secure retirement in India: HSBC Affluent Investor Survey 2025
+
 
 
 
