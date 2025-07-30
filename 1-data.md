@@ -69,3 +69,17 @@
 | WSR templates | User Story   | BE (Database)      | System design | Test scenarios  |        |
 | prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
+
+
+# Guidelines
+
+## GTD
+* Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
+* Start day by 11am ( 11-8), Exercise 1 hr
+* Call Folks regularly
+* Check emails regularly , SMedia foot print
+* Check G Calendar week at a glance
+
+
+
+
