@@ -7,14 +7,6 @@
 |        | docs / bills |              |            |
 
 
-**CRF**
-| Career         | R           | Finance         | Home | Health | Task    |
-|----------------|-------------|-----------------|------|--------|---------|
-| skillset       | Pujas       | Income expense  | EPC  | walk   | Tracker |
-| interview prep | Travel Hols | Asset Liability | PCB  | BLSD   | Tickler |
-| jobs           |             | Investment      |      |        |         |
-
-
 **Week end checklist**
 | DAILY         | WEEK END      | LOG         | BUJO          | OFC            | LIST          |
 |---------------|---------------|-------------|---------------|----------------|---------------|
@@ -27,15 +19,12 @@
 - Reading Log
 - Diary : Tasks , Expense , w/e review , Investment
 
-**P Finance**
-| E Fund | Insurance        | Debt  |Equity                 | others      | Plan            |
-|--------|------------------|-------|-----------------------|-------------|-----------------|
-| E Fund | Life Insurance   | FD    | MF SIP (Debt)         | Gold/ETF    | Will            |
-|        | Health Insurance | RD    | MF SIP (Hybrid/Equity) | Real Estate | Estate Planning |
-|        | 2w/4w Insurance  | Bonds | ELSS                   |             | Investment Plan |
-|        |                  | NPS   | Stocks                 |             | Tax Plan        |
-|        |                  | EPF/PPF                        |             |                 |
-|        |                  | POMIS/NSC                      |             |                 |
+**CRF**
+| Career         | R           | Finance         | Home | Health | Task    |
+|----------------|-------------|-----------------|------|--------|---------|
+| skillset       | Pujas       | Income expense  | EPC  | walk   | Tracker |
+| interview prep | Travel Hols | Asset Liability | PCB  | BLSD   | Tickler |
+| jobs           |             | Investment      |      |        |         |
 
 
 **To learn**
@@ -44,23 +33,12 @@
 | Mck Deck   | WBS              | Roadmap |
 | Issue tree | Finance modeling |         |
 
-**Office KFAs**
-| Delivery ( 90d OKR's)                   | Process Imp            |
-|-----------------------------------------|------------------------|
-| Knowledge Management ( wiki , training) | Collaboration w/ Peers |
 
 
-**Analyze Problem**
-| Problem Statement | Why RCA        | What done/changes | How to fix     |
-|-------------------|----------------|-------------------|----------------|
-| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
-
-**why do we need process**
-| Chaos             | Predictability          | Scaling                       |
-|-------------------|-------------------------|-------------------------------|
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
-| Dive into action  | Defined SOP             | Innovation                    |
-| Lots of surprises |                         | Automation/ Use of Technology |
+## Office/Work
+* Take hols 10 days , Track leaves , Review hols balance
+* Build OKR for quarter , Review weekly 
+* Office KFAs : Delivery ( 90d OKR's) , Process Imp, Knowledge Management ( wiki , training) , Collaboration w/ Peers
 
 **Focus areas**
 | PM            | Reqs         | Design             | Coding        | QA              | SCM    |
@@ -70,8 +48,20 @@
 | prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
 |               |              | mobile ios/Android | DP            |                 |        |
 
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
 
-# Guidelines
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+
+## Guidelines
 
 **GTD**
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
@@ -80,15 +70,15 @@
 * Check emails regularly , SMedia foot print
 * Check G Calendar week at a glance
 
+**SME List**
+* Daily To dos , Calendar , Prayer List , Goals for year , Books read , Habits in progress  , Contact Nos
+* calls to make , follow ups , shopping list , Items : Research online , order online 
+* Gift ideas , Birthdays - family , friend , Kids clothing sizes , home improvement 
+
 **Bujo**
 * Review Task List , Home & Office 
 * Research Career skills , Investments - Mutual Funds
 * Think about Ideas , how to implement good ones
-
-**Office**
-* Take hols 10 days , Track leaves , Review hols balance
-* Build OKR for quarter , Review weekly 
-
 
 **Read newspaper**
 * Review The Hindu Daily , scan headlines , Underline key items / UPSC Syllabus
@@ -110,6 +100,17 @@
 * https://freefincal.com/auditing-my-retirement-portfolio-for-mint-newspapers-guru-portfolio/
 
 ## Finance
+**P Finance**
+| E Fund | Insurance        | Debt  |Equity                 | others      | Plan            |
+|--------|------------------|-------|-----------------------|-------------|-----------------|
+| E Fund | Life Insurance   | FD    | MF SIP (Debt)         | Gold/ETF    | Will            |
+|        | Health Insurance | RD    | MF SIP (Hybrid/Equity) | Real Estate | Estate Planning |
+|        | 2w/4w Insurance  | Bonds | ELSS                   |             | Investment Plan |
+|        |                  | NPS   | Stocks                 |             | Tax Plan        |
+|        |                  | EPF/PPF                        |             |                 |
+|        |                  | POMIS/NSC                      |             |                 |
+
+
 **Charity**
 * identify top 3 areas to contribute , What should be the monthly %
 
