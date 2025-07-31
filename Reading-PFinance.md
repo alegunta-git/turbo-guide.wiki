@@ -70,7 +70,7 @@
 
 
 ### Masters
-- Amz Jeff B Letters
+- [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 - WB Ltr shareholders
 - Essays of WB
 - Come into trading room
