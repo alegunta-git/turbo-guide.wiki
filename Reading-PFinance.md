@@ -71,6 +71,6 @@
 
 ### Masters
 - [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-- WB Ltr shareholders
+- WB Letters : https://www.berkshirehathaway.com/letters/letters.html
 - Essays of WB
 - Come into trading room
