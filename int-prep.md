@@ -51,6 +51,12 @@
 * [t50 qs](https://www.youtube.com/watch?v=aMk60NnwLoo&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=2&pp=gAQBiAQB)
 * [108 qs](https://www.youtube.com/watch?v=C6_Abkok55Y&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=3&pp=gAQBiAQB)
 
+**Agile Qs**
+* [Agile Int](https://mindmajix.com/agile-interview-questions)
+* [Agile Int2](https://www.whizlabs.com/blog/agile-scrum-interview-questions/)
+* [38 SM](https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/)
+* [52 SM](https://www.scrum.org/resources/blog/52-scrum-master-interview-questions)
+* [yt 200 agile qs](https://www.youtube.com/watch?v=tNIHysh2ZW4&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=11&pp=gAQBiAQB)
 
 ## Behavioral
 * [300 Behavioral Qs](https://www.mockrabbit.com/300-behavioral-questions-interviewer/)
