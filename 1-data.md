@@ -265,13 +265,13 @@
 
 
 ## Roles and Competencies
-### Business Knowledge
+**Business Knowledge**
 - Biz Vision and Strategy
 - Biz Products & Services
 - Biz Process & Procedures
 - Org Structure, Roles & Functions
 
-### Business Analysis & Design
+**Business Analysis & Design**
 - Requirements gathering , 
 - Process Analysis & Design
 - Functional Analysis & Design , 
@@ -281,7 +281,7 @@
 - User Acceptance Testing
 - Functional Testing
 
-### Delivery Management
+**Delivery Management**
 - Project / programme Planning & Tracking 
 - Stakeholder Management
 - Scope Management 
@@ -293,7 +293,7 @@
 - Benefits Realization
 - Service Level Management
 
-### System Design and Architecture
+**System Design and Architecture**
 - Application Architecture&Design , 
 - System Analysis
 - Infrastructure Arch & Design
@@ -303,24 +303,24 @@
 - Design for re-use ,
 - Scalability / Availability / Usability
 
-### System Development
+**System Development**
 - Coding / Engg / Scripting , 
 - System Dev Tools
 - System Dev Methodologies , System Integration
 - Unit and Non-Functional testing , 
 - System Testing , Integration Testing
 
-### Systems Support
+**Systems Support**
 - Incident Response  
 - Problem Management
 - Monitoring & System Checks
 - Service Request Management
 
-### Environments Knowledge
+**Environments Knowledge**
 - Infrastructure / Application Environment
 - Database/Storage /Network/Security  Environment
 
-### Change Control
+**Change Control**
 - Impact Assessment 
 - Quality Control
 - Configuration Management 
