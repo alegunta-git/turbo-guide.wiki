@@ -7,6 +7,21 @@
 - NISM :  Investment Adviser , RA, M  Fund
 - JAIIB :  basics , advanced  | NCFM : Concepts , Mutual Fund , Stocks | CFP :  Basics , Revision , Adv , Case Study
 
+## Fin reading
+* [Fin Formulas index](https://financeformulas.net/index.html)
+
+## Masters
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* Essays of WB
+* Come into trading room
+
+## Zerodha uni
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/modules/
+* https://zerodha.com/varsity/module/personalfinance/
+
 ### Income tax
 - booklet
 
@@ -69,8 +84,3 @@
 - Dave r money makeover
 
 
-### Masters
-- [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-- WB Letters : https://www.berkshirehathaway.com/letters/letters.html
-- Essays of WB
-- Come into trading room
