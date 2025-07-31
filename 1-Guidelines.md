@@ -82,3 +82,33 @@ Notes
 
 **Retirement**
 * 3.5 crore needed for comfortable and secure retirement in India: HSBC Affluent Investor Survey 2025
+
+## Tools
+* **Moola Mantray of Apple : Simplify , Simplify , Simplify** , LESS IS MORE
+* **Engineer:use notepad(text) file to track ALL uid , mf investments**
+* **Leverage OPM Other People Money/OPEnergy/OPK (Other People Knowledge Nothing New Its already solved)**
+* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
+- Minimize **ALL OR NONE** approach 
+
+## Management
+* **Get perfect later. Fail forward fast. Think big, start small. Start now**
+* **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
+* **Yearly : Top Dept goals / Quarterly priorities / 2 Weeks : List of Actions & Focus areas**
+* The Importance of Having a _Business Playbook_ - Sterling Woods Group
+* _Product Roadmap_ , Scorecard , OKR's , Measure What Matters
+* OFC : Plan 90d OKRs , review session
+* JW : 1p task list , MM : Problem , solution analysis essay 
+* PM : onenote ( mtg notes , action items , Top down bullet sub bullets)
+* How to Handle Crisis as per Gene Kranz: Relied on personal Checklist & Training ,so that I had my mind made up as to what i would do in the first 60,90 seconds of a crisis 
+* Read Amazon Press release / FAQ / Google blogs / PIB notes
+
+## Problem Solving
+- Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
+- [simplest thing](https://wiki.c2.com/?DoTheSimplestThingThatCouldPossiblyWork) That WORKS !!
+- Dont Solve A LOT OF of problems - Aim Top 3 Initiatives
+- Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs) 
+- Customize good approaches , **write SOP for working soution**
+- Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )
+- Invert problem (Charlie Munger), Check Constraints and Assumptions , Occams Razor
+- Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
+- Dont over engineer , Reduce operational burden 
