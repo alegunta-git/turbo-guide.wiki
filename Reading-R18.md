@@ -1,16 +1,24 @@
+Approach
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-### LIG
-* Cooking , Driving 2w 4w , Device O&M , EPC
-
-### Study Skills
-* Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format
-
-### Tools
+### Focus Areas
+* **LIG** : Cooking , Driving 2w 4w , Device O&M , EPC
+* **Study Skills** : Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format
 * Search : g search 
 * gpt : chatgpt , perplexity
 * excel : Formulas , fin modeling
 * PPT : tips , shortcuts
+* **Consultant** : Mck Deck , Issue Tree
+* **PM **: WBS , Finance Modeling
+* PDM : Roadmap 
+
+**Focus areas**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE (Web)           | DSA           | Test Automation | Devops |
+| WSR templates | User Story   | BE (Database)      | System design | Test scenarios  |        |
+| prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
 
 ### R1 UPSC
 * News Paper The Hindu editorials , Identify Key message in np article 
