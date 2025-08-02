@@ -20,7 +20,7 @@
 
 
 ## gpt recommendation
-### list of top 5 mutual funds in large cap , mid cap , small cap , flexicap , hybrid category mid 2025
+**list of top 5 mutual funds in large cap , mid cap , small cap , flexicap , hybrid category mid 2025**
 
 ### Large Cap Mutual Funds
 - Nippon India Large Cap Fund
