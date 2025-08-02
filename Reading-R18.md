@@ -9,7 +9,7 @@ Approach
 * excel : Formulas , fin modeling
 * PPT : tips , shortcuts
 * **Consultant** : Mck Deck , Issue Tree
-* **PM **: WBS , Finance Modeling
+* **PM**: WBS , Finance Modeling
 * PDM : Roadmap 
 
 **Focus areas**
