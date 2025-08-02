@@ -1,24 +1,3 @@
-**Tasks**
-| Task   | P Finance    | Reading      | ofc work   |
-|--------|--------------|--------------|------------|
-| g keep | Task         | reading list | 90d OKRs   |
-| notes  | reading list | notes        | * txt task |
-|        | online calc  | revision     |            |
-|        | docs / bills |              |            |
-
-
-**Week end checklist**
-| DAILY         | WEEK END      | LOG         | BUJO          | OFC            | LIST          |
-|---------------|---------------|-------------|---------------|----------------|---------------|
-| Diary notes   | Sensex        | Reading log | Monthly task  | Ofc okr        | Uid           |
-| Blsd exercise | Income        | Epc log     | Tasks home    | Ofc leave plan | 101 Vendor    |
-| Sleep wakeup  | Expense xls   | Doc vst log | Tasks office  |                | Contacts list |
-| Meal prep     | Investment 1p | Travel log  | Ideas         |                |               |
-|               |               |             | Projects      |                |               |
-- 1P : BLSD , slp wa , exercise 
-- Reading Log
-- Diary : Tasks , Expense , w/e review , Investment
-
 **CRF**
 | Career         | R           | Finance         | Home | Health | Task    |
 |----------------|-------------|-----------------|------|--------|---------|
@@ -26,27 +5,6 @@
 | interview prep | Travel Hols | Asset Liability | PCB  | BLSD   | Tickler |
 | jobs           |             | Investment      |      |        |         |
 
-
-**To learn**
-| Consultant | PM               | PdM     |
-|------------|------------------|---------|
-| Mck Deck   | WBS              | Roadmap |
-| Issue tree | Finance modeling |         |
-
-
-
-## Office/Work
-* Take hols 10 days , Track leaves , Review hols balance
-* Build OKR for quarter , Review weekly 
-* Office KFAs : Delivery ( 90d OKR's) , Process Imp, Knowledge Management ( wiki , training) , Collaboration w/ Peers
-
-**Focus areas**
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE (Web)           | DSA           | Test Automation | Devops |
-| WSR templates | User Story   | BE (Database)      | System design | Test scenarios  |        |
-| prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
 
 **why do we need process**
 | Chaos             | Predictability          | Scaling                       |
@@ -326,11 +284,4 @@
 - Configuration Management 
 - Code Management
 - Release Management
-
-
-
-
-
-
-
 
