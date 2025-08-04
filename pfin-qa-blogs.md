@@ -26,6 +26,7 @@
 * https://freefincal.com/revised-capital-gains-taxation-rules-ready-reckoner-for-fy-2025-2026/
 * https://freefincal.com/i-lost-six-months-income-in-fo-and-ditched-it-for-systematic-investing/
 * How investments gave me the confidence to return to Bharat https://share.google/inFxJ9LONE7lYXfQg
+* https://freefincal.com/despite-personal-challenges-we-are-on-track-to-achieve-fire-in-seven-years/
 
 **Fin Planning**
 * [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
@@ -58,3 +59,7 @@
 * https://www.businesstoday.in/personal-finance/investment/story/i-have-rs-30-lakh-and-need-rs-30k-rs-35k-monthly-for-6-years-whats-the-safest-income-plan-487067-2025-07-30
 * 10 Mutual Funds That Turned Rs 1 Lakh Into Over Rs 10 Lakhs in 15 Years https://share.google/adrvcUn8ljTCAc2JN
 * https://www.goodreturns.in/personal-finance/investment/want-rs-3-cr-by-60-here-s-the-right-12-year-sip-strategy-for-a-48-year-old-earning-rs-4-lakh-1446951.html
+* https://gurus.rediff.com/question/qdtl/money/59-next-retiring-currently-having-rs-9-cr-equity-rs/5236854
+* https://www.advisorkhoj.com/mutual-fund-software-in-india?utm_source=perplexity
+* https://www.moneycontrol.com/news/business/personal-finance/how-much-money-do-you-need-to-retire-if-your-monthly-expenses-are-rs-50-000-13341723.html/amp
+* https://www.financialexpress.com/money/insights/your-age-by-age-retirement-playbook-the-right-moves-for-your-30s-40s-and-50s/3927727/
