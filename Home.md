@@ -95,15 +95,7 @@ Welcome to the turbo-guide wiki!
 * https://www.scrum.org/
 * https://www.scrumalliance.org/
 
-## Travel 
-* https://www.google.com/travel/flights?gl=IN&hl=en
-* https://www.irctc.co.in/nget/train-search
-* https://ksrtc.in/
-* https://www.redbus.in/
-* https://www.uber.com/in/en/
-* https://www.rapido.bike/Home
-* https://www.makemytrip.com/
-* https://www.goindigo.in/flights?linkNav=Flight%7CBook%7CBook
+
 
 ## Social NW
 * https://x.com/?lang=en
