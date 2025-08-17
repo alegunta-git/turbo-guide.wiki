@@ -14,11 +14,6 @@
 * [Browser basics](https://www.youtube.com/watch?v=FxirRVJWUTs&list=WL&index=13&pp=gAQBiAQB0gcJCcwJAYcqIYzv)
 
 ## GTD
-**Apple**
-* [culture code things](https://culturedcode.com/things/features/)
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-* [Get organized with Apple notes](https://youtube.com/playlist?list=PLOnPAtTlmNT9JIYljWOS7QQMtkBDcFt4o&si=0RwRS7QoLODIDyic)
-
 **wiki repo**
 * [github wiki are repos](https://www.youtube.com/watch?v=U18COUDlzu8&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=24&pp=gAQBiAQB)
 * github wiki : https://youtu.be/U18COUDlzu8?si=Lr1l*H7GyQs4gpEv&t=14
