@@ -184,26 +184,9 @@
 * [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
 * [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
 
-## Writing
-* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
-* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
-* gdocs apa format : https://www.youtube.com/watch?v=f7WomKsmeuI&list=WL&index=15&pp=gAQBiAQB
-* ref website ms word : https://youtu.be/nBMQNQt_fU4?si=5ZgYzv4B_95ym-l4
-* adp format : https://youtu.be/decO68mL-tU?si=lXzAYilac1rXTC1j
-* Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
+
 
   
-**yt reading**
-* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
-* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
-* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
-* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
-* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
-* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
-* [yt read book mortimer](https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv)
-* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
-* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
-* [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
 
 Tips
 * [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
