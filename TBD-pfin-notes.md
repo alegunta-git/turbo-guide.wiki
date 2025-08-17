@@ -255,9 +255,7 @@ Here, number of days in a month is considered as 26. Therefore, 15 days’ salar
 * Auto loan 12% , 8l - 5y - 17795 ,
 * home loan 7% - 50l - 20y - 38764 , CC 36% 
 
-**Loan(Home,Car)**
-* EMI Formula: EMI= (A*R)*(1+R) ^N/ ((1+R) ^N)-1)
-* loan 10l ,11%,15 years ,Tenure = 15*12 = 180 months , EMI = (1000000 x 0.00916)x((1+.00916)^180)/([(1+.00916) ^180] - 1)  = = Rs 11,361 
+
 
 **"Retail Loan Growth (CAGR) Pre-pandemic (FY09–19) vs Post-pandemic (FY19–24):**
 Credit Cards: 12.1% → 21.0%
