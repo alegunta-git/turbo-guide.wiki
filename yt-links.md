@@ -109,11 +109,6 @@
 * [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
 * [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 
-
-## Travel vlogs
-* nandas journey : https://www.youtube.com/watch?v=1lsiIXQBaag&list=WL&index=2&pp=gAQBiAQB
-* namaste america : https://www.youtube.com/watch?v=mvC7*m8q5hk&list=WL&index=7&pp=gAQBiAQB
-
 ## upsc prep
 * [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
 * [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
