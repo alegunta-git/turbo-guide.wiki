@@ -5,6 +5,26 @@
 * John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
 * Minimize **ALL OR NONE** approach 
 
+**CRF**
+| Career         | R           | Finance         | Home | Health | Task    |
+|----------------|-------------|-----------------|------|--------|---------|
+| skillset       | Pujas       | Income expense  | EPC  | walk   | Tracker |
+| interview prep | Travel Hols | Asset Liability | PCB  | BLSD   | Tickler |
+| jobs           |             | Investment      |      |        |         |
+
+
+**why do we need process**
+| Chaos             | Predictability          | Scaling                       |
+|-------------------|-------------------------|-------------------------------|
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |
+| Dive into action  | Defined SOP             | Innovation                    |
+| Lots of surprises |                         | Automation/ Use of Technology |
+
+**Analyze Problem**
+| Problem Statement | Why RCA        | What done/changes | How to fix     |
+|-------------------|----------------|-------------------|----------------|
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
 
 **Tasks**
 | Task   | P Finance    | Reading      | ofc work   |
