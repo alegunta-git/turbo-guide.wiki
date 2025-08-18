@@ -267,6 +267,14 @@ Credit card usage has exploded in particular. Over the last 13 years, spending o
 **Retirement**
 - Retirement 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
 
+## Stocks
+* Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
+* Stocks investment for 3-5 yrs , 8-12 stocks ,prune p/f
+* hold no less than 10 stocks and no more than 30 stocks ,
+* more stocks - txn and monitoring costs will increase , track co action(dividend)
+* diversify atlest 4 diff sectors with no single sector 40% pf value , no single stock 20% of pf value 
+* do not overexpose small cap cos , 50% in top 200 cos (equity mf)
+
 ## TVM 
 **TVM Fx**
 - PV (rate, nper, pmt, fv, type)
