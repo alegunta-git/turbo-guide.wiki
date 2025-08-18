@@ -1,3 +1,30 @@
+**P Finance**
+| E Fund | Insurance        | Debt  |Equity                 | others      | Plan            |
+|--------|------------------|-------|-----------------------|-------------|-----------------|
+| E Fund | Life Insurance   | FD    | MF SIP (Debt)         | Gold/ETF    | Will            |
+|        | Health Insurance | RD    | MF SIP (Hybrid/Equity) | Real Estate | Estate Planning |
+|        | 2w/4w Insurance  | Bonds | ELSS                   |             | Investment Plan |
+|        |                  | NPS   | Stocks                 |             | Tax Plan        |
+|        |                  | EPF/PPF                        |             |                 |
+|        |                  | POMIS/NSC                      |             |                 |
+
+Notes
+* E Fund : to be done , liquid funds
+* Life Insurance : NA , term Insurance
+* Health Insurance : WIP , to be renewed 
+* 2w Insurance : In progress 
+* 4w Insurance : NA , No car , savings 
+* FD : min this
+* NPS : NA
+* Office EPF : map the amt 
+* Ofc HI, Food C , Form 16  : yearly renewal , 
+* RD : NA 
+* Bonds : NA , paper work 
+* PPF : WIP 
+* POMIS : check this out 
+* Gold : TBD
+
+
 ## What to Read
 * Review CFP Syllabus
 * TVM Concepts
