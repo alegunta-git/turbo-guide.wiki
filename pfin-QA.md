@@ -57,3 +57,5 @@
 * https://www.moneycontrol.com/news/business/personal-finance/how-much-money-do-you-need-to-retire-if-your-monthly-expenses-are-rs-50-000-13341723.html/amp
 * https://www.financialexpress.com/money/insights/your-age-by-age-retirement-playbook-the-right-moves-for-your-30s-40s-and-50s/3927727/
 * https://www.moneycontrol.com/news/photos/business/personal-finance/how-to-gift-mutual-funds-or-stocks-to-your-children-the-right-way-13424022.html
+* https://www.businesstoday.in/latest/trends/story/owned-110th-of-mumbai-but-drives-tata-zest-a-billionaires-quiet-wealth-philosophy-489720-2025-08-17
+* https://indianexpress.com/article/technology/perplexity-finance-is-now-tailor-made-for-india-offers-premium-data-for-free-10186545/#webview=1
