@@ -5,8 +5,6 @@
 * [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 * Essays of WB
 * Come into trading room
-
-## Zerodha uni
 * [zerodha varsity](https://zerodha.com/varsity/)
 * https://zerodha.com/varsity/modules/
 * https://zerodha.com/varsity/module/personalfinance/
@@ -19,26 +17,24 @@
 - NISM :  Investment Adviser , RA, M  Fund
 - JAIIB :  basics , advanced  | NCFM : Concepts , Mutual Fund , Stocks | CFP :  Basics , Revision , Adv , Case Study
 
-### Income tax
+## Income tax
 - booklet
 
-### Tools
+## Tools
+
+### Sites
 - Value research site
 - Stock screener
+
+### Online calc
 - Tvm calculator
 - Loan calculator
-
-### P Finance Basics
-- Amz P Fin Basics
-- Monika p fin
-- IMS 30 pdf  
-
 
 ### Tvm problem set
 - Yt edu infily
 - Cfp formulas 
-- Nism workbook
 - Tvm pdf 
+- Nism workbook
 - Madhu sinha
 - Yt case studies 3 
 
@@ -47,11 +43,7 @@
 - NISM IA1 
 - NISM IA2
 
-### ETW
-- ETW Learn IT  
-- ETW Qs
-- Rule of thumb
-- Tax q's
+
 
 ### Mutual Fund
 - Monika MF
@@ -59,10 +51,13 @@
 - ETW MF list
 
 
-### Blogs
-- Fincal
-- Uma s articles
-- Dhirendra articles
+
+
+
+### P Finance Basics
+- Amz P Fin Basics
+- Monika p fin
+- IMS 30 pdf  
 
 ### P Fin India
 - Manish C (2)
@@ -71,10 +66,22 @@
 - MA rat race to fin freedom 
 - MA Stock autobiography
 
-
 ### P Fin USA
 - Richest man babylon
 - Rich dad poor dad
 - Master p fin math
 - 1 page fin plan
 - Dave r money makeover
+
+## Blogs
+
+### Blogs
+- Fincal
+- Uma s articles
+- Dhirendra articles
+
+### ETW
+- ETW Learn IT  
+- ETW Qs
+- Rule of thumb
+- Tax q's
