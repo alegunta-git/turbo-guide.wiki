@@ -14,6 +14,8 @@
 | interview prep | Travel Hols | Asset Liability | PCB  | BLSD   | Tickler |
 | jobs           |             | Investment      |      |        |         |
 
+
+
 ## Week End Todos
 | DAILY         | WEEK END      | LOG         | BUJO          | OFC            | LIST          |
 |---------------|---------------|-------------|---------------|----------------|---------------|
@@ -46,6 +48,29 @@
 * Book Reading - Take notes and schedule review sessions
 * use bullet journal , Templates for repeatable stuff , Review Checklist
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
+
+**Charity**
+* Temple : oil , Donne , food for Brahmin , Danam(festivals)
+* Kashi Trust - annadanam 
+* Edu : http://ffe.org , explore scholarship
+
+**Market Information**
+- sensex today , sensex this week
+- m/e sensex change % , Check for +-3% dips
+- gold price today , silver price today
+- us dollar
+- Brent Oil
+
+**Finance Information**
+- Inflation : Rate this month , Last 10 years trend
+- Interest Rate : Trend , Home loan , car loan , Personal Loan 
+- Tax : Old Regime , New Regime , Income Tax Calculator
+- MF : Large cap , Flexicap , multicap , Midcap , Smallcap
+- Dividend stock
+- Stock Screener , 
+- Calculator : SIP , EMI , PPF , RD and FD 
+- IFSC Code Search
+
 
 **Finance**
 * https://freefincal.com/auditing-my-retirement-portfolio-for-mint-newspapers-guru-portfolio/
