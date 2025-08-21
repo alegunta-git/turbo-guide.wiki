@@ -52,10 +52,12 @@
 - [ ] xls fin fx 
 - [ ] xls Fin modeling
 
-### Consultant
+### R5 Consultant
 * minto pyramid , mckinsey deck , mckinsey way
 * Issue tree , Top 10 diagrams 
-* Case Ivw : 26 Case I Fx , Guesstimate Qs ,Case in pt , Wharton deck , case math### R5 mck ppt
+* Case Ivw : 26 Case I Fx , Guesstimate Qs ,Case in pt , Wharton deck , case math
+
+### R5 mck ppt
 - [ ] minto pyramid
 - [ ] mck deck 
 
