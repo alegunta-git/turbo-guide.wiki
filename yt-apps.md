@@ -28,6 +28,19 @@
 * [80 20 examples](https://www.thelangelfirm.com/debt*collection*defense*blog/2018/august/100*examples*of*the*80*20*rule/)
 * [BASB](https://www.youtube.com/watch?v=SjZSy8s2VEE&list=WL&index=3&pp=gAQBiAQB)
 
+## upsc prep
+* [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
+* [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
+* [Notes micro themes](https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO)
+* [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
+* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
+* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
+* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
+* [yt Niveditha](https://www.youtube.com/@nivedithashetty_upsc/videos)
+* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
+
+
+
 
 ## Tools
 **Browser**
@@ -60,6 +73,53 @@
 **projects**
 * py projects : https://www.youtube.com/watch?v=8ext9G7xspg&list=WL&index=25&pp=gAQBiAQB
 
+**Maths**
+* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
+* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
+* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
+* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* yt study math : https://www.youtube.com/watch?v=3RyL_FqbaX0&list=WL&index=6&pp=gAQBiAQB
+* [fast math skills*](https://managementconsulted.com/fast-math/)
+
+**kindle**
+* send docs to kindle : https://www.youtube.com/watch?v=ZnE3UJVX8fs&list=WL&index=7&pp=gAQBiAQB
+* export highlights to kindle : https://www.youtube.com/watch?v=nU9Po_hrf5k&list=WL&index=4&pp=gAQBiAQB
+* kindle hl to word : https://www.youtube.com/watch?v=C2FcorU_VHk&list=WL&index=3&pp=gAQBiAQB
+* save kindle hl : https://www.youtube.com/watch?v=S9MrgLNBeJk&list=WL&index=2&pp=gAQBiAQB
+* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+
+## yt Study 
+* [sm books](https://www.youtube.com/watch?v=AAI6*zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
+* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
+* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
+* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
+* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
+
+
+**yt note taking**
+* Notetaking : Mindmap , outline 
+* [billgnotes](https://decidingbetter.com/?p=611)
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
+* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
+* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
+* [notion](https://nira.com/how-to-use-notion/)
+* https://www.xda-developers.com/i-turned-my-note-taking-overload-to-an-efficient-pkm-system-heres-what-i-learned/
+
+**yt mark book**
+* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
+* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+
+Tips
+* [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
+* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
+* [LBCC Study skills](https://www.youtube.com/watch?v=QLjip0wygAI)
 
 
 * SME : manish chokani , louis yamada
