@@ -64,15 +64,11 @@ Notes
 * Income , Expense , Asset , Liability  
 * Income - Expense = Cash Flow
 * Assets - Debts = Net Worth
-* Inflation
+* Net Worth = Age * Pretax Income / 10 
+* Inflation , DCF , IRR , XIRR , CAGR
 * Market risk , interest rate risk , credit risk , liquidity risk , reinvestment risk , volatility , risk of fraud 
 * investing = returns , liquidity ,  diversification , costs ,  ease of transaction ,  having the money when you need it.
 * Returns , Risks , Cost ,Liquidity , Inflation , CAGR chart , Compounding 
-* Income , Expense , Asset , Liability 
-* Income - Expense = Cash Flow
-* Assets - Debts = Net Worth
-* Net Worth = Age * Pretax Income / 10 
-* DCF , IRR , XIRR , CAGR
 * 10/5/3 - 10% equities , 5% bonds/debt , 3% FDs/t bills/savings bank a/c
 * Time taken to double 
   - 2x 72 / 9 % = 8 years ( 72 / r% ) , 9* ROI , NO of years money will double is = 72/Interest rate= 72/9 = 8 years 
@@ -113,25 +109,19 @@ Notes
 * A document detailing the claims process for all the assets and investments.
 
 **Tasks**
-* Track Investment performance , Monitor goals
+* Track Investment performance , Monitor goals , Store pwd
 * Good record keeping , Complete Paper work , Sort docs - online and physical 
 * Monitor Portfloio online (struggle to track p/f - use pf tools ,review 3-4 times / year )
-* File Tax returns
-* File form 15g
+* File Tax returns ,File form 15g
 * Review mobile dth plans ,avoid splurging 
-* Store pwd
 * buy critical illness cover
-* **Appoint nominees**
-* _increase amt investment , increase sip 10%_
 * Steps joint ac , nominee , keep spouse loop
-* Will
-* List debtors/creditors
-* Know names docs traceability 
+* Will , **Appoint nominees**
+* List debtors/creditors , Know names docs traceability 
 
 **Automate finances**
-* 3 things simplify financial life
-* (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
-* Create a SIP to build up your emergency fund.  
+* 3 things simplify financial life : (1) use of tech/automation - 1hr/week (2) choosing less instead of more (3) documentation management 
+* Create a SIP to build up your emergency fund., _increase amt investment , increase sip 10%_  
 * Invest systematically through SIPs. Create a mandate for your SIPs to automatically debit money from your bank account.  
 * Automate the payments for your health and life insurance policies.  
 * Automate your rent and bill payments.  
@@ -162,11 +152,7 @@ Notes
 * Dont go after extra returns , SAY NO to every other product 
   
 
-**Retirement**
-
-
 ## Tax
-**Tax** 
 * Tax Planning = ELSS + NPS + PPF | Post Office Investment = FD + SCSS 
 * old and new tax regime
 * Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
@@ -203,10 +189,7 @@ Notes
 * home loan 7% - 50l - 20y - 38764 , CC 36% 
 
 **"Retail Loan Growth (CAGR) Pre-pandemic (FY09–19) vs Post-pandemic (FY19–24):**
-Credit Cards: 12.1% → 21.0%
-Personal Loans: 15.1% → 18.2%
-Vehicle Loans: 16.5% → 14.8%
-Housing Loans: 19.0% → 15.5%
+Credit Cards: 12.1% → 21.0% , Personal Loans: 15.1% → 18.2% , Vehicle Loans: 16.5% → 14.8% , Housing Loans: 19.0% → 15.5%
 Credit card usage has exploded in particular. Over the last 13 years, spending on credit cards has surged 13x—from ₹1.2 lakh crore to ₹15.6 lakh crore. The number of cards in circulation also grew over 5x—from 2 crore to 10.8 crore."
 
 **Loan Details**
