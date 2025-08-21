@@ -1,63 +1,59 @@
 
-
-### Topics 
-- P Finance Basics , Mutual Fund ,Income Tax Calc , Tools , IMS Summary 
-- Excel Functions ( Finance Imp) , TVM Word Pbm set , Rule of thumb , CFP Fx , 
-- ETW : ET articles , PFin Ind , PFin USA
-- Cert :  NISM 1 , NISM 2 , NCFM MF , JAIIB , yt case study
-- NISM :  Investment Adviser , RA, M  Fund
-- JAIIB :  basics , advanced  | NCFM : Concepts , Mutual Fund , Stocks | CFP :  Basics , Revision , Adv , Case Study
+## What to Read
+* Review CFP Syllabus
+* Excel Functions ( Finance Imp) , TVM Word Pbm set , Rule of thumb , CFP Fx , 
+* Usage of Online Calculator : Tvm , SIP , SWP , EMI , Retirement , Income tax
+* P Finance Basics , Mutual Fund ,Income Tax Calc , Tools , IMS Summary 
+* Usage of Site : ET Money , Value research , Stock screener
+* Certification : NISM 1 , NISM 2 , NCFM MF , JAIIB basics , advanced 
+* CFP :  Basics , Revision , Adv , Case Study
+* ETW qs formulas Mutual Funds , Stock recommendations , Case study
+* yt case study
+* Books : (a) P Fin IN , (b)  P Fin US (c) Masters : Warren Buffett , Charlie Munger , Peter Lynch ,  Dr Alexander
+* Blogs : Uma S , Dhirendra 
 
 ## Income tax
 - booklet
 
-## Tools
-
-### Sites
+## Sites
 - Value research site
 - Stock screener
 
-### Online calc
+## Online calc
 - Tvm calculator
 - Loan calculator
 
-### Tvm problem set
-- Yt edu infily
-- Cfp formulas 
+## Tvm problem set
 - Tvm pdf 
-- Nism workbook
+- Yt edu infily
+
+
+## CFP
+- Cfp formulas 
 - Madhu sinha
 - Yt case studies 3 
 
-
-### NISM
+## NISM
 - NISM IA1 
 - NISM IA2
-
-
+- Nism workbook
 
 ### Mutual Fund
 - Monika MF
 - Dhirendra MF
 - ETW MF list
 
-
-
-
-
-### P Finance Basics
+## Books P Finance
 - Amz P Fin Basics
 - Monika p fin
 - IMS 30 pdf  
-
-### P Fin India
 - Manish C (2)
 - Nandish (1)
 - PVS retire rich 
 - MA rat race to fin freedom 
 - MA Stock autobiography
 
-### P Fin USA
+## Books P Fin USA
 - Richest man babylon
 - Rich dad poor dad
 - Master p fin math
@@ -65,13 +61,11 @@
 - Dave r money makeover
 
 ## Blogs
-
-### Blogs
 - Fincal
 - Uma s articles
 - Dhirendra articles
 
-### ETW
+## ETW
 - ETW Learn IT  
 - ETW Qs
 - Rule of thumb
