@@ -48,7 +48,16 @@
 * [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
 * [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
 
-  
+## Travel 
+* https://www.google.com/travel/flights?gl=IN&hl=en
+* https://www.irctc.co.in/nget/train-search
+* https://ksrtc.in/
+* https://www.redbus.in/
+* https://www.uber.com/in/en/
+* https://www.rapido.bike/Home
+* https://www.makemytrip.com/
+* https://www.goindigo.in/flights?linkNav=Flight%7CBook%7CBook
+
 
 ## Utils
 * hpgas
