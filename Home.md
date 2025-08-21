@@ -15,11 +15,16 @@ Welcome to the turbo-guide wiki!
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.nytimes.com/
 
+## Press release
+- [PIB press release](https://pib.gov.in/Allrel.aspx?reg=3&lang=1) - ong
+- [The Hindu Editorial](https://chahalacademy.com/the-hindu-editorial-analysis) - ong
+- [Amazon PR](https://press.aboutamazon.com/press-release-archive)
+- https://blog.google/intl/en-in/
+
 ## gpt
 * https://chatgpt.com/
 * https://www.perplexity.ai/
 * [gh table](http://table-magic.guntrip.co.uk/)
-* https://github.com/dotproject/dotProject/wiki/Module-Development
 
 ## Amazon
 * https://www.amazon.in/
@@ -28,5 +33,4 @@ Welcome to the turbo-guide wiki!
 * https://shopping.google.com/?pli=1)
 * https://www.amazon.com/sendtokindle
 * https://read.amazon.in/landing
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
+
