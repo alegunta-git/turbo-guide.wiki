@@ -21,8 +21,12 @@
 * Google News
 
 ## Online calc
-* Tvm calculator
-* Loan calculator
+* TVM and Loan Calculator
+* MF How to select
+* Stock Picking Rules ,
+* Technical Analysis & Chart Patterns
+* Rule of Thumb
+* Sample Fin Plan ,
 
 
 ## Tvm problem set
@@ -33,7 +37,11 @@
 ## CFP
 * Cfp formulas 
 * Madhu sinha
-* Yt case studies 3 
+* CFP 400 Qs ,
+* IIFC CFP book,
+* CFP rattiners guide ,
+* YT CFP Case study (5) ,
+
 
 ## NISM
 * NISM IA1 
@@ -44,6 +52,14 @@
 * Monika MF
 * Dhirendra MF
 * ETW MF list
+
+
+**blogs**
+* fincal
+* bemoneyaware
+* mc blog
+* cleartax
+
 
 ### Masters
 * Charlie Munger : Almanac ,
@@ -111,9 +127,13 @@
 
 ## ETW
 * ETW Learn IT  
-* ETW Qs
 * Rule of thumb
 * Tax q's
+* ETW Qs
+* ETW MF list
+* MF Value research (Select MF)
+* Dhirendra
+* Uma Sashikant articles
 
 
 **Stocks**
