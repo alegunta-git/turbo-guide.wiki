@@ -1,3 +1,7 @@
+**P Fin Products**
+- **Emergency Fund - Term insurance - tax savings - Short/Med term goals - long term/retirement - post retirement** 
+- **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
+
 **P Finance**
 | E Fund | Insurance        | Debt  |Equity                 | others      | Plan            |
 |--------|------------------|-------|-----------------------|-------------|-----------------|
@@ -24,47 +28,16 @@ Notes
 * POMIS : check this out 
 * Gold : TBD
 
-
-## What to Read
-* Review CFP Syllabus
-* TVM Concepts
-* xls finance fx
-* Usage of Online Calculator : Tvm , SIP , SWP , EMI , Retirement , Income tax
-* Usage of Site : ET Money , Value research , Stock screener
-* Certification : NISM (IA1 2) ,  NCFM(MF ,Stocks) ,
-* ETW qs formulas
-* ETW Mutual Funds , Stock recommendations
-* ETW Case study
-* yt case study
-* Books : (a) P Fin IN , (b)  P Fin US (c) Masters : Warren Buffett , Charlie Munger , Peter Lynch ,  Dr Alexander
-
-
-**Charity**
-* Temple : oil , Donne , food for Brahmin , Danam(festivals)
-* Kashi Trust - annadanam 
-* Edu : http://ffe.org , explore scholarship
-  
-**Market Information**
-- sensex today , sensex this week
-- m/e sensex change % , Check for +-3% dips
-- gold price today , silver price today
-- us dollar
-- Brent Oil
-
-**Finance Information**
-- Inflation : Rate this month , Last 10 years trend
-- Interest Rate : Trend , Home loan , car loan , Personal Loan 
-- Tax : Old Regime , New Regime , Income Tax Calculator
-- MF : Large cap , Flexicap , multicap , Midcap , Smallcap
-- Dividend stock
-- Stock Screener , 
-- Calculator : SIP , EMI , PPF , RD and FD 
-- IFSC Code Search
-
-**P Fin Products**
-- **Emergency Fund - Term insurance - tax savings - Short/Med term goals - long term/retirement - post retirement** 
-- **last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)** 
-- 10/5/3 - 10% equities , 5% bonds/debt , 3% FDs/t bills/savings bank a/c
+**Simple Portfolio**
+* Goals : Long term view Financial Goals , Retirement Plan
+* Banks : 1-2 Bank A/c
+* Short Term goals 1-2 FD/RD
+* 1 Term Insurance
+* 2 Health insurance (Reviewing adequacy) - Office , Self
+* PPF : EPF/PPF/SA/Gratuity – 1
+* MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
+* Stocks : Stocks 10-20 , 10% stock , 20% sector
+* Credit cards 1-2
 
 **Financial Goals in Life** 
 - E-Fund
@@ -85,78 +58,29 @@ Notes
 * Cash flow( Income, Expense)
 * Net worth (Assets ,/Liabilities)
 * Investment 1p
+
+
+**Thumb Rules**
 * Income , Expense , Asset , Liability  
 * Income - Expense = Cash Flow
 * Assets - Debts = Net Worth
-
-**Simple Portfolio**
-* Goals : Long term view Financial Goals , Retirement Plan
-* Banks : 1-2 Bank A/c
-* Short Term goals 1-2 FD/RD
-* 1 Term Insurance
-* 2 Health insurance (Reviewing adequacy) - Office , Self
-* PPF : EPF/PPF/SA/Gratuity – 1
-* MutualFunds : 3-4 equity funds(SIP/STP/SWP) / Index Fund / FMP 2-3 ( Max 5 , not 40)
-* Stocks : Stocks 10-20 , 10% stock , 20% sector
-* Credit cards 1-2
-
-
-**Asset Allocation**
-* Asset Classes : Equity , Debt , Cash , Gold 
-* Equity  60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
-* Asset allocation
-  * Conservative ( equity - 5% , debt - 90% , gold - 5%) 
-  * Moderate( eq 30% , debt 60% , gold 10%) 
-  * Aggressive( e 75 , dbt 10 , g 15)
-
-**asset allocation model**
-|         | Accumulation | Distribution |
-|---------|--------------|--------------|
-| Old Age | 70:30        | 50:50        |
-| Young   | 80:20        | 60:40        |
-
-**Need to take risk**
-| Fin Goal (Rate %)   | 8 | 9  | 10.5 | 12 | 13.5 | 15  |
-|---------------------|---|----|------|----|------|-----|
-| Equity Allocaiton % | 0 | 20 | 40   | 60 | 80   | 100 |
-
-**Tolerable loss and equity exposure**
-| Max Tolerable loss % | 5  | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 50  |
-|----------------------|----|----|----|----|----|----|----|----|-----|
-| Max equity exposure  | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
-
-**Loan Details**
-| Loan             | Criteria                  | Rate   | Duration               |
-|------------------|---------------------------|--------|------------------------|
-| Personal Loan    | Age 21-60 , 25000 /month  | 12-18% | 40l , 12-60 months     |
-| Educational Loan | Age 16-35                 | 9-12%  | 50l , 15yr 180 EMIs    |
-| Auto Loan        | Age 21-60 , 3l /yr salary | 9-14%  | 25l , 12-60 months     |
-| Home Loan        | Age 21-65 , 10000 pm      | 7-9%   | 20-30 yr , 240-360 EMI |
-
-**Basics**
-- Inflation
-- Market risk , interest rate risk , credit risk , liquidity risk , reinvestment risk , volatility , risk of fraud 
-- investing = returns , liquidity ,  diversification , costs ,  ease of transaction ,  having the money when you need it.
-- Returns , Risks , Cost ,Liquidity , Inflation , CAGR chart , Compounding 
-- Income , Expense , Asset , Liability 
-- Income - Expense = Cash Flow
-- Assets - Debts = Net Worth
-- Net Worth = Age * Pretax Income / 10 
-- DCF , IRR , XIRR , CAGR
-- Time taken to double 
+* Inflation
+* Market risk , interest rate risk , credit risk , liquidity risk , reinvestment risk , volatility , risk of fraud 
+* investing = returns , liquidity ,  diversification , costs ,  ease of transaction ,  having the money when you need it.
+* Returns , Risks , Cost ,Liquidity , Inflation , CAGR chart , Compounding 
+* Income , Expense , Asset , Liability 
+* Income - Expense = Cash Flow
+* Assets - Debts = Net Worth
+* Net Worth = Age * Pretax Income / 10 
+* DCF , IRR , XIRR , CAGR
+* 10/5/3 - 10% equities , 5% bonds/debt , 3% FDs/t bills/savings bank a/c
+* Time taken to double 
   - 2x 72 / 9 % = 8 years ( 72 / r% ) , 9* ROI , NO of years money will double is = 72/Interest rate= 72/9 = 8 years 
   - 3x 114/ 3 % = 38 years ( 114 / r% ) 
   - 4x  144  / 12 % = 12 years ( 144 / r% ) 
-- Rule of 70 ( 1/2x , Inflation)
-- 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
-- Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
-  
-**Salary components**
-Salary = Basic Salary + Dearness Allowance + commission (if i’s a fixed % of sales turnover).
-Completed year of service or part means: full time service of > 6 months is considered as 1 completed year of service; < 6 months is ignored.
-Here, number of days in a month is considered as 26. Therefore, 15 days’ salary is arrived as = salary * 15/26
-
-**Budget**
+* Rule of 70 ( 1/2x , Inflation)
+* 68 95 99.75 , 68%  returns distributed 1 SD mean , 95% 2 SD , 99% 3 SD
+* Investment 9 per cent annual rate compounding quarterly, EAR  (1+(0.09/4)^4) -1*100  = 9.3 per cent
 * Emergency Fund : Salaried : 6 months of expenses , 12mo liquid fund , Self employed : 9x-12x
 * Expenses - 60% - EMI's , Reg Exp , Future Goals - 30% - g1 , g2 , g3 ,  Retirement - 10% - PPF , MF SIP 
 * 50/30/20 : monthly income is Rs 100,000, HH Expense : 50000 , Needs : 30000 , Savings 20000
@@ -168,7 +92,7 @@ Here, number of days in a month is considered as 26. Therefore, 15 days’ salar
 * Salary 1lakh per month
   * Food (20%,20000) , 8% transport 8000 , 20% housing  20000
   * 20% savings 20000 , 20% discretiornary 20000 ,  4% hlth ins 4000 , 3% life ins 3000,
- 
+* Retirement 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
 
 **Where to Invest**
 * Pay yourself first : 5000 / mo - 8.5% SIP , increase investment 10% every year , after 30yrs , 2.5cr 
@@ -177,14 +101,6 @@ Here, number of days in a month is considered as 26. Therefore, 15 days’ salar
 * 5 cr retmt 60y , 10% step up ( 25y - 9073/3172 , 30y - 16229/6262 , 35y - 29374/12706 , 40 - 54356pm/26838 ) 12%  pa 
 * 2cr retmt corpus - 60l debt f(30%), 60l eq f , 80l 40% fully equity 
 * Expense 50000/month ,6l/1yr , E-fund : Bucket1 : 1l 2mon (sweep in FD) , b2 ( 2l - 4 mo , arbitrge/liquid fd) , 3l - 6m ( short debt fund)
-
-
-
-
-
-
-
-
 
 
 **create a physical or digital folder with the following details**
@@ -244,7 +160,34 @@ Here, number of days in a month is considered as 26. Therefore, 15 days’ salar
 * Diversify  portfolio asset allocation , Rebalance Portfolio 6m , 1yr
 * Match investment horizon asset class
 * Dont go after extra returns , SAY NO to every other product 
+  
 
+**Retirement**
+
+
+## Tax
+**Tax** 
+* Tax Planning = ELSS + NPS + PPF | Post Office Investment = FD + SCSS 
+* old and new tax regime
+* Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
+* Tax Investment Sec 80C 150000 - 130000 ELSS , 10000 term ins , 10000 ppf 
+* Tax filing ( 2000 , 4000 , 7000) : salary / pension / interest / rent / capital gains / foreign assets
+* Src of Income : Savings bank interest , FD rd  nsc , ins policies ,
+* Dividends , st capital gains , lt capital gains , gold funds 
+* Cleartax ITR Filing
+* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
+* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
+* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
+* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
+
+## Insurance
+**Insurance**
+* 10X life insurance rule , 10 time annual income
+* 2015 insurance , 1 cr term plan 12000,
+* 5l family floater 8000, 20l cover personalaccident  cover 4000 ( Ann premium 24000)
+
+
+## Banking
 **Banking**
 * KYC , Nomination  , Banking Account(self,family) , Netbanking/Telebanking 
 * Loans ( Car , Home , 2w ,Educational , Personal , Loan against shares , Gold , working capital , agri)
@@ -252,38 +195,12 @@ Here, number of days in a month is considered as 26. Therefore, 15 days’ salar
 * Insurance : Med ins , vehicle ins ,travel ins , gen ins , term plan
 * other svc : Credit Report , Debt repayment CC , Debit card , Forex Card , Letter of credit , Online bill payment
 
-**Insurance**
-* 10X life insurance rule , 10 time annual income
-* 2015 insurance , 1 cr term plan 12000,
-* 5l family floater 8000, 20l cover personalaccident  cover 4000 ( Ann premium 24000)
-
-**Tax** 
-- Tax Planning = ELSS + NPS + PPF
-- Post Office Investment = FD + SCSS 
-- Tax Adjusted returns TR = NR * (1-tax rate), NR: nominal return , = 10 - 10 * 30% = 10 - 10 * 0.3 = 7
-* Tax Investment Sec 80C 150000 - 130000 ELSS , 10000 term ins , 10000 ppf 
-* Tax filing ( 2000 , 4000 , 7000) : salary / pension / interest / rent / capital gains / foreign assets
-* Src of Income : Savings bank interest , FD rd  nsc , ins policies ,
-* Dividends , st capital gains , lt capital gains , gold funds 
-
-**Income tax**
-* Tax Planning = ELSS + NPS + PPF , Post Office Investment = FD + SCSS 
-* old and new tax regime
-* Cleartax ITR Filing
-* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
-* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
-* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
-* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
-
-  
 **Loans**
 * House : 2-3x Annual income , 20 lakh salary , home loan 40-60l 
 * Car Loan : value < 50% ann income , 20/4/10 - down payment of 20% , tenure 4 years , emi not higher than 10% income 
 * Personal loan 16% , 3l amt - 2 y - 14689 emi 
 * Auto loan 12% , 8l - 5y - 17795 ,
 * home loan 7% - 50l - 20y - 38764 , CC 36% 
-
-
 
 **"Retail Loan Growth (CAGR) Pre-pandemic (FY09–19) vs Post-pandemic (FY19–24):**
 Credit Cards: 12.1% → 21.0%
@@ -292,10 +209,13 @@ Vehicle Loans: 16.5% → 14.8%
 Housing Loans: 19.0% → 15.5%
 Credit card usage has exploded in particular. Over the last 13 years, spending on credit cards has surged 13x—from ₹1.2 lakh crore to ₹15.6 lakh crore. The number of cards in circulation also grew over 5x—from 2 crore to 10.8 crore."
 
-**Retirement**
-- Retirement 4% w/d rule : 33000 monthly income ( 4l/yr ,4% corpus) , 1 cr , 2yrs , earns 7% inflation % 
-
-
+**Loan Details**
+| Loan             | Criteria                  | Rate   | Duration               |
+|------------------|---------------------------|--------|------------------------|
+| Personal Loan    | Age 21-60 , 25000 /month  | 12-18% | 40l , 12-60 months     |
+| Educational Loan | Age 16-35                 | 9-12%  | 50l , 15yr 180 EMIs    |
+| Auto Loan        | Age 21-60 , 3l /yr salary | 9-14%  | 25l , 12-60 months     |
+| Home Loan        | Age 21-65 , 10000 pm      | 7-9%   | 20-30 yr , 240-360 EMI |
 
 ## Mutual Fund
 **Sample MF p/f** 
@@ -357,7 +277,6 @@ Credit card usage has exploded in particular. Over the last 13 years, spending o
 * Treynor Ratio (S) = (r (Portfolio return) – rf (Risk free rate)) / portfoli beta (b)
 
 
-
 ## Stocks
 * Invest in Stock : 100 -  Current Age of = % in Equity , @30 - 70% , @60- 40%
 * Stocks investment for 3-5 yrs , 8-12 stocks ,prune p/f
@@ -365,6 +284,31 @@ Credit card usage has exploded in particular. Over the last 13 years, spending o
 * more stocks - txn and monitoring costs will increase , track co action(dividend)
 * diversify atlest 4 diff sectors with no single sector 40% pf value , no single stock 20% of pf value 
 * do not overexpose small cap cos , 50% in top 200 cos (equity mf)
+
+**Need to take risk**
+| Fin Goal (Rate %)   | 8 | 9  | 10.5 | 12 | 13.5 | 15  |
+|---------------------|---|----|------|----|------|-----|
+| Equity Allocaiton % | 0 | 20 | 40   | 60 | 80   | 100 |
+
+**Tolerable loss and equity exposure**
+| Max Tolerable loss % | 5  | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 50  |
+|----------------------|----|----|----|----|----|----|----|----|-----|
+| Max equity exposure  | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
+
+**Asset Allocation**
+* Asset Classes : Equity , Debt , Cash , Gold 
+* Equity  60% ( Stocks , MF) , Debt , 30% , ( PPF , FD) ,  Gold , 5% (ETF) , Liquid Cash , 5% (Cash,Bank)
+* Asset allocation
+  * Conservative ( equity - 5% , debt - 90% , gold - 5%) 
+  * Moderate( eq 30% , debt 60% , gold 10%) 
+  * Aggressive( e 75 , dbt 10 , g 15)
+
+**asset allocation model**
+|         | Accumulation | Distribution |
+|---------|--------------|--------------|
+| Old Age | 70:30        | 50:50        |
+| Young   | 80:20        | 60:40        |
+
 
 ## TVM 
 **TVM Fx**
@@ -472,6 +416,11 @@ Credit card usage has exploded in particular. Over the last 13 years, spending o
 * Retirement Planning
 * Estate Planning
 * Will
+
+**Salary components**
+Salary = Basic Salary + Dearness Allowance + commission (if i’s a fixed % of sales turnover).
+Completed year of service or part means: full time service of > 6 months is considered as 1 completed year of service; < 6 months is ignored.
+Here, number of days in a month is considered as 26. Therefore, 15 days’ salary is arrived as = salary * 15/26
 
 Financial Planning Principles and Practices
 - Professional ethics (including codes of ethics)
