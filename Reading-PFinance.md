@@ -13,60 +13,124 @@
 * Blogs : Uma S , Dhirendra 
 
 ## Income tax
-- booklet
+* booklet
 
 ## Sites
-- Value research site
-- Stock screener
+* MF Value research ,
+* Stock screener
+* Google News
 
 ## Online calc
-- Tvm calculator
-- Loan calculator
+* Tvm calculator
+* Loan calculator
+
 
 ## Tvm problem set
-- Tvm pdf 
-- Yt edu infily
+* Tvm pdf 
+* Yt edu infily
 
 
 ## CFP
-- Cfp formulas 
-- Madhu sinha
-- Yt case studies 3 
+* Cfp formulas 
+* Madhu sinha
+* Yt case studies 3 
 
 ## NISM
-- NISM IA1 
-- NISM IA2
-- Nism workbook
+* NISM IA1 
+* NISM IA2
+* Nism workbook
 
 ### Mutual Fund
-- Monika MF
-- Dhirendra MF
-- ETW MF list
+* Monika MF
+* Dhirendra MF
+* ETW MF list
+
+### Masters
+* Charlie Munger : Almanac ,
+* WB Letters to Share holders
+* Amazon Jeff B Letter
+* Come into my Trading Room – Dr Alexander
+* Trading Workbook 
+* The warren Buffett way
+* Essays of WB
+* Intelligent Investor
+* Peter Lynch , Learn to Earn
+* Peter Lynch , Beating the street
 
 ## Books P Finance
-- Amz P Fin Basics
-- Monika p fin
-- IMS 30 pdf  
-- Manish C (2)
-- Nandish (1)
-- PVS retire rich 
-- MA rat race to fin freedom 
-- MA Stock autobiography
+* Amz P Fin Basics
+* Monika p fin
+* IMS 30 pdf  
+* Manish C (2)
+* Nandish (1)
+* PVS retire rich 
+* MA rat race to fin freedom 
+* MA Stock autobiography
 
-## Books P Fin USA
-- Richest man babylon
-- Rich dad poor dad
-- Master p fin math
-- 1 page fin plan
-- Dave r money makeover
+**P Fin India**
+* A Boring Way To Get Rich Dhirendra Kumar ,
+* Gain Your Financial Freedom with the 1% Formula
+* Let's Talk Mutual Funds - Monika Halan
+* 80-20 Money Makeover Arun Kumar
+* 108 qs on MF , Yadna
+* Financial Freedom Thru Miracles of S.I.P , Mahesh Chandra Kaushik
+* The Money Guide by Anushka Rathod
+* What Every Indian Should Know Before Investing , Vinod Pottayil	
+* Retire Rich Invest 40/day , P V Subramanyam	
+* The Financial Independence Marathon Vinod Bhat
+* Let's Talk Money - Monika Halan	
+* How to be Your Own Financial Planner in 10 steps , Manish Chauhan
+* 16 Personal Finance Principles Every Investor Should Know ,MC	
+* 11 principles to achieve financial freedom , Nandish Desai ,
+* You Can Be Rich Too : Goal Based Investing , PVS	
+* From the rat race to Financial Freedom ,Manoj Arora
+* The Autobiography of a Stock, Manoj Arora 
+* Money wise , Deepak Shenoy
+* The richest engineer
+* Zero EMI
+
+**P Fin USA**
+* Richest Man in babylon
+* Rich Dad Poor Dad
+* The Psychology of Money by Morgan Housel
+* "Total Money Makeover" by Dave Ramsey
+* 1 page Finance Plan
+* Master personal finance math
+* The Most Important Thing by Howard Marks
+* Ramit Sethi Teach you rich
+* Money Hacks
+* Just keep buying 
+* Index Card
+* The Millionaire Fastlane by MJ DeMarco
+* Millionaire next door
 
 ## Blogs
-- Fincal
-- Uma s articles
-- Dhirendra articles
+* Fincal
+* Uma s articles
+* Dhirendra articles
 
 ## ETW
-- ETW Learn IT  
-- ETW Qs
-- Rule of thumb
-- Tax q's
+* ETW Learn IT  
+* ETW Qs
+* Rule of thumb
+* Tax q's
+
+
+**Stocks**
+* The Worry Free Wealth Guide to Stock Market Investing : Scott Brown
+* Elliott wave principle
+* Damodaran on Valuation
+* Sector Investing - Sam Stovall
+* How to avoid loss and earn consistently ,   Paul Prasenjit
+* stock picking simplified - Aditya Shroff
+* Armchair Investing - Aditya Shroff  
+* Parag Value Investing
+* Big Bull of Dalal Street: How Rakesh Jhunjhunwala Made His Fortune , Neil Borate
+* Coffee Can investing 
+* The Joys Of Compounding: Gautam Baid
+* Multibagger Stocks: ,  Paul Prasenjit 
+
+
+## Zebra Series
+* The Industry Handbook(Zebra Learn)
+* Zebra Learn Series books on Stocks , Trading , P Finance
