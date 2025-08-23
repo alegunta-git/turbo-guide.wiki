@@ -1,3 +1,7 @@
+## basics
+* [yt grocery list](https://www.youtube.com/watch?v=9bCkz-P8mLA&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
+* https://veenasvegnation.com/recipe/how-to-cook-south-indian-meals-in-just-under-35-minutes/
+
 ## Breakfast
 * [upma](https://www.tarladalal.com/upma--quick-upma-recipe-breakfast-upma-38658r)
 * pongal : https://youtube.com/shorts/cbofLjYSHV8?si=HnJehRkjRVKCX8lR
@@ -40,7 +44,6 @@
 * [roti](https://www.cookwithmanali.com/roti-recipe/)
 
 ## Food vlog
-* [yt grocery list](https://www.youtube.com/watch?v=9bCkz-P8mLA&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
 * [yt nisha m](https://www.youtube.com/watch?v=kRjU6rZ0ni4&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=1&pp=gAQBiAQB)
 * [yt shravani](https://www.youtube.com/watch?v=S1aPK4QwfAU&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)
 * [Foody monk](https://youtu.be/slRYtTwZyhg?si=NWmcw3rMLpKQ9PYt)
