@@ -8,7 +8,7 @@ Welcome to the turbo-guide wiki!
 ## G News
 - [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 - [G Finance](https://www.google.com/finance/?hl=en)
-
+- yt : https://www.youtube.com/
 
 ## News
 * https://www.andhrajyothy.com/
