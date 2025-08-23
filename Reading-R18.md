@@ -10,7 +10,7 @@
 ## R2 pdm tech
 * Tech : HTML CSS  SQL python HTTP API JSON NP++ chromedev 
 * Prog :  SQL Queries , batch prog ,  cmd , Python code snippets 
-- [ ] HTML 
+
 - [ ] JSON
 - [ ] SQL
 - [ ] NP++
@@ -78,23 +78,24 @@
 - [ ] DB Models
 - [ ] API Design
 
-### R7 Dev Int 
-* Dev Ivw : DSA , Sys design , high scalability blogs 
-- [ ] DSA
-- [ ] Grok OOAD
-- [ ] SD1
-- [ ] SD2
 
-### R7 PDM Int
-* PDM ivw : Lin . Gayle , Ppd design , Guesstimation
-- [ ] Decode
-- [ ] Crack PDM
-- [ ] Product Design
+## R7 Interview
+### Dev Interview
+* DSA
+* Grok OOAD
+* high scalability blogs 
+* Sys Design 1 
+* Sys Design 2
+
+### PDM Interview
+* Decode Lin
+* Crack PDM Gayle
+* Product Design
+* Guesstimation
 
 ### R7 Case Int 
-- [ ] case wharton
-- [ ] case in point
-- [ ] guesstimation
+* case wharton
+* Case in point
 
 
 ## Q1 Reading
