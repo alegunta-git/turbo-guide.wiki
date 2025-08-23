@@ -1,12 +1,13 @@
 **Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-### R1 UPSC
-* News Paper The Hindu editorials , Identify Key message in np article 
-* Press release PIB , Toppers ans scripts , Ind Eco survey
-- [ ] The hindu editorial
-- [ ] PIB press release
+## R1 UPSC
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* Read Newspaper , Identify Key message in np article 
+* Toppers ans scripts 
+* Ind Eco survey
 
-### R2 pdm tech
+## R2 pdm tech
 * Tech : HTML CSS  SQL python HTTP API JSON NP++ chromedev 
 * Prog :  SQL Queries , batch prog ,  cmd , Python code snippets 
 - [ ] HTML 
@@ -14,12 +15,14 @@
 - [ ] SQL
 - [ ] NP++
 
-### R3 pdm handson
+## R3 pdm handson
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+* Amazon FAQ 
+* Amazon Whitepapers
 * User Persona, wireframes , User Stories  
-* AMZ : Amazon Press Release , Amazon FAQ , Whitepapers
 * Product spec  , Roadmap examples ,User Journey 
-- [ ] amz press release
-- [ ] amz white papers
+
 
 ### R4 BSA
 * Core : Reqs , use case , user stories , babok
