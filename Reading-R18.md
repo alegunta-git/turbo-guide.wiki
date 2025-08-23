@@ -7,76 +7,126 @@
 * Toppers ans scripts 
 * Ind Eco survey
 
-## R2 pdm tech
-* Tech : HTML CSS  SQL python HTTP API JSON NP++ chromedev 
-* Prog :  SQL Queries , batch prog ,  cmd , Python code snippets 
+## R2 PDM Tech
+* HTML CSS
+* HTTP
+* JSON
+* API 
+* SQL queries
+* Python ,Python code snippets 
+* batch prog cmd
+* Notepad++
+* Chromedev
 
-- [ ] JSON
-- [ ] SQL
-- [ ] NP++
 
-## R3 pdm handson
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+## R3 PDM handson
 * Google Blogs : https://blog.google/intl/en-in/
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Amazon FAQ 
-* Amazon Whitepapers
-* User Persona, wireframes , User Stories  
-* Product spec  , Roadmap examples ,User Journey 
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* User Persona
+* User Stories  
+* User Journey 
+* Product spec
+* Roadmap examples
+* wireframes
+
+## R4 BSA
+
+### Core 
+* BABOK 
+* Reqs RML Patterns
+* Reqs Tell Stories
+* Reqs YT BSA
+* Use Case alistair
+* User Stories  m goat
+* test cases
+
+### Tech Domain
+* Front End
+* Back end database
+* API
+* Mobile IOS Android
+
+### IT Service domain
+* CMS PHP 
+* Cloud AWS
+* ecomm magento
+
+### IT Product Domain
+* IR 
+* Search 
+* NLP
+* Machine Learning
 
 
-### R4 BSA
-* Core : Reqs , use case , user stories , babok
-* Tech Domain : Front end , BE (Database) , API , Mobile IOS Android 
-* IT Svc domain : CMS PHP , cloud AWS ,ecomm magento 
-* IT prd domain : IR , Search , NLP , Machine Learning
-- [ ] yt bsa
-- [ ] tell stories
-- [ ] Test cases
-- [ ] RML patterns
-- [ ] user stories m goat
-- [ ] use case alistair
+## R4 PM
+### Core 
+* WBS , Project Schedule 
+* Estimation , prcl
+* Risk monitoring
+* Project Financials 
+* Quality tools Run Charts
+* Case studies
 
-### R4 PM
-* WBS , Estimation , Risk monitoring ,  Project Schedule , 
-* Project Financials , quality tools Run Charts , case studies
-* Cert : Agile (CSM CSPO SAFE), PMBOK , PMP Exam 
-* Tools : MS Project , JIRA : basics JQL admin , Planview
-* Devops : GitHub Jenkins docker
-- [ ] WBS
-- [ ] Estimation (prcl)
-- [ ] Glassdoor Qs PM 
-- [ ] 300 qs 
-- [ ] PMBOK
-- [ ] Rita PMP 
+### Tools
+* MS Project
+* Planview
+* JIRA basics
+* JIRA Admin
+* JIRA JQL
+
+### Devops 
+* GitHub 
+* Jenkins 
+* Docker
+
+### PM Qs
+* Glassdoor Qs PM 
+* 300 qs 
+
+### IT Cert
+* Agile CSM
+* Agile CSPO 
+* Agile SAFE
+* PMP Exam 
+* PMBOK
+* Rita PMP
 
 
-### R5 Search / xls
-- [ ] G Search operator
-- [ ] xls fin fx 
-- [ ] xls Fin modeling
+## R5 Tools
+### G Search
+* G Search operator
+* chatgpt
+* perplexity ai
 
-### R5 Consultant
-* minto pyramid , mckinsey deck , mckinsey way
-* Issue tree , Top 10 diagrams 
-* Case Ivw : 26 Case I Fx , Guesstimate Qs ,Case in pt , Wharton deck , case math
+### Excel
+* xls fin fix
+* xls fin modeling
 
-### R5 mck ppt
-- [ ] minto pyramid
-- [ ] mck deck 
 
-### R6 Devops
-- [ ] CICD
-- [ ] Github
-- [ ] Jenkins
+## R5 Consultant
+* Top 10 diagrams 
+* Issue tree
+* Minto Pyramid 
+* mckinsey deck
+* mckinsey way
 
-### R7 design
-* Design : UI Patterns , DB Models , IA examples , Web Design ,UX Examples
-- [ ] Design Interface
-- [ ] UI Patterns
-- [ ] Mobile Patterns
-- [ ] Web Design
-- [ ] DB Models
-- [ ] API Design
+
+## R6 Devops
+* CICD
+* Github
+* Jenkins
+
+## R7 Design
+* UX Examples
+* IA examples 
+* DB Models
+* Design Interface
+* UI Patterns
+* Web Design
+* API Design
+* Mobile Patterns
 
 
 ## R7 Interview
@@ -94,43 +144,36 @@
 * Guesstimation
 
 ### R7 Case Int 
+* 26 Case I Fx 
+* Case math
 * case wharton
 * Case in point
 
 
-## Q1 Reading
-**Consultant**
-* Minto Pyramid (Apr 2d)
-* xls Winston ( Apr 1d)
-
-**P Finance**
-* NISM 1 ( May 1d)
-* NISM 2 (May 1d)
-* TVM Pbm set
-* yt case study
-
-**UPSC**
-* Master Ans Writing(Feb 5d)
-* upsc interview prep(Feb 2d)
-* comitte report(Feb 2d)
-* kindle pyqs(Feb 3d)
-
-**PM Interview**
-* 101 PM Problem(Apr 1d)
-* Dev Mgr Qs ( Apr 1d)
-* PM 300 qs (Apr 1d)
-* Rita PMP (repeat) May 1d
-* PMP guide (repeat)
-
-**Case Interview**
-* case in point
-* wharton
-* mck case study
-
-**Dev Interview**
-* DSA Hubbard ( Feb 5d)
-* String Algo Narasimha (Apr 2d)
-* Crack Coding In (Apr 10d)
+## R18 reading
+| Category      | Book                  | Timeline |
+|---------------|-----------------------|----------|
+| P Finance     | NISM 1                | May 1d   |
+|               | NISM 2                | May 1d   |
+|               | TVM Pbm set           |          |
+|               | yt case study         |          |
+| UPSC          | Master Ans Writing    | Feb 5d   |
+|               | upsc interview prep   | Feb 2d   |
+|               | comitte report        | Feb 2d   |
+|               | kindle pyqs           | Feb 3d   |
+| Consultant    | Minto Pyramid         | Apr 2d   |
+|               | xls Winston           | Apr 1d   |
+|               | case in point         |          |
+|               | wharton               |          |
+|               | mck case study        |          |
+| PM Interview  | 101 PM Problem        | Apr 1d   |
+|               | Dev Mgr Qs            | Apr 1d   |
+|               | PM 300 qs             | Apr 2d   |
+|               | Rita PMP              |          |
+|               | PMP guide             |          |
+| Dev Interview | DSA Hubbard           | Feb 5d   |
+|               | String Algo Narasimha | Apr 2d   |
+|               | Crack Coding In       | Apr 10d  |
 
 
 
