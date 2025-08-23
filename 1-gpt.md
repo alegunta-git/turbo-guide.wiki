@@ -12,32 +12,33 @@
 
 ## Copilot
 * A. Functions
-*  Write a function that reverses a string
-*  Create a debounce function in JavaScript
-*  Generate a factorial function using recursion
+* Write a function that reverses a string
+* Create a debounce function in JavaScript
+* Generate a factorial function using recursion
 * Write a python function for swapping two integers
 * Do you have any recommendations on this code 
-* Find any possible errors in this code 
+* Find any possible errors in this code
+
 
 * B. APIs
-*  Fetch data from an API and return JSON
-*  Send a POST request with authentication headers
-*  Create a wrapper for the OpenWeatherMap API
+* Fetch data from an API and return JSON
+* Send a POST request with authentication headers
+* Create a wrapper for the OpenWeatherMap API
 
 * C. Regex
-*  Regex to validate email addresses
-*  Match strings that start with 'a' and end with 'z'
-*  Extract phone numbers from text using regex
+* Regex to validate email addresses
+* Match strings that start with 'a' and end with 'z'
+* Extract phone numbers from text using regex
 
 * D. Unit Tests
-*  Write unit tests for a login function
-*  Create test cases for an isPrime function
-*  Test edge cases for a data parser class
+* Write unit tests for a login function
+* Create test cases for an isPrime function
+* Test edge cases for a data parser class
 
 * E. Data Model
-*  Define a SQL table for user profiles
-*  Create a JSON schema for a shopping cart
-*  Write a Python dataclass for blog posts
+* Define a SQL table for user profiles
+* Create a JSON schema for a shopping cart
+* Write a Python dataclass for blog posts
 
 
 ## gpt Queries
