@@ -1,3 +1,7 @@
+## gpt
+* https://chatgpt.com/
+* https://www.perplexity.ai/
+
 ## g dork
 * Machine learning file type: pdf
 * Machine learning site : Wikipedia 
@@ -9,6 +13,23 @@
 * Weater delhi
 * Related [jio.com](http://jio.com/)
 * Link [jio.com](http://jio.com/)
+
+
+## upsc exam prep
+* women reservation bill prs india
+* padma award winners 2025 
+* geography previous years upsc prelims questions topic wise 
+* gst upsc  gst wiki 
+* upsc prelims history topic wise questions
+* financial intelligence unit upsc
+* upsc previous years toppers answer booklet download
+* upsc monthly current affairs pdf
+* pt 365
+* upsc mains gs2 ngo
+* child marriage amendment bill 2021 prs india
+* recent government policies
+I
+
 
 ## Copilot
 
