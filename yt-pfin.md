@@ -26,6 +26,7 @@
 ## Banks
 * [sbi retail](https://retail.onlinesbi.sbi/npersonal/rinb_videos.html)
 * [sb ac](https://www.youtube.com/watch?v=wpwwvk8tq9c&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=16&pp=gAQBiAQB)
+* Invest Track : https://youtu.be/talrsy-3NZs?si=h-XaD2vWxATxROhB
 
 ## BBMP
 * [bbmp e-khata](https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl)
