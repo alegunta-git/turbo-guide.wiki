@@ -4,8 +4,6 @@
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * Read Newspaper , Identify Key message in np article 
-* Toppers ans scripts 
-* Ind Eco survey
 
 ## R2 PDM Tech
 * HTML CSS
