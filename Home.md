@@ -4,6 +4,7 @@ Welcome to the turbo-guide wiki!
 - [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 - [Mausam](https://mausam.imd.gov.in)
 - [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [gh table](http://table-magic.guntrip.co.uk/)
 
 ## G News
 - [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
@@ -18,10 +19,6 @@ Welcome to the turbo-guide wiki!
 * https://www.nytimes.com/
 
 
-## gpt
-* https://chatgpt.com/
-* https://www.perplexity.ai/
-* [gh table](http://table-magic.guntrip.co.uk/)
 
 ## Amazon
 * https://www.amazon.in/
