@@ -1,11 +1,34 @@
-**Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+**Approach** : 
+* Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+* Todo : TOC , Add the reading list from paper 
 
-## R1 UPSC
+## Aug Reading List
+* java leet code
+* elements of prog interview
+* machine learning in action
+* llm orreilly
+* prasanna c
+* xiu book amz
+
+## R18 Pending Reading List
+* pfin TVM Pbm set
+* pfin yt case study
+* C case in point
+* C Wharton
+* C mck case study 
+* PM Rita PMP 
+* PM PMP guide 
+
+
+
+## R18 Topics
+
+### R1 UPSC
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * Read Newspaper , Identify Key message in np article 
 
-## R2 PDM Tech
+### R2 PDM Tech
 * HTML CSS
 * HTTP
 * JSON
@@ -17,7 +40,7 @@
 * Chromedev
 
 
-## R3 PDM handson
+### R3 PDM handson
 * Google Blogs : https://blog.google/intl/en-in/
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Amazon FAQ 
@@ -29,9 +52,8 @@
 * Roadmap examples
 * wireframes
 
-## R4 BSA
-
-### Core 
+### R4 BSA
+Core 
 * BABOK 
 * Reqs RML Patterns
 * Reqs Tell Stories
@@ -40,26 +62,26 @@
 * User Stories  m goat
 * test cases
 
-### Tech Domain
+Tech Domain
 * Front End
 * Back end database
 * API
 * Mobile IOS Android
 
-### IT Service domain
+IT Service domain
 * CMS PHP 
 * Cloud AWS
 * ecomm magento
 
-### IT Product Domain
+IT Product Domain
 * IR 
 * Search 
 * NLP
 * Machine Learning
 
 
-## R4 PM
-### Core 
+### R4 PM
+Core 
 * WBS , Project Schedule 
 * Estimation , prcl
 * Risk monitoring
@@ -67,7 +89,7 @@
 * Quality tools Run Charts
 * Case studies
 
-### Tools
+Tools
 * MS Project
 * Planview
 * JIRA basics
@@ -79,11 +101,11 @@
 * Jenkins 
 * Docker
 
-### PM Qs
+PM Qs
 * Glassdoor Qs PM 
 * 300 qs 
 
-### IT Cert
+IT Cert
 * Agile CSM
 * Agile CSPO 
 * Agile SAFE
@@ -92,18 +114,18 @@
 * Rita PMP
 
 
-## R5 Tools
-### G Search
+### R5 Tools
+G Search
 * G Search operator
 * chatgpt
 * perplexity ai
 
-### Excel
+Excel
 * xls fin fix
 * xls fin modeling
 
 
-## R5 Consultant
+### R5 Consultant
 * Top 10 diagrams 
 * Issue tree
 * Minto Pyramid 
@@ -111,12 +133,12 @@
 * mckinsey way
 
 
-## R6 Devops
+### R6 Devops
 * CICD
 * Github
 * Jenkins
 
-## R7 Design
+### R7 Design
 * UX Examples
 * IA examples 
 * DB Models
@@ -127,21 +149,21 @@
 * Mobile Patterns
 
 
-## R7 Interview
-### Dev Interview
+### R7 Interview
+Dev Interview
 * DSA
 * Grok OOAD
 * high scalability blogs 
 * Sys Design 1 
 * Sys Design 2
 
-### PDM Interview
+PDM Interview
 * Decode Lin
 * Crack PDM Gayle
 * Product Design
 * Guesstimation
 
-### R7 Case Int 
+R7 Case Int 
 * 26 Case I Fx 
 * Case math
 * case wharton
@@ -153,22 +175,15 @@
 |---------------|-----------------------|----------|
 | P Finance     | NISM 1                | May 1d   |
 |               | NISM 2                | May 1d   |
-|               | TVM Pbm set           |          |
-|               | yt case study         |          |
 | UPSC          | Master Ans Writing    | Feb 5d   |
 |               | upsc interview prep   | Feb 2d   |
 |               | comitte report        | Feb 2d   |
 |               | kindle pyqs           | Feb 3d   |
 | Consultant    | Minto Pyramid         | Apr 2d   |
 |               | xls Winston           | Apr 1d   |
-|               | case in point         |          |
-|               | wharton               |          |
-|               | mck case study        |          |
 | PM Interview  | 101 PM Problem        | Apr 1d   |
 |               | Dev Mgr Qs            | Apr 1d   |
 |               | PM 300 qs             | Apr 2d   |
-|               | Rita PMP              |          |
-|               | PMP guide             |          |
 | Dev Interview | DSA Hubbard           | Feb 5d   |
 |               | String Algo Narasimha | Apr 2d   |
 |               | Crack Coding In       | Apr 10d  |
