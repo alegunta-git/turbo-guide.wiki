@@ -14,20 +14,17 @@
 | interview prep | Travel Hols | Asset Liability | PCB  | BLSD   | Tickler |
 | jobs           |             | Investment      |      |        |         |
 
-
-
 ## Week End Todos
 | DAILY         | WEEK END      | LOG         | BUJO          | OFC            | LIST          |
 |---------------|---------------|-------------|---------------|----------------|---------------|
-| Diary notes   | Sensex        | Reading log | Monthly task  | Ofc okr        | Uid           |
-| Blsd exercise | Income        | Epc log     | Tasks home    | Ofc leave plan | 101 Vendor    |
-| Sleep wakeup  | Expense xls   | Doc vst log | Tasks office  |                | Contacts list |
-| Meal prep     | Investment 1p | Travel log  | Ideas         |                |               |
+|    | Sensex        | Reading log | Monthly task  | Ofc okr        | Uid           |
+|  | Income        | Epc log     | Tasks home    | Ofc leave plan | 101 Vendor    |
+  | Expense xls   | Doc vst log | Tasks office  |                | Contacts list |
+   | Investment 1p | Travel log  | Ideas         |                |               |
 |               |               |             | Projects      |                |               |
 
-**W/e Review**
-* 1P : BLSD , slp wa , exercise , Reading Log
-* Diary : Tasks , daily Expense , w/e review , 
+
+* Diary : Tasks ,
 * Finance : Income , Expense , Investment
 
 ## Guidelines
@@ -40,7 +37,8 @@
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
 * Start day by 11am ( 11-8), Exercise 1 hr , Take Hols 2wks / yr
 * Call Folks regularly
-* Check emails regularly , SMedia foot print
+* Check emails regularly , 
+* SMedia foot print
 * Check G Calendar week at a glance
 * Review Task List , Home & Office tasks
 * Research Career skills , Investments - Mutual Funds
@@ -48,43 +46,6 @@
 * Book Reading - Take notes and schedule review sessions
 * use bullet journal , Templates for repeatable stuff , Review Checklist
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
-
-**Charity**
-* Temple : oil , Donne , food for Brahmin , Danam(festivals)
-* Kashi Trust - annadanam 
-* Edu : http://ffe.org , explore scholarship
-
-**Market Information**
-- sensex today , sensex this week
-- m/e sensex change % , Check for +-3% dips
-- gold price today , silver price today
-- us dollar
-- Brent Oil
-
-**Finance Information**
-- Inflation : Rate this month , Last 10 years trend
-- Interest Rate : Trend , Home loan , car loan , Personal Loan 
-- Tax : Old Regime , New Regime , Income Tax Calculator
-- MF : Large cap , Flexicap , multicap , Midcap , Smallcap
-- Dividend stock
-- Stock Screener , 
-- Calculator : SIP , EMI , PPF , RD and FD 
-- IFSC Code Search
-
-
-**Finance**
-* https://freefincal.com/auditing-my-retirement-portfolio-for-mint-newspapers-guru-portfolio/
-* Check B Statement
-* Check S , Income Tax 
-* Review Hols Balance 
-* Review month on month spend  : (A) current month spend areas % , (B) Review top 10 spend areas (C) A/L Update 
-* Charity: identify top 3 areas to contribute , What should be the monthly %
-* MF : Identify 3 mf for investment sip , Start sip , build tracker
-* 01/03 Investment 2l arbitrage fund for  2m , 3l in  3m short term debt fund
-* PPF : Min PPF pmt : int rate 7% , reduce investment from 1.5l to 60k"
-* Tax : Find new tax advisor file returns , minimize dependency on ct vendor
-* Retirement : 3.5 crore needed for comfortable and secure retirement in India: HSBC Affluent Investor Survey 2025
-* For Short term expenses : 50k exp , 1l sweep in 2m  , 2l arbitrage 4 mon , 3l 6 mon (short term debt funds)
 
 
 ## Reading
