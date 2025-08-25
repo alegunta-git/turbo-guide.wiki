@@ -104,3 +104,12 @@
 * Tax : Find new tax advisor file returns , minimize dependency on ct vendor
 * Retirement : 3.5 crore needed for comfortable and secure retirement in India: HSBC Affluent Investor Survey 2025
 
+## mkt data
+|               | Jan   | Feb | Mar | Apr   | May   | Jun   | Jul    | Aug    | Sep | Oct | Nov | Dec |
+|---------------|-------|-----|-----|-------|-------|-------|--------|--------|-----|-----|-----|-----|
+| Sensex-bse    | 77073 |     |     | 77606 | 79805 | 81721 | 82408  | 81635  |     |     |     |     |
+| Gold 10kg 24k |       |     |     |       | 99180 | 99460 | 102090 | 103575 |     |     |     |     |
+| Silver        |       |     |     |       |       |       |        | 121000 |     |     |     |     |
+| US Dollar     |       |     |     |       | 85.35 | 85.17 | 86.58  | 87.57  |     |     |     |     |
+| Brent         |       |     |     |       | 66.42 | 65.02 | 72.4   | 67     |     |     |     |     |
+
