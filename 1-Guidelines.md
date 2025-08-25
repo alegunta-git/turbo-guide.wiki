@@ -1,38 +1,4 @@
-## Checklist
-**Tasks**
-| Task   | P Finance    | Reading      | ofc work   |
-|--------|--------------|--------------|------------|
-| g keep | Task         | reading list | 90d OKRs   |
-| notes  | reading list | notes        | * txt task |
-|        | online calc  | revision     |            |
-|        | docs / bills |              |            |
-
-**CRF**
-| Career         | R           | Finance         | Home | Health | Task    |
-|----------------|-------------|-----------------|------|--------|---------|
-| skillset       | Pujas       | Income expense  | EPC  | walk   | Tracker |
-| interview prep | Travel Hols | Asset Liability | PCB  | BLSD   | Tickler |
-| jobs           |             | Investment      |      |        |         |
-
-## Week End Todos
-| DAILY         | WEEK END      | LOG         | BUJO          | OFC            | LIST          |
-|---------------|---------------|-------------|---------------|----------------|---------------|
-|    | Sensex        | Reading log | Monthly task  | Ofc okr        | Uid           |
-|  | Income        | Epc log     | Tasks home    | Ofc leave plan | 101 Vendor    |
-  | Expense xls   | Doc vst log | Tasks office  |                | Contacts list |
-   | Investment 1p | Travel log  | Ideas         |                |               |
-|               |               |             | Projects      |                |               |
-
-
-* Diary : Tasks ,
-* Finance : Income , Expense , Investment
-
 ## Guidelines
-**Reconcile Expense**
-* Update Income Tracker
-* Update Expense xls : Online, Debit Card , Cash txn , Phone pe , Amz pay , Happay txn
-* Review Investment 1p , Fin Goals , A/L update
-
 **GTD**
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
 * Start day by 11am ( 11-8), Exercise 1 hr , Take Hols 2wks / yr
@@ -80,8 +46,7 @@
 
 ## Office/Work
 * Office KFAs : Delivery ( 90d OKR's) , Process Imp, Knowledge Management ( wiki , training) , Collaboration w/ Peers
-* Plan 90day OKR's , Review weekly 
-* Track leaves , Review hols balance , Take hols 10 days
+
 * The Importance of Having a _Business Playbook_ - Sterling Woods Group
 * _Product Roadmap_ , Scorecard , OKR's , Measure What Matters
 * PM Tips : JW : 1p task list , MM : Problem , solution analysis essay , BN : onenote ( mtg notes , action items , Top down bullet sub bullets) 
