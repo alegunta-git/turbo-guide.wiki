@@ -46,7 +46,6 @@
 
 ## Office/Work
 * Office KFAs : Delivery ( 90d OKR's) , Process Imp, Knowledge Management ( wiki , training) , Collaboration w/ Peers
-
 * The Importance of Having a _Business Playbook_ - Sterling Woods Group
 * _Product Roadmap_ , Scorecard , OKR's , Measure What Matters
 * PM Tips : JW : 1p task list , MM : Problem , solution analysis essay , BN : onenote ( mtg notes , action items , Top down bullet sub bullets) 
