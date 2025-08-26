@@ -1,5 +1,10 @@
 ## TOC
-
+* https://github.com/alegunta-git/turbo-guide/wiki/SC--Reading#aug-reading-list
+* https://github.com/alegunta-git/turbo-guide/wiki/SC--Reading#r18-pending-reading-list
+* https://github.com/alegunta-git/turbo-guide/wiki/SC--Reading#2025-reading
+* https://github.com/alegunta-git/turbo-guide/wiki/SC--Reading#reference
+* https://github.com/alegunta-git/turbo-guide/wiki/SC--Reading#roadmap
+* https://github.com/alegunta-git/turbo-guide/wiki/SC--Reading#syllabus
 
 ## Aug Reading List
 * xiu book amz
