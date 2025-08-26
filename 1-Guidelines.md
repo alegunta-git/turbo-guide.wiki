@@ -1,5 +1,4 @@
-## Guidelines
-**GTD**
+## GTD
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
 * Start day by 11am ( 11-8), Exercise 1 hr , Take Hols 2wks / yr
 * Call Folks regularly
@@ -12,6 +11,21 @@
 * Book Reading - Take notes and schedule review sessions
 * use bullet journal , Templates for repeatable stuff , Review Checklist
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
+
+## To LEARN
+* **Consultant** : Mck Deck , Issue Tree |  **PM**: WBS , Finance Modeling | PDM : Roadmap 
+* **LIG** : Cooking , Driving 2w 4w , Device O&M , EPC
+* **Study Skills** : Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format
+* Search : g search | gpt : chatgpt , perplexity
+* MS office : Excel : Formulas , fin modeling | PPT : tips , shortcuts
+
+**SDLC**
+| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
+|---------------|--------------|--------------------|---------------|-----------------|--------|
+| Anti patterns | Req Patterns | FE (Web)           | DSA           | Test Automation | Devops |
+| WSR templates | User Story   | BE (Database)      | System design | Test scenarios  |        |
+| prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
+|               |              | mobile ios/Android | DP            |                 |        |
 
 
 ## Reading
@@ -26,23 +40,6 @@
 * Dont boil ocean , make reading list for quarter 
 * Track weekly reading , Take notes and schedule revision session
 * Book Reading : **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
-
-**To LEARN**
-* **Consultant** : Mck Deck , Issue Tree |  **PM**: WBS , Finance Modeling | PDM : Roadmap 
-* **LIG** : Cooking , Driving 2w 4w , Device O&M , EPC
-* **Study Skills** : Speed reading , Note Taking(Cornell,mindmap) , English Grammar , APA Format
-* Search : g search | gpt : chatgpt , perplexity
-* MS office : Excel : Formulas , fin modeling | PPT : tips , shortcuts
-
-
-**SDLC**
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE (Web)           | DSA           | Test Automation | Devops |
-| WSR templates | User Story   | BE (Database)      | System design | Test scenarios  |        |
-| prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
-
 
 ## Office/Work
 * Office KFAs : Delivery ( 90d OKR's) , Process Imp, Knowledge Management ( wiki , training) , Collaboration w/ Peers
