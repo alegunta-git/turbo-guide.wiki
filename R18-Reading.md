@@ -1,14 +1,11 @@
-**Approach** : 
-* Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
-* Todo : TOC , Add the reading list from paper 
+**Approach** :  Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
 ## Aug Reading List
-* java leet code
-* elements of prog interview
+* xiu book amz
 * machine learning in action
 * llm orreilly
 * prasanna c
-* xiu book amz
+* elements of prog interview
 
 ## R18 Pending Reading List
 * pfin TVM Pbm set
@@ -26,10 +23,20 @@
 ### Jan
 
 ### Feb
+* UPSC Master Ans Writing , 5d
+* upsc interview prep  , 2d
+* comitte report , 2d
+* upsc  kindle pyqs , 4d 
+* DSA Hubbard  , 5d 
 
 ### Mar
 
 ### Apr
+* C Minto Pyramid , 2d
+* C xls Winston , 2d 
+* PM 101 PM Problem , 1d , Dev mgr qs 1d , 300 qs , 2d 
+* String Algo Narasimha , 2d
+* Crack Coding In  , 10d
 
 ### May
 * PFin NISM 1 (1d)
@@ -40,6 +47,8 @@
 ### Jul
 
 ### Aug
+* 25 yt g srch opr , browser
+* 26 java leet code
 
 ### Sep
 
@@ -48,25 +57,6 @@
 ### Nov
 
 ### Dec
-
-
-
-
-## R18 reading
-| Category      | Book                  | Timeline |
-|---------------|-----------------------|----------|
-| UPSC          | Master Ans Writing    | Feb 5d   |
-|               | upsc interview prep   | Feb 2d   |
-|               | comitte report        | Feb 2d   |
-|               | kindle pyqs           | Feb 3d   |
-| Consultant    | Minto Pyramid         | Apr 2d   |
-|               | xls Winston           | Apr 1d   |
-| PM Interview  | 101 PM Problem        | Apr 1d   |
-|               | Dev Mgr Qs            | Apr 1d   |
-|               | PM 300 qs             | Apr 2d   |
-| Dev Interview | DSA Hubbard           | Feb 5d   |
-|               | String Algo Narasimha | Apr 2d   |
-|               | Crack Coding In       | Apr 10d  |
 
 
 ## Reference
