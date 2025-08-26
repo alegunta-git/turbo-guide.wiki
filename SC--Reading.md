@@ -1,4 +1,5 @@
-**Approach** :  Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+## TOC
+
 
 ## Aug Reading List
 * xiu book amz
@@ -60,6 +61,10 @@
 
 
 ## Reference
+**Approach** :  
+Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+
+
 ## Roadmap
 * [Ref passit](https://passit.bg/en/certification-roadmaps/)
 * [Dev Roadmap](https://roadmap.sh/)
