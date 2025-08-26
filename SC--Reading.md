@@ -28,6 +28,7 @@
 ## 2025 Reading
 
 ### Jan
+* etw articles backlog
 
 ### Feb
 * UPSC Master Ans Writing , 5d
@@ -37,6 +38,7 @@
 * DSA Hubbard  , 5d 
 
 ### Mar
+
 
 ### Apr
 * C Minto Pyramid , 2d
@@ -56,7 +58,11 @@
 * 28 civil engr , rbi , 51 fin
 
 ### Jun
-
+* 04 yt onenote , 05 pondy , iit50 , 
+* 06 yt apple note , 07 yt 
+* 08 radical fcs , 09 ind itax nt , 10 investing , 11 bujo 
+* 12 k3 , 13 nrn murthy , 14-16 ias memoir , 21 yt apple nt , 23 cbse h2 win friend 
+* 24 yt wrd , rdpd , 25 tech pm
 
 ### Jul
 * 21 g srch , xls fin fx rvsn 
