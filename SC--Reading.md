@@ -9,7 +9,6 @@
 ## Aug Reading List
 * xiu book amz
 * machine learning in action
-* llm orreilly
 * prasanna c
 * elements of prog interview
 
@@ -47,12 +46,25 @@
 ### May
 * PFin NISM 1 (1d)
 * PFin NISM 2 (1d)
+* 01 upsc dl 
+* 05 ms edge , upsc ivw
+* 07 pc basics , 08 upsc 2k , cicd , 10 gd help
+* 13 order chaos , 14 java cr , 15 yt med bk , 18 nism1 , 19 nism2 
+* 25 ind railway , 51 fin , 26 enote , case in pt 
+* 28 civil engr , rbi , 51 fin
 
 ### Jun
 
+
 ### Jul
+* 21 g srch , xls fin fx rvsn 
+* 22 rvw 4 fin xerox files
+* 23 pfin freedom , ims smry 
 
 ### Aug
+* 01 foops , yt me 
+* 03 yt arora , hdfc demat 
+* 17 master algo(ML) , yt perplexity*
 * 25 yt g srch opr , browser
 * 26 java leet code
 
