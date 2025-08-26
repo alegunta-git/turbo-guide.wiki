@@ -11,6 +11,8 @@
 * machine learning in action
 * prasanna c
 * elements of prog interview
+* winning the losers game
+* the corporate lifecycle
 
 ## R18 Pending Reading List
 * pfin TVM Pbm set
