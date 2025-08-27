@@ -4,7 +4,7 @@ Welcome to the turbo-guide wiki!
 - [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 - [Mausam](https://mausam.imd.gov.in)
 - [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-* [gh table](http://table-magic.guntrip.co.uk/)
+- [gh table](http://table-magic.guntrip.co.uk/)
 
 ## G News
 - [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
@@ -74,3 +74,5 @@ Welcome to the turbo-guide wiki!
 * [Quora CL Stock](https://www.quora.com/What-is-your-investment-checklist-before-you-buy-a-stock)
 * [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
 
+## Code snippets
+* # TOC , - [Writing](#Writing) , - [Reading](#Reading)
