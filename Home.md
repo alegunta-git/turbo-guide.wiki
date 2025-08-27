@@ -18,6 +18,11 @@ Welcome to the turbo-guide wiki!
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.nytimes.com/
 
+## Kindle
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+* https://kindle.amazon.com/your_highlights
+
 ## Google
 * https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
 * [G books](https://books.google.com/)
