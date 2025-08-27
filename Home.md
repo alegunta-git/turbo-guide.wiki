@@ -40,6 +40,9 @@ Welcome to the turbo-guide wiki!
 * http://emicalculator.net/loan-calculator/#
 * EMI Calc : https://emicalculator.net/
 
+**MF Calc**
+* https://www.mutualfundssahihai.com/en/calculators/goal-sip-calculator
+
 **MF Tracker**
 * [morning star](https://www.morningstar.in/funds.aspx)
 * [MF ValueRes](https://www.valueresearchonline.com/funds/best-mutual-funds/)
