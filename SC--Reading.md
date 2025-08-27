@@ -9,10 +9,20 @@
 * https://github.com/alegunta-git/turbo-guide/wiki/SC--Reading#syllabus
 
 ## Aug Reading List
-* xiu book amz
-* machine learning in action
-* elements of prog interview
-* prasanna c
+Finance
+- [ ] xiu book amz
+- [ ] prasanna c
+
+Machine Learning
+
+- [ ] machine learning in action
+- [x] ml interview 8.27
+
+Dev Interview
+
+- [ ] Coding Patterns
+- [ ] elements of prog interview
+- [X] java leet code 8.26 
 
 ## R18 Pending Reading List
 * pfin TVM Pbm set
