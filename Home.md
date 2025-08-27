@@ -75,4 +75,6 @@ Welcome to the turbo-guide wiki!
 * [dividend stocks](https://www.equitymaster.com/detail.asp?date=12/22/2023&story=2&title=Highest-Dividend-Paying-Stocks-in-India-2024-for-Long-Term-Investment)
 
 ## Code snippets
-* # TOC , - [Writing](#Writing) , - [Reading](#Reading)
+```
+# TOC , - [Writing](#Writing) , - [Reading](#Reading)
+```
