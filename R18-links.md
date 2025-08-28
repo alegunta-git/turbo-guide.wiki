@@ -185,6 +185,7 @@ R7 Case Int
 * [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
 * https://tech-docs.io/docs/fax-services
 * [python docs](https://docs.python.org/3/tutorial/index.html)
+* https://www.globalsqa.com/top-20-open-source-python-libraries/
 * http://www.catb.org/esr/writings/taoup/html/
 
 
