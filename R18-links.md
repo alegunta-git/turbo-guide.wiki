@@ -6,33 +6,7 @@
 
 
 
-## YT links
-* https://www.youtube.com/@ByteByteGo/videos
-* [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
-* [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
-* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
-* [upi](https://www.youtube.com/watch?v=iI2NaN_QVTI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=11&pp=gAQBiAQB)
-* [api pagination](https://www.youtube.com/watch?v=14K_a2kKTxU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=9&pp=gAQBiAQB)
-* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
-* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
-* [yt DB Design PL](https://youtube.com/playlist?list=PLZDOU071E4v6epq3GS0IqZicZc3xwwBN_&si=oRGQtHil9Jhwgkmn)
-* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
-* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
-* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
-* tw notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
-* tw portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
-* [REST API tutorial](https://www.restapitutorial.com/)
-* [rest api sudoku](https://www.youtube.com/playlist?list=PLTCrU9sGybupzS5-3iYTsYUI1emBDKdHu)
+
 
 
 
@@ -173,7 +147,45 @@ R7 Case Int
 
 
 
+## YT links
+* https://www.youtube.com/@ByteByteGo/videos
+* [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt css derek](https://www.youtube.com/watch?v=I-rTKuEhrCM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=3&pp=gAQBiAQB)
+* [yt js derek](https://www.youtube.com/watch?v=fju9ii8YsGs&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [yt xpath locator](https://www.youtube.com/watch?v=9tnHnQ1-DY4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=39&pp=gAQBiAQB)
+* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
+* [upi](https://www.youtube.com/watch?v=iI2NaN_QVTI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=11&pp=gAQBiAQB)
+* [api pagination](https://www.youtube.com/watch?v=14K_a2kKTxU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=9&pp=gAQBiAQB)
+* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
+* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
+* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
+* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
+* [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
+* [yt DB Design PL](https://youtube.com/playlist?list=PLZDOU071E4v6epq3GS0IqZicZc3xwwBN_&si=oRGQtHil9Jhwgkmn)
+* [yt ui design buttons](https://www.youtube.com/watch?v=tJNR_7W_5RM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
+* [yt website navigation](https://www.youtube.com/watch?v=r8m2wM7eXeU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=4&pp=gAQBiAQB)
+* [yt wireframe](https://www.youtube.com/watch?v=iXzFCPYv0qw&list=PLmMyXRtEtJEbzzh2OnU7P_przHSaoMmal&index=1&pp=gAQBiAQB)
+* [How to Navigate USCutter's Website - YouTube](https://www.youtube.com/watch?v=Jv1CnqrZrdU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=18)
+* tw notebook : https://youtu.be/rpCt3YATueA?si=p4Fryj1ThGjSnoxa
+* tw portfolio : https://youtu.be/68ddwfpXHrE?si=byXgd5De3w7Dc367
+* [REST API tutorial](https://www.restapitutorial.com/)
+* [rest api sudoku](https://www.youtube.com/playlist?list=PLTCrU9sGybupzS5-3iYTsYUI1emBDKdHu)
 
+
+## Documentation
+* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
+* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
+* [Parse API](https://docs.parseplatform.org/rest/guide/)
+* [Stripe API](https://stripe.com/docs/api/customers)
+* [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
+* [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
+* https://tech-docs.io/docs/fax-services
+* [python docs](https://docs.python.org/3/tutorial/index.html)
+* http://www.catb.org/esr/writings/taoup/html/
 
 
 
@@ -186,8 +198,6 @@ R7 Case Int
 * https://schoolsofweb.com/category/html-for-beginners/
 * https://htmlcheatsheet.com/
 * https://htmlcheatsheet.com/css/
-* [pydocs](https://docs.python.org/3/tutorial/index.html)
-* http://www.catb.org/esr/writings/taoup/html/
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 * https://htmlcheatsheet.com/js/
@@ -247,14 +257,7 @@ R7 Case Int
 * https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/lecture-videos/
 
 
-## API Documentation
-* [doc learn apis ratthwerwriting](https://idratherbewriting.com/learnapidoc/docapis_introtoapis.html)
-* [API Ship docs](https://www.aftership.com/docs/tracking/quickstart/api-quick-start)
-* [Parse API](https://docs.parseplatform.org/rest/guide/)
-* [Stripe API](https://stripe.com/docs/api/customers)
-* [Dropbox API](https://www.dropbox.com/developers/documentation/http/documentation)
-* [Twitter API](https://developer.twitter.com/en/docs/twitter-api/api-reference-index)
-* https://tech-docs.io/docs/fax-services
+
 
 ## Scalability
 **Google whitepapers**
