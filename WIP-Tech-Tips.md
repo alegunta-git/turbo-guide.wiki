@@ -10,6 +10,13 @@
 - **use Right click of mouse**
 
 ## Utils
+**Google lens usage **
+* Copy text , try phone numbers , dates , addresses 
+* Search similar products , try clothing and furniture 
+* Identify plants and animals, try flowers, dog breeds
+* Discover books and media , movies, music albums , games 
+* Scan barcodes , QR codes 
+
 **PDF**
 - **Print pdf : select custom range to print pages you like**
 - Use MS edge to highlight text in pdf
