@@ -2,12 +2,17 @@
 * TBD
 
 ## R18 Topics
-* **R2 PDM Tech** : HTML CSS , HTTP , JSON , API , SQL queries , Python ,Python code snippets  , batch prog cmd , Notepad++ , Chromedev
-
-
-
-
-
+* **R2 PDM Tech** : HTML CSS , HTTP , JSON , API , SQL queries ,
+* **R2 PDM Tech** : Python ,Python code snippets  , batch prog cmd , Notepad++ , Chromedev
+* R4 PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
+* R5 G Search : G Search operator , chatgpt , perplexity ai
+* R5 Excel : xls fin fix , xls fin modeling
+* R5 Consultant : Top 10 diagrams ,  Issue tree , Minto Pyramid , mckinsey deck , mckinsey way
+* R6 Devops : CICD , Github , Jenkins
+* R7 Dev Interview : DSA ,  Grok OOAD , high scalability blogs , Sys Design 1 , Sys Design 2
+* R7 PDM Interview : Decode Lin , Crack PDM Gayle , Product Design , Guesstimation
+* R7 Case Int : 26 Case I Fx , Case math , case wharton , Case in point
+* R7 Design : UX Examples, IA examples , DB Models, Design Interface, UI Patterns, Web Design, API Design, Mobile Patterns
 
 
 ## R1 UPSC
@@ -16,7 +21,7 @@
 * Read Newspaper , Identify Key message in np article 
 
 
-### R3 PDM handson
+## R3 PDM handson
 * Google Blogs : https://blog.google/intl/en-in/
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Amazon FAQ 
@@ -65,17 +70,6 @@ Core
 * Quality tools Run Charts
 * Case studies
 
-Tools
-* MS Project
-* Planview
-* JIRA basics
-* JIRA Admin
-* JIRA JQL
-
-### Devops 
-* GitHub 
-* Jenkins 
-* Docker
 
 PM Qs
 * Glassdoor Qs PM 
@@ -88,63 +82,6 @@ IT Cert
 * PMP Exam 
 * PMBOK
 * Rita PMP
-
-
-### R5 Tools
-G Search
-* G Search operator
-* chatgpt
-* perplexity ai
-
-Excel
-* xls fin fix
-* xls fin modeling
-
-
-### R5 Consultant
-* Top 10 diagrams 
-* Issue tree
-* Minto Pyramid 
-* mckinsey deck
-* mckinsey way
-
-
-### R6 Devops
-* CICD
-* Github
-* Jenkins
-
-### R7 Design
-* UX Examples
-* IA examples 
-* DB Models
-* Design Interface
-* UI Patterns
-* Web Design
-* API Design
-* Mobile Patterns
-
-
-### R7 Interview
-Dev Interview
-* DSA
-* Grok OOAD
-* high scalability blogs 
-* Sys Design 1 
-* Sys Design 2
-
-PDM Interview
-* Decode Lin
-* Crack PDM Gayle
-* Product Design
-* Guesstimation
-
-R7 Case Int 
-* 26 Case I Fx 
-* Case math
-* case wharton
-* Case in point
-
 
 
 ## YT links
@@ -187,10 +124,6 @@ R7 Case Int
 * [python docs](https://docs.python.org/3/tutorial/index.html)
 * https://www.globalsqa.com/top-20-open-source-python-libraries/
 * http://www.catb.org/esr/writings/taoup/html/
-
-
-
-
 
 
 ## Tutorials
