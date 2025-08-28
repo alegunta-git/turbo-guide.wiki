@@ -8,6 +8,7 @@
 - When in Doubt Minimize/Throw out
 - **Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**
 - **use Right click of mouse**
+- * SME : manish chokani , louis yamada
 
 ## Utils
 **Google lens usage **
