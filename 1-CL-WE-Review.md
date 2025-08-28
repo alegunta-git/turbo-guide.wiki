@@ -1,36 +1,3 @@
-## CRF Information
-**CRF**
-* Career :  Skillset , Interview Prep , Jobs
-* R : Pujas , Traveling (Hols)
-* Finance : Income Expense , Asset Liability , Investment 
-* Home : EPC , PCB 
-* Health : Walk , BLSD 
-* Task : Tracker , Tickler
-
-**Tasks**
-* Tasks : G Keep , notes
-* P Finance : Todos , Reading list , online calc , bill pmt 
-* Reading : Reading List , Take online notes , Revision 
-
-
-**List of Trackers**
-- Income Expense xls 
-- Investment 1p
-- Reading Log
-- EPC Log
-- Doc Visit Log
-- Travel Log
-- List of Projects /SDMB 
-- List of ideas
-- Monthly Tasks
-- Tasks home
-- Tasks office
-- Ofc OKR , leave plans
-- uid 
-- 101 vendor 
-- Contacts list
-
-
 ## Daily 
 **Diary Updates**
 - [ ] BLSD
@@ -61,6 +28,36 @@
 - [ ] Track leaves , Review hols balance 
 - [ ] Take hols 10 days vacation , need basis hols
 
+## List of Trackers
+- Income Expense xls 
+- Investment 1p
+- Reading Log
+- EPC Log
+- Doc Visit Log
+- Travel Log
+- List of Projects /SDMB 
+- List of ideas
+- Monthly Tasks
+- Tasks home
+- Tasks office
+- Ofc OKR , leave plans
+- uid 
+- 101 vendor 
+- Contacts list
+
+## Information
+**CRF**
+* Career :  Skillset , Interview Prep , Jobs
+* R : Pujas , Traveling (Hols)
+* Finance : Income Expense , Asset Liability , Investment 
+* Home : EPC , PCB 
+* Health : Walk , BLSD 
+* Task : Tracker , Tickler
+
+**Tasks**
+* Tasks : G Keep , notes
+* P Finance : Todos , Reading list , online calc , bill pmt 
+* Reading : Reading List , Take online notes , Revision 
 
 ## Finance
 **Market Information**
