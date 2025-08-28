@@ -111,3 +111,10 @@ Tips
 - 80 20 tech usage , taxonomy , Org INFO LATCH , Hierarchy
 - use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
 - Use gcal(tickler file/reminders)
+
+
+## Code snippets
+```
+# TOC , - [Writing](#Writing) , - [Reading](#Reading)
+"# H1 (title) , ## H2 (subtitle) , ### H3 (heading) , #### H4 (section) ,##### H5 (subsection)"
+```
