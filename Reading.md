@@ -9,18 +9,21 @@
 - Coding Patterns
 - elements of prog interview
 
-## ML
-* _The Master Algorithm: How the Quest for the Ultimate Learning Machine Will Remake Our World , Pedro Domingos, 2015_ , Aug.16
-* MACHINE LEARNING(R17A0534).pdf
-* Machine Learning for Absolute Beginners by Oliver Theobald
-* The Hundred-Page Machine Learning Book by Andriy Burkov
-* Machine Learning for Dummies by John Paul Mueller and Luca Massaron
-* Tom Mitchell, Machine Learning, McGraw*Hill.
-* Machine Learning in Action ,Peter Harrington, 2012
-* Programming Collective Intelligence
-* Machine Learning System Design Interview , Alex Xu, 2023
-* Machine Learning Design Patterns , Valliappa Lakshmanan, 2020
-* Pattern Recognition and Machine Learning by Christopher M. Bishop:
+## Machine Learning
+| book name                                                           | status | date   |
+|---------------------------------------------------------------------|--------|--------|
+| The Master Algorithm: Pedro Domingos 2015                           | Done   | Aug.16 |
+| MACHINE LEARNING(R17A0534).pdf                                      | WIP    | Aug.30 |
+| Machine Learning for Absolute Beginners by Oliver Theobald          | WIP    | Aug.30 |
+| The Hundred-Page Machine Learning Book by Andriy Burkov             |        |        |
+| Machine Learning for Dummies by John Paul Mueller and Luca Massaron |        |        |
+| Tom Mitchell Machine Learning McGraw Hill                           |        |        |
+| Machine Learning in Action Peter Harrington 2012                    |        |        |
+| Programming Collective Intelligence                                 |        |        |
+| Machine Learning System Design Interview  Alex 2023Xu               |        |        |
+| Machine Learning Design Patterns 2020                               |        |        |
+| Pattern Recognition and Machine Learning by Christopher M. Bishop:  |        |        |
+
 
 
 ## R18 Pending Reading List
