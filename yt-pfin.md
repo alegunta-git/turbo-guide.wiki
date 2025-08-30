@@ -48,6 +48,7 @@
 * calc money needs lic a : https://www.youtube.com/watch?v=5l4hbI9wpOI&list=WL&index=3&pp=gAQBiAQB
 
 ## Pfin Planning
+* **retirement ca vi **: https://youtu.be/8C5Txz7sHgc?si=hWnebF0LunEi0GCW
 * [Fin planning 1](https://www.youtube.com/watch?v=xOhbfd0qANI&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=31&pp=gAQBiAQB)
 * [Fin plng yadnya](https://www.youtube.com/watch?v=Iwul6-o8QKU&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=29&pp=gAQBiAQB)
 * [bbc pfin](https://www.youtube.com/watch?v=qZI_Bp3OKFA&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=12&pp=gAQBiAQB)
