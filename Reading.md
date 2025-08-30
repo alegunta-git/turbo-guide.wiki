@@ -36,7 +36,7 @@ Note
 | Machine Learning for Dummies by John Paul Mueller and Luca Massaron |        |        |
 | Tom Mitchell Machine Learning McGraw Hill                           |        |        |
 | Machine Learning in Action Peter Harrington 2012                    |        |        |
-| Programming Collective Intelligence                                 |        |        |
+| Programming Collective Intelligence                                 |  R1    | Aug.30 |
 | Machine Learning System Design Interview  Alex 2023Xu               |        |        |
 | Machine Learning Design Patterns 2020                               |        |        |
 | Pattern Recognition and Machine Learning by Christopher M. Bishop:  |        |        |
