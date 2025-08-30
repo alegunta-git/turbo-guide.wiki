@@ -32,7 +32,7 @@ Note
 |---------------------------------------------------------------------|--------|--------|
 | The Master Algorithm: Pedro Domingos 2015                           | Done   | Aug.16 |
 | MACHINE LEARNING(R17A0534).pdf                                      | R1     | Aug.30 |
-| Machine Learning for Absolute Beginners by Oliver Theobald          | WIP    | Aug.30 |
+| Machine Learning for Absolute Beginners by Oliver Theobald          | R1     | Aug.30 |
 | The Hundred-Page Machine Learning Book by Andriy Burkov             |        |        |
 | Machine Learning for Dummies by John Paul Mueller and Luca Massaron |        |        |
 | Tom Mitchell Machine Learning McGraw Hill                           |        |        |
@@ -41,9 +41,6 @@ Note
 | Machine Learning System Design Interview  Alex 2023Xu               |        |        |
 | Machine Learning Design Patterns 2020                               |        |        |
 | Pattern Recognition and Machine Learning by Christopher M. Bishop:  |        |        |
-
-
-
 
 
 
