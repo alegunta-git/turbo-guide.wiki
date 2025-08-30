@@ -45,45 +45,13 @@
 - 101 vendor 
 - Contacts list
 
-## Finance
-**Market Information**
-- gold price today 
-- silver price today
-- us dollar
-- Brent Oil
-- Interest Rate : Trend , Home loan , car loan , Personal Loan 
-- Inflation : Rate this month , Last 10 years trend
-
-
-**Stocks**
-- sensex today , sensex this week
-- m/e sensex change % , Check for +-3% dips
-- Dividend stock
-
-**Mutual Funds**
-- MF : Large cap , Flexicap , multicap , Midcap , Smallcap
-
-**Charity**
-* Temple : oil , Donne , food for Brahmin , Danam(festivals)
-* Kashi Trust - annadanam 
-* Edu : http://ffe.org , explore scholarship
-
-**Tax**
-- Old Regime , New Regime 
-- Income Tax Calculator
-
-**Calculator**
-- Stock Screener , 
-- Calculator : SIP , EMI , PPF , RD and FD 
-- IFSC Code Search
-
 
 ## mkt data
 |               | Jan   | Feb | Mar | Apr   | May   | Jun   | Jul    | Aug    | Sep | Oct | Nov | Dec |
 |---------------|-------|-----|-----|-------|-------|-------|--------|--------|-----|-----|-----|-----|
-| Sensex-bse    | 77073 |     |     | 77606 | 79805 | 81721 | 82408  | 81635  |     |     |     |     |
-| Gold 10kg 24k |       |     |     |       | 99180 | 99460 | 102090 | 103575 |     |     |     |     |
+| Sensex-bse    | 77073 |     |     | 77606 | 79805 | 81721 | 82408  | 79809  |     |     |     |     |
+| Gold 10kg 24k |       |     |     |       | 99180 | 99460 | 102090 | 106845 |     |     |     |     |
 | Silver        |       |     |     |       |       |       |        | 121000 |     |     |     |     |
-| US Dollar     |       |     |     |       | 85.35 | 85.17 | 86.58  | 87.57  |     |     |     |     |
+| US Dollar     |       |     |     |       | 85.35 | 85.17 | 86.58  | 88.15  |     |     |     |     |
 | Brent         |       |     |     |       | 66.42 | 65.02 | 72.4   | 67     |     |     |     |     |
 
