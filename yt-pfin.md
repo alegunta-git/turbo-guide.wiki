@@ -27,6 +27,8 @@
 * [sbi retail](https://retail.onlinesbi.sbi/npersonal/rinb_videos.html)
 * [sb ac](https://www.youtube.com/watch?v=wpwwvk8tq9c&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=16&pp=gAQBiAQB)
 * Invest Track : https://youtu.be/talrsy-3NZs?si=h-XaD2vWxATxROhB
+* How to use HDFC MFOnline : https://youtu.be/5ZxbJ38SHe0?si=Mmm3U4tX9U_EBeZp
+* SIP Series – Investor Awareness Initiative : https://youtube.com/playlist?list=PL24irhV4I_tdsLHFGmDOjavTVokVlxl4U&si=9wiaZ93g33Re2SnW
 
 ## BBMP
 * [bbmp e-khata](https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl)
