@@ -83,6 +83,7 @@
 * [mf passive income](https://www.youtube.com/watch?v=jqUGHpOK1gA&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=1&pp=gAQBiAQB)
 * pause MF : https://www.youtube.com/watch?v=9Sg6mSq1N-k&list=WL&index=12&pp=gAQBiAQB
 * 4 fumds you need : https://www.youtube.com/watch?v=YOaFWQ-J6fQ&list=WL&index=4&pp=gAQBiAQB
+* read mf fact sheet : https://youtu.be/4sedv6XPjjA?si=AqK-AITdsPNReqnB
 
 
 ## Stocks
