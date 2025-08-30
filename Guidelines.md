@@ -12,7 +12,30 @@
 * use bullet journal , Templates for repeatable stuff , Review Checklist
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
 
+## Fin Guidelines
+* https://freefincal.com/auditing-my-retirement-portfolio-for-mint-newspapers-guru-portfolio/
+* Charity: identify top 3 areas to contribute , What should be the monthly %
+* MF : Identify 3 mf for investment sip , Start sip , build tracker
+* 01/03 Investment 2l arbitrage fund for  2m , 3l in  3m short term debt fund
+* For Short term expenses : 50k exp , 1l sweep in 2m  , 2l arbitrage 4 mon , 3l 6 mon (short term debt funds)
+* PPF : Min PPF pmt : int rate 7% , reduce investment from 1.5l to 60k"
+* Tax : Find new tax advisor file returns , minimize dependency on ct vendor
+* Retirement : 3.5 crore needed for comfortable and secure retirement in India: HSBC Affluent Investor Survey 2025
 
+
+## Information
+**CRF**
+* Career :  Skillset , Interview Prep , Jobs
+* R : Pujas , Traveling (Hols)
+* Finance : Income Expense , Asset Liability , Investment 
+* Home : EPC , PCB 
+* Health : Walk , BLSD 
+* Task : Tracker , Tickler
+
+**Tasks**
+* Tasks : G Keep , notes
+* P Finance : Todos , Reading list , online calc , bill pmt 
+* Reading : Reading List , Take online notes , Revision 
 
 ## Reading
 **Read newspaper**
