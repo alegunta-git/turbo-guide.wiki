@@ -1,11 +1,16 @@
 * **Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-## Aug Reading List
-- [ ] xiu book amz
-- [ ] prasanna c
-- [ ] machine learning in action
-- [ ] Coding Patterns
-- [ ] elements of prog interview
+## Kindle
+- xiu book amz
+- prasanna c
+
+
+## Dev Interview
+- Coding Patterns
+- elements of prog interview
+
+## ML
+- machine learning in action
 
 ## R18 Pending Reading List
 * pfin TVM Pbm set
