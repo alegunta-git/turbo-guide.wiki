@@ -1,10 +1,19 @@
-# TOC
-* TBD
 
 ## R18 Topics
-* **R2 PDM Tech** : HTML CSS , HTTP , JSON , API , SQL queries ,
-* **R2 PDM Tech** : Python ,Python code snippets  , batch prog cmd , Notepad++ , Chromedev
-* R4 PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
+* R2 PDM Tech : HTML CSS , HTTP , JSON , API , SQL queries ,
+* R2 PDM Tech : Python ,Python code snippets  , batch prog cmd , Notepad++ , Chromedev
+* R3 PDM handson : User Persona , User Stories , User Journey , Product spec , Roadmap examples , wireframes
+* R4 BSA 
+  * Core : BABOK , RML Patterns , Tell Stories , YT BSA ,  Use Case alistair , User Stories  m goat , Test Cases
+  * R4 Tech Domain : Front End , Back end database ,API , Mobile IOS Android
+  * IT Service domain : CMS PHP , Cloud AWS , ecomm magento
+  * IT Product Domain : IR , Search , NLP , Machine Learning
+* R4 PM
+  * Core : WBS , Project Schedule , Estimation , prcl , Risk monitoring , Project Financials , 
+  * Quality tools Run Charts , Case studies
+  * PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
+  * PM Qs :  Glassdoor Qs PM , 300 qs
+  * IT Cert : Agile CSM , Agile CSPO , Agile SAFE , PMP Exam  , PMBOK , Rita PMP
 * R5 G Search : G Search operator , chatgpt , perplexity ai
 * R5 Excel : xls fin fix , xls fin modeling
 * R5 Consultant : Top 10 diagrams ,  Issue tree , Minto Pyramid , mckinsey deck , mckinsey way
@@ -15,73 +24,11 @@
 * R7 Design : UX Examples, IA examples , DB Models, Design Interface, UI Patterns, Web Design, API Design, Mobile Patterns
 
 
-## R1 UPSC
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* Read Newspaper , Identify Key message in np article 
-
-
 ## R3 PDM handson
 * Google Blogs : https://blog.google/intl/en-in/
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Amazon FAQ 
 * Amazon Whitepapers : https://aws.amazon.com/whitepapers/
-* User Persona
-* User Stories  
-* User Journey 
-* Product spec
-* Roadmap examples
-* wireframes
-
-### R4 BSA
-Core 
-* BABOK 
-* Reqs RML Patterns
-* Reqs Tell Stories
-* Reqs YT BSA
-* Use Case alistair
-* User Stories  m goat
-* test cases
-
-Tech Domain
-* Front End
-* Back end database
-* API
-* Mobile IOS Android
-
-IT Service domain
-* CMS PHP 
-* Cloud AWS
-* ecomm magento
-
-IT Product Domain
-* IR 
-* Search 
-* NLP
-* Machine Learning
-
-
-### R4 PM
-Core 
-* WBS , Project Schedule 
-* Estimation , prcl
-* Risk monitoring
-* Project Financials 
-* Quality tools Run Charts
-* Case studies
-
-
-PM Qs
-* Glassdoor Qs PM 
-* 300 qs 
-
-IT Cert
-* Agile CSM
-* Agile CSPO 
-* Agile SAFE
-* PMP Exam 
-* PMBOK
-* Rita PMP
+* Amazon FAQ 
 
 
 ## YT links
