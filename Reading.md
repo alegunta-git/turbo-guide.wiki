@@ -31,7 +31,7 @@ Note
 | book name                                                           | status | date   |
 |---------------------------------------------------------------------|--------|--------|
 | The Master Algorithm: Pedro Domingos 2015                           | Done   | Aug.16 |
-| MACHINE LEARNING(R17A0534).pdf                                      | WIP    | Aug.30 |
+| MACHINE LEARNING(R17A0534).pdf                                      | R1     | Aug.30 |
 | Machine Learning for Absolute Beginners by Oliver Theobald          | WIP    | Aug.30 |
 | The Hundred-Page Machine Learning Book by Andriy Burkov             |        |        |
 | Machine Learning for Dummies by John Paul Mueller and Luca Massaron |        |        |
