@@ -1,5 +1,9 @@
 Welcome to the turbo-guide wiki!
 
+## gpt
+* https://chatgpt.com/
+* https://www.perplexity.ai/
+
 ## Checkout
 - [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 - [Mausam](https://mausam.imd.gov.in)
