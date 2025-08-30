@@ -1,4 +1,6 @@
+Note
 * **Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+* https://github.com/alegunta-git/turbo-guide/blob/master/ebks/books%20cse.md
 
 ## Kindle
 - xiu book amz
