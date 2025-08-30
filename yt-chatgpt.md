@@ -23,6 +23,7 @@ finance
 dev
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
 * [yt pl chatgpt](https://www.youtube.com/playlist?list=PL2Jn4_RetiGQ7iFwgWivNg8XIpNiX1ScO)
+* [chrome extension](https://youtu.be/W-7h6XHXecA?si=iYPs3uVMchBQeTnM)
 
 bsa
 * [reqs template gpt](https://www.youtube.com/watch?v=cDEgHCWhP-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=39&pp=gAQBiAQB)
