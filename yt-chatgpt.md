@@ -7,6 +7,7 @@ info
 use gpt
 * [use chatgpt effectively](https://www.youtube.com/watch?v=IKkwyPQwdBg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=31&pp=gAQBiAQB)
 * [use chatgpt learn](https://www.youtube.com/watch?v=MnDudvCyWpc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=21&pp=gAQBiAQB)
+* [101 ways use gpt](https://www.youtube.com/watch?v=zkXonmqIBFg&list=WL&index=14&pp=gAQBiAQB)
 
 finance
 * [cgpt fin analysis](https://www.youtube.com/watch?v=szYnd9qzzIk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=45&pp=gAQBiAQB)
