@@ -6,6 +6,25 @@ Note
 - xiu book amz
 - prasanna c
 
+## PM Interview
+| book           | status | date   |
+|----------------|--------|--------|
+| 101 pm problem | R1     | Apr.10 |
+| Dev mgr qs     | R1     | Apr.11 |
+| pm 300 qs      | R1     | Apr.25 |
+| PMP Guide      |        |        |
+| Rita PMP       |        |        |
+
+## Dev Interview
+| book                  | status | date      |
+|-----------------------|--------|-----------|
+| DSA Hubbard           | Done   | Feb 2-6   |
+| String algo Narasimha | Done   | Apr 9     |
+| Crack Code int        | R1     | Apr 10-19 |
+| 150 leet code         |        |           |
+| Elements of Prog Int  |        |           |
+| Coding Int Patterns   |        |           |
+
 
 
 ## Machine Learning
@@ -25,18 +44,7 @@ Note
 
 
 
-## PM Interview
-| book           | status | date   |
-|----------------|--------|--------|
-| 101 pm problem | R1     | Apr.10 |
-| Dev mgr qs     | R1     | Apr.11 |
-| pm 300 qs      | R1     | Apr.25 |
-| PMP Guide      |        |        |
-| Rita PMP       |        |        |
 
-## Dev Interview
-- Coding Patterns
-- elements of prog interview
 
 
 ## UPSC prep
