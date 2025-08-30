@@ -1,6 +1,3 @@
-## gpt
-* https://chatgpt.com/
-* https://www.perplexity.ai/
 
 ## notion AI
 * Create a business plan for a subscription-based AI tutoring platform.
