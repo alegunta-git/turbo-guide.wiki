@@ -21,6 +21,8 @@
 * PPF : Min PPF pmt : int rate 7% , reduce investment from 1.5l to 60k"
 * Tax : Find new tax advisor file returns , minimize dependency on ct vendor
 * Retirement : 3.5 crore needed for comfortable and secure retirement in India: HSBC Affluent Investor Survey 2025
+* For beginners: 70% SIPs/Mutual Funds, 20% FDs/RDs, 10% Gold.
+* Ramesh earns ₹8 lakh a year. By investing ₹1.5 lakh in PPF and ELSS, he lowers his taxable income to ₹6.5 lakh and saves almost ₹45,000 in tax.
 
 
 ## Information
