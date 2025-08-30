@@ -5,9 +5,6 @@
 - prasanna c
 
 
-## Dev Interview
-- Coding Patterns
-- elements of prog interview
 
 ## Machine Learning
 | book name                                                           | status | date   |
@@ -26,14 +23,45 @@
 
 
 
-## R18 Pending Reading List
-* pfin TVM Pbm set
-* pfin yt case study
-* C case in point
-* C Wharton
-* C mck case study 
-* PM Rita PMP 
-* PM PMP guide 
+## PM Interview
+| book           | status | date   |
+|----------------|--------|--------|
+| 101 pm problem | R1     | Apr.10 |
+| Dev mgr qs     | R1     | Apr.11 |
+| pm 300 qs      | R1     | Apr.25 |
+| PMP Guide      |        |        |
+| Rita PMP       |        |        |
+
+## Dev Interview
+- Coding Patterns
+- elements of prog interview
+
+
+## UPSC prep
+| book                | status | date            |
+|---------------------|--------|-----------------|
+| Master Ans writing  | Done   | Jan 30 - Feb 03 |
+| upsc interview prep | Done   | Feb 1 -2        |
+| committee report    | Done   | Feb 3           |
+| pyqs                | Done   | Feb 4-7         |
+
+## P finance
+| book          | status | date   |
+|---------------|--------|--------|
+| NISM 1        | R1     | May 2d |
+| NISM 2        | R1     | May 2d |
+| TVM pbm set   |        |        |
+| yt case study |        |        |
+
+## Consultant 
+| book           | status | date      |
+|----------------|--------|-----------|
+| Minto Pyramid  | Done   | Apr 1-2   |
+| xls Winston    | Done   | April 6-7 |
+| Case in Point  |        |           |
+| Wharton        |        |           |
+| mck case Study |        |           |
+
 
 
 ## Sb Wiki
