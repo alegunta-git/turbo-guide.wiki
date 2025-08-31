@@ -13,6 +13,11 @@ Welcome to the turbo-guide wiki!
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * Read Newspaper , Identify Key message in np article 
+* Google Blogs : https://blog.google/intl/en-in/
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* Amazon FAQ 
+
 
 ## Masters
 * [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
