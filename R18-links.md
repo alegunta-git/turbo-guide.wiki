@@ -24,13 +24,6 @@
 * R7 Design : UX Examples, IA examples , DB Models, Design Interface, UI Patterns, Web Design, API Design, Mobile Patterns
 
 
-## R3 PDM handson
-* Google Blogs : https://blog.google/intl/en-in/
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
-* Amazon FAQ 
-
-
 ## YT links
 * https://www.youtube.com/@ByteByteGo/videos
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
