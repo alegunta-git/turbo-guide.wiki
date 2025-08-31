@@ -153,6 +153,8 @@ Note
 * 25 yt g srch opr , browser
 * 26 java leet code , llm invw , prompt fin 2 , machine learing in action
 * 27 ML kham p
+* 30 yt gpt fin mf 
+* 31 mf sip ,  org g era , 1p fin plan
 
 ### Sep
 
