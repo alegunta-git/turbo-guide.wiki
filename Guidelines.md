@@ -25,6 +25,19 @@
 * Ramesh earns ₹8 lakh a year. By investing ₹1.5 lakh in PPF and ELSS, he lowers his taxable income to ₹6.5 lakh and saves almost ₹45,000 in tax.
 
 
+## Thumb Rules
+* **Moola Mantray of Apple : Simplify , Simplify , Simplify** , LESS IS MORE
+* **Engineer:use notepad(text) file to track ALL uid , mf investments**
+* **Leverage OPM Other People Money/OPEnergy/OPK (Other People Knowledge Nothing New Its already solved)**
+* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
+* Minimize **ALL OR NONE** approach 
+* DBA : set reminders for 15 min tasks
+* Maintain wiki/cheat sheet for key technologies/learning areas
+* Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
+* **Get perfect later. Fail forward fast. Think big, start small. Start now**
+* **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
+* **Yearly : Top Dept goals / Quarterly priorities / 2 Weeks : List of Actions & Focus areas**
+
 ## Information
 **CRF**
 * Career :  Skillset , Interview Prep , Jobs
@@ -74,18 +87,7 @@
 | blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
 
 
-## Thumb Rules
-* **Moola Mantray of Apple : Simplify , Simplify , Simplify** , LESS IS MORE
-* **Engineer:use notepad(text) file to track ALL uid , mf investments**
-* **Leverage OPM Other People Money/OPEnergy/OPK (Other People Knowledge Nothing New Its already solved)**
-* John doerr : **OKR , measure what matters , Ideas are easy , execution is EVERYTHING**
-* Minimize **ALL OR NONE** approach 
-* DBA : set reminders for 15 min tasks
-* Maintain wiki/cheat sheet for key technologies/learning areas
-* Use gkeep , gcal(events) , gmail(job req) , gdrive(files, reading list , photos)
-* **Get perfect later. Fail forward fast. Think big, start small. Start now**
-* **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
-* **Yearly : Top Dept goals / Quarterly priorities / 2 Weeks : List of Actions & Focus areas**
+
 
 ## Problem Solving
 - Dont start Level zero - search internet for ideas (g image search w/ domain words ,frameworks)
