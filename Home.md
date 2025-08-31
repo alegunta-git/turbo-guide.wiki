@@ -9,10 +9,15 @@ Welcome to the turbo-guide wiki!
 - [Mausam](https://mausam.imd.gov.in)
 - [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 
-## R1 UPSC
+## Press Release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * Read Newspaper , Identify Key message in np article 
+
+## Masters
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+
 
 ## News
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
