@@ -23,6 +23,14 @@
 * Retirement : 3.5 crore needed for comfortable and secure retirement in India: HSBC Affluent Investor Survey 2025
 * For beginners: 70% SIPs/Mutual Funds, 20% FDs/RDs, 10% Gold.
 * Ramesh earns ₹8 lakh a year. By investing ₹1.5 lakh in PPF and ELSS, he lowers his taxable income to ₹6.5 lakh and saves almost ₹45,000 in tax.
+* A picture is worth 1000 words , Similarly, your financial journey can be managed effectively with a single piece of paper.
+* A fundamental tenet of this book is simple: every day, when you wake up, your primary goal should be to increase your assets and net worth-with clear intent and in a measurable way.
+* **Watch the pennies , and the dollars will take care of themselves**
+* Joe's tenacity in squeezing every penny out of everything-both on the expense side and the revenue side- while steadily increasing his net worth.
+* What Joe practiced daily was the belief that daily actions determine your level of success. Everything else, he felt, was nonsense. Financial planning, he'd say, is first about what you do today , not about fancy planning for tomorrow , he became passionate about getting anywhere from 1$ to 10000$ under his control daily , weekly and monthly , this will NOT be easy , (mission to secure daily bread and pray to God constantly)
+* Financial planning , of course is about more than just money , First you must simplify and plan daily , weekly , monthly and yearly.
+Brick by brick , conserve dollars , and earn dollars. once you start doing this , things change.
+* **The Daily Discipline of Saving Wealth** is built not in giant leaps but through daily habits. Saving every day-whether it's $1, $10, or $100-is an act of self-discipline and belief in your future. Over time, these small efforts compound, leading to significant results.
 
 
 
