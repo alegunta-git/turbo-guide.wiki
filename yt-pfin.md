@@ -10,29 +10,13 @@
 * https://zerodha.com/varsity/modules/
 * https://zerodha.com/varsity/module/personalfinance/
 
-## Fin fx
-* [Fin Formulas index](https://financeformulas.net/index.html)
-* [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
-* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
-* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
-* [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
-* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
-* [11 thumb rules](https://www.youtube.com/watch?v=w3Y0-Keho9Y&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=6&pp=gAQBiAQB)
-* [10 rules investing](https://www.youtube.com/watch?v=rfScEFtcx3s&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=34&pp=gAQBiAQB)
-* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
-* [6 fin tools](https://www.youtube.com/watch?v=_ZvK35NlI8Q&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=30&pp=gAQBiAQB)
-* [6 fin rules](https://www.youtube.com/watch?v=RdVyjKRxZfs&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=25&pp=gAQBiAQB)
-
 ## Banks
 * [sbi retail](https://retail.onlinesbi.sbi/npersonal/rinb_videos.html)
 * [sb ac](https://www.youtube.com/watch?v=wpwwvk8tq9c&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=16&pp=gAQBiAQB)
 * Invest Track : https://youtu.be/talrsy-3NZs?si=h-XaD2vWxATxROhB
 * How to use HDFC MFOnline : https://youtu.be/5ZxbJ38SHe0?si=Mmm3U4tX9U_EBeZp
 * SIP Series – Investor Awareness Initiative : https://youtube.com/playlist?list=PL24irhV4I_tdsLHFGmDOjavTVokVlxl4U&si=9wiaZ93g33Re2SnW
-
-## BBMP
-* [bbmp e-khata](https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl)
-
+* Sip Beginners : https://youtube.com/playlist?list=PLpRxxGjml2K9EZMDy4knFc8jBahVD3G4F&si=rBjy-Xx546NhjR76
 
 ## Calc
 * [excel tvm](https://www.youtube.com/watch?v=TDpuYH7d7Nc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)
@@ -46,6 +30,10 @@
 * [NISM Cert](https://www.youtube.com/playlist?list=PLHZhh8OWIA9S1GvYPCSuZTDuVo6ycPC-j)
 * [TVM CFP Rahul A](https://www.youtube.com/watch?v=XxJcfe5uppY&list=PLaszgMtgc9pnzmIQWYSEqPU6tU2fMnltp)
 * calc money needs lic a : https://www.youtube.com/watch?v=5l4hbI9wpOI&list=WL&index=3&pp=gAQBiAQB
+
+
+## BBMP
+* [bbmp e-khata](https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl)
 
 ## Pfin Planning
 * **retirement ca vi **: https://youtu.be/8C5Txz7sHgc?si=hWnebF0LunEi0GCW
@@ -92,6 +80,20 @@
 * [screener analysis](https://www.youtube.com/watch?v=cB331gXc310&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=1&pp=gAQBiAQB)
 * [ultimate stock market course](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)
 * [dividend stock](https://www.youtube.com/watch?v=KKtyQlRXoDQ&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=9&pp=gAQBiAQB)
+
+## Fin fx
+* [Fin Formulas index](https://financeformulas.net/index.html)
+* [10 options](https://weinvestsmart.com/top-10-best-investment-options-in-india/)
+* [Thumb rules](https://www.icicidirect.com/investonomics/articles/the-thumb-rules-of-investing)
+* [15 fin resolutions](https://freefincal.com/15-personal-finance-resolutions-for-2023/)
+* [10 rules](https://www.financialexpress.com/money/10-personal-finance-rules-millennials-should-follow-2468828/)
+* [DCF](https://www.asimplemodel.com/financial-curriculum/financial-modeling/discounted-cash-flow/dcf-model-basics)
+* [11 thumb rules](https://www.youtube.com/watch?v=w3Y0-Keho9Y&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=6&pp=gAQBiAQB)
+* [10 rules investing](https://www.youtube.com/watch?v=rfScEFtcx3s&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=34&pp=gAQBiAQB)
+* [yt finviz](https://www.youtube.com/watch?v=CX_SSefhWsU&list=WL&index=15)
+* [6 fin tools](https://www.youtube.com/watch?v=_ZvK35NlI8Q&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=30&pp=gAQBiAQB)
+* [6 fin rules](https://www.youtube.com/watch?v=RdVyjKRxZfs&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=25&pp=gAQBiAQB)
+
 
 ## SME Shankar
 * [hw many mf shankar](https://www.youtube.com/watch?v=ERLNMSxTkVc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=15&pp=gAQBiAQB)
