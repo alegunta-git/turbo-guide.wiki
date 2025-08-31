@@ -25,6 +25,7 @@
 * Ramesh earns ₹8 lakh a year. By investing ₹1.5 lakh in PPF and ELSS, he lowers his taxable income to ₹6.5 lakh and saves almost ₹45,000 in tax.
 
 
+
 ## Thumb Rules
 * **Moola Mantray of Apple : Simplify , Simplify , Simplify** , LESS IS MORE
 * **Engineer:use notepad(text) file to track ALL uid , mf investments**
@@ -37,6 +38,9 @@
 * **Get perfect later. Fail forward fast. Think big, start small. Start now**
 * **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
 * **Yearly : Top Dept goals / Quarterly priorities / 2 Weeks : List of Actions & Focus areas**
+
+
+
 
 ## Information
 **CRF**
@@ -138,4 +142,26 @@
   * Omitted , all the voyage of their life is bound in shallows and in miseries
   * On such a full sea ae we now afloat , And we must take the current when it serves , or Lose our ventures
 
+## Org G Era : 
+* PRINCIPLES OF ORGANIZATION—A RECAP 
+* Organize your life to minimize brain strain. 
+* Get stuff out of your head as quickly as possible. 
+* Multitasking can actually make you less efficient. 
+* Use stories to remember. 
+* Just because something’s always been done a certain way doesn’t mean it should be. Knowledge is not power. The sharing of knowledge is power. 
+* Organize around actual constraints, not assumed ones. 
+* Be completely honest—but never judgmental—with yourself. 
+* Know when to ignore your constraints. 
+* Know exactly where you’re going—and how you’ll get there—before you start the engine. 
+* Be flexible about how you achieve your goals. 
+* Don’t organize your information; search for it. 
+* Only keep in your head what truly needs to be there. 
+* Break big chunks into small ones. 
+* Dedicate time each week to reviewing key information. 
+* There’s no such thing as a perfect system of organization. 
+* Whenever possible, use the tools you already know.
+* Add relevant keywords to your digital information so you can easily find it later. 
+* Take notes to help you shift contexts later. 
+* Group tasks with similar contexts together. 
+* Integrate work with life instead of trying to balance the two.
 
