@@ -1,23 +1,38 @@
 ## Tech Tips
-**LIG**
-- **org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , Use md format for win 11 notepad
-- simplenote app , evernote , rdg (instapaper)
-- **Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)**
-- **PEEP(Place for everything , everything has its own place) -> Don’t search things twice**
-- **Search : Ctrl K(Browser), windows cmd glass , Blog 101 titles(Search content)**
-- When in Doubt Minimize/Throw out
-- **Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**
-- **use Right click of mouse**
-- * SME : manish chokani , louis yamada
+* **org life in text files (np++) , prj.txt , todo.txt , sdmb.txt , Use md format for win 11 notepad
+* Use tv for edu purpose , phone to read blogs 
+* YT : , Download yt playlist , edx and udemy to view content offline , Organize yt songs and prayer playlist
+* simplenote app , evernote , rdg (instapaper)
+* **Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)**
+* **PEEP(Place for everything , everything has its own place) -> Don’t search things twice**
+* **Search : Ctrl K(Browser), windows cmd glass , Blog 101 titles(Search content)**
+* When in Doubt Minimize/Throw out
+* **Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**
+* **use Right click of mouse**
+* SME : manish chokani , louis yamada
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
+* LATCH == Location/AZ/Time/Category/Hierarchy , (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
+* Email Etiquette : BUF Format : Summary First / Details in the Body/ Data Appendix , short , cut to the chase , use headers Q FYI Req
+* gmail/outlook Master message search , Common Replies (canned response) , quick text , filter low priority msg
+**Dev**
+* Remember the axiom: "good coders code, great coders reuse."
+* Don't Repeat Yourself (DRY) 
+* Duplication is Evil ,Keep it Simple , Stupid
+* YAGNI : You aren't gonna need it  
+* SOLID 
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+Tips
+- thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
+- Visualize Data w/ Dashboard and Line graphs
+- Embrace technology, simplify life , reduce clutter
+- For tools - know the basic path ,search for hacks and tips , master power user concepts
+- learn shortcut keys for freq used operations
+- 80 20 tech usage , taxonomy , Org INFO LATCH , Hierarchy
+- use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
+- Use gcal(tickler file/reminders)
+
 
 ## Utils
-**Google lens usage **
-* Copy text , try phone numbers , dates , addresses 
-* Search similar products , try clothing and furniture 
-* Identify plants and animals, try flowers, dog breeds
-* Discover books and media , movies, music albums , games 
-* Scan barcodes , QR codes 
-
 **PDF**
 - **Print pdf : select custom range to print pages you like**
 - Use MS edge to highlight text in pdf
@@ -37,24 +52,6 @@
 notepad++
 - np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
 
-## G Suite
-**g search**
-- Ctrl + k , lifehacker.com
-- Use g adv search 
-- Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt (set this in browser)
-- **Learn and Use ddg bangs**-> Customize for chrome(Custome search engines) (!gi image)
-- site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
-
-**Browser**
-- Workspace use tabs (do Left Right cmp) , learn and use browser extension
-- Chrome : Click + for new tab , cross to close tab
-- Firefox : default search eng , add site keyword , F9 for clean reading , right click screenshot easy way
-- ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
-
-**YT**
-- Use tv for edu purpose , phone to read blogs
-- Download yt playlist , edx and udemy to view content offline
-- Organize yt songs and prayer playlist
 
 ## MS windows
 Win 11
@@ -71,62 +68,28 @@ Win 11
 - win : learn cmd names -> win R | Work : quick logger script vbs 
 - Automation : VBA , VB script , batch , selenium , unix shell
 
+## G Suite
+**g search**
+- Ctrl + k , lifehacker.com
+- Use g adv search 
+- Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt (set this in browser)
+- **Learn and Use ddg bangs**-> Customize for chrome(Custome search engines) (!gi image)
+- site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
 
-## MS office
-**Excel**
-- xls : Arrange All Windows , Quick access toolbar pin it ,
-- Excel : Formulas 100, xls macros , 101 tips/tricks , pivot ,charts , Tips , Data Analysis
-- Excel : Finance Modelling, Statistics , Graphs ,Dashboard , Quality , Stats
+**Browser**
+- Workspace use tabs (do Left Right cmp) , learn and use browser extension
+- Chrome : Click + for new tab , cross to close tab
+- Firefox : default search eng , add site keyword , F9 for clean reading , right click screenshot easy way
+- ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
 
-**Word**
-- Word : Document Templates , Styles, S/c keys , Word tips ,
-
-**Outlook**
-- outlook : templates , boiler plate writeup , checklists ,
-- Use canned responses in gmail
-  
-**PPT**
-- minto pyramid , Story telling , 
-- Consulting : Mckinsey deck , ghost deck , pitch/ibank deck layout , 
-- ppt tips , Diagrams smart art , bar pie waterfall gantt ,Charts (Waterfall , gantt)
-
-
-## Others
-**Dev**
-* Remember the axiom: "good coders code, great coders reuse."
-* Don't Repeat Yourself (DRY) 
-* Duplication is Evil ,Keep it Simple , Stupid
-* YAGNI : You aren't gonna need it  
-* SOLID 
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-
-**LATCH** 
-* (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
-* LATCH == Location/AZ/Time/Category/Hierarchy 
-
-**Email Etiquette**
-- BUF Format : Summary First / Details in the Body/ Data Appendix
-- short , cut to the chase , use headers Q FYI Req
-- Master message search , Common Replies (canned response) , quick text , filter low priority msg
-
-Tips
-- thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
-- Visualize Data w/ Dashboard and Line graphs
-- Embrace technology, simplify life , reduce clutter
-- For tools - know the basic path ,search for hacks and tips , master power user concepts
-- learn shortcut keys for freq used operations
-- 80 20 tech usage , taxonomy , Org INFO LATCH , Hierarchy
-- use alerts and reminders for future tasks , rtm app , em y/e + - and next actions , cornell notes / bujo
-- Use gcal(tickler file/reminders)
+**Google lens usage **
+* Copy text , try phone numbers , dates , addresses 
+* Search similar products , try clothing and furniture 
+* Identify plants and animals, try flowers, dog breeds
+* Discover books and media , movies, music albums , games 
+* Scan barcodes , QR codes 
 
 
-## PKM
-* [common place book](https://ryanholiday.net/how*and*why*to*keep*a*commonplace*book/)
-* https://www.thegoodtrade.com/features/what*is*a*commonplace*book/
-* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a*_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
-* [30 Things bored](https://www.thegeekstuff.com/2010/03/30*things*to*do*when*you*are*bored*and*have*a*computer/)
-* [80 20 examples](https://www.thelangelfirm.com/debt*collection*defense*blog/2018/august/100*examples*of*the*80*20*rule/)
 
 ## Browser
 * [Browser basics](https://www.youtube.com/watch?v=FxirRVJWUTs&list=WL&index=13&pp=gAQBiAQB0gcJCcwJAYcqIYzv)
@@ -148,18 +111,7 @@ Tips
 
 
 
-## ms ofc
-**ms excel**
-* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
-* md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
-* fin literacy : https://www.youtube.com/watch?v=vJabNEwZIuc&list=WL&index=2&pp=gAQBiAQB
 
-**ms word**
-* outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
-* apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
-
-**projects**
-* py projects : https://www.youtube.com/watch?v=8ext9G7xspg&list=WL&index=25&pp=gAQBiAQB
 
 ## g suite
 **g keep**
@@ -175,14 +127,45 @@ Tips
 * [Write book summary](https://copywritingcourse.com/how*to*write*a*book*summary/)
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
 
-## Bujo PARA
-**org at home**
-* [org home docs*](https://www.youtube.com/watch?v=vwOidq7QQ*k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=23&pp=gAQBiAQB)
-* [Simplify Space PL](https://www.youtube.com/@SimplifyYourSpace/playlists)
-* [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
-* [org documents easily in malayalam](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E*sI8KPcC6Ds&index=12)
-* [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting*started/flying*lessons/routines/#google_vignette)
 
+## MS Office
+
+**Excel**
+- xls : Arrange All Windows , Quick access toolbar pin it ,
+- Excel : Formulas 100, xls macros , 101 tips/tricks , pivot ,charts , Tips , Data Analysis
+- Excel : Finance Modelling, Statistics , Graphs ,Dashboard , Quality , Stats
+
+**Word**
+- Word : Document Templates , Styles, S/c keys , Word tips ,
+
+**Outlook**
+- outlook : templates , boiler plate writeup , checklists ,
+- Use canned responses in gmail
+  
+**PPT**
+- minto pyramid , Story telling , 
+- Consulting : Mckinsey deck , ghost deck , pitch/ibank deck layout , 
+- ppt tips , Diagrams smart art , bar pie waterfall gantt ,Charts (Waterfall , gantt)
+**ms excel**
+* [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
+* md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
+* fin literacy : https://www.youtube.com/watch?v=vJabNEwZIuc&list=WL&index=2&pp=gAQBiAQB
+
+**ms word**
+* outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
+* apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
+
+**projects**
+* py projects : https://www.youtube.com/watch?v=8ext9G7xspg&list=WL&index=25&pp=gAQBiAQB
+
+
+## YT SME
+## PKM
+* [common place book](https://ryanholiday.net/how*and*why*to*keep*a*commonplace*book/)
+* https://www.thegoodtrade.com/features/what*is*a*commonplace*book/
+* [Automate Every Aspect Of Your Life](https://www.youtube.com/watch?v=LEycQh8a*_0&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=3)
+* [30 Things bored](https://www.thegeekstuff.com/2010/03/30*things*to*do*when*you*are*bored*and*have*a*computer/)
+* [80 20 examples](https://www.thelangelfirm.com/debt*collection*defense*blog/2018/august/100*examples*of*the*80*20*rule/)
 
 **bujo**
 * [bujo](https://youtu.be/fm15cmYU0IM?si=Kj_G8bhiOyx6jSeA)
@@ -191,6 +174,21 @@ Tips
 * [timebox](https://youtu.be/GBXpSr1TXgk?si=6pZI0zlh34m_b_pX)
 * DSA : https://www.youtube.com/watch?v=wDgQL8sOgjM&t=418s
 * gtd2 : https://www.youtube.com/watch?v=95hTa0JkE9Y&t=130s
+
+**Todo List**
+* [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
+* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
+* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
+* [meal planning](https://www.youtube.com/watch?v=-fQ6mn-ABPQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=42&pp=gAQBiAQB)
+* [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
+* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
+
+**org at home**
+* [org home docs*](https://www.youtube.com/watch?v=vwOidq7QQ*k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=23&pp=gAQBiAQB)
+* [Simplify Space PL](https://www.youtube.com/@SimplifyYourSpace/playlists)
+* [org life](https://www.youtube.com/watch?v=leABsFNopbw&list=WL&index=8&pp=gAQBiAQB)
+* [org documents easily in malayalam](https://www.youtube.com/watch?v=olSqc4Ru3V0&list=PLmMyXRtEtJEba7aQjFMh0E*sI8KPcC6Ds&index=12)
+* [FLYing Lesson: Routines | FlyLady.net](https://www.flylady.net/d/getting*started/flying*lessons/routines/#google_vignette)
 
 **Tiago Forte**
 * PARA : https://youtu.be/T6Mfl1OywM8?si=75aksgC*Y37bl2l2
@@ -203,56 +201,27 @@ Tips
 * [tiago ai bk smry](https://www.youtube.com/watch?v=l8oAZBBFG6k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=30&pp=gAQBiAQB)
 * [tiago process](https://www.youtube.com/watch?v=C7MP2yQs0xk&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=27&pp=gAQBiAQB)
 
-**Todo List**
-* [5ways todo list](https://www.youtube.com/watch?v=ibGnjSKLqTc)
-* [5 tips productivity](https://www.youtube.com/shorts/H5OBxle5bjY)
-* pbm solving tips : https://www.youtube.com/playlist?list=PL9F789252CC28FB3A
-* [meal planning](https://www.youtube.com/watch?v=-fQ6mn-ABPQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=42&pp=gAQBiAQB)
-* [yt master checklist](https://youtu.be/lZIlwne9O8Y?si=iYf8jt9QJU_8jiAB)
-* [yt notion prj plan](https://www.youtube.com/watch?v=1bQFXC_isKU&list=WL&index=6)
 
-## Study
-**Maths**
-* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
-* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
-* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
-* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
-* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
-* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
-* yt study math : https://www.youtube.com/watch?v=3RyL_FqbaX0&list=WL&index=6&pp=gAQBiAQB
-* [fast math skills*](https://managementconsulted.com/fast-math/)
+**SME**
+* [warikoo time mgmt](https://www.youtube.com/watch?v=op_jwGT6Bvc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=16&pp=gAQBiAQB)
+* Jeff Su :  https://www.youtube.com/@JeffSu/playlists
+* Trevor Shipp : https://www.youtube.com/@TrevorShipp/playlists
+* ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1*qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
+* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
+* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 
 
 
 
+**sahil and sarra**
+* learn web gpt : https://youtu.be/FGbeQ4*Kj8Q?si=JvYomuLx6lwfcmcE
+* kb shortcuts : https://www.youtube.com/shorts/2Zg0pzOSVr0
+* solve 541 leetcode : https://www.youtube.com/shorts/IrWwsfHWl_M
+* learb web deb : https://www.youtube.com/shorts/SMZULGBYOZM
+* 500 leetcode : https://www.youtube.com/shorts/sq_LYYAQT9Q
+* sysdesign : https://www.youtube.com/shorts/0JSg44zuUTw
+* yt ideas : https://www.youtube.com/watch?v=RGDQaJgvZJk&list=WL&index=17&pp=gAQBiAQB
 
-
-**kindle**
-* send docs to kindle : https://www.youtube.com/watch?v=ZnE3UJVX8fs&list=WL&index=7&pp=gAQBiAQB
-* export highlights to kindle : https://www.youtube.com/watch?v=nU9Po_hrf5k&list=WL&index=4&pp=gAQBiAQB
-* kindle hl to word : https://www.youtube.com/watch?v=C2FcorU_VHk&list=WL&index=3&pp=gAQBiAQB
-* save kindle hl : https://www.youtube.com/watch?v=S9MrgLNBeJk&list=WL&index=2&pp=gAQBiAQB
-* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-* search kindle : https://www.youtube.com/watch?v=q6WJwFoGhHY&list=WL&index=5&pp=gAQBiAQB
-* [Export text using free pdf](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
-* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
-* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
-
-
-**pdf/ebooks**
-- all books gdrive : https://www.youtube.com/watch?v=sBO8jxf4GPM&list=WL&index=23&pp=gAQBiAQB
-- read ebooks tablet : https://www.youtube.com/watch?v=gRPa-n3MHNA&list=WL&index=22&pp=gAQBiAQB
-- [How to Save Individual Pages of a PDF ✂️ | TUTORIAL - YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
-- [How To Convert JPG to PDF in Windows 10 - Save Image to PDF - YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
-- [How to merge multiple imagesinto one PDF file](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
-- [Save as PDF](https://pdfpro.com/blog/guides/how-to-save-screenshot-as-pdf/)
-- [Remove printing lock in PDF files online & free](https://online2pdf.com/remove-pdf-printing-lock)
-- [How to Open & Read PDF File without any software or PDF Reader - YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
-- [PDF highlights extractor](https://www.pdfgear.com/pdf-editor-reader/extract-highlighted-text-from-pdf.htm)
-- [Extract Highlight Text](http://eric-blue.com/2010/12/17/learning-faster-automatically-extract-highlighted-text-from-pdf-documents/)
-- [change color](https://stackoverflow.com/questions/35628200/how-do-i-change-the-highlighter-color-in-adobe-acrobat-reader-dc-permanently)
-- extract bold text ; https://www.youtube.com/watch?v=lWjK_fMArDM&list=WL&index=27&pp=gAQBiAQB
 
 
 ## Dev tools
@@ -313,24 +282,5 @@ Tips
 * [Notepad++ Macros Example | Cathrine Wilhelmsen](https://www.cathrinewilhelmsen.net/notepad-macros-example/)
 * https://www.cathrinewilhelmsen.net/notepad-macros-example/
 * https://blogs.perficient.com/2016/01/21/tips-and-tricks-in-notepad/
-
-
-## YT SME
-* [warikoo time mgmt](https://www.youtube.com/watch?v=op_jwGT6Bvc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=16&pp=gAQBiAQB)
-* Jeff Su :  https://www.youtube.com/@JeffSu/playlists
-* Trevor Shipp : https://www.youtube.com/@TrevorShipp/playlists
-* ebay : https://youtube.com/playlist?list=PL5lapnpDz9dRo1*qEvSSo7gp3p4Qhi_8L&si=ClqOy0nAaSKZNC_N
-* [yt sagar pl](https://www.youtube.com/@Sagarclips/playlists)
-* [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
-
-**sahil and sarra**
-* learn web gpt : https://youtu.be/FGbeQ4*Kj8Q?si=JvYomuLx6lwfcmcE
-* kb shortcuts : https://www.youtube.com/shorts/2Zg0pzOSVr0
-* solve 541 leetcode : https://www.youtube.com/shorts/IrWwsfHWl_M
-* learb web deb : https://www.youtube.com/shorts/SMZULGBYOZM
-* 500 leetcode : https://www.youtube.com/shorts/sq_LYYAQT9Q
-* sysdesign : https://www.youtube.com/shorts/0JSg44zuUTw
-* yt ideas : https://www.youtube.com/watch?v=RGDQaJgvZJk&list=WL&index=17&pp=gAQBiAQB
-
 
 
