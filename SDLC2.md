@@ -1,3 +1,24 @@
+## Amazon FAQ
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
+## Case
+**Formulas**
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+
+**Math**
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
 
 ## YT links
 * https://www.youtube.com/@ByteByteGo/videos
