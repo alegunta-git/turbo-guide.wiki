@@ -77,4 +77,5 @@
 | 8.27     | 5h sb upsc folder , int ml dsa topics                                                           |
 | 8.28     | bks cse list , gd cse setup folders 2h                                                          |
 | 8.30     | ml rdg list , cl ,                                                                              |
-| 9.01     | sdlc list , pm qs draft                                                                         |
+| 9.01     | sdlc list , pm qs draft , wi tools , Yt scrub liked videos                                      |
+
