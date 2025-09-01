@@ -42,12 +42,24 @@
 * formula sheet : https://www.youtube.com/watch?v=5dd_0VgUvpA&list=LL&index=9&pp=gAQBiAQB
 * self learn topic : https://www.youtube.com/watch?v=d-xOE_wgIoo&list=WL&index=4&pp=gAQBiAQB
 * annotation : https://www.youtube.com/watch?v=-fSKNwQ5s4E&list=LL&index=12&pp=gAQBiAQB
+*  all books gdrive : https://www.youtube.com/watch?v=sBO8jxf4GPM&list=WL&index=23&pp=gAQBiAQB
+*  read ebooks tablet : https://www.youtube.com/watch?v=gRPa* n3MHNA&list=WL&index=22&pp=gAQBiAQB
+* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
+* search kindle : https://www.youtube.com/watch?v=q6WJwFoGhHY&list=WL&index=5&pp=gAQBiAQB
 
-
-### Apple things
+## Apple things
 * [culture code things](https://culturedcode.com/things/features/)
 * https://culturedcode.com/things/features/
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
+
+## kindle
+* send docs to kindle : https://www.youtube.com/watch?v=ZnE3UJVX8fs&list=WL&index=7&pp=gAQBiAQB
+* export highlights to kindle : https://www.youtube.com/watch?v=nU9Po_hrf5k&list=WL&index=4&pp=gAQBiAQB
+* kindle hl to word : https://www.youtube.com/watch?v=C2FcorU_VHk&list=WL&index=3&pp=gAQBiAQB
+* save kindle hl : https://www.youtube.com/watch?v=S9MrgLNBeJk&list=WL&index=2&pp=gAQBiAQB
+* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+* [Export text using free pdf](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
 
 ## Google lens
 * Copy text , try phone numbers , dates , addresses 
@@ -96,7 +108,7 @@
 * g search tips student : https://www.youtube.com/watch?v=dxa0VBa8vqc&list=LL&index=2&pp=gAQBiAQB
 * win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 * search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
-* 
+
 
 ## ddg bangs tutorial
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
@@ -251,7 +263,16 @@
 **PDF**
 - **Print pdf : select custom range to print pages you like**
 - Use MS edge to highlight text in pdf
-- Use sumatra pdf for lt weight tool read pdf 
+*  [How to Save Individual Pages of a PDF ✂️ | TUTORIAL *  YouTube](https://www.youtube.com/watch?v=Irc_620LcaE&list=WL&index=45)
+*  [How To Convert JPG to PDF in Windows 10 *  Save Image to PDF *  YouTube](https://www.youtube.com/watch?v=8ZQGSVVasuE)
+*  [How to merge multiple imagesinto one PDF file](https://www.youtube.com/watch?v=bBQe7cAkOfw&list=WL&index=7)
+*  [Save as PDF](https://pdfpro.com/blog/guides/how* to* save* screenshot* as* pdf/)
+*  [Remove printing lock in PDF files online & free](https://online2pdf.com/remove* pdf* printing* lock)
+*  [How to Open & Read PDF File without any software or PDF Reader *  YouTube](https://www.youtube.com/watch?v=Ceoc9hfRHdY&list=WL&index=11)
+*  [PDF highlights extractor](https://www.pdfgear.com/pdf* editor* reader/extract* highlighted* text* from* pdf.htm)
+*  [Extract Highlight Text](http://eric* blue.com/2010/12/17/learning* faster* automatically* extract* highlighted* text* from* pdf* documents/)
+*  [change color](https://stackoverflow.com/questions/35628200/how* do* i* change* the* highlighter* color* in* adobe* acrobat* reader* dc* permanently)- Use sumatra pdf for lt weight tool read pdf 
+
 
 ### Evernote
 * [what evernote](https://www.youtube.com/watch?v=NgkCgqIogcY)
@@ -425,8 +446,7 @@ Win 11
 * outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
 * apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
 * pdf to word : https://youtu.be/pgt1mvW6_KU?si=4UKNN4-Zq6tUtBIe
-
-**yt pl**
+*  extract bold text ; https://www.youtube.com/watch?v=lWjK_fMArDM&list=WL&index=27&pp=gAQBiAQB
 * math expert word : https://www.youtube.com/playlist?list=PL0hIrBSf6_4lqjDSiv7M2eB2D0GsdHitr
 * math expert xls : https://www.youtube.com/playlist?list=PL0hIrBSf6_4nJmEhaWPKCOWAZKT0Wz3UE
 
@@ -651,7 +671,5 @@ tips
 * [Download all images YouTube](https://www.youtube.com/watch?v=Z-s0zBp1szc&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=30)
 * [Downloading all images from google image search](https://www.youtube.com/watch?v=fRmGqxOEBi4&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=17)
 * [Productivity Tips for Google Chrome - YouTube](https://www.youtube.com/watch?v=ytT8GU1ywgE&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=18)
-
-
 
 
