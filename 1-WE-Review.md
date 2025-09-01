@@ -6,6 +6,13 @@
 - [ ] Daily Expense
 - [ ] Reading Log
 
+**Daily Reading**
+- [ ] Revision
+- [ ] Tech Book
+- [ ] Hindu Np editorials , editorial analysis
+- [ ] yt hindu analysis
+- [ ] Press release 
+
 
 ## Weekly
 **Finance Tasks**
