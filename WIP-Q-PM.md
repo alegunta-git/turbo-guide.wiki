@@ -35,7 +35,6 @@
 * have to do all this documentation ahead of the real work?
 * What have you learned in obtaining your PMP that you are using in real-life projects?
 * What do You do if a team niember presents a work product that you know for a fact is flawed or
-* a
 * incomplete, but the teamn member insists it is completed and sound?
 * What would you do if a manager whose resources you are using keeps saying that all the
 * documentation required by the project is getting in the way of actual progress?
@@ -43,7 +42,6 @@
 * How would you go about organizing a project that had enterprise wide implications?
 * What is your approach to managing projects and how does it vary based on the size and
 * it
-* 7
 * How do you ensure that your project plan is available for others to see? Where will you find the
 * complexity or the project?
 * plans of other projects executed (in the past or currently) in the center?
@@ -167,61 +165,33 @@
 * low would you solve the following technical problem? (Describe a typical scenario that coulc
 * occur in the new position)
 * stabilized now Due to budget issues, customer is not going to give you work for another months
-
 * How do you motivate the resources?
-
 * How do you manage difficult people/problem employees?
-
 * How do you build your teams morale?
-
 * What is team building? What are the stages in team building? Do you consider it as an important thing? Why?
-
 * What are some of your lessons learnt with your previous iteration delivered? How do you use your lessons learnt in your iteration planning?
-
 * How do you get your team working on the same project goal?
-
 * You have a team member who is not meeting his commitments, what do you do?
-
 * What's your managerial style like?
-
 * Have you ever hired employees; and, if so, have they lived up to your expectations?
-
 * What type of performance problems have you encountered in people who report to you, and how did you motivate them to improve?
-
 * Estimation/Change Request:
-
 * What are function points?
-
 * Can you explain steps in function points?
-
 * What is the FP per day in your current company?
-
 * o Twist :- What is your company's productivity factor?
-
 * Do you know Use Case points?
-
 * How do you estimate maintenance project and change requests?
-
 * How do you handle change request?
-
 * What is internal change request?
-
 * How do you estimate your SCRUM/XP Projects? How do you define velocity for the first couple of iterations? What is a load factor?
-
 * What is Function point analysis? Why do you need it?
-
 * What is the difference between EO and EQ? What is FTR?
-
 * You are estimating using Function point analysis for a distributed n-tier application How do you factor the complexity for distributed n-tier application? Does FP Provides support for it?
-
 * You are getting Adjusted Function point count How do you convert it into Effort?
-
 * What do you do when a project is initiated and given to you and you have a gut feeling the scope is too large for the budget and the timeline?
-
 * How do you perform Function Point Analysis?
-
 * How 'scope management' is done, when the project has not been scoped properly - this is not scope creep I am talking about, merely the fact that the user, client and management learns what they really want as the project progresses nine times out of ten - incidentally, glib answers
-
 * like 'We use RAD, spiral models, prototypes only indicate that the candidate knows of such things, and not that they know how to use them,
 * How do you verify that the requirements identified for a project are actually included in the final
 * delivenyto the users?
