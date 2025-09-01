@@ -8,6 +8,20 @@
 * [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
 * [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
 * yt study math : https://www.youtube.com/watch?v=3RyL_FqbaX0&list=WL&index=6&pp=gAQBiAQB
+* [mbl calc](https://www.youtube.com/watch?v=CTZ9nvIrsrM&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=3&pp=gAQBiAQB)
+* [mbl discount](https://www.youtube.com/watch?v=9_2nOgv6UDY&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)
+* [prd discount](https://www.youtube.com/watch?v=VWcDMlRbQbk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=4&pp=gAQBiAQB)
+
+## TVM
+* [excel tvm](https://www.youtube.com/watch?v=TDpuYH7d7Nc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)
+* [CAGR](https://www.youtube.com/shorts/hc2AybJZtbk)
+* [vaddi lekkalu](https://www.youtube.com/watch?v=QC7HZUxoSy4&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=1&pp=gAQBiAQB)
+* [TVM CFP Rahul A](https://www.youtube.com/watch?v=XxJcfe5uppY&list=PLaszgMtgc9pnzmIQWYSEqPU6tU2fMnltp)
+
+## NISM
+* [NISM Cert](https://www.youtube.com/playlist?list=PLHZhh8OWIA9S1GvYPCSuZTDuVo6ycPC-j)
+* calc money needs lic a : https://www.youtube.com/watch?v=5l4hbI9wpOI&list=WL&index=3&pp=gAQBiAQB
+
 
 ## Case Math
 * [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
