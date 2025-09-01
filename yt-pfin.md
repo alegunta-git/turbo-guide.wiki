@@ -6,18 +6,6 @@
 * SIP Series – Investor Awareness Initiative : https://youtube.com/playlist?list=PL24irhV4I_tdsLHFGmDOjavTVokVlxl4U&si=9wiaZ93g33Re2SnW
 * Sip Beginners : https://youtube.com/playlist?list=PLpRxxGjml2K9EZMDy4knFc8jBahVD3G4F&si=rBjy-Xx546NhjR76
 
-## Calc
-* [excel tvm](https://www.youtube.com/watch?v=TDpuYH7d7Nc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)
-* [CAGR](https://www.youtube.com/shorts/hc2AybJZtbk)
-* [mbl calc](https://www.youtube.com/watch?v=CTZ9nvIrsrM&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=3&pp=gAQBiAQB)
-* [mbl discount](https://www.youtube.com/watch?v=9_2nOgv6UDY&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)
-* [prd discount](https://www.youtube.com/watch?v=VWcDMlRbQbk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=4&pp=gAQBiAQB)
-* [vaddi lekkalu](https://www.youtube.com/watch?v=QC7HZUxoSy4&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=1&pp=gAQBiAQB)
-
-## NISM Cert
-* [NISM Cert](https://www.youtube.com/playlist?list=PLHZhh8OWIA9S1GvYPCSuZTDuVo6ycPC-j)
-* [TVM CFP Rahul A](https://www.youtube.com/watch?v=XxJcfe5uppY&list=PLaszgMtgc9pnzmIQWYSEqPU6tU2fMnltp)
-* calc money needs lic a : https://www.youtube.com/watch?v=5l4hbI9wpOI&list=WL&index=3&pp=gAQBiAQB
 
 
 ## BBMP
@@ -39,6 +27,18 @@
 * [ppf or nps](https://www.youtube.com/watch?v=60ALIIapZ5g&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=17&pp=gAQBiAQB)
 
 ## Mutual fund
+* setup SWP : https://www.youtube.com/watch?v=oO2mr8bK7mY&list=LL&index=15&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* sip calc : https://www.youtube.com/watch?v=PzWpBqOp1KU&list=LL&index=14&pp=gAQBiAQB
+* top up sip : https://www.youtube.com/watch?v=-2Q5InnZXCI&list=LL&index=16&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* swp mi : https://www.youtube.com/watch?v=m8YzJl5fFLg&list=LL&index=13&pp=gAQBiAQB
+* sip and swp : https://www.youtube.com/watch?v=0hxGgdibm0s&list=LL&index=3&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* sip and swp2 : https://www.youtube.com/watch?v=xPc5AzyJL_k&list=LL&index=2&pp=gAQBiAQB
+* https://www.youtube.com/watch?v=KzOuFUDCktU&list=LL&index=6&pp=gAQBiAQB
+* 3 per cent : https://www.youtube.com/watch?v=us1YHIXJkac&list=LL&index=4&pp=gAQBiAQB
+* key ratios : https://www.youtube.com/watch?v=T7xnkJ-_IsQ&list=LL&index=17&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* returns : https://www.youtube.com/watch?v=IDBLZ0vX9zo&list=LL&index=5&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* retail investor : https://www.youtube.com/watch?v=WLM93m8Ojsw&list=LL&index=10&pp=gAQBiAQB
+* 15000 income : https://www.youtube.com/watch?v=Rh94aHxMdZ0&list=LL&index=11&pp=gAQBiAQB
 * [hdfc mf sip](https://www.youtube.com/watch?v=D_v-mHE7wbY&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=14&pp=gAQBiAQB)
 * [axis mf sip](https://www.youtube.com/watch?v=ask2a4RT17w&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=9&pp=gAQBiAQB)
 * [5 ratio mf](https://www.youtube.com/watch?v=X1rbN1VRaxc&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=37&pp=gAQBiAQB)
