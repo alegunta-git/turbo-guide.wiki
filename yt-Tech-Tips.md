@@ -31,9 +31,18 @@
 * Use sites <www.pricewatch.com>
 * np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
 
+## lig
+* med student notes : https://www.youtube.com/watch?v=-FaFlDKdzT8&list=LL&index=12&pp=gAQBiAQB
+* gpt digitize notes : https://www.youtube.com/watch?v=5rAh91V7ucM&list=LL&index=32&pp=gAQBiAQB
+* learn python w gpt : https://www.youtube.com/watch?v=ChoeKcjlYuI&list=LL&index=43&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* yt topics : https://www.youtube.com/watch?v=I673lP_1Rn0&list=LL&index=19&pp=gAQBiAQB
+* github issues task list : https://www.youtube.com/watch?v=SSza2dRsBok&list=LL&index=18&pp=gAQBiAQB
+* cook : https://www.youtube.com/watch?v=KWe8J2VV5WQ&list=LL&index=21&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* goals b tracy : https://www.youtube.com/watch?v=yLs47OZMvUk&list=LL&index=42&pp=gAQBiAQB
+* formula sheet : https://www.youtube.com/watch?v=5dd_0VgUvpA&list=LL&index=9&pp=gAQBiAQB
+* self learn topic : https://www.youtube.com/watch?v=d-xOE_wgIoo&list=WL&index=4&pp=gAQBiAQB
+* annotation : https://www.youtube.com/watch?v=-fSKNwQ5s4E&list=LL&index=12&pp=gAQBiAQB
 
-## Gpt
-* tbd
 
 ### Apple things
 * [culture code things](https://culturedcode.com/things/features/)
@@ -50,6 +59,8 @@
 * [G Lens guide](https://www.theedublogger.com/google-lens-guide/)
 * g lens hindi : https://youtu.be/i9gDjvoo7ZU?si=tk0okpqFi919B-jm
 * convert photo to pdf w g lens : https://youtu.be/i2ySYld-i6s?si=jLZfHpSPJ3kwqNBW
+* copy text from book : https://www.youtube.com/watch?v=x_i7yNjCiRE&list=LL&index=6&pp=gAQBiAQB
+* copy text from image android : https://youtu.be/OxM4cL7B6hU?si=zWjsz6u39O7ikVcS
 
 ## Browser
 * Workspace use tabs (do Left Right cmp) , learn and use browser extension
@@ -82,6 +93,10 @@
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* g search tips student : https://www.youtube.com/watch?v=dxa0VBa8vqc&list=LL&index=2&pp=gAQBiAQB
+* win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
+* 
 
 ## ddg bangs tutorial
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
@@ -122,6 +137,7 @@
 * [How to Write a Novel in Google DocsIMP](https://www.youtube.com/watch?v=rCG6Gdj_fWE&list=WL&index=2&t=4s)
 * [Writing Templates for Google Docs (Pack of 3) — Abbie Emmons](https://abbieemmonsauthor.com/store/writing*templates*for*google*docs*pack*of*3)
 * [Write book summary](https://copywritingcourse.com/how*to*write*a*book*summary/)
+* copy text from image : https://youtu.be/WOYkAVwm3u8?si=nZAgRUusSjLMXRp-
 
 ### G Slide
 * [g slide](https://www.youtube.com/watch?v=b_CsDAhdtpo&list=WL&index=6&pp=gAQBiAQB)
@@ -133,19 +149,19 @@
 * [Google Sheets - Import Data from Another Sheet](https://www.youtube.com/watch?v=HnIqhnl1F2A)
 * g sheets : https://youtube.com/playlist?list=PL0ydrIIRidUJ-cnjJQzvKBAwhCa0rOubz&si=cUg3MSNSsPeEgQYc
 * tableconvert : https://youtube.com/playlist?list=PLjR-YgvYrHD3Mm4Y1WtwxIhmYWVC9zuvI&si=ZRj4mHvqTNdvckvi
+* checkbox g sheets : https://www.youtube.com/shorts/lRsOSob9HYQ
 
 **gdocs**
 * [Google Docs: Voice Typing - YouTube](https://www.youtube.com/watch?v=LIz9UWi5z4w)
 * [Google Docs - YouTube](https://www.youtube.com/watch?v=kLLWdvEl77Q&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=22)
 * [How to Make a Newspaper on Google Docs](https://www.youtube.com/watch?v=P0sAnr2GaY8&list=PLmMyXRtEtJEYEbVO5Freg35Xl6HzMm63z&index=5)
-- Gdocs notion : https://youtu.be/Za81Z6eQ51I?si=jPryhTxnkOxn7hHR
-- track reading : https://www.youtube.com/shorts/H3f-HFmU_88
-- Add comments : https://youtu.be/7kMNAwJZKrc?si=Ii3wLHQO0_BDKTl0
-- checkbox g sheets : https://www.youtube.com/shorts/lRsOSob9HYQ
-- relace text word : https://www.youtube.com/watch?v=yV11BU7vLxo&list=WL&index=26&pp=gAQBiAQB
-- open multipe docs : https://www.youtube.com/watch?v=OApaYrB9wKM&list=WL&index=8&pp=gAQBiAQB
-- qtrly review : https://www.youtube.com/watch?v=Z_8aYbCx7zg&list=WL&index=12&t=55s&pp=gAQBiAQB
-- Gdocs translate: https://youtube.com/watch?v=1dDyPc0frw0&si=vLoIxWXiD3bLyUeZ
+* Gdocs notion : https://youtu.be/Za81Z6eQ51I?si=jPryhTxnkOxn7hHR
+* track reading : https://www.youtube.com/shorts/H3f-HFmU_88
+* Add comments : https://youtu.be/7kMNAwJZKrc?si=Ii3wLHQO0_BDKTl0
+* relace text word : https://www.youtube.com/watch?v=yV11BU7vLxo&list=WL&index=26&pp=gAQBiAQB
+* open multipe docs : https://www.youtube.com/watch?v=OApaYrB9wKM&list=WL&index=8&pp=gAQBiAQB
+* qtrly review : https://www.youtube.com/watch?v=Z_8aYbCx7zg&list=WL&index=12&t=55s&pp=gAQBiAQB
+* Gdocs translate: https://youtube.com/watch?v=1dDyPc0frw0&si=vLoIxWXiD3bLyUeZ
 
 
 **gmap**
@@ -154,6 +170,8 @@
 
 **gdrive**
 * [yt GDrive Tutorial](https://www.youtube.com/watch?v=G5B6ksOKlYI&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=12)
+* pdf to text : https://youtu.be/xK5ol58TvDA?si=0a7vnBcsH_a5TurK
+* text from scanned pdf w/ chrome : https://youtu.be/3MnE6nVncHc?si=8qXtjrRDwYF35-j_
   
 **gcal**
 * tbd
@@ -406,6 +424,7 @@ Win 11
 * Word : Document Templates , Styles, S/c keys , Word tips ,
 * outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
 * apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
+* pdf to word : https://youtu.be/pgt1mvW6_KU?si=4UKNN4-Zq6tUtBIe
 
 **yt pl**
 * math expert word : https://www.youtube.com/playlist?list=PL0hIrBSf6_4lqjDSiv7M2eB2D0GsdHitr
@@ -448,6 +467,7 @@ Win 11
 * [copy text to xls](https://www.youtube.com/watch?v=7UVbaBuUWEA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=38&pp=gAQBiAQB)
 * md to xls : https://www.youtube.com/watch?v=iIyNSbPElf4&list=WL&index=9&pp=gAQBiAQB
 * fin literacy : https://www.youtube.com/watch?v=vJabNEwZIuc&list=WL&index=2&pp=gAQBiAQB
+* data from web to xls : https://youtu.be/tmuvIt_ITLw?si=LSYityc4e74VMJFw
 
 
 ### MS PPT
