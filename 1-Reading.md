@@ -3,8 +3,6 @@ Note
 * https://github.com/alegunta-git/turbo-guide/blob/master/ebks/books%20cse.md
 * https://leetcode.com/studyplan/top-interview-150/
 
-## Kindle
-- prasanna c
 
 ## PM Interview
 | book           | status | date   |
