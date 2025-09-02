@@ -7,6 +7,24 @@
 | US Dollar     |       |     |     |       | 85.35 | 85.17 | 86.58  | 88.15  |     |     |     |     |
 | Brent         |       |     |     |       | 66.42 | 65.02 | 72.4   | 67     |     |     |     |     |
 
+
+## Tasks
+
+### Week1 
+
+### Week 2
+
+### Week 3 
+* travel : pack , ticket , booking
+
+### 
+
+
+
+### Backlog
+
+
+
 ## Scrub Wiki
 ### Aug 
 * 15 3h sb wiki mv links from cd to local
