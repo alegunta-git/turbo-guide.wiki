@@ -20,6 +20,8 @@ use gpt
 * [use chatgpt learn](https://www.youtube.com/watch?v=MnDudvCyWpc&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=21&pp=gAQBiAQB)
 * [101 ways use gpt](https://www.youtube.com/watch?v=zkXonmqIBFg&list=WL&index=14&pp=gAQBiAQB)
 * how gpt works : https://www.youtube.com/watch?v=WAmStcjN4xI&list=LL&index=24&pp=gAQBiAQB
+* gpt demo 2024 gl : https://www.youtube.com/watch?v=_3vCzIDNxEU&list=WL&index=2&t=15896s&pp=gAQBiAQB
+* gpt demo 2025 : https://www.youtube.com/watch?v=mnULGqkVONI&list=WL&index=3&pp=gAQBiAQB
 
 finance
 * [cgpt fin analysis](https://www.youtube.com/watch?v=szYnd9qzzIk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=45&pp=gAQBiAQB)
