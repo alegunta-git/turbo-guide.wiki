@@ -20,7 +20,9 @@
 * Wbs pfin tasks
 * Cl fin tasks mf etc 
 * Img 150 leetcode 
-
+* Model pf : dhirendra p/f , Gain fin freedom case study
+* 1p doc outline : what cb does in kitchen ,plan KT minor task
+* Calc 2024 : s test , doc fees 
 
 ### Backlog
 * dmart clothes box 
@@ -28,7 +30,10 @@
 * call kohli : ask status , fix next steps 
 * chk fd cpn
 * H elecn : Wiring , switch , bulb , mbl charger 
-
+* Doc endo : S test , Old report  , Book appt
+* Doc dentist : Fup crown , fup for dental implant
+* vjw : clothes : 4 pending ,  handed over charger , 3k gift 
+* JS : CV and li
 
 ## Scrub Wiki
 ### Aug 
