@@ -53,20 +53,3 @@
 - Contacts list
 
 
-
-## Sb Wiki
-| Date     | Tasks                                                                                           |
-|----------|-------------------------------------------------------------------------------------------------|
-| 8.15     | 3h sb wiki mv links from cd to local                                                            |
-| 8.16     | sb wi links                                                                                     |
-| 8.21     | 9a to 3p : sb wiki pages idnk , sb pfin notes IMP                                               |
-| 8.22     | sick tummy issue , med sleep , only reading                                                     |
-| 8.23 sat | sb booklist , pfin qa , it skills , lig , yt apps , yt pfin , sb rdg 18 , tools ,2h gd org ebk  |
-| 8.24 sun | 10a 4 p mv skills qs , upload ebks , sb wi idnk lost the trail                                  |
-| 8.25     | 4h mv folder , w/e cl , sb edu , checklist , sdlc , int qs                                      |
-| 8.26     | sb gd folders , reorg ebks ms ofc , scrub tools gd2 , rdg list                                  |
-| 8.27     | 5h sb upsc folder , int ml dsa topics                                                           |
-| 8.28     | bks cse list , gd cse setup folders 2h                                                          |
-| 8.30     | ml rdg list , cl ,                                                                              |
-| 9.01     | sdlc list , pm qs draft , wi tools , Yt scrub liked videos                                      |
-
