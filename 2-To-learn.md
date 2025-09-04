@@ -64,56 +64,42 @@ Note
 
 
 
-## Dev Interview
-| book                  | status | date      |
-|-----------------------|--------|-----------|
-| DSA Hubbard           | Done   | Feb 2-6   |
-| String algo Narasimha | Done   | Apr 9     |
-| Crack Code int        | R1     | Apr 10-19 |
-| 150 leet code         |        |           |
-| Elements of Prog Int  |        |           |
-| Coding Int Patterns   |        |           |
-
-## PM Interview
-| book           | status | date   |
-|----------------|--------|--------|
-| 101 pm problem | R1     | Apr.10 |
-| Dev mgr qs     | R1     | Apr.11 |
-| pm 300 qs      | R1     | Apr.25 |
-| PMP Guide      |        |        |
-| Rita PMP       |        |        |
-
-## Consultant 
-| book           | status | date      |
-|----------------|--------|-----------|
-| Minto Pyramid  | Done   | Apr 1-2   |
-| xls Winston    | Done   | April 6-7 |
-| Case in Point  |        |           |
-| Wharton        |        |           |
-| mck case Study |        |           |
-
-## P finance
-| book          | status | date   |
-|---------------|--------|--------|
-| NISM 1        | R1     | May 2d |
-| NISM 2        | R1     | May 2d |
-| TVM pbm set   |        |        |
-| yt case study |        |        |
-
-
-## UPSC prep
-| book                | status | date            |
-|---------------------|--------|-----------------|
-| Master Ans writing  | Done   | Jan 30 - Feb 03 |
-| upsc interview prep | Done   | Feb 1 -2        |
-| committee report    | Done   | Feb 3           |
-| pyqs                | Done   | Feb 4-7         |
-
-
-
-
-
-## 
+## R1 8 reading
+| Book                  | feb | apr   | may | sep | oct | nov | dec |
+|-----------------------|-----|-------|-----|-----|-----|-----|-----|
+| P finance             |     |       |     |     |     |     |     |
+| NISM 1                |     |       | 1-3 |     |     |     |     |
+| NISM 2                |     |       | 4-5 |     |     |     |     |
+| TVM pbm set           |     |       |     |     |     |     |     |
+| yt case study         |     |       |     |     |     |     |     |
+|                       |     |       |     |     |     |     |     |
+| PM Interview          |     |       |     |     |     |     |     |
+| 101 pm problem        |     | 10    |     |     |     |     |     |
+| Dev mgr qs            |     | 11    |     |     |     |     |     |
+| pm 300 qs             |     | 25    |     |     |     |     |     |
+| PMP Guide             |     |       |     |     |     |     |     |
+| Rita PMP              |     |       |     |     |     |     |     |
+|                       |     |       |     |     |     |     |     |
+| Dev Interview         |     |       |     |     |     |     |     |
+| DSA Hubbard           | 2-6 |       |     |     |     |     |     |
+| String algo Narasimha |     | 9     |     |     |     |     |     |
+| Crack Code int        |     | 10-19 |     |     |     |     |     |
+| 150 leet code         |     |       |     |     |     |     |     |
+| Elements of Prog Int  |     |       |     |     |     |     |     |
+| Coding Int Patterns   |     |       |     |     |     |     |     |
+|                       |     |       |     |     |     |     |     |
+| Consultant            |     |       |     |     |     |     |     |
+| Minto Pyramid         |     | 1-2   |     |     |     |     |     |
+| xls Winston           |     | 6-7   |     |     |     |     |     |
+| Case in Point         |     |       |     |     |     |     |     |
+| Wharton               |     |       |     |     |     |     |     |
+| mck case Study        |     |       |     |     |     |     |     |
+|                       |     |       |     |     |     |     |     |
+| UPSC prep             |     |       |     |     |     |     |     |
+| Master Ans writing    | 1-5 |       |     |     |     |     |     |
+| upsc interview prep   | 6-7 |       |     |     |     |     |     |
+| committee report      | 3   |       |     |     |     |     |     |
+| pyqs                  | 4-7 |       |     |     |     |     |     |
 
 
 
