@@ -9,37 +9,6 @@ Welcome to the turbo-guide wiki!
 - [Mausam](https://mausam.imd.gov.in)
 - [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 
-## Press Release
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* Read Newspaper , Identify Key message in np article 
-
-## Masters
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* Essays of WB
-* Come into trading room
-
-## Amazon FAQ
-* https://www.allthingsdistributed.com/2006/11/working_backwards.html
-* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
-* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* Google Blogs : https://blog.google/intl/en-in/
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* https://fibery.io/blog/product-management/amazon-6-pager/
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-
-
-## Zerodha
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/modules/
-* https://zerodha.com/varsity/module/personalfinance/
-
-
 ## News
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [G Finance](https://www.google.com/finance/?hl=en)
@@ -62,6 +31,18 @@ Welcome to the turbo-guide wiki!
 * https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
 
 ## P finance
+## Masters
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* Essays of WB
+* Come into trading room
+
+## Zerodha
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/modules/
+* https://zerodha.com/varsity/module/personalfinance/
+
 **TVM Calculator**
 * https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
 * https://www.icicidirect.com/calculators
