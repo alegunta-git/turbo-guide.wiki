@@ -18,24 +18,9 @@
 * K perplexity
 * K gpt hands on 
 
+## svc
 
-### Feb
-* UPSC Master Ans Writing , 5d
-* upsc interview prep  , 2d
-* comitte report , 2d
-* upsc  kindle pyqs , 4d 
-* DSA Hubbard  , 5d 
-
-### Apr
-* C Minto Pyramid , 2d
-* C xls Winston , 2d 
-* PM 101 PM Problem , 1d , Dev mgr qs 1d , 300 qs , 2d 
-* String Algo Narasimha , 2d
-* Crack Coding In  , 10d
-
-### May
-* PFin NISM 1 (1d)
-* PFin NISM 2 (1d)
+## h
 
 
 
