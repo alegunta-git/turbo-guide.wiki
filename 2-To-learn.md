@@ -47,19 +47,21 @@ Note
 
 
 ## Machine Learning
-| book name                                                           | status | date   |
-|---------------------------------------------------------------------|--------|--------|
-| The Master Algorithm: Pedro Domingos 2015                           | Done   | Aug.16 |
-| MACHINE LEARNING(R17A0534).pdf                                      | R1     | Aug.30 |
-| Machine Learning for Absolute Beginners by Oliver Theobald          | R1     | Aug.30 |
-| The Hundred-Page Machine Learning Book by Andriy Burkov             |        |        |
-| Machine Learning for Dummies by John Paul Mueller and Luca Massaron |        |        |
-| Tom Mitchell Machine Learning McGraw Hill                           |        |        |
-| Machine Learning in Action Peter Harrington 2012                    |        |        |
-| Programming Collective Intelligence                                 |  R1    | Aug.30 |
-| Machine Learning System Design Interview  Alex 2023Xu               |        |        |
-| Machine Learning Design Patterns 2020                               |        |        |
-| Pattern Recognition and Machine Learning by Christopher M. Bishop:  |        |        |
+
+| Book                                                                | Aug | Sep |
+|---------------------------------------------------------------------|-----|-----|
+| The Master Algorithm: Pedro Domingos 2015                           | 16  |     |
+| MACHINE LEARNING(R17A0534).pdf                                      | 30  |     |
+| Machine Learning for Absolute Beginners by Oliver Theobald          | 30  |     |
+| Programming Collective Intelligence                                 | 30  |     |
+| The Hundred-Page Machine Learning Book by Andriy Burkov             |     |     |
+| Machine Learning for Dummies by John Paul Mueller and Luca Massaron |     |     |
+| Tom Mitchell Machine Learning McGraw Hill                           |     |     |
+| Machine Learning Design Patterns 2020                               |     |     |
+| Machine Learning in Action Peter Harrington 2012                    |     |     |
+| Machine Learning System Design Interview Alex 2023Xu                |     |     |
+| Pattern Recognition and Machine Learning by Christopher M. Bishop:  |     |     |
+
 
 
 ## Dev Interview
