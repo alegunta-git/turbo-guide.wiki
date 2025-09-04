@@ -1,5 +1,4 @@
-## Tasks
-### Backlog
+## Backlog
 * alterations clothe
 * st 
 * doc 
@@ -14,23 +13,10 @@
 * vjw : clothes : 4 pending ,  handed over charger , 3k gift 
 * JS : CV and li
 
- ### Wiki 
-* Org etw files
+## Reading
 * Ytvjenkings pl 
 * K perplexity
 * K gpt hands on 
-* Scrub pm qs wiki
-* Scrub pm pdf files
-* Wbs pfin tasks
-* Cl fin tasks mf etc 
-* Img 150 leetcode 
-* Model pf : dhirendra p/f , Gain fin freedom case study
-* 1p doc outline : what cb does in kitchen ,plan KT minor task
-* Calc 2024 : s test , doc fees 
-
-
-
-## 2025 Reading
 
 
 ### Feb
