@@ -568,6 +568,7 @@ Win 11
 ### Markdown
 * https://github.com/lifeparticle/Markdown-Cheatsheet
 * https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+* How to Convert Excel to markdown table online? : https://youtu.be/2h0A_ZXLtrM?si=By07ck7wjPWworsg
 
 ### Chromedev
 * [yt chrome dev](https://youtu.be/oIrDcE4tG5A?si=HHLkLDTgNRZXq2tx)
