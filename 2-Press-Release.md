@@ -1,3 +1,21 @@
+## Press Release
+* Read Newspaper , Identify Key message in np article 
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+
+## Amazon FAQ
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
+
 ## Policies
 * NEP National Education Policy 2020 : https://www.education.gov.in/sites/upload_files/mhrd/files/NEP_Final_English_0.pdf 
 * The Telecommunications Act, 2023, 
