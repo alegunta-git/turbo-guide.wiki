@@ -5,6 +5,7 @@ info
 * [best ai tools](https://youtu.be/eFy8tepEByw?si=U13WBIEPfgUUyNdy)
 * Claude chrome : https://youtu.be/mCj4kx_P2Ak?si=rM9myKbFqi1olg7k
 * ask google ai : https://youtu.be/sxUBThVQLjU?si=mQUzSJvJ5M9QeEo8
+* https://quickref.me/chatgpt#research
 
 perplexity 
 * perplexity tasks for stock mkt news snippet : https://youtu.be/EK-CsG8gKA8?si=P63Er3CEEek9Ttek
