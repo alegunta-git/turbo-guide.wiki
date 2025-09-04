@@ -54,7 +54,7 @@ Note
 | MACHINE LEARNING(R17A0534).pdf                                      | 30  |     |
 | Machine Learning for Absolute Beginners by Oliver Theobald          | 30  |     |
 | Programming Collective Intelligence                                 | 30  |     |
-| The Hundred-Page Machine Learning Book by Andriy Burkov             |     |     |
+| The Hundred-Page Machine Learning Book by Andriy Burkov             |     | 4   |
 | Machine Learning for Dummies by John Paul Mueller and Luca Massaron |     |     |
 | Tom Mitchell Machine Learning McGraw Hill                           |     |     |
 | Machine Learning Design Patterns 2020                               |     |     |
