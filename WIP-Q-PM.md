@@ -1,7 +1,5 @@
-* Scrub this later as pere the headsing , clear the formatting issue 
-* Project Management:
-* What is the document that should be consulted to know about your project, the activities you
-* do, your schedules and milestones?
+## Project Management
+* What is the document that should be consulted to know about your project, the activities you do, your schedules and milestones?
 * How do you start a project?
 * How do you assign tasks to your team members?
 * What are the risks you had in your last project?
