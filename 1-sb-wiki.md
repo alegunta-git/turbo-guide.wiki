@@ -5,15 +5,12 @@
 
 
 ## g1 
-* sb folders 
+* 
 
-
-
-##g2
+## g2
 * org ebks
 * upload pm docs
 * Scrub pm pdf files
-
 
 ## Ideas
 * Org etw files
