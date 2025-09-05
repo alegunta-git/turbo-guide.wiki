@@ -1,5 +1,26 @@
 https://github.com/alegunta-git/turbo-guide/tree/master/tools
 
+## Reading
+**Read newspaper**
+* Review The Hindu Daily , 
+* Scan headlines , Read imp stories / 2 editorials
+* Underline key items as per  UPSC Syllabus , Clip articles
+* Read Data Point & Editorials ( if reqd Clip articles)
+* Ref to yt videos TH for detailed analysis
+
+**Book Reading**
+* Dont boil ocean , make reading list for quarter 
+* Track weekly reading , Take notes and schedule revision session
+* Book Reading : **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
+
+
+
+
+
+
+
+
+
 ## Tech Tips
 * SME : manish chokani , louis yamada
 * **org life in text files (np++)** prj.txt , todo.txt , sdmb.txt 
