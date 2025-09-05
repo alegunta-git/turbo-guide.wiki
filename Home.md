@@ -19,17 +19,6 @@ Welcome to the turbo-guide wiki!
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.nytimes.com/
 
-## Backlog
-* alterations clothes
-* st 
-* doc 
-* travel : pack , ticket , booking
-* dmart clothes box 
-* mbl chng plan
-* call kohli : ask status , fix next steps 
-* chk fd cpn
-* Doc endo : S test , Old report  , Book appt
-* Doc dentist : Fup crown , fup for dental implant
 
 ## mkt data
 |               | Jan   | Feb | Mar | Apr   | May   | Jun   | Jul    | Aug    | Sep | Oct | Nov | Dec |
