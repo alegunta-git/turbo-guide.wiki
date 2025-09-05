@@ -14,11 +14,6 @@
 * vjw : clothes : 4 pending ,  handed over charger , 3k gift 
 * JS : CV and li
 
-## Reading
-* Ytvjenkings pl 
-* K perplexity
-* K gpt hands on 
-
 ## svc
 
 ## h
