@@ -1,12 +1,3 @@
-## mkt data
-|               | Jan   | Feb | Mar | Apr   | May   | Jun   | Jul    | Aug    | Sep | Oct | Nov | Dec |
-|---------------|-------|-----|-----|-------|-------|-------|--------|--------|-----|-----|-----|-----|
-| Sensex-bse    | 77073 |     |     | 77606 | 79805 | 81721 | 82408  | 79809  |     |     |     |     |
-| Gold 10kg 24k |       |     |     |       | 99180 | 99460 | 102090 | 106845 |     |     |     |     |
-| Silver        |       |     |     |       |       |       |        | 121000 |     |     |     |     |
-| US Dollar     |       |     |     |       | 85.35 | 85.17 | 86.58  | 88.15  |     |     |     |     |
-| Brent         |       |     |     |       | 66.42 | 65.02 | 72.4   | 67     |     |     |     |     |
-
 
 ## Guidelines
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
@@ -21,6 +12,16 @@
 * Book Reading - Take notes and schedule review sessions
 * use bullet journal , Templates for repeatable stuff , Review Checklist
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
+**GTD SME List**
+* Daily To dos , Calendar , Prayer List , Goals for year , Books read , Habits in progress  , Contact Nos
+* calls to make , follow ups , shopping list , Items : Research online , order online 
+* Gift ideas , Birthdays - family , friend , Kids clothing sizes , home improvement 
+* GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
+* 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
+* Kaizen , Wabi sabi ,Lean Thinking , Minimize Wastage , JIT Supply chain
+* [7 Japanese Concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
+* **Konmari Method** : Commit Yourself , Imagine  Ideal Lifestyle , **Finish Discarding First** , Ask Yourself If It Sparks Joy
+* Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
 ## Fin Guidelines
 * https://freefincal.com/auditing-my-retirement-portfolio-for-mint-newspapers-guru-portfolio/
@@ -60,10 +61,6 @@ in 5, 10, or 20 years? (b) What are your top priorities: paying off debt, buying
 * **Get perfect later. Fail forward fast. Think big, start small. Start now**
 * **Read FLASH REPORT** (Daily) CEO Starbucks , Calls (check for challenges , Do numbers make sense)
 * **Yearly : Top Dept goals / Quarterly priorities / 2 Weeks : List of Actions & Focus areas**
-
-
-
-
 
 ## Reading
 **Read newspaper**
@@ -113,19 +110,7 @@ in 5, 10, or 20 years? (b) What are your top priorities: paying off debt, buying
 - Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
 - Dont over engineer , Reduce operational burden 
 
-## GTD
-**Gurus**
-* GTD Gurus : Hyrum Smith , Charles Givens , GTD David Allen , BASB Tiago Forte , Julie Morgenstern
-* 5S : Sort (Seiri), Set in Order (Seiton), Shine (Seiso), Standardize (Seiketsu), and Sustain (Shitsuke)  
-* Kaizen , Wabi sabi ,Lean Thinking , Minimize Wastage , JIT Supply chain
-* [7 Japanese Concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
-* **Konmari Method** : Commit Yourself , Imagine  Ideal Lifestyle , **Finish Discarding First** , Ask Yourself If It Sparks Joy
-* Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
-**GTD SME List**
-* Daily To dos , Calendar , Prayer List , Goals for year , Books read , Habits in progress  , Contact Nos
-* calls to make , follow ups , shopping list , Items : Research online , order online 
-* Gift ideas , Birthdays - family , friend , Kids clothing sizes , home improvement 
 
 
 
