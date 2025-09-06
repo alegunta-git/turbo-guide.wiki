@@ -4,8 +4,7 @@ Note
 
 ## Pipeline
 * https://leetcode.com/studyplan/top-interview-150/
-* https://services.google.com/fh/files/misc/[gemini-for-google-workspace-prompting-guide-101.pdf](https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf)
-
+* yt jenkins pl 
 
 ## Machine Learning
 | Book                                                                | Sep |
