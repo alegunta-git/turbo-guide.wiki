@@ -1,3 +1,6 @@
+## Ideas
+* https://github.com/alegunta-git/turbo-guide/issues/16
+
 ## wiki
 * JS : CV and li. 
 
