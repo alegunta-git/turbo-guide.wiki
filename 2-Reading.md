@@ -18,7 +18,6 @@ Note
 | Machine Learning Design Patterns 2020                               |     |     |
 | Machine Learning in Action Peter Harrington 2012                    |     |     |
 | Machine Learning System Design Interview Alex 2023Xu                |     |     |
-| Pattern Recognition and Machine Learning by Christopher M. Bishop:  |     |     |
 
 
 
