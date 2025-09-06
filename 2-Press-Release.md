@@ -23,6 +23,15 @@
 * [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
 * [ARC reports*](https://darpg.gov.in/arc-reports)
 * [Economic survey*](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
+* [Constitution of India*](https://legislative.gov.in/constitution-of-india/)
+* [Polity - PRS](https://prsindia.org/)
+* [law commission of india](https://lawcommissionofindia.nic.in/)
+* https://www.livelaw.in/
+* [economics mind map](https://igcseaid.com/mind-maps/economics-0455/)
+* [vikaspedia](https://vikaspedia.in/InDG)
+* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
+* [asia maps](https://www.infoplease.com/atlas/asia)
+
 
 ## 2025
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
