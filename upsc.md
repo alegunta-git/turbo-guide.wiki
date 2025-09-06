@@ -1,8 +1,6 @@
 ## Toppers Answer
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-* https://search.app/TcZMe
-* http://www.xaam.in/2017/05/how-did-arushi-sharma-air-292-cse-2015.html
-* http://www.xaam.in/2017/08/neeraj-kumar-agarwal-strategy-rank.html
+
 
 **upsc prep**
 * [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
@@ -64,6 +62,9 @@
 ## Toppers
 **Toppers Notes**
 * [upsc topper notes onedrive](https://onedrive.live.com/redir?resid=5904275E260F976F%212444&authkey=%21AH6GYBjFnERgT_Y&page=View&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl)
+* https://search.app/TcZMe
+* http://www.xaam.in/2017/05/how-did-arushi-sharma-air-292-cse-2015.html
+* http://www.xaam.in/2017/08/neeraj-kumar-agarwal-strategy-rank.html
 
 **andudeep**
 * https://anudeepdurishetty.in/category/essay/
@@ -124,42 +125,7 @@ sci and tech
 * Divya Mittal : 9m get water UP Village 
 * Toppers tips : Abhinash mishra , bhavesh mishra (Quora) 
 
-## Prep Tips
-* Know Syllabus(80%) : Memorize syllabus
-* PYQs : Refer to 5 years Prev Year  Qs (topic wise) , Keep it as near as possible
-* Study Aids :  Weekly Time table(topics/week)
-* Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
-* FOMO Dont pile up books , DONT be Information Collector 
-* Reading newspaper ( must , helpful) , CA : follow news , read n/p no tv and audio
-* Correlate syllabus w np reading ,
-* Newspaper clipping – 6 files ( Categories) : TH NP cutouts gs 1 2 3 4 topics ,
-* Take notes topic wise rather than date wise
-* Make brief notes for Key news items  , Focus / Editorials / View Points
-* Note taking : Diagrams , mind maps , Flow charts , Tables , Maps reading
 
-**SOP reading**
-* NCERT 3 round reading ,  90days challenge 
-* Core books Read 1 Standard book 10 times rather than 10 books only 1 time
-* Rdg 1 : should be casual , Rdg 2 : Analyse pyq papers , Rdg 3 : highlight key section , note making
-* Toppers Answers : Review Toppers Ans scripts , Refer to Master Ans writing
-
-**News**
-* The Hindu Editorial  Analysis (2)
-* **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
-* PIB Press releases
-* Vision ias current affairs
-
- **Books List**
-* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics ,
-* Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
-* Geography : Oxford Atlas ( Map Reading)
-* History : Timelines
-* Economy : vikaspedia , arthapedia
-* Reports : ARC Reports , Eco Survey
-* Constitution of India 
-* Essay Writing : Essays Disha 151 (Prewriting / Refine / Revise)
-* DAR : SWOT analysis 
- 
 **2024 Prep Plan**
 * sabbatical 2wk,
 * Read Toppers bk(71/gamla/Pavneet)
