@@ -20,6 +20,9 @@
 * NEP National Education Policy 2020 : https://www.education.gov.in/sites/upload_files/mhrd/files/NEP_Final_English_0.pdf 
 * The Telecommunications Act, 2023, 
 * Telecom Cybersecurity Rules, 2024,
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [ARC reports*](https://darpg.gov.in/arc-reports)
+* [Economic survey*](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
 
 ## 2025
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
