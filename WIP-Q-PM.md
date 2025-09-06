@@ -6,13 +6,12 @@
 * What are the main objects of a project manager?
 * What are project management tools? Mention some of them?
 * What are the main attributes to be possessed by a project manager?
-* How must the project manager react under pressured projects?
+* How must the project manager _react under pressured projects_?
 * Who should lead projects?
 * Who should be accountable for the project's outcome?
-* What was the budget for the latgest project you have managed?
+* What was the **budget** for the latgest project you have managed?
 * What is the project management structure in your project? Is a PL assigned to the project?
-* How do you know that a particular individual is the project leader (or) how do you know that
-* you are the Project Leader?
+* How do you know that a particular individual is the project leader (or) how do you know that you are the Project Leader?
 * What and where are the policy statements for software project planning?
 * Explain the various activities you do (as a PL) when the project is started up
 * How do you know what you need to deliver or do in your project?
