@@ -1,43 +1,13 @@
-**upsc prep**
-* [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
-* [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
-* [Notes micro themes](https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO)
-* [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
-* [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
-* [upsc prep tip](https://www.youtube.com/clip/UgkxfHnEjZYblfevnKVZzBfResZQyZ9mlYii)
-* [upsc ans tip](https://www.youtube.com/clip/Ugkx4aL2vYmwiGHJElZexPt6V6ZyEKB9IujY)
-* [yt Niveditha](https://www.youtube.com/@nivedithashetty_upsc/videos)
-* [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
-* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
-
-
-## Book List
+## Books
 * [git upsc](https://github.com/utsingh/upsc)
 * [clear ias books](https://www.clearias.com/ias-books/)
 * [upsc bks](https://unacademy.com/content/upsc/notification/upsc-books/)
 * [IAS Study Material](https://www.clearias.com/ias-study-materials/)
 * [upsc med science](https://www.jagranjosh.com/articles/amp/upsc-medical-science-books-1705066081-1)
-
-
-## Coaching Site
 * [unacademy upsc cse](https://unacademy.com/goal/upsc-civil-services-examination-ias-preparation/KSCGY#about-exam)
 * [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
 
-**goi**
 
-**Geography**
-* [asia maps](https://www.infoplease.com/atlas/asia)
-
-**Economics**
-* [economics mind map](https://igcseaid.com/mind-maps/economics-0455/)
-* [vikaspedia](https://vikaspedia.in/InDG)
-* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
-
-**Polity**
-* [Constitution of India*](https://legislative.gov.in/constitution-of-india/)
-* [Polity - PRS](https://prsindia.org/)
-* [law commission of india](https://lawcommissionofindia.nic.in/)
-* https://www.livelaw.in/
 
 ## Toppers
 **Toppers Notes**
@@ -45,13 +15,9 @@
 * https://search.app/TcZMe
 * http://www.xaam.in/2017/05/how-did-arushi-sharma-air-292-cse-2015.html
 * http://www.xaam.in/2017/08/neeraj-kumar-agarwal-strategy-rank.html
-
-**andudeep**
 * https://anudeepdurishetty.in/category/essay/
 * https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan/
 * https://anudeepdurishetty.in/anthropology-paper-i-topic-wise-plan-2/
-
-**blogs**
 * https://digvijaysanjaypatil.wordpress.com/2019/10/04/how-to-use-technology-for-upsc-preparation/
 * https://englishagastya.home.blog/interview-daf/
 * https://abhijeetsinhaupsc.wordpress.com/2018/06/01/making-notes
