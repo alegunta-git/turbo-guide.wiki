@@ -1,7 +1,3 @@
-## Toppers Answer
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-
-
 **upsc prep**
 * [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
 * [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
@@ -13,13 +9,6 @@
 * [yt Niveditha](https://www.youtube.com/@nivedithashetty_upsc/videos)
 * [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
-
-
-## Syllabus PYQ
-* [upsc syllabus](https://vajiramandravi.com/upsc-syllabus/)
-* https://www.upscprep.com/plans/
-* [yt 1yr plan](https://www.youtube.com/watch?v=5ks1UHwXrK8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=8&pp=gAQBiAQB)
-* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 
 
 ## Book List
@@ -34,16 +23,7 @@
 * [unacademy upsc cse](https://unacademy.com/goal/upsc-civil-services-examination-ias-preparation/KSCGY#about-exam)
 * [unacademy ncert](https://unacademy.com/content/ncert-books/#:~:text=NCERT%20Books%20are%20vital%20to,download%20absolutely%20free%20of%20cost!)
 
-## Current Affairs
-* [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
-* [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
-* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
-* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
-
 **goi**
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [ARC reports*](https://darpg.gov.in/arc-reports)
-* [Economic survey*](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
 
 **Geography**
 * [asia maps](https://www.infoplease.com/atlas/asia)
