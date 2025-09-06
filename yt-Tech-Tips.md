@@ -8,10 +8,47 @@ https://github.com/alegunta-git/turbo-guide/tree/master/tools
 * Read Data Point & Editorials ( if reqd Clip articles)
 * Ref to yt videos TH for detailed analysis
 
+**News**
+* The Hindu Editorial  Analysis (2)
+* **Issue : Historical background, factual. Content, current status, pros and cons , challenges, conclusion** 
+* PIB Press releases
+* Vision ias current affairs
+
 **Book Reading**
 * Dont boil ocean , make reading list for quarter 
 * Track weekly reading , Take notes and schedule revision session
 * Book Reading : **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
+
+## UPSC prep 
+* Know Syllabus(80%) : Memorize syllabus
+* PYQs : Refer to 5 years Prev Year  Qs (topic wise) , Keep it as near as possible
+* Study Aids :  Weekly Time table(topics/week)
+* Regular review : 1-1-1 (Read 1 newspaper , 1 credible textbook and 1 online resource) 
+* FOMO Dont pile up books , DONT be Information Collector 
+* Reading newspaper ( must , helpful) , CA : follow news , read n/p no tv and audio
+* Correlate syllabus w np reading ,
+* Newspaper clipping – 6 files ( Categories) : TH NP cutouts gs 1 2 3 4 topics ,
+* Take notes topic wise rather than date wise
+* Make brief notes for Key news items  , Focus / Editorials / View Points
+* Note taking : Diagrams , mind maps , Flow charts , Tables , Maps reading
+
+**SOP reading**
+* NCERT 3 round reading ,  90days challenge 
+* Core books Read 1 Standard book 10 times rather than 10 books only 1 time
+* Rdg 1 : should be casual , Rdg 2 : Analyse pyq papers , Rdg 3 : highlight key section , note making
+* Toppers Answers : Review Toppers Ans scripts , Refer to Master Ans writing
+
+**Books List**
+* NCERT 6-12 : Art and Culture , History , Polity , Geography , Economics ,
+* Core Books ( Polity-Lakshmikanth , IR - Pavneet , Eco - Sanjiv Verma)
+* Geography : Oxford Atlas ( Map Reading)
+* History : Timelines
+* Economy : vikaspedia , arthapedia
+* Reports : ARC Reports , Eco Survey
+* Constitution of India 
+* Essay Writing : Essays Disha 151 (Prewriting / Refine / Revise)
+* DAR : SWOT analysis 
+ 
 
 
 ## Guidelines
