@@ -1,7 +1,10 @@
 Note
 * **Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 * https://github.com/alegunta-git/turbo-guide/blob/master/ebks/books%20cse.md
+
+## Pipeline
 * https://leetcode.com/studyplan/top-interview-150/
+* https://services.google.com/fh/files/misc/[gemini-for-google-workspace-prompting-guide-101.pdf](https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf)
 
 
 ## Machine Learning
