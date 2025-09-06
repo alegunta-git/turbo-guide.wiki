@@ -1,10 +1,13 @@
 ## Ideas
-* https://github.com/alegunta-git/turbo-guide/issues/16
+* Org etw files
+* Img 150 leetcode 
+* Cl fin tasks mf etc 
+* Model pf : dhirendra p/f , Gain fin freedom case study
+* 1p doc outline : what cb does in kitchen ,plan KT minor task
+* Calc 2024 : s test , doc fees 
 
 ## wiki
 * pm qs
-
-
 
 ## Backlog
 * st 
