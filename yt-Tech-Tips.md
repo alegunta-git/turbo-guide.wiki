@@ -1,25 +1,24 @@
 Origins
-* Veda Vyas : Document the Vedas , Palm Leaves , Scriptures : Organized Knowledge
+* Veda Vyas : Documented the Vedas , Palm Leaves , Scriptures : Organized Knowledge
 * Blooms Taxonomy
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
 
 **How to prioritize reading pile**
-* Google search * top 3 books
-* Monitor top reading/selling items on Amazon , Refer to the 20% imp books
-* Check out Top 50 (fiction and non fiction) in crossword , nytimes site 
-* WBS * set scope ( get syllabus ) 
-* Visit Sapna Browse limited collection , no discount , on racks top selling items / edu textbooks
+* Google search for top 5 books , recommended books on <topic>
+* Monitor best selling items on Amazon , Refer to 20% imp books
+* crossword Check out Top 50 (fiction and non fiction) , nytimes site 
+* Quarterly reading , get syllabus , WBS reading items 
+* Sapna limited collection , no discount , on racks top selling items / edu textbooks
 
 **Action Items** 
 * Learn Speed reading , SQ3R , Cornell notes , Mind map 
-* Read book summaries (bestsellers on amazon and nytimes) 
+* Read book summaries (bestsellers on amazon and nytimes) , look for key points /summaries/diagrams
 * Refer to yt videos and playlist for how to’s/ tough concepts
-* Refer to Book summaries : look for key points /summaries/diagrams
-* Take images for revision , prac diagrams , read summaries
-* Take Notes / highlight imp points in Pdf
-* Combine Knowledge Trees , Write short summary (main ideas ,key takeaways)
-* Create Searchable Notes , reading tracker ,Read It Twice
+* Ref images for revision , practice diagrams , read summaries
+* Create Searchable Notes , Take Notes / highlight imp points in Pdf , Combine Knowledge Trees
+* Write short summary (main ideas ,key takeaways)
+* Reading tracker ,Read It Twice
 * Evernote( Audiobook , kindle hl ebook , clippings , book summaries , print)
 
 ## Read newspaper
