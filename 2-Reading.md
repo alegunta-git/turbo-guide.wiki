@@ -14,7 +14,6 @@ Note
 ## Machine Learning
 | Book                                                                | Sep |
 |---------------------------------------------------------------------|-----|
-| Machine Learning Design Patterns 2020                               |     |
 | Machine Learning in Action Peter Harrington 2012                    |     |
 | Tom Mitchell Machine Learning McGraw Hill                           |     |
 | Machine Learning System Design Interview Alex 2023Xu                |     |
