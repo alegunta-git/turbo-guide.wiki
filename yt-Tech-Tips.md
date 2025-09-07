@@ -1,14 +1,17 @@
 Origins
 * Veda Vyas : Documented the Vedas , Palm Leaves , Scriptures : Organized Knowledge
-* Blooms Taxonomy
+* Blooms Taxonomy, taxonomy , Org INFO LATCH , Hierarchy
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* https://www.learnsanskrit.org/guide/
+* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
 
 **How to prioritize reading pile**
-* Google search for top 5 books , recommended books on <topic>
-* Monitor best selling items on Amazon , Refer to 20% imp books
+* Google search for top 5 books , recommended books on topic
+* Monitor best selling items on Amazon , Refer 20% imp books
 * crossword Check out Top 50 (fiction and non fiction) , nytimes site 
-* Quarterly reading , get syllabus , WBS reading items 
+* Quarterly reading , get syllabus , WBS reading items ,Reading tracker
 * Sapna limited collection , no discount , on racks top selling items / edu textbooks
 
 **Action Items** 
@@ -18,7 +21,6 @@ Origins
 * Ref images for revision , practice diagrams , read summaries
 * Create Searchable Notes , Take Notes / highlight imp points in Pdf , Combine Knowledge Trees
 * Write short summary (main ideas ,key takeaways)
-* Reading tracker ,Read It Twice
 * Evernote( Audiobook , kindle hl ebook , clippings , book summaries , print)
 
 ## Read newspaper
@@ -35,7 +37,10 @@ Origins
 * Track weekly reading , Take notes and schedule revision session
 * Book Reading : **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
 
+
+
 ## Writing
+* Email Etiquette : BUF Format : Summary First / Details in the Body/ Data Appendix , short , cut to the chase , use headers Q FYI Req
 **Writing for Business Readers**
 * Think Like a Busy Reader , Spoiler alert: Everyone skims.
 * Principles of Effective Writing
@@ -49,6 +54,13 @@ Origins
 * What is the point of this sentence, paragraph, or passage?
 * Structure of Paragraph :para 3 parts: topic sentence, supporting sentences, and concluding sentence.
 
+**Links**
+* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+* gdocs apa format : https://www.youtube.com/watch?v=f7WomKsmeuI&list=WL&index=15&pp=gAQBiAQB
+* ref website ms word : https://youtu.be/nBMQNQt_fU4?si=5ZgYzv4B_95ym-l4
+* adp format : https://youtu.be/decO68mL-tU?si=lXzAYilac1rXTC1j
+* Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
 
 ## UPSC prep 
 * Know Syllabus(80%) : Memorize syllabus
@@ -83,8 +95,9 @@ Origins
 
 ## School
 **CBSE Exam Prep**
-* Board Syllabus (CBSE/State) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
-* School (Pvt/Govt) , Classes , school dress uniform , lesson plan , Home Wrk , Class wrk , Exams , Attendance , Sports 
+* School (Pvt/Govt) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
+* Board Syllabus (CBSE/State) ,Classes , school dress uniform 
+* lesson plan , Home Wrk , Class wrk , Exams , Attendance , Sports 
 * Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky > Do Mock Exams ( Time limit)
 
 **Tips**
@@ -112,7 +125,6 @@ Origins
 * Level 5 : Real Estate rule of thumb MF / real est / Pick stocks (Stock Pickup ( P/E , PB , div yield % ))
 
 
-
 ## Guidelines
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
 * Start day by 11am ( 11-8), Exercise 1 hr , Take Hols 2wks / yr
@@ -123,9 +135,9 @@ Origins
 * Review Task List , Home & Office tasks
 * Research Career skills , Investments - Mutual Funds
 * Think about Ideas , how to implement good ones
-* Book Reading - Take notes and schedule review sessions
 * use bullet journal , Templates for repeatable stuff , Review Checklist
 * DIY Planner ( Calendar , to do lists , notes , mind maps , book notes , shpg list , addr book , agenda , goals )
+
 **GTD SME List**
 * Daily To dos , Calendar , Prayer List , Goals for year , Books read , Habits in progress  , Contact Nos
 * calls to make , follow ups , shopping list , Items : Research online , order online 
@@ -160,6 +172,37 @@ Origins
 - Build Frameworks - Scalable , Maintainable , Plug Points for Extension and Enhancement
 - Dont over engineer , Reduce operational burden 
 
+## Tech Tips
+* **org life in text files (np++)** prj.txt , todo.txt , sdmb.txt 
+* **PEEP(Place for everything , everything has its own place) -> Don’t search things twice**
+* **When in Doubt Minimize/Throw out**
+* **use Right click of mouse**
+* **Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**
+* **Search : Ctrl K(Browser), windows cmd glass , Blog 101 titles(Search content)**
+* **Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)**
+* SME : manish chokani , louis yamada
+* Use md format for win 11 notepad
+* thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
+* Embrace technology, simplify life , reduce clutter
+*  80 20 tech usage : tools know basic path ,search for hacks and tips , master power user concepts , learn shortcut keys freq used operations
+* Use tv for edu purpose , phone to read blogs 
+* YT : download yt playlist , edx and udemy to view content offline , Organize yt songs and prayer playlist
+* simplenote app , evernote , rdg (instapaper)
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
+* LATCH == Location/AZ/Time/Category/Hierarchy , (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
+* gmail/outlook Master message search , Common Replies (canned response) , quick text , filter low priority msg
+* Remember the axiom: "good coders code, great coders reuse."
+* Keep it Simple Stupid , Duplication is Evil , Don't Repeat Yourself (DRY) , YAGNI : You aren't gonna need it , SOLID 
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* Visualize Data w/ Dashboard and Line graphs
+* use alerts and reminders for future tasks , rtm app , em y/e + *  and next actions , cornell notes / bujo
+* Use gcal(tickler file/reminders)
+* blogs : copy snippets to wiki , read docs offline (pdfs)
+* evernote webclipper : https://youtu.be/q* iToNm6XH4?si=Y4wSZiLbhvh6zQqq
+* Use sites <www.pricewatch.com>
+* np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+
+
 ## Office/Work
 * Office KFAs : Delivery ( 90d OKR's) , Process Imp, Knowledge Management ( wiki , training) , Collaboration w/ Peers
 * The Importance of Having a _Business Playbook_ - Sterling Woods Group
@@ -182,38 +225,10 @@ Origins
 | blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
 
 
-## Tech Tips
-* SME : manish chokani , louis yamada
-* **org life in text files (np++)** prj.txt , todo.txt , sdmb.txt 
-* Use md format for win 11 notepad
-* thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar
-* Embrace technology, simplify life , reduce clutter
-* For tools *  know the basic path ,search for hacks and tips , master power user concepts
-* Use tv for edu purpose , phone to read blogs 
-* YT : download yt playlist , edx and udemy to view content offline , Organize yt songs and prayer playlist
-* simplenote app , evernote , rdg (instapaper)
-* **PEEP(Place for everything , everything has its own place) -> Don’t search things twice**
-* When in Doubt Minimize/Throw out
-* **use Right click of mouse**
-* **Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**
-* **Search : Ctrl K(Browser), windows cmd glass , Blog 101 titles(Search content)**
-* **Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)**
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
-* LATCH == Location/AZ/Time/Category/Hierarchy , (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
-* Email Etiquette : BUF Format : Summary First / Details in the Body/ Data Appendix , short , cut to the chase , use headers Q FYI Req
-* gmail/outlook Master message search , Common Replies (canned response) , quick text , filter low priority msg
-* Remember the axiom: "good coders code, great coders reuse."
-* Keep it Simple Stupid , Duplication is Evil , Don't Repeat Yourself (DRY) , YAGNI : You aren't gonna need it , SOLID 
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-* Visualize Data w/ Dashboard and Line graphs
-* learn shortcut keys for freq used operations
-* 80 20 tech usage , taxonomy , Org INFO LATCH , Hierarchy
-* use alerts and reminders for future tasks , rtm app , em y/e + *  and next actions , cornell notes / bujo
-* Use gcal(tickler file/reminders)
-* blogs : copy snippets to wiki , read docs offline (pdfs)
-* evernote webclipper : https://youtu.be/q* iToNm6XH4?si=Y4wSZiLbhvh6zQqq
-* Use sites <www.pricewatch.com>
-* np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+## Apple things
+* [culture code things](https://culturedcode.com/things/features/)
+* https://culturedcode.com/things/features/
+* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
 
 ## PKM
 * [common place book](https://ryanholiday.net/how*and*why*to*keep*a*commonplace*book/)
@@ -222,38 +237,15 @@ Origins
 * [30 Things bored](https://www.thegeekstuff.com/2010/03/30*things*to*do*when*you*are*bored*and*have*a*computer/)
 * [80 20 examples](https://www.thelangelfirm.com/debt*collection*defense*blog/2018/august/100*examples*of*the*80*20*rule/)
 
-## lig
-* med student notes : https://www.youtube.com/watch?v=-FaFlDKdzT8&list=LL&index=12&pp=gAQBiAQB
-* gpt digitize notes : https://www.youtube.com/watch?v=5rAh91V7ucM&list=LL&index=32&pp=gAQBiAQB
-* learn python w gpt : https://www.youtube.com/watch?v=ChoeKcjlYuI&list=LL&index=43&pp=gAQBiAQB0gcJCbIJAYcqIYzv
-* yt topics : https://www.youtube.com/watch?v=I673lP_1Rn0&list=LL&index=19&pp=gAQBiAQB
-* github issues task list : https://www.youtube.com/watch?v=SSza2dRsBok&list=LL&index=18&pp=gAQBiAQB
-* cook : https://www.youtube.com/watch?v=KWe8J2VV5WQ&list=LL&index=21&pp=gAQBiAQB0gcJCbIJAYcqIYzv
-* goals b tracy : https://www.youtube.com/watch?v=yLs47OZMvUk&list=LL&index=42&pp=gAQBiAQB
-* formula sheet : https://www.youtube.com/watch?v=5dd_0VgUvpA&list=LL&index=9&pp=gAQBiAQB
-* self learn topic : https://www.youtube.com/watch?v=d-xOE_wgIoo&list=WL&index=4&pp=gAQBiAQB
-* annotation : https://www.youtube.com/watch?v=-fSKNwQ5s4E&list=LL&index=12&pp=gAQBiAQB
-*  all books gdrive : https://www.youtube.com/watch?v=sBO8jxf4GPM&list=WL&index=23&pp=gAQBiAQB
-*  read ebooks tablet : https://www.youtube.com/watch?v=gRPa* n3MHNA&list=WL&index=22&pp=gAQBiAQB
-* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
-* search kindle : https://www.youtube.com/watch?v=q6WJwFoGhHY&list=WL&index=5&pp=gAQBiAQB
-* read book week : https://www.youtube.com/watch?v=spjOfOLm9UE&list=LL&index=7&pp=gAQBiAQB
-* take notes :https://www.youtube.com/watch?v=mQzYdYOp9jg&list=LL&index=8&pp=gAQBiAQB
-* rem what you read : https://www.youtube.com/watch?v=pmHXXXH5DmI&list=LL&index=9&pp=gAQBiAQB
 
-## Apple things
-* [culture code things](https://culturedcode.com/things/features/)
-* https://culturedcode.com/things/features/
-* [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)
-
-## kindle
-* send docs to kindle : https://www.youtube.com/watch?v=ZnE3UJVX8fs&list=WL&index=7&pp=gAQBiAQB
-* export highlights to kindle : https://www.youtube.com/watch?v=nU9Po_hrf5k&list=WL&index=4&pp=gAQBiAQB
-* kindle hl to word : https://www.youtube.com/watch?v=C2FcorU_VHk&list=WL&index=3&pp=gAQBiAQB
-* save kindle hl : https://www.youtube.com/watch?v=S9MrgLNBeJk&list=WL&index=2&pp=gAQBiAQB
-* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
-* [Export text using free pdf](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
-* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
+## Browser
+* Workspace use tabs (do Left Right cmp) , learn and use browser extension
+* Chrome : Click + for new tab , cross to close tab
+* Firefox : default search eng , add site keyword , F9 for clean reading , right click screenshot easy way
+* ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
+* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
 
 ## Google lens
 * Copy text , try phone numbers , dates , addresses 
@@ -268,18 +260,6 @@ Origins
 * copy text from book : https://www.youtube.com/watch?v=x_i7yNjCiRE&list=LL&index=6&pp=gAQBiAQB
 * copy text from image android : https://youtu.be/OxM4cL7B6hU?si=zWjsz6u39O7ikVcS
 
-## Browser
-* Workspace use tabs (do Left Right cmp) , learn and use browser extension
-* Chrome : Click + for new tab , cross to close tab
-* Firefox : default search eng , add site keyword , F9 for clean reading , right click screenshot easy way
-* ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
-* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
-* copy text from web : https://www.youtube.com/watch?v=eit7LZfWmGU&list=WL&index=9&pp=gAQBiAQB
-* copy text from image android : https://youtube.com/shorts/nR4S7j3Rtko?si=RnTHzHNihddV1Mnq
-
-
 ## Google Search
 * Ctrl + k , lifehacker.com
 * Use g adv search 
@@ -288,6 +268,7 @@ Origins
 * site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
 * [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
 * [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
+* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
 * [g search reunion](https://youtu.be/gHGDN9*oFJE?si=Ddl0Rez84DM5OYNc)
 * [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
@@ -298,11 +279,11 @@ Origins
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
-* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
 * g search tips student : https://www.youtube.com/watch?v=dxa0VBa8vqc&list=LL&index=2&pp=gAQBiAQB
+
+## Win search
 * win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 * search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
-
 
 ## ddg bangs tutorial
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
@@ -327,24 +308,25 @@ Origins
 * [ms prj tutorial](https://www.youtube.com/watch?v=BYR_S6ktoFc)
 * py projects : https://www.youtube.com/watch?v=8ext9G7xspg&list=WL&index=25&pp=gAQBiAQB
 
-## yt links
-**Links**
-* https://github.com/alegunta-git/turbo-guide/tree/master/tools
-* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
-* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
-* gdocs apa format : https://www.youtube.com/watch?v=f7WomKsmeuI&list=WL&index=15&pp=gAQBiAQB
-* ref website ms word : https://youtu.be/nBMQNQt_fU4?si=5ZgYzv4B_95ym-l4
-* adp format : https://youtu.be/decO68mL-tU?si=lXzAYilac1rXTC1j
-* Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
-* https://www.learnsanskrit.org/guide/
-* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
-* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
 
-**g drive books**
+## yt links
+**book notes**
+* **take notes** :https://www.youtube.com/watch?v=mQzYdYOp9jg&list=LL&index=8&pp=gAQBiAQB
+* rem what you read : https://www.youtube.com/watch?v=pmHXXXH5DmI&list=LL&index=9&pp=gAQBiAQB
+* read book week : https://www.youtube.com/watch?v=spjOfOLm9UE&list=LL&index=7&pp=gAQBiAQB
+* annotation : https://www.youtube.com/watch?v=-fSKNwQ5s4E&list=LL&index=12&pp=gAQBiAQB
+* self learn topic : https://www.youtube.com/watch?v=d-xOE_wgIoo&list=WL&index=4&pp=gAQBiAQB
 * [sm books](https://www.youtube.com/watch?v=AAI6*zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
 * [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
-* [IMP book notes](https://www.youtube.com/watch?v=mQzYdYOp9jg&list=WL&index=9&pp=gAQBiAQB)
 * [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
+* learn python w gpt : https://www.youtube.com/watch?v=ChoeKcjlYuI&list=LL&index=43&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* yt topics : https://www.youtube.com/watch?v=I673lP_1Rn0&list=LL&index=19&pp=gAQBiAQB
+* github issues task list : https://www.youtube.com/watch?v=SSza2dRsBok&list=LL&index=18&pp=gAQBiAQB
+* med student notes : https://www.youtube.com/watch?v=-FaFlDKdzT8&list=LL&index=12&pp=gAQBiAQB
+* gpt digitize notes : https://www.youtube.com/watch?v=5rAh91V7ucM&list=LL&index=32&pp=gAQBiAQB
+* goals b tracy : https://www.youtube.com/watch?v=yLs47OZMvUk&list=LL&index=42&pp=gAQBiAQB
+* formula sheet : https://www.youtube.com/watch?v=5dd_0VgUvpA&list=LL&index=9&pp=gAQBiAQB
+
 
 **upsc prep**
 * [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
@@ -357,6 +339,8 @@ Origins
 * [yt Niveditha](https://www.youtube.com/@nivedithashetty_upsc/videos)
 * [yt LBSNAA trg](https://youtu.be/3SiRw-rEGIE?si=I7m2HxZTyVEysyN4)
 * tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
+* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+*  read ebooks tablet : https://www.youtube.com/watch?v=gRPa* n3MHNA&list=WL&index=22&pp=gAQBiAQB
 
 **yt note taking**
 * Notetaking : Mindmap , outline 
@@ -390,7 +374,17 @@ Study Skills
 * [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
 * yt pl chet : https://www.youtube.com/@ChetChat101/playlists
 * [LBCC Study skills](https://www.youtube.com/watch?v=QLjip0wygAI)
-* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+
+## kindle
+* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
+* search kindle : https://www.youtube.com/watch?v=q6WJwFoGhHY&list=WL&index=5&pp=gAQBiAQB
+* send docs to kindle : https://www.youtube.com/watch?v=ZnE3UJVX8fs&list=WL&index=7&pp=gAQBiAQB
+* export highlights to kindle : https://www.youtube.com/watch?v=nU9Po_hrf5k&list=WL&index=4&pp=gAQBiAQB
+* kindle hl to word : https://www.youtube.com/watch?v=C2FcorU_VHk&list=WL&index=3&pp=gAQBiAQB
+* save kindle hl : https://www.youtube.com/watch?v=S9MrgLNBeJk&list=WL&index=2&pp=gAQBiAQB
+* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+* [Export text using free pdf](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
 * [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
 * [How to buy cheap BOOKS in India?📚[Best websites to buy books online💻] Wisewithgrace✨ - YouTube](https://www.youtube.com/watch?v=XcoTM9WKltg&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
 * [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
@@ -406,8 +400,8 @@ Study Skills
 * [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
 
 
-
-
+## lig mv this
+* cook : https://www.youtube.com/watch?v=KWe8J2VV5WQ&list=LL&index=21&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 
 
 
