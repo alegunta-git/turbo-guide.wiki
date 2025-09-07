@@ -36,7 +36,17 @@ Origins
 * Dont boil ocean , make reading list for quarter 
 * Track weekly reading , Take notes and schedule revision session
 * Book Reading : **Mark Imp Page , Write Index , Summarize - imp facts and formulae , Notes - brief index**
-
+* **Book reading should be like eating ALA CARTE Be selective (ala carte vs Full course meal)** , 
+* _School reading as per syllabus , cram info to get marks_
+* **Real world reading – for awareness/information , Focus on key takeaways** ,
+* NOT checking out every item ,be choosy and selective wrt reading , Choose Books You Can Use Instantly 
+* Read for Ideas(20%, NOT e2e)  THIS IS NOT SCHOOL Reading, 
+* Round 1 reading : skim table of contents , headings , para , id number of pages , how many per week, note key chapters 80/20 
+* Round 2 reading : review Qs , read summary end of chapter , Highlight Imp Points & make notes 
+* Round 3 Reading : ONLY Read highlighted items ,No Need to scan the full book , DONT READ FULL BOOK(**refer to indexed pages**)
+* prepare notes for reference , apply concepts on the job
+* For books on excel data analysis  : Read only core sections relevant for your job , master it , 
+* **Defer Complex topics reading to next round , DONT try to cram every concept in 1 reading**
 
 
 **Annotate book**
