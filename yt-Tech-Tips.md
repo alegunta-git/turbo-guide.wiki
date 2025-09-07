@@ -48,6 +48,13 @@ Origins
 * For books on excel data analysis  : Read only core sections relevant for your job , master it , 
 * **Defer Complex topics reading to next round , DONT try to cram every concept in 1 reading**
 
+**Speed Reading**
+* Myth : Read sequentially , dont read Word2w (sentence,para) ,accelerate auto race , peripheral vision ,break bus stop 
+* Dont consider All parts equal value(Fast fwd ,ignore filler material) ,see book as mine full of ore(!gold) , 
+* Quick pre-read(Front,back,toc,dia) , SQ3R , Skimming ,Scanning , 1/4 margin , eye span , focus keywords , what is the  purpose of reading
+* Read key chapter(get core ideas) , look keywords(50% not imp) ,take breaks(timer 30m) ,dog ear imp page(250 bk - 25p )
+* underline/circle/margin notes/highlight , transfer keynotes to front of book when finished ,
+* re-read dog-eared pages , draw mind map
 
 **Annotate book**
 * Circle unknown words and look up the definitions.
@@ -62,6 +69,29 @@ Origins
 * Color code your notes. Use different colors for definitions, questions, thoughts, etc.
 * Give each chapter a title, even if it already has one. Title = Main idea
 
+## Lessons Learned from Scrubbing books
+* PP : accumulated lot of books and paper xerox copies 
+* Difference between knowledge vs understanding , Study for information 
+* Too Much information leading to scatter brained functionality
+* DONT STORE too many  BOOKS at Home , Home != LIBRARY
+* why : (a) store books as ref for later revision (!happen) (b)print xerox docs and we don’t review docs (c) IDNK syndrome
+* corrective action : scrub books 4 months , donated 7 bags , scan docs , pdf upload gd , min paper clutter
+* Benefits of  decluttering : Cleared old files in BR2 , NOW accessing key files is super easy
+
+## Ineffective Reading Habits
+**Pain Points**
+* boil ocean wrt reading , ONLY Reading familiar topics(SH) , same books again and again
+* Did not maintain revision notes/Cheat Sheet ,Not applying concepts
+* Not exploring LIG Skills , cooking , ifb dish washing 
+
+**How to fix**
+* Stop goals books per day/week , discontinue tracking reading list , Quit reading More Books 
+* Identify key themes per quarter , read limited set of books , Apply concepts / revise key items
+* List top 20 categories we are interested in , Map reading list to reading roadmap to CRF areas
+* Only Read 2*3 books for each category , 2 many book spoil the broth 
+* Backlog : MUST/Reference/Information 
+* On pc , retain minimal set , NOT 10+GB data , Organize reading stuff on g Drive 
+* Reduce news paper inventory * if not read for 2 weeks , give it up
 
 ## Writing
 * Email Etiquette : BUF Format : Summary First / Details in the Body/ Data Appendix , short , cut to the chase , use headers Q FYI Req
