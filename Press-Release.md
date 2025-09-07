@@ -5,6 +5,9 @@
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Google Blogs : https://blog.google/intl/en-in/
 
+## YT TH Analysis
+* link : https://www.youtube.com/watch?v=qhhgmvu8wGA&list=WL&index=2&pp=gAQBiAQB
+
 ## Amazon FAQ
 * Amazon Whitepapers : https://aws.amazon.com/whitepapers/
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
