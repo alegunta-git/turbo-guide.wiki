@@ -39,6 +39,20 @@ Origins
 
 
 
+**Annotate book**
+* Circle unknown words and look up the definitions.
+* Put question marks next to areas of uncertainty or parts that are unclear.
+* Put a star next to any text that you think is important.
+* Put an exclamation point next to key turning points or something you want to come back to.
+* Circle or mark any character names the first time they are introduced.
+* Keep a running list of characters and their traits.
+* Write your notes somewhere accessible: a) in book; b) on sticky notes; c) in separate notebook.
+* Paraphrase each chapter right after you read it. Write only a few sentences.
+* Write down questions as they arise. No question is too small!
+* Color code your notes. Use different colors for definitions, questions, thoughts, etc.
+* Give each chapter a title, even if it already has one. Title = Main idea
+
+
 ## Writing
 * Email Etiquette : BUF Format : Summary First / Details in the Body/ Data Appendix , short , cut to the chase , use headers Q FYI Req
 **Writing for Business Readers**
