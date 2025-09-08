@@ -1,8 +1,12 @@
 ## Wiki
 * pm qs ; edit 11 pages cp to main page
 
+## H 
+* Q3 Doc endo : S test , Old report  , Book appt
+* Doc dentist : Fup crown , fup for dental implant
+
 ## Backlog
-* st doc vst
+
 * travel : pack , ticket , booking
 * dmart clothes box 
 * mbl chng plan
@@ -27,3 +31,10 @@
 * Pmo resource tracker API TP C
 * Investment tracker API TP C 
 * P api docs 1 2 3 
+
+## Hyd
+* elecn : Wiring , switch , bulb , mbl charger 
+
+## Vjw
+* clothes : 4 pending ,  3k gift 
+
