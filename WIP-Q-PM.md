@@ -106,7 +106,8 @@
 * fyou are asked to deliver the project in months Can you accelerate the developmen
 * and deliver it in months? What will be your approach?
 * 1ow internal and external project risk is managed (quantitatively if possible
-* :ommunication Management with Stakeholders and Team Members / Status Reporting
+
+## C0mmunication Management with Stakeholders and Team Members / Status Reporting
 * Ne are very siloed, can you explain how you operate interdepartmentally ?
 * Who is a stakeholder?
 * Explain how you operate interdepartmentally
@@ -158,7 +159,8 @@
 * lteration which you are working now How do you react to your customer?
 * lou are starting a new project, yhich includes offshore /onsite development How do you
 * manage communications?
-* SDLC:
+
+## SDLC
 * low would you solve the following technical problem? (Describe a typical scenario that coulc
 * occur in the new position)
 * stabilized now Due to budget issues, customer is not going to give you work for another months
@@ -172,7 +174,8 @@
 * What's your managerial style like?
 * Have you ever hired employees; and, if so, have they lived up to your expectations?
 * What type of performance problems have you encountered in people who report to you, and how did you motivate them to improve?
-* Estimation/Change Request:
+
+## Estimation/Change Request:
 * What are function points?
 * Can you explain steps in function points?
 * What is the FP per day in your current company?
