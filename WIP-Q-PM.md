@@ -100,39 +100,17 @@
 * Describe how you motivate and manage a matrixed team --where the people on your team do not work for you Since this is often the mode, they must be able to do it
 * You are following Waterfall as your development methodology and you have estimated X days for design phase Your customer is not ready to accept this How do you convince your customer to have X number of days for design phase?
 * You have to sell agile practices (XP/Scrum) to your organization Your management is very reluctant to change , you are sure that if you do not change to agile , it will be very tough to survive what will be your approach
-* Hew do you set and manage expectations (with customers, your managers and your team)?
-* There was à situation where more than-one-way to accomplish the same task Your onsite tech
-* lead and offshore tech lead has different opinions about doing this this and the feelings were very
-* has
-* strong Both are very important to you How do you react to this?
-* Describe a time when you had to give bad news on a project toa customer There are a lot more
-* approaches to this than you would think, and answers can be insightful
-* My1 favorite questions are the "Tell me about a time when" questions Make sure you have
-* stories about projects you participated in cr managed Especīally share stories of those that had
-* a difficulty to overcome (eg: budget or time constraint blown) and how the difficulty was
-* managed in order to bring the project to a successful conclusion, or how the project was closed
-* e
-* down before damaging the stakeholders
-* Your application is in testing for the last weeks and you are supposed to deliver the application
-* in
-* to
-* t the EOD Your testing team has found a major flaw in your application in the afternoon You
-* annot miss the deadline and your developers cannot fix the bug in couple of hours How do you
-* handle this situation?
-* You have a resource that who is not happy with his job and complains all the time You have
-* a
-* noticed that because of that the team morale is getting spoiled How do you handle that
-* resource?
-* 'our team is in between iteration Your customer wants few more items to be delivered in that
-* lteration which you are working now How do you react to your customer?
-* lou are starting a new project, yhich includes offshore /onsite development How do you
-* manage communications?
+* How do you set and manage expectations (with customers, your managers and your team)?
+* There was à situation where more than-one-way to accomplish the same task Your onsite tech lead and offshore tech lead has different opinions about doing this this and the feelings were very strong Both are very important to you How do you react to this?
+* Describe a **time when you had to give bad news on a project to a customer There are a lot more approaches to this than** you would think, and answers can be insightful
+* My favorite questions are the **"Tell me about a time when"** questions Make sure you have stories about projects you participated in or managed Especīally share stories of those that had a difficulty to overcome (eg: budget or time constraint blown) and how the difficulty was managed in order to bring the project to a successful conclusion, or how the project was closed down before damaging the stakeholders
+* Your application is in testing for the last weeks and you are supposed to deliver the application at the EOD Your testing team has found a major flaw in your application in the afternoon You cannot miss the deadline and your developers cannot fix the bug in couple of hours How do you handle this situation?
+* You have a resource that who is not happy with his job and complains all the time You have noticed that because of that the team morale is getting spoiled How do you handle that resource?
+* your team is in between iteration Your customer wants few more items to be delivered in that iteration which you are working now How do you react to your customer?
+* you are starting a new project, yhich includes offshore /onsite development How do you manage communications?
 
 ## SDLC
-* low would you solve the following technical problem? (Describe a typical scenario that coulc
-* occur in the new position)
-* stabilized now Due to budget issues, customer is not going to give you work for another months
-* How do you motivate the resources?
+* how would you solve the following technical problem? (Describe a typical scenario that could occur in the new position) stabilized now Due to budget issues, customer is not going to give you work for another months  How do you motivate the resources?
 * How do you manage difficult people/problem employees?
 * How do you build your teams morale?
 * What is team building? What are the stages in team building? Do you consider it as an important thing? Why?
@@ -146,8 +124,7 @@
 ## Estimation/Change Request:
 * What are function points?
 * Can you explain steps in function points?
-* What is the FP per day in your current company?
-* o Twist :- What is your company's productivity factor?
+* What is the FP per day in your current company? twist :- What is your company's productivity factor?
 * Do you know Use Case points?
 * How do you estimate maintenance project and change requests?
 * How do you handle change request?
@@ -157,33 +134,30 @@
 * What is the difference between EO and EQ? What is FTR?
 * You are estimating using Function point analysis for a distributed n-tier application How do you factor the complexity for distributed n-tier application? Does FP Provides support for it?
 * You are getting Adjusted Function point count How do you convert it into Effort?
-* What do you do when a project is initiated and given to you and you have a gut feeling the scope is too large for the budget and the timeline?
+* **What do you do when a project is initiated and given to you and you have a gut feeling the scope is too large for the budget and the timeline**?
 * How do you perform Function Point Analysis?
-* How 'scope management' is done, when the project has not been scoped properly - this is not scope creep I am talking about, merely the fact that the user, client and management learns what they really want as the project progresses nine times out of ten - incidentally, glib answers
-* like 'We use RAD, spiral models, prototypes only indicate that the candidate knows of such things, and not that they know how to use them,
-* How do you verify that the requirements identified for a project are actually included in the final
-* delivenyto the users?
+* **How 'scope management' is done, when the project has not been scoped properly **- this is not scope creep I am talking about, merely the fact that the user, client and management learns what they really want as the project progresses nine times out of ten - incidentally, glib answers
+like 'We use RAD, spiral models, prototypes only indicate that the candidate knows of such things, and not that they know how to use them,
+* How do you verify that the requirements identified for a project are actually included in the final delivery to the users?
 * How do you verify that the requirements are correct and that they reflect what the users want?
-* What is black box testing and White box t testing?
-* What's t the difer ence between Unit testing, Assembly testing and Regression testing?
+* What is black box testing and White box testing?
+* What's  the difference between Unit testing, Assembly testing and Regression testing?
 * What is V model in testing?
 * How do you start a project?
 * How did you do resource allocations2
 * How will you do code reviews?
 * What kind of release management practices do you follow?
 * In your opinion, why do software projects fail?
-* nteraction with Senior Management:
-* How does he senior management review your project's progress?
-* How do you track the technical activities in your project? How is the status of the project
-* is
-* communicated to the team?
-* Nhat actions are required for successful executive sponsorship of a project?
-* How does the interface between line management and the Project work- Can the PM negotiate
-* with Middle and Senior resource managers when interests conflict,
-* 'eople Management / Team Building / Morale
-* What do you do do when a team member does not complete his/her assignment and has gone to
-* another project?
-* Hlow do you handle non-productive team members?
+
+## Interaction with Senior Management:
+* How does the senior management review your project's progress?
+* How do you track the technical activities in your project? How is the status of the project communicated to the team?
+* What actions are required for successful executive sponsorship of a project?
+* How does the interface between line management and the Project work- Can the PM negotiate with Middle and Senior resource managers when interests conflict,
+
+## People Management / Team Building / Morale
+* What do you do do when a team member does not complete his/her assignment and has gone to another project?
+* How do you handle non-productive team members?
 * low do you motivate team members who are burned out, or bored
 * 1ow do you handle team members who come to you with their personal problems:
 * How do you handle disruptive team members?
@@ -191,8 +165,7 @@
 * 1ow do you motivate team members who are burned out or bored?
 * How do you motivate people?
 * How do you handle team members who come to you with their personal problems?
-* ell me how you would react to a situation where there was more than one way to accomplist
-* he same task, and there were very strong feelings by others on each position
+* tell me how you would react to a situation where there was more than one way to accomplish the  same task, and there were very strong feelings by others on each position
 * (our team is into the th Iteration of teration project It's been really hectic for the team for the
 * ast couple of months as this project is very important for your customer and to your compan
 * You have started noticing that some of your key resources are getting burnt out How do you
