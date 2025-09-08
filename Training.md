@@ -6,6 +6,16 @@
 * [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
 * [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
 
+## Amazon FAQ
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* [Working Backwards](https://www.allthingsdistributed.com/2006/11/working_backwards.html)
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
 ## YT links
 * https://www.youtube.com/@ByteByteGo/videos
 * [yt html css](https://www.youtube.com/watch?v=QMnv3QrjZoU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
