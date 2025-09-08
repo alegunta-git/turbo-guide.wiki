@@ -1,17 +1,12 @@
-## Wiki
-* pm qs ; edit 11 pages cp to main page
-
 ## H 
 * Q3 Doc endo : S test , Old report  , Book appt
 * Doc dentist : Fup crown , fup for dental implant
 
 ## Backlog
-
 * travel : pack , ticket , booking
 * dmart clothes box 
 * mbl chng plan
 * call kohli : ask status , fix next steps 
-* chk fd cpn
 
 
 ## Ideas
