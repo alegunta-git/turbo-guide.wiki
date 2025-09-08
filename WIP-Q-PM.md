@@ -6,10 +6,10 @@
 * What are the main objects of a project manager?
 * What are project management tools? Mention some of them?
 * What are the main attributes to be possessed by a project manager?
-* How must the project manager _react under pressured projects_?
+* How must the project manager react under pressured projects?
 * Who should lead projects?
 * Who should be accountable for the project's outcome?
-* What was the **budget** for the latgest project you have managed?
+* What was the **budget** for the largest project you have managed?
 * What is the project management structure in your project? Is a PL assigned to the project?
 * How do you know that a particular individual is the project leader (or) how do you know that you are the Project Leader?
 * What and where are the policy statements for software project planning?
@@ -17,10 +17,9 @@
 * How do you know what you need to deliver or do in your project?
 * How do you create the Software Project Management Plan (SPMP)?
 * What training have you undergone in project planning?
-* Can you describe this position to me in detail, why you believe you are qualified for this position,
-* and why you are interested in it?
+* Can you describe this position to me in detail, why you believe you are qualified for this position, and why you are interested in it?
 * Can you describe this company to me as if I were an investor?
-* What would be the key artifacts needed in .a project?
+* What would be the key artifacts needed in a project?
 * What qualifications are required to be an effective project manager?
 * What is the difference between a project plan and a project schedule?
 * What do you include in a project schedule?
@@ -28,35 +27,25 @@
 * How do you track risks? Tell me about the risks that your last project had
 * What is the difference between a risk and an issue?
 * How do you define quality in project management?
-* What would you say if a team member asks why project management is needed? Why do we
-* have to do all this documentation ahead of the real work?
+* What would you say if a team member asks why project management is needed? Why do we have to do all this documentation ahead of the real work?
 * What have you learned in obtaining your PMP that you are using in real-life projects?
-* What do You do if a team niember presents a work product that you know for a fact is flawed or
-* incomplete, but the teamn member insists it is completed and sound?
-* What would you do if a manager whose resources you are using keeps saying that all the
-* documentation required by the project is getting in the way of actual progress?
-* in1
+* What do You do if a team member presents a work product that you know for a fact is flawed or incomplete, but the teamn member insists it is completed and sound?
+* What would you do if a manager whose resources you are using keeps saying that all the documentation required by the project is getting in the way of actual progress?
 * How would you go about organizing a project that had enterprise wide implications?
-* What is your approach to managing projects and how does it vary based on the size and
-* it
-* How do you ensure that your project plan is available for others to see? Where will you find the
-* complexity or the project?
-* plans of other projects executed (in the past or currently) in the center?
+* What is your approach to managing projects and how does it vary based on the size and complexity or the project?
+* How do you ensure that your project plan is available for others to see? Where will you find the plans of other projects executed (in the past or currently) in the center?
 * How did you choose the appropriate lifecycle for your project?
 * What are the documents that you will refer to create the plan?
-* How do you estimate the effort for your project? Where is the estimation procedure
-* documented?
+* How do you estimate the effort for your project? Where is the estimation procedure documented?
 * What procedures do you follow to arrive at the project schedule?
 * Where and how are the risks associated with your project identified and documented?
 * When you come in to the office, how do you know what you have to do during the day?
-* How do the audits cover planning açtivities?
-* How do you track the size or changes to to size of the work products in your project?
+* **How do the audits cover planning activities?**
+* **How do you track the size or changes to to size of the work products in your project?**
 * When do revise your project plan? When do you know you have to revise your project plan?
 * Where is the plan revision frequency documented?
-* How do you ensure that you and all the other team members in your project have the required
-* technical skills to execute the project?
-* If you are teaching the ropes to a new Project Manager, what would you say are the most
-* important things he needs to look for?
+* How do you ensure that you and all the other team members in your project have the required technical skills to execute the project?
+* If you are teaching the ropes to a new Project Manager, what would you say are the most important things he needs to look for?
 * Are risk constant through out the project?
 * Can you explain different software development life cycles?
 * What is triple constraint triangle in project management?
@@ -71,67 +60,46 @@
 * What are the three constraints on a project?
 * What are the five control components of a project?
 * Name five signs that indicate your project may fail
-* What are the practices you follow for project close out? Assume you are into a product
-* customization for a customer and the application has gone live How do you close this project?
+* What are the practices you follow for project close out? Assume you are into a product customization for a customer and the application has gone live How do you close this project?
 * What is a "project milestone"?
 * What is "project float"
 * What is project charter? What are the elements in a project charter,
 * Which document will you refere for future decisions?
-* How willyou define scope?
+* How will you define scope?
 * What is the output of scope definition process?
 * What is quality management?
 * Do you inspect or plan for quality ?
 * What is EVM? how will you use it in managing projects?
-* e project? and what is program?
-* is
-* What
+* what is a project? and what is program?
 * What are project selection methods7
-* Which tool would you uSe to define manage and control projects?
+* Which tool would you use to define manage and control projects?
 * What is risk risk management and how will you plan risk response
 * what are outputs of of project closure?
-* are
-* 1ow many projects you handled in the ast? Deadines met? On time/ within budget? Obstacles
-* you had to overcome?
-* Do you understand milestones, interdlependencies? Resource allocation?
+* **How many projects you handled in the past? Deadlines met? On time/ within budget? Obstacles you had to overcome?**
+* **Do you understand milestones, interdependencies? Resource allocation?**
 * Do you know what Project Software the new company uses and is there training for it?
 * What is project management?
-* can you explain project life cycle?
-* Twist :- How many phases are there in software project?
-* Nhat is the software you have used for project management?
-* What are the metrics followed in project management?
-* ○ wist: - What metrics will you look at in order to see the project is moving successfully?
-* ou are going to be the project manager for a web-based application, which is targeted toward=
-* nsurance Your gut feeling is that it would take resources and moniths to deliver this applicatior
-* What kind of resources you will hire for this project?
-* fyou are asked to deliver the project in months Can you accelerate the developmen
-* and deliver it in months? What will be your approach?
-* 1ow internal and external project risk is managed (quantitatively if possible
+* can you explain project life cycle? Twist :- How many phases are there in software project?
+* what is the software you have used for project management?
+* **What are the metrics followed in project management? twist: - What metrics will you look at in order to see the project is moving successfully?**
+* you are going to be the project manager for a web-based application, which is targeted towards insurance Your gut feeling is that it would take resources and months to deliver this application
+ * What kind of resources you will hire for this project?
+ * if you are asked to deliver the project in months Can you accelerate the development and deliver it in months? What will be your approach?
+* how internal and external project risk is managed (quantitatively if possible)
 
-## C0mmunication Management with Stakeholders and Team Members / Status Reporting
-* Ne are very siloed, can you explain how you operate interdepartmentally ?
+## Communication Management with Stakeholders and Team Members / Status Reporting
+* We are very siloed, can you explain how you operate interdepartmentally ?
 * Who is a stakeholder?
 * Explain how you operate interdepartmentally
-* How do you report the status of your project?
+* **How do you report the status of your project?**
 * How are team members kept informed about the current status of the project?
-* ell me about your verbal and written communication ability How well do you represent
-* yourself to others? what makes you think so?
-* As you begin your assignment as a project manager, you quickly realise that the corporate
-* sponsor for the project no longer supports the project What will you do?
-* no
-* How stakeholder expectation is managed?
-* What needs to be reported to stakeholders, when and how the data is collected - 1 normally
-* focus on financial management techniques here - does the PM know how to use the GL, does
-* <fe PM understand signing powers, how is overtime managed and used, etc
-* Describe how you motivate and manage a matrixed team --where the people on your team do
-* not work for you Since this is often the mode, they must be able to do it
-* You are following Waterfall as your development methodology and you have estimated X days
-* for design phase Your customer is not ready to accept this How do you convince your customer
-* to have X number of days for design phase?
-* You have to sell agile practices (XP/Scrum) to your organization Your management is very
-* change toagile, it wll be very tough to
-* will be your are sure approach? that if you do not
-* reluctant to change You
-* survive What
+* Tell me about your verbal and written communication ability How well do you represent yourself to others? what makes you think so?
+* As you begin your assignment as a project manager, you quickly realise that the corporate sponsor for the project no longer supports the project What will you do?
+* **How stakeholder expectation is managed?**
+* What needs to be reported to stakeholders, when and how the data is collected - I normally focus on financial management techniques here - does the PM know how to use the GL, does the  PM understand signing powers , how is overtime managed and used, etc
+* Describe how you motivate and manage a matrixed team --where the people on your team do not work for you Since this is often the mode, they must be able to do it
+* You are following Waterfall as your development methodology and you have estimated X days for design phase Your customer is not ready to accept this How do you convince your customer to have X number of days for design phase?
+* You have to sell agile practices (XP/Scrum) to your organization Your management is very reluctant to change , you are sure that if you do not change to agile , it will be very tough to survive what will be your approach
 * Hew do you set and manage expectations (with customers, your managers and your team)?
 * There was à situation where more than-one-way to accomplish the same task Your onsite tech
 * lead and offshore tech lead has different opinions about doing this this and the feelings were very
