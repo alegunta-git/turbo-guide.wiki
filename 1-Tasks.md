@@ -33,3 +33,11 @@
 ## Vjw
 * clothes : 4 pending ,  3k gift 
 
+## Tickler
+
+
+### Health
+* June : 4 leg cramp , 8 gas , 12 loo 3x  , 18 headache 
+
+### Events
+* June 14 team outing 
