@@ -2,6 +2,7 @@ Welcome to the turbo-guide wiki!
 ## gpt
 * https://chatgpt.com/
 * https://www.perplexity.ai/
+* https://github.com/alegunta-git/turbo-guide
 
 ## Checkout
 - [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
