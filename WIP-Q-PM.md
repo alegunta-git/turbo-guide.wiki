@@ -221,91 +221,72 @@ like 'We use RAD, spiral models, prototypes only indicate that the candidate kno
 * how does delegation work - you don't want a PM that does technical work(domain specific work) - the PM should manage the project (not always practical but it sounds nice anyway).
 * Tell me of an accomplishment you are particularly proud of and what it entailed
 * how are your soft skills? Can you "sell" the project to a team?
-* Companies have historically looked at technical skills, but more and more business managers are realizing that not not have "people" skills tend to cripple projects
-* Tell me about yourself (To avoid rambling or becoming flustered, plan your answer
+* Companies have historically looked at technical skills, but more and more business managers are realizing that not have "people" skills tend to cripple projects
+* Tell me about yourself (To avoid rambling or becoming flustered, plan your answer)
 * What are your strengths? (Make an exhaustive list and review it exhaustively before the Interview)
 * What are your weaknesses? (What you say here can and will be used against you
 * How would your current (or last) boss describe you?
 * what were your boss's responsibilities? (interviewers sometimes ask this question to prevent you from having the chance to claim that you you did your boss's job Be ready for itl)
-* What's your opinion of them? ( Never criticize your past or present boss in an interview It just makes you look badl)
-* how would your co-workers or subordinates describe you professionally?* (Remember, now is
-* not the time for modestyl Brag a litle bit)
-* Hot do you react to criticism? (You try to learn from it, of coursel)
+* What's your opinion of them? ( Never criticize your past or present boss in an interview It just makes you look bad)
+* how would your co-workers or subordinates describe you professionally?* (Remember, now is not the time for modesty Brag a little bit)
+* how  do you react to criticism? (You try to learn from it, of coursel)
 * Describe a conflict or disagreement at work in which you were involved How was it resolved
-* What are two of the biggest problems you've encountered at your job and how díd you
-* of
-* overcomethem
+* What are two of the biggest problems you've encountered at your job and how díd you overcome them
 * Describe the type of manager you prefer
 * What are your team-player qualities? Give examples
-* You may also be presented with a couple of case studies For instance, 'What if a key employee
-* falls sick at a critical time of project delivery?" and etc
-* Nhat are your greatest strengths and weaknesses in the Project Management areas of
-* In what knowledge? percentage or ratioi must a project manager possessed possess b¥r project technical manager? and
-* managerial skills?
-* Explain the managerial features that must be
-* Mention some the steps to be taken byf project manager to reduce stress in the project and
-* of
-* among
+* You may also be presented with a couple of case studies For instance, 'What if a key employee falls sick at a critical time of project delivery?" and etc
+* What are your greatest strengths and weaknesses in the Project Management areas of knowledge
+* In what percentage or ratio must a project manager possessed possess technical and managerial skills?
+* Explain the managerial features that must be possessed by project manager
+* Mention some the steps to be taken by project manager to reduce stress in the project
 
 ## PM Career:
-* Whydo you want to work for us?
-* Nhy do you want to leave your present employer?
+* Why do you want to work for us?
+* Why do you want to leave your present employer?
 * Why should we hire you over the other finalists?
-* Nhat qualities or talents would you bring to the job?
-* Tellme about your accomplishments
-* What is your most important contribution to your last (or current) employerk
-* 1ow do you perform under deadline pressure? Give me an anc example
+* What qualities or talents would you bring to the job?
+* Tell me about your accomplishments
+* What is your most important contribution to your last (or current) employer
+* 1ow do you perform under deadline pressure? Give me an  example
 * What are your career goals? How do you see this job affecting your goals?
 * What was your role in your last project?
-* Consider that you are in a diverse environment, out of your comfort zone How would you rate
-* your situational leadership style?
+* Consider that you are in a diverse environment, out of your comfort zone How would you rate your situational leadership style?
 * Give me an example of your leadership involvement where teamwork played an important role
 * Tel me about a situation where your loyalty was challenged What did you do? Why?
 * In what types of situations is it best to abandon loyalty to your manager?
-* lp oday's business environment, when is loyalty to your manager particularly important?
-* Give me an example of a stressful situation you have been in How well did you handle it? lf you
-* had to do it over again, would ou do it different ly? How do you deal with stress, pressure, and
-* unreasonable demands?
+* in today's business environment, when is loyalty to your manager particularly important?
+* Give me an example of a stressful situation you have been in How well did you handle it? lf you had to do it over again, would you do it differently? How do you deal with stress, pressure, and unreasonable demands?
 * Tell me about a tough decision you had to make?
-* n this field (the field you are interviewing for), what are three critically important things you
-* must do well as a project manager in order for the project to succeed?
-* 'onsider that you are in a diverse environment, out of your comfort zone How would you rate
-* your situational leadership style? Give me examples
-* Conflict Management / Change Management
+* **in this field (the field you are interviewing for), what are three critically important things you must do well as a project manager in order for the project to succeed?**
+* consider that you are in a diverse environment, out of your comfort zone How would you rate your situational leadership style? Give me examples
+
+## Conflict Management / Change Management
 * How do you manage change?
 * 1ow do you manage conflict in in the project team?
 * How do you deal with a difficult team member?
-* 5ive me an example of a win-win situation you have negotiated
-* What are two common but major obstacles for a project like this? What would you do in the
-* ace of these obstacles to keep your team on schedule?
-* hink of a major crisis you've faced at work and explain how you handled it
-* ive me an example of a risk that you took at your job (past or present) and how it turned ou
-* ou have people in your team who do not meet there deadlines or do not perform what are the
-* actions you will take?
-* wist.:- Two of your resources have conflicts between them how would you sort it out?
-* O
-* Your project team Joes not have hierarchy You have couple of good techies in your project that
-* not
-* nas same skils and experience There is a conflict between two of them Both are good
-* echnically and very important to the project How do you handle conflict between them:
-* low.organizational change is managed (involving the stakeholders that willexperience change
-* in thefr lives as a result of the project),
-* Behavioral / Soft Skills:
+* give me an example of a win-win situation you have negotiated
+* What are two common but major obstacles for a project like this? What would you do in the face of these obstacles to keep your team on schedule?
+* Think of a major crisis you've faced at work and explain how you handled it
+* give me an example of a risk that you took at your job (past or present) and how it turned out
+* you have people in your team who do not meet there deadlines or do not perform what are the actions you will take? Twist Two of your resources have conflicts between them how would you sort it out?
+* Your project team Joes not have hierarchy You have couple of good techies in your project that has same skills and experience There is a conflict between two of them Both are good technically and very important to the project How do you handle conflict between them:
+* How organizational change is managed (involving the stakeholders that will experience change in their lives as a result of the project),
+
+## Behavioral / Soft Skills:
 * How did you get your last project?
 * What were your specific responsibilities?
-* Nhat did you ike about the proiect and dislike about the project?
-* What did you learn from the project?
-* ell me about a time when you ran into any dificult situations How did you handle them?
-* Telme about the types of interaction you had with other employees
-* tow does your day normal look tke? What are some of challenges you face on a daily basis
+* What did you like about the project and dislike about the project?
+* **What did you learn from the project?**
+* **Tell me about a time when you ran into any difficult situations How did you handle them?**
+* Tell me about the types of interaction you had with other employees
+* how does your day normal look like? What are some of challenges you face on a daily basis
 * What makes you exciting about Project management?
-* Why: should we hire you as a Project manager?
-* How do noA handle pressure and stress?
-* tave you done performance appraisals before? If yes, how do you appraise people? How de
-* you estimate? What kind of estimation practices do you follow?
-* Nhat did you learn from your first job (like flipping burgers at McD's)? The idea here is to see i
-* hey can glean useful information out of simple situations, can they reflect and learn from an
-* ituation I think this form of continuous learning is key for PM
+* Why should we hire you as a Project manager?
+* How do you handle pressure and stress?
+* have you done performance appraisals before? If yes, how do you appraise people? How do you estimate? What kind of estimation practices do you follow?
+* **What did you learn from your first job (like flipping burgers at McD's)? The idea here is to see if hey can glean useful information out of simple situations, can they reflect and learn from any situation I think this form of continuous learning is key for PM**
+
+## To be fixed later
 * What was the most interesting role you played in a project?
 * Why are you interested in this position?
 * Describe what you think it would be like to do this job every day
