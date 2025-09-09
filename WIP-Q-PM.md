@@ -166,107 +166,69 @@ like 'We use RAD, spiral models, prototypes only indicate that the candidate kno
 * How do you motivate people?
 * How do you handle team members who come to you with their personal problems?
 * tell me how you would react to a situation where there was more than one way to accomplish the  same task, and there were very strong feelings by others on each position
-* (our team is into the th Iteration of teration project It's been really hectic for the team for the
-* ast couple of months as this project is very important for your customer and to your compan
-* You have started noticing that some of your key resources are getting burnt out How do you
-* are
-* motivate these resources?
-* Yours is a dedicated team or a customer and it's been a dull period for you and your team You
-* re not actively involved in any development activities Your team is providing support to the
-* application, which you have delivered earlier Your team is getting bored as the application
-* Your three month project is about to exceed the projected budget after the first month What
-* steps will you take to address the potential cost overrun?
-* You are at the customer's place and your application is in UAT/stabilization phase Your customer
-* comes up with a change request and says that it's minor one and he wants to see it in the next
-* a
-* release What will be your response/approach to your customer?
+* Your team is into the nth Iteration of iteration project It's been really hectic for the team for the last couple of months as this project is very important for your customer and to your company You have started noticing that some of your key resources are getting burnt out How do you motivate these resources?
+* Yours is a dedicated team or a customer and it's been a dull period for you and your team You are not actively involved in any development activities Your team is providing support to the application, which you have delivered earlier Your team is getting bored as the application
+* Your three month project is about to exceed the projected budget after the first month What steps will you take to address the potential cost overrun?
+* You are at the customer's place and your application is in UAT/stabilization phase Your customer comes up with a change request and says that it's minor one and he wants to see it in the next release What will be your response/approach to your customer?
 * What is velocity? How do you estimate your team's velocity?
 * What is earned value management? Why do you need it?
-* How do you prioritize your tasks when there isn't time to complete them all?
+* **How do you prioritize your tasks when there isn't time to complete them all?**
 * How do you stay focused when faced with a major deadline?
 * Are you able to cope with more than one job at a time?
-* Your project is beginning to exceed budget and to fall behind schedule due to almost daily üser
-* change orders and increasing conflicts in user requirements How will you add ress the user
-* issues?
-* You've encountered a delay on an early phase of your project What actions can you take to
-* codnter the delay? Which actions wllhave the most effect on the result?
-* Describe what you did in a dificult project environment to get the job done on time and on
-* budget
-* Nhat are the methods used for project estimation?
+*** Your project is beginning to exceed budget and to fall behind schedule due to almost daily üser change orders and increasing conflicts in user requirements How will you address the user issues?**
+* **You've encountered a delay on an early phase of your project What actions can you take to counter the delay? Which actions will have the most effect on the result?**
+* Describe what you did in a difficult project environment to get the job done on time and on budget
+* what are the methods used for project estimation?
 * What methods have you used for estimation?
 * How would you start a project?
-* If you were to deliver a project to a customer, and timely delivery depended upon a sub-
-* Supplier, how would you manage the supplier? What contractual agreements would you put in
-* place?
+* If you were to deliver a project to a customer, and timely delivery depended upon a sub-Supplier, how would you manage the supplier? What contractual agreements would you put in  place?
 * Is spending in-IT projects constant through out the project?
-* Your customer is asking for an estimate You do not have time do FP But you do not want to give
-* a ballpark estimate What kind of estimation will you give?
-* Your company is expert in providing solutions for a particular domain You are appointed as a
-* project manager for a new project You have to do Risk management What will be your
-* approach?
-* Your customer wants bug to be delivered at EOD You have got the BUG/CR information in the
-* a
-* morning It will not be possible to develop, completely regress this issue and deliver it at EOD
-* How do you approach this issue?
-* For some reason you've encountered a delay on an early phase of your project What actions can
-* you take to counter the delay?
-* Quality Process / Process Improvement:
+* Your customer is asking for an estimate You do not have time do FP But you do not want to give a ballpark estimate What kind of estimation will you give?
+* **Your company is expert in providing solutions for a particular domain You are appointed as a project manager for a new project You have to do Risk management What will be your approach?**
+* Your customer wants bug to be delivered at EOD You have got the BUG/CR information in the morning  It will not be possible to develop, completely regress this issue and deliver it at EOD How do you approach this issue?
+* For some reason you've encountered a delay on an early phase of your project What actions can you take to counter the delay?
+
+## Quality Process / Process Improvement:
 * What is CMMI?
 * What are the five levels in CMMI?
 * What is continuous and staged representation?
 * Can you explain the process areas?
-
 * What is SIX sigma?
 * What is DMAIC and DMADV?
-* Mhat are the various roles in Six Sigma implementation?
-* You are given the assignment of project manager and the team members have already been
-* identified To increase the effectiveness of vour project team, what steps will you take?
+* what are the various roles in Six Sigma implementation?
+* You are given the assignment of project manager and the team members have already been identified To increase the effectiveness of vour project team, what steps will you take?
 * What metrics would you expect to use to determine the on-going success of your project?
-* What is a fish bone diagram?
-* ○ Twist:- What is lshikawa diagram?
-* What is pareto principle?
-* ○ Twist:- What is / principle?
+* What is a fish bone diagram? Twist:- What is lshikawa diagram?
+* What is pareto principle? Twist:- What is / principle?
 * what is difference between SITP and UTP in testing?
 * How do you improve your team's efficiency?
-* ou are joining as project manager for atean, which already exists How do you gain respect and
-* loyalty of your team members?
-* Knowledge Management:
-* Nhat are the induction processes a project manager must plan for team members?
-* Vhat formal project management training have you received, where did you attend, and wha
-* have you learned from it?
-* You have been assigned as the project manager for a team comprised of ofr new employees jus
-* ut of college and "entry-level" consulting staff W hat steps can you take to insure that the
-* broject is completed against a very tight time deadline?
-* 'our team is following agile practices You have to hire a resource for your team What are all the
-* skills consider when you hire a new resource
+* ou are joining as project manager for atean, which already exists How do you gain respect and loyalty of your team members?
+
+## Knowledge Management
+* what are the induction processes a project manager must plan for team members?
+* what formal project management training have you received, where did you attend, and what have you learned from it?
+* You have been assigned as the project manager for a team comprised of of new employees just out of college and "entry-level" consulting staff What steps can you take to insure that the project is completed against a very tight time deadline?
+* your team is following agile practices You have to hire a resource for your team What are all the skills consider when you hire a new resource
 * How often is learning process important for a project manager and why?
-* Tools:
-* 1ow good are you at MS Project (or whatever tool you use)? This is almost a trick question from
-* my perspective believe that most of a PM's job is people, so if someone knows a piece of
-* oftware forwards-and-backwards, they probably don't have the people skils required to do the
-* job
-* lave you used Microsoft Project? How do you'like it?
-* How is project progress measured Anyone that tells me that the %complete calculation
-* unction in MS Project works is ignorantl! - can prove to anyone who is interested that the
-* 4algorithm faulty, and
-* Leadership / Handling Stress:
-* 1ow project team communications, stress and conflict is managed
-* low does delegation work - you don't want a PM that does technical work(domain specific
-* vork) - the PM should manage the project (not always practical but it sounds nice anyway).
-* Tell me of an accomplishment you are particularly proud of and whati 4 entailed
-* 1ow are your soft skills? Can you "sell"the project to a team?
-* ompanies have historically looked at technical skills, but more and more business managers are
-* realizing that not noti have "people" skills tend to cripple projects
-* Tell me about yourself (To avolid rambling or becoming flustered, plan your answer
-* Whar are your strengths? (Make an exhaustive list and review it exhaustively before the
-* Interview)
-* Nhat are your weaknesses? (What you say here can and willbe used against youl
+
+## Tools
+* how good are you at MS Project (or whatever tool you use)? This is almost a trick question from my perspective believe that most of a PM's job is people, so if someone knows a piece of software forwards-and-backwards, they probably don't have the people skills required to do the job
+* have you used Microsoft Project? How do you like it?
+* How is project progress measured Anyone that tells me that the %complete calculation function in MS Project works is ignorant !! I can prove to anyone who is interested that the algorithm faulty, and
+
+## Leadership / Handling Stress
+* how project team communications, stress and conflict is managed
+* how does delegation work - you don't want a PM that does technical work(domain specific work) - the PM should manage the project (not always practical but it sounds nice anyway).
+* Tell me of an accomplishment you are particularly proud of and what it entailed
+* how are your soft skills? Can you "sell" the project to a team?
+* Companies have historically looked at technical skills, but more and more business managers are realizing that not not have "people" skills tend to cripple projects
+* Tell me about yourself (To avoid rambling or becoming flustered, plan your answer
+* What are your strengths? (Make an exhaustive list and review it exhaustively before the Interview)
+* What are your weaknesses? (What you say here can and will be used against you
 * How would your current (or last) boss describe you?
-* Vhat were your boss's respohsibilities? (Iinterviewers sometimes ask this question to preven
-* you from having the chance to claim that you you did your boss's job Be ready for itl)
-* Nhat's your opinion of them? ( Never criticize your past or present boss in an interview It just
-* makes you look badl)
-* low would your co-workers or subordinates describe you professionally?* (Remember, now is
+* what were your boss's responsibilities? (interviewers sometimes ask this question to prevent you from having the chance to claim that you you did your boss's job Be ready for itl)
+* What's your opinion of them? ( Never criticize your past or present boss in an interview It just makes you look badl)
+* how would your co-workers or subordinates describe you professionally?* (Remember, now is
 * not the time for modestyl Brag a litle bit)
 * Hot do you react to criticism? (You try to learn from it, of coursel)
 * Describe a conflict or disagreement at work in which you were involved How was it resolved
@@ -284,7 +246,8 @@ like 'We use RAD, spiral models, prototypes only indicate that the candidate kno
 * Mention some the steps to be taken byf project manager to reduce stress in the project and
 * of
 * among
-* PM Career:
+
+## PM Career:
 * Whydo you want to work for us?
 * Nhy do you want to leave your present employer?
 * Why should we hire you over the other finalists?
