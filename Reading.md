@@ -8,18 +8,13 @@ Note
 * perplexity
 * dhirendra
 
-## Machine Learning
-| Book                                                                | Sep |
-|---------------------------------------------------------------------|-----|
-| Machine Learning in Action Peter Harrington 2012                    |     |
-| Machine Learning System Design Interview Alex 2023Xu                |     |
-
 
 ## Dev Interview
 | Book                 | sep | Oct |
 |----------------------|-----|-----|
 | Elements of Prog Int |     |     |
 | Coding Int Patterns  |     |     |
+| Machine Learning System Design Interview Alex 2023Xu                |     |
 
 
 
@@ -34,6 +29,7 @@ Note
 | The Hundred-Page Machine Learning Book by Andriy Burkov             |     | 4   |
 | Machine Learning for Dummies by John Paul Mueller and Luca Massaron |     | 6   |
 | Tom Mitchell Machine Learning McGraw Hill                           |     |9    |
+| Machine Learning in Action Peter Harrington 2012                    |     |     |
 
 ## Dev Interview
 | Book                  | feb | apr   | sep | Oct |
