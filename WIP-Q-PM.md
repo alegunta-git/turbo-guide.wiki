@@ -285,8 +285,6 @@ like 'We use RAD, spiral models, prototypes only indicate that the candidate kno
 * How do you handle pressure and stress?
 * have you done performance appraisals before? If yes, how do you appraise people? How do you estimate? What kind of estimation practices do you follow?
 * **What did you learn from your first job (like flipping burgers at McD's)? The idea here is to see if hey can glean useful information out of simple situations, can they reflect and learn from any situation I think this form of continuous learning is key for PM**
-
-## To be fixed later
 * What was the most interesting role you played in a project?
 * Why are you interested in this position?
 * Describe what you think it would be like to do this job every day
@@ -294,38 +292,30 @@ like 'We use RAD, spiral models, prototypes only indicate that the candidate kno
 * What have you learned from your failures?
 * What strengths did you bring to your last position?
 * Describe how those contributions impacted results?
-* What are the necessary steps to successful project management?
-* Of your previous jobs, which one did you enjoy the most? What did you like the most/least?
-* Why? What was your major accomplishment? Whatw was your biggest frustration?
-* Tellme about special projects or training you have had that would be relevant to this job
+* **What are the necessary steps to successful project management? Of your previous jobs, which one did you enjoy the most? What did you like the most/least? Why? What was your major accomplishment? Whatw was your biggest frustration?**
+* Tell me about special projects or training you have had that would be relevant to this job
 * What are some things that you would not like your job to include?
 * What are your curent work plans? Why are you thinking about leaving your present job?
 * Describe an ideal job for you
 * What would you do if if you found out that a contractor was in a conflict of interest situation?
-* a
-* If I were to contact your former employee, what would he say about your decision-making
-* abilities?
+* If I were to contact your former employee, what would he say about your decision-making abilities?
 * Describe what you did at your work place yesterday
-* Nhat qualifications are required to be an effective project manager?
-* Nhat experience have you had in project management?
-* ell us about a project in which you participated and your role in that project
-* a
-* Vhen you are assigned a project, what steps do do you take to complete the project?
-* ell us about a successful project in which you participated and how you contributed to the
-* success of that project
-* o you have people from your past cons ulting services who would provide a professiona
-* reference?
-* Nhat other similar consulting or independent contractor services have you rendered:
+* What qualifications are required to be an effective project manager?
+* What experience have you had in project management?
+* Tell us about a project in which you participated and your role in that project
+* When you are assigned a project, what steps do do you take to complete the project?
+* Tell us about a successful project in which you participated and how you contributed to the success of that project
+* Do you have people from your past consulting services who would provide a professional reference?
+* What other similar consulting or independent contractor services have you rendered:
 * Discuss how you would envision working as an independent contractor or consultant for us
 * What conflicting responsibilities will you have?
-* Nhat would be your specific goals for this new role as a consultant or independent contractor*
+* What would be your specific goals for this new role as a consultant or independent contractor*
 * wnat experience do you have that you think will be helpful?
-* This assignment will require a lot of [describe] Willthat be a problem for you
-* This assignment will require interacting with [describe the types of people] What experience de
-* you have working with such people?
+* This assignment will require a lot of [describe] Will that be a problem for you
+* This assignment will require interacting with [describe the types of people] What experience do you have working with such people?
 * What would you like to get from this new assignment ?
 * Describe a typical day at your present (or !last) job
-* Nhat do you see yourself doing five years from now?
-* Nhat are all the skills you will be looking at if you have to hire a-project manager?
+* What do you see yourself doing five years from now?
+* What are all the skills you will be looking at if you have to hire a-project manager?
 * Why are you looking out for a job?
-* Nhat is your current role and responsibilities? What did you like mostin your current job:
+* What is your current role and responsibilities? What did you like mostin your current job:
