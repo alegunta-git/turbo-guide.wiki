@@ -1,24 +1,4 @@
 Welcome to the turbo-guide wiki!
-gh
-* https://github.com/alegunta-git/turbo-guide
-
-## gpt
-* https://chatgpt.com/
-* https://www.perplexity.ai/
-
-## Checkout
-- [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
-- [Mausam](https://mausam.imd.gov.in)
-- [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-
-## News
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [G Finance](https://www.google.com/finance/?hl=en)
-* https://www.andhrajyothy.com/
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://www.nytimes.com/
 
 
 ## mkt data
@@ -29,3 +9,9 @@ gh
 | Silver        |       |     |     |       |       |       |        | 121000 | 130000    |     |     |     |
 | US Dollar     |       |     |     |       | 85.35 | 85.17 | 86.58  | 88.15  |  88.08   |     |     |     |
 | Brent         |       |     |     |       | 66.42 | 65.02 | 72.4   | 67     |  66.45   |     |     |     |
+
+## Projects
+* Oct Puja : Dusserah , Diwali 
+* nov doc vst 
+* pfin tasks list 
+* ofc tasks minor 
