@@ -27,9 +27,6 @@ Welcome to the turbo-guide wiki!
 * Calc 2024 : s test , doc fees
 * vjw 3k gift 
 
-## Health
-* June : 4 leg cramp , 8 gas , 12 loo 3x  , 18 headache 
-
 ## Tasks ofc
 * latest sal docs
 * It returns docs
