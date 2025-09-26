@@ -1,40 +1,44 @@
-Note
+## Links
 * **Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 * https://github.com/alegunta-git/turbo-guide/blob/master/ebks/books%20cse.md
 * https://leetcode.com/studyplan/top-interview-150/
 
+## SDLC
+| Area   | Topic                                                       |
+|--------|-------------------------------------------------------------|
+| PM     |  Anti patterns , WSR templates , prj finance                |
+| Reqs   | Req Patterns , User Story , use case                        |
+| Design | FE (Web)  , BE (Database)   , API Spec , mobile ios/Android |
+| Coding | DSA  , System Design , OOAD , DP                            |
+| QA     | Test Automation . test Scenarios                            |
+| SCM    | Devops                                                      |
+
+
+## Reading
+### Alex X 
+* System Design 1 
+* System Design 2
+* Coding Int Patterns              
+* Generative AI 
+* Machine Learning System Design Interview 
 
 ## Dev Interview
-| Book                 | sep | Oct |
-|----------------------|-----|-----|
-| Elements of Prog Int |     |     |
-| Coding Int Patterns  |     |     |
-| Machine Learning System Design Interview Alex 2023Xu                |     |
-
-
+* DSA Hubbard  ,  Feb 2-6                  
+* String algo Narasimha  ,   Apr  9               
+* Crack Code int ,  Apr 10-19           
+* Elements of Prog Int                        
+* 150 leet code           
 
 ## Machine Learning
-
-| Book                                                                | Aug | Sep |
-|---------------------------------------------------------------------|-----|-----|
-| The Master Algorithm: Pedro Domingos 2015                           | 16  |     |
-| MACHINE LEARNING(R17A0534).pdf                                      | 30  |     |
-| Machine Learning for Absolute Beginners by Oliver Theobald          | 30  |     |
-| Programming Collective Intelligence                                 | 30  |     |
-| The Hundred-Page Machine Learning Book by Andriy Burkov             |     | 4   |
-| Machine Learning for Dummies by John Paul Mueller and Luca Massaron |     | 6   |
-| Tom Mitchell Machine Learning McGraw Hill                           |     |9    |
-| Machine Learning in Action Peter Harrington 2012                    |     |     |
-
-## Dev Interview
-| Book                  | feb | apr   | sep | Oct |
-|-----------------------|-----|-------|-----|-----|
-| DSA Hubbard           | 2-6 |       |     |     |
-| String algo Narasimha |     | 9     |     |     |
-| Crack Code int        |     | 10-19 |     |     |
-| 150 leet code         |     |       |     |     |
-| Elements of Prog Int  |     |       |     |     |
-| Coding Int Patterns   |     |       |     |     |
+The Master Algorithm: Pedro Domingos 2015 , Aug 16       
+MACHINE LEARNING(R17A0534).pdf  , Aug  30       
+Machine Learning for Absolute Beginners by Oliver Theobald  , Aug 30       
+Programming Collective Intelligence , Aug 30       
+The Hundred-Page Machine Learning Book by Andriy Burkov ,Sep 04
+Machine Learning for Dummies by John Paul Mueller and Luca Massaron , Sep 06  
+Tom Mitchell Machine Learning McGraw Hill, Sep 09  
+Machine Learning in Action Peter Harrington 2012                              
+     
 
 ## ofc reading
 | docs                                 | timeline |
@@ -48,13 +52,7 @@ Note
 | Form processor docs                  |          |
 
 
-## UPSC Prep
-| Book                | Feb |
-|---------------------|-----|
-| Master Ans writing  | 1-5 |
-| upsc interview prep | 6-8 |
-| committee report    | 3-4 |
-| pyqs                | 4-7 |
+
 
 ## p Finance
 | book          | may |
@@ -82,19 +80,15 @@ Note
 | Wharton        |     |
 | mck case Study |     |
 
+## UPSC Prep
+| Book                | Feb |
+|---------------------|-----|
+| Master Ans writing  | 1-5 |
+| upsc interview prep | 6-8 |
+| committee report    | 3-4 |
+| pyqs                | 4-7 |
 
-
-## Reading Topics
-
-### SDLC
-| PM            | Reqs         | Design             | Coding        | QA              | SCM    |
-|---------------|--------------|--------------------|---------------|-----------------|--------|
-| Anti patterns | Req Patterns | FE (Web)           | DSA           | Test Automation | Devops |
-| WSR templates | User Story   | BE (Database)      | System design | Test scenarios  |        |
-| prj finance   | Use Case     | API Spec           | OOAD          |                 |        |
-|               |              | mobile ios/Android | DP            |                 |        |
-
-### R18 Topics
+## R18 Topics
 * R2 PDM Tech : HTML CSS , HTTP , JSON , API , SQL queries ,
 * R2 PDM Tech : Python ,Python code snippets  , batch prog cmd , Notepad++ , Chromedev
 * R3 PDM handson : User Persona , User Stories , User Journey , Product spec , Roadmap examples , wireframes
@@ -118,7 +112,7 @@ Note
 * R7 Case Int : 26 Case I Fx , Case math , case wharton , Case in point
 * R7 Design : UX Examples, IA examples , DB Models, Design Interface, UI Patterns, Web Design, API Design, Mobile Patterns
 
-### Wishlist
+## Wishlist
 * **Core Areas** : **Consultant** : Mck Deck , Issue Tree | **PM**: WBS , Finance Modeling | PDM : Roadmap
 * **LIG** : Cooking , Driving 2w 4w , Device O&M , EPC
 * Study Skills : Speed reading ,Note Taking(Cornell,mindmap) , English Grammar ,APA Format
