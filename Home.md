@@ -15,3 +15,28 @@ Welcome to the turbo-guide wiki!
 * nov doc vst 
 * pfin tasks list 
 * ofc tasks minor 
+* dmart clothes box 
+* mbl chng plan
+* Doc dentist : Fup crown , fup for dental implant
+
+## Ideas
+* 1p doc outline : what cb does in kitchen ,plan KT minor task
+* Org etw files
+* Cl fin tasks mf etc
+* Model pf : dhirendra p/f , Gain fin freedom case study
+* Calc 2024 : s test , doc fees
+* vjw 3k gift 
+
+## Health
+* June : 4 leg cramp , 8 gas , 12 loo 3x  , 18 headache 
+
+## Tasks ofc
+* latest sal docs
+* It returns docs
+* BN notes
+* MB notes
+* TB comments PR
+* Estimation SheetP
+* Pmo resource tracker API TP C
+* Investment tracker API TP C
+* P api docs 1 2 3
