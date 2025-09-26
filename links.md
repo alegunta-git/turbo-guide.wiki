@@ -1,3 +1,22 @@
+## gpt
+* https://chatgpt.com/
+* https://www.perplexity.ai/
+
+## Checkout
+* [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
+* [Mausam](https://mausam.imd.gov.in)
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
+
+## News
+* https://www.andhrajyothy.com/
+* [The Indian Express](https://indianexpress.com/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+* https://economictimes.indiatimes.com/?from=mdr
+* https://www.nytimes.com/
+
+
 ## Kindle
 * https://www.amazon.com/sendtokindle
 * https://read.amazon.in/landing
@@ -94,19 +113,6 @@
 * swiggy
 * bbdaily
 
-
-## P finance
-## Masters
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* Essays of WB
-* Come into trading room
-
-## Zerodha
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/modules/
-* https://zerodha.com/varsity/module/personalfinance/
 
 **TVM Calculator**
 * https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
