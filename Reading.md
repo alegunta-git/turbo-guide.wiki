@@ -20,77 +20,68 @@
 
 ## Reading
 ### Alex X 
-* System Design 1 
-* System Design 2
-* Coding Int Patterns              
+* System Design 1 , Dec 2023
+* System Design 2 , Feb 2024
+* Coding Int Patterns , Sep 2025             
+* Machine Learning System Design Interview ,  Oct 2025  
 * Generative AI 
-* Machine Learning System Design Interview 
 
 ## Dev Interview
 * DSA Hubbard  ,  Feb 2-6                  
-* String algo Narasimha  ,   Apr  9               
+* String algo Narasimha  , Apr  9               
 * Crack Code int ,  Apr 10-19           
 * Elements of Prog Int                        
 * 150 leet code           
 
 ## Machine Learning
-The Master Algorithm: Pedro Domingos 2015 , Aug 16       
-MACHINE LEARNING(R17A0534).pdf  , Aug  30       
-Machine Learning for Absolute Beginners by Oliver Theobald  , Aug 30       
-Programming Collective Intelligence , Aug 30       
-The Hundred-Page Machine Learning Book by Andriy Burkov ,Sep 04
-Machine Learning for Dummies by John Paul Mueller and Luca Massaron , Sep 06  
-Tom Mitchell Machine Learning McGraw Hill, Sep 09  
-Machine Learning in Action Peter Harrington 2012                              
+* The Master Algorithm: Pedro Domingos 2015 , Aug 16       
+* MACHINE LEARNING(R17A0534).pdf  , Aug  30       
+* Machine Learning for Absolute Beginners by Oliver Theobald  , Aug 30       
+* Programming Collective Intelligence , Aug 30       
+* The Hundred-Page Machine Learning Book by Andriy Burkov ,Sep 04
+* Machine Learning for Dummies by John Paul Mueller and Luca Massaron , Sep 06  
+* Tom Mitchell Machine Learning McGraw Hill, Sep 09  
+* Machine Learning in Action Peter Harrington 2012                              
      
 
 ## ofc reading
-| docs                                 | timeline |
-|--------------------------------------|----------|
-| Prcl user guide                      |          |
-| Prcl videos                          |          |
-| Prcl Test cases                      |          |
-| Prcl PR SME review comments TB GD SP |          |
-| Conx videos                          |          |
-| Conx user guide                      |          |
-| Form processor docs                  |          |
-
-
+* Form processor docs
+* Prcl user guide	
+* Prcl videos	
+* Prcl Test cases	
+* Conx videos	
+* Conx user guide
+* Prcl PR SME review comments TB GD SP	
 
 
 ## p Finance
-| book          | may |
-|---------------|-----|
-| NISM 1        | 1-3 |
-| NISM 2        | 4-6 |
-| tvm pbm set   |     |
-| yt case study |     |
+p Finance
+* NISM 1 , may 1-3
+* NISM 2  , may	4-6
+* tvm pbm set	
+* yt case study
+
 
 ## PM Interview
-| book           | apr |
-|----------------|-----|
-| 101 pm problem | 10  |
-| Dev mgr qs     | 11  |
-| pm 300 qs      | 25  |
-| PMP Guide      |     |
-| Rita PMP       |     |
+* 101 pm problem, Apr 10
+* Dev mgr qs , Apr 11
+* pm 300 qs,, Apr 25
+* PMP Guide	
+* Rita PMP	
+
 
 ## Consultant
-| Book           | apr |
-|----------------|-----|
-| Minto Pyramid  | 1-2 |
-| xls Winston    | 6-7 |
-| Case in Point  |     |
-| Wharton        |     |
-| mck case Study |     |
+* Minto Pyramid , Apr	1-2
+* xls Winston , Apr 6-7
+* Case in Point	
+* Wharton	
+* mck case Study	
 
 ## UPSC Prep
-| Book                | Feb |
-|---------------------|-----|
-| Master Ans writing  | 1-5 |
-| upsc interview prep | 6-8 |
-| committee report    | 3-4 |
-| pyqs                | 4-7 |
+* Master Ans writing	, Feb 1-5
+* upsc interview prep	, Feb 6-8
+* committee report 	, Feb 3-4
+* pyqs	, Feb4-7
 
 ## R18 Topics
 * R2 PDM Tech : HTML CSS , HTTP , JSON , API , SQL queries ,
