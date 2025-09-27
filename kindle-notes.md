@@ -132,8 +132,8 @@
 1. Step 5 - Beta reading is the final step before publishing. It will give us a perspective of how a reader receives the book, of the story, and any editing errors missed. It is always nice to have more than two Beta readers as one will get more perspective, which in turn will help one to evaluate your book and see if you need work on any aspects of the book. Here we get a completely new set of eyes checking for any loopholes, anything missed out, any editing issues, anything jarring the flow of the book, etc. Yet again the final call is completely the author’s, but always keep an open mind to hear their opinions. 
 1. Step 6 - Publishing.  If you are publishing via Amazon, you will find all the steps explained clearly in KDP- Kindle Direct Publishing. 
 
-## The parts of a book can generally be divided into three main sections: **Front Matter**, the **Body** (main content), and **Back Matter**.
-### 1. Front Matter (Before the main content)
+**The parts of a book can generally be divided into three main sections**
+1. Front Matter (Before the main content)
 * **Book Cover** (Front, Back, and Spine)
 * **Half-Title Page** (or Bastard Title): Contains just the book's title.
 * **Title Page:** Includes the full title, subtitle, author(s), and publisher.
@@ -146,10 +146,10 @@
 * **Epigraph:** A relevant quotation, poem, or phrase placed before the main text or a chapter.
 * **Introduction** (Non-fiction) or **Prologue** (Fiction): A beginning section that sets the stage for the main content.
 
-### 2. Body (The main content)
+2. Body (The main content)
 * **Chapters/Parts:** The core narrative or informational text.
 
-### 3. Back Matter (After the main content)
+3. Back Matter (After the main content)
 * **Epilogue** (Fiction) or **Conclusion** (Non-fiction): A closing section.
 * **Afterword:** An author's note about the book's creation or a concluding reflection.
 * **Appendix/Addendum:** Supplementary material (e.g., charts, documents) that is not essential to the main text.
