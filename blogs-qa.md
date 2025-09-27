@@ -140,6 +140,8 @@ mutual fund
 * https://www.advisorkhoj.com/mutual-fund-software-in-india?utm_source=perplexity
 * https://www.moneycontrol.com/news/photos/business/personal-finance/how-to-gift-mutual-funds-or-stocks-to-your-children-the-right-way-13424022.html
 * https://www.livemint.com/money/personal-finance/fund-houses-backed-by-sbi-hdfc-bank-and-icici-bank-dominate-inflows-report-mutual-funds-11756203204823.html
+* https://kongudroptaxi.com/mutual-fund-sip-5000-reach-1-crore-full-calculation/ 
+* https://gurus.rediff.com/question/qdtl/money/hello-recommend-mutual-funds-next-15-willing-shift-guided-earlier/5246365
 
 news
 * https://indianexpress.com/article/technology/perplexity-finance-is-now-tailor-made-for-india-offers-premium-data-for-free-10186545/#webview=1
