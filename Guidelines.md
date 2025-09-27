@@ -1,74 +1,3 @@
-## CL Week End review
-### Daily 
-**Diary Updates**
-- [ ] BLSD
-- [ ] Sleep , wakeup
-- [ ] Exercise
-- [ ] Daily Expense
-- [ ] Reading Log
-
-**Daily Reading**
-- [ ] Revision
-- [ ] Tech Book
-- [ ] Hindu Np editorials , editorial analysis
-- [ ] yt hindu analysis
-- [ ] Press release 
-
-
-### Weekly
-**Finance Tasks**
-- [ ] Check B Statement
-- [ ] Check S , Income Tax 
-- [ ] Update Income Tracker , Asset Liability Sheet
-- [ ] Review Finance Goal sheet
-- [ ] Review Investment 1p
-- [ ] Update Expense xls : Online, Debit Card , Cash txn , Phone pe , Amz pay , Happay txn
-
-**Review month on month spend** 
-- [ ] (A) current month spend areas % 
-- [ ] (B) Review top 10 spend areas 
-- [ ] (C) A/L Update 
-
-### Office
-- [ ] Plan 90day OKR's , 
-- [ ] Review weekly www , wci
-- [ ] Review Daily Text / onenote task list
-- [ ] Track leaves , Review hols balance 
-- [ ] Take hols 10 days vacation , need basis hols
-
-**List of Trackers**
-- Income Expense xls 
-- Investment 1p
-- Reading Log
-- EPC Log
-- Doc Visit Log
-- Travel Log
-- List of Projects /SDMB 
-- List of ideas
-- Monthly Tasks
-- Tasks home
-- Tasks office
-- Ofc OKR , leave plans
-- uid 
-- 101 vendor 
-- Contacts list
-
-**CRF**
-* Career :  Skillset , Interview Prep , Jobs
-* R : Pujas , Traveling (Hols)
-* Finance : Income Expense , Asset Liability , Investment 
-* Home : EPC , PCB 
-* Health : Walk , BLSD 
-* Task : Tracker , Tickler
-
-**Tasks**
-* Tasks : G Keep , notes
-* P Finance : Todos , Reading list , online calc , bill pmt 
-* Reading : Reading List , Take online notes , Revision 
-
-
-
-
 ## GTD
 notes
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
@@ -94,7 +23,57 @@ notes
 * **Konmari Method** : Commit Yourself , Imagine  Ideal Lifestyle , **Finish Discarding First** , Ask Yourself If It Sparks Joy
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
 
-## process imp reading reduce reading pile
+**Org G Era **: 
+* PRINCIPLES OF ORGANIZATION—A RECAP 
+* Organize your life to minimize brain strain. 
+* Get stuff out of your head as quickly as possible. 
+* Multitasking can actually make you less efficient. 
+* Use stories to remember. 
+* Just because something’s always been done a certain way doesn’t mean it should be. Knowledge is not power. The sharing of knowledge is power. 
+* Organize around actual constraints, not assumed ones. 
+* Be completely honest—but never judgmental—with yourself. 
+* Know when to ignore your constraints. 
+* Know exactly where you’re going—and how you’ll get there—before you start the engine. 
+* Be flexible about how you achieve your goals. 
+* Don’t organize your information; search for it. 
+* Only keep in your head what truly needs to be there. 
+* Break big chunks into small ones. 
+* Dedicate time each week to reviewing key information. 
+* There’s no such thing as a perfect system of organization. 
+* Whenever possible, use the tools you already know.
+* Add relevant keywords to your digital information so you can easily find it later. 
+* Take notes to help you shift contexts later. 
+* Group tasks with similar contexts together. 
+* Integrate work with life instead of trying to balance the two.
+
+
+## Poems 
+* Robert Frost
+* Matthew 7:7 
+  * "Ask and it will be given to you; seek and you will find; 
+  * knock and the door will be opened to you.For everyone who asks."
+* Recourse to Shakespeare to emphasize that tomorrow belongs to the people who prepare for it today
+  * There is a tide in the affaris of men , which , taken at the flood , leads on to fortune 
+  * Omitted , all the voyage of their life is bound in shallows and in miseries
+  * On such a full sea ae we now afloat , And we must take the current when it serves , or Lose our ventures
+
+
+## Quotes
+* _Give me a lever long enough and a fulcrum on which to place it, and I shall move the world._
+* Newton :"If I have seen further, it is by standing on the shoulders of giants."
+* 'Good artists copy, great artists steal.'
+* Steal like an Artist - look for patterns ( Steve J) , Know First principles( Elon M )
+* “Lack of time is not the problem. Lack of direction is the problem. ” — Zig Ziglar
+* Talk does NOT cook rice  
+* Necessity is the mother of invention 
+* Journey of thousand miles begins with a single step
+* Measure Twice Cut once
+* Repetition does not spoil prayer
+* Start somewhere !!! , Start with what you have 
+* You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
+
+
+## Reduce Reading pile
 **Pain Points**
 * boil ocean wrt reading , ONLY Reading familiar topics(SH) , same books again and again
 * Did not maintain revision notes/Cheat Sheet ,Not applying concepts
