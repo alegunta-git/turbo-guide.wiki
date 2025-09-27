@@ -31,7 +31,11 @@
 * SIP Series – Investor Awareness Initiative : https://youtube.com/playlist?list=PL24irhV4I_tdsLHFGmDOjavTVokVlxl4U&si=9wiaZ93g33Re2SnW
 * Sip Beginners : https://youtube.com/playlist?list=PLpRxxGjml2K9EZMDy4knFc8jBahVD3G4F&si=rBjy-Xx546NhjR76
 
-
+## Tax
+* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 - YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)
+* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)
+* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)
+* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)
 
 ## BBMP
 * [bbmp e-khata](https://youtu.be/uN6RK4Lq_-s?si=wHbXB5Kj1ci0O8dl)
