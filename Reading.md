@@ -1,4 +1,3 @@
-## Links
 * **Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
 
