@@ -37,3 +37,16 @@ Welcome to the turbo-guide wiki!
 * Pmo resource tracker API TP C
 * Investment tracker API TP C
 * P api docs 1 2 3
+
+## Projects
+Lig skills
+* cooking basics , Try some basic stuff rice daal idly
+* epc skills
+
+Tech Domains
+* machine learing
+* gpt
+
+JS
+* Update CV
+* Update LI
