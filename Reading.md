@@ -1,11 +1,6 @@
 ## Links
 * **Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
-* https://github.com/alegunta-git/turbo-guide/blob/master/ebks/books%20cse.md
-* https://leetcode.com/studyplan/top-interview-150/
-* https://github.com/donnemartin/system-design-primer
-* https://github.com/arkapg211002/System-Design-Preparation
-* https://github.com/ashishps1/awesome-system-design-resources?tab=readme-ov-file
-* https://github.com/imkgarg/Awesome-Software-Engineering-Interview?tab=readme-ov-file
+
 
 ## SDLC
 | Area   | Topic                                                       |
