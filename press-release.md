@@ -12,6 +12,7 @@
 * “Phulera Ka Panchayati Raj” : https://pib.gov.in/PressReleasePage.aspx?PRID=2126985
 * NCDRC : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2157241
 * https://www.pib.gov.in/PressReleasePage.aspx?PRID=2166787
+* https://ommcomnews.com/odisha-news/odisha-launches-ama-sathi-whatsapp-chatbot-for-seamless-citizen-services/
 
 ## List of Ministries
 * https://moef.gov.in/union-government-ministries-department
