@@ -60,6 +60,7 @@
 ## unix py
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* https://docs.python.org/3/tutorial/index.html
 
 ## System Design
 * https://www.youtube.com/@ByteByteGo/videos
