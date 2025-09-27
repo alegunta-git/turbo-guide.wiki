@@ -3,13 +3,17 @@
 links
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * https://github.com/alegunta-git/turbo-guide/blob/master/ebks/books%20cse.md
+* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
+* https://github.com/moparisthebest
+* https://github.com/ByteByteGoHq/system-design-101?tab=readme-ov-file
+
+
+**ML**
+* https://github.com/aishwaryanr/awesome-generative-ai-guide?tab=readme-ov-file
 
 **sysdesign**
-* https://github.com/moparisthebest
-* [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
 * https://github.com/karanpratapsingh/system-design
 * https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file
-* https://github.com/ByteByteGoHq/system-design-101
 * https://github.com/arkapg211002/System-Design-Preparation
 * https://github.com/ashishps1/awesome-system-design-resources?tab=readme-ov-file
 
