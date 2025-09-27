@@ -1,4 +1,5 @@
 ## GTD
+notes
 * Sleep / Wake up ( 12 pm , 8am ) ; BLSD – 913079
 * Start day by 11am ( 11-8), Exercise 1 hr , Take Hols 2wks / yr
 * Call Folks regularly
@@ -21,6 +22,30 @@
 * [7 Japanese Concepts](https://www.indiatimes.com/ampstories/lifestyle/self/7-japanese-concepts-for-self-improvement-632550.html)
 * **Konmari Method** : Commit Yourself , Imagine  Ideal Lifestyle , **Finish Discarding First** , Ask Yourself If It Sparks Joy
 * Tidy by Category, NOT location : Seq -> Clothes , Books ,Paper , Komono , Sentimental items 
+
+## process imp reading reduce reading pile
+**Pain Points**
+* boil ocean wrt reading , ONLY Reading familiar topics(SH) , same books again and again
+* Did not maintain revision notes/Cheat Sheet ,Not applying concepts
+* Not exploring LIG Skills , cooking , ifb dish washing 
+
+**How to fix**
+* Stop goals books per day/week , discontinue tracking reading list , Quit reading More Books 
+* Identify key themes per quarter , read limited set of books , Apply concepts / revise key items
+* List top 20 categories we are interested in , Map reading list to reading roadmap to CRF areas
+* Only Read 2*3 books for each category , 2 many book spoil the broth 
+* Backlog : MUST/Reference/Information 
+* On pc , retain minimal set , NOT 10+GB data , Organize reading stuff on g Drive 
+* Reduce news paper inventory * if not read for 2 weeks , give it up
+
+**Lessons Learned from Scrubbing books**
+* PP : accumulated lot of books and paper xerox copies 
+* Difference between knowledge vs understanding , Study for information 
+* Too Much information leading to scatter brained functionality
+* DONT STORE too many  BOOKS at Home , Home != LIBRARY
+* why : (a) store books as ref for later revision (!happen) (b)print xerox docs and we don’t review docs (c) IDNK syndrome
+* corrective action : scrub books 4 months , donated 7 bags , scan docs , pdf upload gd , min paper clutter
+* Benefits of  decluttering : Cleared old files in BR2 , NOW accessing key files is super easy
 
 ## Finance
 * https://freefincal.com/auditing-my-retirement-portfolio-for-mint-newspapers-guru-portfolio/
@@ -67,6 +92,71 @@
 |-------------------|----------------|-------------------|----------------|
 | blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
 
+
+## Calculator
+* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
+* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
+* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
+* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
+* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
+* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
+* yt study math : https://www.youtube.com/watch?v=3RyL_FqbaX0&list=WL&index=6&pp=gAQBiAQB
+* [mbl calc](https://www.youtube.com/watch?v=CTZ9nvIrsrM&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=3&pp=gAQBiAQB)
+* [mbl discount](https://www.youtube.com/watch?v=9_2nOgv6UDY&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)
+* [prd discount](https://www.youtube.com/watch?v=VWcDMlRbQbk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=4&pp=gAQBiAQB)
+
+
+## Case Math
+* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
+* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
+* [fast math skills*](https://managementconsulted.com/fast-math/)
+* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
+* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
+* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
+* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
+* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
+* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
+* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
+* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
+
+## Guesstimation
+* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+
+
+## School
+Origins
+* Veda Vyas : Documented the Vedas , Palm Leaves , Scriptures : Organized Knowledge
+* Blooms Taxonomy, taxonomy , Org INFO LATCH , Hierarchy
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* https://www.learnsanskrit.org/guide/
+* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
+
+
+**CBSE Exam Prep**
+* School (Pvt/Govt) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
+* Board Syllabus (CBSE/State) ,Classes , school dress uniform 
+* lesson plan , Home Wrk , Class wrk , Exams , Attendance , Sports 
+* Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky > Do Mock Exams ( Time limit)
+
+**Tips**
+* **Golden Book - notebook imp points - revision on weekends**
+* Tables till 20, Factorials till 10, Square roots till 10,
+* Squares from 1 to 30, Cubes from 1 to 20,
+* Fractions and their Decimal Notations,
+* Powers of 2, 3 and 5 till 7th power,
+
+**Study skills**
+* Organize Study Environment Manage Time – Home and College
+* Manage Materials :Use Binder , Filing System , Color Code
+* Priortize what to study (IMP)
+* Time Utilization (Pie Chart) , w/e Schedule -> Set Goals
+* To Do List , Task / Planner Active Listening
+* Ask  Q's , Summarize what has been said 
+* Note taking : Cornell , Mind Mapping (Cohort) , Use Abbreviations Test preparation
+* "site:edu production possibilities curve exam"
+* Web Sites Online edu : Toppr. Meritnation smart gurukul , Byju
 
 
 ## Writing
@@ -139,6 +229,10 @@
 * Color code your notes. Use different colors for definitions, questions, thoughts, etc.
 * Give each chapter a title, even if it already has one. Title = Main idea
 
+## book publishing 
+* https://whitefalconpublishing.com/process.html
+
+
 
 ## How to read The Hindu newspaper
 * Review The Hindu Daily 
@@ -198,3 +292,4 @@
 * Int Relations and Int news	
   * India-US relations, changes or events , 
   * Note global event , coup in a country, MNC major decision
+
