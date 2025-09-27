@@ -117,8 +117,9 @@
 * Give each chapter a title, even if it already has one. Title = Main idea
 
 
-## 20 tips for reading college textbook, organized by the steps of the reading process (often referred to as a variation of the SQ3R or P2R method)
+## 20 tips for reading college textbook, 
 **Before Reading (Survey & Question)**
+organized by the steps of the reading process (often referred to as a variation of the SQ3R or P2R method)
 1.  **Read the Chapter Summary First:** Get the "big picture" and the main conclusions the author wants you to reach *before* diving into the details.
 2.  **Turn Headings into Questions:** Convert chapter titles and section headings into *Who, What, Why, or How* questions. This gives you a clear purpose for reading.
     * *Example:* "The Cell Membrane Structure" becomes "What is the structure of the cell membrane?"
