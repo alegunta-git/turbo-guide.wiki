@@ -1,4 +1,4 @@
-**Org G Era **: 
+**Org G Era**: 
 * PRINCIPLES OF ORGANIZATION—A RECAP 
 * Organize your life to minimize brain strain. 
 * Get stuff out of your head as quickly as possible. 
