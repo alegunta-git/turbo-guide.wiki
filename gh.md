@@ -10,6 +10,11 @@ links
 
 **ML**
 * https://github.com/aishwaryanr/awesome-generative-ai-guide?tab=readme-ov-file
+* https://github.com/tirthajyoti/Papers-Literature-ML-DL-RL-AI?tab=readme-ov-file
+* https://github.com/khangich/machine-learning-interview?tab=readme-ov-file
+* https://github.com/chiphuyen/machine-learning-systems-design/blob/master/README.md
+* https://github.com/binhnguyennus/awesome-scalability?tab=readme-ov-file
+* https://github.com/checkcheckzz/system-design-interview?tab=readme-ov-file
 
 **sysdesign**
 * https://github.com/karanpratapsingh/system-design
