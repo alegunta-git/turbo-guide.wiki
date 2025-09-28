@@ -60,44 +60,6 @@
 * [29 features](https://www.searchenginejournal.com/ecommerce-guide/must-have-website-features/) 
 
 
-## Database
-* https://docs.oracle.com/database/121/COMSC/diagrams.htm#COMSC00016
-* [DB Design](https://web.csulb.edu/colleges/coe/cecs/dbdesign/dbdesign.php?page=intro.html)
-* [DB models](https://web.archive.org/web/20210508051645/http://www.databaseanswers.org/data_models/index_all_models.htm)
-* [oracle wiki](https://en.wikiversity.org/wiki/Oracle_SQL_Fundamentals)
-* [Oracle 9i docs](https://docs.oracle.com/cd/B10501_01/index.htm)
-* [SQL Server](https://www.sqlservertutorial.net/sql-server-basics/sql-server-select-into/)
-* [Mysql](https://www.mysqltutorial.org/getting-started-with-mysql/)
-* [yt ora sql](https://www.youtube.com/watch?v=uIsRVBtwXM4)
-* [yt sql](https://www.youtube.com/watch?v=p3qvj9hO_Bo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=6&pp=gAQBiAQB)
-* [yt sql2](https://www.youtube.com/watch?v=uIsRVBtwXM4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=7&pp=gAQBiAQB)
-* [yt DB Design PL](https://youtube.com/playlist?list=PLZDOU071E4v6epq3GS0IqZicZc3xwwBN_&si=oRGQtHil9Jhwgkmn)
-
-## API 
-* HTTP : https://www.cheat-sheets.org/saved-copy/http-response-codes-1.pdf
-* https://developer.mozilla.org/en-US/docs/Web/HTTP
-* https://www.javatpoint.com/http-request
-* https://rapidapi.com/blog/api-glossary/
-* https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
-* [How to Design Good API](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/32713.pdf)
-* https://owasp.org/www-project-api-security/
-* [REST API tutorial](https://www.restapitutorial.com/)
-* [rest api sudoku](https://www.youtube.com/playlist?list=PLTCrU9sGybupzS5-3iYTsYUI1emBDKdHu)
-* [yt http course](https://www.youtube.com/watch?v=iYM2zFP3Zn0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt json](https://www.youtube.com/watch?v=iiADhChRriM&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=5&pp=gAQBiAQB)
-* [yt api design](https://www.youtube.com/watch?v=hEj61QV0wdg&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [yt api documentation](https://www.youtube.com/watch?v=NawxzLB4aro&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
-* [yt postman beginner](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9P22XSnRe4suiWL4acXG-g)
-* [upi](https://www.youtube.com/watch?v=iI2NaN_QVTI&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=11&pp=gAQBiAQB)
-* [api pagination](https://www.youtube.com/watch?v=14K_a2kKTxU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=9&pp=gAQBiAQB)
-
-## Mobile
-* [IOS Patterns](https://developer.apple.com/design/human-interface-guidelines/)
-* [mobile app features](https://attractgroup.com/blog/most-comprehensive-list-of-mobile-app-features-while-developing-a-mobile-application/)
-* [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
-* [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
-
-
 ## mit ocw
 * https://online.stanford.edu/
 * https://ocw.mit.edu/
