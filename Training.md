@@ -1,39 +1,3 @@
-## Press Release
-* Read Newspaper , Identify Key message in np article 
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
-
-## The Hindu editorial
-* link : https://www.youtube.com/watch?v=qhhgmvu8wGA&list=WL&index=2&pp=gAQBiAQB
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-
-## Policies
-* NEP National Education Policy 2020 : https://www.education.gov.in/sites/upload_files/mhrd/files/NEP_Final_English_0.pdf 
-* The Telecommunications Act, 2023, 
-* Telecom Cybersecurity Rules, 2024,
-* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
-* [ARC reports*](https://darpg.gov.in/arc-reports)
-* [Economic survey*](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
-* [Constitution of India*](https://legislative.gov.in/constitution-of-india/)
-* [Polity - PRS](https://prsindia.org/)
-* [law commission of india](https://lawcommissionofindia.nic.in/)
-* https://www.livelaw.in/
-* [economics mind map](https://igcseaid.com/mind-maps/economics-0455/)
-* [vikaspedia](https://vikaspedia.in/InDG)
-* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
-* [asia maps](https://www.infoplease.com/atlas/asia)
-
-
-## Amazon
-* https://www.allthingsdistributed.com/2006/11/working_backwards.html
-* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-* https://fibery.io/blog/product-management/amazon-6-pager/
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-
 ## Tutorials
 * https://www.udemy.com/
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
