@@ -2,6 +2,11 @@
 * link : https://www.youtube.com/watch?v=qhhgmvu8wGA&list=WL&index=2&pp=gAQBiAQB
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 
+## Writing
+* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+* Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
+
 ## Press Release
 * Read Newspaper , Identify Key message in np article 
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
