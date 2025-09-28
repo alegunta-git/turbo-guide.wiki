@@ -66,7 +66,30 @@ JS
 * Update CV
 * Update LI
 
+## 2025 Reading
+### Backlog
+* tvm pbm set	
+* yt case study 
+* PMP Guide	
+* Rita PMP	
+* Coding Int Patterns , Sep 2025             
+* Machine Learning System Design Interview ,  Oct 2025  
+* Machine Learning in Action Peter Harrington 2012  
+* Generative AI 
+* Elements of Prog Int                        
+* Case in Point	
+* Wharton	
+* mck case Study	
 
+
+### ofc reading
+* Form processor docs
+* Prcl user guide	
+* Prcl videos	
+* Prcl Test cases	
+* Conx videos	
+* Conx user guide
+* Prcl PR SME review comments TB GD SP	
 
 
 
