@@ -12,12 +12,10 @@ Welcome to the turbo-guide wiki!
 
 ## backlog
 * Oct Puja : Dusserah , Diwali 
-* nov doc vst 
 * pfin tasks list 
-* ofc tasks minor 
 * dmart clothes box 
 * mbl chng plan
-* Doc dentist : Fup crown , fup for dental implant
+* Doc dentist : crown , dental implant
 
 ## Ideas
 * 1p doc outline : what cb does in kitchen ,plan KT minor task
