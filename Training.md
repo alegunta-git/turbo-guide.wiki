@@ -1,8 +1,3 @@
-## Zerodha
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/modules/
-* https://zerodha.com/varsity/module/personalfinance/
-
 ## Press Release
 * Read Newspaper , Identify Key message in np article 
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
@@ -30,15 +25,7 @@
 * [asia maps](https://www.infoplease.com/atlas/asia)
 
 
-## pfin Masters
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* Essays of WB
-* Come into trading room
-
 ## Amazon
-* **[Working Backwards]**(https://www.allthingsdistributed.com/2006/11/working_backwards.html)
 * https://www.allthingsdistributed.com/2006/11/working_backwards.html
 * [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
 * Amazon Whitepapers : https://aws.amazon.com/whitepapers/
@@ -145,14 +132,6 @@
 * [mobile app features](https://attractgroup.com/blog/most-comprehensive-list-of-mobile-app-features-while-developing-a-mobile-application/)
 * [yt apps appstore](https://www.youtube.com/watch?v=Ormjb-BX1sw&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=1&pp=gAQBiAQB)
 * [release mobile apps](https://www.youtube.com/watch?v=RIX4ufelA58&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=13&pp=gAQBiAQB)
-
-## syllabus
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [cse jntu](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
 
 
 ## mit ocw
