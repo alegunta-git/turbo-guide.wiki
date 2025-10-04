@@ -2,14 +2,17 @@
 * https://chatgpt.com/
 * https://www.perplexity.ai/
 
-## Checkout
+
+## Radio
+* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+
+## Calendar
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
-* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [G Finance](https://www.google.com/finance/?hl=en)
 
 ## News
+* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* [G Finance](https://www.google.com/finance/?hl=en)
 * https://www.andhrajyothy.com/
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
