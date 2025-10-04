@@ -92,6 +92,7 @@ perplexity
 * export threads to gdocs : https://www.youtube.com/watch?v=X8Pgs9PLz0c&list=LL&index=12&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 * voice assistant : https://www.youtube.com/watch?v=cMTzqBLcUyc&list=LL&index=28&pp=gAQBiAQB
 * p doc : https://www.youtube.com/shorts/TrscW0hhx3E
+* https://www.makeuseof.com/perplexity-like-google-it-can-do-more/
 
 gpt cheatsheet
 * https://quickref.me/chatgpt#research
