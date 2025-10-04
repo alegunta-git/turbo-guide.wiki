@@ -11,7 +11,6 @@
 * Cl fin tasks mf etc
 * Model pf : dhirendra p/f , Gain fin freedom case study
 * Calc 2024 : s test , doc fees
-* vjw 3k gift 
 
 ## Tasks ofc
 * latest sal docs
