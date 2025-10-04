@@ -128,6 +128,7 @@ finance
 
 Claude
 * Claude chrome : https://youtu.be/mCj4kx_P2Ak?si=rM9myKbFqi1olg7k
+* sonnet : https://www.youtube.com/watch?v=Tdg_lkCMzY0&list=LL&index=1&pp=gAQBiAQB
 
 gemini
 * ask google ai : https://youtu.be/sxUBThVQLjU?si=mQUzSJvJ5M9QeEo8
