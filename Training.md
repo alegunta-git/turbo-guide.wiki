@@ -1,3 +1,18 @@
+## Writing
+* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+* Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
+
+## Amazon
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [yelp support topics](https://biz.yelp.com/support-center)
+
+
 ## System Design
 * https://www.youtube.com/@ByteByteGo/videos
 
