@@ -8,6 +8,7 @@
 * chatgpt
 * perplexity 
 * copilot
+* tt cpt : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
 
 ## EPC
 * electrician
@@ -44,7 +45,8 @@ Web tech
 
 
 ## QA
-
+* basic tech : https://www.youtube.com/playlist?list=PLsjUcU8CQXGEf4fn5o5GYdhnhPCLpdIJ1
+* useful tools : https://www.youtube.com/playlist?list=PLsjUcU8CQXGGmdZ2n0qeYzrfgElvdXxHz
 
 ## Devops
 
