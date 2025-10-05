@@ -1,0 +1,82 @@
+## LIG
+* prayer
+* get organized home
+* cooking
+* driving 
+
+## gpt 
+* chatgpt
+* perplexity 
+* copilot
+
+## EPC
+* electrician
+* plumbing
+* carpentry
+
+## Study
+* speed reading
+* note taking
+* writing
+* APA
+* cbse exam prep 
+
+## Project Management
+
+## BSA
+
+## Design
+* system design : https://www.youtube.com/watch?v=F2FmTdLtb_4&list=WL&index=6&pp=gAQBiAQB
+* bbg sd : https://www.youtube.com/watch?v=EyMRZpgJUuc&list=WL&index=9&pp=gAQBiAQB
+
+## Dev
+Algorithms
+* solve dsa O(n) : https://www.youtube.com/watch?v=6j8uLDZMXUg&list=WL&index=13&pp=gAQBiAQB
+* a* algo distance calc : https://www.youtube.com/watch?v=3tzVK2ixHEg&list=WL&index=4&pp=gAQBiAQB
+* math ai : https://www.youtube.com/watch?v=XS4YIvVbZt8&list=WL&index=5&pp=gAQBiAQB
+
+
+Web tech
+* html dom , css
+* react
+* json 
+* api , rest , http
+
+
+## QA
+
+
+## Devops
+
+
+
+## Web tools
+* chrome 
+* firefox 
+* google search
+
+## MS Office
+* ms word 
+* ms excel
+* ms ppt
+* ms project
+* ms teams 
+* ms outlook
+
+## g suite
+* g docs 
+* g sheets
+* g ppt
+* g drive 
+
+## Dev tools
+* notepad++
+* github
+* docker
+
+## IT Exams
+* pmp exam 
+* babok
+* aws exam
+* ms azure exam 
+
