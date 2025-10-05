@@ -82,3 +82,6 @@ Web tech
 * aws exam
 * ms azure exam 
 
+
+## school
+* https://ncjindalps.com/
