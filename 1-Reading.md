@@ -31,3 +31,32 @@
 * Conx videos	
 * Conx user guide
 * Prcl PR SME review comments TB GD SP
+
+
+## yt 
+* ms word 
+* ms excel
+* ms ppt
+* browsers - chrome , firefox 
+* gpt 
+* perplexity 
+* copilot
+* ms project
+* google search
+* g docs 
+* g sheets
+* g ppt
+* g drive 
+* notepad++
+* github
+* docker
+* html dom
+* react 
+* aws cloud 
+* pmp exam 
+* aws exam
+* ms azure exam 
+* electrician
+* plumbing
+* carpentry
+* get organized home
