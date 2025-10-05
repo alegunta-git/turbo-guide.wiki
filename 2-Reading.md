@@ -32,4 +32,6 @@
 * Conx user guide
 * Prcl PR SME review comments TB GD SP
 
+links
+* https://theswissbay.ch/pdf/Gentoomen%20Library/
 
