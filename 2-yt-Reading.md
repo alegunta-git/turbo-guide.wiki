@@ -3,6 +3,9 @@
 * get organized home
 * cooking
 * driving 
+* zed :  https://www.youtube.com/watch?v=-1qX1l4opuA&list=WL&index=1&pp=gAQBiAQB
+* online shopping
+* mobile apps usage 
 
 ## gpt 
 * chatgpt
@@ -25,6 +28,7 @@
 ## Project Management
 
 ## BSA
+* pradeepa : https://www.youtube.com/watch?v=LktbfHdEm-U&list=WL&index=3&pp=gAQBiAQB
 
 ## Design
 * system design : https://www.youtube.com/watch?v=F2FmTdLtb_4&list=WL&index=6&pp=gAQBiAQB
@@ -35,6 +39,7 @@ Algorithms
 * solve dsa O(n) : https://www.youtube.com/watch?v=6j8uLDZMXUg&list=WL&index=13&pp=gAQBiAQB
 * a* algo distance calc : https://www.youtube.com/watch?v=3tzVK2ixHEg&list=WL&index=4&pp=gAQBiAQB
 * math ai : https://www.youtube.com/watch?v=XS4YIvVbZt8&list=WL&index=5&pp=gAQBiAQB
+* 10 github repo : https://www.youtube.com/watch?v=a1ehrFHAX7g&list=WL&index=4&pp=gAQBiAQB
 
 
 Web tech
@@ -85,3 +90,7 @@ Web tech
 
 ## school
 * https://ncjindalps.com/
+
+## Travel 
+* wittyspace : https://www.youtube.com/watch?v=A-YUBRCM2Ds&list=WL&index=5&pp=gAQBiAQB
+* mapping world : https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=6&pp=gAQBiAQB
