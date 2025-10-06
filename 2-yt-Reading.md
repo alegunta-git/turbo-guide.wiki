@@ -7,12 +7,6 @@
 * online shopping
 * mobile apps usage 
 
-## gpt 
-* chatgpt
-* perplexity 
-* copilot
-* tt cpt : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
-
 ## EPC
 * electrician
 * plumbing
