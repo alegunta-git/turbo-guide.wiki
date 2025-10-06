@@ -1,6 +1,7 @@
 ## MCP
+https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
 
-
+## GPT tools
 perplexity 
 * perplexity tasks for stock mkt news snippet : https://youtu.be/EK-CsG8gKA8?si=P63Er3CEEek9Ttek
 * tech g : https://youtu.be/xVUV9gFq0YA?si=VkjJvmHqLITfff2B
