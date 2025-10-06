@@ -2,13 +2,19 @@
 * fin CL , org papers
 * fin trackers
 * Ofc q4 okr - TBD
-* Reading 
-1. ML : 50% Aug 16 ow
-1. Dev Int(DSA , SD ,ML) : 40% Revise April ow
-1. gpt tools : 10% , Aug ow
-1. PM : ?
-1. Finance : R1 done , ly , good w/ calc , case studies
-1. Case Int : 0% 
+
+## OKR Reading 
+| Topic                   | Status  | Timeline                 | Comments                        |
+|-------------------------|---------|--------------------------|---------------------------------|
+| Finance                 | R1 done |                          | get good w/ case studies , calc |
+| PM                      | ?       | 2020                     | rvw for intvw                   |
+| Agile , Devops          | ?       | 2020                     | concepts                        |
+| gpt tools               | 10%     | Aug onwards              |                                 |
+| UPSC                    | R1 done |                          |                                 |
+| Case Int                | 0%      |                          |                                 |
+| ML                      | 50%     | Aug onw                  | concepts                        |
+| Dev Int DSA , SD series | 40%     | DSA April SD 2024 ML WIP | concepts                        |
+
 
 
 ## backlog
