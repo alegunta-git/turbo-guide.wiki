@@ -1,8 +1,10 @@
 ## MCP
-https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
+* https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
 
-## GPT tools
-perplexity 
+## Copilot
+* tt cpt : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
+
+## perplexity 
 * perplexity tasks for stock mkt news snippet : https://youtu.be/EK-CsG8gKA8?si=P63Er3CEEek9Ttek
 * tech g : https://youtu.be/xVUV9gFq0YA?si=VkjJvmHqLITfff2B
 * airtel perplexity : https://www.youtube.com/watch?v=geq51VcnOPw&list=LL&index=34&pp=gAQBiAQB0gcJCbIJAYcqIYzv
@@ -11,6 +13,7 @@ perplexity
 * p doc : https://www.youtube.com/shorts/TrscW0hhx3E
 * https://www.makeuseof.com/perplexity-like-google-it-can-do-more/
 
+## Chatgpt
 gpt cheatsheet
 * https://quickref.me/chatgpt#research
 * https://it.ie/wp-content/uploads/2025/04/Microsoft-Copilot-Cheatsheet.pdf
@@ -43,11 +46,11 @@ finance
 * shankar tips : https://www.youtube.com/watch?v=PShaZFgL3N8&list=PLmMyXRtEtJEbMgCiyJvriaCDSTttC6HAy&index=3&pp=gAQBiAQB
 
 
-Claude
+## Claude
 * Claude chrome : https://youtu.be/mCj4kx_P2Ak?si=rM9myKbFqi1olg7k
 * sonnet : https://www.youtube.com/watch?v=Tdg_lkCMzY0&list=LL&index=1&pp=gAQBiAQB
 
-gemini
+## gemini
 * ask google ai : https://youtu.be/sxUBThVQLjU?si=mQUzSJvJ5M9QeEo8
 * image to table : https://www.youtube.com/watch?v=I7QUi8Kyqo8&list=WL&index=2&pp=gAQBiAQB
 * resume gemini : https://www.youtube.com/watch?v=KIWdgg_0TlI&list=WL&index=11&t=120s&pp=gAQBiAQB
