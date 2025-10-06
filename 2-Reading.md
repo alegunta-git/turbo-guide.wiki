@@ -1,9 +1,8 @@
 ### Dev Int
-* Coding Int Patterns , Sep 2025  , 13 15 
+* Coding Int Patterns , 15
+* Machine Learning in Action Peter Harrington 2012  ( code notes) 
 * Machine Learning System Design Interview ,  Oct 2025  
-* Machine Learning in Action Peter Harrington 2012  ( refer to code) Oct 2025
 * Generative AI ( new topic 0 knw)
-* Elements of Prog Int  ( 450 pages , needs time )
 
 ### kindle
 * perplexity
