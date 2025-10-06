@@ -1,3 +1,8 @@
+## github 
+* https://github.com/ByteByteGoHq/coding-interview-patterns
+* 
+
+
 ## Writing
 * https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
