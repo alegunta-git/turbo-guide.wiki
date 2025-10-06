@@ -1,3 +1,13 @@
+## OKR's
+* fin CL , org papers
+* fin trackers
+* Ofc q4 okr
+* reading gpt ofc and daily work perlexity , chatgpt
+* reading ML 
+* Reading dev and sd series 5 books ( awareness)
+* build the yt reading list 
+
+
 ## backlog
 * Oct Diwali 
 * pfin tasks list 
