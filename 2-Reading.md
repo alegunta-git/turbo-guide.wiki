@@ -1,5 +1,4 @@
 ### Dev Int
-* Coding Int Patterns , 15
 * Machine Learning in Action Peter Harrington 2012  ( code notes) 
 * Machine Learning System Design Interview ,  Oct 2025  
 * Generative AI ( new topic 0 knw)
