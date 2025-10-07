@@ -32,8 +32,23 @@
 * Conx user guide
 * Prcl PR SME review comments TB GD SP
 
-links
+## Kindle
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+* https://kindle.amazon.com/your_highlights
+
+## Book Search
+* book summary good to great
+* amz - amazon services in action - customers also viewed
+* amazon books best sellers 2024
+* G search : books business analyst / data structures and algorithms / devops / project management / agile 
+* intitle:index.of?pdf java complete reference
+* https://libgen.is/
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+* [G books](https://books.google.com/)
 * https://theswissbay.ch/pdf/Gentoomen%20Library/
+
 
 ## OKR Reading 
 | Topic                   | Status  | Timeline                 | Comments                        |
