@@ -13,6 +13,11 @@
 * p doc : https://www.youtube.com/shorts/TrscW0hhx3E
 * https://www.makeuseof.com/perplexity-like-google-it-can-do-more/
 
+## Comet
+How to use Perplexity’s Comet browser to complete online tasks - The Hindu 
+"So, how do I use this browser to complete some tasks and automate a few others? The magic is in the assistant button nestled up on the sidebar or in-page tool. You can use this for the most basic AI tasks like summarizing text on a webpage, extracting key points, asking for translation support, comparing multiple sources, and asking questions to get contextually relevant informatio"
+
+
 ## Chatgpt
 gpt cheatsheet
 * https://quickref.me/chatgpt#research
