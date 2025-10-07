@@ -1,18 +1,11 @@
-## Dev Int
-* Machine Learning in Action Peter Harrington 2012  ( code notes) 
-* Machine Learning System Design Interview ,  Oct 2025  
-* Generative AI ( new topic 0 knw)
-
 ## kindle
 * perplexity
 * gpt finance
-
 
 ## consultant
 * Case in Point	
 * Wharton	
 * mck case Study	
-
 
 ## pfin
 * tvm pbm set	
@@ -22,6 +15,10 @@
 * PMP Guide	
 * Rita PMP	                    
 
+## Dev Int
+* Machine Learning in Action Peter Harrington 2012  ( code notes) 
+* Machine Learning System Design Interview ,  Oct 2025  
+* Generative AI ( new topic 0 knw)
 
 ## ofc reading
 * Form processor docs
