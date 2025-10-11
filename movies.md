@@ -6,3 +6,8 @@
 
 ## telugu
 * missama : https://www.youtube.com/watch?v=Dszx6GbRm-4&list=PLmMyXRtEtJEaSf9lmWbAWp-2KxHDTgMRA&index=1&pp=gAQBiAQB
+* padamati sandhya ragam 
+
+
+## Hindi
+* tbd
