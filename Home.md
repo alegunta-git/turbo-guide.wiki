@@ -20,23 +20,6 @@ Welcome to the turbo-guide wiki!
 
 
 
-## OKR Reading 
-| Topic                   | Status  | Timeline                 | Comments                        |
-|-------------------------|---------|--------------------------|---------------------------------|
-| LIG cooking             |         |                          |Try some basic stuff rice daal idly |
-| epc skills              |         |                          |                                 |
-| Finance                 | R1      |                          | get good w/ case studies , calc |
-| gpt tools               | 10%     | Aug onwards              |                                 |
-| Case Int                | 0%      |                          |                                 |
-| PM                      | ?       | 2020                     | rvw for intvw                   |
-| Agile , Devops          | ?       | 2020                     | concepts                        |
-| BSA                     |         |                          |                                 |
-| Design FE BE API        |         |                          |                                 |
-| Dev Int SD series       | R1      | 2023 Dec 2024 Feb        | concepts                        |
-| Dev Int DSA             | R1      | CTC April Patterns Sep   | concepts                       |
-| ML                      | R1      | Aug Sep                  | concepts                        |
-| UPSC                    | R1      | 2024 Feb July            |                                 |
-
 
 
 
