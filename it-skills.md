@@ -19,13 +19,17 @@
 
 
 ## Tools 
+gpt
+* chatgpt
+* perplexity 
+* gemini 
 
 Browser
 * chrome 
 * firefox 
 * google search
 
-## MS Office
+MS Office
 * ms word 
 * ms excel
 * ms ppt
@@ -33,24 +37,27 @@ Browser
 * ms teams 
 * ms outlook
 
-## g suite
+g suite
 * g docs 
 * g sheets
 * g ppt
 * g drive 
 
-## Dev tools
-* notepad++
-* github
-* docker
 
-## IT Exams
-* pmp exam 
-* babok
-* aws exam
-* ms azure exam 
-
-
+## IT Certifications
+* PM  : **PMP** , PMBOK
+* Agile :  Agile (CSM , CSPO ) , SAFE                 
+* Business Analyst : **CBAP** , BABOK                                          
+* QA : ISTB                                             
+* Design/Architect :  TOGAF                                            
+* Devops :  DASA                                             
+* AWS  :  AWS Cloud Practitioner , **AWS Solution Architect**  
+* GCP/Azure :  GCP Data Engineer , Cloud Architect 
+* Azure Exam              
+* JIRA : JIRA Admin                                       
+* Dev  : Oracle  SQL , oracle  Java , MS MCSD , Salesforce Trail             
+* Security : CRISC , CISSP , CISM , CISA                      
+* Networking : CompTIA , ITIL , CEH , Cisco        
 
 ## IT Skills
 **Web tech**
@@ -72,7 +79,6 @@ Browser
 * Adv Tech :Big Data  , Machine Learning  NLP Computer Vision
 * Top Skills-1 :UI , UX , Full Stack  Network , Security , Mobile
 * Top Skills-2 : BSA , IT PM , Cloud Architect Data science , CMS    
-* IMP White Papers : MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API
 
 **IT Svc skillset**
 * Misc : Globus , Domain (BSA) , PTFT(QA)
@@ -82,50 +88,37 @@ Browser
 * Enterprise Apps : ERP , CRM , EAI
 
 
-## IT Certifications
-
-
-
-
 ## IT Architecture
 **IT Frameworks** 
 | Tech             | Notes                                                                       |
 |------------------|-----------------------------------------------------------------------------|
-| Front-End tech   | HTML5 , CSS/CSS3 , Jquery , Javascript , NodeJS                               |
+| Front-End tech   | HTML5 , CSS/CSS3 , Jquery , Javascript , NodeJS                             |
 | Prog Lang        | Javascript , Java , PHP , Python , Rust   |
 | Prog Lang        | Ruby , C C++ Haskell/Erlang, Scala   |
 | Java Frameworks  | Spring , Struts , Hibernate                                                 |
 | Web Frameworks   | React LAMP , MERN , Angular JS |
 | Web Frameworks   | Ruby on Rails  , Django , D3/Express , Bootstrap  |
 | Microservices    | Spring Bot                                                                  |
-
-**IT Tech** 
-| Tech             | Notes                                                                       |
-|------------------|-----------------------------------------------------------------------------|
 | API              | REST API ,  Integration(FB,Twitter, G Maps)                                 |
 |                  | Docs(Parse ,Stripe, Spotify ,Paypal) ,                                      |
 | Mobile           | IOS , Android                                                               |
-| CRM              | Salesforce , open CRM                                                       |
-| eCommerce        | Magento                                                                     |
-| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
-| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
-|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
-
-**IT Components**
-| Tech             | Notes                                                                       |
-|------------------|-----------------------------------------------------------------------------|
 | WebServer        | Apache , IIS ,  Tomcat , Nginx                                              |
 | Messaging        | AMPQ , Kafka                                                                |
 | Caching          | Redis , memcache                                                            |
 | Database         | MySQL , Oracle , SQL Lite postgres , MS SQL server                          |
 | Database NOSQL   | mongodb , Cassandra                                                         |
+| Search           | Elastic Search , Solr , Lucene , ELK , Splunk                               |
 | Cloud            | AWS , Azure , Google Cloud ,  Heroku                                        |
 | Devops           | Docker , Kubernetes , Chef , Puppet , Ansible                               |
 | Networking       | HTTPS , TCPIP                                                               |
 | Operating System | Windows , macOS ,  Unix , Linux                                             |
+| CRM              | Salesforce , open CRM                                                       |
+| eCommerce        | Magento                                                                     |
+| Big Data         | Hadoop , Map Reduce , HDFS ,  Spark , Splunk , Storm                        |
+|                  | Scoop , HBase , Hive Kafka , Tableau ,Redshift                              |
+|IMP White Papers  | MapReduce , ProtocolBuffers ,  BigTable , Thrift , Hadoop ,REST API         |
 
-
-## Agile Topics
+## Agile
 * Agile & SAFE glossary
 * Process : Kanban , Lean , LESS ,SAFE  
 * Release Plan , How to Release : MVP , MMF 
@@ -155,14 +148,28 @@ Browser
 * Cybersecurity
 
 
+## Dev 
+**Design**
+* Front End: UI Patterns , Web Design  
+* Mobile : Mobile Patterns (IOS and Android)
+* API Design : API Specification
+* Back End : DB Design , DB Models OLTP , DWBI | Effective Effective SQL Query and Performance Tuning
+* Integration : Cloud  Native Patterns , EAI
 
+**Dev Interview Topics**
+1. DSA : Whiteboard Coding , O(n) notation
+1. System Design(High Scalability/WhitePapers)
+1. OOAD/GoF/RDBMS
+1. Coding Guidelines : Pull Request Code review comments 
+1. Solve Leetcode problems
+  * Start 10 warm up ,Beginner 20 easy , Med 20 med
+  * Basic (Array20 ,LL10,Tree10 , Str10) 
+  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
+1. Interview Pattern (50 min) , Multiple rounds
+1. Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer )
+1. Behavioral : 3 Good , 3 Bad | What have you learned & what will you try differently next time)
 
-
-
-
-
-
-## Dev Essential Skills
+**Essential Skills**
 * Data Structure and Algorithm 
 * OOP Lang ( C++ Java )
 * Web : HTML , CSS , JS 
@@ -178,28 +185,17 @@ Browser
 * Networking basics
 * Coding guidelines and Pull Request Review comments  , Naming Conventions
 
-## Design
-* Front End: UI Patterns , Web Design  
-* Mobile : Mobile Patterns (IOS and Android)
-* API Design : API Specification
-* Back End : DB Design , DB Models OLTP , DWBI | Effective Effective SQL Query and Performance Tuning
-* Integration : Cloud  Native Patterns , EAI
+**Dev tools**
+* notepad++
+* github
+* docker
+* VisualStudio 
+* Eclipse R - Stats Analysis
+* Python - Scripts and lib for helper utilities 
+* SQL - DB Scripts
 
 
-## Dev Interview Topics
-1. DSA : Whiteboard Coding , O(n) notation
-1. System Design(High Scalability/WhitePapers)
-1. OOAD/GoF/RDBMS
-1. Coding Guidelines : Pull Request Code review comments 
-1. Solve Leetcode problems
-  * Start 10 warm up ,Beginner 20 easy , Med 20 med
-  * Basic (Array20 ,LL10,Tree10 , Str10) 
-  * Exp(Array60 , LL40, BT40, Str40 , Graph20)
-1. Interview Pattern (50 min) , Multiple rounds
-1. Approach : discuss problem  20-25 , organize thoughts , edge cases, validate approach w/ interviewer )
-1. Behavioral : 3 Good , 3 Bad | What have you learned & what will you try differently next time)
-
-## Sample Projects
+**Sample Projects**
 * Passport automation System
 * Book Bank
 * Online Exam Registration
@@ -210,21 +206,6 @@ Browser
 * Credit Card Processing
 * E-book management System.
 * Recruitment system
-
-
-
-## Dev sites
-**IDE**
-- VisualStudio 
-- Eclipse R - Stats Analysis
-- Python - Scripts and lib for helper utilities 
-- SQL - DB Scripts
-
-
-
-
-
-
 
 
 ## PDM Tech
