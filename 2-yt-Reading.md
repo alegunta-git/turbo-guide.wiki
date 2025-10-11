@@ -23,6 +23,15 @@
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
+## ML
+* The Strange Math That Predicts (Almost) Anything : https://youtu.be/KZeIEiBrT_w?si=cgpTdQBkj7iGJ3em
+* MIT ML : https://youtube.com/playlist?list=PLxC_ffO4q_rW0bqQB80_vcQB09HOA3ClV&si=d0Db2VuhgheR5Vkw
+
+
+## System Design
+* system design : https://www.youtube.com/watch?v=F2FmTdLtb_4&list=WL&index=6&pp=gAQBiAQB
+* bbg sd : https://www.youtube.com/watch?v=EyMRZpgJUuc&list=WL&index=9&pp=gAQBiAQB
+
 
 
 ## Project Management
@@ -31,9 +40,7 @@
 ## BSA
 * pradeepa : https://www.youtube.com/watch?v=LktbfHdEm-U&list=WL&index=3&pp=gAQBiAQB
 
-## System Design
-* system design : https://www.youtube.com/watch?v=F2FmTdLtb_4&list=WL&index=6&pp=gAQBiAQB
-* bbg sd : https://www.youtube.com/watch?v=EyMRZpgJUuc&list=WL&index=9&pp=gAQBiAQB
+
 
 
 ## Dev
@@ -60,6 +67,8 @@
 ## Tools
 * agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
 * Use Other People's Code on GitHub in 15 Min  : https://youtu.be/CT1zTWyZX5w?si=8j9pEu-E2SstcfRU
+* Best way to Find Jobs on Linkedin  : https://youtube.com/shorts/zZ19ogVIT04?si=18CSvhgGZrBAOqdy
+* Top 17 Most Popular Selling Items On Amazon : https://qikink.com/blog/most-popular-selling-items-on-amazon/
 
 
 ## lig
