@@ -2,30 +2,12 @@
 * https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
 * https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
 
-## tutorials
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* https://www.udemy.com/
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
 
 ## Writing
 * https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
 * [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
 * Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
 
-## Amazon
-* https://www.allthingsdistributed.com/2006/11/working_backwards.html
-* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
-* https://fibery.io/blog/product-management/amazon-6-pager/
-* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
-* [yelp support topics](https://biz.yelp.com/support-center)
-* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
-* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-
-## prog languages
-* https://docs.python.org/3/tutorial/index.html
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
 
 ## SDLC
 * https://srinathramakrishnan.wordpress.com/
