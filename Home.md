@@ -13,12 +13,10 @@ Welcome to the turbo-guide wiki!
 
 ## OKR Projects
 * Learn cooking
-* JS : CV and LI , q bank , implementation
 * Fin Records 
 * Fin p/f
-* Read Gita 
-* ai tools 
-* Learn DSA and ML
+* Learn DSA - Done , ML - WIP , AI Tools - WIP 
+* JS : CV and LI , q bank , implementation
 
 
 
