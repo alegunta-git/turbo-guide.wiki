@@ -11,6 +11,17 @@ Welcome to the turbo-guide wiki!
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |     |     |
 
 
+## OKR Projects
+* Learn cooking
+* JS : CV and LI , q bank , implementation
+* Fin Records 
+* Fin p/f
+* Read Gita 
+* ai tools 
+* Learn DSA and ML
+
+
+
 ## OKR Reading 
 | Topic                   | Status  | Timeline                 | Comments                        |
 |-------------------------|---------|--------------------------|---------------------------------|
