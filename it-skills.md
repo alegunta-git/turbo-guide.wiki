@@ -1,3 +1,55 @@
+
+## LIG
+* prayer
+* get organized home
+* cooking
+* driving 
+* online shopping
+* mobile apps usage 
+
+## EPC
+* electrician
+* plumbing
+* carpentry
+
+## Study
+* speed reading
+* note taking
+* writing
+* APA
+* cbse exam prep 
+
+## Web tools
+* chrome 
+* firefox 
+* google search
+
+## MS Office
+* ms word 
+* ms excel
+* ms ppt
+* ms project
+* ms teams 
+* ms outlook
+
+## g suite
+* g docs 
+* g sheets
+* g ppt
+* g drive 
+
+## Dev tools
+* notepad++
+* github
+* docker
+
+## IT Exams
+* pmp exam 
+* babok
+* aws exam
+* ms azure exam 
+
+
 ## IT Certifications
 
 **Certification SDLC**
