@@ -16,17 +16,45 @@
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.nytimes.com/
 
-## Google
-* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
-* [G Scholar](https://scholar.google.com/)
-* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
-* https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
+## The Hindu editorial
+* link : https://www.youtube.com/watch?v=qhhgmvu8wGA&list=WL&index=2&pp=gAQBiAQB
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+
+## Press Release
+* Read Newspaper , Identify Key message in np article 
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+
+## Kindle
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+* https://kindle.amazon.com/your_highlights
 
 ## Amazon
 * https://www.amazon.in/
 * https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
 * https://www.flipkart.com/books-store
 * https://shopping.google.com/?pli=1)
+
+## Book Search
+* book summary good to great
+* amz - amazon services in action - customers also viewed
+* amazon books best sellers 2024
+* G search : books business analyst / data structures and algorithms / devops / project management / agile 
+* intitle:index.of?pdf java complete reference
+* https://libgen.is/
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+* [G books](https://books.google.com/)
+* https://theswissbay.ch/pdf/Gentoomen%20Library/
+
+## Google
+* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
+* [G Scholar](https://scholar.google.com/)
+* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
+* https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
+
 
 ## Utils
 * https://mail.rediff.com/cgi-bin/login.cgi
