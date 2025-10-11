@@ -1,23 +1,8 @@
-## LIG
-* prayer
-* get organized home
-* cooking
-* driving 
-* zed :  https://www.youtube.com/watch?v=-1qX1l4opuA&list=WL&index=1&pp=gAQBiAQB
-* online shopping
-* mobile apps usage 
-
-## EPC
-* electrician
-* plumbing
-* carpentry
-
-## Study
-* speed reading
-* note taking
-* writing
-* APA
-* cbse exam prep 
+## tutorials
+* http://www.w3schools.com/
+* https://www.tutorialspoint.com/
+* https://www.udemy.com/
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
 
 ## Writing
 * https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
@@ -32,13 +17,6 @@
 * [yelp support topics](https://biz.yelp.com/support-center)
 * Amazon Whitepapers : https://aws.amazon.com/whitepapers/
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
-
-
-## tutorials
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-* https://www.udemy.com/
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
 
 ## prog languages
 * https://docs.python.org/3/tutorial/index.html
@@ -58,23 +36,13 @@
 
 
 ## Dev
-Dev Interview
 * https://github.com/ByteByteGoHq/coding-interview-patterns
 * https://www.youtube.com/@ByteByteGo/videos
-
-
-Algorithms
 * solve dsa O(n) : https://www.youtube.com/watch?v=6j8uLDZMXUg&list=WL&index=13&pp=gAQBiAQB
 * a* algo distance calc : https://www.youtube.com/watch?v=3tzVK2ixHEg&list=WL&index=4&pp=gAQBiAQB
 * math ai : https://www.youtube.com/watch?v=XS4YIvVbZt8&list=WL&index=5&pp=gAQBiAQB
 * 10 github repo : https://www.youtube.com/watch?v=a1ehrFHAX7g&list=WL&index=4&pp=gAQBiAQB
 
-
-Web tech
-* html dom , css
-* react
-* json 
-* api , rest , http
 
 
 ## QA
@@ -88,43 +56,11 @@ Web tech
 * https://www.oracle.com/in/
 * https://www.citehr.com/
 
-## Devops
 
-
-
-## Web tools
-* chrome 
-* firefox 
-* google search
-
-## MS Office
-* ms word 
-* ms excel
-* ms ppt
-* ms project
-* ms teams 
-* ms outlook
-
-## g suite
-* g docs 
-* g sheets
-* g ppt
-* g drive 
-
-## Dev tools
-* notepad++
-* github
-* docker
-
-## IT Exams
-* pmp exam 
-* babok
-* aws exam
-* ms azure exam 
-
-
-## school
+## lig
 * https://ncjindalps.com/
+* zed driving :  https://www.youtube.com/watch?v=-1qX1l4opuA&list=WL&index=1&pp=gAQBiAQB
+
 
 ## Travel 
 * wittyspace : https://www.youtube.com/watch?v=A-YUBRCM2Ds&list=WL&index=5&pp=gAQBiAQB
