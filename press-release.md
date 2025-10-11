@@ -24,6 +24,7 @@
 * https://www.pib.gov.in/PressReleasePage.aspx?PRID=2166787
 * https://ommcomnews.com/odisha-news/odisha-launches-ama-sathi-whatsapp-chatbot-for-seamless-citizen-services/
 * https://www.financialexpress.com/money/after-da-hike-biggest-cghs-rate-revision-in-15-years-for-central-govt-employees-details-here-3998723/
+* using ai : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176781
 
 
 
