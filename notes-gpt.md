@@ -1,9 +1,3 @@
-## MCP
-* https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
-
-## Copilot
-* tt cpt : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
-
 ## perplexity 
 * perplexity tasks for stock mkt news snippet : https://youtu.be/EK-CsG8gKA8?si=P63Er3CEEek9Ttek
 * tech g : https://youtu.be/xVUV9gFq0YA?si=VkjJvmHqLITfff2B
@@ -14,13 +8,32 @@
 * https://www.makeuseof.com/perplexity-like-google-it-can-do-more/
 * p ovw 30 min : https://youtu.be/Z5EjbBPri-c?si=XIaQuwd9MuyCP3mp
 
-## Comet
-How to use Perplexity’s Comet browser to complete online tasks - The Hindu 
-"So, how do I use this browser to complete some tasks and automate a few others? The magic is in the assistant button nestled up on the sidebar or in-page tool. You can use this for the most basic AI tasks like summarizing text on a webpage, extracting key points, asking for translation support, comparing multiple sources, and asking questions to get contextually relevant informatio"
+## Copilot
+* tt cpt : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
+* https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
+* agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
+* mcp server : https://www.youtube.com/shorts/4nvrdYEvR_k
 
+## Claude
+* Claude chrome : https://youtu.be/mCj4kx_P2Ak?si=rM9myKbFqi1olg7k
+* sonnet : https://www.youtube.com/watch?v=Tdg_lkCMzY0&list=LL&index=1&pp=gAQBiAQB
+
+## gemini
+* ask google ai : https://youtu.be/sxUBThVQLjU?si=mQUzSJvJ5M9QeEo8
+* image to table : https://www.youtube.com/watch?v=I7QUi8Kyqo8&list=WL&index=2&pp=gAQBiAQB
+* resume gemini : https://www.youtube.com/watch?v=KIWdgg_0TlI&list=WL&index=11&t=120s&pp=gAQBiAQB
+
+## ai tools
+* AI Utils : Remove.bg , 12ft.io 
+* Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com Paraphrase , Overleaf : Cv prep
+* [best ai tools](https://youtu.be/eFy8tepEByw?si=U13WBIEPfgUUyNdy)
+* ai tools lit review : https://www.youtube.com/watch?v=0dJj3XpTey0&list=WL&index=6&pp=gAQBiAQB
+* ai browser : https://www.youtube.com/shorts/RJjQLbzPQQ0
+* ai tools cmp : https://www.youtube.com/shorts/QyiSsApvyc4
+* https://www.livemint.com/technology/tech-news/8-chatgpt-prompts-that-could-help-you-master-a-new-language-in-30-days-reveals-ai-expert-11759122124403.html
 
 ## Chatgpt
-gpt cheatsheet
+cheatsheet
 * https://quickref.me/chatgpt#research
 * https://it.ie/wp-content/uploads/2025/04/Microsoft-Copilot-Cheatsheet.pdf
 * https://www.algonquincollege.com/its/files/2024/03/Copilot-Cheat-Sheet.pdf
@@ -34,7 +47,6 @@ basics
 * [chrome extension](https://youtu.be/W-7h6XHXecA?si=iYPs3uVMchBQeTnM)
 * 10 gpt hacks : https://www.youtube.com/watch?v=-fopYsgFdzc&list=WL&index=10&pp=gAQBiAQB
 * edit manuscript : https://www.youtube.com/shorts/tj5u5iDGv14
-* t tube copilot : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
 * t tube : https://www.youtube.com/playlist?list=PL_dhPga7ruuf4tmDAmBmcjcoqrrD_N_fK
 
 gpt sdlc
@@ -43,39 +55,21 @@ gpt sdlc
 * [reqs template gpt](https://www.youtube.com/watch?v=cDEgHCWhP-k&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=39&pp=gAQBiAQB)
 * how gpt works : https://www.youtube.com/watch?v=WAmStcjN4xI&list=LL&index=24&pp=gAQBiAQB
 * gpt useful : https://www.youtube.com/watch?v=zIWqTJu9HaA&list=WL&index=12&pp=gAQBiAQB
-* mcp server : https://www.youtube.com/shorts/4nvrdYEvR_k
-
 
 finance
 * [cgpt fin analysis](https://www.youtube.com/watch?v=szYnd9qzzIk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=45&pp=gAQBiAQB)
 * [cgpt save money](https://www.youtube.com/watch?v=tDnW0riCvKU&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=16&pp=gAQBiAQB)
 * shankar tips : https://www.youtube.com/watch?v=PShaZFgL3N8&list=PLmMyXRtEtJEbMgCiyJvriaCDSTttC6HAy&index=3&pp=gAQBiAQB
 
-
-## Claude
-* Claude chrome : https://youtu.be/mCj4kx_P2Ak?si=rM9myKbFqi1olg7k
-* sonnet : https://www.youtube.com/watch?v=Tdg_lkCMzY0&list=LL&index=1&pp=gAQBiAQB
-
-## gemini
-* ask google ai : https://youtu.be/sxUBThVQLjU?si=mQUzSJvJ5M9QeEo8
-* image to table : https://www.youtube.com/watch?v=I7QUi8Kyqo8&list=WL&index=2&pp=gAQBiAQB
-* resume gemini : https://www.youtube.com/watch?v=KIWdgg_0TlI&list=WL&index=11&t=120s&pp=gAQBiAQB
-
-ai tools
-* AI Utils : Remove.bg , 12ft.io 
-* Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com Paraphrase , Overleaf : Cv prep
-* [best ai tools](https://youtu.be/eFy8tepEByw?si=U13WBIEPfgUUyNdy)
-* ai tools lit review : https://www.youtube.com/watch?v=0dJj3XpTey0&list=WL&index=6&pp=gAQBiAQB
-* ai browser : https://www.youtube.com/shorts/RJjQLbzPQQ0
-* ai tools cmp : https://www.youtube.com/shorts/QyiSsApvyc4
-* https://www.livemint.com/technology/tech-news/8-chatgpt-prompts-that-could-help-you-master-a-new-language-in-30-days-reveals-ai-expert-11759122124403.html
-
-
-
 ## Work
 * "What challenges is [Company] facing right now?"
 * "Provide a comprehensive competitive analysis of the top five cloud computing providers, including their market share, key offerings, recent innovations, customer satisfaction levels, and growth strategies."
 * ”Create a detailed budget plan for the annual company retreat, including estimated costs for venue, catering, activities, and transportation, with a total budget limit of $10,000.”
+
+
+## Finance
+YT SME : How I Automated My Stock Analysis with Perplexity Tasks"
+Provide a comprehensive summary of all LSE RNS announcements from the past 24 hours. Focus on: 1) Price-sensitive announcements, 2) Merger and acquisition activity, 3) Trading updates and profit warnings, 4) Director dealings and shareholding changes, 5) Dividend announcements. 6) FY and Interim Company Results. For each significant announcement, include the company ticker, announcement type, key details, and potential market impact. Format as a digestible morning briefing."
 
 notion AI
 * Create a business plan for a subscription-based AI tutoring platform.
@@ -105,12 +99,6 @@ others
 * Summarize the sentiment of the above mentioned comments.
 * Suggest 5 FAQs related to custom orders and special sizes, as that's one of the specialties of my clothing store.
 * Suggest a few strategies to improve the customer service at my clothing store.
-
-## Finance
-YT SME : How I Automated My Stock Analysis with Perplexity Tasks"
-Provide a comprehensive summary of all LSE RNS announcements from the past 24 hours. Focus on: 1) Price-sensitive announcements, 2) Merger and acquisition activity, 3) Trading updates and profit warnings, 4) Director dealings and shareholding changes, 5) Dividend announcements. 6) FY and Interim Company Results. For each significant announcement, include the company ticker, announcement type, key details, and potential market impact. Format as a digestible morning briefing."
-
-
 
 ## gpt dev
 Functions
@@ -158,5 +146,8 @@ Intvw
 * Act as a technical interviewer and ask 5 questions on frontend development. Please note that these questions should be based on the first round that is a techincal round
 I have 5 years of experience in HTML, CSS, JavaScript and React. I want to create a tech resume for the top companies in India. Please help me make my resume.
 
+## Comet
+How to use Perplexity’s Comet browser to complete online tasks - The Hindu 
+"So, how do I use this browser to complete some tasks and automate a few others? The magic is in the assistant button nestled up on the sidebar or in-page tool. You can use this for the most basic AI tasks like summarizing text on a webpage, extracting key points, asking for translation support, comparing multiple sources, and asking questions to get contextually relevant informatio"
 
 
