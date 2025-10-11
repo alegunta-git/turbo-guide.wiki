@@ -26,6 +26,7 @@
 
 
 ## Project Management
+* PM Yang bin : https://youtu.be/I18NYT_1zzw?si=oOYwvSspETAtDvTE
 
 ## BSA
 * pradeepa : https://www.youtube.com/watch?v=LktbfHdEm-U&list=WL&index=3&pp=gAQBiAQB
@@ -42,7 +43,7 @@
 * a* algo distance calc : https://www.youtube.com/watch?v=3tzVK2ixHEg&list=WL&index=4&pp=gAQBiAQB
 * math ai : https://www.youtube.com/watch?v=XS4YIvVbZt8&list=WL&index=5&pp=gAQBiAQB
 * 10 github repo : https://www.youtube.com/watch?v=a1ehrFHAX7g&list=WL&index=4&pp=gAQBiAQB
-
+* solve dp : https://youtu.be/uUjFL0C-vY0?si=SdRSh1mzDn39Y7Wg
 
 
 ## QA
@@ -55,6 +56,10 @@
 * https://online.stanford.edu/
 * https://www.oracle.com/in/
 * https://www.citehr.com/
+
+## Tools
+* agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
+* Use Other People's Code on GitHub in 15 Min  : https://youtu.be/CT1zTWyZX5w?si=8j9pEu-E2SstcfRU
 
 
 ## lig
