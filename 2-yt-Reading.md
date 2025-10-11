@@ -6,12 +6,6 @@
 * wittyspace : https://www.youtube.com/watch?v=A-YUBRCM2Ds&list=WL&index=5&pp=gAQBiAQB
 * mapping world : https://www.youtube.com/watch?v=buUtYhRrG-M&list=WL&index=6&pp=gAQBiAQB
 
-## Agile
-* https://www.scrum.org/
-* https://www.scrumalliance.org/
-* https://online.stanford.edu/
-* https://www.oracle.com/in/
-* https://www.citehr.com/
 
 ## Tools
 * agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
@@ -47,22 +41,5 @@
 * basic tech : https://www.youtube.com/playlist?list=PLsjUcU8CQXGEf4fn5o5GYdhnhPCLpdIJ1
 * useful tools : https://www.youtube.com/playlist?list=PLsjUcU8CQXGGmdZ2n0qeYzrfgElvdXxHz
 
-## nptel
-* ml sudeshna : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* dsa n garg : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBEcTkc8zQS0-M3eEkFiqJZd
-* algo design : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBE5VcLIv1xIFMRpGu3BQneh
-* cloud : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBG50J8z_UxQDmKUfmJCeIev
-* daa : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBFkDirZzN3QjtS-DoeULl35
-* data mining : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBHusXLfKK514IuX5jUsTJSz
-
-
-## mit ocw
-* https://ocw.mit.edu/
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* https://opencw.aprende.org/courses/most-visited-courses/
-* https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
-* https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/video_galleries/lecture-videos/
-* https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures/
-* https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/lecture-videos/
 
 
