@@ -367,6 +367,47 @@ g suite
 - Release Management
 
 ## IT Apps
+**MS Windows Applications**  
+* Core MS ofc : Onenote ,  Powerpoint , Excel  , Word         
+* Others MS ofc: Outlook , MS Project , MS Visio                           
+* Utils 1 : File explorer , MS paint ,MS Photo ,  Adobe Reader    
+* Utils2 : notepad++ ,  7 zip , snipit , greenshot                   
+* OS: Win 10 ,Win 11                                          
+
+**Top Apps**  
+* Browser : Chrome , Edge   
+* MS ofc : Excel , Word , onenote  
+* Win Utils : Notepad , File explorer , MS Photos  
+* BASB/Note taking apps :github wiki , Evernote , onenote , Notion , obsidian , apple notes, g keep , joplin md       
+* Images : GIMP , IrfanView , Greenshot ,ilovepdf , iloveimg                                            
+* pdf/epub Reader :  Adobe Reader , Apple Books  , Foxit ,Readera , Digital edition                                           
+* Learning :  Notes(google docs) ,ppt(slideshare) , Wordpress , blogger   
+* Recording : Jing , Camtasia , Snagit                                  
+
+
+**Software Suggestions Ankit Fadia**
+- 99designs 
+- Airdroid  Any.do 
+- Bufferapp(scheduled post)	Clipular.com	Contacts	
+- Docsend	Domainr.com (go daddy) Doodle.com
+- Evernote 	Flickr	Followup cc		
+- Github and stackoverflow Google Keep (reminder)	
+- Google hangouts	Google.com/events
+- Hootsuite  	Infograph (easely)		
+- Kindle / google drive	Klout	Leads Launchrock	 Linkedin /FB 
+- Media.mi.edu	Mindnote	Movefun	Myfitness.pal Odesk freelanc 
+- Pocket (save articles)	Pulse 	Pushbullet.com	
+- Rapportive	Refresh (feeds)
+- Shareholic.com 	Skype	SmartrInbox	Stackexchange quora  
+- Streak.com ( mail pening)	Sync padapp
+- Time tracker	Toggl		Trello	Twiki.org/mediawiki
+- Unroll.me (clean inbox)	Wisestamp(email Sign)
+
+
+
+
+
+
 **Programmer Sites**
 - Quora , 
 - Reddit programming , 
@@ -418,20 +459,3 @@ g suite
 * Mobile dev : App.itize.us , Twotoasters.com/blogs/ideas , Swift llanguage 
 * Popular APIs : Google Map , Uber , Facebook , Stripe  , Twilio , Foursquare
 
-**Software Suggestions Ankit Fadia**
-- 99designs 
-- Airdroid  Any.do 
-- Bufferapp(scheduled post)	Clipular.com	Contacts	
-- Docsend	Domainr.com (go daddy) Doodle.com
-- Evernote 	Flickr	Followup cc		
-- Github and stackoverflow Google Keep (reminder)	
-- Google hangouts	Google.com/events
-- Hootsuite  	Infograph (easely)		
-- Kindle / google drive	Klout	Leads Launchrock	 Linkedin /FB 
-- Media.mi.edu	Mindnote	Movefun	Myfitness.pal Odesk freelanc 
-- Pocket (save articles)	Pulse 	Pushbullet.com	
-- Rapportive	Refresh (feeds)
-- Shareholic.com 	Skype	SmartrInbox	Stackexchange quora  
-- Streak.com ( mail pening)	Sync padapp
-- Time tracker	Toggl		Trello	Twiki.org/mediawiki
-- Unroll.me (clean inbox)	Wisestamp(email Sign)
