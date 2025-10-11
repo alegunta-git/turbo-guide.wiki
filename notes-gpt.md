@@ -12,6 +12,7 @@
 * voice assistant : https://www.youtube.com/watch?v=cMTzqBLcUyc&list=LL&index=28&pp=gAQBiAQB
 * p doc : https://www.youtube.com/shorts/TrscW0hhx3E
 * https://www.makeuseof.com/perplexity-like-google-it-can-do-more/
+* p ovw 30 min : https://youtu.be/Z5EjbBPri-c?si=XIaQuwd9MuyCP3mp
 
 ## Comet
 How to use Perplexity’s Comet browser to complete online tasks - The Hindu 
