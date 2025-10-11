@@ -20,40 +20,22 @@
 * Conx user guide
 * Prcl PR SME review comments TB GD SP
 
-## Tasks
-* Org etw files
-* 1p doc outline : what cb does in kitchen ,plan KT minor task
-* Calc 2024 : s test , doc fees
-* dmart clothes box 
-* mbl chng plan
-* Doc dentist : crown , dental implant
+## OKR Reading 
+| Topic                   | Status  | Timeline                 | Comments                        |
+|-------------------------|---------|--------------------------|---------------------------------|
+| LIG cooking             |         |                          |Try some basic stuff rice daal idly |
+| epc skills              |         |                          |                                 |
+| Finance                 | R1      |                          | get good w/ case studies , calc |
+| gpt tools               | 10%     | Aug onwards              |                                 |
+| Case Int                | 0%      |                          |                                 |
+| PM                      | ?       | 2020                     | rvw for intvw                   |
+| Agile , Devops          | ?       | 2020                     | concepts                        |
+| BSA                     |         |                          |                                 |
+| Design FE BE API        |         |                          |                                 |
+| Dev Int SD series       | R1      | 2023 Dec 2024 Feb        | concepts                        |
+| Dev Int DSA             | R1      | CTC April Patterns Sep   | concepts                       |
+| ML                      | R1      | Aug Sep                  | concepts                        |
+| UPSC                    | R1      | 2024 Feb July            |                                 |
 
-## work ofc
-* Ofc q4 okr - TBD
-* latest sal docs
-* It returns docs
-* BN notes
-* MB notes
-* TB comments PR
-* Estimation SheetP
-* Pmo resource tracker API TP C
-* Investment tracker API TP C
-* P api docs 1 2 3
-
-## Pfinance
-* fin trackers gd co
-* pfin tasks list 
-* org papers
-* Cl fin tasks mf etc
-* Model pf : dhirendra p/f , Gain fin freedom case study
-* amendments ekahta : name change vst aro horamavu sbmt docs 
-* ofc Health Insurance :  Check insurance docs , Print Ofc health insurance
- 
-**ofc EPF**
-- uan and password details check
-- Login details
-- Check actual amount
-- access passbook for latest balance
-- e-nomination process 
 
 
