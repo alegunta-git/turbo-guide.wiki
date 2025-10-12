@@ -1,3 +1,11 @@
+## word roots
+* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
+* [rootchart](http://www.prefixsuffix.com/rootchart.php)
+* https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
+* https://en.wikipedia.org/wiki/Glossary_of_medicine
+
+
+
 ## Win search
 * win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 * search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
