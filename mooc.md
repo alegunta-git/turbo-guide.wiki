@@ -6,7 +6,44 @@
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
 * [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
+* cmd box MS teams : https://youtu.be/Fz7b17XHY5s?si=sbGmUV4p1Dbp-wS_
+* [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
+* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
+* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
+* [g search reunion](https://youtu.be/gHGDN9*oFJE?si=Ddl0Rez84DM5OYNc)
+* [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
+* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+* [Google Search Results Page * Overview * YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
+* [art of googling](https://www.youtube.com/watch?v=bNbPtThW2fM&list=WL&index=2&pp=gAQBiAQB)
+* g search tips student : https://www.youtube.com/watch?v=dxa0VBa8vqc&list=LL&index=2&pp=gAQBiAQB
+* [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 
+
+## ddg bangs tutorial
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
+* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
+* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
+* [ddg Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
+* [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
+* [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+* [Use Google to Find Anything](https://www.youtube.com/watch?v=bFANqJb7XGo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=20)
+* [How to search smartly at Google](https://www.youtube.com/watch?v=2ZV1S-zNqQ8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=10)
+* ["Google It" like a Senior SW Engr](https://www.youtube.com/watch?v=cEBkvm0-rg0&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
+* [Google Like A Pro: 10 Tips](https://www.youtube.com/watch?v=233YZ6Fh1v4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=22)
+* [Google Hacking - Hidden Google Tricks - YouTube](https://www.youtube.com/watch?v=Ft5gND96EBk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=16)
+* [Google Search Like a Hacker [Tutorial] - YouTube](https://www.youtube.com/watch?v=z8_qz938wFU&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
+
+
+## Seo
+* [101 blog titles](https://seo.co/blog-post-title-ideas/)
+* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
+* [popular keywords](https://www.wordstream.com/popular-keywords)
 
 
 ## udemy
