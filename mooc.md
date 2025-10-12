@@ -57,6 +57,7 @@
 * [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
 * Essays of WB
 * Come into trading room
+* https://www.cse.iitb.ac.in/~soumen/ 
 
 
 ## udemy
