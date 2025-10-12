@@ -38,6 +38,18 @@
 | Tom Mitchell Machine Learning McGraw Hill                           | Sep 09  |
 | Machine Learning in action                                          | Oct 10  |
 
+**Dev Interview**
+| Book                  | Date      |
+|-----------------------|-----------|
+| DSA Hubbard           | Feb 2-6   |
+| String algo Narasimha | Apr  9    |
+| Crack Code int        | Apr 10-19 |
+| System Design 1       | Dec 2023  |
+| System Design 2       | Feb 2024  |
+| Coding int patterns   | Oct 3-6   |
+| 150 leet code         |           |
+
+
 **UPSC** 
 | Book                 | Date    |
 |----------------------|---------|
@@ -45,15 +57,6 @@
 | upsc interview prep, | Feb 6-8 |
 | committee report     | Feb 3-4 |
 | pyqs                 | Feb 4-7 |
-
-
-**pfinance**
-|  Book          | Date    |
-|----------------|---------|
-| NISM 1         | May 1-3 |
-| NISM 2         | May 4-6 |
-| tvm pbm set    |         |
-| yt case study  |         |
 
 ## Consultant          
 |  Book          | Date    |
@@ -63,13 +66,20 @@
 | Case in Point  |         |
 | Mck Case Book  |         |
 
-PM Interview
+**PM Interview**
 |  Book          | Date    |
 |----------------|---------|
 | 101 pm problem | Apr 10  |
 | Dev mgr qs     | Apr 11  |
 | pm 300 qs      | Apr 25  |
 
+**pfinance**
+|  Book          | Date    |
+|----------------|---------|
+| NISM 1         | May 1-3 |
+| NISM 2         | May 4-6 |
+| tvm pbm set    |         |
+| yt case study  |         |
 
 
 
