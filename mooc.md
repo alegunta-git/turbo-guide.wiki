@@ -3,6 +3,10 @@
 * search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
 * ms teams cmd : https://www.youtube.com/watch?v=Fz7b17XHY5s&list=WL&index=11&pp=gAQBiAQB
 * copilot tips :  https://www.youtube.com/watch?v=MuocazjjZmc&list=WL&index=10&pp=gAQBiAQB
+* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
+
 
 
 ## udemy
