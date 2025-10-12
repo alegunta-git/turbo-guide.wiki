@@ -45,6 +45,19 @@
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 
+## Zerodha
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/modules/
+* https://zerodha.com/varsity/module/personalfinance/
+* [Fin Formulas index](https://financeformulas.net/index.html)
+
+## pfin Masters
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* Essays of WB
+* Come into trading room
+
 
 ## udemy
 * https://www.udemy.com/
