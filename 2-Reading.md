@@ -10,7 +10,7 @@
 * k gpt finance
 
 
-### ofc reading
+## ofc reading
 * Form processor docs
 * Prcl user guide	
 * Prcl videos	
@@ -53,7 +53,7 @@
 | committee report     | Feb 3-4 |
 | pyqs                 | Feb 4-7 |
 
-## Consultant          
+**Consultant**          
 |  Book          | Date    |
 |----------------|---------|
 | Minto Pyramid  | Apr 1-2 |
