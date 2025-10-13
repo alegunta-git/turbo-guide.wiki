@@ -1,10 +1,11 @@
 **errands**
 * Org etw files
-* 1p doc outline : what cb does in kitchen ,plan KT minor task
-* Calc 2024 : s test , doc fees
-* dmart clothes box 
 * mbl chng plan
 * Doc dentist : crown , dental implant
+
+ideas
+* 1p doc outline : what cb does in kitchen ,plan KT minor task
+* Calc 2024 : s test , doc fees
 
 **work ofc**
 * Ofc q4 okr TBD
@@ -26,7 +27,6 @@
 * Model pf : dhirendra p/f , Gain fin freedom case study
 * amendments ekahta : name change vst aro horamavu sbmt docs 
 * ofc Health Insurance :  Check insurance docs , Print Ofc health insurance
- 
 * ofc EPF
 * uan and password details check
 * Login details
@@ -34,8 +34,3 @@
 * access passbook for latest balance
 * e-nomination process 
 
-
-
-## scrub wiki 
-* oct.11 : whitepapers , sb gd img 
-* oct 12 : sb img , pins , yt pages 
