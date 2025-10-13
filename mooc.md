@@ -4,6 +4,9 @@
 * https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
 * https://en.wikipedia.org/wiki/Glossary_of_medicine
 
+## Tool
+* goldmine Training : https://www.goldmine.com/training/training_videos_dashboards.html
+
 
 ## Calculator
 * 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
