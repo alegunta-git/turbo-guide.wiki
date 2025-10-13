@@ -12,12 +12,18 @@ Welcome to the turbo-guide wiki!
 
 
 ## OKR Projects
-* Learn cooking
+* Fin
 * Fin Records 
 * Fin p/f
-* Learn DSA - Done , ML - WIP , AI Tools - WIP 
-* JS : CV and LI , q bank , implementation
-
+* lig
+* Learn cooking
+* skills
+* DSA - Done 
+* ML - Done , 
+* AI Tools - WIP 
+* JS 
+* Update CV and LI , 
+* review q bank , mock i
 
 
 
