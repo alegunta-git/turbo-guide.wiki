@@ -1,39 +1,29 @@
 ## LIG
 * prayer
-* **LIG 1** : Cooking , Driving 2w 4w , mobile apps usage
-* LIG2 : online shoppping , Device O&M , get organized home
+* get organized home
+* **Cooking** , 
+* Driving 2w 4w 
+* mobile apps usage
+* online shopping , 
+* Device O&M , 
 * EPC : electrician , plumbing , carpentry
 * tailoring 
+* 50 yt content ideas
+* pfinance , how to manage funds
+
+## To learn
 * **Consultant** : Mck Deck , Issue Tree 
 * **PM**: WBS , Finance Modeling 
 * PDM : Roadmap
-* Study Skills 
-* Speed reading ,
-* Writing , APA Format ,English Grammar 
-* Note Taking(Cornell,mindmap)
-* Tools
-* gpt : chatgpt , perplexity
-* Search : g search 
-* MS office : Excel : Formulas , fin modeling 
-* MS PPT : tips , shortcuts 
-* MS Project WBS , planview
-* 50 yt content ideas
-* pfinance , manage funds
-
-
 
 ## Study
-* speed reading
-* note taking
-* cbse exam prep 
-* writing
-* APA
+* speed reading , * Note Taking(Cornell,mindmap)
+* Writing , APA Format
+* cbse exam prep , English Grammar  
 
 ## Tools 
-gpt
-* chatgpt
-* perplexity 
-* gemini 
+* gpt : chatgpt , perplexity ,  gemini 
+* g search
 
 Browser
 * chrome 
@@ -42,9 +32,10 @@ Browser
 
 MS Office
 * ms word 
-* ms excel
-* ms ppt
-* ms project
+* ms excel , Formulas , fin modeling 
+* ms ppt , tips , shortcuts
+* ms project WBS 
+* Planview
 * ms teams 
 * ms outlook
 
