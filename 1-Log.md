@@ -2,7 +2,7 @@
 * Oct
 * 11 : whitepapers , sb gd img 
 * 12 : sb img , pings , yt wi , sb notes intvw , 
-* 13 : wi log , 
+* 13 : wi log , gcal mv items to tickler gk
 
 ## Movies
 * Sep
