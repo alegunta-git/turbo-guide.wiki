@@ -1,19 +1,14 @@
-* **2025 reading Approach** : Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+## 2025 reading Approach
+* (1) Daily 1 hr rdg ,2-3x revision , (2) books - gd/offline , (3) refer to gi and yt videos backup info
 
 ## Hard
-* Machine Learning System Design Interview ,  Oct 2025  H
-* Generative AI ( new topic 0 knw) H
+* Machine Learning System Design Interview ,  Oct 
+* Generative AI ( new topic 0 knw) H , Nov
 
 ## Reading
 * k perplexity
 * k gpt finance
-* Case in Point	
-* Wharton	
-* mck case Study	
-* PMP Guide	
-* Rita PMP	                    
-* tvm pbm set	
-* yt case study 
+
 
 ### ofc reading
 * Form processor docs
@@ -48,7 +43,7 @@
 | System Design 2       | Feb 2024  |
 | Coding int patterns   | Oct 3-6   |
 | 150 leet code         |           |
-
+| EPI                   |           |
 
 **UPSC** 
 | Book                 | Date    |
@@ -65,6 +60,8 @@
 | xls Winston    | Apr 6-7 |
 | Case in Point  |         |
 | Mck Case Book  |         |
+| wharton        |         |
+
 
 **PM Interview**
 |  Book          | Date    |
@@ -72,6 +69,8 @@
 | 101 pm problem | Apr 10  |
 | Dev mgr qs     | Apr 11  |
 | pm 300 qs      | Apr 25  |
+| Rita PMP       |    |
+| PMBOK          |    |
 
 **pfinance**
 |  Book          | Date    |
@@ -80,6 +79,4 @@
 | NISM 2         | May 4-6 |
 | tvm pbm set    |         |
 | yt case study  |         |
-
-
 
