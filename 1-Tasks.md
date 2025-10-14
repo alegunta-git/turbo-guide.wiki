@@ -1,3 +1,17 @@
+## OKR Projects
+* Fin
+* Fin Records 
+* Fin p/f
+* lig
+* Learn cooking
+* skills
+* DSA - Done 
+* ML - Done , 
+* AI Tools - WIP 
+* JS 
+* Update CV and LI , 
+* review q bank , mock i
+
 **errands**
 * Org etw files
 * mbl chng plan
