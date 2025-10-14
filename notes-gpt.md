@@ -154,3 +154,19 @@ How to use Perplexity’s Comet browser to complete online tasks - The Hindu
 "So, how do I use this browser to complete some tasks and automate a few others? The magic is in the assistant button nestled up on the sidebar or in-page tool. You can use this for the most basic AI tasks like summarizing text on a webpage, extracting key points, asking for translation support, comparing multiple sources, and asking questions to get contextually relevant informatio"
 
 
+## Aswani, Dinesh. Mastering Perplexity AI:
+Use case of Perplexity 
+* Students & Researchers – For academic work, thesis research, and fact verification.  
+* Business Professionals – For market research, competitor analysis, and report summaries.
+* Content Creators & Writers – For idea generation, topic exploration, and quick fact-checks.
+* General Users – For day-to-day questions, from “How does solar energy work?” to “What are the latest iPhone models?”
+
+Good Queries vs. Weak Queries
+* Weak: Tell me about marketing.  
+* Good: Explain five proven digital marketing strategies for small businesses, with real-world examples.
+
+Others
+* “Summarize today’s top three market news stories with sources,”
+* “Summarize the pros and cons of nuclear energy, citing sources from both sides of the debate.”
+
+
