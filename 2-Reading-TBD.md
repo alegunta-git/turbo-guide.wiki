@@ -1,5 +1,3 @@
-Todo : a)sb okr as wbs , sort timeline b) mv this to bk summaries
-
 ## 2025 reading Approach
 * Daily 1 hr rdg ,2-3x revision 
 * books - gd/offline 
