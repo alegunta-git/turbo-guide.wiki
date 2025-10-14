@@ -3,6 +3,7 @@
 * 11 : whitepapers , sb gd img 
 * 12 : sb img , pings , yt wi , sb notes intvw , 
 * 13 : wi log , gcal mv items to tickler gk
+* 14 : yt links
 
 ## Movies
 * Sep
@@ -26,4 +27,6 @@
 * 08 : Docs developer  , Copycat 101 , Yt shorts amz , qafox tools
 * 09 : Yt amz swiggy uber
 * 10 : Ml in action qr , pdf notes , Yt ml , tools ddl 
+* 11 : iit a gupta 
+* 13 : Ron fry , Medicine schl
 
