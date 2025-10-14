@@ -28,4 +28,4 @@
 * 11 : sb gd img wpaper 4h
 * 12 : sb img , pins , yt wi , intvw 6h
 * 13 : wi log , gcal mv items 1.5h
-* 14 : yt links 1.5 , wi 1h
+* 14 : yt links 1.5 , wi lig 1hr , s else 1 hr
