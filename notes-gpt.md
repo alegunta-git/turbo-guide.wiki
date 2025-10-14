@@ -7,6 +7,7 @@
 * p doc : https://www.youtube.com/shorts/TrscW0hhx3E
 * https://www.makeuseof.com/perplexity-like-google-it-can-do-more/
 * p ovw 30 min : https://youtu.be/Z5EjbBPri-c?si=XIaQuwd9MuyCP3mp
+* p pro : https://www.youtube.com/shorts/cXv2KCN7gFI
 
 ## Copilot
 * tt cpt : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
@@ -31,6 +32,8 @@
 * ai browser : https://www.youtube.com/shorts/RJjQLbzPQQ0
 * ai tools cmp : https://www.youtube.com/shorts/QyiSsApvyc4
 * https://www.livemint.com/technology/tech-news/8-chatgpt-prompts-that-could-help-you-master-a-new-language-in-30-days-reveals-ai-expert-11759122124403.html
+* 5 ai : https://www.youtube.com/shorts/BKlXKpTkDqk
+* free ai tools : https://www.youtube.com/shorts/FZml4h4uXJU
 
 ## Chatgpt
 cheatsheet
