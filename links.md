@@ -1,8 +1,3 @@
-mv this to bk download
-* https://theswissbay.ch/pdf/Gentoomen%20Library/
-* https://libgen.is/
-
-
 ## Tools
 * https://www.ilovepdf.com/jpg_to_pdf
 * https://textcleaner.net/
