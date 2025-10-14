@@ -179,6 +179,9 @@ resources
 * https://www.freegurukul.org/blog/vedamulu-pdf/
 * [NCERT Books](https://ncert.nic.in/textbook.php)
 * [DWBI](https://anuradhasrinivas.wordpress.com/wp-content/uploads/2013/03/data-warehousing-fundamentals-by-paulraj-ponniah.pdf)
+* https://theswissbay.ch/pdf/Gentoomen%20Library/
+* https://libgen.is/
+* pdfdrive , it ebooks 
 
 
 
