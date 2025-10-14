@@ -18,6 +18,7 @@ GTD
 * Keep it Simple Stupid , Duplication is Evil , Don't Repeat Yourself (DRY) , YAGNI : You aren't gonna need it , SOLID 
 
 Windows
+* win naviagtion : youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
 * win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 * win search files : https://youtu.be/ygXHEIn70yc?si=v6z2fytaa-RLRg25
 * search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
