@@ -23,6 +23,8 @@
 * ask google ai : https://youtu.be/sxUBThVQLjU?si=mQUzSJvJ5M9QeEo8
 * image to table : https://www.youtube.com/watch?v=I7QUi8Kyqo8&list=WL&index=2&pp=gAQBiAQB
 * resume gemini : https://www.youtube.com/watch?v=KIWdgg_0TlI&list=WL&index=11&t=120s&pp=gAQBiAQB
+* ask qs study : https://www.youtube.com/watch?v=P7vhAF9Dr4o&list=WL&index=4&pp=gAQBiAQB
+
 
 ## ai tools
 * AI Utils : Remove.bg , 12ft.io 
