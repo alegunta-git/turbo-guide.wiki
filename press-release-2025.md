@@ -16,6 +16,7 @@
 * using ai : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176781
 * Biomedical Research Careers : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176765
 * List of outcomes : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176707
+* Inclusive work space : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2178389
 
 
 
