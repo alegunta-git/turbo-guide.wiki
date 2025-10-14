@@ -1,31 +1,39 @@
-## Kindle
-* https://www.amazon.com/sendtokindle
-* https://read.amazon.in/landing
-* https://kindle.amazon.com/your_highlights
+mv this to bk download
+* https://theswissbay.ch/pdf/Gentoomen%20Library/
+* https://libgen.is/
+
+
+## Tools
+* https://www.ilovepdf.com/jpg_to_pdf
+* https://textcleaner.net/
+* [alt sw](https://alternative.me/)
+
+## Google
+* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
+* https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
+* [G books](https://books.google.com/)
+* [G Scholar](https://scholar.google.com/)
+* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
+* G Shopping : https://shopping.google.com/?pli=1
 
 ## Amazon
 * https://www.amazon.in/
 * https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
 * https://www.flipkart.com/books-store
-* https://shopping.google.com/?pli=1)
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
 
-## Book Search
+## Kindle 
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+* https://kindle.amazon.com/your_highlights
+
+## Book Search cmds
 * book summary good to great
 * amz - amazon services in action - customers also viewed
 * amazon books best sellers 2024
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * intitle:index.of?pdf java complete reference
-* https://libgen.is/
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-* [G books](https://books.google.com/)
-* https://theswissbay.ch/pdf/Gentoomen%20Library/
-
-## Google
-* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
-* [G Scholar](https://scholar.google.com/)
-* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
-* https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
 
 
 ## Utils
@@ -36,10 +44,7 @@
 * https://www.bbmp.gov.in/home
 * https://bbmptax.karnataka.gov.in/
 
-## Tools
-* https://www.ilovepdf.com/jpg_to_pdf
-* https://textcleaner.net/
-* [alt sw](https://alternative.me/)
+
 
 ## Travel 
 * https://www.google.com/travel/flights?gl=IN&hl=en
