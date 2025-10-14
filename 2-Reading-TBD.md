@@ -7,8 +7,14 @@ Todo : a)sb okr as wbs , sort timeline b) mv this to bk summaries
 
 ## This week
 * k perplexity
+	* read the book
+	* notes 
+	* ho p ai 
 * yt PM tool t pt
+	* view 
+	* take photos
 * k gpt finance
+
 
 ## This Month
 * Machine Learning System Design Interview ,  Oct 
@@ -39,47 +45,42 @@ Todo : a)sb okr as wbs , sort timeline b) mv this to bk summaries
 **Dev Interview**
 | Book                  | Date      |
 |-----------------------|-----------|
+| System Design 1       | Dec 2024  |
+| System Design 2       | Feb 2025  |
 | DSA Hubbard           | Feb 2-6   |
 | String algo Narasimha | Apr  9    |
 | Crack Code int        | Apr 10-19 |
-| System Design 1       | Dec 2023  |
-| System Design 2       | Feb 2024  |
 | Coding int patterns   | Oct 3-6   |
 | 150 leet code         |           |
 | EPI                   |           |
 
 **UPSC** 
+1. UPSC Series yt , books , Feb 2024 , May-Sep 2024
 1. Master Ans writing , Feb 1-5 
 1. committee report , Feb 3-4 
 1. pyqs  , Feb 4-7 
 1. upsc interview prep, Feb 6-8 
 
+**Consultant**
+* Minto Pyramid	Apr 1-2
+* xls Winston	Apr 6-7
+* Case in Point	
+* Mck Case Book	
+* wharton	
+
+PM Interview
+* 101 pm problem	Apr 10
+* Dev mgr qs	Apr 11
+* pm 300 qs	Apr 25
+* Rita PMP	
+* PMBOK	
 
 
-**Consultant**          
-|  Book          | Date    |
-|----------------|---------|
-| Minto Pyramid  | Apr 1-2 |
-| xls Winston    | Apr 6-7 |
-| Case in Point  |         |
-| Mck Case Book  |         |
-| wharton        |         |
+pfinance
+* NISM 1	May 1-3
+* NISM 2	May 4-6
+* tvm pbm set	
+* yt case study
 
 
-**PM Interview**
-|  Book          | Date    |
-|----------------|---------|
-| 101 pm problem | Apr 10  |
-| Dev mgr qs     | Apr 11  |
-| pm 300 qs      | Apr 25  |
-| Rita PMP       |    |
-| PMBOK          |    |
-
-**pfinance**
-|  Book          | Date    |
-|----------------|---------|
-| NISM 1         | May 1-3 |
-| NISM 2         | May 4-6 |
-| tvm pbm set    |         |
-| yt case study  |         |
 
