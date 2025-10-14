@@ -1,14 +1,15 @@
 ## 2025 reading Approach
-* (1) Daily 1 hr rdg ,2-3x revision , (2) books - gd/offline , (3) refer to gi and yt videos backup info
+* Daily 1 hr rdg ,2-3x revision 
+* books - gd/offline 
+* refer to gi and yt videos backup info
 
-## Hard
-* Machine Learning System Design Interview ,  Oct 
-* Generative AI ( new topic 0 knw) H , Nov
-
-## Reading
+## This week
 * k perplexity
 * k gpt finance
 
+## This Month
+* Machine Learning System Design Interview ,  Oct 
+* Generative AI ( new topic 0 knw) H , Nov
 
 ## ofc reading
 * Form processor docs
@@ -20,7 +21,6 @@
 * Prcl PR SME review comments TB GD SP
 
 ## OKR Reading 
-
 **Machine Learning**
 | Book                                                                | Date    |
 |---------------------------------------------------------------------|---------|
@@ -46,12 +46,12 @@
 | EPI                   |           |
 
 **UPSC** 
-| Book                 | Date    |
-|----------------------|---------|
-| Master Ans writing   | Feb 1-5 |
-| upsc interview prep, | Feb 6-8 |
-| committee report     | Feb 3-4 |
-| pyqs                 | Feb 4-7 |
+1. Master Ans writing , Feb 1-5 
+1. committee report , Feb 3-4 
+1. pyqs  , Feb 4-7 
+1. upsc interview prep, Feb 6-8 
+
+
 
 **Consultant**          
 |  Book          | Date    |
