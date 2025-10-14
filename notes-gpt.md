@@ -1,3 +1,15 @@
+To Learn
+* comet browser
+* chatgpt , open ai docs
+* perplexity , docs 
+* copilot 
+* ovw claude
+
+## t tube
+* chatgpt : https://www.youtube.com/playlist?list=PL_dhPga7ruuf4tmDAmBmcjcoqrrD_N_fK
+* copilot : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
+
+
 ## perplexity 
 * perplexity tasks for stock mkt news snippet : https://youtu.be/EK-CsG8gKA8?si=P63Er3CEEek9Ttek
 * tech g : https://youtu.be/xVUV9gFq0YA?si=VkjJvmHqLITfff2B
@@ -9,12 +21,6 @@
 * p ovw 30 min : https://youtu.be/Z5EjbBPri-c?si=XIaQuwd9MuyCP3mp
 * p pro : https://www.youtube.com/shorts/cXv2KCN7gFI
 
-## Copilot
-* tt cpt : https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
-* https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
-* agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
-* mcp server : https://www.youtube.com/shorts/4nvrdYEvR_k
-
 ## Claude
 * Claude chrome : https://youtu.be/mCj4kx_P2Ak?si=rM9myKbFqi1olg7k
 * sonnet : https://www.youtube.com/watch?v=Tdg_lkCMzY0&list=LL&index=1&pp=gAQBiAQB
@@ -24,6 +30,11 @@
 * image to table : https://www.youtube.com/watch?v=I7QUi8Kyqo8&list=WL&index=2&pp=gAQBiAQB
 * resume gemini : https://www.youtube.com/watch?v=KIWdgg_0TlI&list=WL&index=11&t=120s&pp=gAQBiAQB
 * ask qs study : https://www.youtube.com/watch?v=P7vhAF9Dr4o&list=WL&index=4&pp=gAQBiAQB
+
+## mcp
+* https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
+* agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
+* mcp server : https://www.youtube.com/shorts/4nvrdYEvR_k
 
 
 ## ai tools
@@ -52,7 +63,6 @@ basics
 * [chrome extension](https://youtu.be/W-7h6XHXecA?si=iYPs3uVMchBQeTnM)
 * 10 gpt hacks : https://www.youtube.com/watch?v=-fopYsgFdzc&list=WL&index=10&pp=gAQBiAQB
 * edit manuscript : https://www.youtube.com/shorts/tj5u5iDGv14
-* t tube : https://www.youtube.com/playlist?list=PL_dhPga7ruuf4tmDAmBmcjcoqrrD_N_fK
 
 gpt sdlc
 * [dev chatgpt](https://www.youtube.com/watch?v=sTeoEFzVNSc)
