@@ -1,3 +1,13 @@
+## Press Release
+* Read Newspaper , Identify Key message in np article 
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+* yt TH : https://www.youtube.com/watch?v=qhhgmvu8wGA&list=WL&index=2&pp=gAQBiAQB
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+
+
+## 2025 
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
 * India’s Fight Against Anemia : https://pib.gov.in/PressReleasePage.aspx?PRID=2122623
 * Trainee ias officer : https://pib.gov.in/PressReleasePage.aspx?PRID=2123043
