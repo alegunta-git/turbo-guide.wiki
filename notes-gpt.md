@@ -36,6 +36,7 @@ To Learn
 * https://www.infoworld.com/article/4063670/model-context-protocol-mcp-certification-when-will-it-arrive-and-what-will-it-mean.html
 * agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
 * mcp server : https://www.youtube.com/shorts/4nvrdYEvR_k
+* https://github.blog/ai-and-ml/github-copilot/how-github-copilot-and-ai-agents-are-saving-legacy-systems/
 
 
 ## ai tools
