@@ -168,6 +168,27 @@ How to use Perplexity’s Comet browser to complete online tasks - The Hindu
 "So, how do I use this browser to complete some tasks and automate a few others? The magic is in the assistant button nestled up on the sidebar or in-page tool. You can use this for the most basic AI tasks like summarizing text on a webpage, extracting key points, asking for translation support, comparing multiple sources, and asking questions to get contextually relevant informatio"
 
 
+## k p ai notes
+* “Summarize the trends in this customer satisfaction data,” or 
+* “Explain the findings of this survey on employee engagement.”
+* Compare the features of iPhone and Samsung Galaxy,” or “What are the main differences between vegan and vegetarian diets?”
+* From an income investing perspective, which dividend aristocrats offer yields above 3% with payout ratios below 60%?"
+* Summarize the benefits of meditation in bullet points.” (Ideal for quick, organized responses)
+* “Give me five ideas for healthy office snacks.” (Perfect for creative brainstorming) 
+* “What are the main responsibilities of a project manager?” (Useful for specific job-related insights) 
+* “Explain the process of photosynthesis in simple terms.” (Helpful for breaking down scientific concepts) 
+* “How can I improve my resume for a marketing role?” (Great for tailored career advice)
+* To-Do Lists: Ask Perplexity to create a to-do list for a specific goal. 
+* For example, “Create a to-do list for preparing a presentation,” or “List steps to follow for organizing a webinar.” 
+* Event Checklists: Planning an event? Ask Perplexity to help you stay organized with a checklist. 
+* Try, “Make a checklist for a team-building retreat,” or 
+* “What should I include in a checklist for a conference?” 
+* Project Plans: For bigger projects, Perplexity can help you outline the main steps. 
+* Ask questions like, “What are the key steps in launching a new website?” or
+* “List tasks for starting a blog.”
+* Generating Reports and  Executive Summaries: If you have a long document or report, ask Perplexity for a quick summary of the main points. For example, “Summarize the key findings of the Q3 sales report,” or “Provide a summary of the latest research on renewable energy.”
+
+
 ## Aswani, Dinesh. Mastering Perplexity AI:
 Use case of Perplexity 
 * Students & Researchers – For academic work, thesis research, and fact verification.  
