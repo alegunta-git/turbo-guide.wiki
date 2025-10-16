@@ -32,6 +32,33 @@ Welcome to the turbo-guide wiki!
 ## INT News
 * https://www.nytimes.com/
 
+## Reading Backlog
+* 2025 reading Approach : (1)Daily 1 hr rdg ,2-3x revision  (2) books gd/offline (3) refer to gi and yt videos backup info
+* k perplexity : read the book , notes , hands on p ai ( This week)
+* Machine Learning System Design Interview ,  Oct ( this week)
+* Generative AI ( new topic 0 knw) H , Nov
+* k gpt finance
+* fire case study : https://news.google.com/foryou?hl=en-IN&gl=IN&ceid=IN%3Aen
+
+## ofc reading
+* Form processor docs
+* Prcl user guide	
+* Prcl videos	
+* Prcl Test cases	
+* Conx videos	
+* Conx user guide
+* Prcl PR SME review comments TB GD SP
+
+
+
+
+
+
+
+
+
+
+
 
 
 	
