@@ -1,5 +1,9 @@
 Todo : sb this for better readin , sort by categories
 
+Quotes
+* Knowledge in the head vs knowledge in the world
+
+
 tips
 * master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
 * leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
