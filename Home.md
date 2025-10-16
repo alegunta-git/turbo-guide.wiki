@@ -1,4 +1,5 @@
-Welcome to the turbo-guide wiki!
+* Welcome to the turbo-guide wiki!
+* 2025 reading Approach : (1)Daily 1 hr rdg ,2-3x revision  (2) books gd/offline (3) refer to gi and yt videos backup info
 
 ## Almanac
 * Update Dates for Pournami , Amavasya , Pradosha
@@ -33,12 +34,17 @@ Welcome to the turbo-guide wiki!
 * https://www.nytimes.com/
 
 ## Reading Backlog
-* 2025 reading Approach : (1)Daily 1 hr rdg ,2-3x revision  (2) books gd/offline (3) refer to gi and yt videos backup info
 * k perplexity : read the book , notes , hands on p ai ( This week)
 * Machine Learning System Design Interview ,  Oct ( this week)
 * Generative AI ( new topic 0 knw) H , Nov
 * k gpt finance
 * fire case study : https://news.google.com/foryou?hl=en-IN&gl=IN&ceid=IN%3Aen
+* 150 leet code	
+* EPI
+* Mck Case Book
+* PMBOK
+* yt case study
+
 
 ## ofc reading
 * Form processor docs
