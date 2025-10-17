@@ -1,8 +1,13 @@
-Todo : sb this for better readin , sort by categories
 
 Quotes
+* Guardian Knot how to untie
+* 80 and 20 rule , zipfs rule 
 * Knowledge in the head vs knowledge in the world
+* work smart vs work dumb 
+* pragmatics vs idealism 
 
+2025 reading Approach
+* 1)Daily 1 hr rdg ,2-3x revision  (2) books gd/offline (3) refer to gi and yt videos backup info
 
 tips
 * master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
