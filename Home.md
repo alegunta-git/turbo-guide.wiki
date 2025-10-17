@@ -28,7 +28,13 @@ Welcome to the turbo-guide wiki!
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.nytimes.com/
 
-
+## Press Release
+* Read Newspaper , Identify Key message in np article 
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+* yt TH : https://www.youtube.com/watch?v=qhhgmvu8wGA&list=WL&index=2&pp=gAQBiAQB
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 
 
 
