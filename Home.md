@@ -21,38 +21,14 @@ Welcome to the turbo-guide wiki!
 
 ## News
 * https://www.andhrajyothy.com/
+* [G Finance](https://www.google.com/finance/?hl=en)
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
-
-## Fin news
-* [G Finance](https://www.google.com/finance/?hl=en)
 * https://economictimes.indiatimes.com/?from=mdr
-
-## INT News
 * https://www.nytimes.com/
 
-## Reading Backlog
-* k perplexity : read the book , notes , hands on p ai ( This week)
-* Machine Learning System Design Interview ,  Oct ( this week)
-* Generative AI ( new topic 0 knw) H , Nov
-* k gpt finance
-* fire case study : https://news.google.com/foryou?hl=en-IN&gl=IN&ceid=IN%3Aen
-* 150 leet code	
-* EPI
-* Mck Case Book
-* PMBOK
-* yt case study
 
-
-## ofc reading
-* Form processor docs
-* Prcl user guide	
-* Prcl videos	
-* Prcl Test cases	
-* Conx videos	
-* Conx user guide
-* Prcl PR SME review comments TB GD SP
 
 
 
