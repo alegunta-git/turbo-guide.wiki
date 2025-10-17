@@ -7,7 +7,6 @@
 * Mck Case Book 300p
 * PMBOK
 * yt case study
-* fire case study : https://news.google.com/foryou?hl=en-IN&gl=IN&ceid=IN%3Aen
 * 150 leet code	
 
 
