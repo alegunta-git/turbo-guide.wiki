@@ -119,6 +119,7 @@ Informational Queries – To learn or research a topic.
 * Query: “Create a blog post outline on the benefits of remote work for employers.”
 * “Now expand point 3 with three real-world examples and statistics.”
 * Query: "Create a 30-day social media content plan for a startup selling eco-friendly water bottles."
+* Query: "List the top AI tools launched in 2025 with their main features and target audience."
 
 Workflow
 1. Search: "Causes and impacts of deforestation in the Amazon rainforest."
