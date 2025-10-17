@@ -1,5 +1,5 @@
-* Welcome to the turbo-guide wiki!
-* 2025 reading Approach : (1)Daily 1 hr rdg ,2-3x revision  (2) books gd/offline (3) refer to gi and yt videos backup info
+Welcome to the turbo-guide wiki!
+
 
 ## Almanac
 * Update Dates for Pournami , Amavasya , Pradosha
@@ -14,13 +14,12 @@
 | US Dollar     | 86.58 | 87.47  | 85.47  | 84.53  | 85.35  | 85.17  | 86.58  | 88.15  | 88.08  |     |     |     |
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |     |     |
 
-
-## Calendar
+## Check out
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
 
-## IN News
+## News
 * https://www.andhrajyothy.com/
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [The Indian Express](https://indianexpress.com/)
