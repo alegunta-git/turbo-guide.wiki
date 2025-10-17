@@ -57,6 +57,7 @@ cheatsheet
 * https://www.algonquincollege.com/its/files/2024/03/Copilot-Cheat-Sheet.pdf
 
 basics
+* apps gpt : https://youtu.be/2C4Cs6503gw?si=-h71qfxvqn4oEaos
 * gpt demo 2024 gl : https://www.youtube.com/watch?v=_3vCzIDNxEU&list=WL&index=2&t=15896s&pp=gAQBiAQB
 * gpt demo 2025 : https://www.youtube.com/watch?v=mnULGqkVONI&list=WL&index=3&pp=gAQBiAQB
 * [use chatgpt effectively](https://www.youtube.com/watch?v=IKkwyPQwdBg&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=31&pp=gAQBiAQB)
