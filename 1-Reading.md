@@ -3,12 +3,11 @@
 * k gpt finance
 * Machine Learning System Design Interview ,  Oct ( this week)
 * Generative AI ( new topic 0 knw) H , Nov
-* EPI 400+pg
 * Mck Case Book 300p
-* PMBOK
 * yt case study
+* PMBOK
+* EPI 400+pg
 * 150 leet code	
-
 
 ## ofc reading
 * Form processor docs
