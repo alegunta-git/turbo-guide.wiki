@@ -35,6 +35,7 @@ G Suite
 * gd sc : https://youtu.be/7baCEh0kaPU?si=RTAoH9QKo-J9Heah
 * [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
 * [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* How To Share Google Keep Notes With Others : https://youtu.be/hFyd_se1Ch0?si=3u2yJEvIrMIKTFGm
 
 2025 reading Approach
 1. Daily 1 hr rdg ,2-3x revision
