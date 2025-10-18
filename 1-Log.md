@@ -1,5 +1,4 @@
 ## Log Movies
-
 Sep 
 * 27 : 3 bhk amz 2h 40
 
@@ -12,18 +11,19 @@ Oct
 
 ## Log scrub wiki
 Oct
-11 : sb gd img wpaper 4h
-12 : sb img , pins , yt wi , intvw 6h
-13 : wi log , gcal mv items 1.5h
-14 : yt links 1.5 , wi lig 1hr , s else 1 hr
-15 : take a break , rdg only 
-16 ; tasks txt files
-17 sb gd2 bks folder , sb notes , try poc for p ai 
+* 11 : sb gd img wpaper 4h
+* 12 : sb img , pins , yt wi , intvw 6h
+* 13 : wi log , gcal mv items 1.5h
+* 14 : yt links 1.5 , wi lig 1hr , s else 1 hr
+* 15 : take a break , rdg only 
+* 16 ; tasks txt files
+* 17 sb gd2 bks folder , sb notes 3h
+
 
 ## Log reading
 Sep
-28 : ddl yt , 180 tc , design ui ,coding int  4
-30 : Publish book in 
+* 28 : ddl yt , 180 tc , design ui ,coding int  4
+* 30 : Publish book in 
 
 Oct
 * 02 : yt tt copilot , songs 1 hr  , ecomm 4h qr  , k iit prep 
@@ -38,4 +38,5 @@ Oct
 * 13 : Ron fry , Medicine schl
 * 15 : k perplexity 4 , yt t pt PM 38/45 
 * 16 : yt us h dmn , qa jira , pm 7/45 
-* 17 : yt gc , p ai bk 
+* 17 : yt gc , p ai ho
+* 18 :  p ai ho , gpt fin ho 
