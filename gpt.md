@@ -170,8 +170,31 @@ How to use Perplexity’s Comet browser to complete online tasks - The Hindu
 * Generating Reports and  Executive Summaries: If you have a long document or report, ask Perplexity for a quick summary of the main points. 
 * For example, “Summarize the key findings of the Q3 sales report,” or “Provide a summary of the latest research on renewable energy.”
 
-Finance YT SME : How I Automated My Stock Analysis with Perplexity Tasks
+Finance YT SME : 
+* How I Automated My Stock Analysis with Perplexity Tasks
 Provide a comprehensive summary of all LSE RNS announcements from the past 24 hours. Focus on: 1) Price-sensitive announcements, 2) Merger and acquisition activity, 3) Trading updates and profit warnings, 4) Director dealings and shareholding changes, 5) Dividend announcements. 6) FY and Interim Company Results. For each significant announcement, include the company ticker, announcement type, key details, and potential market impact. Format as a digestible morning briefing."
+* “Analyze if a ₹5 lakh personal loan at 12% for 3 years is affordable on ₹80,000 monthly salary.”
+*  “I’m 28, single, earning ₹80K/month in abc. Suggest 3 must-have insurance types and coverage amounts.”
+* “Review my actual vs. budgeted spending for April. Highlight top 3 categories where I over/underspent and suggest changes for May.”
+* “I spent ₹6,000 on groceries, ₹4,500 on dining out, and ₹3,000 on transport last week. Analyze my spending and suggest adjustments to stay within budget.”
+* “Act as my budget coach. Based on ₹80,000 monthly income, ₹25,000 rent, and ₹15,000 food expenses, suggest a 50/30/20 budget breakdown and recommend categories to optimize.”
+* “ChatGPT, help me set up a savings goal: I want to build an emergency fund of ₹100,000 in 10 months. How much should I put aside each month, and what categories should I cut back on?
+* Prompt 1: “Create a budget for a 27-year-old living in Mumbai earning ₹80,000 per month, paying ₹22,000 in rent.” Prompt 2: “Explain SIP and mutual funds in 5th-grade language.” Prompt 3: “Analyze this tweet thread about Zomato's latest earnings call and give me the sentiment.”
+* "Act as my personal finance advisor. I earn ₹60,000/month, spend ₹20,000 on rent, and ₹10,000 on monthly expenses. Suggest a simple savings and investment plan."
+* “Give me 5 tips to boost my CIBIL credit score from 650 to above 750 within 12 months.”
+* “Create a monthly budget template in table format. Columns: Category, Budgeted Amount, Actual Amount, Variance. Categories: Rent, Utilities, Groceries, Dining Out, Transport, Subscriptions, Savings, Investments, Misc.”
+* “Analyze a ₹10 lakh car loan at 10% interest for 5 years. Show total interest, EMI, and whether it’s advisable if I earn ₹1 lakh per month.”
+* “Help me set clear investment goals. I want to save for a ₹2 lakh vacation (1 year), a ₹10 lakh home down payment (5 years), and build ₹1 crore retirement fund (15 years). Suggest clear monthly investment amounts and suitable stock types.”
+* “Explain the new vs old tax regime in India simply. I earn ₹15 lakh/year. Which regime is better for me?”
+* “I earn ₹12 lakh/year. Recommend investments to reduce my tax liability under Section 80C.”
+* Compare ICICI Lombard vs HDFC Ergo health insurance (₹10 lakh cover). Summarize pros, cons, and costs clearly.”
+* “Analyze ₹8 lakh car loan EMI affordability.”
+* “Suggest 3 stocks similar to Infosys with stable dividends and good growth potential.”
+* “Suggest 3 stable large-cap Indian stocks, 2 good ETFs for beginners, and 2 dividend-paying stocks suitable for a low-risk portfolio.”
+* “Explain key risks of investing in Zomato stock, based on its business model and recent financial performance.”
+* “Provide a beginner-friendly summary of Tata Motors’ recent quarterly earnings, highlighting key financial metrics.”
+* News sentiment:  “Summarize recent media sentiment around Reliance Jio’s latest announcement and explain potential stock impact.”  Twitter analysis:  “Perform sentiment analysis on recent tweets about Paytm stock and tell me the general investor mood.”
+
 
 ## Developer
 Functions
@@ -218,6 +241,7 @@ Data Model
 Intverview
 * Act as a technical interviewer and ask 5 questions on frontend development. Please note that these questions should be based on the first round that is a techincal round
 I have 5 years of experience in HTML, CSS, JavaScript and React. I want to create a tech resume for the top companies in India. Please help me make my resume.
+* “Act as an experienced HR manager. Write a job interview checklist for hiring software engineers, targeting candidates with 3–5 years of experience. Format the answer in a table and highlight soft skills as a separate column. Exclude coding test details.
 
 study
 * Top 5 books on Java 
