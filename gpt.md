@@ -46,6 +46,11 @@ R2
 * shankar tips : https://www.youtube.com/watch?v=PShaZFgL3N8&list=PLmMyXRtEtJEbMgCiyJvriaCDSTttC6HAy&index=3&pp=gAQBiAQB
 
 
+## copilot
+* How to chat with Microsoft Copilot https://youtu.be/Xg5UY-o3HbU?si=FwRS1LNR_3M5z-AM
+* How to create a great Microsoft Copilot prompt  https://youtu.be/9b0LOSjq39w?si=BZkJSuzgbzsdwuJh
+
+
 ## gemini
 * ask google ai : https://youtu.be/sxUBThVQLjU?si=mQUzSJvJ5M9QeEo8
 * image to table : https://www.youtube.com/watch?v=I7QUi8Kyqo8&list=WL&index=2&pp=gAQBiAQB
@@ -60,7 +65,7 @@ R2
 * agents mcp : https://youtu.be/OmJAtDFcSZY?si=lFs3inraUVAPuE5O
 * mcp server : https://www.youtube.com/shorts/4nvrdYEvR_k
 * https://github.blog/ai-and-ml/github-copilot/how-github-copilot-and-ai-agents-are-saving-legacy-systems/
-
+* MCP in Practice | Towards Data Science https://towardsdatascience.com/mcp-in-practice/
 
 ## ai tools
 * AI Utils : Remove.bg , 12ft.io ,Otter.ai(transcribe) , Hemingwayapp.com ( editor) , QuillBot.com Paraphrase , Overleaf : Cv prep
