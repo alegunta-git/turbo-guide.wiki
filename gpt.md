@@ -137,12 +137,50 @@ Scenario: You’re writing a paper on Artificial Intelligence in Healthcare.
 3. Verification: Click citations from peer-reviewed journals.
 4. Organization: Export summaries into your research notes with citations ready for your bibliography.
 
+Scenario: You need to prepare a market proposal for an investor meeting.
+* “Summarize the 2025 growth forecast for the renewable energy market in India.” 
+* Follow-up: “Provide the top 5 competitors and their market share.” 
+* Follow-up: “Draft a two-paragraph market opportunity section for a business proposal.” 
+* End result: You have a ready-to-use investor pitch segment in less than an hour.
 
+Example Workflow: 
+* Query: “Analyze the 2025 global electric scooter market by region, including growth percentages and top players.” 
+* Follow-up: “Summarize the key opportunities and risks for entering the European market.”
 
+Query: 
+* “Compare the top 5 organic skincare brands in India by product range, pricing, and online reviews.”
+* Market Research: “Top coffee consumption trends in 2025 in North America and Europe.”
+* Query: “List the 15 most common questions customers ask about online grocery delivery and provide short, helpful answers.”
+* Query: “List the pros and cons of outsourcing customer service to the Philippines vs. India, including cost per agent and quality of service.” 
+* “Compare the nutritional benefits of quinoa, brown rice, and barley using at least three scientific studies as references.”
+* Academic “Explain the theory of relativity in simple terms for high school students.” 
+* Creative Writing “Write a short story about a time traveler who gets stuck in the 1920s.” 
+* Data Gathering “List the top 20 fastest-growing YouTube niches in 2025 with estimated CPM rates.”
+* Idea Generation: “Brainstorm 15 unique marketing campaigns for a luxury tea brand.” 
+* Scriptwriting: “Write a 30-second YouTube ad script for a budget-friendly travel agency.” 
+* Learning a New Skill: “Teach me the basics of watercolor painting as if I were a complete beginner.”
+* Blog outlines: “Create a 1,000-word blog post outline on the health benefits of green tea.” 
+* Social media ideas: “Generate 20 Instagram post ideas for a brand launching a vegan snack range.” 
+* Ad copy inspiration: “Write 5 catchy Facebook ad headlines for a new fitness app targeting millennials.”
+* “List the top 10 AI tools for content creators in 2025 in a table with features and pricing.” 
+* “Give me a timeline of major space exploration events from 2010 to 2025.” 
+* “Explain the process of starting a podcast in 8 numbered steps.”
+* Summarizing “Summarize the 2025 IMF economic outlook in under 250 words with citations.” 
+* Comparing “Compare Tesla, BYD, and Rivian in terms of EV market share and battery technology.” 
+* Strategy Planning “Create a 90-day marketing plan for a new fitness app targeting Gen Z.”
 
 Others
 * “Summarize today’s top three market news stories with sources,”
 * “Summarize the pros and cons of nuclear energy, citing sources from both sides of the debate.”
+* Geographic focus: “Explain the real estate market trends in Singapore over the last 12 months.”
+* Time filters: “Summarize the top AI research papers published in 2025.” 
+* Source restrictions: “Find recent Harvard Business Review articles on remote work productivity.”
+* “Act as a financial analyst. Explain the pros and cons of investing in biotech stocks in 2025.” 
+* “You are a history professor. Compare the causes of World War I and World War II for a college essay.”
+* “You are a travel planner. Create a 7-day itinerary for a family vacation in Japan with a focus on food
+* Initial Query: “Explain the impact of the 2025 EU climate policy on renewable energy investments.”
+* Follow-Up: “Focus only on solar energy and include investment data from Germany and Spain.” 
+* Follow-Up: “Summarize the top 3 investment opportunities in bullet points.” Pro Tip: Keep drilling down layers
 
 Work
 * "What challenges is [Company] facing right now?"
