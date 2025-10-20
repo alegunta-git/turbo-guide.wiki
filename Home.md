@@ -6,6 +6,7 @@ Welcome to the turbo-guide wiki!
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
 * [Mausam](https://mausam.imd.gov.in)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* Checklist : https://github.com/alegunta-git/turbo-guide/blob/master/lig/1%20CL%20WE%20review.md
 
 ## News
 * https://www.andhrajyothy.com/
