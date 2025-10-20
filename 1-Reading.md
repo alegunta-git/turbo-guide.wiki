@@ -1,13 +1,12 @@
 ## Reading Backlog
-Now 
-* Machine Learning System Design Interview ,  Oct ( this week)
 
-Next
-* Generative AI ( new topic 0 knw) H , Nov
+Now 
+* Oct 19-25 : Machine Learning System Design Interview 
+* Oct 26-31 : Generative AI ( new topic 0 knw) H , Nov
 
 Later
 * Mck Case Book 300p
-* yt case study
+* yt case study pfin
 * PMBOK
 * EPI 400+pg
 * 150 leet code	
