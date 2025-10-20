@@ -44,6 +44,9 @@ R2
 * [cgpt fin analysis](https://www.youtube.com/watch?v=szYnd9qzzIk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=45&pp=gAQBiAQB)
 * [cgpt save money](https://www.youtube.com/watch?v=tDnW0riCvKU&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=16&pp=gAQBiAQB)
 * shankar tips : https://www.youtube.com/watch?v=PShaZFgL3N8&list=PLmMyXRtEtJEbMgCiyJvriaCDSTttC6HAy&index=3&pp=gAQBiAQB
+* gpt prog : https://www.kdnuggets.com/how-chatgpt-is-changing-the-face-of-programming
+* resume : https://www.zdnet.com/article/how-to-use-chatgpt-to-optimize-your-resume/
+* gpt qa : https://www.youtube.com/watch?v=0PqHyqA1PJU&list=WL&index=8
 
 
 ## copilot
