@@ -1,3 +1,7 @@
+2025 reading Approach
+1. Daily 1 hr rdg ,2-3x revision
+1. books gd/offline 
+1. refer to gi and yt videos backup info
 
 **CRF**
 * Career :  Skillset , Interview Prep , Jobs
