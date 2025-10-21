@@ -1,67 +1,68 @@
-2025 reading Approach
-1. Daily 1 hr rdg ,2-3x revision
-1. books gd/offline 
-1. refer to gi and yt videos backup info
+**Tasks**
+- this mv to guidelines page
+- Ensure task list are updated a 1d before 
+- Have a weekly plan in g keep 
+- Track Tasks Reading Shopping Movies
 
-**CRF**
-* Career :  Skillset , Interview Prep , Jobs
+## CRF
+* Career : Skillset , Interview Prep , Jobs , Current Projects
+* JS : Update CV and LI , review q bank , mock i
 * R : Pujas , Traveling (Hols)
-* Finance : Income Expense , Asset Liability , Investment 
+* Finance : Income Expense , Asset Liability , Investment 1p , **List of Tasks** , online calc , bill pmt 
 * Home : EPC , PCB 
 * Health : Walk , BLSD 
-* Task : Tracker , Tickler
-
-**Tasks**
-* Tasks : G Keep , notes
-* P Finance : Todos , Reading list , online calc , bill pmt 
-* Reading : Reading List , Take online notes , Revision 
+* Task : Tracker , Tickler ( Tools : G Keep , notes)
+* Reading : PFin reading , Tech Reading , Misc reading , Take online notes , Revision
 
 **List of Trackers**
+- uid 
+- Contacts list
+- 101 vendor 
+- List of Projects /SDMB 
+- List of ideas
+- Monthly Tasks
+- Tasks home
 - Income Expense xls 
 - Investment 1p
 - Reading Log
 - EPC Log
 - Doc Visit Log
 - Travel Log
-- List of Projects /SDMB 
-- List of ideas
-- Monthly Tasks
-- Tasks home
-- Tasks office
 - Ofc OKR , leave plans
-- uid 
-- 101 vendor 
-- Contacts alist
+- Tasks office
+
+### C
+* Calc , Q3 release 
+
+### R
+* Tvl plans 
+
+### Fin
+- List of tasks : To be started
+- revise etw key topics : TBD 
+- check records 
+- build fin p/f
+
+### HI 
+* ?
+
+### H
+* peaks and valleys
 
 
-**Tasks**
-- Ensure task list are updated a 1d before 
-- Have a weekly plan in g keep 
-- Track Tasks Reading Shopping Movies
-
-
-Finance
-- Reconcile Fin Records 
-- Fin p/f
-
-
-LIG 
-- Learn cooking
-
-Tech Skills
-- DSA - Done 
-- ML - Done , 
-- AI Tools - WIP 
-
-JS 
-- Update CV and LI , 
-- review q bank , mock i
-
-
-
+## Skills
+* DSA - Done 
+* ML - Done
+* AI Tools - WIP 
+* LIG Learn cooking - Not started , why ???
 
 
 ## 2025 ML DSA UPSC
+2025 reading Approach
+1. Daily 1 hr rdg ,2-3x revision
+1. books gd/offline 
+1. refer to gi and yt videos backup info
+
 **Machine Learning**
 | Book                                                                | Date    |
 |---------------------------------------------------------------------|---------|
@@ -107,7 +108,6 @@ PM Interview
 * Rita PMP	
 * PMBOK	
 
-
 pfinance
 * NISM 1	May 1-3
 * NISM 2	May 4-6
@@ -117,16 +117,16 @@ pfinance
 ## 2024 UPSC books
 | book name                   | src                  | status    | date       | comments |
 |-----------------------------|----------------------|-----------|------------|----------|
-| GS1 Art and Heritage        | yt pl(2)             | done      | 1/29, 1/30 |          |
+| GS1 Art and Heritage        | yt pl(2)             | done      | 1/29, 30   |          |
 | GS1 History                 | NA                   | NA        |            |          |
-| GS1 Geo India               | M Hussain bk         | TBD       |            |          |
-| GS1 Geo world               | mrunal yt pl         | Scheduled | 2/2, 2/3   |          |
+| GS1 Geo India               | M Hussain bk         | done      |  3d        |          |
+| GS1 Geo world               | mrunal yt pl         | done      | 2/2, 2/3   |          |
 | GS2 Const, Govnce           | NA                   | NA        |            |          |
-| GS2 Polity                  | yt pl                | TBD       |            |          |
+| GS2 Polity                  | yt pl                | 5d        |            |          |
 | GS2 International relations | yt pl                | done      | 01/02      |          |
-| GS3 Economy                 | murnal yt pl         | TBD       | 2/3, 2/4   |          |
+| GS3 Economy                 | murnal yt pl         | done      | 2/3,4,5    |          |
 | GS3 Science and Tech        | yt pl(Siddharth sir) | done      | 01/02      |          |
-| GS3 Internal security       | yt pl                |           |            |          |
-| GS3 Disaster Management     | yt pl                |           |            |          |
-| GS3 Environment             | book                 | TBD       |            |          |
+| GS3 Internal security       | yt pl                | done      |  2d        |          |
+| GS3 Disaster Management     | yt pl                | done      |  2d        |          |
+| GS3 Environment             | book                 | done      |  2d        |          |
 | GS4 Ethics moral thinkers   | NA                   | NA        |            |          |
