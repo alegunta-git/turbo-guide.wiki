@@ -1,3 +1,4 @@
+This page to be refactored ; TMI , make it categories 
 ## LIG
 * get organized home
 * prayer
