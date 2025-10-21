@@ -8,7 +8,6 @@
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |     |     |
 
 
-
 ## Reading Backlog
 
 Now 
@@ -52,6 +51,7 @@ Oct
 * 15 : take a break , rdg only 
 * 16 ; tasks txt files
 * 17 sb gd2 bks folder , sb notes 3h
+* 21 1230 330p : sb gh pages
 
 
 ## Log reading
@@ -74,6 +74,6 @@ Oct
 * 16 : yt us h dmn , qa jira , pm 7/45 
 * 17 : yt gc , p ai ho
 * 18 :  p ai ho , gpt fin ho 4h 
-* 19 : ml ivw , ml sd ivw 
-* 20 : ml ivw 
-
+* 19 : ml ivw 1 , ml sd ivw 1
+* 20 : ml ivw 7 
+* 21 : ml ivw 1
