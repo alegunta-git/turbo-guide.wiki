@@ -7,35 +7,6 @@
 ## Tool
 * goldmine Training : https://www.goldmine.com/training/training_videos_dashboards.html
 
-
-## Calculator
-* 125 + 10 , 125 - 10 , 125 * 10 , 125 / 10 
-* 125 + 10% , 125 - 20% , 125 * 15% , 125 / 5% 
-* 2 * 2 * 2 * 2 = , 2^4 16 , 4 * sqrt(16) , log 1000 , ln 10
-* [IMP calc soup](https://www.calculatorsoup.com/calculators/math/basic.php)
-* [hp calc](https://h10032.www1.hp.com/ctg/Manual/c00363319.pdf)
-* [yt calc](https://www.youtube.com/watch?v=X98-TJRMZRk&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=11&pp=gAQBiAQB)
-* yt study math : https://www.youtube.com/watch?v=3RyL_FqbaX0&list=WL&index=6&pp=gAQBiAQB
-* [mbl calc](https://www.youtube.com/watch?v=CTZ9nvIrsrM&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=3&pp=gAQBiAQB)
-* [mbl discount](https://www.youtube.com/watch?v=9_2nOgv6UDY&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)
-* [prd discount](https://www.youtube.com/watch?v=VWcDMlRbQbk&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=4&pp=gAQBiAQB)
-
-
-## Case Math
-* [percentage](https://wordpandit.com/percentages-formulas-tricks-and-shortcuts/)
-* [26 Formulas](https://www.hackingthecaseinterview.com/pages/case-interview-formulas)
-* [fast math skills*](https://managementconsulted.com/fast-math/)
-* [Charts](https://www.hackingthecaseinterview.com/pages/case-interview-graphs-charts)
-* [scribd](https://www.slideshare.net/medcentercc/2017-case-interview-workshop-i)
-* [Quant Reading](https://quantnet.com/threads/master-reading-list-for-quants-mfe-financial-engineering-students.535/#excel)
-* [FAST Calc](https://www.fastmath.net/ace-the-case/fast-calculation-methods/)
-* [Maths1](https://igotanoffer.com/blogs/mckinsey-case-interview-blog/case-interview-maths)
-* [Maths2](https://casecoach.com/b/how-to-ace-case-interview-math-free-casecoach-guide/)
-* [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
-* [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
-* [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
-
-
 ## ddg bangs tutorial
 * [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
 * [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
@@ -75,153 +46,14 @@
 * Come into trading room
 * https://www.cse.iitb.ac.in/~soumen/ 
 
-
-## udemy
-* https://www.udemy.com/
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-
-## tutorials
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
-
-## Whitepapers
-* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
-
 ## Amazon
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
 * https://www.allthingsdistributed.com/2006/11/working_backwards.html
 * [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
 * https://fibery.io/blog/product-management/amazon-6-pager/
 * [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
 * [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
 * [yelp support topics](https://biz.yelp.com/support-center)
-
-## prog languages
-* https://docs.python.org/3/tutorial/index.html
-* [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
-* [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
-
-
-## Agile
-* https://www.scrum.org/
-* https://www.scrumalliance.org/
-* https://online.stanford.edu/
-* https://www.oracle.com/in/
-* https://www.citehr.com/
-
-## nptel
-* ml sudeshna : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-* dsa n garg : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBEcTkc8zQS0-M3eEkFiqJZd
-* algo design : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBE5VcLIv1xIFMRpGu3BQneh
-* cloud : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBG50J8z_UxQDmKUfmJCeIev
-* daa : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBFkDirZzN3QjtS-DoeULl35
-* data mining : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBHusXLfKK514IuX5jUsTJSz
-
-
-## mit ocw
-* https://ocw.mit.edu/
-* [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
-* https://opencw.aprende.org/courses/most-visited-courses/
-* https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/video_galleries/lecture-videos/
-* https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/video_galleries/lecture-videos/
-* https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures/
-* https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/lecture-videos/
-
-## Tools
-* https://www.ilovepdf.com/jpg_to_pdf
-* https://textcleaner.net/
-* [alt sw](https://alternative.me/)
-
-## Google
-* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
-* https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
-* [G books](https://books.google.com/)
-* [G Scholar](https://scholar.google.com/)
-* [G translate](https://translate.google.co.in/?sl=auto&tl=kn&text=hello%20world&op=translate)
-* G Shopping : https://shopping.google.com/?pli=1
-
-## Amazon
-* https://www.amazon.in/
-* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
-* https://www.flipkart.com/books-store
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
-
-## Kindle 
-* https://www.amazon.com/sendtokindle
-* https://read.amazon.in/landing
-* https://kindle.amazon.com/your_highlights
-
-## Book Search cmds
-* book summary good to great
-* amz - amazon services in action - customers also viewed
-* amazon books best sellers 2024
-* G search : books business analyst / data structures and algorithms / devops / project management / agile 
-* intitle:index.of?pdf java complete reference
-
-
-## Utils
-* https://mail.rediff.com/cgi-bin/login.cgi
-* hpgas
-* https://www.tataplay.com/
-* https://www.bescom.co.in/bescom/main/quick-payment
-* https://www.bbmp.gov.in/home
-* https://bbmptax.karnataka.gov.in/
-
-
-
-## Travel 
-* https://www.google.com/travel/flights?gl=IN&hl=en
-* https://www.irctc.co.in/nget/train-search
-* https://ksrtc.in/
-* https://www.redbus.in/
-* https://www.uber.com/in/en/
-* https://www.rapido.bike/Home
-* https://www.makemytrip.com/
-* https://www.goindigo.in/flights?linkNav=Flight%7CBook%7CBook
-
-
-## Social NW
-* https://x.com/?lang=en
-* facebook
-* https://in.pinterest.com/
-* https://www.instagram.com/accounts/login/?hl=en
-* https://www.reddit.com/
-
-## QA Sites
-* https://en.wikipedia.org/wiki/Main_Page
-* [wolfram alpha](https://www.wolframalpha.com/)
-* https://www.quora.com/login
-* https://wordpress.com/log-in/
-* https://www.slideshare.net/
-* https://medium.com/
-* https://stackoverflow.com/questions
-
-
-## JS
-* [it jobs](https://www.itjobswatch.co.uk/)
-* [naukri](https://www.naukri.com/)
-* [linkedin](https://www.linkedin.com/login)
-* indeed
-* monster
-* iimjobs
-* shine
-* https://www.glassdoor.co.in/index.htm
-
-
-## Streaming
-* https://www.netflix.com/in/
-* https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root
-* https://www.hotstar.com/in/home?ref=%2Fin
-* https://music.youtube.com/
-* https://open.spotify.com/
-
-## Apps
-* paytm
-* urbanclap
-* mg
-* bigbasket
-* swiggy
-* bbdaily
 
 
 **TVM Calculator**
