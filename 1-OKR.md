@@ -1,8 +1,3 @@
-**Tasks**
-- this mv to guidelines page
-- Ensure task list are updated a 1d before 
-- Have a weekly plan in g keep 
-- Track Tasks Reading Shopping Movies
 
 ## CRF
 * Career : Skillset , Interview Prep , Jobs , Current Projects
@@ -48,6 +43,12 @@
 
 ### H
 * peaks and valleys
+
+### Task Management
+- this mv to guidelines page
+- Ensure task list are updated a 1d before 
+- Have a weekly plan in g keep 
+- Track Tasks Reading Shopping Movies
 
 
 ## Skills
