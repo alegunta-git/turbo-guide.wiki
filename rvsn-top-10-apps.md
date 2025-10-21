@@ -8,6 +8,14 @@ DSA
 * master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
 * leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
 
+**g search tips**
+* [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
+* [TipSheet 2013](https://searchresearch1.blogspot.com/2013/06/tipsheet-for-ire-2013-ire13.html)
+* [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
+* [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
+* [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+
+
 Browser
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
 * get started firefox : https://youtu.be/HlHwB7KOTOc?si=NLv91yMwpX7TDoOo
