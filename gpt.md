@@ -25,6 +25,11 @@ R2
 * p ovw 30 min : https://youtu.be/Z5EjbBPri-c?si=XIaQuwd9MuyCP3mp
 * p pro : https://www.youtube.com/shorts/cXv2KCN7gFI
 
+## notebook llm
+* use llm : https://www.youtube.com/watch?v=w-urtJiCKhw&list=WL&index=8&pp=gAQBiAQB
+* llm and perplexity : https://www.youtube.com/watch?v=tiM8Bk_pOdg&list=WL&index=9&pp=gAQBiAQB
+* summarize files : https://www.youtube.com/watch?v=mVykl3Pz368&list=WL&index=10&pp=gAQBiAQB
+
 
 ## Chatgpt
 * apps gpt : https://youtu.be/2C4Cs6503gw?si=-h71qfxvqn4oEaos
