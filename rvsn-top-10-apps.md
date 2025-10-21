@@ -7,6 +7,8 @@
 DSA
 * master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
 * leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
+* Top 17 Most Popular Selling Items On Amazon : https://qikink.com/blog/most-popular-selling-items-on-amazon/
+
 
 **g search tips**
 * [Google Guide Cheat Sheet](https://www.googleguide.com/print/adv_op_ref.pdf)
