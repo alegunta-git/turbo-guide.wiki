@@ -51,7 +51,7 @@ Oct
 * 15 : take a break , rdg only 
 * 16 ; tasks txt files
 * 17 sb gd2 bks folder , sb notes 3h
-* 21 1230 330p : sb gh pages
+* 21 8h sb wiki pages code folder . migrate wi to code 
 
 
 ## Log reading
