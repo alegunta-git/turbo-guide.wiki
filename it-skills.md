@@ -1,4 +1,17 @@
 This page to be refactored ; TMI , make it categories 
+## To learn
+* **Consultant** : Mck Deck , Issue Tree 
+* **PM**: WBS , Finance Modeling 
+* PDM : Roadmap
+
+## Study
+* speed reading , 
+* Note Taking(Cornell , mindmap)
+* Writing , APA Format
+* cbse exam prep 
+* English Grammar  
+
+
 ## LIG
 * get organized home
 * prayer
@@ -15,17 +28,7 @@ This page to be refactored ; TMI , make it categories
 * pfinance , how to manage funds
 
 
-## To learn
-* **Consultant** : Mck Deck , Issue Tree 
-* **PM**: WBS , Finance Modeling 
-* PDM : Roadmap
 
-## Study
-* speed reading , 
-* Note Taking(Cornell , mindmap)
-* Writing , APA Format
-* cbse exam prep 
-* English Grammar  
 
 ## Tools 
 Search
