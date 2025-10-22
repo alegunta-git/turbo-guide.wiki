@@ -1,4 +1,3 @@
-This page to be refactored ; TMI , make it categories 
 ## To learn
 * **Consultant** : Mck Deck , Issue Tree 
 * **PM**: WBS , Finance Modeling 
@@ -13,22 +12,20 @@ This page to be refactored ; TMI , make it categories
 
 
 ## LIG
-* get organized home
+basics
 * prayer
+* get organized home
 * **Cooking** , 
 * Driving 2w 4w 
-
-## YT skills
-* 50 yt content ideas
-* mobile apps usage
-* online shopping , 
-* Device O&M , 
 * EPC : electrician , plumbing , carpentry
-* tailoring 
+
+YT skills
+* 50 yt content ideas
+* online shopping , 
+* mobile apps usage
+* Device O&M , 
 * pfinance , how to manage funds
-
-
-
+* tailoring 
 
 ## Tools 
 Search
@@ -44,11 +41,12 @@ MS Office
 * ms excel , Formulas , fin modeling 
 * ms ppt , tips , shortcuts
 * ms project WBS 
-* Planview
 * ms teams 
 * ms outlook
+* Planview
 
 g suite
+* g keep
 * g docs 
 * g sheets
 * g ppt
@@ -114,15 +112,7 @@ IT Cert
 * Agile CSM , Agile CSPO , Agile SAFE , 
 * PMP Exam  , PMBOK , Rita PMP
 
-
-**CSE Core Subjects**
-| **Machine Learning** | **Data Structures and Algorithms**    | **Data Mining** |
-|----------------------|---------------------------------------|-----------------|
-| AI and NLP           | **Algorithms Design**                 | **DWBI**        |
-| Statistics           | OOAD                                  | **DBMS**        |
-| Probability          | **Operating Systems(unix Internals)** |                 |
-| Discrete Math        | Networking                            |                 |
-
+## SDLC
 **SDLC**
 | Area   | Topic                                                       |
 |--------|-------------------------------------------------------------|
@@ -133,8 +123,15 @@ IT Cert
 | QA     | Test Automation . test Scenarios                            |
 | SCM    | Devops                                                      |
 
+**CSE Core Subjects**
+| **Machine Learning** | **Data Structures and Algorithms**    | **Data Mining** |
+|----------------------|---------------------------------------|-----------------|
+| AI and NLP           | **Algorithms Design**                 | **DWBI**        |
+| Statistics           | OOAD                                  | **DBMS**        |
+| Probability          | **Operating Systems(unix Internals)** |                 |
+| Discrete Math        | Networking                            |                 |
 
-## IT Certifications
+**IT Certifications**
 * PM  : **PMP** , PMBOK
 * Agile :  Agile (CSM , CSPO ) , SAFE                 
 * Business Analyst : **CBAP** , BABOK                                          
