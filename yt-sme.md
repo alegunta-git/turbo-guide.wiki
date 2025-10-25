@@ -1,10 +1,15 @@
+Key
+* coo adv : https://www.youtube.com/shorts/ORIp9JuFQIo
+* [pbm solving tips](https://www.youtube.com/playlist?list=PL9F789252CC28FB3A)
+* master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
+
+
+
 
 **DSA**
 * leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
 * graph theory: https://youtu.be/oXcCAAEDte0?si=6Iz35jgsX90pWepo
 * free ml res : https://www.youtube.com/shorts/0x3is-FOvZo
-* [pbm solving tips](https://www.youtube.com/playlist?list=PL9F789252CC28FB3A)
-* master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
 
 
 G Search adv
@@ -146,7 +151,12 @@ Browser
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 
 
-** USCI 
+School
+* first week of school : https://www.youtube.com/shorts/5plVNbQbktA
+* sat 80 20 : https://www.youtube.com/shorts/x1GwTkzDi0I
+
+
+USCI 
 * color th : https://www.youtube.com/shorts/rbXBysJ5oaU
 * icd 10 manual : https://www.youtube.com/shorts/zJXbWhrMeAk
 * chill minute : https://www.youtube.com/shorts/56vVPRw0Gsg
