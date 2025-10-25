@@ -15,6 +15,7 @@ G Search adv
 * [Google Search Results Page * Overview * YouTube](https://www.youtube.com/watch?v=6WXz1UyS5Uc&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=10)
 * [art of googling](https://www.youtube.com/watch?v=bNbPtThW2fM&list=WL&index=2&pp=gAQBiAQB)
 * g srch shorts : https://youtu.be/FlWoD4kS7M8?si=8yuiodYlwbmzOJW0
+* g srch features : https://youtu.be/y3ao7QXMhC4?si=hbs83fWODUXLQ_Dx
 * g search tips student : https://www.youtube.com/watch?v=dxa0VBa8vqc&list=LL&index=2&pp=gAQBiAQB
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 * [Use Google to Find Anything](https://www.youtube.com/watch?v=bFANqJb7XGo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=20)
@@ -34,6 +35,7 @@ Ent Apps
 * Top 17 Most Popular Selling Items On Amazon : https://qikink.com/blog/most-popular-selling-items-on-amazon/
 * goldmine Training : https://www.goldmine.com/training/training_videos_dashboards.html
 * copilot tips :  https://www.youtube.com/watch?v=MuocazjjZmc&list=WL&index=10&pp=gAQBiAQB
+* tract invoice flow : https://youtu.be/gvctU4I7gd0?si=1GvYdCcJIoDdH-KB
 
 
 **org at home**
@@ -105,6 +107,9 @@ anu sharma
 * you dont need 2 know leetcode : https://youtu.be/6MNfwOp3FT8?si=Wy0Zd1jU6cKzl0GX
 
 
+Tina huang
+* gpt 30 min : https://youtu.be/jS8g9cnfvTs?si=84wg84KzokXtUmMO
+
 sdet qa
 * jira ovw : https://youtu.be/GnG6RPSRLCs?si=drz1y261iS6UZmzJ
 * us healthcare dmn : https://youtu.be/OQ2ywwm0268?si=gwe_TSe6VYmM_MWO
@@ -152,7 +157,17 @@ Browser
 * study home : https://www.youtube.com/shorts/YHyG8_jZpVw
 * Student study essentials : https://www.youtube.com/shorts/iG7xv7BEtg4
 * someone asks : https://youtube.com/shorts/R-twy-TaLa0?si=i9dtQMtBOhxAQgfe
+* gowda btech : https://youtu.be/XwpJWKZfQ-c?si=pfzJLKH8zA71DbBg
+* getting started : https://youtu.be/GDlOqJpzYPI?si=ARrUI-e_QUQ5PWwe
 
 ml
 * learn ml : https://youtube.com/shorts/k-ofUlFkjyg?si=qOqBOUx-Cd0TpiQg
 
+mac
+* mac sc : https://youtu.be/jAyd89j0B58?si=xa4JsIE8LOrraaVE
+
+
+ads
+* finolex ad : https://youtu.be/0piVoEVRKAo?si=UGotxYSrvebc2bzu
+* filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
+* 
