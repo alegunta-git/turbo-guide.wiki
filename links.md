@@ -9,6 +9,11 @@
 * [ms copilot](https://copilot.microsoft.com/)
 
 
+## gh 
+* https://table-magic.guntrip.co.uk/
+* https://github.com/alegunta-git/turbo-guide/wiki/_new
+* https://github.com/alegunta-git/turbo-guide/issues
+
 
 ## Check out
 * [Mausam](https://mausam.imd.gov.in)
