@@ -5,6 +5,8 @@
 * free ml res : https://www.youtube.com/shorts/0x3is-FOvZo
 * [pbm solving tips](https://www.youtube.com/playlist?list=PL9F789252CC28FB3A)
 * master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
+
+
 G Search adv
 * [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
@@ -137,4 +139,20 @@ Browser
 * [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
 * chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+
+
+** USCI 
+* color th : https://www.youtube.com/shorts/rbXBysJ5oaU
+* icd 10 manual : https://www.youtube.com/shorts/zJXbWhrMeAk
+* chill minute : https://www.youtube.com/shorts/56vVPRw0Gsg
+* yes you can : https://www.youtube.com/shorts/Ln_3DR248M0
+* study own pace : https://www.youtube.com/shorts/61sO1iDjGmw
+* MA course : https://www.youtube.com/shorts/AF6NAebLZPM
+* med coding : https://www.youtube.com/shorts/jbGPTKILtPU
+* study home : https://www.youtube.com/shorts/YHyG8_jZpVw
+* Student study essentials : https://www.youtube.com/shorts/iG7xv7BEtg4
+* someone asks : https://youtube.com/shorts/R-twy-TaLa0?si=i9dtQMtBOhxAQgfe
+
+ml
+* learn ml : https://youtube.com/shorts/k-ofUlFkjyg?si=qOqBOUx-Cd0TpiQg
 
