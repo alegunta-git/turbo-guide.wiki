@@ -1,19 +1,10 @@
-word roots
-* [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
-* [rootchart](http://www.prefixsuffix.com/rootchart.php)
-* https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
-* https://en.wikipedia.org/wiki/Glossary_of_medicine
 
 **DSA**
+* leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
 * graph theory: https://youtu.be/oXcCAAEDte0?si=6Iz35jgsX90pWepo
 * free ml res : https://www.youtube.com/shorts/0x3is-FOvZo
 * [pbm solving tips](https://www.youtube.com/playlist?list=PL9F789252CC28FB3A)
 * master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
-* leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
-
-Amazon
-* Top 17 Most Popular Selling Items On Amazon : https://qikink.com/blog/most-popular-selling-items-on-amazon/
-
 G Search adv
 * [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
@@ -35,6 +26,12 @@ G Search adv
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
 * [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+
+
+Ent Apps
+* Top 17 Most Popular Selling Items On Amazon : https://qikink.com/blog/most-popular-selling-items-on-amazon/
+* goldmine Training : https://www.goldmine.com/training/training_videos_dashboards.html
+* copilot tips :  https://www.youtube.com/watch?v=MuocazjjZmc&list=WL&index=10&pp=gAQBiAQB
 
 
 **org at home**
@@ -124,12 +121,9 @@ Google Suite
 * How To Share Google Keep Notes With Others : https://youtu.be/hFyd_se1Ch0?si=3u2yJEvIrMIKTFGm
 * How To Search Projects in Github : https://youtu.be/Oiam4tNGZh8?si=0j139GgLT-68PBK9
 
-## ent apps
-* goldmine Training : https://www.goldmine.com/training/training_videos_dashboards.html
-* copilot tips :  https://www.youtube.com/watch?v=MuocazjjZmc&list=WL&index=10&pp=gAQBiAQB
 
 Windows
-* win naviagtion : youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
+* win naviagtion : https://www.youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
 * win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 * win search files : https://youtu.be/ygXHEIn70yc?si=v6z2fytaa-RLRg25
 * search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
