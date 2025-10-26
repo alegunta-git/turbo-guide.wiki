@@ -15,6 +15,7 @@
 * Apple : Simplify , simplify , simplify 
 * Form follows function , Design Thinking , User experience 
 * Keep it simple , Dont complicate things 
+* your next move matters more than your last mistake
 
 
 
