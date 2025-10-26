@@ -24,6 +24,7 @@ Oct
 * 12 : nf mlu mv 2 45
 * 14 : ng dragon 2 20 
 * 18 : hs b wears prada 
-* 25,26 : webseries The W Blower (SL)
+* 24,25 : webseries The W Blower (SL)
+* 26 : mission over mars
 
 
