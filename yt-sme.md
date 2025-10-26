@@ -2,14 +2,7 @@ Key
 * coo adv : https://www.youtube.com/shorts/ORIp9JuFQIo
 * [pbm solving tips](https://www.youtube.com/playlist?list=PL9F789252CC28FB3A)
 * master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
-
-
-
-
-**DSA**
-* leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
-* graph theory: https://youtu.be/oXcCAAEDte0?si=6Iz35jgsX90pWepo
-* free ml res : https://www.youtube.com/shorts/0x3is-FOvZo
+* stop chasing more : https://www.youtube.com/shorts/NW5spRks5RM
 
 
 G Search adv
@@ -34,6 +27,32 @@ G Search adv
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
 * [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+
+Browser
+* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+* get started firefox : https://youtu.be/HlHwB7KOTOc?si=NLv91yMwpX7TDoOo
+* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
+* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
+* chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
+* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+
+Google Suite
+* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
+* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
+* gd star files : https://youtu.be/7QFH_6haYu4?si=DebfPN8dM7KQMQXp
+* gd sc : https://youtu.be/7baCEh0kaPU?si=RTAoH9QKo-J9Heah
+* How To Share Google Keep Notes With Others : https://youtu.be/hFyd_se1Ch0?si=3u2yJEvIrMIKTFGm
+* How To Search Projects in Github : https://youtu.be/Oiam4tNGZh8?si=0j139GgLT-68PBK9
+
+
+Windows
+* win naviagtion : https://www.youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
+* win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* win search files : https://youtu.be/ygXHEIn70yc?si=v6z2fytaa-RLRg25
+* search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
+* ms teams cmd : https://www.youtube.com/watch?v=Fz7b17XHY5s&list=WL&index=11&pp=gAQBiAQB
+* cmd box MS teams : https://youtu.be/Fz7b17XHY5s?si=sbGmUV4p1Dbp-wS_
+
 
 
 Ent Apps
@@ -90,71 +109,15 @@ Others
 * [wunderlist use](https://www.youtube.com/watch?v=TGz67AMG9a8&list=WL&index=1&pp=gAQBiAQB)
 * sale tag : https://www.youtube.com/shorts/mEDr0IabJSk
 
-**sahil and sarra**
-* learn web gpt : https://youtu.be/FGbeQ4*Kj8Q?si=JvYomuLx6lwfcmcE
-* kb shortcuts : https://www.youtube.com/shorts/2Zg0pzOSVr0
-* solve 541 leetcode : https://www.youtube.com/shorts/IrWwsfHWl_M
-* learb web deb : https://www.youtube.com/shorts/SMZULGBYOZM
-* 500 leetcode : https://www.youtube.com/shorts/sq_LYYAQT9Q
-* sysdesign : https://www.youtube.com/shorts/0JSg44zuUTw
-* yt ideas : https://www.youtube.com/watch?v=RGDQaJgvZJk&list=WL&index=17&pp=gAQBiAQB
-
-SWerikcodes
-* githup repo : https://www.youtube.com/watch?v=d0scFBpBpB4&list=LL&index=21&pp=gAQBiAQB
-* leetcode beginner : https://www.youtube.com/watch?v=vNbPqVnIgr4&list=LL&index=2&pp=gAQBiAQB
-* coding skills : https://www.youtube.com/watch?v=IzHxMA3SS34&list=LL&index=17&pp=gAQBiAQB
-* dsa : https://youtu.be/rj3lXPwcaeY?si=-oc5_Qhb_E7VLl4W
-* be coding : https://youtu.be/RlC5Fx_09hM?si=5TqDjbZbDrPjwwZd
-* gate prep : https://www.youtube.com/watch?v=azLOpSfZf7o&list=LL&index=1&pp=gAQBiAQB
-* must share prj resume : https://www.youtube.com/watch?v=d_whQErvg0E&list=LL&index=14&pp=gAQBiAQB
-
-anu sharma
-* you dont need 2 know leetcode : https://youtu.be/6MNfwOp3FT8?si=Wy0Zd1jU6cKzl0GX
-
-
 Tina huang
 * gpt 30 min : https://youtu.be/jS8g9cnfvTs?si=84wg84KzokXtUmMO
-
-sdet qa
-* jira ovw : https://youtu.be/GnG6RPSRLCs?si=drz1y261iS6UZmzJ
-* us healthcare dmn : https://youtu.be/OQ2ywwm0268?si=gwe_TSe6VYmM_MWO
-* test automation : https://www.youtube.com/shorts/QuKV67n4YS4
-
-cbse school
-* https://ncjindalps.com/
-* read bible : https://www.youtube.com/shorts/slug30iDtsM
-
-
-Google Suite
-* [yt gnews](https://www.youtube.com/watch?v=FtSeAwRhPKs&pp=ygUWZ29vZ2xlIGFkdmFuY2VkIHNlYXJjaA%3D%3D)
-* [yt gnews adv](https://youtu.be/FtSeAwRhPKs?si=AKuo_GFeXaXGPivt)
-* gd star files : https://youtu.be/7QFH_6haYu4?si=DebfPN8dM7KQMQXp
-* gd sc : https://youtu.be/7baCEh0kaPU?si=RTAoH9QKo-J9Heah
-* How To Share Google Keep Notes With Others : https://youtu.be/hFyd_se1Ch0?si=3u2yJEvIrMIKTFGm
-* How To Search Projects in Github : https://youtu.be/Oiam4tNGZh8?si=0j139GgLT-68PBK9
-
-
-Windows
-* win naviagtion : https://www.youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
-* win 10 search : https://www.youtube.com/watch?v=CBFiFkyBufo&list=LL&index=1&pp=gAQBiAQB0gcJCbIJAYcqIYzv
-* win search files : https://youtu.be/ygXHEIn70yc?si=v6z2fytaa-RLRg25
-* search files : https://www.youtube.com/watch?v=E37h8iyipl8&list=WL&index=5&pp=gAQBiAQB
-* ms teams cmd : https://www.youtube.com/watch?v=Fz7b17XHY5s&list=WL&index=11&pp=gAQBiAQB
-* cmd box MS teams : https://youtu.be/Fz7b17XHY5s?si=sbGmUV4p1Dbp-wS_
-
-Browser
-* Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
-* get started firefox : https://youtu.be/HlHwB7KOTOc?si=NLv91yMwpX7TDoOo
-* [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
-* [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
-* chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
-* [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
 
 
 School
 * first week of school : https://www.youtube.com/shorts/5plVNbQbktA
 * sat 80 20 : https://www.youtube.com/shorts/x1GwTkzDi0I
-
+* https://ncjindalps.com/
+* read bible : https://www.youtube.com/shorts/slug30iDtsM
 
 USCI 
 * color th : https://www.youtube.com/shorts/rbXBysJ5oaU
@@ -170,9 +133,6 @@ USCI
 * gowda btech : https://youtu.be/XwpJWKZfQ-c?si=pfzJLKH8zA71DbBg
 * getting started : https://youtu.be/GDlOqJpzYPI?si=ARrUI-e_QUQ5PWwe
 
-ml
-* learn ml : https://youtube.com/shorts/k-ofUlFkjyg?si=qOqBOUx-Cd0TpiQg
-
 mac
 * mac sc : https://youtu.be/jAyd89j0B58?si=xa4JsIE8LOrraaVE
 
@@ -180,4 +140,4 @@ mac
 ads
 * finolex ad : https://youtu.be/0piVoEVRKAo?si=UGotxYSrvebc2bzu
 * filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
-* 
+ 
