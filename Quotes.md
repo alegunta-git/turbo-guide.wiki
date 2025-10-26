@@ -11,6 +11,12 @@
 * Repetition does not spoil prayer
 * Start somewhere !!! , Start with what you have 
 * You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
+* Knowledge in the Head vs Knowledge in the world
+* Apple : Simplify , simplify , simplify 
+* Form follows function , Design Thinking , User experience 
+* Keep it simple , Dont complicate things 
+
+
 
 ## Poems 
 * Robert Frost
