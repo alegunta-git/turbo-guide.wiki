@@ -93,5 +93,10 @@ Reading Areas
 * https://www.nytimes.com/
 * https://www.andhrajyothy.com/
 
+## Tools
+* https://www.ilovepdf.com/jpg_to_pdf
+* https://textcleaner.net/
+* [alt sw](https://alternative.me/)
+
 
 
