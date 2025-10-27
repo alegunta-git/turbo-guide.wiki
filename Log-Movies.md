@@ -9,8 +9,8 @@ Oct
 * 12 : nf mlu mv 2 45
 * 14 : ng dragon 2 20 
 * 18 : hs b wears prada 
-* 24,25 : webseries The W Blower (SL)
-* 26 : mission over mars
+* 24,25 : SL 7.5h webseries The W Blower
+* 26 : mission over mars 2h 15m
 
 ## Webseries
 Amazon
