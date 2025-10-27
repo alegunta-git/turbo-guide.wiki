@@ -12,7 +12,7 @@ Welcome to the turbo-guide wiki!
 
 
 ## CRF
-* Career : Skillset , Interview Prep , Jobs , Current Projects
+* Career : Skillset , Interview Prep , Current Projects
 * R : Pujas , Traveling (Hols)
 * Finance : IE AL , **List of Tasks** , online calc , bill pmt 
 * Home imp : EPC , PCB 
@@ -26,7 +26,7 @@ C
 * JS : Update CV and LI , review q bank , mock i
 
 R
-* Travvel plans , Hols
+* Travel plans , Hols
 
 Fin
 - List of tasks : To be started
@@ -43,18 +43,23 @@ Health
 * dentist
 * endo
   
-Skills
-* Learn cooking - Not started , why ???
-* DSA , done
-* ML , done
-* UPSC , Done
-* AI Tools - WIP 
+Skills yt review
+* 4w Driving 
+* EPC 
+* cooking - Not started , why ???
 
-
-
-
-
-	
+Reading Areas
+* BSA - To be done 
+* AI tools - WIP
+* ML - Done
+* Alex Xu System Design - Done
+* Dev Int - R1
+* Consultant - Done
+* PM Int - R1
+* P Finance IN  - R1
+* P Finance US  - R1
+* ETW articles  - R1
+* UPSC - R1
 
 
 
