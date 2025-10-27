@@ -10,6 +10,7 @@ ML
 * free ml res : https://www.youtube.com/shorts/0x3is-FOvZo
 * learn ml : https://youtube.com/shorts/k-ofUlFkjyg?si=qOqBOUx-Cd0TpiQg
 * twitter kirk borne bks : https://x.com/KirkDBorne/status/1980137343223734280
+* dsa books sr das : https://srdas.github.io/Papers/DSA_Book.pdf
 
 anu sharma
 * you dont need 2 know leetcode : https://youtu.be/6MNfwOp3FT8?si=Wy0Zd1jU6cKzl0GX
