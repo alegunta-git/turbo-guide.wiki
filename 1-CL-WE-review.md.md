@@ -22,8 +22,36 @@
 - Reading Log
 
 **Others** 
-- Take medicine
+- medicine
 - 2w ride
+
+## SOP Reading
+2025 reading Approach
+1. Daily 1 hr rdg ,2-3x revision
+1. books gd/offline 
+1. refer to gi and yt videos backup info
+
+**Daily Reading**
+- Read Hindu Np editorials , 
+- read web editorial analysis
+- Review Daily Press release PIB
+
+**Weekly Reading**
+- Revision
+- Read Tech and Other topics as per reading plan 
+- Review Amazon Press Release weekly
+
+**Week-end Reading**
+* watch yt hindu analysis ,
+* eenadu
+* the hindu sunday 
+
+**w/e Reading**
+- Read sunday np 
+- Read eenadu booklet 
+- Read etw magazine
+- Setup Reading List
+
 
 ## WEEK END
 
@@ -34,15 +62,15 @@
 - Review ofc tasks week
 - Update all trackers (gd)
 
-**w/e Reading**
-- Read sunday np 
-- Read eenadu booklet 
-- Read etw magazine
-- Setup Reading List
+
+**Update Expense xls** 
+- Online, Debit Card , 
+- Cash txn , 
+- Phone pe , Amz pay , 
+- Happay txn
 
 
 ## MONTHLY
-
 **Month-end**
 - Setup Monthly task backlog
 - Check OKR for Qtr
@@ -52,12 +80,6 @@
 2. Review top 10 spend areas 
 3. A/L Update 
 4. Investment areas , % change
-
-**Update Expense xls** 
-- Online, Debit Card , 
-- Cash txn , 
-- Phone pe , Amz pay , 
-- Happay txn
 
 Finance Tasks
 - Check B Statement
