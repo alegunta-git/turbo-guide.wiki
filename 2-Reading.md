@@ -5,8 +5,8 @@ add may and other month reading
 * PMBOK
 * yt case study pfin
 * EPI 400+pg
-* 150 leet code	
 * Generative AI ( new topic 0 knw) H , Nov
+* 150 leet code	
 
 ## ofc reading
 * Form processor docs
