@@ -15,11 +15,10 @@
 - Water Bucket (10 min) Salt
 
 **Update Trackers**
-- Diary Notes 
-- Tasks at home , office
+- Diary Notes (BLSD , Sl wa , Exercise)
 - Daily Expense
-- BLSD timing 
 - Reading Log
+- Tasks at home , office
 
 **Others** 
 - medicine
@@ -27,29 +26,24 @@
 
 ## SOP Reading
 2025 reading Approach
-1. Daily 1 hr rdg ,2-3x revision
+1. Daily 2 hr rdg ,2-3x revision
 1. books gd/offline 
 1. refer to gi and yt videos backup info
 
 **Daily Reading**
 - Read Hindu Np editorials , 
 - read web editorial analysis
-- Review Daily Press release PIB
+- Read Tech and Fin ebooks(reading plan)
 
 **Weekly Reading**
-- Revision
-- Read Tech and Other topics as per reading plan 
 - Review Amazon Press Release weekly
-
-**Week-end Reading**
-* watch yt hindu analysis ,
-* eenadu
-* the hindu sunday 
+- Review Daily Press release PIB
+- watch yt hindu analysis
 
 **w/e Reading**
-- Read sunday np 
-- Read eenadu booklet 
-- Read etw magazine
+- TH sunday np 
+- eenadu booklet 
+- etw magazine
 - Setup Reading List
 
 
@@ -62,12 +56,10 @@
 - Review ofc tasks week
 - Update all trackers (gd)
 
-
 **Update Expense xls** 
-- Online, Debit Card , 
+- Online, 
 - Cash txn , 
-- Phone pe , Amz pay , 
-- Happay txn
+- PP , Amz , Hpy
 
 
 ## MONTHLY
