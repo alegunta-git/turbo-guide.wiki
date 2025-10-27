@@ -11,13 +11,45 @@ Welcome to the turbo-guide wiki!
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |     |     |
 
 
-Can we have the OKR's
+## CRF
+* Career : Skillset , Interview Prep , Jobs , Current Projects
+* R : Pujas , Traveling (Hols)
+* Finance : IE AL , **List of Tasks** , online calc , bill pmt 
+* Home imp : EPC , PCB 
+* Health : Walk , BLSD 
+* Task M: Tracker , Tickler ( Tools : G Keep , notes)
+* Reading : PFin reading , Tech Reading , Misc reading (Take online notes , Revision)
+
+## 2025 OKR
 C
+* ofc : Q3 and q4 release 
+* JS : Update CV and LI , review q bank , mock i
+
 R
-F
+* Travvel plans , Hols
+
+Fin
+- List of tasks : To be started
+- revise etw key topics : TBD 
+- check records 
+- build fin p/f
+
 Home imp
-H
-Task Mgmt
+* EPC
+* PCB 
+
+Health 
+* gp
+* dentist
+* endo
+  
+Skills
+* Learn cooking - Not started , why ???
+* DSA , done
+* ML , done
+* UPSC , Done
+* AI Tools - WIP 
+
 
 
 
