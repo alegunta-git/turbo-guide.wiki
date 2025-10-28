@@ -52,7 +52,7 @@ Oct
 * 22 ml ivw 1
 * 23 yt shorts amz alex books 
 * 27 qr lean in , gd help , 
-* 28 yt os algo , gk 3x 
+* 28 yt os algo , gk 3x , yt dummies 
 
 
 ## 2025 OKR Reading
