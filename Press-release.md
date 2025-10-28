@@ -10,6 +10,11 @@ word roots
 * https://en.wikipedia.org/wiki/Glossary_of_medicine
 
 
+wiki
+* https://en.wikipedia.org/wiki/List_of_ministries_and_departments_of_the_Government_of_India
+* https://en.wikipedia.org/wiki/List_of_central_agencies_in_India
+
+
 ## Press Release
 * Read Newspaper , Identify Key message in np article 
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
