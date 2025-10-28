@@ -8,6 +8,13 @@ add may and other month reading
 * Generative AI ( new topic 0 knw) H , Nov
 * 150 leet code	
 
+
+Wishlist
+* 1001 names 
+* Gita
+* elos
+* writing ebk 
+
 ## ofc reading
 * Form processor docs
 * Prcl Test cases	
