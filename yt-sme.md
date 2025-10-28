@@ -140,4 +140,7 @@ mac
 ads
 * finolex ad : https://youtu.be/0piVoEVRKAo?si=UGotxYSrvebc2bzu
 * filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
+
+travel
+* afg tvl : https://youtube.com/shorts/ddIbA0_dY5Q?si=Kqp7TUO_I5IShGgU
  
