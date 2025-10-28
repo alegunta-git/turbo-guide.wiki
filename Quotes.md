@@ -7,15 +7,25 @@
 * Talk does NOT cook rice  
 * Necessity is the mother of invention 
 * Journey of thousand miles begins with a single step
-* Measure Twice Cut once
-* Repetition does not spoil prayer
 * Start somewhere !!! , Start with what you have 
 * You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."
 * Knowledge in the Head vs Knowledge in the world
 * Apple : Simplify , simplify , simplify 
 * Form follows function , Design Thinking , User experience 
+
+
+## Work
 * Keep it simple , Dont complicate things 
+* Key takeaways , present info to SLT , deck mckinsey format , data to backup proposal
 * your next move matters more than your last mistake
+* Measure Twice Cut once
+* Repetition does not spoil prayer
+* What is your biggest problem, and how can I solve it?
+* “How can I do better?”  , “What am I doing that I don’t know?” 
+* “What am I not doing that I don’t see?”
+* I have also learned the hard way that being open to hearing the truth means taking responsibility for mistakes.
+* management training , program taught by Fred Kofman, Conscious Business. 
+
 
 
 
