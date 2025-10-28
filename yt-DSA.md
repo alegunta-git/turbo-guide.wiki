@@ -5,6 +5,9 @@ basics
 Concepts
 * graph theory: https://youtu.be/oXcCAAEDte0?si=6Iz35jgsX90pWepo
 
+OS algorithms
+* https://youtu.be/O2tV9q6784k?si=4r_zXnRAso9ye159
+
 
 ML
 * free ml res : https://www.youtube.com/shorts/0x3is-FOvZo
