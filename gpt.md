@@ -1,11 +1,11 @@
-R1
+Tools
 * chatgpt , open ai docs
 * perplexity , docs 
-
-R2
 * copilot 
 * claude
 * comet browser
+
+
 
 ## t tube
 * chatgpt : https://www.youtube.com/playlist?list=PL_dhPga7ruuf4tmDAmBmcjcoqrrD_N_fK
