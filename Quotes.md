@@ -15,7 +15,12 @@
 * 'Good artists copy, great artists steal.'
 * "Send a one page summary of what you've accomplished in the past four weeks and what you intend to accomplish in the next four weeks. This is due by noon on Thursday,"
 * **thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar**
-
+* **use Right click of mouse**
+* **Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**
+* **Search : Ctrl K(Browser), windows cmd glass , Blog 101 titles(Search content)**
+* **Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)**
+* IMP Productivity tip **Learn and Use ddg bangs**-> Customize for chrome(Custome search engines) (!gi image)
+* DSA : divide and conquer pbm space , MVP , scale what works , dynamic programming , binary search log n , merge sort pivot
 
 ## Quotes
 * Measure Twice Cut once
@@ -38,8 +43,11 @@
 
 
 ## Rule of Thumb 
-* 80 and 20 rule , zipfs rule 
-
+* 80 and 20 rule , 
+* law of averages 
+* zipfs rule 
+* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
+* LATCH == Location/AZ/Time/Category/Hierarchy , (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
 
 
 ## Problem Solving/Work
@@ -56,38 +64,61 @@
 * “What am I not doing that I don’t see?”
 * I have also learned the hard way that being open to hearing the truth means taking responsibility for mistakes.
 * management training , program taught by Fred Kofman, Conscious Business. 
+* Remember the axiom: "good coders code, great coders reuse."
+* Keep it Simple Stupid , Duplication is Evil , 
+* Don't Repeat Yourself (DRY) , YAGNI : You aren't gonna need it , SOLID 
 
 
-## Tech Tips Scrub this 
-* [Organize  w/ LATCH](https://parsonsdesign4.wordpress.com/resources/latch-methods-of-norganization/)
-* LATCH == Location/AZ/Time/Category/Hierarchy , (1) Use LATCH principle (2) Organize for Findability (3) Easy Accessibility
-* Keep it Simple Stupid , Duplication is Evil , Don't Repeat Yourself (DRY) , YAGNI : You aren't gonna need it , SOLID 
-* YT : download yt playlist , edx and udemy to view content offline , Organize yt songs and prayer playlist
-* **use Right click of mouse**
-* **Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**
-* **Search : Ctrl K(Browser), windows cmd glass , Blog 101 titles(Search content)**
-* **Use macros(xls) , Templates(word) , canned responses(outlook) , Onenote(Ideas and Revision note)**
-* Workspace use tabs (do Left Right cmp) , learn and use browser extension
+## Tech Tips
+Edge 
+* screen shot
+* collections
+* integration w/ copilot
+* hl yellow pdf docs 
+
+Chrome
 * Chrome : Click + for new tab , cross to close tab
-* Firefox : default search eng , add site keyword , F9 for clean reading , right click screenshot easy way
-* ff : search bar , Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
+* Workspace use tabs (do Left Right cmp) 
+* learn and use browser extension
 * Ctrl + k , lifehacker.com
 * Use g adv search 
 * Custom Search engines : amz , dict , gm , gi , lh , thes , t , wi , yt (set this in browser)
-* **Learn and Use ddg bangs**-> Customize for chrome(Custome search engines) (!gi image)
-* site:lh.com keyboard shortcuts , site:ms.com win security , ft:xls checkbook , ft:pdf search cheat sheet
-* Remember the axiom: "good coders code, great coders reuse."
-* gmail/outlook Master message search , Common Replies (canned response) , quick text , filter low priority msg
+* site:lh.com keyboard shortcuts , site:ms.com win security 
+* filetype ft:xls checkbook , ft:pdf search cheat sheet
+* learn 101 blog titles , id the top 30 content types 
+
+Firefox
+* default search eng , add site keyword , 
+* F9 for clean reading , 
+* right click screenshot easy way
+* ff : search bar 
+* Cust search engine (dict , maps, g img amazon , wiki , yt , thes , twtr , yelp)
+
+YT 
+* download yt playlist , edx and udemy to view content offline 
+* Organize yt songs and prayer playlist
+* go ad free , id the topics to learn , add pl , watch them , if reqd loop video , ask gemini to summarize video 
+* filter for view count , channel , pl 
+
+g suite
 * use alerts and reminders for future tasks , rtm app , em y/e + *  and next actions , cornell notes / bujo
 * Use gcal(tickler file/reminders)
-* simplenote app , evernote , rdg (instapaper)
-* Visualize Data w/ Dashboard and Line graphs
-* blogs : copy snippets to wiki , read docs offline (pdfs)
+* gmail/outlook Master message search , Common Replies (canned response) , quick text , filter low priority msg
+
+note taking
+* simplenote app , evernote , rdg (instapaper), joplin
 * evernote webclipper : https://youtu.be/q* iToNm6XH4?si=Y4wSZiLbhvh6zQqq
-* SME : manish chokani , louis yamada
+* blogs : copy snippets to wiki , read docs offline (pdfs)
+
+text editor
 * Use md format for win 11 notepad
 * np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2
+
+others
+* SME : manish chokani , louis yamada
 * Use sites <www.pricewatch.com>
+* Visualize Data w/ Dashboard and Line graphs
+
 
 ## Management
 Amazon
