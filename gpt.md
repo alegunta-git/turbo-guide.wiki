@@ -52,6 +52,7 @@ R2
 * gpt prog : https://www.kdnuggets.com/how-chatgpt-is-changing-the-face-of-programming
 * resume : https://www.zdnet.com/article/how-to-use-chatgpt-to-optimize-your-resume/
 * gpt qa : https://www.youtube.com/watch?v=0PqHyqA1PJU&list=WL&index=8
+* quiz q gpt : https://youtube.com/shorts/UVwRFCHAYmk?si=pOik95CaboaZ3UJK
 
 
 ## copilot
@@ -84,4 +85,5 @@ R2
 * https://www.livemint.com/technology/tech-news/8-chatgpt-prompts-that-could-help-you-master-a-new-language-in-30-days-reveals-ai-expert-11759122124403.html
 * 5 ai : https://www.youtube.com/shorts/BKlXKpTkDqk
 * free ai tools : https://www.youtube.com/shorts/FZml4h4uXJU
+* ai tool study : https://youtube.com/shorts/ERfRgG1PoRI?si=IVhIC2N5HCvE5Zyo
 
