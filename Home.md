@@ -35,6 +35,8 @@ Welcome to the turbo-guide wiki!
 * https://table-magic.guntrip.co.uk/
 * https://github.com/alegunta-git/turbo-guide/wiki/_new
 * https://github.com/alegunta-git/turbo-guide/issues
+* https://github.com/alegunta-git/turbo-guide
+* https://github.com/alegunta-git/turbo-guide/tree/master/1%20Log
 
 
 ## News
