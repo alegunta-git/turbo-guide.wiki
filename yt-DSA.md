@@ -27,7 +27,7 @@ SWerikcodes
 * gate prep : https://www.youtube.com/watch?v=azLOpSfZf7o&list=LL&index=1&pp=gAQBiAQB
 * must share prj resume : https://www.youtube.com/watch?v=d_whQErvg0E&list=LL&index=14&pp=gAQBiAQB
 
-**sahil and sarra**
+sahil and sarra
 * learn web gpt : https://youtu.be/FGbeQ4*Kj8Q?si=JvYomuLx6lwfcmcE
 * kb shortcuts : https://www.youtube.com/shorts/2Zg0pzOSVr0
 * solve 541 leetcode : https://www.youtube.com/shorts/IrWwsfHWl_M
