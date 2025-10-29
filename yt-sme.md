@@ -1,10 +1,3 @@
-Key
-* coo adv : https://www.youtube.com/shorts/ORIp9JuFQIo
-* [pbm solving tips](https://www.youtube.com/playlist?list=PL9F789252CC28FB3A)
-* master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
-* stop chasing more : https://www.youtube.com/shorts/NW5spRks5RM
-
-
 G Search adv
 * [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
@@ -27,6 +20,14 @@ G Search adv
 * [Tipsheet 2017](https://fia.umd.edu/media/searchworkshop/search-workshop-tipsheet-april-2016.pdf)
 * [GCF G search](https://edu.gcfglobal.org/en/searchbetter/google-search-tips/1/#)
 * [Use These 33 Google Search Tricks to Find Exactly What You're Looking For](https://zapier.com/blog/advanced-google-search-tricks/)
+
+Key
+* coo adv : https://www.youtube.com/shorts/ORIp9JuFQIo
+* [pbm solving tips](https://www.youtube.com/playlist?list=PL9F789252CC28FB3A)
+* master aqueduct : https://www.youtube.com/shorts/xpoxgrlmZvQ
+* stop chasing more : https://www.youtube.com/shorts/NW5spRks5RM
+* How Lee Kuan Yew Built Singapore  https://youtu.be/aH4cFOB2V5c?si=0QLys3KzfkN3k_zJ
+
 
 Browser
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
