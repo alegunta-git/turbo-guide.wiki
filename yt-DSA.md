@@ -35,6 +35,7 @@ SWerikcodes
 * 500 leetcode : https://www.youtube.com/shorts/sq_LYYAQT9Q
 * sysdesign : https://www.youtube.com/shorts/0JSg44zuUTw
 * yt ideas : https://www.youtube.com/watch?v=RGDQaJgvZJk&list=WL&index=17&pp=gAQBiAQB
+* master algo : https://youtu.be/62rJuSsNmGQ?si=aID2bHIl1BRfWB9d
 
 sdet qa
 * jira ovw : https://youtu.be/GnG6RPSRLCs?si=drz1y261iS6UZmzJ
