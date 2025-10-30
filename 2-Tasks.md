@@ -60,4 +60,5 @@ Oct
 * 26 : 1h sb pins
 * 27 : 1h sb gd wi 
 * 28 : 2h sthg idnk 
-* 29 4h gd wi mv pages
+* 29 4h gd wi mv pages , ul upsc , vishnu ias yt th hl 
+* 30 1h 2 files detag , refile
