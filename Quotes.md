@@ -1,3 +1,22 @@
+## Reading Backlog WIP
+* Generative AI ( new topic 0 knw) H , Nov
+* Mck Case Book 300p
+* PMBOK 2e 5e
+* yt case study pfin
+* EPI 400+pg
+* 150 leet code	
+
+## Ofc reading
+* Form processor docs
+* Prcl Test cases	
+* Prcl user guide	
+* Prcl videos	
+* Conx videos	
+* Conx user guide
+* Prcl PR SME review comments TB GD SP
+
+
+
 ## IMP 
 * OPM , OPK , OPE 
 * Newton :"If I have seen further, it is by standing on the shoulders of giants."
