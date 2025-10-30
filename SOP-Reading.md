@@ -1,5 +1,15 @@
-## What to Read
+## origins 
+**Indian way**
+* Veda Vyas : Documented the Vedas , Palm Leaves , Scriptures : Organized Knowledge
+* https://www.learnsanskrit.org/guide/
+* [Quora Vedas how to memorize](https://www.quora.com/Before-the-Vedas-were-written-down-how-were-they-memorised)
+* [How the ancients learnt the Vedas perfectly](https://indianexpress.com/article/parenting/learning/how-ancients-learnt-vedas-perfectly-5743767/)
 
+
+**UK way**
+* Blooms Taxonomy, taxonomy , Org INFO LATCH , Hierarchy
+
+## What to Read
 Source of Reading
 * Prayer Books
 * Newspaper
@@ -95,8 +105,40 @@ Styles of Reading
 * Quarterly reading , get syllabus , WBS reading items ,Reading tracker
 * Sapna limited collection , no discount , on racks top selling items / edu textbooks
 
+## Writing
+3 Styles
+* APA
+* MP
+* Chicago
+
+**Writing for Business Readers**
+* Email Etiquette : BUF Format : Summary First / Details in the Body/ Data Appendix , short , cut to the chase , use headers Q FYI Req
+* Think Like a Busy Reader , Spoiler alert: Everyone skims.
+* Principles of Effective Writing
+  * First Principle: Less Is More , more deters readers , more dilutes information 
+  * Second Principle: Make Reading Easy ( “Federal Plain Language Guidelines”[19]
+  * Tell Readers Why They Should Care
+* THE RULES OF “LESS IS MORE” : Rule 1: Use Fewer Words 2: Include Fewer Ideas Rule 3: Make Fewer Requests
+* THE RULES OF READABLE WRITING : 1: Use Short & Common Words 2:Write Straightforward and Shorter Sentences , 3: Design for Easy Navigation
+* THE RULES OF WELL-DESIGNED WRITING  : Rule 1: Make Key Information Immediately Visible bottom line up front (BLUF) , 2: Separate Distinct Ideas
+* **Rule 3: Place Related Ideas Together , Order Ideas by Priority , Include Headings , 6 : Consider Using Visuals**
+* What is the point of this sentence, paragraph, or passage?
+* Structure of Paragraph :para 3 parts: topic sentence, supporting sentences, and concluding sentence.
+
 
 ## Study Skills
+
+**Study skills Tips**
+* Organize Study Environment Manage Time – Home and College
+* Manage Materials :Use Binder , Filing System , Color Code
+* Priortize what to study (IMP)
+* Time Utilization (Pie Chart) , w/e Schedule -> Set Goals
+* To Do List , Task / Planner Active Listening
+* Ask  Q's , Summarize what has been said 
+* Note taking : Cornell , Mind Mapping (Cohort) , Use Abbreviations Test preparation
+* "site:edu production possibilities curve exam"
+* Web Sites Online edu : Toppr. Meritnation smart gurukul , Byju
+
 **Annotate book**
 * Circle unknown words and look up the definitions.
 * Put question marks next to areas of uncertainty or parts that are unclear.
@@ -118,7 +160,21 @@ Styles of Reading
 * underline/circle/margin notes/highlight , transfer keynotes to front of book when finished ,
 * re-read dog-eared pages , draw mind map
 
+## School
+**CBSE Exam Prep**
+* School (Pvt/Govt) , Timings : Single Shift 8:00 am to 2:30 pm, 9:30 am to 3:30 pm
+* Board Syllabus (CBSE/State) ,Classes , school dress uniform 
+* lesson plan , Home Wrk , Class wrk , Exams , Attendance , Sports 
+* Make concept Maps > Freq Revision > Mug Formulae > Colored Notes /Sticky > Do Mock Exams ( Time limit)
 
+**Maths Tips**
+* **Golden Book - notebook imp points - revision on weekends**
+* Tables till 20, Factorials till 10, Square roots till 10,
+* Squares from 1 to 30, Cubes from 1 to 20,
+* Fractions and their Decimal Notations,
+* Powers of 2, 3 and 5 till 7th power,
+
+## College
 
 ## How to read The Hindu newspaper
 * Review The Hindu Daily 
@@ -252,3 +308,108 @@ organized by the steps of the reading process (often referred to as a variation 
 1. Step 4 - Get a professional cover designer to design your cover. The cover is the face of your book, so please leave no stones unturned to achieve perfection.
 1. Step 5 - Beta reading is the final step before publishing. It will give us a perspective of how a reader receives the book, of the story, and any editing errors missed. It is always nice to have more than two Beta readers as one will get more perspective, which in turn will help one to evaluate your book and see if you need work on any aspects of the book. Here we get a completely new set of eyes checking for any loopholes, anything missed out, any editing issues, anything jarring the flow of the book, etc. Yet again the final call is completely the author’s, but always keep an open mind to hear their opinions. 
 1. Step 6 - Publishing.  If you are publishing via Amazon, you will find all the steps explained clearly in KDP- Kindle Direct Publishing.
+
+
+## yt links
+yt
+* [use yt](https://www.youtube.com/watch?v=tY28a5dmFL4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=20&pp=gAQBiAQB)
+* yt topics : https://www.youtube.com/watch?v=I673lP_1Rn0&list=LL&index=19&pp=gAQBiAQB
+
+
+How to read
+* **take notes** :https://www.youtube.com/watch?v=mQzYdYOp9jg&list=LL&index=8&pp=gAQBiAQB
+* 80 20 rule studies : https://youtu.be/FrRUiJ22R7A?si=IY64nF-yzSgYUFHo
+* rem what you read : https://www.youtube.com/watch?v=pmHXXXH5DmI&list=LL&index=9&pp=gAQBiAQB
+* read book week : https://www.youtube.com/watch?v=spjOfOLm9UE&list=LL&index=7&pp=gAQBiAQB
+* annotation : https://www.youtube.com/watch?v=-fSKNwQ5s4E&list=LL&index=12&pp=gAQBiAQB
+* github issues task list : https://www.youtube.com/watch?v=SSza2dRsBok&list=LL&index=18&pp=gAQBiAQB
+* formula sheet : https://www.youtube.com/watch?v=5dd_0VgUvpA&list=LL&index=9&pp=gAQBiAQB
+* gpt digitize notes : https://www.youtube.com/watch?v=5rAh91V7ucM&list=LL&index=32&pp=gAQBiAQB
+* goals b tracy : https://www.youtube.com/watch?v=yLs47OZMvUk&list=LL&index=42&pp=gAQBiAQB
+
+**yt mark book**
+* [ca Notes](https://www.youtube.com/clip/UgkxjwqDLVckvfjw3bjzCVFAtiE4DgAOh2uD)
+* [highlight text book](https://www.youtube.com/watch?v=LsiJ-CNmEJE&pp=ygUTaGlnaGxpZ2h0IHRleHQgYm9vaw%3D%3D)
+* [highlight text hindi](https://www.youtube.com/watch?v=A-wpSMcKZ-o&pp=ygUZaGlnaGxpZ2h0IHRleHQgYm9vayBoaW5kaQ%3D%3D)
+* [yt mark a book](https://www.youtube.com/watch?v=9ect7YFveEs)
+
+**yt reading**
+* [speed reading](http://www.drurywriting.com/keith/SPEED.htm)
+* [Warren Buffett 500p](https://www.cnbc.com/2018/03/27/warren-buffetts-key-tip-for-success-read-500-pages-a-day.html)
+* [how to read more](https://www.samuelthomasdavies.com/how-to-read-more/)
+* [eff reading](https://jamesclear.com/reading-comprehension-strategies)
+* [track reading](https://bookriot.com/track-reading-ultimate-reading-spreadsheet/)
+* [yt read ncert](https://www.youtube.com/watch?v=vRQdwf3mzBE&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=4&pp=gAQBiAQB)
+* [yt read book mortimer](https://www.youtube.com/playlist?list=PLzPY0u8zL8HdMsiKDs8ABWSycYc_hGhUv)
+* [tips read & remember](https://www.youtube.com/watch?v=7axLldOp6n8&list=PLmMyXRtEtJEa6xb8Aoox6hsqQEbD8udUy&index=6&pp=gAQBiAQB)
+* [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
+* [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
+
+**Study Skills**
+* [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
+* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
+* [LBCC Study skills](https://www.youtube.com/watch?v=QLjip0wygAI)
+
+**yt note taking**
+* Notetaking : Mindmap , outline 
+* med student notes : https://www.youtube.com/watch?v=-FaFlDKdzT8&list=LL&index=12&pp=gAQBiAQB
+* [billgnotes](https://decidingbetter.com/?p=611)
+* [billg review](https://grokable.com/2003/04/post-billg-review/)
+* [dev notes](https://dev.to/logan/how-i-take-notes-ag1)
+* [meeting notes](https://www.scrumgenius.com/blog/how-to-take-meeting-notes)
+* [notes2](https://www.theopennotebook.com/2011/12/06/taking-good-notes/)
+* [notion](https://nira.com/how-to-use-notion/)
+* https://www.xda-developers.com/i-turned-my-note-taking-overload-to-an-efficient-pkm-system-heres-what-i-learned/
+
+
+**cbse**
+* [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)
+* [cbse sample papers](https://www.jagranjosh.com/articles/amp/cbse-class-10-sample-papers-and-marking-scheme-for-board-exam-2024-pdf-1680333171-1)
+* cbse parent handbook : https://www.cbse.gov.in/cbsenew/documents/Parents_Handbook_Careers_2025.pdf
+* [learning strategies](https://lsc.cornell.edu/notes.html)
+* [top edu sites](https://www.upwork.com/resources/top-sites-for-online-education-and-learning)
+* [40 apps college students](https://collegeinfogeek.com/best-apps-for-college-students/)
+* [⁠Life Skills That Are Not Taught In School](https://www.cheggindia.com/web-stories/life-skills-that-are-not-taught-in-school/)
+
+
+**kindle**
+* [How to Use Goodreads - YouTube](https://www.youtube.com/watch?v=1VdfaKBZ_Dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=2)
+* search kindle : https://www.youtube.com/watch?v=q6WJwFoGhHY&list=WL&index=5&pp=gAQBiAQB
+* send docs to kindle : https://www.youtube.com/watch?v=ZnE3UJVX8fs&list=WL&index=7&pp=gAQBiAQB
+* export highlights to kindle : https://www.youtube.com/watch?v=nU9Po_hrf5k&list=WL&index=4&pp=gAQBiAQB
+* kindle hl to word : https://www.youtube.com/watch?v=C2FcorU_VHk&list=WL&index=3&pp=gAQBiAQB
+* save kindle hl : https://www.youtube.com/watch?v=S9MrgLNBeJk&list=WL&index=2&pp=gAQBiAQB
+* [notes kindle](https://www.youtube.com/watch?v=XzsFvetijH4&list=WL&index=15)
+
+
+free ebooks
+* [sm books](https://www.youtube.com/watch?v=AAI6*zq25EE&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=29&pp=gAQBiAQB)
+* [org books gdrive](https://www.youtube.com/watch?v=sBO8jxf4GPM)
+* [How to Download Paid Pdf Book Free [Updated-2022] - YouTube](https://www.youtube.com/watch?v=5wub9DARdqI&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=9)
+* [How To Get FREE KINDLE BOOKS On AMAZON Worth Reading - YouTube](https://www.youtube.com/watch?v=IAYxk9n7aIA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=12)
+* [How to buy cheap BOOKS in India?📚[Best websites to buy books online💻] Wisewithgrace✨ - YouTube](https://www.youtube.com/watch?v=XcoTM9WKltg&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=17)
+* [Top 5 Websites for FREE Engineering Books | Pi | - YouTube](https://www.youtube.com/watch?v=B9hzzfmqhPo&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)
+
+tools
+* [Export text using free pdf](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
+* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
+* read ebooks tablet : https://www.youtube.com/watch?v=gRPa*n3MHNA&list=WL&index=22&pp=gAQBiAQB
+* learn python w gpt : https://www.youtube.com/watch?v=ChoeKcjlYuI&list=LL&index=43&pp=gAQBiAQB0gcJCbIJAYcqIYzv
+* [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
+
+
+## APA
+* outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
+* apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
+* [MS Word Standard Page Setup for Project, Seminar, Thesis, Assignment - YouTube](https://www.youtube.com/watch?v=XiOzTTXB9kk&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=13)
+* gdocs apa format : https://www.youtube.com/watch?v=f7WomKsmeuI&list=WL&index=15&pp=gAQBiAQB
+* ref website ms word : https://youtu.be/nBMQNQt_fU4?si=5ZgYzv4B_95ym-l4
+* adp format : https://youtu.be/decO68mL-tU?si=lXzAYilac1rXTC1j
+* Sort ref lists : https://www.youtube.com/watch?v=5QO1X617aAs&list=LL&index=6&pp=gAQBiAQB
+* format ref pages : https://www.youtube.com/watch?v=HhD9ZI4voEE&list=LL&index=5&pp=gAQBiAQB
+* ref web site : https://www.youtube.com/watch?v=nBMQNQt_fU4&list=LL&index=4&pp=gAQBiAQB
+* insert citation : https://www.youtube.com/watch?v=pWt84f422k0&list=LL&index=1&pp=gAQBiAQB
+* format research paper : https://www.youtube.com/watch?v=kHasvfLzRO8&list=WL&index=5&pp=gAQBiAQB
+* apa format : https://www.youtube.com/watch?v=Wwn-oIuUkxM&list=WL&index=8&pp=gAQBiAQB
+* add ref : https://www.youtube.com/watch?v=7GEjXJcq8eU&list=WL&index=13&pp=gAQBiAQB0gcJCesJAYcqIYzv
+* apa ref2 : https://www.youtube.com/watch?v=VCEbf0YAprg&list=WL&index=16&pp=gAQBiAQB
