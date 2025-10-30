@@ -11,13 +11,6 @@ Welcome to the turbo-guide wiki!
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |     |     |
 
 
-## Press Release
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* The Hindu Newspaper Analysis LIVE 
-
 ## Check out
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
