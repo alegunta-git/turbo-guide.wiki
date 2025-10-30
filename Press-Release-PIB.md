@@ -5,10 +5,6 @@
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
 
-
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
-
 ## 2025 
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
 * India’s Fight Against Anemia : https://pib.gov.in/PressReleasePage.aspx?PRID=2122623
