@@ -22,6 +22,9 @@ Welcome to the turbo-guide wiki!
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
 * [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
+
 
 ## gpt
 * notebook llm : https://notebooklm.google.com/
