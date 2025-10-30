@@ -1,4 +1,15 @@
-## When to Read
+## What to Read
+
+Source of Reading
+* Prayer Books
+* Newspaper
+* Magazines
+* Online articles
+* White Papers/Journals
+* Books (novels , DIY , non fiction , fiction)
+* Textbooks ( CSE , UPSC , MBBS , PFin)
+
+
 2025 reading Approach
 1. Daily 2 hr rdg ,2-3x revision
 1. books gd/offline 
