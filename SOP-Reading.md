@@ -8,7 +8,12 @@ Source of Reading
 * White Papers/Journals
 * Books (novels , DIY , non fiction , fiction)
 * Textbooks ( CSE , UPSC , MBBS , PFin)
+* MOOC (MIT press , udemy , yt edu videos ) 
 
+Styles of Reading 
+* Normal 
+* SQ3R
+* Evelyn , Speed reading 
 
 2025 reading Approach
 1. Daily 2 hr rdg ,2-3x revision
