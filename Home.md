@@ -16,6 +16,7 @@ Welcome to the turbo-guide wiki!
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Google Blogs : https://blog.google/intl/en-in/
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* The Hindu Newspaper Analysis LIVE 
 
 ## Check out
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
