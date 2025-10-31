@@ -1,11 +1,13 @@
 ## Press Release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
 
 ## TH Analysis
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
 
-## 2025 
+## PIB 2025 
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
 * India’s Fight Against Anemia : https://pib.gov.in/PressReleasePage.aspx?PRID=2122623
 * Trainee ias officer : https://pib.gov.in/PressReleasePage.aspx?PRID=2123043
@@ -26,5 +28,7 @@
 * List of outcomes : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176707
 * Inclusive work space : https://www.pib.gov.in/PressReleasePage.aspx?PRID=2178389
 
+## AMZ 2025
+* https://press.aboutamazon.com/aws/2025/10/aeroporti-di-roma-transforms-passenger-experience-with-ai-virtual-assistant-powered-by-aws-and-storm-reply
 
 
