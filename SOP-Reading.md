@@ -345,12 +345,27 @@ How to read
 * [yt rembr read](https://youtube.com/shorts/pmHXXXH5DmI?si=FXQkobBD_rQaPVew)
 * [A System for Reading](https://www.youtube.com/watch?v=-T57bBtEymo)
 
+**iit**
+* Math notes https://drive.google.com/drive/folders/1DxhP6ZpFr9H_2797Tb2pcXiaoz7WdBQh
+
 **Study Skills**
 * [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
-* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
 * [LBCC Study skills](https://www.youtube.com/watch?v=QLjip0wygAI)
-* Math notes https://drive.google.com/drive/folders/1DxhP6ZpFr9H_2797Tb2pcXiaoz7WdBQh
 * Toppers Make only these Notebooks https://youtu.be/R01GjN73HKE?si=QG0GG1dsjivrgS-s
+
+ncert
+* ai based lesson plans https://www.youtube.com/live/GMTmzpqHgzc?si=0mCeli2wOg0SqlUZ
+
+eng grammar
+*lucent eng grammar  https://www.youtube.com/shorts/__I-g5Dd758
+
+study is fun
+* learning tactics : https://www.youtube.com/playlist?list=PLj-gmzTCuJRxStkLBHsriEaxIcMz2wDye
+
+chet chat
+* yt pl chet : https://www.youtube.com/@ChetChat101/playlists
+* paper presentation tips : https://youtu.be/jTVUqDyTQg8?si=oYfWX0Q-LRPqcq95
+* read textbook https://youtu.be/OISsVtHFrEc?si=1SQhyXiUzS_U1iXz
 
 
 
@@ -405,7 +420,8 @@ tablet
 * read ebooks tablet : https://www.youtube.com/watch?v=gRPa*n3MHNA&list=WL&index=22&pp=gAQBiAQB
 * screen mirror lenovo Tab M10 https://youtu.be/GKE1KdaRZ_k?si=TrO3IGtpVansPxdG
 * Lenovo Tab 10.1 inch 2025 Review https://youtu.be/hluV9CZRIJA?si=Tu9z4alVsb9iTb2G
-
+* tablet upsc https://www.youtube.com/shorts/g9YQgKaZicc
+* ipad vs samsung https://www.youtube.com/shorts/JZlfAFSw4pI
 
 APA
 * outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
@@ -422,3 +438,7 @@ APA
 * apa format : https://www.youtube.com/watch?v=Wwn-oIuUkxM&list=WL&index=8&pp=gAQBiAQB
 * add ref : https://www.youtube.com/watch?v=7GEjXJcq8eU&list=WL&index=13&pp=gAQBiAQB0gcJCesJAYcqIYzv
 * apa ref2 : https://www.youtube.com/watch?v=VCEbf0YAprg&list=WL&index=16&pp=gAQBiAQB
+
+markdown 
+* pdf to md https://youtu.be/h8TK4g4ugtc?si=MTivic4W0vrQv1Ld
+* w python https://youtu.be/8mN16cORwkc?si=4kcej0-pdiJuunsF
