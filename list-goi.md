@@ -3,6 +3,28 @@ Links
 * https://en.wikipedia.org/wiki/List_of_ministries_and_departments_of_the_Government_of_India
 * https://en.wikipedia.org/wiki/List_of_central_agencies_in_India
 
+Current Affairs
+* [vision ias current affairs](https://www.visionias.in/resources/current_affairs.php?c=ca)
+* [drishti summary of reports](https://www.drishtiias.com/summary-of-important-reports)
+* [byju imp reports](https://byjus.com/free-ias-prep/international-organization-reports/)
+* [byju gist of yojana](https://byjus.com/free-ias-prep/gist-of-yojana/)
+
+Study Aids
+* [economics mind map](https://igcseaid.com/mind-maps/economics-0455/)
+* [vikaspedia](https://vikaspedia.in/InDG)
+* [arthapedia](http://www.arthapedia.in/index.php/Category:Concepts)
+* [asia maps](https://www.infoplease.com/atlas/asia)
+
+
+## goi links
+* [ministries of india](https://www.ibef.org/economy/directory/ministries-and-departments-in-india)
+* [ARC reports*](https://darpg.gov.in/arc-reports)
+* [Economic survey*](https://www.visionias.in/resources/all_programs.php?c=economic_survey) 
+* [Constitution of India*](https://legislative.gov.in/constitution-of-india/)
+* [Polity - PRS](https://prsindia.org/)
+* [law commission of india](https://lawcommissionofindia.nic.in/)
+* https://www.livelaw.in/
+
 
 ## List of Ministries
 - Ministry of Agriculture and Farmers Welfare
