@@ -22,8 +22,6 @@
 * G search : books business analyst / data structures and algorithms / devops / project management / agile 
 * intitle:index.of?pdf java complete reference
 
-
-
 Seo
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
@@ -35,10 +33,19 @@ word roots
 * https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
 * https://en.wikipedia.org/wiki/Glossary_of_medicine
 
-wiki
-* https://en.wikipedia.org/wiki/List_of_ministries_and_departments_of_the_Government_of_India
-* https://en.wikipedia.org/wiki/List_of_central_agencies_in_India
 
+## working backwards , 6p
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* PRFAQ : https://youtu.be/5ZQVeno3daw?si=HcPYTl1vcpEvkWTZ
+* wb : https://youtu.be/aFdpBqmDpzM?si=SmKw-zN7c0FXhYO6
+
+## AMZ whitepapers
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [yelp support topics](https://biz.yelp.com/support-center)
 
 
 ## syllabus
