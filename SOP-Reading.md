@@ -349,6 +349,10 @@ How to read
 * [How To Study and Mind Power Techniques](https://youtu.be/IR9Vp_TGsH4?si=jNc-Fhtmb_iALOhF)
 * yt pl chet : https://www.youtube.com/@ChetChat101/playlists
 * [LBCC Study skills](https://www.youtube.com/watch?v=QLjip0wygAI)
+* Math notes https://drive.google.com/drive/folders/1DxhP6ZpFr9H_2797Tb2pcXiaoz7WdBQh
+* Toppers Make only these Notebooks https://youtu.be/R01GjN73HKE?si=QG0GG1dsjivrgS-s
+
+
 
 **yt note taking**
 * Notetaking : Mindmap , outline 
@@ -392,13 +396,18 @@ free ebooks
 
 tools
 * [Export text using free pdf](https://www.youtube.com/watch?v=r46uaho58DM&list=PLmMyXRtEtJEaqQeA_068ga5GVikqkGAR9&index=22)
-* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
-* read ebooks tablet : https://www.youtube.com/watch?v=gRPa*n3MHNA&list=WL&index=22&pp=gAQBiAQB
 * learn python w gpt : https://www.youtube.com/watch?v=ChoeKcjlYuI&list=LL&index=43&pp=gAQBiAQB0gcJCbIJAYcqIYzv
 * [yt docs hindi typing](https://www.youtube.com/watch?v=lWr9FlZwwWQ&list=WL&index=17)
 
 
-## APA
+tablet
+* tablet for upsc : https://youtu.be/lhbnOiZiLpc?si=bX04x2Q2oCNPOy6w
+* read ebooks tablet : https://www.youtube.com/watch?v=gRPa*n3MHNA&list=WL&index=22&pp=gAQBiAQB
+* screen mirror lenovo Tab M10 https://youtu.be/GKE1KdaRZ_k?si=TrO3IGtpVansPxdG
+* Lenovo Tab 10.1 inch 2025 Review https://youtu.be/hluV9CZRIJA?si=Tu9z4alVsb9iTb2G
+
+
+APA
 * outline : https://www.youtube.com/watch?v=3ifS9c8I*so&list=WL&index=2&pp=gAQBiAQB
 * apa word format : https://www.youtube.com/shorts/HhD9ZI4voEE
 * [MS Word Standard Page Setup for Project, Seminar, Thesis, Assignment - YouTube](https://www.youtube.com/watch?v=XiOzTTXB9kk&list=PLmMyXRtEtJEY9N3G_nEAobi5b2nusbnPg&index=13)
