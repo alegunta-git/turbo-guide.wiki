@@ -125,6 +125,12 @@ Styles of Reading
 * What is the point of this sentence, paragraph, or passage?
 * Structure of Paragraph :para 3 parts: topic sentence, supporting sentences, and concluding sentence.
 
+Writing links
+* https://www.plainlanguage.gov/media/FederalPLGuidelines.pdf
+* [APA format](https://www.easybib.com/guides/citation-guides/apa-format/)
+* Writing paradigms : https://www.lupinworks.com/roche/pages/paradigms.php
+* elos https://daoyuan14.github.io/elos.pdf
+
 
 ## Study Skills
 
