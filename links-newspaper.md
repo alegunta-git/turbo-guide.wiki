@@ -11,6 +11,9 @@ xda
 * https://www.xda-developers.com/notebooklm-feature-to-turn-hours-of-youtube-lectures-into-searchable-study-guide/
 * https://www.xda-developers.com/free-browser-based-markdown-editor-replaced-windows-notepad/
 * https://www.xda-developers.com/used-notebooklm-to-learn-about-docker/
+* https://www.xda-developers.com/reasons-finally-uninstalling-notion-what-replacing-it-with/
+* https://www.xda-developers.com/productivity-hacks-discovered-after-testing-dozens-of-personal-knowledge-management-tools/
+
 
 management
 * https://timesofindia.indiatimes.com/technology/tech-news/perplexity-ceo-aravind-srinivas-number-one-skill-you-need-as-a-ceo-is-to-learn-to-make-/articleshow/124765224.cms
