@@ -2,6 +2,13 @@
 ## Gate 
 * links prep https://youtu.be/QnTzQKDQ4SI?si=dM-2QPJiNsuReX58
 
+## Machine Learning
+* The Strange Math That Predicts (Almost) Anything : https://youtu.be/KZeIEiBrT_w?si=cgpTdQBkj7iGJ3em
+* MIT ML : https://youtube.com/playlist?list=PLxC_ffO4q_rW0bqQB80_vcQB09HOA3ClV&si=d0Db2VuhgheR5Vkw
+* math ai : https://www.youtube.com/watch?v=XS4YIvVbZt8&list=WL&index=5&pp=gAQBiAQB
+
+
+
 ## SCrub this
 basics
 * leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS
