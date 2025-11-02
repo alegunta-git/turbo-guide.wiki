@@ -4,13 +4,6 @@ word roots
 * https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
 * https://en.wikipedia.org/wiki/Glossary_of_medicine
 
-## Book Search cmds
-* book summary good to great
-* amz - amazon services in action - customers also viewed
-* amazon books best sellers 2024
-* G search : books business analyst / data structures and algorithms / devops / project management / agile 
-* intitle:index.of?pdf java complete reference
-
 Seo
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
