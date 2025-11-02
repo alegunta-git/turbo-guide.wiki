@@ -17,6 +17,14 @@ Seo
 * [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
 * API test TBD
 
+## Glossary
+* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
+* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
+* [SAFE glossary](https://scaledagileframework.com/glossary/)
+* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
+* [api glossary](https://rapidapi.com/blog/api-glossary/)
+* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
+
 
 ## working backwards , 6p
 * https://www.allthingsdistributed.com/2006/11/working_backwards.html
