@@ -1,6 +1,8 @@
 ## np links
 wiki
 * https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://www.enjoyalgorithms.com/blog/implement-least-recently-used-cache
+
 
 ## Health
 * [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
@@ -12,6 +14,8 @@ wiki
 * Forget long walks. Apollo neurologist suggests a simple exercise to do at home that can protect your heart and sugar levels
 * https://gizmodo.com/semaglutide-helps-your-heart-even-if-the-scale-doesnt-budge-study-shows-2000676206
 * https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/how-to-reverse-pre-diabetes-in-21-days-metabolic-doctor-shares-complete-plan/photostory/124952988.cms
+* https://timesofindia.indiatimes.com/life-style/health-fitness/weight-loss/prices-of-ozempic-vs-mounjaro-vs-wegovy-how-much-they-cost-around-the-world/articleshow/125009115.cms#webview=1
+
 
 xda
 * https://www.xda-developers.com/notebooklm-feature-to-turn-hours-of-youtube-lectures-into-searchable-study-guide/
@@ -21,6 +25,8 @@ xda
 * https://www.xda-developers.com/used-notebooklm-to-learn-about-docker/
 * https://www.xda-developers.com/reasons-finally-uninstalling-notion-what-replacing-it-with/
 * https://www.xda-developers.com/productivity-hacks-discovered-after-testing-dozens-of-personal-knowledge-management-tools/
+* https://www.xda-developers.com/build-personal-knowledge-base-with-youtube-and-notebooklm/
+* https://www.makeuseof.com/google-keep-idea-capture-workflow/
 
 
 management
