@@ -15,22 +15,25 @@
 
 ## Whitepapers
 Google
-
-Facebook
+* PageRank
+* Bigtable
+* GFS Google File System
+* MapReduce
 
 Amazon
+* Amazon recommendations
 * Collaborative filtering
 
+LLM
+* Attention is all you need
+* Agentic workflows 
+* MCP
 
-
-
-
-
+Facebook
+* TBD
 
 ## Gate 
 * links prep https://youtu.be/QnTzQKDQ4SI?si=dM-2QPJiNsuReX58
-
-
 
 ## SCrub this
 basics
