@@ -9,6 +9,15 @@ Seo
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 
+**Sample Test Cases**
+* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
+* [onecore Test case Archives](https://onecore.net/archives)
+* [artoftesting ecomm](https://artoftesting.com/ecommerce)
+* https://katalon.com/resources-center/blog/test-cases-for-ecommerce-website
+* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
+* API test TBD
+
+
 ## working backwards , 6p
 * https://www.allthingsdistributed.com/2006/11/working_backwards.html
 * [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
