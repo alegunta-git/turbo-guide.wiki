@@ -445,6 +445,18 @@ APA
 * add ref : https://www.youtube.com/watch?v=7GEjXJcq8eU&list=WL&index=13&pp=gAQBiAQB0gcJCesJAYcqIYzv
 * apa ref2 : https://www.youtube.com/watch?v=VCEbf0YAprg&list=WL&index=16&pp=gAQBiAQB
 
-markdown 
-* pdf to md https://youtu.be/h8TK4g4ugtc?si=MTivic4W0vrQv1Ld
-* w python https://youtu.be/8mN16cORwkc?si=4kcej0-pdiJuunsF
+
+
+USCI 
+* color th : https://www.youtube.com/shorts/rbXBysJ5oaU
+* icd 10 manual : https://www.youtube.com/shorts/zJXbWhrMeAk
+* chill minute : https://www.youtube.com/shorts/56vVPRw0Gsg
+* yes you can : https://www.youtube.com/shorts/Ln_3DR248M0
+* study own pace : https://www.youtube.com/shorts/61sO1iDjGmw
+* MA course : https://www.youtube.com/shorts/AF6NAebLZPM
+* med coding : https://www.youtube.com/shorts/jbGPTKILtPU
+* study home : https://www.youtube.com/shorts/YHyG8_jZpVw
+* Student study essentials : https://www.youtube.com/shorts/iG7xv7BEtg4
+* someone asks : https://youtube.com/shorts/R-twy-TaLa0?si=i9dtQMtBOhxAQgfe
+* gowda btech : https://youtu.be/XwpJWKZfQ-c?si=pfzJLKH8zA71DbBg
+* getting started : https://youtu.be/GDlOqJpzYPI?si=ARrUI-e_QUQ5PWwe
