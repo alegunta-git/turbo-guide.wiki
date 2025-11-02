@@ -16,9 +16,6 @@ G Search adv
 * [Google Hacking - Hidden Google Tricks - YouTube](https://www.youtube.com/watch?v=Ft5gND96EBk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=16)
 * [Google Search Like a Hacker YouTube](https://www.youtube.com/watch?v=z8_qz938wFU&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
 
-
-
-
 **Apple things**
 * [culture code things](https://culturedcode.com/things/features/)
 * https://culturedcode.com/things/features/
@@ -51,21 +48,6 @@ G Search adv
 * [get organized with me - YouTube](https://www.youtube.com/watch?v=fJMpa13dC2U&list=WL&index=22)
 * [DIGITAL NOTETAKING Pt. 2 | OneNote - YouTube](https://www.youtube.com/watch?v=pH1o3w_mLrw)
 * [math onenote](https://www.howtogeek.com/28961/calculate-simple-math-quickly-in-onenote/)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 docs
@@ -108,10 +90,56 @@ Windows
 * ms teams cmd : https://www.youtube.com/watch?v=Fz7b17XHY5s&list=WL&index=11&pp=gAQBiAQB
 * cmd box MS teams : https://youtu.be/Fz7b17XHY5s?si=sbGmUV4p1Dbp-wS_
 
-
-
 Ent Apps
 * Top 17 Most Popular Selling Items On Amazon : https://qikink.com/blog/most-popular-selling-items-on-amazon/
 * goldmine Training : https://www.goldmine.com/training/training_videos_dashboards.html
 * copilot tips :  https://www.youtube.com/watch?v=MuocazjjZmc&list=WL&index=10&pp=gAQBiAQB
 * tract invoice flow : https://youtu.be/gvctU4I7gd0?si=1GvYdCcJIoDdH-KB
+
+## ddg bangs tutorial
+* [google bang](https://jerrynsh.com/how-to-google-with-a-bang/)
+* [yt ddg bangs chrome](https://www.youtube.com/watch?v=CkpTB0ZGcy4&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=2&pp=gAQBiAQB)
+* [yt custom search engine](https://www.youtube.com/watch?v=BuiUp675j2M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=16&pp=gAQBiAQB)
+* [ddb Bang lite](https://duckduckgo.com/bang_lite.html)
+* [ddg guide](https://brettterpstra.com/2019/03/07/the-ultimate-guide-to-duckduckgo/)
+* [I Stopped Using DuckDuckGo. But, I Can't Live Without the Bangs](https://www.youtube.com/watch?v=gthBmRxDFlo&list=WL&index=23)
+* [12 Things DuckDuckGo Can Do That Google Can't](https://www.gadgets360.com/internet/features/12-things-duckduckgo-can-do-that-google-cant-596526)
+* [20 DuckDuckGo Bangs to Improve Your DuckDuckGo Search Experience - TechPP](https://techpp.com/2021/12/07/best-duckduckgo-bangs/)
+* [ddg Tips, Tricks & Hacks! - YouTube](https://www.youtube.com/watch?v=lG02jB01KIE&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=19)
+* [DuckDuckGo Tips Hindi - YouTube](https://www.youtube.com/watch?v=fORncLOJY3A&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=21)
+* [DuckDuckGo Instant Answer IT Tools](https://www.youtube.com/watch?v=Sk1NCCMxvys&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)
+
+
+## **Custom Search Engine**
+- \[Help:Searching from a web browser \- Wikipedia\](https://www.blogger.com/blog/post/edit/1882019388501619639/5977878803530405618)
+- \[How can I make Chrome search Wikipedia for X when I type 'wp X' into the location bar? \- Quora\](https://www.blogger.com/blog/post/edit/1882019388501619639/5977878803530405618)
+- g adv site :  https://www.theverge.com/ this exact word or phrase : iphone 15
+- intitle:index.of?pdf  java complete reference
+- Google https://www.google.com/search?q=%s
+- Google Images — https://www.google.com/search?site=imghp\&tbm=isch\&q=%s
+- Google News — https://www.google.com/search?q=%s\&tbm=nws
+- Google Dictionary — https://www.google.com/search?q=define+%s
+- Google Search Limited to Past Year \-\[ https://www.google.com/search?hl=en\&tbo=1\&tbs=qdr:y\&q=%s\]
+- Bing — http://www.bing.com/search?setmkt=en-US\&q=%s
+- https://www.amazon.com/s?k=pixel\&ref=nb\_sb\_noss
+- YouTube — http://www.youtube.com/results?search\_query=%s
+- Wikipedia — https://www.google.com/search?q=site:en.wikipedia.org+%s
+- Reddit — https://www.reddit.com/search?q=%s
+- Facebook — https://www.facebook.com/search/top/?q=%s
+- Twitter — https://twitter.com/search?q=%s\&vertical=default\&f=tweets
+- Twitter \-http://twitter.com/search?q=%s
+- Pinterest — http://www.pinterest.com/search/pins/?q=%s
+- \[http://www.linkedin.com/commonSearch?type=people\&keywords=%s\&search=Search\](http://www.linkedin.com/commonSearch?type=people\&keywords=%25s\&search=Search)
+- \[http://www.flickr.com/search/?q=%s\&l=cc\&ct=0\&mt=all\&adv=1\](http://www.flickr.com/search/?q=%25s\&l=cc\&ct=0\&mt=all\&adv=1)
+- \[http://giphy.com/search/%s\](http://giphy.com/search/%25s)
+- https://www.amazon.com/s?k=pixel\&ref=nb\_sb\_noss
+- https://www.amazon.com/s/url=field-keywords=%s
+- Goodreads  	http://www.goodreads.com/search?q=%s
+- Stack Overflow  	https://www.google.co.in/search?q=site:stackoverflow.com+ %s
+- Github 		https://github.com/search?q=%s\&ref
+- Quora			http://www.quora.com/search?q=%s
+
+
+
+
+
