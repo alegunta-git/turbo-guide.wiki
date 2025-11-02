@@ -2,7 +2,15 @@
 wiki
 * https://en.wikipedia.org/wiki/List_of_software_development_philosophies
 
-health
+## Health
+* [Yoga Poses](https://www.yogajournal.com/pose-finder/pose-finder/)
+* [Exercise Table](https://www.usc.edu.au/media/1000574/Exercises-for-Computer-Users-and-Office-Workers.pdf)
+* Squats after meal : https://youtu.be/CBnHcZTnv_s?si=Q1uIr7mc-Ni7h1WR
+* https://indianexpress.com/article/lifestyle/health/4-warning-signs-gut-asking-for-help-nutritionist-9821488/
+* https://timesofindia.indiatimes.com/blogs/small-changes-big-differences/18-a-lifestyle-approach-to-improving-hba1c-and-sustainable-weight-loss/
+* Late dinners, 1 on 10’: https://share.google/jMCaoODQ3aRsUCmnp
+* Forget long walks. Apollo neurologist suggests a simple exercise to do at home that can protect your heart and sugar levels
+* https://gizmodo.com/semaglutide-helps-your-heart-even-if-the-scale-doesnt-budge-study-shows-2000676206
 * https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/how-to-reverse-pre-diabetes-in-21-days-metabolic-doctor-shares-complete-plan/photostory/124952988.cms
 
 xda
