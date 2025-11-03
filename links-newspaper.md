@@ -35,6 +35,7 @@ management
 * https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-48-hour-deadline-send-summary-of-what-youve-accomplished/articleshow/123971516.cms#:~:text=According%20to%20CNN,staff%20Tuesday%20afternoon
 * https://www.financialexpress.com/business/industry-lifetime-achievement-awardee-shyam-srinivasan-happily-dissatisfied-is-the-mantra-3985989/
 * https://www.hindustantimes.com/opinion/indias-growth-pursuit-lessons-to-learn-from-china-s-story-101761411489638.html
+* https://www.businesstoday.in/india/story/robots-dont-wear-clothes-morgan-stanley-md-warns-what-could-go-wrong-for-india-500485-2025-11-02
 
 llm and ai 
 * https://www.telegraphindia.com/india/iits-iims-and-universities-struggle-to-tackle-rising-student-use-of-generative-ai-tools-prnt/cid/2128628
