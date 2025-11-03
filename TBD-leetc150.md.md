@@ -101,7 +101,30 @@ def longestCommonPrefix(strs: list[str]) -> str:
 ## Text Justification
 
 # Two Pointers
+
 ## Valid Palindrome
+
+class Solution:
+    def isPalindrome(self, s: str) -> bool:
+        """
+        Determines if a string is a valid palindrome by considering only
+        alphanumeric characters and ignoring case.
+        """
+        # 1. Preprocessing: Filter and Normalize
+        # Create a new string containing only lowercase alphanumeric characters.
+        filtered_chars = "".join(char.lower() for char in s if char.isalnum())
+        
+        # 2. Check for Palindrome
+        # A string is a palindrome if it reads the same forwards and backwards.
+        # Python's slicing [::-1] creates the reversed string.
+        return filtered_chars == filtered_chars[::-1]
+
+# Example Usage:
+# solution = Solution()
+# print(solution.isPalindrome("A man, a plan, a canal: Panama"))  # Output: True
+# print(solution.isPalindrome("race a car"))                      # Output: False
+# print(solution.isPalindrome(" "))                               # Output: True
+
 ## Is Subsequence
 ## Two Sum II - Input Array Is Sorted
 ## Container With Most Water
