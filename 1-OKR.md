@@ -7,8 +7,8 @@ Backlog
 * yt case study pfin
 
 Data 
-• Data mining 
-• Data warehouse bk
+* Data mining 
+* Data warehouse bk
 
 Ofc reading
 * Form processor docs
