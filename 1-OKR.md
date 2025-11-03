@@ -1,3 +1,63 @@
+## Log Reading
+Backlog
+* Generative AI ( new topic 0 knw) H , Nov
+* EPI 400+pg
+* PMBOK 5e
+* Mck Case Book 300p
+* yt case study pfin
+
+Data 
+• Data mining 
+• Data warehouse bk
+
+Ofc reading
+* Form processor docs
+* Prcl Test cases	
+* Prcl user guide	
+* Prcl videos	
+* Conx videos	
+* Conx user guide
+* Prcl PR SME review comments TB GD SP
+
+## OKR 2025
+ofc work
+* api carry over , done 
+* mobile , done
+* q2 cx , calc - done 
+* q3 cx , done
+* q3 calc , wip 
+* q4 calc , wip
+
+Others
+* Fin List down fin tasks , clean up trackers 
+* Fin revised etw key topics
+* Fin build p/f
+* Dec Hols to be planned
+* clean up wi gd
+* EPC ,update svc log md file 
+
+C JS 
+* review q bank 
+* mock i on yt 
+* update cv , li 
+
+
+Skills LIG 
+* review yt niche , id topics , gh page , add the links watch the videos 
+* add links for epc 
+
+cooking 
+* id dishes
+* wiki cook items
+* collect recipes 
+* watch demo , practice
+
+4w Driving 
+* driving guide read it
+* road signs
+* yt 
+
+
 ## CRF
 * Career : Skillset , Interview Prep , List Projects
 * R : Pujas , Traveling (Hols)
@@ -7,61 +67,6 @@
 * Task M: Tracker , Tickler ( Tools : G Keep , notes)
 * Reading : PFin , Tech , Misc (Take online notes , Revision)
 
-## OKR 2025
-C Ofc
-* api co 
-* mobile 
-* q2 cx , calc 
-* q3 cx 
-* q3 calc 
-* q4 calc 
-
-C JS 
-* review q bank 
-* mock i on yt 
-* update cv , li 
-
-R Hols
-* to be planned Dec 
-
-R Tvl 
-* H
-* V
-
-
-Fin
-- List of tasks : To be started
-- revise etw key topics : TBD 
-- check records 
-- build fin p/f
-
-Home imp EPC 
-* need basis
-* update svc log md file
-
-Home imp PCB
-* ongoing stop this 
-
-Health 
-* gp
-* dentist
-* endo
-  
-
-Skills LIG ( yt review , mk list , id topics) This was on hold , Pls revive
-cooking 
-* wiki cook items
-* id dishes
-* collect recipes 
-* watch demo , practice
-
-4w Driving 
-* driving guide read it
-* road signs
-* yt 
-
-EPC 
-* find good sme - watch yt 
 
 ## Webseries
 Hotstart
