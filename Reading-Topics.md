@@ -1,3 +1,32 @@
+## Wishlist
+* Gita
+* 1001 names meaning
+* Prayer Meaning
+
+## LIG
+* **Cooking** , 
+* Driving 2w 4w 
+* EPC : electrician , plumbing , carpentry
+
+## Study Skills
+* speed reading , 
+* Note Taking(Cornell , mindmap)
+* cbse exam prep 
+
+## English
+* English Grammar  
+* Essay Writing ,
+* APA Format
+* elos
+* write a book / ebook / book publishing
+* Copy Editor
+
+## To learn
+* **Consultant** : Mck Deck , Issue Tree 
+* **PM**: WBS , Finance Modeling 
+* PDM : Roadmap
+
+
 ## R18 Topics
 R2 PDM Tech 
 * HTML CSS , SQL queries ,
@@ -58,38 +87,11 @@ IT Cert
 * PMP Exam  , PMBOK , Rita PMP
 
 
-## Reading LIG
-refine this list as per the categories
 
-
-## To learn
-* **Consultant** : Mck Deck , Issue Tree 
-* **PM**: WBS , Finance Modeling 
-* PDM : Roadmap
-
-
-## Wishlist
-* 1001 names 
-* Gita
-* elos
-* writing ebk 
-
-## Study Skills
-* speed reading , 
-* Note Taking(Cornell , mindmap)
-* Writing ,
-* APA Format
-* cbse exam prep 
-* English Grammar  
-
-## LIG
+## YT Niche areas
 Review the 50 yt content ideas
-* prayer
 * get organized home
-* **Cooking** , 
 * mobile apps usage
-* Driving 2w 4w 
-* EPC : electrician , plumbing , carpentry
 * Device O&M , 
 * tailoring 
 * online shopping , 
