@@ -1,3 +1,4 @@
+
 ## Wishlist
 * Gita
 * 1001 names meaning
@@ -25,67 +26,6 @@
 * **Consultant** : Mck Deck , Issue Tree 
 * **PM**: WBS , Finance Modeling 
 * PDM : Roadmap
-
-
-## R18 Topics
-R2 PDM Tech 
-* HTML CSS , SQL queries ,
-* HTTP , JSON , API , 
-* Python ,Python code snippets , batch prog cmd
-* Notepad++ , Chromedev
-
-R3 PDM handson
-* User Persona , User Stories , User Journey 
-* Product spec , Roadmap examples , wireframes
-
-R4 BSA 
-* BABOK , RML Patterns , Tell Stories , YT BSA , 
-* Use Case alistair , User Stories  m goat , Test Cases
-
-R4 Domain 
-* Tech Domain : Front End , Back end database ,API , Mobile IOS Android
-* IT Service domain : CMS PHP , Cloud AWS , ecomm magento
-* IT Product Domain : IR , Search , NLP , Machine Learning
-
-R4 PM
-* Core : WBS , Project Schedule , Estimation , prcl , Risk monitoring , Project Financials , 
-* Quality tools Run Charts , Case studies
-* PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
-* PM Qs :  Glassdoor Qs PM , 300 qs
-
-R5 G Search 
-* G Search operator , chatgpt , perplexity ai
-* R5 Excel : xls fin fix , xls fin modeling
-
-R5 Consultant 
-* Top 10 diagrams ,  Issue tree , Minto Pyramid 
-* mckinsey deck , mckinsey way
-
-R6 Devops 
-* CICD , Github , Jenkins
-
-R7 Dev Interview 
-* DSA ,  Grok OOAD , 
-* high scalability blogs , Sys Design 1 , Sys Design 2
-
-R7 PDM Interview 
-* Decode Lin , Crack PDM Gayle , 
-* Product Design , Guesstimation
-
-R7 Case Int 
-* 26 Case I Fx , Case math 
-* case wharton , Case in point
-
-R7 Design 
-* UX Examples, IA examples 
-* DB Models, 
-* Design Interface, UI Patterns, Web Design,
-* API Design, Mobile Patterns
-
-IT Cert 
-* Agile CSM , Agile CSPO , Agile SAFE , 
-* PMP Exam  , PMBOK , Rita PMP
-
 
 
 ## YT Niche areas
@@ -121,3 +61,65 @@ g suite
 * g sheets
 * g ppt
 * g drive 
+
+
+
+## R18 Topics
+| **R2 PDM Tech**    |                       |                         |
+|--------------------|-----------------------|-------------------------|
+| HTTP               | Python                | Notepad++               |
+| JSON               | Py code snippets      | Chromedev               |
+| API                | batch prog cmd        | HTML/CSS                |
+|                    |                       | SQL queries             |
+|                    |                       |                         |
+| **R2 PDM Handson** |                       |                         |
+| User Persona       | Product spec          |                         |
+| User Stories       | Roadmap examples      |                         |
+| User Journey       | Wireframes            |                         |
+|                    |                       |                         |
+| **R4 BSA**         |                       |                         |
+| BABOK              | Tell Stories          | Test Cases              |
+| YT BSA             | Use Case alistair     |                         |
+| RML Patterns       | User Story m goat     |                         |
+|                    |                       |                         |
+| **R4 Tech Domain** | **IT Service domain** | **IT Product Domain**   |
+| Front End          | CMS PHP               | IR                      |
+| Back end database  | Cloud AWS             | Search                  |
+| API                | ecomm magento         | NLP                     |
+| Mobile IOS Android |                       | Machine Learning        |
+|                    |                       |                         |
+| **R5 G Search**    | **R5 Excel**          | R5 Consultant           |
+| G Search operator  | xls fin fix ,         | Top 10 diagrams         |
+| chatgpt            | xls fin modeling      | Issue Tree              |
+| perplexity ai      |                       | Minto Pyramid           |
+|                    |                       | mckinsey deck / mck way |
+
+| R6 Devops | R7 Design          |                  |
+|-----------|--------------------|------------------|
+| CICD      | UX and IA Examples | Design Interface |
+| Github    | DB Models          | Mobile Patterns  |
+| Jenkins   | API Design         | UI Patterns      |
+|           | Mobile Patterns    | Web Design       |
+
+
+| R7 Dev Interview | R7 PDM Interview  | R7 Case Int   |
+|------------------|-------------------|---------------|
+| DSA              | Decode Lin        | 26 Case I Fx  |
+| Grok OOAD        | Crack PDM Gayle   | Case math     |
+| Sys Design 1     | Product Design    | case wharton  |
+| Sys Design 2     | Guesstimation     | Case in point |
+
+
+R4 PM
+* Core : WBS , Project Schedule , Project Financials , 
+* Estimation , prcl , Risk monitoring , 
+* Quality tools Run Charts , Case studies
+* PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
+* PM Qs :  Glassdoor Qs PM , 300 qs
+
+IT Cert 
+* Agile CSM
+* Agile CSPO
+* Agile SAFE
+* PMP Exam
+* PMBOK , Rita PMP
