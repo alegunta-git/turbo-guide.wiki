@@ -2,7 +2,6 @@
 Backlog
 * EPI 400+pg
 * Data mining 
-* Data warehouse bk
 * Mck Case Book 300p
 * yt case study pfin
 
