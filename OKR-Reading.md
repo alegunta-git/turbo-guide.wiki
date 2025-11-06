@@ -1,13 +1,10 @@
 ## Log Reading
 Backlog
 * EPI 400+pg
-* PMBOK 5e
-* Mck Case Book 300p
-* yt case study pfin
-
-Data 
 * Data mining 
 * Data warehouse bk
+* Mck Case Book 300p
+* yt case study pfin
 
 Ofc reading
 * Form processor docs
@@ -52,6 +49,7 @@ Oct
 
 Nov 
 * 05 pmbok 2e 5e , hf pmp 
+* 06 
 
 
 ## Reading Themes
