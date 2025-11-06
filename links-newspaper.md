@@ -15,7 +15,7 @@ wiki
 * https://gizmodo.com/semaglutide-helps-your-heart-even-if-the-scale-doesnt-budge-study-shows-2000676206
 * https://timesofindia.indiatimes.com/life-style/health-fitness/health-news/how-to-reverse-pre-diabetes-in-21-days-metabolic-doctor-shares-complete-plan/photostory/124952988.cms
 * https://timesofindia.indiatimes.com/life-style/health-fitness/weight-loss/prices-of-ozempic-vs-mounjaro-vs-wegovy-how-much-they-cost-around-the-world/articleshow/125009115.cms#webview=1
-
+* Rybelsus, Mounjaro, Wegovy: India's weight-loss drug boom and the risks behind it - BBC News https://www.bbc.com/news/articles/c5yplj4j0l5o
 
 xda
 * https://www.xda-developers.com/notebooklm-feature-to-turn-hours-of-youtube-lectures-into-searchable-study-guide/
@@ -46,6 +46,7 @@ others
 * https://www.businesstoday.in/india/story/robots-dont-wear-clothes-morgan-stanley-md-warns-what-could-go-wrong-for-india-500485-2025-11-02
 * https://www.quora.com/I-am-a-Non-Kannadiga-living-in-Bangalore-I-want-to-learn-Kannada-Which-are-the-best-language-learning-web-sites-available-to-learn-it
 * https://timesofindia.indiatimes.com/technology/tech-news/after-reducing-her-amazon-stake-by-12-6-billion-jeff-bezos-ex-wife-mackenzie-scott-makes-one-of-the-largest-donations-to/articleshow/125086903.cms
+* https://www.greaterkashmir.com/kashmir/the-house-of-books-teacher-turns-commercial-building-into-hi-tech-library-to-revive-reading-culture/
 
 
 
