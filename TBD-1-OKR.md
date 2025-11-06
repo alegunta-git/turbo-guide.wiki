@@ -8,6 +8,10 @@
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |     |     |
 
 
+Todos
+* mv stuff
+* create reading 
+
 
 ## Log Reading
 Backlog
