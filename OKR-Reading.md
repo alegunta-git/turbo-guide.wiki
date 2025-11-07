@@ -1,32 +1,6 @@
-## Reading Themes
-
-Basics
-* Study Skills
-* Tools AI - WIP
-* Consultant - Done 
-* UPSC - R1
-
-SDLC
-* PM - R1 , Repeat
-* BSA - To be done 
-* Design FE BE API Mobile
-* QA Test cases
-* Devops 
-
-Interview
-* Int Alex Xu System Design - Done
-* Int Dev DSA - R1
-* Int ML - Done
-
-P Finance
-* P Finance IN  - R1
-* P Finance US  - R1
-* P Fin ETW articles  - R1
-
 ## Backlog
 Next
 * EPI 400+pg
-* Data mining 
 * Mck Case Book 300p
 * yt case study pfin
 
@@ -73,9 +47,33 @@ Oct
 
 Nov 
 * 05 pmbok 2e 5e , hf pmp 
-* 06 
+* 06 data min8ng 1
+* 07 data mining 2
 
+## Reading Themes
 
+Basics
+* Study Skills
+* Tools AI - WIP
+* Consultant - Done 
+* UPSC - R1
+
+SDLC
+* PM - R1 , Repeat
+* BSA - To be done 
+* Design FE BE API Mobile
+* QA Test cases
+* Devops 
+
+Interview
+* Int Alex Xu System Design - Done
+* Int Dev DSA - R1
+* Int ML - Done
+
+P Finance
+* P Finance IN  - R1
+* P Finance US  - R1
+* P Fin ETW articles  - R1
 
 
 ## 2025 OKR Reading
