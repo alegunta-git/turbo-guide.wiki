@@ -9,7 +9,8 @@ Welcome to the turbo-guide wiki!
 
 ## gh
 * https://table-magic.guntrip.co.uk/
-* my links
+* https://github.com/alegunta-git/turbo-guide
+* https://github.com/arkapg211002/System-Design-Preparation
 
 Local news
 * https://www.andhrajyothy.com/
