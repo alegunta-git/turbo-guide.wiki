@@ -12,6 +12,7 @@ Welcome to the turbo-guide wiki!
 * https://github.com/alegunta-git/turbo-guide
 * https://github.com/arkapg211002/System-Design-Preparation
 
+## News
 Local news
 * https://www.andhrajyothy.com/
 
@@ -39,26 +40,6 @@ INT news
 * https://www.ilovepdf.com/jpg_to_pdf
 * https://textcleaner.net/
 * [alt sw](https://alternative.me/)
-
-
-## TH Analysis
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
-* Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
-
-## Press Release
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
-
-upsc pyq
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
-
-
-
 
 
 
