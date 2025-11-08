@@ -151,7 +151,7 @@ Nov
 * a* on fire , ofc work , escalation , dev completion slippage , bsa 11 
 * 05 vst temple
 * 06 5h refactor wiki , gd entries , rework
-
+* 08 6h sb gd folder , wiki pages updates all folders rvw and clear stuff
 
 
 
