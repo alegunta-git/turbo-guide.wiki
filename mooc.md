@@ -1,24 +1,16 @@
-Seo
-* [101 blog titles](https://seo.co/blog-post-title-ideas/)
-* [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
-* [popular keywords](https://www.wordstream.com/popular-keywords)
+## pfin Masters
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* https://www.safalniveshak.com/wp-content/uploads/2012/08/Lesson-on-Elementary-Worldly-Wisdom-Charlie-Munger.pdf
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* Essays of WB
+* Come into trading room
 
-**Sample Test Cases**
-* [180 sample test case](https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/)
-* [onecore Test case Archives](https://onecore.net/archives)
-* [artoftesting ecomm](https://artoftesting.com/ecommerce)
-* https://katalon.com/resources-center/blog/test-cases-for-ecommerce-website
-* [ecomm2](https://www.softwaretestinghelp.com/ecommerce-testing/)
-* API test TBD
-
-## Glossary
-* [pm glossary](https://www.smartsheet.com/complete-glossary-project-management-terminology)
-* [Agile glossary](https://www.aha.io/roadmapping/guide/agile/agile-glossary)
-* [SAFE glossary](https://scaledagileframework.com/glossary/)
-* Testing glossary : https://www.lambdatest.com/learning-hub/glossary
-* [api glossary](https://rapidapi.com/blog/api-glossary/)
-* [logistics](https://www.inboundlogistics.com/logistics-glossary/)
-
+## Zerodha
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/modules/
+* https://zerodha.com/varsity/module/personalfinance/
+* [Fin Formulas index](https://financeformulas.net/index.html)
 
 ## tutorials
 * https://www.udemy.com/
@@ -44,24 +36,6 @@ Seo
 * https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/video_galleries/lecture-videos/
 * https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures/
 * https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/lecture-videos/
-
-
-## Zerodha
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/modules/
-* https://zerodha.com/varsity/module/personalfinance/
-* [Fin Formulas index](https://financeformulas.net/index.html)
-
-## pfin Masters
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* Essays of WB
-* Come into trading room
-* https://www.cse.iitb.ac.in/~soumen/ 
-
-
-
 
 
 
