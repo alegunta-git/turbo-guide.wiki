@@ -238,12 +238,6 @@ R4 PM
 * PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
 * PM Qs :  Glassdoor Qs PM , 300 qs
 
-IT Cert 
-* Agile CSM
-* Agile CSPO
-* Agile SAFE
-* PMP Exam
-* PMBOK , Rita PMP
 
 
 
