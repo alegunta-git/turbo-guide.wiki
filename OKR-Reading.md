@@ -1,10 +1,8 @@
 ## Backlog
-Next
 * EPI 400+pg
 * Mck Case Book 300p
-* yt case study pfin
 
-Ofc reading
+## Ofc reading
 * Form processor docs
 * Prcl Test cases	
 * Prcl user guide	
@@ -12,7 +10,6 @@ Ofc reading
 * Conx videos	
 * Conx user guide
 * Prcl PR SME review comments TB GD SP
-
 
 
 ## Reading Themes
