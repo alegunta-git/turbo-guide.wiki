@@ -1,3 +1,21 @@
+## TH Analysis
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
+* Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
+
+## Press Release
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+
+upsc pyq
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
+
+
+
 ## PIB 2025 
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
 * India’s Fight Against Anemia : https://pib.gov.in/PressReleasePage.aspx?PRID=2122623
