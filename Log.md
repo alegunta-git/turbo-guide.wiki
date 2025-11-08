@@ -7,6 +7,7 @@
 | H    | 2  | 3  | 3  | 3  |
 | Himp | 1  | 1  | 1  | 1  |
 | TM   | 3  | 3  | 3  | 3  |
+
 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
 
 
