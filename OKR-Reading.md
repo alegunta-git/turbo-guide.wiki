@@ -14,66 +14,34 @@ Ofc reading
 * Prcl PR SME review comments TB GD SP
 
 
-## Log Reading
-Sep
-* 12-26 : no reading , tvl ofc wrk
-* 28 : ddl yt , 180 tc , design ui ,coding int  4
-* 30 : Publish book in 
-
-Oct
-* 02 : yt tt copilot , songs 1 hr  , ecomm 4h qr  , k iit prep 
-* 03 : yt cplt 60
-* 04 : yt Win , np ,  teams , set yt songs pl 
-* 05 : coding int 4 wcode , Firefox br , firebug
-* 06 : Measure w m qr , coding int dp 15 so so
-* 08 : Docs developer , Copycat 101 , Yt shorts amz , qafox tools
-* 09 : Yt amz swiggy uber
-* 10 : Ml in action qr , pdf notes , Yt ml , tools ddl 
-* 11 : iit a gupta 
-* 13 : Ron fry , Medicine schl
-* 15 : k perplexity 4 , yt t pt PM 38/45 
-* 16 : yt us h dmn , qa jira , pm 7/45 
-* 17 : yt gc , p ai ho
-* 18 :  p ai ho , gpt fin ho 4h 
-* 19 : ml ivw 1 , ml sd ivw 1
-* 20 : ml ivw 6 
-* 21 : ml ivw 3
-* 22 ml ivw 1
-* 23 yt shorts amz alex books 
-* 27 qr lean in , gd help , 
-* 28 yt os algo , gk 3x , yt dummies 
-* 30 yt study is fun pl , yt upsc vishnua ias how to read
-* 31 the missing readme bk 5* , yt misc wandering
-
-Nov 
-* 05 pmbok 2e 5e , hf pmp 
-* 06 data min8ng 1
-* 07 data mining 2
 
 ## Reading Themes
 
-Basics
-* Study Skills
-* Tools AI - WIP
-* Consultant - Done 
-* UPSC - R1
-
-SDLC
-* PM - R1 , Repeat
-* BSA - To be done 
-* Design FE BE API Mobile
-* QA Test cases
-* Devops 
-
-Interview
-* Int Alex Xu System Design - Done
-* Int Dev DSA - R1
-* Int ML - Done
-
-P Finance
-* P Finance IN  - R1
-* P Finance US  - R1
-* P Fin ETW articles  - R1
+| Topics                     | Status                        |
+|----------------------------|-------------------------------|
+| Basics                     |                               |
+| Study Skills               |                               |
+| Tools AI                   | WIP                           |
+| Consultant                 | R1                            |
+| UPSC                       | Done                          |
+|                            |                               |
+| SDLC                       |                               |
+| PM                         | R1? ,Repeat w/ revision notes |
+| BSA                        | Next                          |
+| Design FE BE API Mobile    |                               |
+| QA Test cases              |                               |
+| Devops                     |                               |
+|                            |                               |
+| Interview                  |                               |
+| Alex Xu System Design 1 2  | R1                            |
+| Alex Dev DSA               | R1                            |
+| Alex ML 1 2                | R1                            |
+|                            |                               |
+| P Finance                  |                               |
+| P Finance IN               | R1                            |
+| P Finance US               | R1                            |
+| P Fin ETW articles         | R1 repeat                     |
+|                            |                               |
 
 
 ## 2025 OKR Reading
@@ -153,3 +121,132 @@ pfinance
 | GS3 Disaster Management     | yt pl                | done      |  2d        |          |
 | GS3 Environment             | book                 | done      |  2d        |          |
 | GS4 Ethics moral thinkers   | NA                   | NA        |            |          |
+
+
+## Wishlist
+* Gita
+* 1001 names meaning
+* Prayer Meaning
+
+## LIG
+* **Cooking** , 
+* Driving 2w 4w 
+* EPC : electrician , plumbing , carpentry
+
+## Study Skills
+* speed reading , 
+* Note Taking(Cornell , mindmap)
+* cbse exam prep 
+
+## English
+* English Grammar  
+* Essay Writing ,
+* APA Format
+* elos
+* write a book / ebook / book publishing
+* Copy Editor
+
+## To learn
+* **Consultant** : Mck Deck , Issue Tree 
+* **PM**: WBS , Finance Modeling 
+* PDM : Roadmap
+
+
+## YT Niche areas
+Review the 50 yt content ideas
+* get organized home
+* mobile apps usage
+* Device O&M , 
+* tailoring 
+* online shopping , 
+* pfinance , how to manage funds
+
+## Tools 
+Search
+* gpt : chatgpt , perplexity ,  gemini 
+* google search
+
+Browser
+* chrome 
+* firefox 
+
+MS Office
+* ms word 
+* ms excel , Formulas , fin modeling 
+* ms ppt , tips , shortcuts
+* ms project WBS 
+* ms teams 
+* ms outlook
+* Planview
+
+g suite
+* g keep
+* g docs 
+* g sheets
+* g ppt
+* g drive 
+
+
+
+## R18 Topics
+| **R2 PDM Tech**    |                       |                         |
+|--------------------|-----------------------|-------------------------|
+| HTTP               | Python                | Notepad++               |
+| JSON               | Py code snippets      | Chromedev               |
+| API                | batch prog cmd        | HTML/CSS                |
+|                    |                       | SQL queries             |
+|                    |                       |                         |
+| **R2 PDM Handson** |                       |                         |
+| User Persona       | Product spec          |                         |
+| User Stories       | Roadmap examples      |                         |
+| User Journey       | Wireframes            |                         |
+|                    |                       |                         |
+| **R4 BSA**         |                       |                         |
+| BABOK              | Tell Stories          | Test Cases              |
+| YT BSA             | Use Case alistair     |                         |
+| RML Patterns       | User Story m goat     |                         |
+|                    |                       |                         |
+| **R4 Tech Domain** | **IT Service domain** | **IT Product Domain**   |
+| Front End          | CMS PHP               | IR                      |
+| Back end database  | Cloud AWS             | Search                  |
+| API                | ecomm magento         | NLP                     |
+| Mobile IOS Android |                       | Machine Learning        |
+|                    |                       |                         |
+| **R5 G Search**    | **R5 Excel**          | R5 Consultant           |
+| G Search operator  | xls fin fix ,         | Top 10 diagrams         |
+| chatgpt            | xls fin modeling      | Issue Tree              |
+| perplexity ai      |                       | Minto Pyramid           |
+|                    |                       | mckinsey deck / mck way |
+
+| R6 Devops | R7 Design          |                  |
+|-----------|--------------------|------------------|
+| CICD      | UX and IA Examples | Design Interface |
+| Github    | DB Models          | Mobile Patterns  |
+| Jenkins   | API Design         | UI Patterns      |
+|           | Mobile Patterns    | Web Design       |
+
+
+| R7 Dev Interview | R7 PDM Interview  | R7 Case Int   |
+|------------------|-------------------|---------------|
+| DSA              | Decode Lin        | 26 Case I Fx  |
+| Grok OOAD        | Crack PDM Gayle   | Case math     |
+| Sys Design 1     | Product Design    | case wharton  |
+| Sys Design 2     | Guesstimation     | Case in point |
+
+
+R4 PM
+* Core : WBS , Project Schedule , Project Financials , 
+* Estimation , prcl , Risk monitoring , 
+* Quality tools Run Charts , Case studies
+* PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
+* PM Qs :  Glassdoor Qs PM , 300 qs
+
+IT Cert 
+* Agile CSM
+* Agile CSPO
+* Agile SAFE
+* PMP Exam
+* PMBOK , Rita PMP
+
+
+
