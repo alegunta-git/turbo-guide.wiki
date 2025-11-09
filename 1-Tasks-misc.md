@@ -1,14 +1,12 @@
 ## errands
-* Change jandhyam 
-* Dec Hols to be planned
-* np xls days , missed , amt refactor
+* airtel plan change
 * sb svc into xls 
 * download   upsc topper nt20 
-* underline upsc booklet 
 * Br2 Sb etw fx case studies .
 * Radio charger
+* Change jandhyam 
+* Dec Hols to be planned
 * dentist fup  crown ,  dental implant
-* airtel plan change
 
 ## home
 * clean dhothi 1
