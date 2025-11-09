@@ -33,6 +33,7 @@ Nov
 * 05 pmbok 2e 5e , hf pmp 
 * 06 data warehousing
 * 07 data mining 3
+* 08 yt med coding 11h
 
 
 
