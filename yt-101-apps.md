@@ -1,6 +1,9 @@
 Edu
 * memorize vedas https://youtu.be/Gu9lA1z3Z70?si=rjBhivU_0IGvuELc
 * Easily Highlight NCERT in pdf https://youtu.be/1tTnmfBiz1w?si=UEy3ne_2Opy4NNAb
+* gd highlight pdf https://www.youtube.com/shorts/UVrRzXwdMmw
+* convert image to text https://www.youtube.com/shorts/5mMWWQOBlHA
+* Best Free PDF Editor for Android | PDFgear https://youtube.com/shorts/yxswKSXL5ts?si=RCvccwttJKE82RsU
 
 
 **Apple things**
