@@ -1,3 +1,6 @@
+## cse 
+* iitb courses : https://portal.iitb.ac.in/asc/Courses
+
 ## yt pfin
 * yt case study pl : https://www.youtube.com/watch?v=7btOH6s7VRs&list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ
 * yt sme : https://www.youtube.com/@rohitwarman/videos
