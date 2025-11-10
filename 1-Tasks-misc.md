@@ -1,13 +1,6 @@
 ## Backlog
 * EPI 400+pg
 * Mck Case Book 300p
-* Form processor docs
-* Prcl Test cases	
-* Prcl user guide	
-* Prcl videos	
-* Conx videos	
-* Conx user guide
-* Prcl PR SME review comments TB GD SP
 
 ## gd
 * wi r18 reading org topics
