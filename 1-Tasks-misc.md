@@ -1,8 +1,6 @@
 ## Backlog
 * EPI 400+pg
 * Mck Case Book 300p
-
-## Ofc reading
 * Form processor docs
 * Prcl Test cases	
 * Prcl user guide	
