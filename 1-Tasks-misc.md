@@ -11,20 +11,13 @@
 * Conx user guide
 * Prcl PR SME review comments TB GD SP
 
-## wiki
-* r18 reading org topics
-* lig reading topics
-
 ## gd
+* wi r18 reading org topics
+* wi lig reading topics
 * sb trackers folder
-* sb svc into xls 
 * monthly spend xls add mon nb yrly spend details
 * 1p doc outline : cb does in kitchen ,
 * calc  2024 : s test , doc fees
-* ramblings
-* daa books
-
-## PC
 * download   upsc topper nt20 
 * photos  Pmp bk Bsa cb nt
 
