@@ -4,15 +4,13 @@ mv this to ofc okr sb onedrive and other folders
 1. EPI 400+pg
 1. Mck Case Book 300p
 
-
 ## wi 
-1. wi r18 reading org topics
+1. wi r18 reading org topics v2
 1. wi lig reading topics
-1. Ofc q4 okr  nothing fancy just what we need to complete
+
 
 ## gd
 1. 1p doc outline : cb does in kitchen ,
-
 
 ## PC
 1. download   upsc topper nt20 
