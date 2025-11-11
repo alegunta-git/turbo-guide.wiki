@@ -145,7 +145,7 @@ Oct
 * 31  no more time tracking , add the silly tasks here
 
 Nov
-* 01 Got sick and tired of cleaning the old wikis , did not touch was watching the yt videos
+* 01 tired of cleaning wikis , watching the yt videos
 * 02
 * Sb code pm sdlc log files , mv img to pins , sb 2 folders in gd2 for revision etc
 * Sb intvw sdlc , yt folder mv files , gd2 whitepapers folder
@@ -154,7 +154,8 @@ Nov
 * 05 vst temple
 * 06 5h refactor wiki , gd entries , rework
 * 08 6h sb gd folder , wiki pages updates all folders rvw and clear stuff
-* 09 sb trackers , svc to xls 
+* 09 sb files
+* 10 sb trackers , svc to xls 
 
 
 
