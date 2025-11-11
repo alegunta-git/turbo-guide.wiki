@@ -21,9 +21,11 @@ mv this to ofc okr sb onedrive and other folders
 
 
 ## Finance
-calc  2024 : s test , doc fees
-airtel plan change
-
+1. airtel plan change
+1. calc  2024 : s test , doc fees
+1. List down fin tasks 
+1. revise etw key topics
+1. Fin build p/f
 
 ## Home
 1. Radio charger
