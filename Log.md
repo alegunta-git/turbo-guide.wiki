@@ -156,7 +156,7 @@ Nov
 * 08 6h sb gd folder , wiki pages updates all folders rvw and clear stuff
 * 09 sb files
 * 10 sb trackers , svc to xls 
-* 11 rdg log links np snippets , tvl 
+* 11 rdg log links np snippets , tvl , sb rambling notes , notes 101 md files
 
 
 
