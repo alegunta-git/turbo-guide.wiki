@@ -1,8 +1,8 @@
-## Backlog
+## Reading
 * EPI 400+pg
 * Mck Case Book 300p
 
-## gd
+## errands
 * wi r18 reading org topics
 * wi lig reading topics
 * sb trackers folder
@@ -11,26 +11,15 @@
 * calc  2024 : s test , doc fees
 * download   upsc topper nt20 
 * photos  Pmp bk Bsa cb nt
-
-
-## errands
 * airtel plan change
 * Br2 Sb etw fx case studies .
 * Radio charger
 * Change jandhyam 
 * Dec Hols to be planned
-* dentist fup  crown ,  dental implant
-
-## home
 * clean dhothi 1
 * Clean bags 2
 * Clean bathroom walls
-
-## Finance
-* Cl fin tasks mf etc , refer to etw clippings
-* Model pf Study the suggestions dhirendra p/f , Gain fin freedom case study
-* correction  ekahta , name change vst aro horamavu sbmt docs 
-* org fin papers
+* dentist fup  crown ,  dental implant
 
 ## ofc tasks
 Next
