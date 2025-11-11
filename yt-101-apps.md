@@ -4,6 +4,7 @@ Edu
 * gd highlight pdf https://www.youtube.com/shorts/UVrRzXwdMmw
 * convert image to text https://www.youtube.com/shorts/5mMWWQOBlHA
 * Best Free PDF Editor for Android | PDFgear https://youtube.com/shorts/yxswKSXL5ts?si=RCvccwttJKE82RsU
+* street smart vs book smart https://share.google/SzyOkHcdLDVFIjOPG
 
 
 **Apple things**
