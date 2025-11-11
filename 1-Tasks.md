@@ -1,5 +1,3 @@
-mv this to ofc okr sb onedrive and other folders
-
 ## Reading
 1. EPI 400+pg
 1. Mck Case Book 300p
