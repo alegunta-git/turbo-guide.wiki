@@ -1,3 +1,13 @@
+## Q4 Ofc OKR
+* wrap up 
+* pmo trackers
+* workbook for release in and out of scope
+* dev lead JD , training 
+* release retro 
+* back data pts 
+* org your reading material
+
+
 ## LIG
 Skills LIG 
 * review yt niche , id topics 
