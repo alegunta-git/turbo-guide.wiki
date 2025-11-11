@@ -11,7 +11,6 @@ mv this to ofc okr sb onedrive and other folders
 1. Ofc q4 okr  nothing fancy just what we need to complete
 
 ## gd
-1. tvl log wip
 1. 1p doc outline : cb does in kitchen ,
 
 
