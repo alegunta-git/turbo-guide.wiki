@@ -14,20 +14,12 @@ Welcome to the turbo-guide wiki!
 
 ## News
 Local news
-* https://www.andhrajyothy.com/
-
-Nat news
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
+* https://www.andhrajyothy.com/* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
-
-Fin news
 * [G Finance](https://www.google.com/finance/?hl=en)
 * https://economictimes.indiatimes.com/?from=mdr
-
-INT news
 * https://www.nytimes.com/
-
 
 ## gpt
 * notebook llm : https://notebooklm.google.com/
