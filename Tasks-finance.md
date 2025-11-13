@@ -8,10 +8,8 @@ calc  2024
 review fin checklist 
 * 1p  refer to etw clippings
 
-
 Model pf 
 * Study the suggestions dhirendra p/f , Gain fin freedom case study
-
 
 ## Done
 airtel plan change
