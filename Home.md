@@ -4,7 +4,7 @@ Welcome to the turbo-guide wiki!
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
 * [Mausam](https://mausam.imd.gov.in)
-* [Air FM](https://onlineradiofm.in/stations/fm-rainbow)
+* https://github.com/alegunta-git/turbo-guide
 
 
 ## gh
