@@ -1,8 +1,17 @@
 ## Finance
-* calc  2024 : s test , doc fees
 * List down fin tasks 
 * revise etw key topics
-* Fin build p/f
+
+calc  2024
+* s test , doc fees
+
+review fin checklist 
+* 1p  refer to etw clippings
+
+
+Model pf 
+* Study the suggestions dhirendra p/f , Gain fin freedom case study
+
 
 ## Done
 airtel plan change
