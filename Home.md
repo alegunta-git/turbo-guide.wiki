@@ -1,9 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-Note
-* Stop DSA reading , low ROI
-* Focus on tools , PM , Agile , SDLC , Lig skills
-
 ## Check out
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
 * [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
