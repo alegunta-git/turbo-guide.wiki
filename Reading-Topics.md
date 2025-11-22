@@ -1,42 +1,20 @@
-## Wishlist
-* Gita
-* 1001 names meaning
-* Prayer Meaning
-
-## LIG
-* **Cooking** , 
-* Driving 2w 4w 
-* EPC : electrician , plumbing , carpentry
-
-## Skills LIG 
-* review yt niche , id topics 
-* gh page , add links for epc gtd mooc 
-* daily watch videos
-
-## cooking 
-* id dishes
-* rvw wiki cook items
-* collect recipes pint
-* watch demo ,
-* practice
-
-## 4w Driving 
-* driving guide read it
-* road signs
-* yt 
-
-
-## Projects
-C JS ( Not sure when this will start , OH)
-* review q bank 
-* mock i on yt 
-* update cv , li 
-
 ## To learn
 * **Consultant** : Mck Deck , Issue Tree 
 * **PM**: WBS , Finance Modeling 
 * PDM : Roadmap
 
+
+## ofc Reading topics
+* Form processor docs
+* Prcl PR SME review comments TB GD SP
+* Prcl Test cases	
+* Prcl user guide	
+* Prcl videos	
+* Conx videos	
+* Conx user guide
+* PV help docs
+
+## 2025 OKR Reading
 Basics	
 * Study Skills
 * Tools AI , WIP
@@ -60,67 +38,17 @@ P Finance
 * P Finance US ,R1
 * P Fin ETW articles ,R1 repeat
 
-## ofc Reading topics
-* Form processor docs
-* Prcl PR SME review comments TB GD SP
-* Prcl Test cases	
-* Prcl user guide	
-* Prcl videos	
-* Conx videos	
-* Conx user guide
-* PV help docs
 
 
-## Study Skills
-* speed reading , 
-* Note Taking(Cornell , mindmap)
-* cbse exam prep 
-
-## English
-* English Grammar  
-* Essay Writing ,
-* APA Format
-* elos
-* write a book / ebook / book publishing
-* Copy Editor
 
 
-## Tools 
-Search
-* gpt : chatgpt , perplexity ,  gemini 
-* google search
-
-Browser
-* chrome 
-* firefox 
-
-MS Office
-* ms word 
-* ms excel , Formulas , fin modeling 
-* ms ppt , tips , shortcuts
-* ms project WBS 
-* ms teams 
-* ms outlook
-* Planview
-
-g suite
-* g keep
-* g docs 
-* g sheets
-* g ppt
-* g drive 
-
-## YT Niche areas
-Review the 50 yt content ideas
-* get organized home
-* mobile apps usage
-* Device O&M , 
-* tailoring 
-* online shopping , 
-* pfinance , how to manage funds
 
 
-## 2025 OKR Reading
+
+
+
+
+
 **Alex Xu Series Books**
 | Book                  | Date      |
 |-----------------------|-----------|
