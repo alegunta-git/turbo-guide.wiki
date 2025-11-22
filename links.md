@@ -1,3 +1,28 @@
+## Check out
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha
+* [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
+* [Mausam](https://mausam.imd.gov.in)
+* https://github.com/alegunta-git/turbo-guide
+
+## gh
+* https://table-magic.guntrip.co.uk/
+* https://github.com/alegunta-git/turbo-guide
+* https://github.com/arkapg211002/System-Design-Preparation
+
+## gpt
+* notebook llm : https://notebooklm.google.com/
+* [perpleity](https://www.perplexity.ai/?login-source=oneTapHome&login-new=false)
+* [gemini](https://gemini.google.com/app?hl=en-IN)
+* [ms copilot](https://copilot.microsoft.com/)
+* [gpt](https://chatgpt.com/?utm_source=google&utm_medium=paidsearch_brand&utm_campaign=GOOG_C_SEM_GBR_Core_CHT_BAU_ACQ_PER_MIX_ALL_APAC_IN_EN_032525&utm_term=chatgpt&utm_content=177344203135&utm_ad=741704613486&utm_match=e&gad_source=1&gad_campaignid=22370388714&gbraid=0AAAAA-IW-UVo4EWfzpLWPKyZkhpDxCi3J&gclid=Cj0KCQjwgKjHBhChARIsAPJR3xfI2Bpxu_FVkuNhb0Hsdp75aQeTd6MktRWSkXg8FNVLIeurUmG2Tn4aAj4VEALw_wcB)
+
+## Tools
+* https://www.ilovepdf.com/jpg_to_pdf
+* https://textcleaner.net/
+* [alt sw](https://alternative.me/)
+* Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
+
+
 
 ## good reads
 * [goodreads](https://www.goodreads.com/)
