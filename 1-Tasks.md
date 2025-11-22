@@ -1,8 +1,3 @@
-## Reading
-- **Note : Stop DSA reading , low ROI | Focus on tools , PM , Agile , SDLC , Lig skills**
-- EPI 400+pg
-- Mck Case Book 300p
-
 ## Nov 
 * wi r18 reading org topics v2
 * wi lig reading topics
@@ -24,4 +19,9 @@
 * dentist fup  crown 
 * dental implant
 
+## Projects
+C JS ( Not sure when this will start , OH)
+* review q bank 
+* mock i on yt 
+* update cv , li 
 
