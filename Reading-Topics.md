@@ -1,3 +1,8 @@
+## Backlog
+* **Stop DSA reading , low ROI | Focus on tools , PM , Agile , SDLC , Lig skills**
+* EPI 400+pg
+* Mck Case Book 300p
+
 ## To learn
 * **Consultant** : Mck Deck , Issue Tree 
 * **PM**: WBS , Finance Modeling 
