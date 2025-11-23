@@ -125,8 +125,8 @@ Notes
 | GS4 Ethics moral thinkers   | NA                   | NA        |            |          |
 
 
-## R18 Reading V2 , Mar.2025
-* Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+## R18 Reading V2
+* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
 | R1 UPSC              |
 |----------------------|
@@ -179,7 +179,23 @@ Notes
 | NISM IA2             |                    |                     |
 
 ## R18 Version 1 , 07 Dec 2024
-* format this as per 1 pager role wise , block diagram
+
+| LIG     |               |             |     |
+|---------|---------------|-------------|-----|
+| Cooking | Driving 2w 4w | O&M Devices | EPC |
+
+
+|**P Finance**|               |                           |
+|----------|------------------|---------------------------|
+|          | CFP ( IMS Pro)   | Income Tax                |
+| Concepts | NCFM MF , Stocks | JAIIB , Treasury exam SBI |
+| Concepts | NISM 1           | NISM 2                    |
+| Key pts  | P Fin USA        | P Fin IN                  |
+| hands on | ETW              | yt case study             |
+| Masters  | WB CM            | PL Dr Alexander           |
+
+
+
 
 | **R4 Tech Domain** | **IT Service domain** | **IT Product Domain**   |
 |--------------------|-----------------------|-------------------------|
@@ -189,7 +205,8 @@ Notes
 | Mobile IOS Android |                       | Machine Learning        |
 
 
-## Others
+
+
 * BSA : Test Cases
 * PDM Handson : User Personas ,  User Journey , Product spec , Roadmap examples , Wireframes
 * PDM Tech : HTTP , Python , py code snippets , batch prog , win and unix cmd , Chromedev , SQL queries
