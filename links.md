@@ -6,7 +6,6 @@
 
 ## gh
 * https://table-magic.guntrip.co.uk/
-* https://github.com/alegunta-git/turbo-guide
 * https://github.com/arkapg211002/System-Design-Preparation
 
 ## gpt
