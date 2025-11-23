@@ -1,9 +1,11 @@
-## Now
+## This week
 * UC ask C for wooden plan
-* UC clean BR walls
 * h jio
 * wi r18 reading org topics v2
 * download upsc topper nt20
+
+## Nov
+* UC clean BR walls
 * Br2 Sb etw fx case studies - IMP sort 3 files for qa cxls ohter items 
 * wi lig reading topics
 * pmp bk photo
