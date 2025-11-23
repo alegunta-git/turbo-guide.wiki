@@ -6,8 +6,7 @@
 ## Press Release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
+
 
 ## upsc pyq
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
