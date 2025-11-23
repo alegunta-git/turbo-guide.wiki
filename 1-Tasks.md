@@ -1,15 +1,14 @@
 ## Tickler
 * 24 Nov , abhishekam
+* 24 nov svc sukam 
+* 24 nov UC ask C for wooden plan
 * 03 Dec airtel h 2 
 * 05 dec Jio 22d
 * 14 Dec t sky
 * now , pwd h
 * check s h pwd
 * hlth ins renewal nov 6 , call agent ,  renew policy
-* svc sukam 
-* UC ask C for wooden plan
 * UC clean BR walls
-
 
 ## Wiki
 * wi r18 reading org topics v2
@@ -17,7 +16,6 @@
 * 1p doc outline : cb does in kitchen ,
 
 ## upsc
-* download syllabus
 * download upsc topper nt20
 
 ## Others
