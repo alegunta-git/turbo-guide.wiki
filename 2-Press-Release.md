@@ -9,18 +9,9 @@
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Google Blogs : https://blog.google/intl/en-in/
 
-upsc pyq
+## upsc pyq
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
-
-## News
-* https://www.andhrajyothy.com/
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* [G Finance](https://www.google.com/finance/?hl=en)
-* https://economictimes.indiatimes.com/?from=mdr
-* https://www.nytimes.com/
 
 
 ## PIB 2025 
