@@ -195,6 +195,19 @@ Notes
 | Masters  | WB CM            | PL Dr Alexander           |
 
 
+## UPSC Prep 
+1. NCERT 6-12 class ( Art & culture , History , Polity , Geography , Economics)
+1. Core Books  ( Polity - Lakshmikanth , Economics - S Verma , IR - Pavneet )
+1. Hindu editorials , Amazon PR , Amazon Whitepapers 
+1. Answer scripts ( Topper )
+1. Essay scripts
+1. Optionals ( Geo , Eco , Public Admin , Anthropology , Political science , Sociology)
+
+
+| BSA | Reqs     | Use Case | User Stories |
+|-----|----------|----------|--------------|
+|     | Diagrams | BABOK    | Testcases    |
+
 
 
 | **R4 Tech Domain** | **IT Service domain** | **IT Product Domain**   |
@@ -204,17 +217,21 @@ Notes
 | API                | ecomm magento         | NLP                     |
 | Mobile IOS Android |                       | Machine Learning        |
 
+| PDM Interview | Prd Design |               |
+|---------------|------------|---------------|
+|               | Lin        | Gayle         |
+|               | Estimation | Guesstimation |
+
+| PDM Hands on | Roadmap       | IA      | UX        | UI         |
+|--------------|---------------|---------|-----------|------------|
+|              | U Persona     | U Story | U Journey | wireframes |
+|              | Press Release | FAQ's   | Prd Spec  | DB models  |
 
 
-
-* BSA : Test Cases
-* PDM Handson : User Personas ,  User Journey , Product spec , Roadmap examples , Wireframes
 * PDM Tech : HTTP , Python , py code snippets , batch prog , win and unix cmd , Chromedev , SQL queries
 * G Search : chatgpt , perplexity ai
 * Mck : Top 10 diagrams , Issue Tree
-
-**R4 PM**
-* Concepts : WBS , Project Schedule , Project Financials , Estimation , Risk monitoring ,
+* PM Concepts : WBS , Project Schedule , Project Financials , Estimation , Risk monitoring ,
 * Quality tools Run Charts , Case studies
 * PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
 
