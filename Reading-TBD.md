@@ -157,21 +157,14 @@ Notes
 | xls fin fx        | mck deck      |
 | xls Fin modeling  | Mck way       |
 
+| R6 Devops | R7 design        | R7 design   |
+|-----------|------------------|-------------|
+| CICD      | Design Interface | DB Models   |
+| Github    | UI Patterns      | API Design  |
+| Jenkins   | Web Design       | IA examples |
+|           | Mobile Patterns  |             |
 
-
-
-
-|           | R6 Devops          | R7 design           |
-|----------------------|--------------------|---------------------|
-|       | CICD               | Design Interface    |
-|              | Github             | DB Models           |
-|               | Jenkins            | API Design          |
-|                      |                    | IA examples         |
-|                      |                    | UI Patterns         |
-|                      |                    | Web Design          |
-|                      |                    | Mobile Patterns     |
-
-| R7 Dev Int           | R7 Case Int        | R7 PDM Int      |
+| R7 Dev Int           | R7 Case Int        | R7 PDM Int          |
 |----------------------|--------------------|---------------------|
 | DSA                  | case wharton       | Decode lin          |
 | Grok OOAD            | case in point      | Crack PDM           |
