@@ -29,9 +29,6 @@ Notes
 * Design FE BE API Mobile	
 * Devops	
 
-* P Finance IN ,R1
-* P Finance US ,R1
-* P Fin ETW articles ,R1 repeat
 
 ## 2025 OKR Reading
 
@@ -54,6 +51,25 @@ Notes
 | 150 leet code         |           |
 | EPI                   |           |
 
+**Consultant**
+| Book          | Date    |
+|---------------|---------|
+| Minto Pyramid | Apr 1-2 |
+| xls Winston   | Apr 6-7 |
+| Case in Point |         |
+| Mck Case Book |         |
+| wharton       |         |
+
+**PM Interview**
+| Book           | Date   |
+|----------------|--------|
+| 101 pm problem | Apr 10 |
+| Dev mgr qs     | Apr 11 |
+| pm 300 qs      | Apr 25 |
+| PMBOK 2e       | Nov 5  |
+| PMBOK 5e       | Nov 5  |
+| Rita PMP       |        |	
+
 **Machine Learning**
 | Book                                                                | Date    |
 |---------------------------------------------------------------------|---------|
@@ -75,40 +91,19 @@ Notes
 | ML System Design      | Oct 19-22  |
 | Generative SD         | Nov 3-4  |
 
-**Consultant**
-| Book          | Date    |
-|---------------|---------|
-| Minto Pyramid | Apr 1-2 |
-| xls Winston   | Apr 6-7 |
-| Case in Point |         |
-| Mck Case Book |         |
-| wharton       |         |
 
-**PM Interview**
-| Book           | Date   |
-|----------------|--------|
-| 101 pm problem | Apr 10 |
-| Dev mgr qs     | Apr 11 |
-| pm 300 qs      | Apr 25 |
-| PMBOK 2e       | Nov 5  |
-| PMBOK 5e       | Nov 5  |
-| Rita PMP       |        |	
-
-pfinance
-* NISM 1	May 1-3
-* NISM 2	May 4-6
-* tvm pbm set	
-* yt case study
-
-
-
-
-
-
-
-
-
-
+**P Finance**
+| Book               | Date     |
+|--------------------|----------|
+| P Finance IN       | Dec 2024 |
+| P Finance US       | Dec 2024 |
+| P Fin ETW articles | Jan 2025 |
+| NISM 1             | May 1-3  |
+| NISM 2             | May 4-6  |
+| online calc        |          |
+| MF                 |          |
+| tvm pbm set        |          |
+| yt case study      |          |
 
 
 ## 2024 OKR Reading
