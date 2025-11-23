@@ -128,12 +128,28 @@ Notes
 ## R18 Reading V2 , Mar.2025
 * Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-| R1 UPSC              | R2 pdm tech        | R2 pdm handson      |
-|----------------------|--------------------|---------------------|
-| The hindu editorial  | HTML               | amz press release   |
-| PIB press release    | JSON               | amz white papers    |
-| ARC reports          | SQL                |                     |
-| Economy mind maps    | Notepad++          |                     |
+| R1 UPSC              |
+|----------------------|
+| The hindu editorial  | 
+| PIB press release    | 
+| ARC reports          |
+| Economy mind maps    | 
+
+| R2 pdm tech        | R2 pdm handson      |
+|--------------------|---------------------|
+| HTML               | amz press release   |
+| JSON               | amz white papers    |
+| SQL                |                     |
+| Notepad++          |                     |
+
+| R4 BSA              | R4 PM             |
+|---------------------|-------------------|
+| yt bsa              | WBS               |
+| tell stories        | Estimation (prcl) |
+| Test cases          | PMBOK             |
+| RML patterns        | Rita PMP          |
+| user stories m goat | Glassdoor Qs PM   |
+| use case alistair   | 300 qs            |
 
 
 | R4 BSA               | R4 PM              | R5 Search / xls |
@@ -145,11 +161,13 @@ Notes
 | user stories m goat  | Glassdoor Qs PM    |                     |
 | use case alistair    | 300 qs             |                     |
 
-| R5 mck ppt           | R6 Devops          | R7 design       |
+
+
+|           | R6 Devops          | R7 design           |
 |----------------------|--------------------|---------------------|
-| minto pyramid        | CICD               | Design Interface    |
-| mck deck             | Github             | DB Models           |
-| Mck way              | Jenkins            | API Design          |
+|       | CICD               | Design Interface    |
+|              | Github             | DB Models           |
+|               | Jenkins            | API Design          |
 |                      |                    | IA examples         |
 |                      |                    | UI Patterns         |
 |                      |                    | Web Design          |
