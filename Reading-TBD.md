@@ -151,15 +151,13 @@ Notes
 | user stories m goat | Glassdoor Qs PM   |
 | use case alistair   | 300 qs            |
 
+| R5 Search / xls   | R5 mck ppt    |
+|-------------------|---------------|
+| G Search operator | minto pyramid |
+| xls fin fx        | mck deck      |
+| xls Fin modeling  | Mck way       |
 
-| R4 BSA               | R4 PM              | R5 Search / xls |
-|----------------------|--------------------|---------------------|
-| yt bsa               | WBS                | G Search operator   |
-| tell stories         | Estimation (prcl)  | xls fin fx          |
-| Test cases           | PMBOK              | xls Fin modeling    |
-| RML patterns         | Rita PMP           |                     |
-| user stories m goat  | Glassdoor Qs PM    |                     |
-| use case alistair    | 300 qs             |                     |
+
 
 
 
@@ -177,8 +175,8 @@ Notes
 |----------------------|--------------------|---------------------|
 | DSA                  | case wharton       | Decode lin          |
 | Grok OOAD            | case in point      | Crack PDM           |
-| Sys Design 1         |  26 Case I Fx      | Product Design      |
-| Sys Design 2         |   Case math        | guesstimation       |
+| Sys Design 1         | 26 Case I Fx       | Product Design      |
+| Sys Design 2         | Case math          | guesstimation       |
 
 | R8 P Fin             | R8 PFin Adv        |                     |
 |----------------------|--------------------|---------------------|
