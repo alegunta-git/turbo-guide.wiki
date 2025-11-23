@@ -1,3 +1,16 @@
+## Tickler
+* 03 Dec airtel h 2 
+* 05 dec Jio 22d
+* 14 Dec t sky
+
+* now , pwd h
+* check s h pwd
+* hlth ins renewal nov 6
+* svc sukam 
+* UC ask C for wooden plan
+* UC clean BR walls
+
+
 ## Temple
 * 24 Abhishekam
 
@@ -9,9 +22,6 @@
 * download syllabus
 * download upsc topper nt20
 
-## EPC
-* UC ask C for wooden plan
-* UC clean BR walls
 
 ## Wiki
 * wi r18 reading org topics v2
