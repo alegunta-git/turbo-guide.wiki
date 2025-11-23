@@ -1,13 +1,14 @@
-## Backlog
+Notes
 * **Stop DSA reading , low ROI | Focus on tools , PM , Agile , SDLC , Lig skills**
-* EPI 400+pg
-* Mck Case Book 300p
 
 ## To learn
 * **Consultant** : Mck Deck , Issue Tree 
 * **PM**: WBS , Finance Modeling 
 * PDM : Roadmap
 
+## Backlog Nov
+* EPI 400+pg
+* Mck Case Book 300p
 
 ## ofc Reading topics
 * Form processor docs
@@ -44,24 +45,16 @@ P Finance
 * P Fin ETW articles ,R1 repeat
 
 
-
-
-
-
-
-
-
-
-
-
-**Alex Xu Series Books**
+**Dev Interview**
 | Book                  | Date      |
 |-----------------------|-----------|
-| System Design 1       | Dec 2024  |
-| System Design 2       | Feb 2025  |
-| Coding int patterns   | Oct 3-6   |
-| ML System Design      | Oct 19-22  |
-| Generative SD         | Nov 3-4  |
+| DSA Hubbard           | Feb 2-6   |
+| String algo Narasimha | Apr  9    |
+| Crack Code int        | Apr 10-19 |
+| 150 leet code         |           |
+| EPI                   |           |
+
+
 
 **Machine Learning**
 | Book                                                                | Date    |
@@ -75,14 +68,15 @@ P Finance
 | Tom Mitchell Machine Learning McGraw Hill                           | Sep 09  |
 | Machine Learning in action                                          | Oct 10  |
 
-**Dev Interview**
+**Alex Xu Series Books**
 | Book                  | Date      |
 |-----------------------|-----------|
-| DSA Hubbard           | Feb 2-6   |
-| String algo Narasimha | Apr  9    |
-| Crack Code int        | Apr 10-19 |
-| 150 leet code         |           |
-| EPI                   |           |
+| System Design 1       | Dec 2024  |
+| System Design 2       | Feb 2025  |
+| Coding int patterns   | Oct 3-6   |
+| ML System Design      | Oct 19-22  |
+| Generative SD         | Nov 3-4  |
+
 
 **UPSC** 
 1. UPSC Series yt , books , Feb 2024 , May-Sep 2024
