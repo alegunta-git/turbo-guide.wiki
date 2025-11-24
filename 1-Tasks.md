@@ -1,8 +1,7 @@
 ## Wiki
-* wi r18 reading org topics v2
+* download upsc topper nt20
 * wi lig reading topics
 * 1p doc outline : cb does in kitchen ,
-* download upsc topper nt20
 
 ## Others
 * Br2 Sb etw fx case studies - IMP sort 3 files for qa cxls ohter items 
