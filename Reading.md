@@ -16,7 +16,6 @@
 * PV help docs
 
 **Reading Themes**
-* Study Skills
 * AI gpt Tools
 * BSA	
 * QA Test cases	
@@ -27,7 +26,9 @@ To learn
 * **Consultant** : Mck Deck , Issue Tree 
 * **PM**: WBS , Finance Modeling 
 * PDM : Roadmap
-
+* g search adv , cmds 
+* AI gpt tools
+* Study Skills
 
 ## 2025 OKR Reading
 **UPSC** 
@@ -259,7 +260,7 @@ To learn
 |----------|-----------------------|---------------|--------------|
 |          | G Search (Dr Russell) | SEO basics    | keyword      |
 
-| Excel | Formuals 2016    | Fin Modeling  |
+| Excel | Formulas 2016    | Fin Modeling  |
 |-------|------------------|---------------|
 |       | dummies hands on | Statistics fx |
 
@@ -267,20 +268,25 @@ To learn
 |--------|-------------------|------------------|
 |        | Bar and Pie chart | Waterfall ,Gantt |
 
-| Mckinsey | Minto Pyramid | Deck handson | PST A B pbm set |
-|----------|---------------|--------------|-----------------|
 
 | Mckinsey | Minto Pyramid   | Deck handson | PST A B pbm set |
 |----------|-----------------|--------------|-----------------|
 |          | Top 10 diagrams | Issue Tree   |                 |
 
 
-
-* PM Concepts : WBS , Project Schedule , Project Financials , Estimation , Risk monitoring ,
-* Quality tools Run Charts , Case studies
-* PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
-
-
+| Case Interview |                    |              |
+|----------------|--------------------|--------------|
+|                | Formulas/case math | Ind SME      |
+|                | Case in pt         | wharton deck |
 
 
+| Project Management | PMI Cert           | Agile Cert          | PMBOK                    |
+|--------------------|--------------------|---------------------|--------------------------|
+| PM Concepts        | WBS                | Estimation          | Schedule                 |
+|                    | Project Financials | Risk monitoring     | WSR                      |
+| Quality tools      | Run Charts         | Combo charts        |                          |
+|                    | Pareto             | Scatter diagram     | Flow chart               |
+| PM Tools           | MS Excel           | MS Project          | Planview                 |
+| JIRA               | JIRA basics        | JIRA JQL            | JIRA Admin               |
+| Lessons Learned    | 1p Prj slide       | Prj Case studies Hx | Retro notes/Action items |
 
