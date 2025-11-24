@@ -1,16 +1,10 @@
-Notes
-* **Stop DSA reading , low ROI**
-* Focus on gpt tools , PM , Agile , SDLC , Lig skills
-
-## Backlog Nov
+## Nov
 * EPI 400+pg
 * Mck Case Book 300p
+* **Stop DSA reading , low ROI** , Focus on gpt tools , PM , Agile , SDLC , Lig skills
+* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-**To learn**
-* **Consultant** : Mck Deck , Issue Tree 
-* **PM**: WBS , Finance Modeling 
-* PDM : Roadmap
-
+## Backlog 
 **ofc Reading topics**
 * Form processor docs
 * Prcl PR SME review comments TB GD SP
@@ -29,9 +23,13 @@ Notes
 * Design FE BE API Mobile	
 * Devops	
 
+To learn
+* **Consultant** : Mck Deck , Issue Tree 
+* **PM**: WBS , Finance Modeling 
+* PDM : Roadmap
+
 
 ## 2025 OKR Reading
-
 **UPSC** 
 | Book                   | Date         |
 |------------------------|--------------|
@@ -126,8 +124,6 @@ Notes
 
 
 ## R18 Reading V2
-* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
-
 | R1 UPSC              |
 |----------------------|
 | The hindu editorial  | 
@@ -185,7 +181,7 @@ Notes
 | Cooking | Driving 2w 4w | O&M Devices | EPC |
 
 
-|**P Finance**|               |                           |
+|P Finance |                  |                           |
 |----------|------------------|---------------------------|
 |          | CFP ( IMS Pro)   | Income Tax                |
 | Concepts | NCFM MF , Stocks | JAIIB , Treasury exam SBI |
@@ -194,8 +190,7 @@ Notes
 | hands on | ETW              | yt case study             |
 | Masters  | WB CM            | PL Dr Alexander           |
 
-
-## UPSC Prep 
+## UPSC 
 1. NCERT 6-12 class ( Art & culture , History , Polity , Geography , Economics)
 1. Core Books  ( Polity - Lakshmikanth , Economics - S Verma , IR - Pavneet )
 1. Hindu editorials , Amazon PR , Amazon Whitepapers 
@@ -203,37 +198,88 @@ Notes
 1. Essay scripts
 1. Optionals ( Geo , Eco , Public Admin , Anthropology , Political science , Sociology)
 
-
-| BSA | Reqs     | Use Case | User Stories |
+| BSA |          |          |              |
 |-----|----------|----------|--------------|
+|     | Reqs     | Use Case | User Stories |
 |     | Diagrams | BABOK    | Testcases    |
 
 
-
-| **R4 Tech Domain** | **IT Service domain** | **IT Product Domain**   |
-|--------------------|-----------------------|-------------------------|
-| Front End          | CMS PHP               | IR                      |
-| Back end database  | Cloud AWS             | Search                  |
-| API                | ecomm magento         | NLP                     |
-| Mobile IOS Android |                       | Machine Learning        |
-
-| PDM Interview | Prd Design |               |
+| PDM Interview |            |               |
 |---------------|------------|---------------|
+|               | Prd Design |               |
 |               | Lin        | Gayle         |
-|               | Estimation | Guesstimation |
+|               | Estimation | Guesstimate   |
 
-| PDM Hands on | Roadmap       | IA      | UX        | UI         |
+| PDM Hands on |               |         |           |            |
 |--------------|---------------|---------|-----------|------------|
+|              | Roadmap       | IA      | UX        | UI         |
 |              | U Persona     | U Story | U Journey | wireframes |
 |              | Press Release | FAQ's   | Prd Spec  | DB models  |
 
+| PDM Tech |             |                       |                       |             |
+|----------|-------------|-----------------------|-----------------------|-------------|
+|          | HTML        | CSS                   |                       |             |
+|          | SQL queries | Python(code snippets) |                       |             |
+|          | HTTP        | API                   | JSON                  | REST API    |
+|          | Notepad++   | Chrome dev            | G Analytics           | ecomm tools |
+|          | batch prog  | win cmd , tips        | unix cmd / one liners | regex       |
 
-* PDM Tech : HTTP , Python , py code snippets , batch prog , win and unix cmd , Chromedev , SQL queries
-* G Search : chatgpt , perplexity ai
-* Mck : Top 10 diagrams , Issue Tree
+
+| Agile |     |      |      |
+|-------|-----|------|------|
+|       | CSM | CSPO | SAFE |
+
+| JIRA |        |      |       |
+|------|--------|------|-------|
+|      | Basics | JQL* | Admin |
+
+| Devops |        |            |       |
+|--------|--------|------------|-------|
+|        | Github | Jenkins    | Maven |
+|        | Docker | Kubernetes |       |
+
+| Scalability |               |     |                  |
+|-------------|---------------|-----|------------------|
+|             | System Design | SRE | High Scalability |
+
+| Product Domains |                             |        |
+|-----------------|-----------------------------|--------|
+|                 | Info Retrieval              | Search |
+|                 | **Machine Learning/Gen AI** | NLP    |
+
+
+| IT Service domain |           |                    |               |
+|-------------------|-----------|--------------------|---------------|
+|                   | Front End | Back end database  | API           |
+|                   | Cloud AWS | Mobile IOS Android |               |
+| DCX               | CMS PHP   | CRM Salesforce     | ecomm magento |
+
+
+| G Search | chatgpt ,copilot      | perplexity ai | notebook llm |
+|----------|-----------------------|---------------|--------------|
+|          | G Search (Dr Russell) | SEO basics    | keyword      |
+
+| Excel | Formuals 2016    | Fin Modeling  |
+|-------|------------------|---------------|
+|       | dummies hands on | Statistics fx |
+
+| MS ppt | Tips              | shortcuts        |
+|--------|-------------------|------------------|
+|        | Bar and Pie chart | Waterfall ,Gantt |
+
+| Mckinsey | Minto Pyramid | Deck handson | PST A B pbm set |
+|----------|---------------|--------------|-----------------|
+
+| Mckinsey | Minto Pyramid   | Deck handson | PST A B pbm set |
+|----------|-----------------|--------------|-----------------|
+|          | Top 10 diagrams | Issue Tree   |                 |
+
+
+
 * PM Concepts : WBS , Project Schedule , Project Financials , Estimation , Risk monitoring ,
 * Quality tools Run Charts , Case studies
 * PM Tools :  MS Project , Planview , JIRA basics , JIRA Admin , JIRA JQL
+
 
 
 
