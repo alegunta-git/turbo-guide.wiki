@@ -1,19 +1,7 @@
-## Tickler
-* 24 nov UC ask C for wooden plan
-* 03 Dec airtel h 2 
-* 05 dec Jio 22d
-* 14 Dec t sky
-* now , pwd h
-* check s h pwd
-* hlth ins renewal nov 6 , call agent ,  renew policy
-* UC clean BR walls
-
 ## Wiki
 * wi r18 reading org topics v2
 * wi lig reading topics
 * 1p doc outline : cb does in kitchen ,
-
-## upsc
 * download upsc topper nt20
 
 ## Others
@@ -40,3 +28,13 @@ C JS ( Not sure when this will start , OH)
 * review q bank 
 * mock i on yt 
 * update cv , li 
+
+## Tickler
+* 24 nov UC ask C for wooden plan
+* 03 Dec airtel h 2 
+* 05 dec Jio 22d
+* 14 Dec t sky
+* now , pwd h
+* check s h pwd
+* hlth ins renewal nov 6 , call agent ,  renew policy
+* UC clean BR walls
