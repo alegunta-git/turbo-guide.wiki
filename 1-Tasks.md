@@ -1,6 +1,4 @@
 ## Tickler
-* 24 Nov , abhishekam
-* 24 nov svc sukam 
 * 24 nov UC ask C for wooden plan
 * 03 Dec airtel h 2 
 * 05 dec Jio 22d
