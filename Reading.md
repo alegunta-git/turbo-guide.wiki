@@ -1,10 +1,14 @@
-## Nov
-* EPI 400+pg
-* Mck Case Book 300p
 * **Stop DSA reading , low ROI** , Focus on gpt tools , PM , Agile , SDLC , Lig skills
 * Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
+
 ## Backlog 
+Nov
+* EPI 400+pg
+
+Dec
+* Mck Case Book 300p
+
 **ofc Reading topics**
 * Form processor docs
 * Prcl PR SME review comments TB GD SP
