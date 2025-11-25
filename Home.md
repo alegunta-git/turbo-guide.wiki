@@ -13,10 +13,6 @@ GH dev CL
 * https://github.com/alegunta-git/turbo-guide
 * https://github.com/alegunta-git/turbo-guide/tree/master/r18
 
-Reading
-* **Stop DSA reading , low ROI** , Focus on gpt tools , PM , Agile , SDLC , Lig skills
-* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
-
 ## CRF 
 |      | Q1 | Q2 | Q3 | Q4 |
 |------|----|---:|----|----|
@@ -26,7 +22,6 @@ Reading
 | H    | 2  | 3  | 3  | 3  |
 | Himp | 1  | 1  | 1  | 1  |
 | TM   | 3  | 3  | 3  | 3  |
-
 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
 
 
@@ -39,6 +34,11 @@ Reading
 | US Dollar     | 86.58 | 87.47  | 85.47  | 84.53  | 85.35  | 85.17  | 86.58  | 88.15  | 88.08  |     |  88.71   |     |
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |  63.95   |     |
 
+Reading
+* **Stop DSA reading , low ROI** , Focus on gpt tools , PM , Agile , SDLC , Lig skills
+* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
+
+**To Learn**
 | Consultant | PM                | PDM     |
 |------------|-------------------|---------|
 | Mck Deck   | WBS               | Roadmap |
