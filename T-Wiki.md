@@ -1,12 +1,11 @@
-## Wiki
-* download upsc topper nt20
-* wi lig reading topics
-
-
 ## Gd
-* prj folder
-* mv gpt 
-* upload syllabus gh 
+* reprg r18 rvsn folder
+
+## Wiki
+* mv rdg to code folder IMP
+* wi lig reading topics
+* download upsc topper nt20
+
 
 ## Ideas 
 * 1p doc outline : cb does in kitchen ,
