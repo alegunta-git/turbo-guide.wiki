@@ -23,14 +23,6 @@ Welcome to the turbo-guide wiki!
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |  63.95   |     |
 
 
-## News
-* https://www.andhrajyothy.com/
-* [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* [G Finance](https://www.google.com/finance/?hl=en)
-* https://economictimes.indiatimes.com/?from=mdr
-* https://www.nytimes.com/
 
 
 
