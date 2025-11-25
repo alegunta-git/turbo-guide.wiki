@@ -1,5 +1,19 @@
 Welcome to the turbo-guide wiki!
 
+## Check out
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha
+* [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
+* [Mausam](https://mausam.imd.gov.in)
+
+GH dev CL
+* https://github.com/arkapg211002/System-Design-Preparation
+
+## gh
+* https://table-magic.guntrip.co.uk/
+* https://github.com/alegunta-git/turbo-guide
+* https://github.com/alegunta-git/turbo-guide/tree/master/r18
+
+
 ## CRF 
 |      | Q1 | Q2 | Q3 | Q4 |
 |------|----|---:|----|----|
