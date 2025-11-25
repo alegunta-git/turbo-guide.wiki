@@ -13,6 +13,9 @@ GH dev CL
 * https://github.com/alegunta-git/turbo-guide
 * https://github.com/alegunta-git/turbo-guide/tree/master/r18
 
+Reading
+* **Stop DSA reading , low ROI** , Focus on gpt tools , PM , Agile , SDLC , Lig skills
+* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
 ## CRF 
 |      | Q1 | Q2 | Q3 | Q4 |
