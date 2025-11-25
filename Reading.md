@@ -1,38 +1,3 @@
-* **Stop DSA reading , low ROI** , Focus on gpt tools , PM , Agile , SDLC , Lig skills
-* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
-
-
-## Backlog 
-Nov
-* EPI 400+pg
-
-Dec
-* Mck Case Book 300p
-
-**ofc Reading topics**
-* Form processor docs
-* Prcl PR SME review comments TB GD SP
-* Prcl Test cases	
-* Prcl user guide	
-* Prcl videos	
-* Conx videos	
-* Conx user guide
-* PV help docs
-
-**Reading Themes**
-* AI gpt Tools
-* BSA	
-* QA Test cases	
-* Design FE BE API Mobile	
-* Devops	
-
-To learn
-* **Consultant** : Mck Deck , Issue Tree 
-* **PM**: WBS , Finance Modeling 
-* PDM : Roadmap
-* g search adv , cmds 
-* AI gpt tools
-* Study Skills
 
 ## 2025 OKR Reading
 **UPSC** 
