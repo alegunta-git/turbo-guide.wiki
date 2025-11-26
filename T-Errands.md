@@ -5,12 +5,12 @@
 * 05 dec Jio 22d
 * 14 Dec t sky
 
-## Now
+## Nov
 * pwd h
 * check s h pwd
 * UC clean BR walls
 
-## work
+## Dec
 * 2 releases 
 * ayr notes
 * apply leave
