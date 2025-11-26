@@ -1,86 +1,60 @@
+Reading
+* **Stop DSA reading , low ROI** , Focus on gpt tools , PM , Agile , SDLC , Lig skills
+* Mar.2025 , Daily 1 hr rdg ,2-3x revision , books - gd/offline , yt videos backup info
 
-| PDM Interview |            |               |
-|---------------|------------|---------------|
-|               | Prd Design |               |
-|               | Lin        | Gayle         |
-|               | Estimation | Guesstimate   |
+## Backlog
+Nov
+* EPI 400+pg
 
-| PDM Hands on |               |         |           |            |
-|--------------|---------------|---------|-----------|------------|
-|              | Roadmap       | IA      | UX        | UI         |
-|              | U Persona     | U Story | U Journey | wireframes |
-|              | Press Release | FAQ's   | Prd Spec  | DB models  |
+Dec
+* Mck Case Book 300p
 
-| PDM Tech |             |                       |                       |             |
-|----------|-------------|-----------------------|-----------------------|-------------|
-|          | HTML        | CSS                   |                       |             |
-|          | SQL queries | Python(code snippets) |                       |             |
-|          | HTTP        | API                   | JSON                  | REST API    |
-|          | Notepad++   | Chrome dev            | G Analytics           | ecomm tools |
-|          | batch prog  | win cmd , tips        | unix cmd / one liners | regex       |
+## Reading Themes
 
+**To Learn**
+| Consultant | PM                | PDM     |
+|------------|-------------------|---------|
+| Mck Deck   | WBS               | Roadmap |
+| Issue tree | Finance Modeling  |         |
 
-| Agile |     |      |      |
-|-------|-----|------|------|
-|       | CSM | CSPO | SAFE |
+**lig**
+* Study Skills
+* cooking
 
-| JIRA |        |      |       |
-|------|--------|------|-------|
-|      | Basics | JQL* | Admin |
+search
+* g search adv , cmds
+* AI gpt Tools
 
-| Devops |        |            |       |
-|--------|--------|------------|-------|
-|        | Github | Jenkins    | Maven |
-|        | Docker | Kubernetes |       |
+**PM tools**
+* PV help docs
+* JIRA
+* MS project
 
-| Scalability |               |     |                  |
-|-------------|---------------|-----|------------------|
-|             | System Design | SRE | High Scalability |
-
-| Product Domains |                             |        |
-|-----------------|-----------------------------|--------|
-|                 | Info Retrieval              | Search |
-|                 | **Machine Learning/Gen AI** | NLP    |
+SDLC
+* BSA
+* QA Test cases
+* Design FE BE API Mobile
+* Devops
 
 
-| IT Service domain |           |                    |               |
-|-------------------|-----------|--------------------|---------------|
-|                   | Front End | Back end database  | API           |
-|                   | Cloud AWS | Mobile IOS Android |               |
-| DCX               | CMS PHP   | CRM Salesforce     | ecomm magento |
+**ofc Reading topics**
+* Prcl Test cases
+* Prcl user guide
+* Prcl videos
+* Conx user guide
+* Conx videos
+* Form processor docs
+* Prcl PR SME review comments TB GD SP
 
 
-| G Search | chatgpt ,copilot      | perplexity ai | notebook llm |
-|----------|-----------------------|---------------|--------------|
-|          | G Search (Dr Russell) | SEO basics    | keyword      |
-
-| Excel | Formulas 2016    | Fin Modeling  |
-|-------|------------------|---------------|
-|       | dummies hands on | Statistics fx |
-
-| MS ppt | Tips              | shortcuts        |
-|--------|-------------------|------------------|
-|        | Bar and Pie chart | Waterfall ,Gantt |
 
 
-| Mckinsey | Minto Pyramid   | Deck handson | PST A B pbm set |
-|----------|-----------------|--------------|-----------------|
-|          | Top 10 diagrams | Issue Tree   |                 |
 
 
-| Case Interview |                    |              |
-|----------------|--------------------|--------------|
-|                | Formulas/case math | Ind SME      |
-|                | Case in pt         | wharton deck |
 
 
-| Project Management | PMI Cert           | Agile Cert          | PMBOK                    |
-|--------------------|--------------------|---------------------|--------------------------|
-| PM Concepts        | WBS                | Estimation          | Schedule                 |
-|                    | Project Financials | Risk monitoring     | WSR                      |
-| Quality tools      | Run Charts         | Combo charts        |                          |
-|                    | Pareto             | Scatter diagram     | Flow chart               |
-| PM Tools           | MS Excel           | MS Project          | Planview                 |
-| JIRA               | JIRA basics        | JIRA JQL            | JIRA Admin               |
-| Lessons Learned    | 1p Prj slide       | Prj Case studies Hx | Retro notes/Action items |
+
+
+
+
 
