@@ -63,6 +63,8 @@
 - Spain 
 - Japan
 - Thailand
+- Singapore
+- Dubai 
 
 ## India Travel
 * Andhra Pradesh
