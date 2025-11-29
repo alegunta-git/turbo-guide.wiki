@@ -1,17 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-## Check out
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha
-* [2025 Calendar](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)
-* [Mausam](https://mausam.imd.gov.in)
-
-GH dev CL
-* https://github.com/arkapg211002/System-Design-Preparation
-
-## gh
-* https://table-magic.guntrip.co.uk/
-* https://github.com/alegunta-git/turbo-guide
-* https://github.com/alegunta-git/turbo-guide/tree/master/r18
 
 ## CRF 
 |      | Q1 | Q2 | Q3 | Q4 |
@@ -35,7 +23,11 @@ GH dev CL
 | US Dollar     | 86.58 | 87.47  | 85.47  | 84.53  | 85.35  | 85.17  | 86.58  | 88.15  | 88.08  |     |  88.71   |     |
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  |     |  63.95   |     |
 
-
+## links
+* https://table-magic.guntrip.co.uk/
+* https://github.com/alegunta-git/turbo-guide
+* https://github.com/alegunta-git/turbo-guide/tree/master/r18
+* https://github.com/arkapg211002/System-Design-Preparation
 
 
 
