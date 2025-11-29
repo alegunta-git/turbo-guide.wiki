@@ -35,6 +35,7 @@ Welcome to the turbo-guide wiki!
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://economictimes.indiatimes.com/?from=mdr
+* https://www.financialexpress.com/
 
 ## Press Release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
