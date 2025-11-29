@@ -8,7 +8,7 @@ Pilgrim Tour
 prep work
 * Nirmala travels
 * Ask Annaya garu about LIC spoc travel prep tips
-* read amz book
+* read amz book , lonely planet series
 
 Travel prep
 * [yt boarding](https://www.youtube.com/watch?v=4e8MROIlEnU&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=8&pp=gAQBiAQB)
