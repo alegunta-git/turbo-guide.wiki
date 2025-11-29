@@ -16,6 +16,7 @@
 * [popular keywords](https://www.wordstream.com/popular-keywords)
 
 ## G Search adv
+* filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
 * [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
 * [g search reunion](https://youtu.be/gHGDN9*oFJE?si=Ddl0Rez84DM5OYNc)
