@@ -56,6 +56,7 @@ Travel prep
 * Sikkim
 * Tamil Nadu
 * Telangana
+  * Hyd places to visit https://youtu.be/6uwWI64ItFk?si=OztZ6Z7uOTRYRru8
   * [Ramappa Temple](https://maverickonthemove.wordpress.com/2016/11/29/ramappa-temple-the-living-example-of-kakatiya-architecture/)
 * Tripura
 * Uttar Pradesh
