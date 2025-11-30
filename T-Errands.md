@@ -1,6 +1,6 @@
 ## Reading
-* Nov : EPI 400+pg
-* Dec : Mck Case Book 300p
+* EPI 400+pg
+* Mck Case Book 300p
 * To Read SDLC : QA Test cases , BSA , gh , jenkins , Design FE BE API Mobile
 * others : YT , Kindle , PIB press release , YT TH analysis , underline np 
 
