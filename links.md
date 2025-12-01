@@ -19,6 +19,7 @@
 * https://github.com/arkapg211002/System-Design-Preparation
 
 ## News
+* https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
 * https://www.andhrajyothy.com/
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
