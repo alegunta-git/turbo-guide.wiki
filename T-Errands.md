@@ -1,9 +1,3 @@
-gd tasks 
-* docs bujo split pdf
-* pdf split and re org
-* split pages for tools page , mv tool bar items
-
-
 ## Reading
 * EPI 400+pg
 * Mck Case Book 300p
