@@ -1,10 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-## Reading
-* Sources : Prayer Books , Books , YT videos , Kindle , NP underline key pts ,  PIB press release , YT TH analysis , 
-* To Read SDLC : QA Test cases , BSA , gh , jenkins , Design FE BE API Mobile
-
-
 ## CRF 
 |      | Q1 | Q2 | Q3 | Q4 |
 |------|----|---:|----|----|
