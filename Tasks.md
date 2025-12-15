@@ -20,10 +20,17 @@ DR
 * org dr papers
 
 
-BR
-* check files , sb it 
+BR2
+* Br2 Sb etw fx case studies
+* IMP sort 3 files for qa cxls 
 
 ## Projects
+backlog
+* Radio charger
+* Ask mom abt nakshatra , rashi family members 
+* dentist  fup  crown  dental implant
+
+
 prj buy new phone
 * Oct 21 explore 5g samsung phones
 * Oct 22 visit show room r m ngr 
