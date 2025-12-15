@@ -1,5 +1,4 @@
 **Action items**
-- Wrap up calc q3 q4 
 - Rte project work book 
 - in and out of scope , roadmap , team members , defects , release retro
 - Update Pmo trackers
