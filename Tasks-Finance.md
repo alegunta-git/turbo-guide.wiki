@@ -1,4 +1,6 @@
 ## Tasks
+* check s h pwd
+* hlth ins renewal nov 6 ,  call agent ,  renew policy
 - Renew Health insurance Self and CV , chk hdfc options
 - Ask for Mom and Tinkoo options
 - calc  2024 s test , doc fees
