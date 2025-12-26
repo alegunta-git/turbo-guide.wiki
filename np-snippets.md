@@ -1,13 +1,7 @@
 10 Samurai Life Rules For How To Be Mentally Strong, According to Miyamoto Musashi - New Trader U https://share.google/Ta66vjhISCs7s3RNW
 
-
-**"The mentor’s playbook**
-Speaking recently on The Gstaad Guy Podcast with Gustaf Lundberg Toresson, Schmidt shared that this practice was first encouraged by his mentor, the late Bill Campbell, the legendary “coach” to Silicon Valley’s top leaders. Each weekend, Schmidt carves out time to think, write, and plan the coming week — without distractions, phones, or notifications."
-
 Australian traveller learns a life lesson from English-speaking Indian auto driver: “Life is not for money” | Trending News - The Indian Express
-
 "When Strolls asks if he runs a business in India now, the driver replies with words that have since resonated online: “I am not a businessman, I am a living person with a pleasure. I am not a money man. Money is necessary for life, but life is not for money."
-
 
 "Kaushik pointed out that money created without the right financial discipline and education is rarely sustained. “The first generation earns it. The second enjoys it. The third often forgets how it was built,” he said, highlighting how financial success often weakens as it passes down."
 
@@ -18,34 +12,8 @@ Australian traveller learns a life lesson from English-speaking Indian auto driv
 - Launch a global “India Smiles Back” campaign
 - Make hospitality a national virtue again"
 
-**Steve Jobs’ ‘strong message’ to engineers that remained Apple's guiding doctrine**
-"Apple founder Steve Jobs once told the company engineers that the people who make real breakthroughs are not just thinkers, but also doers. In the early 1990s, Jobs addressed Apple engineers where he said “The doers are the major thinkers”, further citing Leonrado Da Vinci. He added “Did Leonardo have a guy off to the side thinking five years out what he would paint? Of course not. Leonardo was the artist, but he also mixed all his own paints.”"
-
-**Jensen Huang**
-"Nvidia CEO Jensen Huang recently opened up about his personal use of artificial intelligence (AI) tools, saying he switches between platforms depending on the tasks. Speaking at an interview in London recently, Huang said that among Elon Musk’s Grok, OpenAI’s ChatGPT, Perplexity and Google’s Gemini, his favorite “depends on what I’m doing”. Explaining further, the Nvidia CEO said “For something more technical I will use Gemini. If I’m doing something where it’s a bit more artistic, I prefer Grok. If it’s very fast information access I prefer Perplexity—it does a really good job of presenting research to me. And for near everyday use I enjoy using ChatGPT”."
-
-
-**N Narayana Murthy**
-I observed how in a western country even the socialists understood that wealth has first to be created before it can be distributed; 
-that there could only be a few leaders to create wealth. And that it’s the job of the government to create an environment
-
-After admitting he uses ChatGPT, Narayana Murthy says management and technology graduates are same for him - India Today 
-
-Different approaches, shared goals in problem-solving
-The 78-year-old industry pioneer outlined the distinct yet interconnected roles each group plays in organisational success. "One asks 'what,' while the other focuses on 'how.' Technical people look at 'how,' and the management graduates look at 'what,'" he clarified, highlighting how both perspectives are essential for comprehensive problem-solving.
-
-https://share.google/ns1uPU8P4VxyesGvT
-
-
-**Decisions are temporary**
-"But what if ...?" "What happens when ...?" "Don't we need to plan for ...?"  
-Don't make up problems you don't have yet. It's not a problem until it's a real problem. Most of the things you worry about never happen anyway. 
-Besides, the decisions you make today don't need to last forever. It's easy to shoot  down good ideas, interesting policies, or worthwhile experiments by assuming that whatever you decide now needs to work for years on end.
-It's just not so, especially for a small business. If circumstances change, your decisions can change. Decisions are temporary
-
 
 **Elon Musk's 'wake-up call' for America echoes what brother Kimbal Musk said on Donald Trump's 'One Big Beautiful Bill' - The Times of India**
-
 Solar power in China will exceed ALL sources of electricity combined in the USA in 3 to 4 years. Wake up call,” Musk said in a post which showed data from Ember, a global energy think tank. Ember’s data chart suggests China's solar output hit 100 TWh in May 2025 and is doubling every two years, outpacing the US's 400
 
 “We will need 25 new natural gas plants built per year to replace our amazingly successful solar and wind energy growth that this bill will kill,” he projected. Highlighting the urgency, he added, “Do the math. It takes 5-7 years to build a natural gas plant. The AI race will be won or lost in the next few years. Our energy grids are already collapsing.”
@@ -67,10 +35,6 @@ Why studying at MIT gives you an unbeatable edge in the job market - Times of In
 
 “India doesn’t lack talent,” he concluded. “Its efforts are misplaced.”"
 
-**Oct 21 AWS outage**
-"The global cloud market is dominated by three companies. AWS holds the largest share (roughly 30 per cent), followed by Microsoft Azure (20 per cent) and Google Cloud Platform (13 per cent).
-
-All three service providers have had recent outages, significantly impacting digital service platforms. In 2024, an issue with third-party software severely impacted Microsoft Azure, causing extensive operational failures for businesses globally. Google Cloud Platform also experienced a major outage this year due to an internal misconfiguration"
 
 **‘India has the most complete public digital finance stack in the world’: Copenhagen Fintech CEO Thomas Krogh Jensen | Business News - The Indian Express**
 
@@ -93,14 +57,6 @@ Elaborating on the reasons, he added, “And the reason is that you (BJP) don�
 
 Responding to a question does he misses Congress, Mr. Singh said “No, the system there was different, I miss the system. A broader type of consultation used to take place there (Congress) and there was a value of experience, which is lacking here (BJP). Congress is more flexible in taking views, the BJP, I find, is a bit rigid in its approach.”"
 
-**Indian-origin Cisco executive works 18 hours, 7 days a week but has ‘two non-negotiable’ work-life balance rules | Trending News - The Indian Express**
-"As reported by Fortune, Patel works every single day of the week. His mornings begin around 6 am, and it is not unusual for him to still be working close to midnight. Even so, he follows one strict rule: no meetings before 9 am, unless they come directly from Cisco CEO Chuck Robbins or the company’s board. Those early hours are reserved for deep work and mapping out priorities.
-
-“Picking the highest quality problems that you want to spend your time solving is 90% of the battle,” he told Fortune. “Because the quality of the problem that you pick to solve is actually directly proportional to the outcome that you’re going to have.”"
-
-"Health is another non-negotiable for him. Patel admits he’s not obsessed with fitness, but he makes sure to exercise at least 20–30 minutes a day. What matters, he says, is consistency, especially when every day in tech looks different from the last. “I’m not in great shape, but I’m not in terrible shape,” he joked, acknowledging that he often has to recalibrate and start again."
-
-
 **tablets in village school**
 Today the students in Pashtepada zila parishad school are free from schoolbags. Each child has a tablet with pdf textbooks and references uploaded on them. Individual tablets also store student’s worksheets and the projects they undertake in the school. This has enabled evaluation. Examinations are conducted online. Hence the results are instant. The students do their homework in notebooks so that their writing skills are retained and improved.
 
@@ -108,7 +64,17 @@ Today the students in Pashtepada zila parishad school are free from schoolbags. 
 But then good geography does not necessarily make for good politics. The Europeans took centuries and numerous bloody wars before realising that good geography and good politics could coexist. Good geography can indeed facilitate good politics. I do not really know how many centuries and how many more lives we would require to learn those lessons.
 
 
-
-## ai
 **Google Translate's** Live Translate feature has become increasingly powerful, allowing you to have real-time conversations in over 70 languages with audio and on-screen translations simultaneously. Whether you're traveling, meeting new people, or trying to communicate across language barriers, this feature transforms your phone into a live translation machine. The AI is smart enough to understand most pauses and naturally switch between languages, making conversations feel a lot more norm"
+
+
+**"Here Are The Nine Differences Listed By The American Family:**
+1. Honking: In America, honking means someone is about to lose their mind, but in India, a honk means, "Hi, I am here, look out, thanks".
+2. Food: In America, spicy means mild heat, but in India, spicy could cause some digestive issues, especially for foreigners.
+3. People: In the USA, people pretend you don't exist. In India, people will absolutely ask where you are from, where you are going, and why.
+4. Trash: While trash is placed in trash cans in the USA, the same can't be said about India, where it goes wherever the nearest person decides.
+5. Cars: Driving your own car is the default, and you follow the traffic laws in US, but India has controlled chaos on the road that outsiders would not understand.
+6. Weather: America - winter, spring, summer, fall in most places; India: hot, monsoon, and "surprise extra heat" season.
+7. Religion: America - Mostly catholic churches and quiet gatherings; India: Temples everywhere and festivals that take over entire cities.
+8. Affordability: Haakenson said everything is expensive in the US but in India, everything was manageable.
+9. Family: America - Single-family living; India - multiple generations under one roof"
 
