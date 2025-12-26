@@ -1,4 +1,3 @@
-
 ## Backlog
 * Mck Case Book 300p
 * yt bsa 
@@ -7,21 +6,3 @@
 * atlas
 * Design FE BE API Mobile
 
-## Sources
-* Prayer books
-* R18 books
-* yt videos
-* kindle books
-* TH headlines , NP underline key pts
-* TH analysis yt 
-* TH Post 
-* pib Press release
-* amz press release
-* eenadu
-* etw 
-
-
-## Design
-* SW Design https://third-bit.com/sdxpy/
-* DP guidelines https://youtube.com/playlist?list=PLJOFJ3Ok_idseIQ0D1Eq3TO1ipAmn00eL&si=JPFV1fyrdejajorw
-* AOSA v2 https://aosabook.org/en/v2/distsys.html
