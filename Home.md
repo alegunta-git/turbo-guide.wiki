@@ -10,6 +10,22 @@ Welcome to the turbo-guide wiki!
 | US Dollar     | 86.58 | 87.47  | 85.47  | 84.53  | 85.35  | 85.17  | 86.58  | 88.15  | 88.08  | 88.71  | 89.36  |     |
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  | 63.95  | 61.50  |     |
 
+## Reading Backlog
+int prep
+* Mck Case Book 300p
+* atlas
+
+bsa
+* yt bsa 
+* qa test cases
+
+sdlc
+* github docs
+* apple ui guidelines
+
+Later
+* Design FE BE API Mobile
+
 
 
 
