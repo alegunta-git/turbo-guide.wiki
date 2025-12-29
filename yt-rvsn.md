@@ -56,9 +56,6 @@
 * cmd box MS teams : https://youtu.be/Fz7b17XHY5s?si=sbGmUV4p1Dbp-wS_
 * How to Extract Text from a PDF or Image using the New Microsoft Edge https://youtu.be/IKNiW_3QDkY?si=6JrvrEu0Cr8B2Hte
 
-## upsc
-* mj steps read book https://youtu.be/4GfBLqgy4iA?si=hV2zp-URSWZTFzky
-
 ## gtd
 * home doc orgzn https://youtu.be/vwOidq7QQ-k?si=RUYp6m3ouoeAJFsm
 * org docs https://youtu.be/Uod_1k3geFA?si=k3-57fBpYH2z0tyN
