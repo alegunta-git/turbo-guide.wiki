@@ -38,6 +38,8 @@
 
 ## leetcode
 * **leetcode input size : https://youtu.be/eB7SMsE6qEc?si=SuSP-duzzs7VBHTS**
+* recognize lc patterns https://youtu.be/LAnEeffb5zI?si=1zarQ0od_U1iOyOh
+* faang algos analysis https://youtu.be/deJBbSdLzjo?si=zApYfWBw7g5DhhVp
 * LC patterns : https://www.youtube.com/watch?v=RYT08CaYq6A&list=PLmMyXRtEtJEaf-vkcod10dwgGSHs7gB72&index=1
 * [14 patterns](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
 * [20 coding patterns](https://dev.to/arslan_ah/20-essential-coding-patterns-to-ace-your-next-coding-interview-32a3)
