@@ -1,10 +1,8 @@
 ## Dev SME
 
-
-
-
 cto
 * cto mindset : https://www.youtube.com/watch?v=MWzdHlLUsZs&list=WL&index=5&pp=gAQBiAQB
+* bad estimate https://youtu.be/2-QCqbMsPDc?si=ELYkKtjMqJisFw5B
 
 tips
 * Use Other People's Code on GitHub in 15 Min  : https://youtu.be/CT1zTWyZX5w?si=8j9pEu-E2SstcfRU
