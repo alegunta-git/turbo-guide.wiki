@@ -1,18 +1,3 @@
-## upsc pyq
-* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
-* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
-
-## Press Release
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-
-## The Hindu editorial
-* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* th np analysis pl https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=I7FBUF9zJdlQc-NV
-
-
 ## PIB 2025 
 * World Health Day 2025 : https://pib.gov.in/PressReleasePage.aspx?PRID=2119577
 * India’s Fight Against Anemia : https://pib.gov.in/PressReleasePage.aspx?PRID=2122623
@@ -38,12 +23,5 @@
 
 ## AMZ 2025
 * https://press.aboutamazon.com/aws/2025/10/aeroporti-di-roma-transforms-passenger-experience-with-ai-virtual-assistant-powered-by-aws-and-storm-reply
-
-## Dec 2025
-* Delhi AQI worse , Ind Pollution not farmers issue
-* Cyclone in Chennai , Bglr weather dips
-* Cold wave in plains
-* Gov Install sanchar app
-* USA mediation for RU and UK peace plan 28 pt , negotiations
 * Aus ai guidelines https://www.industry.gov.au/sites/default/files/2025-12/national-ai-plan.pdf
 
