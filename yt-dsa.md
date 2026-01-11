@@ -1,26 +1,17 @@
-**CSE Core Subjects**
-* **Machine Learning** 
-* **Data Structures and Algorithms**  
-* **Algorithms Design**  
-* **Data Mining**
-* **DWBI**  
-* **DBMS**
-* OOAD
-* **Operating Systems(unix Internals)**
-* AI and NLP 
-* Statistics
-* Probability
-* Discrete Math 
-* Networking
-
-
-## syllabus
-* [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)
-* [CSE Washington Uni syllabus](https://www.cs.washington.edu/education/courses)
-* [cse jntu](https://jntuh.ac.in/uploads/academics/R18B.Tech.CSESyllabus.pdf)
-* [Web Design](https://highereducation.mp.gov.in/Uploaded%20Document/Web%20Designing.pdf)
-* [Python Training](https://www.tertiarycourses.com.sg/python-3-essential-training-in-singapore.html)
-* [vignan bio tech](https://www.vignan.ac.in/r22/R22%20B.Tech(BT)%20Course%20Structure%20and%20Contents.pdf)
+## DSA Cheatsheet
+* https://www.bigocheatsheet.com/
+* https://algs4.cs.princeton.edu/cheatsheet/
+* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
+* 10 algo : https://hbfs.wordpress.com/2008/12/23/the-10-classes-of-algorithms-every-programmer-must-know-about/
+* https://cheatography.com/
+* https://www.crackingthecodinginterview.com/resources.html
+* https://fpcastle.com/2021/10/03/coding-interviews.html
+* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
+* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
+* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
+* [Google Java](https://google.github.io/styleguide/javaguide.html)
+* [Google Test](https://testing.googleblog.com/search/label/TotT)
+* [Google dev SG](https://developers.google.com/style)
 
 ## geeks for geeks
 * https://leetcode.com/studyplan/top-interview-150/
@@ -71,21 +62,12 @@
 * dsa roadmap : https://www.youtube.com/watch?v=jMpojvi504I&list=WL&index=8&pp=gAQBiAQB
 
 
-
-## DSA Cheatsheet
-* https://www.bigocheatsheet.com/
-* https://algs4.cs.princeton.edu/cheatsheet/
-* https://dev.to/iuliagroza/complete-introduction-to-the-30-most-essential-data-structures-algorithms-43kd
-* 10 algo : https://hbfs.wordpress.com/2008/12/23/the-10-classes-of-algorithms-every-programmer-must-know-about/
-* https://cheatography.com/
-* https://www.crackingthecodinginterview.com/resources.html
-* https://fpcastle.com/2021/10/03/coding-interviews.html
-* https://blog.algomaster.io/p/how-i-mastered-data-structures-and-algorithms
-* [Top10Algo](https://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/)
-* [Stevey Blog](http://steve-yegge.blogspot.com/2008/03/get-that-job-at-google.html)
-* [Google Java](https://google.github.io/styleguide/javaguide.html)
-* [Google Test](https://testing.googleblog.com/search/label/TotT)
-* [Google dev SG](https://developers.google.com/style)
+## YT Algorithms
+* [djistrika algo](https://www.youtube.com/watch?v=EFg3u_E6eHU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=43&pp=gAQBiAQB)
+* add others tbd 
+* a* algo distance calc : https://www.youtube.com/watch?v=3tzVK2ixHEg&list=WL&index=4&pp=gAQBiAQB
+* graph theory: https://youtu.be/oXcCAAEDte0?si=6Iz35jgsX90pWepo
+* OS Algorithms https://youtu.be/O2tV9q6784k?si=4r_zXnRAso9ye159
 
 
 **DSA Courses**
@@ -97,15 +79,6 @@
 * prep : https://dev.to/somadevtoo/10-must-read-data-structures-and-algorithms-books-for-developers-39f1
 * https://dev.to/javinpaul/top-10-free-books-and-courses-to-learn-data-structure-and-algorithms-in-2019-30gl
 * https://www.businessinsider.in/tech/news/a-self-taught-engineer-at-google-shares-the-8-best-google-programming-courses-you-can-access-for-free/amp_articleshow/113632216.cms
-
-## YT Algorithms
-* [djistrika algo](https://www.youtube.com/watch?v=EFg3u_E6eHU&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=43&pp=gAQBiAQB)
-* add others tbd 
-* a* algo distance calc : https://www.youtube.com/watch?v=3tzVK2ixHEg&list=WL&index=4&pp=gAQBiAQB
-* graph theory: https://youtu.be/oXcCAAEDte0?si=6Iz35jgsX90pWepo
-* OS Algorithms https://youtu.be/O2tV9q6784k?si=4r_zXnRAso9ye159
-
-
 
 
 
