@@ -18,6 +18,7 @@
 * [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
+* tiago notes https://www.youtube.com/watch?v=S_M4ocbt3RE&list=PLmMyXRtEtJEaay4S38BPExrpm4Vjxkvhw&index=6&pp=gAQBiAQBsAgC
 
 ## windows search
 * win navigation : https://www.youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
@@ -45,6 +46,10 @@
 ## yt upsc
 * [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
 * [org notes gdocs*](https://www.youtube.com/watch?v=gKLY4c1hZv4&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=28&pp=gAQBiAQB)
+* 8 steps read book https://youtu.be/4GfBLqgy4iA?si=1oIubyYBSYFkCan1
+* manuj online res upsc https://youtu.be/pyjuzCo7UdY?si=E0bIo4r4Fd5M4Q4X
+* notes gdocs uni https://youtu.be/HgpwQRVGLY4?si=-yYEWhzWrfhhkHfS
+* notes uni2 https://youtu.be/_yw37YAlJ88?si=1bIpcklkPVJqEFA5
 * [Notes micro themes](https://youtu.be/ffyruloCiqk?si=k_zRsazW45Syw3mO)
 * [art of reading upsc](https://youtu.be/aammPSrYIZM?si=rK4yyi_ctOPEElKU)
 * [yt upsc exam tip](https://www.youtube.com/watch?v=IZAQaEZXUho)
@@ -71,6 +76,8 @@
 
 
 ## g suite
+* org files gd https://youtu.be/eWcRnl0WZjI?si=Sc4zT0SWdEaF-VR-
+* tidy gd https://youtu.be/LBF_4rD6eqs?si=bKbd2vOuqeUMX12r
 * use gdocs and keep : https://youtu.be/xbvDyFV2UAI?si=ZGmmbqRdKhzEeinc
 * How To Share Google Keep Notes With Others : https://youtu.be/hFyd_se1Ch0?si=3u2yJEvIrMIKTFGm
 * filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
@@ -125,3 +132,12 @@
 * [Math3](https://classmill.com/brendalouis/management-consulting-test-and-interview-prep/m/O5kv)
 * [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
+
+## study
+* study pdf hl https://youtu.be/fSSsCUMJ_z0?si=M7r5YQASRKZuJVV4
+* invert pbm https://youtu.be/-wC_Oosh1Mw?si=aZVJfRDXSoOEbv6D
+* neet 5 mistakes https://youtu.be/kYKIUC1Y3tI?si=fO3Mr-o9pVfID-td
+* college study essentials https://youtu.be/Xm6V5-eokOE?si=NVfkLjoeZqHbK84T
+* wiseprep fav feature https://youtu.be/kUCSYMAPIXc?si=anS2cr1TrDRO2qGc
+* study hacks https://youtu.be/HqGlVk-SXwk?si=KedDDx10fzWa15Fh
+* good grades https://youtu.be/e0gLFUdMuQM?si=ByYxj88RjF7wvO6w
