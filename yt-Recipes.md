@@ -1,9 +1,5 @@
 
 
-## SME
-
-
-
 
 ## Recipes
 * Chole  https://youtu.be/OO-V-umHA_I?si=YVLxf0XyIZpkBj5i
@@ -97,5 +93,15 @@
 * https://en.wikipedia.org/wiki/Lists_of_food_and_beverage_topics
 * https://en.wikipedia.org/wiki/Lists_of_foods
 * https://veenasvegnation.com/recipe/how-to-cook-south-indian-meals-in-just-under-35-minutes/
+
+
+
+
+
+## yt SME
+* wow pooja https://www.youtube.com/shorts/H829Xx_3kSU
+* margheritediet https://youtube.com/shorts/dN2VJBW1MHM?si=3w1AMaSilc7ESnlz
+* cookinghome https://www.youtube.com/shorts/OmTteJEiQcs
+* cloud kitchen https://www.youtube.com/shorts/gIdzTwLCNoA
 
 
