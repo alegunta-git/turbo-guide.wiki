@@ -45,11 +45,12 @@ SEO
 * iGot https://share.google/YS5fIPg4ZwDszimgy
 
 ## G Search adv
+* [art of googling](https://www.youtube.com/watch?v=bNbPtThW2fM&list=WL&index=2&pp=gAQBiAQB)
+* Self Learning Basics https://youtube.com/playlist?list=PLkW9FMxqUvya_GWnQ-xpdwe7BKVg4m7_x&si=9AI0TIJHufxQ6IKh
 * [yt g adv search](https://youtube.com/watch?v=JciRHpvtgK8&si=5QT2d6Xeqmr3RFS7)
 * [use ggl](https://www.youtube.com/watch?v=bFANqJb7XGo&pp=ygUNZ29vZ2xlIHNlYXJjaA%3D%3D)
 * [g search reunion](https://youtu.be/gHGDN9*oFJE?si=Ddl0Rez84DM5OYNc)
 * [VA 10 google search hacks](https://www.youtube.com/watch?v=Bp1AdmiMHn4)
-* [art of googling](https://www.youtube.com/watch?v=bNbPtThW2fM&list=WL&index=2&pp=gAQBiAQB)
 * [Use Google to Find Anything](https://www.youtube.com/watch?v=bFANqJb7XGo&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=20)
 * [How to search smartly at Google](https://www.youtube.com/watch?v=2ZV1S-zNqQ8&list=PLmMyXRtEtJEYDIIpS02idBayhY-00iZwY&index=10)
 * ["Google It" like a Senior SW Engr](https://www.youtube.com/watch?v=cEBkvm0-rg0&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=21)
@@ -153,5 +154,5 @@ SEO
 ## JIRA
 * quick filters https://www.youtube.com/watch?v=aI2VrIZF3jo&list=WL&index=7&pp=gAQBiAQBsAgC
 * JIRA Tutorial bhanu https://www.youtube.com/playlist?list=PL5NG-eEzvTtjmzgslgWJwWGmAn8BB7eRH
-* JIRA full course 
+* JIRA admin sl https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=XLgbYLhYGg0YeF8W
 
