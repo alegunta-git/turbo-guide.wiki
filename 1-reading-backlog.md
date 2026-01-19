@@ -1,40 +1,27 @@
-## Reading Backlog
-Misc
-* atlas
+## Misc
 * Gita
-
-int prep
 * Mck Case Book 300p
 
-bsa
-* yt bsa 
+## SDLC 
+* mastering 
+* yt bsa pl 
 * bsa blog https://aoteastudios.com/blog/
-
-Qa
-* test cases ecomm https://artoftesting.com/ecommerce
 * onecore qa https://onecore.net/archives
-
-Tools
-* github docs
-
-Design
+* test cases ecomm https://artoftesting.com/ecommerce
 * Design FE BE API Mobile
-* apple ui guidelines
-* apple human interface guidelines https://developer.apple.com/design/human-interface-guidelines/
 
+## Tools
+* github docs
+* apple ui guidelines https://developer.apple.com/design/human-interface-guidelines/
+* JIRA basics
+* JIRA admin 
 
-
-## booksummaries
-Self help
+## book summaries
 * https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
 * https://www.samuelthomasdavies.com/book-summaries/business/eat-that-frog/
-
-Agile Coach Notes
 * https://srinathramakrishnan.wordpress.com/
 * [Devops handbook*](https://srinathramakrishnan.files.wordpress.com/2017/02/the-devops-handbook-e28093-summary.pdf)
 * [Skilled facilitator](https://srinathramakrishnan.files.wordpress.com/2017/01/brief-summary-of-the-skilled-facilitator.pdf)
-
-SDLC
 * [eff engr1](https://gist.github.com/rondy/af1dee1d28c02e9a225ae55da2674a6f)
 * [eff engr2](https://notes.webutvikling.org/the-effective-engineer/)
 * [Phoenix Project](https://danlebrero.com/2020/02/05/the-unicorn-project-summary/#ch-6)
