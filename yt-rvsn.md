@@ -9,16 +9,30 @@
 * Searching for Videos
 * Searching for You!
 
-## Browser
+## Gurus Self Help
+* Getting things done , Tiago , Bujo , Babuta , Konmari
+* tiago notes https://www.youtube.com/watch?v=S_M4ocbt3RE&list=PLmMyXRtEtJEaay4S38BPExrpm4Vjxkvhw&index=6&pp=gAQBiAQBsAgC
+* home doc orgzn https://youtu.be/vwOidq7QQ-k?si=RUYp6m3ouoeAJFsm
+* org docs https://youtu.be/Uod_1k3geFA?si=k3-57fBpYH2z0tyN
+* rental agreement https://youtu.be/F6bx1F2ON5k?si=RFfmLPK45sHxKSgr
+
+
+SEO
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
 * [10000 search oprs](https://www.optimizesmart.com/10000-search-engine-queries-for-your-link-building-campaign/)
 * [popular keywords](https://www.wordstream.com/popular-keywords)
+
+## Browser
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+* add tab ff https://www.youtube.com/watch?v=MlNbnsvxygQ&list=WL&index=4&pp=gAQBiAQBsAgC
+* Chrome Split view  https://www.youtube.com/watch?v=EgiChXnQZM4&list=WL&index=5&pp=gAQBiAQBsAgC
 * get started firefox : https://youtu.be/HlHwB7KOTOc?si=NLv91yMwpX7TDoOo
 * [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
 * [yt websearch](https://www.youtube.com/watch?v=WtuAZHY1Pqo&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=12&pp=gAQBiAQB)
-* tiago notes https://www.youtube.com/watch?v=S_M4ocbt3RE&list=PLmMyXRtEtJEaay4S38BPExrpm4Vjxkvhw&index=6&pp=gAQBiAQBsAgC
+* How to Extract Text from a PDF or Image using the New Microsoft Edge https://youtu.be/IKNiW_3QDkY?si=6JrvrEu0Cr8B2Hte
+* How To Search Projects in Github : https://youtu.be/Oiam4tNGZh8?si=0j139GgLT-68PBK9
+* chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
 
 ## windows search
 * win navigation : https://www.youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
@@ -42,6 +56,18 @@
 * [Google Like A Pro: 10 Tips](https://www.youtube.com/watch?v=233YZ6Fh1v4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=22)
 * [Google Hacking - Hidden Google Tricks - YouTube](https://www.youtube.com/watch?v=Ft5gND96EBk&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=16)
 * [Google Search Like a Hacker YouTube](https://www.youtube.com/watch?v=z8_qz938wFU&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=24)
+
+## study
+* Ryan Holiday Read like PRO https://youtu.be/VA6kJoUEqPY?si=kn6ILOQqUG6qfbLi
+* How to help students set reading goals with a reading log https://youtu.be/PosOMhSOJco?si=JqPMju33C8A9Y-4Z
+* study pdf hl https://youtu.be/fSSsCUMJ_z0?si=M7r5YQASRKZuJVV4
+* invert pbm https://youtu.be/-wC_Oosh1Mw?si=aZVJfRDXSoOEbv6D
+* neet 5 mistakes https://youtu.be/kYKIUC1Y3tI?si=fO3Mr-o9pVfID-td
+* college study essentials https://youtu.be/Xm6V5-eokOE?si=NVfkLjoeZqHbK84T
+* wiseprep fav feature https://youtu.be/kUCSYMAPIXc?si=anS2cr1TrDRO2qGc
+* study hacks https://youtu.be/HqGlVk-SXwk?si=KedDDx10fzWa15Fh
+* good grades https://youtu.be/e0gLFUdMuQM?si=ByYxj88RjF7wvO6w
+
 
 ## yt upsc
 * [use gdocs for CA](https://www.youtube.com/watch?v=QZUoyk9AMcM&list=PLmMyXRtEtJEb5Av4MVfnJsdJ7gEJ5QCZV&index=1&pp=gAQBiAQB0gcJCYQJAYcqIYzv)
@@ -88,15 +114,6 @@
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 
 
-## Tips
-* How to Extract Text from a PDF or Image using the New Microsoft Edge https://youtu.be/IKNiW_3QDkY?si=6JrvrEu0Cr8B2Hte
-* How To Search Projects in Github : https://youtu.be/Oiam4tNGZh8?si=0j139GgLT-68PBK9
-* chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
-* How to help students set reading goals with a reading log https://youtu.be/PosOMhSOJco?si=JqPMju33C8A9Y-4Z
-* home doc orgzn https://youtu.be/vwOidq7QQ-k?si=RUYp6m3ouoeAJFsm
-* org docs https://youtu.be/Uod_1k3geFA?si=k3-57fBpYH2z0tyN
-* rental agreement https://youtu.be/F6bx1F2ON5k?si=RFfmLPK45sHxKSgr
-
 ## word roots
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
@@ -133,11 +150,8 @@
 * [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 
-## study
-* study pdf hl https://youtu.be/fSSsCUMJ_z0?si=M7r5YQASRKZuJVV4
-* invert pbm https://youtu.be/-wC_Oosh1Mw?si=aZVJfRDXSoOEbv6D
-* neet 5 mistakes https://youtu.be/kYKIUC1Y3tI?si=fO3Mr-o9pVfID-td
-* college study essentials https://youtu.be/Xm6V5-eokOE?si=NVfkLjoeZqHbK84T
-* wiseprep fav feature https://youtu.be/kUCSYMAPIXc?si=anS2cr1TrDRO2qGc
-* study hacks https://youtu.be/HqGlVk-SXwk?si=KedDDx10fzWa15Fh
-* good grades https://youtu.be/e0gLFUdMuQM?si=ByYxj88RjF7wvO6w
+## JIRA
+* quick filters https://www.youtube.com/watch?v=aI2VrIZF3jo&list=WL&index=7&pp=gAQBiAQBsAgC
+* JIRA Tutorial bhanu https://www.youtube.com/playlist?list=PL5NG-eEzvTtjmzgslgWJwWGmAn8BB7eRH
+* JIRA full course 
+
