@@ -16,6 +16,10 @@
 * org docs https://youtu.be/Uod_1k3geFA?si=k3-57fBpYH2z0tyN
 * rental agreement https://youtu.be/F6bx1F2ON5k?si=RFfmLPK45sHxKSgr
 
+Bujo
+* notebook https://www.youtube.com/watch?v=DjEZM4RqaeY&list=LL&index=1&pp=gAQBiAQBsAgC
+* wap 7 https://www.youtube.com/watch?v=Z0c019fyEow&list=LL&index=6&pp=gAQBiAQBsAgC
+* wap 7 speed https://www.youtube.com/watch?v=OTO-y6SvruE&list=LL&index=7&pp=gAQBiAQBsAgC
 
 SEO
 * [101 blog titles](https://seo.co/blog-post-title-ideas/)
@@ -33,6 +37,14 @@ SEO
 * How to Extract Text from a PDF or Image using the New Microsoft Edge https://youtu.be/IKNiW_3QDkY?si=6JrvrEu0Cr8B2Hte
 * How To Search Projects in Github : https://youtu.be/Oiam4tNGZh8?si=0j139GgLT-68PBK9
 * chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
+
+
+## evernote
+* checkbox https://www.youtube.com/watch?v=hlLwXr91Pms&list=LL&index=11&pp=gAQBiAQBsAgC
+* toc links https://www.youtube.com/watch?v=3EngawkuBcM&list=LL&index=12&pp=gAQBiAQBsAgC
+* edit tables https://www.youtube.com/watch?v=GqZvUFwbQwQ&list=LL&index=13&pp=gAQBiAQBsAgC
+* insert content https://www.youtube.com/watch?v=pPqJeuzD4dY&list=LL&index=14&pp=gAQBiAQBsAgC
+
 
 ## windows search
 * win navigation : https://www.youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
@@ -155,4 +167,12 @@ SEO
 * quick filters https://www.youtube.com/watch?v=aI2VrIZF3jo&list=WL&index=7&pp=gAQBiAQBsAgC
 * JIRA Tutorial bhanu https://www.youtube.com/playlist?list=PL5NG-eEzvTtjmzgslgWJwWGmAn8BB7eRH
 * JIRA admin sl https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=XLgbYLhYGg0YeF8W
+* jira sc keys https://www.youtube.com/watch?v=pa7AcXJk1uo&list=LL&index=5&pp=gAQBiAQBsAgC
+
+
+
+Dev
+* cv review https://www.youtube.com/watch?v=RZG2ae9CDck&list=LL&index=2&pp=gAQBiAQB0gcJCYcKAYcqIYzvsAgC
+* master py https://www.youtube.com/watch?v=AQJbHAeUhzM&list=LL&index=3&pp=gAQBiAQBsAgC
+* fe arch https://www.youtube.com/watch?v=9-r0RuX0pqk&list=LL&index=4&pp=gAQBiAQBsAgC
 
