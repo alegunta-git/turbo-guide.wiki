@@ -6,7 +6,8 @@
 ## Press Release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
 
 ## News
 * https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
@@ -34,6 +35,18 @@
 * [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
 * [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
 * https://github.com/arkapg211002/System-Design-Preparation
+
+## AMZ whitepapers
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* PRFAQ : https://youtu.be/5ZQVeno3daw?si=HcPYTl1vcpEvkWTZ
+* wb : https://youtu.be/aFdpBqmDpzM?si=SmKw-zN7c0FXhYO6
+
 
 
 **TVM Calculator**
