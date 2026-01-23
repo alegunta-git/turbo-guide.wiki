@@ -33,12 +33,7 @@ Welcome to the turbo-guide wiki!
 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
 
 
-## Book Search cmds
-* book summary good to great
-* amz - amazon services in action - customers also viewed
-* amazon books best sellers 2024
-* G search : books business analyst / data structures and algorithms / devops / project management / agile 
-* intitle:index.of?pdf java complete reference
+
 
 
 
