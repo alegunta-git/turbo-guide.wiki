@@ -1,4 +1,27 @@
+## The Hindu editorial
+* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* th np analysis pl https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=I7FBUF9zJdlQc-NV
 
+## upsc pyq
+* [Toppers Answers](http://www.visionias.in/resources/toppers_answers.php)
+* [Prev Year qs](https://upsc.gov.in/examinations/previous-question-papers)
+* https://github.com/arkapg211002/System-Design-Preparation
+
+## AMZ whitepapers
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* PRFAQ : https://youtu.be/5ZQVeno3daw?si=HcPYTl1vcpEvkWTZ
+* wb : https://youtu.be/aFdpBqmDpzM?si=SmKw-zN7c0FXhYO6
+
+
+misc
 * https://www.mit.edu/~xela/tao.html
 * http://www.catb.org/~esr/writings/taoup/html/
 * https://www.quora.com/Do-you-feel-that-new-software-developers-hires-are-unprepared-for-jobs
