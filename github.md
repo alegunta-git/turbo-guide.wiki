@@ -93,3 +93,4 @@ resources
 * https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist
 * https://github.com/elsewhencode/project-guidelines
 * https://github.com/kettanaito/naming-cheatsheet
+* https://github.com/AtsushiSakai/PythonRobotics
