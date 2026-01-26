@@ -1,3 +1,11 @@
+## gh 
+* code https://github.com/alegunta-git/turbo-guide
+* gh https://github.com/alegunta-git/turbo-guide
+* wi https://github.com/alegunta-git/turbo-guide/wiki
+* https://table-magic.guntrip.co.uk/
+* https://www.ilovepdf.com/jpg_to_pdf
+* https://textcleaner.net/
+* [alt sw](https://alternative.me/)
 
 ## Calendar
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
@@ -18,13 +26,22 @@
 * https://www.nytimes.com/
 
 
-
 ## Finance
 * https://www.google.com/finance/?hl=en
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.financialexpress.com/
 * Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
 
+
+## Amazon
+* https://www.amazon.in/
+* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
+* https://www.flipkart.com/books-store
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+* https://kindle.amazon.com/your_highlights
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
 
 ## Google
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
@@ -37,6 +54,8 @@
 * https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
 * https://images.google.com/
 * https://www.google.com/travel/flights?gl=IN&hl=en
+
+
 
 
 ## gpt
@@ -55,23 +74,9 @@
 * https://medium.com/
 * https://stackoverflow.com/questions
 
-## Amazon
-* https://www.amazon.in/
-* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
-* https://www.flipkart.com/books-store
-* https://www.amazon.com/sendtokindle
-* https://read.amazon.in/landing
-* https://kindle.amazon.com/your_highlights
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
 
-## Tools
-* https://table-magic.guntrip.co.uk/
-* https://github.com/alegunta-git/turbo-guide
-* https://github.com/alegunta-git/turbo-guide/tree/master/r18
-* https://www.ilovepdf.com/jpg_to_pdf
-* https://textcleaner.net/
-* [alt sw](https://alternative.me/)
+
+
 
 
 ## Social NW
@@ -89,6 +94,15 @@
 * https://www.bbmp.gov.in/home
 * https://bbmptax.karnataka.gov.in/
 
+## Travel 
+* https://www.irctc.co.in/nget/train-search
+* https://ksrtc.in/
+* https://www.redbus.in/
+* https://www.uber.com/in/en/
+* https://www.rapido.bike/Home
+* https://www.makemytrip.com/
+* https://www.goindigo.in/flights?linkNav=Flight%7CBook%7CBook
+
 ## JS
 * [it jobs](https://www.itjobswatch.co.uk/)
 * [naukri](https://www.naukri.com/)
@@ -100,6 +114,8 @@
 * https://www.glassdoor.co.in/index.htm
 
 
+
+
 ## Streaming
 * https://www.netflix.com/in/
 * https://www.primevideo.com/offers/nonprimehomepage/ref=dv_web_force_root
@@ -107,19 +123,9 @@
 * https://music.youtube.com/
 * https://open.spotify.com/
 
-## Travel 
-* https://www.irctc.co.in/nget/train-search
-* https://ksrtc.in/
-* https://www.redbus.in/
-* https://www.uber.com/in/en/
-* https://www.rapido.bike/Home
-* https://www.makemytrip.com/
-* https://www.goindigo.in/flights?linkNav=Flight%7CBook%7CBook
-
-
-
 
 **TVM Calculator**
+* https://www.mutualfundssahihai.com/en/calculators/goal-sip-calculator
 * https://investmentjunctions.com/index.php/tools/financial-tools?cmdAction=loadPlanYourSIP
 * https://www.icicidirect.com/calculators
 * https://groww.in/calculators
@@ -127,9 +133,6 @@
 * https://www.calculator.net/sitemap.html
 * http://emicalculator.net/loan-calculator/#
 * EMI Calc : https://emicalculator.net/
-
-**MF Calc**
-* https://www.mutualfundssahihai.com/en/calculators/goal-sip-calculator
 
 **MF Tracker**
 * [morning star](https://www.morningstar.in/funds.aspx)
