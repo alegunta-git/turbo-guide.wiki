@@ -41,32 +41,11 @@ Themes
 | **Topic**                      | **Status** | **Comments** |
 |--------------------------------|------------|--------------|
 | Gita                           |            |              |
+| github docs notes              |            |              |
 | Mck Case Book 300p             |            |              |
-| yt bsa shorts Onsite BSA       | Done       |              |
 | yt pradeepa vid                |            |              |
 | bk Mastering Reqs process      |            |              |
 | bk RML Patterns                |            |              |
-| Review onecore test cases      | Done       |              |
 | yt  JIRA basics (define agile) |            |              |
 | JIRA admin  (yt series)        |            |              |
-| github docs notes              |            |              |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
