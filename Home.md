@@ -1,5 +1,22 @@
 Welcome to the turbo-guide wiki!
 
+## Reading Backlog
+* SDLC : BSA ,Testing basics 
+* Tools : JIRA , MS Prj , Planview , xls revision
+* Design : FE BE API Mobile
+
+| **Topic**                      | **Status** | **Comments** |
+|--------------------------------|------------|--------------|
+| Gita                           |            |              |
+| github docs notes              |            |              |
+| Mck Case Book 300p             |            |              |
+| yt pradeepa vid                |            |              |
+| bk Mastering Reqs process      |            |              |
+| bk RML Patterns                |            |              |
+| yt  JIRA basics (define agile) |            |              |
+| JIRA admin  (yt series)        |            |              |
+
+
 
 ## mkt data 2026
 |               | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
@@ -31,21 +48,4 @@ Welcome to the turbo-guide wiki!
 | TM   | 3  | 3  | 3  | 3  |
 
 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
-
-## Reading Backlog
-Themes
-* SDLC : BSA ,Testing basics 
-* Tools : JIRA , MS Prj , Planview , xls revision
-* Design : FE BE API Mobile
-
-| **Topic**                      | **Status** | **Comments** |
-|--------------------------------|------------|--------------|
-| Gita                           |            |              |
-| github docs notes              |            |              |
-| Mck Case Book 300p             |            |              |
-| yt pradeepa vid                |            |              |
-| bk Mastering Reqs process      |            |              |
-| bk RML Patterns                |            |              |
-| yt  JIRA basics (define agile) |            |              |
-| JIRA admin  (yt series)        |            |              |
 
