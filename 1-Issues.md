@@ -5,6 +5,8 @@
 * dec exp 
 
 ## Prj
+* by new ph
+* by wlt
 
 ## g1
 * sb folders
