@@ -13,9 +13,13 @@ Welcome to the turbo-guide wiki!
 * LIG : Car 2w repair , Real estate investing
 * Interviewing job search skills , Anxiety management , Sales skills
 * DSA : Dsa algorithms , Leetcodec150 , O(N) 
-* Domain : BFSI , Telecom , Healthcare , Supply chain , Machine learning  , IR , Search , Seo digital marketing 
+* Domain : 
+  * svc BFSI , Telecom , Healthcare , Supply chain , 
+  * Prd Machine learning  , IR , Search , Seo digital marketing 
 * Design : Ux  , Canva , Interior design , Mobile app design
-* Tech (Concepts & DIY projects , read docs ) : sql ,  Data modeling , Web dev (Js html css) ,Java , Python , Node js , React , Rest API 
+* Tech 
+  * Concepts & DIY projects , read docs 
+  * sql ,  Data modeling , Web dev (Js html css) ,Java , Python , Node js , React , Rest API 
 * Testing : Web testing , Mobile testing , Api testing , Automation testing , Postman , Playwright 
 * Devops : Ci cd ,  JIRA , Docker , Git , Comptia , unix cmds , tool tips and hacks 
 * PM Exam : PMP , PMI ACP , CSM , CSPO , SAFE , Iso 9001
