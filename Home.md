@@ -3,10 +3,6 @@ Welcome to the turbo-guide wiki!
 ## Feb 
 * tvl prep , itinerary , leave plan
 
-## SDMB
-* sb 1 2 wi repo 
-* notebook track tasks 
-
 ## Reading themes
 * Search : Chatgpt , g trends , notebook llm , Gene ai prompt
 * GTD : Bujo , org files ,Scriptwriting ,
