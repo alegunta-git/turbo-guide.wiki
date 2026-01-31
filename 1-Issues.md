@@ -1,5 +1,4 @@
 ## Tasks
-* dec exp : xls , milk b , bk stmt , graph
 * Hyd Pay amt Shankar Krupa
 * check s h pwd
 * dentist   fup  crown  dental implant
