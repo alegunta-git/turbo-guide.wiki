@@ -1,7 +1,9 @@
 Welcome to the turbo-guide wiki!
 
-## Feb 
-* tvl prep , itinerary , leave plan
+## Prj
+* by new ph
+* by wlt
+* update CV
 
 ## Reading themes
 * Search : Chatgpt , g trends , notebook llm , Gene ai prompt
