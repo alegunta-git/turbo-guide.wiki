@@ -2,15 +2,28 @@
 * Gita
 * Mck Case Book 300p
 
-## QA
-* 1 25 blog test cases
-* 1 27 gcreddy manual testing , web testing 
+## StudySH
+* 1 15 yt Self study guy 6 vid
+* 1 18 bk PARA , Org g era 
+
+## Tools 
+* 1 19 yt bhanu jira 
+* 1 21  opera browser docs 
+* 1- 17 Yt firefox 
+* 1 25 yt github(Npl)
+* yt  JIRA basics (define agile)
+* JIRA admin  (yt series)
+* github docs notes
 
 ## BSA
 * 1 21 yt onsite bsa shorts 2hrs ,
 * yt pradeepa vid  
 * bk Mastering Reqs process 
 * bk RML Patterns
+
+## QA
+* 1 25 blog test cases
+* 1 27 gcreddy manual testing , web testing 
 
 ## Design FE UI
 * 1 16 Ui pattern 
@@ -24,23 +37,7 @@
 
 ## Design API
 
-## Tools 
-* 1 19 yt bhanu jira 
-* 1 21  opera browser docs 
-* 1- 17 Yt firefox 
-* 1 25 yt github(Npl)
-* yt  JIRA basics (define agile)
-* JIRA admin  (yt series)
-* github docs notes
 
-
-## Study
-* 1 15 yt Self study guy 6 vid
-* 1 18 bk PARA , Org g era 
-
-
-## Themes
-* 
 
 
 ## Links
