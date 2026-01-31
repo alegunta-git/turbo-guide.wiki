@@ -1,7 +1,4 @@
-## Prj
-* by new ph
-* by wlt
-* update CV
+
 
 ## Tasks
 * dec exp : xls , milk b , bk stmt , graph
