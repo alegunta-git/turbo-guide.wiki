@@ -1,3 +1,7 @@
+links
+* https://trends.google.co.in/trending?geo=IN
+
+queries
 * motilal oswal 2026 stock recommendations
 * nothing phone 4a pro
 * Abc movie review
