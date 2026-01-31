@@ -1,4 +1,7 @@
 
+## Feb 
+* tvl prep , itinerary , leave plan
+* bill pmt (a) bld templates (b) review old cl 
 
 ## Tasks
 * dec exp : xls , milk b , bk stmt , graph
