@@ -1,7 +1,3 @@
-## Others
-* Gita
-* Mck Case Book 300p
-
 ## StudySH
 * 1 15 yt Self study guy 6 vid
 * 1 18 bk PARA , Org g era 
