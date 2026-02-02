@@ -20,3 +20,9 @@ queries
 * New airtag
 * Iqoo 15r launch date
 * Jammu srinagar national highway update
+* airbus a321xlr air india deal
+* ssc cgl mains answer key
+* mayasabha movie review
+* epfo wage ceiling 
+* vedanta stock price
+* fmge results
