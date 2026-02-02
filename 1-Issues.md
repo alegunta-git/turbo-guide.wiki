@@ -1,8 +1,3 @@
-Fin
-* Hyd Pay amt Shankar Krupa
-* bill pmt (a) bld templates (b) review old cl 
-* check s h pwd
-
 wi
 * mv docs repo1 to repo2 
 * co pages for refactoring
