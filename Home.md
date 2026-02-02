@@ -1,9 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-## Prj
-* by new ph
-* by wlt
-* update CV
 
 ## mkt data 2026
 |               | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
