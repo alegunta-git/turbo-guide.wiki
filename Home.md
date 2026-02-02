@@ -13,6 +13,11 @@ Welcome to the turbo-guide wiki!
 * Google Blogs : https://blog.google/intl/en-in/
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
+## Working backwards Blog IMP
+* https://github.com/arkapg211002/System-Design-Preparation
+* https://www.allthingsdistributed.com/2006/11/working_backwards.html
+* [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
+
 ## The Hindu editorial
 * vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
 * The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
