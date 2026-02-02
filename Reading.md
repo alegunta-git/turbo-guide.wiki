@@ -4,10 +4,9 @@ Notes
 
 ## 2026
 
-StudySH
+Tools SH
 * 1 15 yt Self study guy 6 vid
 * 1 18 bk PARA , Org g era 
-
 * 1 21  opera browser docs 
 * 1- 17 Yt firefox 
 
