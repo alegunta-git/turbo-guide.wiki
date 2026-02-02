@@ -43,6 +43,7 @@ Notes
 * https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/
 * https://searchingthe.world/
 * Digital Literacy : https://youtube.com/playlist?list=PLRsndPpfc7j_1mP1cjWO84hG1s4zJUHWJ&si=tyEkmU5gxuDWz479
+* 12+ Github Repositories to Help You Ace Your Job Interview  https://share.google/eYTOGqrjCHegqU7os
 
 ## 2025 Reading
 **Alex Xu Series Books**
