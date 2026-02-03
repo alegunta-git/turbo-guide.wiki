@@ -43,7 +43,6 @@
 * Book : write a book / ebook / book publishing , Copy Editor
 * Consultant : Writing , Mckinsey deck , email writings , Va skills
 
-
 ## R18 Reading
 
 ### R1 UPSC
@@ -69,57 +68,57 @@
 ### R4 BSA
 * basics : yt bsa , tell stories , BSA SME yt
 * Use case alistair  , user stories m goat , Test Cases
-* Diagrams , BABOK 
-* RML Patterns 
-
-
+* Diagrams , BABOK , RML Patterns , bsa bks
+* IT Service Domain : Front End , Back end DB , API , Mobile IOS Android , Cloud AWS , CMS PHP , ecom Magento , CRM Salesforce
+* IT domain :  BFSI , Telecom , Healthcare , Supply chain 
+* Product Domains   : **Machine Learning/Gen AI** ,  Info Retrieval  , Search , NLP
 
 ### R4 PM
+* PM tools :  PV help docs , JIRA , MS project , MS Excel , Planview
+* MS office : word , project WBS , teams , outlook
+* PM Exam : PMP PMBOK Rita PMP , PMI ACP , CSM , CSPO , SAFE , Iso 9001 ,  Glassdoor Qs PM , 300 qs  
+* PM concepts : WBS , Estimation , schedule , WSR , Project Financials ,  Risk monitoring
+* Quality tools : Run Charts , Combo , Pareto , Scatter , Flow chart
+* Lessons Learned , 1p Prj slide , Prj Case studies Hx , Retro notes/Action items
 
 
-| Project Management | PMI Cert           | Agile Cert          | PMBOK                    |
-|--------------------|--------------------|---------------------|--------------------------|
-| PM Concepts        | WBS                | Estimation          | Schedule                 |
-|                    | Project Financials | Risk monitoring     | WSR                      |
-| Quality tools      | Run Charts         | Combo charts        |                          |
-|                    | Pareto             | Scatter diagram     | Flow chart               |
-| PM Tools           | MS Excel           | MS Project          | Planview                 |
-| JIRA               | JIRA basics        | JIRA JQL            | JIRA Admin               |
-| Lessons Learned    | 1p Prj slide       | Prj Case studies Hx | Retro notes/Action items |
+### R5 mckinsey ppt
+* Mck : Minto Pyramid , Mckinsey deck , mckinsey way
+* ppt : tips , shortcut keys , Bar chart , waterfall , gantt
+* Analysis : Top 10 diagrams , Issue tree IMP , PST A B pbm set
 
-
- Rita PMP          |
-| user stories m goat | Glassdoor Qs PM   |
-| use case   | 300 qs            |
-
-
-
-
-| R5 Search / xls   | R5 mck ppt    |
-|-------------------|---------------|
-| G Search operator | minto pyramid |
-| xls fin fx        | mck deck      |
-| xls Fin modeling  | Mck way       |
+### R5 Search xls 
+* G Search : seo ,  keyword  , search operator , G Search (Dr Russell) ,  g trends
+* Gpt search : chatgpt ,copilot, perplexity ai , notebook llm , gemini
+* g suite : g keep , g docs , g sheets , g slides , g drive , gmail , g cal , g news , g fin ,
+* xls : xls fin fx , fin modeling , Formulas 2016 , Statistics fx
 
 
 ### R7 Devops
 * Agile :  CSM , CSPO . SAFE
 * JIRA : Basics , JQL* , admin
-* CICD 
-* Github , Jenkins , Docker , Maven
-
+* Devops : Integrate JIRA ,  Github , Jenkins , Docker , Maven , unix cmds, bash , tool tips and hacks
+* IT exam : Aws soln architect , Aws cloud practitioner , Az 900 azure , Az 104 admin ,  Comptia
 
 ### R7 Design
+* Browser : chrome , firefox , edge
 * Design Interface , UI Patterns 
-* Web Design , IA Examples
-* Mobile Patterns
+* Web Design , Canva , IA Examples , Interior design
+* Mobile Patterns , Mobile app design
 * DB Models 
 * API Design 
+* Tech : Concepts & DIY projects , read docs 
+* sql ,  Data modeling , Web dev (Js html css) ,Java , Python , Node js , React , Rest API 
+* Testing : Web testing , Mobile testing , Api testing , Automation testing , Postman , Playwright 
 
 ### R7 Interview
+* focus on dev and scalability
 * Dev : DSA , Grok OOAD , Sys Design 1 , SD2
+* DSA : Dsa algorithms , Leetcodec150 , O(N) 
+* Scalability : System design , SRE , High Scalability blogs
 * Case Int : Case wharton , case in point , 26 case i fx , case math 
 * PDM Int : Decode lin , Crack PDM , Product Design , guesstimation
+
 
 ### R8 P Fin
 * basics : online calc , NISM IA1 , NISM IA2 , Income Tax
@@ -129,72 +128,3 @@
 * CFP ( IMS Pro) , NCFM MF , Stocks , JAIIB , Treasury exam SBI
 
 
-| Scalability                 |        |                  |
-|-----------------------------|--------|------------------|
-| System Design               | SRE    | High Scalability |
-
-| Product Domains             |        |
-|-----------------------------|--------|
-| Info Retrieval              | Search |
-| **Machine Learning/Gen AI** | NLP    |
-
-| IT Service domain |                    |               |
-|-------------------|--------------------|---------------|
-| Front End         | Back end database  | API           |
-| Cloud AWS         | Mobile IOS Android |               |
-| CMS PHP           | CRM Salesforce     | ecomm magento |
-
-## Tools 
-* PM tools :  PV help docs , JIRA , MS project
-* gpt Search : chatgpt , perplexity ,  gemini , notebook llm
-* google search : basic , adv commands , seo , domain search
-* Browser : chrome , firefox , edge
-* g suite : g keep , g docs , g sheets , g slides , g drive , gmail , g cal , g news , g fin ,
-* MS office : word , project WBS , teams , outlook
-* ms excel , Formulas , fin modeling 
-* ms ppt , tips , shortcuts
-
-
-| G Search              |               |              |
-|-----------------------|---------------|--------------|
-| chatgpt ,copilot      | perplexity ai | notebook llm |
-| G Search (Dr Russell) | SEO basics    | keyword      |
-
-
-| Excel            |               |
-|------------------|---------------|
-| Formulas 2016    | Fin Modeling  |
-| dummies hands on | Statistics fx |
-
-| MS ppt            |                  |
-|-------------------|------------------|
-| Tips              | shortcuts        |
-| Bar and Pie chart | Waterfall ,Gantt |
-
-| Mckinsey        |              |
-|-----------------|--------------|
-| Top 10 diagrams | Issue Tree   |
-| Minto Pyramid   | Deck handson |
-| PST A B pbm set |              |
-
-
-| Case Interview     |              |
-|--------------------|--------------|
-| Formulas/case math | Ind SME      |
-| Case in pt         | wharton deck |
-
-
-## SDLC mv it to other items
-* Search : Chatgpt , g trends , notebook llm , Gene ai prompt
-* DSA : Dsa algorithms , Leetcodec150 , O(N) 
-* Domain : 
-  * svc BFSI , Telecom , Healthcare , Supply chain , 
-  * Prd Machine learning  , IR , Search , Seo digital marketing 
-* Design : Ux  , Canva , Interior design , Mobile app design
-* Tech 
-  * Concepts & DIY projects , read docs 
-  * sql ,  Data modeling , Web dev (Js html css) ,Java , Python , Node js , React , Rest API 
-* Testing : Web testing , Mobile testing , Api testing , Automation testing , Postman , Playwright 
-* Devops : Ci cd ,  JIRA , Docker , Git , Comptia , unix cmds , tool tips and hacks 
-* PM Exam : PMP , PMI ACP , CSM , CSPO , SAFE , Iso 9001
-* Cloud exam : Aws soln architect , Aws cloud practitioner , Az 900 azure , Az 104 admin
