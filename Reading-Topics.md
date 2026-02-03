@@ -1,17 +1,14 @@
 ## Sources
 * Prayer books
-* pib Press release , amz press release
+* pib Press release , amz press release , WE NP eenadu , etw
 * NP TH headlines , NP underline key pts , yt  analysis , TH Post 
-* WE NP eenadu , etw
 * R18 ebooks , kindle books 
 * yt videos , github docs , blogs 
 
 ## Wishlist
 **Text**
-* Basic Sanskrit
-* Meaning Daily Prayer Stotrams
-* 1001 names meaning
-* Bhagvad Gita
+* Basic Sanskrit ,  Meaning Daily Prayer Stotrams
+* 1001 names meaning , Bhagvad Gita
 
 **To Learn**
 * Consultant : Mck Deck , Issue tree
@@ -43,13 +40,11 @@
 * Book : write a book / ebook / book publishing , Copy Editor
 * Consultant : Writing , Mckinsey deck , email writings , Va skills
 
-## R18 Reading
-
-### R1 UPSC
+## R1 UPSC
 * The hindu editorial , PIB press release
 * ARC reports , Economy mind maps 
 
-### R2 PDM tech
+## R2 PDM tech
 | PDM Tech    |                       |                       |             |
 |-------------|-----------------------|-----------------------|-------------|
 | HTML        | CSS                   |                       |             |
@@ -58,14 +53,14 @@
 | Notepad++   | Chrome dev            | G Analytics           | ecomm tools |
 | batch prog  | win cmd , tips        | unix cmd / one liners | regex       |
 
-### R2 PDM Handson
+## R2 PDM Handson
 * amz press release , amz whitepapers ,  
 * Press Release , FAQs , prd Spec 
 * Roadmap , User Stories , User Journey 
 * UX , IA , DB models
 * UI , U Persona , Wireframes
 
-### R4 BSA
+## R4 BSA
 * basics : yt bsa , tell stories , BSA SME yt
 * Use case alistair  , user stories m goat , Test Cases
 * Diagrams , BABOK , RML Patterns , bsa bks
@@ -74,7 +69,7 @@
 * IT domain :  BFSI , Telecom , Healthcare , Supply chain 
 * Product Domains   : **Machine Learning/Gen AI** ,  Info Retrieval  , Search , NLP
 
-### R4 PM
+## R4 PM
 * PM tools :  PV help docs , JIRA , MS project , MS Excel , Planview
 * MS office : word , project WBS , teams , outlook
 * PM Exam : PMP PMBOK Rita PMP , PMI ACP , CSM , CSPO , SAFE , Iso 9001 ,  Glassdoor Qs PM , 300 qs  
@@ -82,26 +77,24 @@
 * Quality tools : Run Charts , Combo , Pareto , Scatter , Flow chart
 * Lessons Learned , 1p Prj slide , Prj Case studies Hx , Retro notes/Action items
 
-
-### R5 mckinsey ppt
+## R5 mckinsey ppt
 * Mck : Minto Pyramid , Mckinsey deck , mckinsey way
 * ppt : tips , shortcut keys , Bar chart , waterfall , gantt
 * Analysis : Top 10 diagrams , Issue tree IMP , PST A B pbm set
 
-### R5 Search xls 
+## R5 Search xls 
 * G Search : seo ,  keyword  , search operator , G Search (Dr Russell) ,  g trends
 * Gpt search : chatgpt ,copilot, perplexity ai , notebook llm , gemini
 * g suite : g keep , g docs , g sheets , g slides , g drive , gmail , g cal , g news , g fin ,
 * xls : xls fin fx , fin modeling , Formulas 2016 , Statistics fx
 
-
-### R7 Devops
+## R6 Devops
 * Agile :  CSM , CSPO . SAFE
 * JIRA : Basics , JQL* , admin
 * Devops : Integrate JIRA ,  Github , Jenkins , Docker , Maven , unix cmds, bash , tool tips and hacks
 * IT exam : Aws soln architect , Aws cloud practitioner , Az 900 azure , Az 104 admin ,  Comptia
 
-### R7 Design
+## R7 Design
 * Browser : chrome , firefox , edge
 * Design Interface , UI Patterns 
 * Web Design , Canva , IA Examples , Interior design
@@ -112,7 +105,7 @@
 * sql ,  Data modeling , Web dev (Js html css) ,Java , Python , Node js , React , Rest API 
 * Testing : Web testing , Mobile testing , Api testing , Automation testing , Postman , Playwright 
 
-### R7 Interview
+## R7 Interview
 * focus on dev and scalability
 * Dev : DSA , Grok OOAD , Sys Design 1 , SD2
 * DSA : Dsa algorithms , Leetcodec150 , O(N) 
@@ -120,8 +113,7 @@
 * Case Int : Case wharton , case in point , 26 case i fx , case math 
 * PDM Int : Decode lin , Crack PDM , Product Design , guesstimation
 
-
-### R8 P Fin
+## R8 P Fin
 * basics : online calc , NISM IA1 , NISM IA2 , Income Tax
 * bks : pfin in , pfin us
 * Masters : WB , CM , PL , Dr Alexander
