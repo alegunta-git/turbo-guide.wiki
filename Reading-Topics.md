@@ -69,7 +69,8 @@
 * basics : yt bsa , tell stories , BSA SME yt
 * Use case alistair  , user stories m goat , Test Cases
 * Diagrams , BABOK , RML Patterns , bsa bks
-* IT Service Domain : Front End , Back end DB , API , Mobile IOS Android , Cloud AWS , CMS PHP , ecom Magento , CRM Salesforce
+* IT Service Domain : Front End , Back end DB , API , Mobile IOS Android , Cloud AWS 
+* IT Service Domain  : CMS PHP , ecom Magento , CRM Salesforce
 * IT domain :  BFSI , Telecom , Healthcare , Supply chain 
 * Product Domains   : **Machine Learning/Gen AI** ,  Info Retrieval  , Search , NLP
 
