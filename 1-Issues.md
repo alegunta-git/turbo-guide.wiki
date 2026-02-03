@@ -1,6 +1,8 @@
 * wi co pages for refactoring
 * tvl prep , itinerary , leave plan
 * etw tvl agenda
+* notes upsc bk 
+* sort bsa docs 
 
 
 sdmb
