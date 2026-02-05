@@ -17,6 +17,7 @@
 * rvsn db schema ora
 * api docs
 * ios user gudie https://cdsassets.apple.com/live/6GJYWVAV/user/ma1681_iphone_ios7_user_guide.pdf
+* Full Courses Updated  https://youtube.com/playlist?list=PLVHgQku8Z937KY4Ke5TU1nyNWsLRYUjWV&si=im6hk4YzCJ_wePM_
 
 ## Boooks
 * Jan 16 , ui patterns
@@ -41,6 +42,7 @@
 * yt pradeepa vid  
 
 ## Agile
+* https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/
 * Feb 04 , Scrum guide 2020
 * csm prep pdf 
 * cspo prep book
@@ -56,4 +58,5 @@
 * Jan 17 , Yt firefox
 * Feb 02-04 , Digital Literacy ,60 vid
 
-
+## int
+* 12+ Github Repositories to Help You Ace Your Job Interview  https://share.google/eYTOGqrjCHegqU7os
