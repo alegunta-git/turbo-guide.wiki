@@ -22,7 +22,7 @@
 * Jan 16 , ui patterns
 * Jan 18 , SH bk PARA , Org g era
 * jan 26 , dont make me think
-
+* Jan 30 , st sm coding 
 
 
 ## yt 
