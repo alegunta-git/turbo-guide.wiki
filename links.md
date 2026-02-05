@@ -1,6 +1,5 @@
 ## gh 
 * code https://github.com/alegunta-git/turbo-guide
-* gh https://github.com/alegunta-git/turbo-guide
 * wi https://github.com/alegunta-git/turbo-guide/wiki
 * https://table-magic.guntrip.co.uk/
 * https://www.ilovepdf.com/jpg_to_pdf
@@ -8,11 +7,24 @@
 * [alt sw](https://alternative.me/)
 
 
-## tutorials
-* [udemy popular topics](https://www.udemy.com/featured-topics/)
-* https://www.udemy.com/
-* http://www.w3schools.com/
-* https://www.tutorialspoint.com/
+## Calendar
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha
+* https://venkatramacalendar.com/2025-Venkatrama-Calendar.html
+* [Mausam](https://mausam.imd.gov.in)
+
+
+## News
+* https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
+* https://www.andhrajyothy.com/
+* [The Indian Express](https://indianexpress.com/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+* https://www.nytimes.com/
+
+## Finance
+* https://www.google.com/finance/?hl=en
+* https://economictimes.indiatimes.com/?from=mdr
+* https://www.financialexpress.com/
+* Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
 
 ## Amazon
 * https://www.amazon.in/
