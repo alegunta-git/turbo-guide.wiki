@@ -16,3 +16,23 @@
 * Q1 2026 Organize fin papers home self , refer to checklist
 * ST 
 * dentist   fup  crown  dental implant
+
+## wrk
+* TP C AI res tracker , inv 
+* api docs 1 2 3
+* Estimation SheetP
+* S , it returns 
+
+## 5g ph
+* take backup of the phones check data
+* buy new phone
+* exchange old phone
+* ask ai cb 
+* a 17 5g series 21k+ , realme P4 Pro 5G https://share.google/jIL3k4FPQZ090A0nW
+
+## Tasks Finance
+* hlth ins renewal : call agent ,  renew policy , ask options 
+* Kht correction : vst aro (hrmv) , chng
+* S maid Ask 8k adv , 6k given for Dec and Jan 
+* ofc h insurance Check docs , print 
+* ofc ppf uan , amt , passbook , nomination
