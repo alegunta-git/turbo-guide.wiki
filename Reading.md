@@ -14,13 +14,17 @@
 * th np analysis pl https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=I7FBUF9zJdlQc-NV
 
 
+## tutorials
+* [udemy popular topics](https://www.udemy.com/featured-topics/)
+* https://www.udemy.com/
+* http://www.w3schools.com/
+* https://www.tutorialspoint.com/
+
 ## Blogs
 * Jan 25 , blog test cases
 * https://www.allthingsdistributed.com/2006/11/working_backwards.html
 * [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
 * Philip gs https://philip.greenspun.com/site-map
-
-
 
 ## docs
 * github docs notes
