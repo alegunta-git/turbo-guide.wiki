@@ -1,12 +1,3 @@
-## gh 
-* code https://github.com/alegunta-git/turbo-guide
-* wi https://github.com/alegunta-git/turbo-guide/wiki
-* https://table-magic.guntrip.co.uk/
-* https://www.ilovepdf.com/jpg_to_pdf
-* https://textcleaner.net/
-* [alt sw](https://alternative.me/)
-
-
 ## Calendar
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
 * https://venkatramacalendar.com/2025-Venkatrama-Calendar.html
@@ -26,15 +17,30 @@
 * https://www.financialexpress.com/
 * Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
 
-## Amazon
-* https://www.amazon.in/
-* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
-* https://www.flipkart.com/books-store
-* https://www.amazon.com/sendtokindle
-* https://read.amazon.in/landing
-* https://kindle.amazon.com/your_highlights
-* [goodreads](https://www.goodreads.com/)
-* [crossword](https://www.crossword.in/collections/books)
+## Press Release
+* https://github.com/arkapg211002/System-Design-Preparation
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+
+
+## The Hindu editorial
+* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* th np analysis pl https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=I7FBUF9zJdlQc-NV
+
+
+## gh 
+* code https://github.com/alegunta-git/turbo-guide
+* wi https://github.com/alegunta-git/turbo-guide/wiki
+* https://table-magic.guntrip.co.uk/
+* https://www.ilovepdf.com/jpg_to_pdf
+* https://textcleaner.net/
+* [alt sw](https://alternative.me/)
+
 
 ## Google
 * [G News](https://news.google.com/home?pz=1&cf=q&hl=en-IN&qsid=ZWg_3RpMEE5QNM&gl=IN&ceid=IN:en)
@@ -47,6 +53,20 @@
 * https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
 * https://images.google.com/
 * https://www.google.com/travel/flights?gl=IN&hl=en
+
+
+
+## Amazon
+* https://www.amazon.in/
+* https://www.amazon.com/s?k=pixel&ref=nb_sb_noss
+* https://www.flipkart.com/books-store
+* https://www.amazon.com/sendtokindle
+* https://read.amazon.in/landing
+* https://kindle.amazon.com/your_highlights
+* [goodreads](https://www.goodreads.com/)
+* [crossword](https://www.crossword.in/collections/books)
+
+
 
 
 
