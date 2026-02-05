@@ -32,7 +32,16 @@
 
 ## Tasks Finance
 * hlth ins renewal : call agent ,  renew policy , ask options 
+* rvw rnt
+* wlt , ph , jnym 
 * Kht correction : vst aro (hrmv) , chng
 * S maid Ask 8k adv , 6k given for Dec and Jan 
 * ofc h insurance Check docs , print 
 * ofc ppf uan , amt , passbook , nomination
+
+## Parkinglot
+* sb gd
+* sb wi 
+* sb gm
+* JS CV - ref templates , li 
+* JS Int handbook , review Qs PM Agile BSA , yt videos , 
