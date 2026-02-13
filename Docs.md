@@ -24,5 +24,7 @@
 * http://www.w3schools.com/
 * https://www.tutorialspoint.com/
 
-## int
+## links
 * 12+ Github Repositories to Help You Ace Your Job Interview  https://share.google/eYTOGqrjCHegqU7os
+* https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/
+* Full Courses Updated  https://youtube.com/playlist?list=PLVHgQku8Z937KY4Ke5TU1nyNWsLRYUjWV&si=im6hk4YzCJ_wePM_
