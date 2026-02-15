@@ -13,7 +13,7 @@ Notes
 | Ms paint   | Y      |
 | Snagit     | Y      |
 | Ms planner | Y      |
-| Ms project |        |
+| Ms project |y       |
 | Ms Teams   | Y      |
 | Ms onenote | Y      |
 | Zoom       |        |
@@ -25,7 +25,7 @@ Notes
 | Chrome     | Y      |
 | Edge       | Y      |
 | G drive    | Y      |
-| G keep     |        |
+| G keep     | y       |
 | Calendar   |        |
 | Evernote   |        |
 | Youtube    |        |
