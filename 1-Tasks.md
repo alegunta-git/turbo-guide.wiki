@@ -55,7 +55,7 @@
 - [ ] add card , install apps
 - [ ] a 17 5g series 21k+ , realme P4 Pro 5G https://share.google/jIL3k4FPQZ090A0nW"
 
-## Prj job search
+## Prj JS prep
 - [ ] gs template docs
 - [ ] Update cv
 - [ ] update Li
