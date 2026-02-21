@@ -1,6 +1,4 @@
 ## wiki
-* gh pages
-* whitepapers
 
 ## gd
 * sb cse bks folder
