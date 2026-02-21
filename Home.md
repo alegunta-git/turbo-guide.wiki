@@ -37,6 +37,7 @@ Welcome to the turbo-guide wiki!
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
 * https://venkatramacalendar.com/2025-Venkatrama-Calendar.html
 * [Mausam](https://mausam.imd.gov.in)
+* Trending Searches India https://trends.google.co.in/trending?geo=IN
 * https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
 * https://www.google.com/finance/?hl=en
 * https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
@@ -59,15 +60,11 @@ Welcome to the turbo-guide wiki!
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
-## NP Eng
+## Newspaper
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://www.nytimes.com/
-
-## NP Ind
 * https://www.andhrajyothy.com/
-
-## NP Fin
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.financialexpress.com/
 
