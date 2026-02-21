@@ -103,6 +103,7 @@ gh
 
 ## YT
 * YT Full Courses Updated  https://youtube.com/playlist?list=PLVHgQku8Z937KY4Ke5TU1nyNWsLRYUjWV&si=im6hk4YzCJ_wePM_
+* pdm course https://youtu.be/abA-QZzbon0?si=u3_ejiXtFvB6gByy
 
 
 ## MOOC
