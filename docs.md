@@ -1,41 +1,18 @@
-
-
-## books
-## edu
-* BIE AP https://bie.ap.gov.in/
-
-
-
-## docs
-* https://aosabook.org/en/index.html
-* github docs notes
-* apple guidelines
-* material ui docs 
-* rvsn db schema ora
-* api docs
-* ios user gudie https://cdsassets.apple.com/live/6GJYWVAV/user/ma1681_iphone_ios7_user_guide.pdf
-
-
 ## tutorials
 * [udemy popular topics](https://www.udemy.com/featured-topics/)
 * https://www.udemy.com/
 * http://www.w3schools.com/
 * https://www.tutorialspoint.com/
 
-## links
-* 12+ Github Repositories to Help You Ace Your Job Interview  https://share.google/eYTOGqrjCHegqU7os
-* https://age-of-product.com/38-scrum-master-interview-questions-to-avoid-imposters-free-pdf/
-* Full Courses Updated  https://youtube.com/playlist?list=PLVHgQku8Z937KY4Ke5TU1nyNWsLRYUjWV&si=im6hk4YzCJ_wePM_
-* https://www.atlassian.com/blog
-
 
 ## online books
 * SW Design https://third-bit.com/sdxpy/
+* https://aosabook.org/en/index.html
 * AOSA v2 https://aosabook.org/en/v2/distsys.html
 * DP guidelines https://youtube.com/playlist?list=PLJOFJ3Ok_idseIQ0D1Eq3TO1ipAmn00eL&si=JPFV1fyrdejajorw
-
-
-
+* Software Abstractions MIT Press Daniel Jackson , Quora : Webnode , Livenode
+* MIT SICP , Algo Design manual , CLRS 
+* BIE AP https://bie.ap.gov.in/
 
 
 ## docs 
@@ -45,24 +22,27 @@
 * Quickref.me
 * Devdocs.io
 * Overapi.com
+* db schema https://docs.oracle.com/en/database/oracle/oracle-database/19/comsc/schema-diagrams.html#GUID-01BFEF14-C6BD-42CD-8558-DDD214DB3AE0
+* github docs https://docs.github.com/en
+* material ui docs https://mui.com/material-ui/material-icons/
+* ios user gudie https://cdsassets.apple.com/live/6GJYWVAV/user/ma1681_iphone_ios7_user_guide.pdf
 * [python docs](https://docs.python.org/3/tutorial/index.html)
 * https://docs.python.org/3/tutorial/index.html
 * https://www.globalsqa.com/top-20-open-source-python-libraries/
 * http://www.catb.org/esr/writings/taoup/html/
 * [unix commands](https://www.stationx.net/unix-commands-cheat-sheet/)
 * [Regex](https://cheatography.com/davechild/cheat-sheets/regular-expressions/)
+* https://www.atlassian.com/blog
+
+## github
+* 12+ Github Repositories to Help You Ace Your Job Interview  https://share.google/eYTOGqrjCHegqU7os
+
+## YT
+* YT Full Courses Updated  https://youtube.com/playlist?list=PLVHgQku8Z937KY4Ke5TU1nyNWsLRYUjWV&si=im6hk4YzCJ_wePM_
 
 
-## wiki
-* https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
-* https://en.wikipedia.org/wiki/Glossary_of_medicine
-* https://en.wikipedia.org/wiki/List_of_data_structures
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-* https://en.wikipedia.org/wiki/States_and_union_territories_of_India
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population?wprov=srpw1_0
-* https://en.wikipedia.org/wiki/List_of_countries_by_real_GDP_growth_rate?wprov=srpw1_11
-
-## mooc nptel
+## MOOC
+**nptel**
 * ml sudeshna : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 * dsa n garg : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBEcTkc8zQS0-M3eEkFiqJZd
 * algo design : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBE5VcLIv1xIFMRpGu3BQneh
@@ -70,7 +50,7 @@
 * daa : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBFkDirZzN3QjtS-DoeULl35
 * data mining : https://www.youtube.com/playlist?list=PLJ5C_6qdAvBHusXLfKK514IuX5jUsTJSz
 
-## mooc mitocw
+**mitocw**
 * https://ocw.mit.edu/
 * https://opencw.aprende.org/courses/most-visited-courses/
 * [mit course](https://ocw.mit.edu/search/?d=Electrical%20Engineering%20and%20Computer%20Science&s=department_course_numbers.sort_coursenum)
@@ -79,7 +59,7 @@
 * https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/video_galleries/video-lectures/
 * https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/video_galleries/lecture-videos/
 
-## mooc gate 
+**gate** 
 * https://www.cse.iitb.ac.in/~soumen/ 
 * iitb courses : https://portal.iitb.ac.in/asc/Courses
 * yt dsa course https://youtu.be/2o2vX0ZqQ_Y?si=xFYOPsf_ctFmy5Ef
@@ -89,13 +69,34 @@
 
 
 
-
 ## Blogs
 **CTO Working Backwards**
 * https://www.allthingsdistributed.com/2006/11/working_backwards.html
 * [Adrian C blog](http://perfcap.blogspot.com/2012/03/ops-devops-and-noops-at-netflix.html)
 * VC https://clusterone.blogspot.com/
 * Philip gs https://philip.greenspun.com/site-map
+
+AMZ Blog
+* Amazon Whitepapers : https://aws.amazon.com/whitepapers/
+* [Amazon Help bill payment](https://www.amazon.in/gp/help/customer/display.html/ref=hp_left_v4_sib?ie=UTF8&nodeId=GXT32ZG3PV7UZCFA)
+* [AWS Faq](https://aws.amazon.com/faqs/?nc1=f_dr)
+* [yelp support topics](https://biz.yelp.com/support-center)
+* https://fibery.io/blog/product-management/amazon-6-pager/
+* PRFAQ : https://youtu.be/5ZQVeno3daw?si=HcPYTl1vcpEvkWTZ
+* wb : https://youtu.be/aFdpBqmDpzM?si=SmKw-zN7c0FXhYO6
+
+philip sw Blogs
+* https://philip.greenspun.com/humor/graduate-student-emotion-check-list.text
+* https://philip.greenspun.com/sql/
+* https://philip.greenspun.com/materialism/money
+* web publishing : https://philip.greenspun.com/panda/
+* [philip Software Engineering for Internet Applications](https://philip.greenspun.com/seia/)
+
+
+
+
+
+
 
 **Work blog**
 * [how i work](https://money.cnn.com/popups/2006/fortune/how_i_work/frameset.exclude.html)
@@ -155,3 +156,12 @@
 * https://www.drdobbs.com/offshore-by-the-numbers/184415074
 * work culture infosys https://youtu.be/o5a-AuibJ4k?si=A4iWqfiwXbEa84Oh
   
+
+## wiki
+* https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
+* https://en.wikipedia.org/wiki/Glossary_of_medicine
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://en.wikipedia.org/wiki/States_and_union_territories_of_India
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population?wprov=srpw1_0
+* https://en.wikipedia.org/wiki/List_of_countries_by_real_GDP_growth_rate?wprov=srpw1_11
