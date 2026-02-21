@@ -5,7 +5,9 @@
 * Philip gs https://philip.greenspun.com/site-map
 
 ## books
-* https://github.com/saranshbht/msc-books
+## edu
+* BIE AP https://bie.ap.gov.in/
+
 
 
 ## docs
