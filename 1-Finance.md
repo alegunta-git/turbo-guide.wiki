@@ -3,13 +3,9 @@
 * f
 * health insurance renewal , quotes 
 
-## bill pmt
-* S maid Ask 8k adv , 6k given for Dec and Jan 
-
 ## etw
+* S maid Ask 8k adv , 6k given for Dec and Jan 
 * Gain fin freedom case study
-
-## CL
 * Q1 2026 Org fin papers, refer checklist
 
 ## bbmp
