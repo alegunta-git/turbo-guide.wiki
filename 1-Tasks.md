@@ -11,8 +11,7 @@
 ## wiki
 
 ## gd
-* sb cse bks folder
-* mv bk smry
+* links folder
 
 ## tv
 * watch sonyliv serials 
