@@ -267,4 +267,6 @@ philip sw Blogs
 * https://theswissbay.ch/pdf/Gentoomen%20Library/
 * https://libgen.is/ , pdfdrive , it ebooks , zlib , annas archive
 * https://github.com/bharaniabhishek123/some-investment-books
+* https://github.com/rahff/Software_book
+* https://balasahebtarle.wordpress.com/wp-content/uploads/2020/01/machine-learning-algorithms_text-book.pdf
 
