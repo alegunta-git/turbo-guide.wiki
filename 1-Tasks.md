@@ -1,24 +1,16 @@
 ## errands
-* bk gas
-* h f wa
-* chk pwd
-* health insurance renewal , quotes 
 * pryr schedule
-* feb expense
 * rent 2k wa
-
-
-## wiki
-
-## gd
-* links folder
-
-## tv
 * watch sonyliv serials 
+* by wlt
+* by jnym
+* ppf amt pmt , chk pwd , amt tf
 
-## Buy 
-* wlt 
-* jym
+## scrub
+* wi yt med , co others
+* gd links 
+* notes upsc bk kindle
+* Download upsc topper notes ( id 20)
 
 ## Health 
 * endo : ST , cup 
@@ -30,19 +22,15 @@
 * Estimation SheetP
 * sal docs , It returns
 
-## Ideas
-* notes upsc bk kindle
-* Download upsc topper notes ( id 20)
-* Convert old paper CL to neat format 
-* review fin checklist  1p  refer to etw clippings
 
 ## fin
-* SM Ask 8k adv , 6k given for Dec and Jan 
-* Gain fin freedom case study
-* Q1 2026 Org fin papers, refer checklist
-* bbmp Kht correction : vst aro (hrmv) , chng
-* ppf amt pmt
 * meals card tbd
+* Convert old paper CL to neat format 
+* review fin checklist  1p  refer to etw clippings
+* Q1 2026 Org fin papers, refer checklist
+* Gain fin freedom case study
+* SM Ask 8k adv , 6k given for Dec and Jan 
+* bbmp Kht correction : vst aro (hrmv) , chng
 * ofc h insurance Check docs , print 
 * ofc ppf uan , amt , passbook , nomination
 
@@ -60,12 +48,9 @@
 - [ ] update Li
 - [ ] gh Int handbook
 - [ ] pmp exam q bank 
-- [ ] Yt pm
 - [ ] Yt pm qs
 - [ ] Yt agile qs
 - [ ] Yt bsa
-- [ ] Q pm 
-- [ ] Q agile
 - [ ] Q bsa 
 
 
