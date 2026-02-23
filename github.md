@@ -2,6 +2,7 @@
 github IMP
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
+* GitHub - microsoft/skills https://share.google/nUoPHJdnRVXtpS2KF
 
 sysdesign
 * [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
@@ -119,6 +120,9 @@ resources
 * [bk Investing](https://groww.in/blog/best-books-investing)
 * [10 java Projects list](https://www.analyticsinsight.net/10-java-project-ideas-for-cse-students/)
 * https://www.timesnownews.com/lifestyle/books/12-self-help-books-you-can-finish-in-one-sitting-that-actually-make-a-difference-article-153635658
+* https://framework.scaledagile.com/recommended-reading
+* https://www.newtraderu.com/2026/02/12/warren-buffetts-essential-reading-list-10-books-he-recommends-the-most/
+
 
 ## Book download
 * [NCERT Books](https://ncert.nic.in/textbook.php)
