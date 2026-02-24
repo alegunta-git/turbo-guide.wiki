@@ -1,15 +1,10 @@
-Notes
-* **Stop DSA UPSC high effort , low ROI** , 
-* Daily 1 hr rdg , src : yt pl/ book gd | highlight key pts ,2-3x revision
-* Make Reading Topics List 
-  * LIG skills 
-  * SDLC - BSA , QA , PM Int 
-  * Design - FE , Web , DB , API , Mobile , DSA , Leetcode 150
-  * IT Cert - BABOK , ISQA , PMP , Agile , SAFE , AWS  
-  * Tools - gpt , JIRA , PV , MS prj , ms ofc , g suite
-
-## LIG 
-* tbd
+## Reading Themes
+* LIG skills : Cooking
+* SDLC - BSA , QA , PM Int 
+* Design - FE , Web , DB , API , Mobile , DSA , Leetcode 150
+* IT Cert - BABOK , ISQA , PMP , Agile , SAFE , AWS  
+* Tools - gpt , JIRA , PV , MS prj , ms ofc , g suite
+* Notes , **Stop DSA UPSC high effort , low ROI** , Daily 1 hr rdg , src : yt pl/ book gd | highlight key pts ,2-3x revision
 
 
 ## SDLC
@@ -88,6 +83,9 @@ Notes
 | Digital Literacy ,60 vid    | Feb 2-4 |
 | firefox for seniors         | Feb 21  |
 
+## backlog
+
+
 
 
 
@@ -117,13 +115,4 @@ Notes
 | Zoom       |        |
 | Slack      |        |
 
-
-## Masters
-* Warren B Letters 
-* Amazon Jeff letters
-* Charlie Munger
-* elementary wisdom https://www.safalniveshak.com/wp-content/uploads/2012/08/Lesson-on-Elementary-Worldly-Wisdom-Charlie-Munger.pdf
-* speech https://buffettmungerwisdom.wordpress.com/wp-content/uploads/2013/01/mungerspeech_june_95.pdf
-* best of cm https://www.valueplays.net/wp-content/uploads/The-Best-of-Charlie-Munger-1994-2011.pdf
-* human m https://fsmisc.s3.ca-central-1.amazonaws.com/great-talks/The+Psychology+of+Human+Misjudment.pdf
 
