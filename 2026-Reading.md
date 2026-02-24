@@ -30,6 +30,7 @@
 * 4 , istqb gen ai , tutortube edge
 * 9-12 , yt tutortube pl tools 
 * 21 , firefox for seniors
+* 24 , yt pradeepa agile po
 
 
 ## backlog
