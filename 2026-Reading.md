@@ -1,4 +1,4 @@
-## Reading Themes
+## Themes
 * LIG skills : Cooking
 * SDLC - BSA , QA , PM Int 
 * Design - FE , Web , DB , API , Mobile , DSA , Leetcode 150
@@ -7,7 +7,7 @@
 * Notes , **Stop DSA UPSC high effort , low ROI** , Daily 1 hr rdg , src : yt pl/ book gd | highlight key pts ,2-3x revision
 
 
-## Reading Log
+## Log
 
 ### Jan
 * 15 , **yt Self study guy 6 vid**
