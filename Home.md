@@ -3,11 +3,11 @@ Welcome to the turbo-guide wiki!
 ## mkt data 2026
 |               | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-| Sensex-bse    |     |     |     |     |     |     |     |     |     |     |     |     |
-| Gold 10kg 24k |     |     |     |     |     |     |     |     |     |     |     |     |
+| Sensex-bse    |     | 82183    |     |     |     |     |     |     |     |     |     |     |
+| Gold 10kg 24k |     | 162990    |     |     |     |     |     |     |     |     |     |     |
 | Silver        |     |     |     |     |     |     |     |     |     |     |     |     |
-| US Dollar     |     |     |     |     |     |     |     |     |     |     |     |     |
-| Brent         |     |     |     |     |     |     |     |     |     |     |     |     |
+| US Dollar     |     | 91    |     |     |     |     |     |     |     |     |     |     |
+| Brent         |     | 72    |     |     |     |     |     |     |     |     |     |     |
 
 
 ## mkt data 2025
