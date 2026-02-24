@@ -1,3 +1,24 @@
+## Charlie Munger
+* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
+* https://www.safalniveshak.com/wp-content/uploads/2012/08/Lesson-on-Elementary-Worldly-Wisdom-Charlie-Munger.pdf
+* elementary wisdom https://www.safalniveshak.com/wp-content/uploads/2012/08/Lesson-on-Elementary-Worldly-Wisdom-Charlie-Munger.pdf
+* speech https://buffettmungerwisdom.wordpress.com/wp-content/uploads/2013/01/mungerspeech_june_95.pdf
+* best of cm https://www.valueplays.net/wp-content/uploads/The-Best-of-Charlie-Munger-1994-2011.pdf
+* human m https://fsmisc.s3.ca-central-1.amazonaws.com/great-talks/The+Psychology+of+Human+Misjudment.pdf
+
+
+## Warren Buffett
+* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
+* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
+* Essays of WB
+* Come into trading room
+
+## Zerodha
+* [zerodha varsity](https://zerodha.com/varsity/)
+* https://zerodha.com/varsity/modules/
+* https://zerodha.com/varsity/module/personalfinance/
+
+
 ## word roots
 * [greeklatinroots](https://www.oakton.edu/user/3/gherrera/Greek%20and%20Latin%20Roots%20in%20English/greek_and_latin_roots.pdf)
 * [rootchart](http://www.prefixsuffix.com/rootchart.php)
@@ -34,18 +55,6 @@
 * [case math](https://www.youtube.com/watch?v=ZaVBHRn-ZRQ&list=PLmMyXRtEtJEb0qXMQIZEvGmTDqDLuxkCA&index=5&pp=gAQBiAQB)
 * [Guesstimation](https://www.streetofwalls.com/finance-training-courses/consulting-case-study-training/consulting-guesstimate-cases/)
 
-## pfin Masters
-* [Charlie Munger Quotes](https://tradingqna.com/t/charlie-mungers-100-quotes/139556)
-* https://www.safalniveshak.com/wp-content/uploads/2012/08/Lesson-on-Elementary-Worldly-Wisdom-Charlie-Munger.pdf
-* [Warren Buffett Letters](https://www.berkshirehathaway.com/letters/letters.html)
-* [Amazon Letters](https://ir.aboutamazon.com/annual-reports-proxies-and-shareholder-letters/default.aspx)
-* Essays of WB
-* Come into trading room
-
-## Zerodha
-* [zerodha varsity](https://zerodha.com/varsity/)
-* https://zerodha.com/varsity/modules/
-* https://zerodha.com/varsity/module/personalfinance/
 
 ## TVM pfin
 * [Fin Formulas index](https://financeformulas.net/index.html)
