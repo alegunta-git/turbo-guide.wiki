@@ -1,51 +1,87 @@
 ## Themes
-* LIG skills : Cooking
-* SDLC - BSA , QA , PM Int 
-* Design - FE , Web , DB , API , Mobile , DSA , Leetcode 150
-* IT Cert - BABOK , ISQA , PMP , Agile , SAFE , AWS  
-* Tools - gpt , JIRA , PV , MS prj , ms ofc , g suite
-* Notes , **Stop DSA UPSC high effort , low ROI** , Daily 1 hr rdg , src : yt pl/ book gd | highlight key pts ,2-3x revision
+* **Stop DSA UPSC high effort ,low ROI** 
+* Daily 1 hr rdg , src : yt pl/ book gd | highlight key pts ,2-3x revision
+* https://github.com/alegunta-git/turbo-guide/blob/master/1%20OKR/Log%20Reading.md
+* LIG skills : cooking , driving 
+* DSA , Leetcode 150
+* G search, gpt prompts , ms ofc , g suite
+* JIRA , PV , MS prj 
+* SDLC - BSA , PM Int , QA
+* Design - FE , Web , DB , API , Mobile , 
+* IT Cert -  PMP , Agile , SAFE , AWS,  BABOK , ISQA ,
 
 
-## Log
+## Sources
+* Prayer books
+* pib Press release , amz press release , WE NP eenadu , etw
+* NP TH headlines , NP underline key pts , yt  analysis , TH Post 
+* R18 ebooks , kindle books 
+* yt videos , github docs , blogs 
 
-### Jan
-* 15 , **yt Self study guy 6 vid**
-* 16 ,  ui patterns 
-* 17 , yt firefox
-* 19 , yt bhanu jira  
-* 21 , yt onsite bsa shorts 2hrs , opera br docs
-* 22 , yt ux sme glean ux 1.5h 
-* 25 , blog test cases , yt github(Npl)
-* 27 , QA gcreddy manl web testing
-* 26 , dont make me think
-* 30 , st sm coding  
+**Text**
+* Basic Sanskrit ,  Meaning Daily Prayer Stotrams
+* 1001 names meaning , Bhagvad Gita
 
+**To Learn**
+* Consultant : Mck Deck , Issue tree
+* PM : WBS  , Finance Modeling
+* PDM : Roadmap
 
-### Feb
-* 2-4 ,  Digital Literacy ,60 vid 
-* 4 , Scrum guide 2020 
-* 5-6 , yt define agile
-* 7-8 , k jira agile sw* 
-* 4 , istqb gen ai , tutortube edge
-* 9-12 , yt tutortube pl tools 
-* 21 , firefox for seniors
-* 24 , yt pradeepa agile po
+**KT**
+* Prcl User guide , videos , Test cases
+* Cx user guide , videos , Form processor docs
+* Prcl PR SME review comments TB GD SP
+
+***
 
 
-## backlog
+
+## bsa
 * yt pradeepa vid 100
-* github docs
 * bk RML Patterns
 * bk Mastering Reqs process
+* 21 , yt onsite bsa shorts 2hrs ,
+* 24 , yt pradeepa agile po
+
+## pm
 * Rita PMP         
 * WBS              
 * estimation       
 * Q 300            
 * PM Q Bank        
+
+## qa
+* 25 , blog test cases , .
+* 27 , QA gcreddy manl web testing
+* 4 , istqb gen ai.
+
+## agile
+* 4 , Scrum guide 2020 
+* 5-6 , yt define agile
+* 7-8 , k jira agile sw* 
+
+## ui
+* 16 ,  ui patterns
+* 22 , yt ux sme glean ux 1.5h 
+* 26 , dont make me think
+* 30 , st sm coding  
+
+## github
+* Yt gih npl , jan 21
+* github docs
+
+## jira
 * yt jira admin 
+* 19 , yt bhanu jira
 
 
+## tools
+* 9-12 , yt tutortube pl tools 
+* 15 , yt self learning 
+* 21 , firefox for seniors
+* 17 , yt firefox
+* 21 ,  opera br docs
+* 2-4 ,  Digital Literacy ,60 vid 
 
 ## yt tutortube
 
@@ -73,28 +109,10 @@
 | Zoom       |        |
 | Slack      |        |
 
-# R18 themes
-## Sources
-* Prayer books
-* pib Press release , amz press release , WE NP eenadu , etw
-* NP TH headlines , NP underline key pts , yt  analysis , TH Post 
-* R18 ebooks , kindle books 
-* yt videos , github docs , blogs 
 
-## Wishlist
-**Text**
-* Basic Sanskrit ,  Meaning Daily Prayer Stotrams
-* 1001 names meaning , Bhagvad Gita
+***
 
-**To Learn**
-* Consultant : Mck Deck , Issue tree
-* PM : WBS  , Finance Modeling
-* PDM : Roadmap
 
-**KT**
-* Prcl User guide , videos , Test cases
-* Cx user guide , videos , Form processor docs
-* Prcl PR SME review comments TB GD SP
 
 ## UPSC
 1. NCERT 6-12 class ( Art & culture , History , Polity , Geography , Economics)
