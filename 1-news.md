@@ -2,15 +2,21 @@
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha
 * https://venkatramacalendar.com/2025-Venkatrama-Calendar.html
 * [Mausam](https://mausam.imd.gov.in)
+
+
+## news
+* https://akashvani.gov.in/radio/live.php
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
 * https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
 * https://www.google.com/finance/?hl=en
-* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
-* Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
 
-gh
+
+
+## github
 * https://github.com/saranshbht/msc-books
 * https://github.com/arkapg211002/System-Design-Preparation
+* https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
+* Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
 
 
 ## PIB Press Release
