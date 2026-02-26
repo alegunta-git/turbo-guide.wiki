@@ -5,6 +5,8 @@ Int prep Handbook
 * [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
 * [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
 * https://github.com/imkgarg/Awesome-Software-Engineering-Interview?tab=readme-ov-file
+* 12+ Github Repositories to Help You Ace Your Job Interview  https://share.google/eYTOGqrjCHegqU7os
+
 
 interview Qs
 * [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
