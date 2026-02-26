@@ -1,7 +1,7 @@
 ## Themes
+* https://github.com/alegunta-git/turbo-guide/blob/master/1%20OKR/Reading%20Log.md
 * **Stop DSA UPSC high effort ,low ROI** 
 * Daily 1 hr rdg , src : yt pl/ book gd | highlight key pts ,2-3x revision
-* https://github.com/alegunta-git/turbo-guide/blob/master/1%20OKR/Log%20Reading.md
 * LIG skills : cooking , driving 
 * DSA , Leetcode 150
 * G search, gpt prompts , ms ofc , g suite
