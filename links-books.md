@@ -1,4 +1,4 @@
-
+## github
 github IMP
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
@@ -46,31 +46,6 @@ Machine Learning
 * https://github.com/binhnguyennus/awesome-scalability?tab=readme-ov-file
 * https://github.com/checkcheckzz/system-design-interview?tab=readme-ov-file
 
-
-Int prep Handbook
-* [Coding Interview University](https://github.com/jwasham/coding-interview-university#the-daily-plan/)
-* [Tech Interview handbook](https://github.com/yangshun/tech-interview-handbook/)
-* [FE Interview handbook](https://www.frontendinterviewhandbook.com/)
-* [PDM Handbook](https://www.rocketblocks.me/guide/pm/product-management-primer.php)
-* https://github.com/imkgarg/Awesome-Software-Engineering-Interview?tab=readme-ov-file
-
-interview Qs
-* [gh JS int](https://github.com/sudheerj/javascript-interview-questions#what-are-classes-in-es6)
-* [gh Android](https://github.com/amitshekhariitbhu/android-interview-questions#core-android)
-* [gh backend](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions#anti-corruption-layer)
-* https://github.com/ryanoasis/dev-interview-study-guide
-
-Dev Qs
-* https://maxnoy.com/interviews.html
-* http://kundansingh.com/interview/
-* https://planetjai.blogspot.com/2012/04/100-interview-questions-for-software.html
-* [50 SD qs](https://dev.to/somadevtoo/top-50-system-design-interview-questions-for-2024-5dbk)
-* [10 sd qs](https://hackernoon.com/top-10-system-design-interview-questions-for-software-engineers-8561290f0444)
-* [45 queries](https://www.viralpatel.net/useful-oracle-queries/)
-* [ora qs](https://bigdataenthusiast.wordpress.com/2017/01/01/latest-oracle-sql-scenario-questions-for-interview/)
-* https://www.quora.com/What-are-the-frequently-asked-basic-and-complex-queries-SQL-during-a-tech-interview
-* https://www.sanfoundry.com/r-programming-questions-answers-overview/
-
 resources
 * https://github.com/moparisthebest
 * https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file
@@ -89,15 +64,6 @@ resources
 * https://github.com/kettanaito/naming-cheatsheet
 * https://github.com/AtsushiSakai/PythonRobotics
 
-
-## wiki
-* https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
-* https://en.wikipedia.org/wiki/Glossary_of_medicine
-* https://en.wikipedia.org/wiki/List_of_data_structures
-* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
-* https://en.wikipedia.org/wiki/States_and_union_territories_of_India
-* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population?wprov=srpw1_0
-* https://en.wikipedia.org/wiki/List_of_countries_by_real_GDP_growth_rate?wprov=srpw1_11
 
 ## book summaries
 * https://thomasjfrank.com/productivity/books/the-para-method-by-tiago-forte-summary-and-book-notes/
@@ -139,3 +105,13 @@ resources
 * https://github.com/rahff/Software_book
 * https://balasahebtarle.wordpress.com/wp-content/uploads/2020/01/machine-learning-algorithms_text-book.pdf
 * [2102.05242] Patterns, predictions, and actions: A story about machine learning https://share.google/hOLJKVhNaAnSX7nbD
+
+
+## wiki
+* https://en.wikipedia.org/wiki/List_of_medical_roots_and_affixes
+* https://en.wikipedia.org/wiki/Glossary_of_medicine
+* https://en.wikipedia.org/wiki/List_of_data_structures
+* https://en.wikipedia.org/wiki/List_of_software_development_philosophies
+* https://en.wikipedia.org/wiki/States_and_union_territories_of_India
+* https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population?wprov=srpw1_0
+* https://en.wikipedia.org/wiki/List_of_countries_by_real_GDP_growth_rate?wprov=srpw1_11
