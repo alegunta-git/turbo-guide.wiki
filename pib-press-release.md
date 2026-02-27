@@ -33,3 +33,12 @@
 ## AMZ 2025
 * https://press.aboutamazon.com/aws/2025/10/aeroporti-di-roma-transforms-passenger-experience-with-ai-virtual-assistant-powered-by-aws-and-storm-reply
 * Aus ai guidelines https://www.industry.gov.au/sites/default/files/2025-12/national-ai-plan.pdf
+
+
+## Google
+* Learn web development  |  web.dev https://share.google/ZAomPGOSh6nUw328F
+* Google shares 40 AI tips from 2025 https://share.google/oMrHgqZ3jc0I2GfyO
+* 60 of Google’s biggest AI announcements and updates in 2025 https://share.google/U5bJhzW0YNauFwKb6
+* https://blog.google/innovation-and-ai/products/google-ai-workplace-examples/
+* https://blog.google/innovation-and-ai/products/google-ai-career-tools/
+* https://www.androidpolice.com/im-using-notebooklm-to-watch-youtube-for-me-and-im-learning-twice-as-much/
