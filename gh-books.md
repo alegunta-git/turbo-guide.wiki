@@ -3,6 +3,8 @@ github IMP
 * [gh starred repo](https://github.com/alegunta-git?tab=stars)***
 * [gh OOAD grokking ooad](https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file)
 * GitHub - microsoft/skills https://share.google/nUoPHJdnRVXtpS2KF
+* https://gist.github.com/mberman84/663a7eba2450afb06d3667b8c284515b
+
 
 sysdesign
 * [gh SD Donne Martin](https://github.com/donnemartin/system-design-primer)
