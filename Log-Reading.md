@@ -2,8 +2,8 @@
 * https://github.com/alegunta-git/turbo-guide/blob/master/1%20OKR/Reading%20Log.md
 * **Stop DSA UPSC high effort ,low ROI** 
 * Daily 1 hr rdg , src : yt pl/ book gd | highlight key pts ,2-3x revision
-* LIG skills : cooking , driving 
-* DSA , Leetcode 150
+* LIG : cooking , driving 
+* DSA : Leetcode 150
 * G search, gpt prompts , ms ofc , g suite
 * JIRA , PV , MS prj 
 * SDLC - BSA , PM Int , QA
