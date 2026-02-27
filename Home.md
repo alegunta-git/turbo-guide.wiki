@@ -33,12 +33,6 @@ Welcome to the turbo-guide wiki!
 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
 
 
-## links
-* https://github.com/alegunta-git/turbo-guide/tree/master/yt
-* https://github.com/alegunta-git/turbo-guide/tree/master/pfin
-* https://github.com/alegunta-git/turbo-guide/tree/master/books
-* https://github.com/alegunta-git/turbo-guide/tree/master/Whitepapers
-* https://github.com/alegunta-git/turbo-guide/tree/master/Qs
-* https://github.com/alegunta-git/turbo-guide/tree/master/Checklist
+
 
 
