@@ -1,21 +1,18 @@
-## Todos
-change this to table format
-Q1
-1. ofc prj - calc anion , egfr *
-1. h trip*
-1. ofc rte refactor
-1. sb gd , gm
-1. sb wiki folders list of todos
-1. sb pfin docs
-1. js prep wrk
-1. g2k gpt gemini
-1. revise pm 
-
-
-## wiki 
-* upsc notes
-* design mv links
-* mv prd hacks
+## Q1 Todos
+| Task                    | Status  | Comments                     |
+|-------------------------|---------|------------------------------|
+| sb pfin docs            |         |                              |
+| sb gd                   | ongoing | org usage                    |
+| sb gm                   |         | delete old emails            |
+| sb wiki                 | ongoing | find btr IA                  |
+| h trip                  | done    | tvl                          |
+| rdg 2026                | ongoing |                              |
+| g2k gemini gpt          | wip     | list topics , be more ho     |
+| rvw etw qa              |         |                              |
+| rvsn pm agile SM q bank |         |                              |
+| js prep work            |         |                              |
+| c anion , egfr          | done    | fup                          |
+| td release              |         | cleanup , planner ,templates |
 
 
 ## Health Insurance Renewal
