@@ -12,17 +12,17 @@ Q1
 1. revise pm 
 
 
-## Wiki tasks
-* sb tasks 
-* add cse text bks
-
-
 ## Tasks
 * we expense
 * prayer schedule
 * Wheat flour
 * by wlt
 * by jnym , tips
+
+
+## Health Insurance Renewal
+* call rep
+* ask options , amt 
 
 
 ## Ideas
@@ -45,9 +45,7 @@ Q1
 * br2 bks files
 
 
-## Health Insurance Renewal
-* call rep
-* ask options , amt 
+
 
 
 
