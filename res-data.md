@@ -2,7 +2,6 @@
 This is where AI shines. Unstructured data includes text (news stories, analyst reports), audio (earnings call recordings), video (CEO interviews), and online chatter (tweets, Reddit posts). 
 
 
-
 **Most searched things google**
 * Google
 * Youtube
@@ -48,8 +47,6 @@ This is where AI shines. Unstructured data includes text (news stories, analyst 
 * American airlines 
 * Bank of America 
 * Etsy
-
-
 * Netflix
 * Amazon prime
 * 123movies
