@@ -1,5 +1,5 @@
 ## Todos
-
+change this to table format
 Q1
 1. ofc prj - calc anion , egfr *
 1. h trip*
@@ -12,12 +12,10 @@ Q1
 1. revise pm 
 
 
-## Tasks
-* we expense
-* prayer schedule
-* Wheat flour
-* by wlt
-* by jnym , tips
+## wiki 
+* upsc notes
+* design mv links
+* mv prd hacks
 
 
 ## Health Insurance Renewal
@@ -25,7 +23,17 @@ Q1
 * ask options , amt 
 
 
-## Ideas
+## Tasks
+* we expense
+* prayer schedule
+* Wheat flour
+* by wlt
+* by jnym , tips
+* sb fin docs
+* sb dr files
+* co ornmt
+* clothes
+* br2 bks files
 * watch sonyliv serials
 * notes upsc bk kindle
 * Download upsc topper notes ( id 20)
@@ -34,19 +42,6 @@ Q1
 * review fin checklist  1p  refer to etw clippings
 * Q1 2026 Org fin papers, refer checklist
 * Gain fin freedom case study
-
-
-
-## home
-* sb fin docs
-* sb dr files
-* co ornmt
-* clothes
-* br2 bks files
-
-
-
-
 
 
 ## Finance
