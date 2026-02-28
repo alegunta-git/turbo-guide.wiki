@@ -1,3 +1,6 @@
+## People
+* https://en.wikipedia.org/wiki/Janaki_Ammal
+
 ## PIB 2026
 * CERT https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217537&reg=3&lang=1
 * ODOP https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217539&reg=3&lang=1
