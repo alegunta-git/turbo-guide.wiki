@@ -9,6 +9,7 @@ g
 * https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
 * https://github.com/saranshbht/msc-books
 * https://github.com/arkapg211002/System-Design-Preparation
+* https://leetcode.com/studyplan/top-interview-150/
 
 
 
@@ -17,6 +18,7 @@ g
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Google Blogs : https://blog.google/intl/en-in/
+* https://thebetterindia.com/
 
 ## The Hindu editorial analysis
 * vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
