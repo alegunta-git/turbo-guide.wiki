@@ -12,8 +12,17 @@
 * https://projectbliss.net/project-manager-behavioral-interview-questions/
 * [www.va.gov/pbi/questions.asp](http://www.va.gov/pbi/questions.asp)
 
+**iit prep links**
+* https://www.scribd.com/document/318490609/Micro-Schedule
+* https://mystudycart.com/best-books-for-iit-jee-preparation
+* https://www.jagranjosh.com/articles/jee-advanced-physics-formula-sheet-pdf-1747221995-1
+* https://www.vidyalankar.org/iitjee/recommended-books
+* https://www.susanrigetti.com/physics
+* Math notes https://drive.google.com/drive/folders/1DxhP6ZpFr9H_2797Tb2pcXiaoz7WdBQh
+
 
 **yt pm**
+* https://github.com/VGraupera/manager-resources
 * [yt PM videos pl](https://www.youtube.com/playlist?list=PLF1064CD7B0A98261)
 * [yt pm qs](https://www.youtube.com/watch?v=HQu1FTbl6tQ&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=1&pp=gAQBiAQB)
 * [yt pm i tips](https://www.youtube.com/watch?v=qvHUfoiaZws&list=PLmMyXRtEtJEZUAhYNKCpOBP5tlEP7Ky9h&index=2&pp=gAQBiAQB)
