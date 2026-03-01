@@ -1,5 +1,2 @@
-
-upsc notes
-sb 200 pages , cp 1 liners.
-add to upsc challenges page.
-
+no tasks 
+enjoy ....
