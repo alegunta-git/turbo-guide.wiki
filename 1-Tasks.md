@@ -1,24 +1,6 @@
-## Q1 Todos
-| Task                    | Status  | Comments                     |
-|-------------------------|---------|------------------------------|
-| sb pfin docs            |         |                              |
-| sb gd                   | ongoing | org usage                    |
-| sb gm                   |         | delete old emails            |
-| sb wiki                 | ongoing | find btr IA                  |
-| h trip                  | done    | tvl                          |
-| rdg 2026                | ongoing |                              |
-| g2k gemini gpt          | wip     | list topics , be more ho     |
-| rvw etw qa              |         |                              |
-| rvsn pm agile SM q bank |         |                              |
-| js prep work            |         |                              |
-| c anion , egfr          | done    | fup                          |
-| td release              |         | cleanup , planner ,templates |
-
-
 ## Health Insurance Renewal
 * call rep
 * ask options , amt 
-
 
 ## Tasks
 * we expense
@@ -97,3 +79,38 @@ Project JS prep
 * Yt agile qs
 * Yt bsa
 * Q bsa 
+
+
+## Q1 Prj
+js
+| Task                    | Status  | Comments                     |
+|-------------------------|---------|------------------------------|
+| js prep work            |         |                              |
+
+ofc
+| Task                    | Status  | Comments                     |
+|-------------------------|---------|------------------------------|
+| c anion , egfr          | done    | fup                          |
+| td release              |         | cleanup , planner ,templates |
+
+tvl
+| Task                    | Status  | Comments                     |
+|-------------------------|---------|------------------------------|
+| h trip                  | done    | tvl                          |
+
+reading
+| Task                    | Status  | Comments                     |
+|-------------------------|---------|------------------------------|
+| rvw etw qa              |         |                              |
+| g2k gemini gpt          | wip     | list topics , be more ho     |
+| rdg 2026                | ongoing |                              |
+| rvsn pm agile SM q bank |         |                              |
+
+scrub
+| Task                    | Status  | Comments                     |
+|-------------------------|---------|------------------------------|
+| sb pfin docs            |         |                              |
+| sb gm                   |         | delete old emails            |
+| sb gd                   | ongoing | org usage                    |
+| sb wiki                 | ongoing | find btr IA                  |
+
