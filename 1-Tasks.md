@@ -14,7 +14,6 @@
 * clothes
 * br2 bks files
 * watch sonyliv serials
-* notes upsc bk kindle
 * Download upsc topper notes ( id 20)
 * Check and scrub g drive finance tasks 
 * Convert old paper CL to neat format 
@@ -80,37 +79,25 @@ Project JS prep
 * Yt bsa
 * Q bsa 
 
+## js
+* Cv , li 
+* Rvw qs
 
-## Q1 Prj
-js
-| Task                    | Status  | Comments                     |
-|-------------------------|---------|------------------------------|
-| js prep work            |         |                              |
+## work
+* C anion , egfr 
+* Td rel
 
-ofc
-| Task                    | Status  | Comments                     |
-|-------------------------|---------|------------------------------|
-| c anion , egfr          | done    | fup                          |
-| td release              |         | cleanup , planner ,templates |
 
-tvl
-| Task                    | Status  | Comments                     |
-|-------------------------|---------|------------------------------|
-| h trip                  | done    | tvl                          |
+## reading
+* Etw qa
+* Gpt
+* Qbank pm agile
 
-reading
-| Task                    | Status  | Comments                     |
-|-------------------------|---------|------------------------------|
-| rvw etw qa              |         |                              |
-| g2k gemini gpt          | wip     | list topics , be more ho     |
-| rdg 2026                | ongoing |                              |
-| rvsn pm agile SM q bank |         |                              |
+## scrub 
+* Pfin docs
+* Gm 
+* Gd
+* Wiki
 
-scrub
-| Task                    | Status  | Comments                     |
-|-------------------------|---------|------------------------------|
-| sb pfin docs            |         |                              |
-| sb gm                   |         | delete old emails            |
-| sb gd                   | ongoing | org usage                    |
-| sb wiki                 | ongoing | find btr IA                  |
+
 
