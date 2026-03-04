@@ -1,6 +1,3 @@
-## Health Insurance Renewal
-* call rep
-* ask options , amt 
 
 ## Tasks
 * we expense
@@ -20,17 +17,6 @@
 * review fin checklist  1p  refer to etw clippings
 * Q1 2026 Org fin papers, refer checklist
 * Gain fin freedom case study
-
-
-## Finance
-* meals card : enable txn how ? , chk dmart 
-* Wa tenant rent 
-* ppf amt pmt : pwd , amt 
-* wh is inv tracker
-* bbmp Kht correction vst aro (hrmv) , chng
-* ofc h insurance Check docs , print 
-* ofc ppf  uan , amt , passbook , nomination
-* SM Ask 8k adv , 6k given for Dec and Jan 
 
 ## scrub 
 * Pfin docs
