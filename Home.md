@@ -1,11 +1,15 @@
 Welcome to the turbo-guide wiki!
 
-gn
+g
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
 * https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
 * https://www.google.com/finance/?hl=en
 * https://www.google.com/advanced_search (iphone 15 Site: https://www.theverge.com )
 
+gh
+* https://github.com/saranshbht/msc-books
+* https://github.com/arkapg211002/System-Design-Preparation
+* https://leetcode.com/studyplan/top-interview-150/
 
 ## Press Release
 * https://akashvani.gov.in/radio/live.php
