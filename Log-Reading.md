@@ -1,3 +1,9 @@
+## ETW
+* rvw qs
+* snippets 
+* tips read it - note action items
+
+
 ## BSA
 * yt pradeepa vid 100
 * bk RML Patterns
