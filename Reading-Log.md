@@ -11,7 +11,9 @@
 
 
 ## Blogs
-* philippe
+* https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#working-backwards
+* https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#philippe-sw-blogs
+* https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#amazon-blog
 
 
 ## ETW
