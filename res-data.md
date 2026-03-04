@@ -1,6 +1,19 @@
 **Unstructured Data** 
 This is where AI shines. Unstructured data includes text (news stories, analyst reports), audio (earnings call recordings), video (CEO interviews), and online chatter (tweets, Reddit posts). 
 
+| Rank | Website       | Visits (Jan 2026) | Avg Time per Visit |
+|------|---------------|-------------------|--------------------|
+| 1    | Google.com    | 94.8B             | 22m 07s            |
+| 2    | YouTube.com   | 49.7B             | 38m 17s            |
+| 3    | Facebook.com  | 9.5B              | 23m 23s            |
+| 4    | Instagram.com | 6.1B              | 18m 33s            |
+| 5    | ChatGPT.com   | 5.5B              | 18m 13s            |
+| 6    | Reddit.com    | 5.1B              | 19m 17s            |
+| 7    | Wikipedia.org | 4.3B              | 14m 54s            |
+| 8    | Yahoo.com     | 2.3B              | 04m 32s            |
+| 9    | X.com         | 3.8B              | 23m 03s            |
+| 10   | WhatsApp.com  | 2.7B              | 38m 21s            |
+
 Hiring Process
 - Job Description
 - Résumé Review
