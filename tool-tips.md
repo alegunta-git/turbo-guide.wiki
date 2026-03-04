@@ -150,6 +150,21 @@ misc
 * Searching for Videos
 * Searching for You!
 
+**upsc exam prep g search commands**
+* gst upsc
+* gst wiki 
+* pt 365
+* padma award winners 2025 
+* geography previous years upsc prelims questions topic wise 
+* upsc prelims history topic wise questions
+* financial intelligence unit upsc
+* upsc previous years toppers answer booklet download
+* upsc monthly current affairs pdf
+* upsc mains gs2 ngo
+* child marriage amendment bill 2021 prs india
+* recent government policies
+* women reservation bill prs india
+
 
 ## Book Search cmds
 * book summary good to great
