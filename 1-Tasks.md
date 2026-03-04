@@ -32,11 +32,6 @@
 * ofc ppf  uan , amt , passbook , nomination
 * SM Ask 8k adv , 6k given for Dec and Jan 
 
-## reading
-* Etw qa
-* Gpt
-* Qbank pm agile
-
 ## scrub 
 * Pfin docs
 * Gm 
