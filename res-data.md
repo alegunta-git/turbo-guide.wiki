@@ -132,6 +132,18 @@ Hiring Process
 * Mcdonalds 
 * Speed test
 
+| Category                     | Applications                                                                                        |
+|------------------------------|-----------------------------------------------------------------------------------------------------|
+| Search & Information         | Google, Duckduckgo, G scholar, Weather, Wikipedia                                                   |
+| Communication & Social Media | Gmail, WhatsApp web, Facebook, Instagram login, Tik tok, Twitter, Reddit, Pinterest, Linkedin       |
+| Streaming & Entertainment    | Youtube, Netflix, Amazon prime, Spotify, Cricbuzz, What to watch, 123movies, Ibomma, Movierulz      |
+| E-Commerce & Retail          | Amazon, Ebay, Flipkart, Walmart, Target, Costco, Best buy, Etsy, Ikea, Home depot, Lowes, Walgreens |
+| Productivity, Utilities & AI | Chatgpt, Gemini, G docs, Translate, Canva, Calculator, Math solver, Speed test, Turbotax, Indeed    |
+| Travel & Navigation          | G maps, Maps, G flights, American airlines, Hotels                                                  |
+| Finance & Real Estate        | Bank of America, Wells fargo, Capitalone, Zillow                                                    |
+| News, Food & Lifestyle       | Bbc news, News, Mcdonalds, Food near me, Restaurants near me, Gumbo, How to tie a tie               |
+
+
 **YT Topics**
 * Beauty ,  Fashion & Style Tips  ,  Financial independence
 * Fitness Tips ,  H2 create Videos ,  Kitchen Hacks  ,  Life Hacks 
