@@ -1,5 +1,19 @@
 “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
 
+
+## YT 
+* bsa 
+* t tube pending stuff
+
+## Kindle
+* misc bk
+* q bank
+
+
+## Blogs
+* philippe
+
+
 ## ETW
 * rvw qs
 * snippets 
