@@ -1,3 +1,3 @@
-* refactor the reading stuff
+* mv tasks to code
+* co code folders
 * gd sb ;inks
-* mk links folder for temp items
