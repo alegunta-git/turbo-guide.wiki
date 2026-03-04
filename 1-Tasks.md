@@ -32,62 +32,6 @@
 * ofc ppf  uan , amt , passbook , nomination
 * SM Ask 8k adv , 6k given for Dec and Jan 
 
-
-## H
-**Doc endo Due Feb 14** 
-* Ofc h checkup 
-* Vst site
-* Get report
-* Call doc
-* Vst clinic
-
-**doc Dentist fup , due 1 yr** 
-* fup crown , 
-* implant
-
-## wrk
-* add 90d okr
-* photos TP C AI res tracker , inv
-* pht api docs 1 2 3
-* pht Estimation SheetP
-* sb onedrive
-* sb local files
-* cleanup onenote
-* sb images
-* sal docs
-* it returns
-
-
-
-## Projects
-buy 5g ph
-* ask ai cb 5g
-* bak wa img sms 
-* battery reset
-* buy new phone
-* add card , install apps
-* a 17 5g series 21k+ , realme P4 Pro 5G https://share.google/jIL3k4FPQZ090A0nW"
-
-
-Project JS prep 
-* gs template docs
-* Update cv, li
-* rd gh Int handbook
-* pmp exam q bank 
-* Yt pm qs
-* Yt agile qs
-* Yt bsa
-* Q bsa 
-
-## js
-* Cv , li 
-* Rvw qs
-
-## work
-* C anion , egfr 
-* Td rel
-
-
 ## reading
 * Etw qa
 * Gpt
