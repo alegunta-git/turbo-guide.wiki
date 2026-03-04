@@ -9,9 +9,11 @@
 * filetype ft:xls checkbook , ft:pdf search cheat sheet
 * learn 101 blog titles , id the top 30 content types
 * gk hindi text https://youtu.be/5DmTR1SCGgc?si=lzo0cN_QAgW1TzRq
+* Chrome split pdf https://youtu.be/W0NlXkUMhS0?si=u8GWd-lkLwbBaKfz
 
 ## Browser
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+* Amazing PDF Tools in Edge Browser https://youtu.be/2nXAiJ1U4cY?si=dcvKa1SfsomS-1v2
 * add tab ff https://www.youtube.com/watch?v=MlNbnsvxygQ&list=WL&index=4&pp=gAQBiAQBsAgC
 * Chrome Split view  https://www.youtube.com/watch?v=EgiChXnQZM4&list=WL&index=5&pp=gAQBiAQBsAgC
 * get started firefox : https://youtu.be/HlHwB7KOTOc?si=NLv91yMwpX7TDoOo
@@ -62,6 +64,13 @@
 * [gdorks](https://exposingtheinvisible.org/en/guides/google-dorking/)
 * [g search reunion](https://youtu.be/gHGDN9*oFJE?si=Ddl0Rez84DM5OYNc)
 * filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
+
+misc
+* Host site github https://youtube.com/shorts/TCYT1sI5IqM?si=oYclbZU411Rs8fMQ
+* I turned my scattered notes into a searchable knowledge base https://share.google/zGpbvzqxrgYci04vP
+* https://getgumbo.com/emergency-department-staff-burnout/
+* Voice to Text with Al - Live Demonstration https://www.youtube.com/live/SFWb7wjavSA?si=D03fqfdssO
+
 
 **Searching Beyond Googling**
 * Searching for Books
