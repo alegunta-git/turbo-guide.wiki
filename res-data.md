@@ -212,5 +212,28 @@ Hiring Process
 1. Samsung Calendar
 1. Samsung Notes
 
+**Global Startup ecosystem**
+| Ranking | Country     | Score |
+|---------|-------------|-------|
+| 1       | U.S.        | 254.1 |
+| 2       | UK          | 70.7  |
+| 3       | Israel      | 62.2  |
+| 4       | Singapore   | 54.7  |
+| 5       | Canada      | 45.4  |
+| 6       | Sweden      | 35.3  |
+| 7       | Germany     | 33.2  |
+| 8       | France      | 32.4  |
+| 9       | Switzerland | 31.7  |
+| 10      | Netherlands | 30.9  |
+| 11      | Estonia     | 30.7  |
+| 12      | Australia   | 28.8  |
+| 13      | China       | 26.9  |
+| 14      | Spain       | 23.2  |
+| 15      | Finland     | 22.9  |
+| 16      | Ireland     | 21.2  |
+| 17      | Denmark     | 20.8  |
+| 18      | Japan       | 18.1  |
+| 19      | Lithuania   | 17.5  |
+| 20      | South Korea | 16.6  |
 
 
