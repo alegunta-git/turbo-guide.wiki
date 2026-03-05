@@ -137,6 +137,8 @@ misc
 * I turned my scattered notes into a searchable knowledge base https://share.google/zGpbvzqxrgYci04vP
 * https://getgumbo.com/emergency-department-staff-burnout/
 * Voice to Text with Al - Live Demonstration https://www.youtube.com/live/SFWb7wjavSA?si=D03fqfdssO
+* pdf to md https://youtu.be/h8TK4g4ugtc?si=MTivic4W0vrQv1Ld
+* w python https://youtu.be/8mN16cORwkc?si=4kcej0-pdiJuunsF
 
 
 **Searching Beyond Googling**
