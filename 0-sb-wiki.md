@@ -1,2 +1,4 @@
-* co code folders
-* gd sb ;inks
+rdg topics
+sb wiki pages
+qa list 
+bsa list
