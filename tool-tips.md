@@ -139,6 +139,12 @@ misc
 * Voice to Text with Al - Live Demonstration https://www.youtube.com/live/SFWb7wjavSA?si=D03fqfdssO
 * pdf to md https://youtu.be/h8TK4g4ugtc?si=MTivic4W0vrQv1Ld
 * w python https://youtu.be/8mN16cORwkc?si=4kcej0-pdiJuunsF
+* There's a very practical reason to have 2 Kindles https://www.pocket-lint.com/why-i-use-two-kindle-e-readers/
+* I used Gemini to automate Google Keep and Google Tasks, and it's been a game-changer https://share.google/myl1BWKeGWRSvdBf0
+* https://www.androidauthority.com/gemini-tips-and-tricks-android-3644941/
+* https://canro91.github.io/2024/11/29/ReadingMore/
+
+
 
 
 **Searching Beyond Googling**
