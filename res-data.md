@@ -81,40 +81,18 @@ Hiring Process
 * Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy
 
 **Top 35 apps Daily Active Users in India , [indiadispatch.com/s/charted](http://indiadispatch.com/s/charted)**
-1. WhatsApp Messenger
-1. Google
-1. YouTube
-1. Google Chrome
-1. Instagram
-1. Facebook
-1. Truecaller
-1. Google Messages
-1. Gmail
-1. Snapchat
-1. PhonePe
-1. Samsung One UI Home
-1. Google Maps
-1. Samsung Gallery
-1. Telegram
-1. Clock
-1. Google Pay
-1. Hotstar
-1. ChatGPT
-1. WhatsApp Business
-1. Flipkart
-1. Google Calendar
-1. Meesho
-1. Amazon Shopping
-1. Digital Wellbeing
-1. Samsung Calculator
-1. Google Photos
-1. spotify
-1. POCO Launcher
-1. Google Messenger
-1. Samsung Internet
-1. Paytm
-1. Samsung Calendar
-1. Samsung Notes
+1. WhatsApp Messenger , WhatsApp Business
+1. Instagram , Facebook , Snapchat
+1. YouTube , Hotstar , Spotify
+1. Google , Chrome , ChatGPT
+1. Messages , Gmail
+1. PhonePe , Paytm , Google Pay
+1. Google Maps , Calendar , Photos
+1. Telegram , Google Messenger , Digital Wellbeing
+1. Clock , Truecaller , POCO Launcher
+1. Flipkart , Meesho ,  Amazon Shopping
+1. Samsung One UI Home , Gallery
+1. Samsung Calculator , Internet , Calendar , Notes
 
 **tables**
 | Rank | Website       | Visits (Jan 2026) | Avg Time per Visit |
