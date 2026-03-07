@@ -3,34 +3,39 @@
 ## src
 * A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs
 
-## LIG
-* **cooking**
-* **driving**
-* S Kannada
-
 ## Blogs
 * https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#working-backwards
 * https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#philippe-sw-blogs
 * https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#amazon-blog
 
-## Tools
-* **ms ofc**
-* **g suite**
-* **PV**
-* **MS prj**
-* github docs
-* _Yt gih npl_
+## LIG
+* **cooking**
+* **driving**
+* S Kannada
+
+## ETW
+* rvw qs
+* snippets 
+* tips read it - note action items
+
+## github
+- [x] Yt gih npl
+- [ ] github docs
+
+## gpt
 * yt gpt 
 * gpt prompts
+
+## g search
 * dan 3 pdf's
 * g adv usage 
 
 ## BSA
-* yt pradeepa vid 100
-* bk RML Patterns
-* bk Mastering Reqs process
-* _yt onsite bsa shorts 2hrs_
-* _yt pradeepa agile po_
+- [x] yt onsite bsa shorts 2hrs
+- [x] yt pradeepa agile po
+- [ ] yt pradeepa vid 100 (R1 ai , R2 rvw)
+- [ ] bk RML Patterns
+- [ ] bk Mastering Reqs process
 
 ## Int PM
 * Q 300            
@@ -39,34 +44,36 @@
 * WBS              
 * estimation       
 
-## ETW
-* rvw qs
-* snippets 
-* tips read it - note action items
-
 ## Agile
-* _Scrum guide 2020_ 
-* _yt define agile_
-* _k jira agile sw* _
-* _yt bhanu jira_
-* yt jira admin 
+- [x]  Scrum guide 2020 
+- [x]  yt define agile
+- [x]  k jira agile sw 
+- [x]  yt bhanu jira
+- [ ]  yt jira admin 
 
 ## QA 
 * _blog test cases_
 * _QA gcreddy manl web testing_
 * _istqb gen ai_.
 
+## FE
+* _ ui patterns_
+* _yt ux sme glean ux 1.5h_
+* _dont make me think_
+* _st sm coding_
+
 ## Design
 * **Leetcode 150**
-* **FE**
-* ui patterns
-* yt ux sme glean ux 1.5h 
-* dont make me think
-* st sm coding  
 * **Web**
 * **DB**
 * **API**
 * **Mobile**
+
+## Tools
+* **ms ofc**
+* **g suite**
+* **PV**
+* **MS prj**
 
 
 ## IT Cert
@@ -90,25 +97,24 @@
 * _50 tools writer_
 
 ## yt tutortube
-* Gemini
-* Copilot
-* Youtube
-* Evernote
-* Zoom
-* Slack
-* Whiteboard
-* _Chatgpt_
-* _Windows 10_
-* _Notepad_
-* _Ms paint_
-* _Ms project_
-* _Ms Teams_
-* _Ms onenote_
-* _Ms planner_
-* _Edge_
-* _Chrome_
-* _G drive_
-* _G keep_
-* _Calendar_
-* _Snagit_
-
+- [x] Chatgpt
+- [x] Windows 10
+- [x] Notepad
+- [x] Ms paint
+- [x] Ms project
+- [x] Ms Teams
+- [x] Ms onenote
+- [x] Ms planner
+- [x] Edge
+- [x] Chrome
+- [x] G drive
+- [x] G keep
+- [x] Calendar
+- [x] Snagit
+- [ ] Gemini
+- [ ] Copilot
+- [ ] Youtube
+- [ ] Evernote
+- [ ] Zoom
+- [ ] Slack
+- [ ] Whiteboard
