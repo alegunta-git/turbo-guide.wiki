@@ -21,6 +21,7 @@
 
 ## gpt 
 * copilot basics https://youtu.be/5niZpsVPlC4?si=MLNxmzhDY4gF5-YA
+* meta ai https://youtu.be/z1cfdUEcK5I?si=2T4HWd1c0nXkhp1y
 
 ## windows search
 * win navigation : https://www.youtube.com/watch?v=Ot8KYCrX4hI&list=WL&index=8
