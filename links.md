@@ -1,3 +1,13 @@
+## CO
+* https://github.com/saranshbht/msc-books
+* https://github.com/arkapg211002/System-Design-Preparation
+* https://leetcode.com/studyplan/top-interview-150/
+* [Mausam](https://mausam.imd.gov.in)
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha
+* https://venkatramacalendar.com/2025-Venkatrama-Calendar.html
+* Jagoinvestor Wealth Club Budget Sheet  https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-
+
+
 ## Google
 * https://images.google.com/
 * https://www.google.co.in/maps ( G Maps : travel , buildings , floor plans)
