@@ -11,6 +11,11 @@ Tools
 * Create a project plan for launching an online course
 * Create a to-do list for launching a new website
 
+## meta ai
+* meaning dejavu , prepare email for 2 days leave , summarize <link>
+* essay about aug 15 in india , write poem butterfly , prepare story abt dog and ant 
+* how many km from a2b , suggest outfit for bday party 
+
 
 ## GPT library
 * “Summarize the trends in this customer satisfaction data,” or 
