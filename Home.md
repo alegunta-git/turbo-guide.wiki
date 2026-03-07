@@ -42,6 +42,8 @@ gh
 * https://venkatramacalendar.com/2025-Venkatrama-Calendar.html
 * [Mausam](https://mausam.imd.gov.in)
 
+Misc
+* a 17 5g series 21k+ , realme P4 Pro 5G https://share.google/jIL3k4FPQZ090A0nW"
 
 
 
