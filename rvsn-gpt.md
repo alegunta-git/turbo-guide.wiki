@@ -4,6 +4,15 @@ Tools
 * copilot 
 * claude
 * comet browser
+
+
+## Long Queries
+
+
+
+
+
+
   
 ## Notion AI
 * Create a business plan for a subscription-based AI tutoring platform.
