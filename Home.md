@@ -4,6 +4,7 @@ g
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
 * https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
 * https://www.google.com/finance/?hl=en
+* https://www.google.com/advanced_search (iphone 15 Site: verge.com)
 
 Radio
 * https://akashvani.gov.in/radio/live.php
