@@ -177,6 +177,16 @@
 * Glassdoor Qs PM
 * 300 qs
 
+**r7 database**
+* DB Models
+* API Design
+* Mobile Patterns
+* IA examples
+* Web Design
+* Design Interface
+* UI Patterns
+
+
 
 ## BSA Business Analyst 
 
@@ -192,6 +202,63 @@
 * Test Cases ( Functional/Negative/Regression )
 * Test Automation : Selenium , Playwright 
 * API Testing : SOAP / Postman / DB Testing / Mobile / Security Testing
+
+
+**BSA topics**
+* yt bsa
+* tell stories
+* Test cases
+* RML patterns
+* user stories m goat
+* use case alistair
+
+**BSA Qs**
+- Explain SOW , BRD , JAD , Prototyping /Traceability/Change Management 
+- Change Req , Handle CR , Process modeling 
+- Use case framework , Explain Use cases , User stories , How capture functional reqs , 
+- Test Planning/Test Creation / test execution
+  
+**RML Patterns**
+* Objectives : Business Objectives , Objective Chain , KPI , Feature Tree , Reqs Mapping Matrix 
+* People : Org Chart , Process Flow  , Use Case , Roles & Permission 
+* Systems : Ecosystem , System Flow  , UI Flow , Display-Action-Response , Decision Table , Decision Tree , System Interface
+* Data : Business Data , Data Flow , Data Dictionary , State Table , State Diagram  , Report table
+
+**22 Visual models BSA**
+* Activity Diagram , Business Domain Model , Scope Model 
+* Data Flow , Data model ,Use Case , UI Wireframe
+* Stakeholder Map , SWOT Analysis 
+* System Architecture , System Context 
+* Evaluation Criteria , Competitive Comparison Matrix
+* Feature Brainstorming Mind Map , Feature Matrix
+* Feature Prioritization and Stakeholder Matrix , Feature Road map 
+* Process Flow ,  Process Improvement Progress Report 
+* Navigation Map , Org Chart , Performance Report 
+
+**IT Product Domain**
+* AWS
+* Generative AI
+* Machine learning
+* Data Science
+* IR
+* NLP
+* Big Data
+* Computer Vision
+
+**IT Service Domain**
+* BFSI(Banking/Financial Svc,Insurance)
+* Fintech 
+* Healthcare 
+* Telecom
+* Manufacturing
+* FMCG , Supply Chain , Retail 
+* Travel 
+* Entertainment , media
+* Automotive , Energy , Oil and Gas
+* Education 
+* Consumer Govt
+
+
 
 
 ## Agile
