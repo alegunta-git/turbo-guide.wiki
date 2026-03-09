@@ -1,12 +1,28 @@
 Notes
+* **Stop DSA UPSC high effort ,low ROI** 
+* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision
 * src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs
 * “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
 
+**Themes**
+| Theme        | Topics                                 |
+|--------------|----------------------------------------|
+| LIG          | cooking, driving                       |
+| DSA          | Leetcode 150                           |
+| Tools        | G search, gpt prompts, ms ofc, g suite |
+| PM Tools     | JIRA, PV, MS prj                       |
+| Devops tools | github, jenkins                        |
+| SDLC         | BSA, PM Int, QA                        |
+| Design       | FE, Web, DB, API, Mobile               |
+| IT Cert      | PMP, Agile, SAFE, AWS, BABOK, ISQA     |
 
 ## In Progress
+
 **github**
 - _Yt gih npl_
 - github docs
+- yt jira admin 
+
 
 **gpt**
 * _yt gpt_ 
@@ -16,24 +32,6 @@ Notes
 * dan 3 pdf's
 * g adv usage 
 
-## BSA
-- [x] yt onsite bsa shorts 2hrs
-- [x] yt pradeepa agile po
-- [ ] yt pradeepa vid 100 (R1 ai , R2 rvw)
-- [ ] bk RML Patterns
-- [ ] bk Mastering Reqs process
-
-
-## Agile
-- [x]  Scrum guide 2020 
-- [x]  yt define agile
-- [x]  k jira agile sw 
-- [x]  yt bhanu jira
-- [ ]  yt jira admin 
-
-
-
-
 yt tutortube
 - [ ] Gemini
 - [ ] Copilot
@@ -42,6 +40,12 @@ yt tutortube
 - [ ] Zoom
 - [ ] Slack
 - [ ] Whiteboard
+
+**BSA**
+- [ ] yt pradeepa vid 100 (R1 ai , R2 rvw)
+- [ ] bk RML Patterns
+
+
 
 
 ## Done
@@ -61,7 +65,7 @@ yt tutortube
 - [x] Calendar
 - [x] Snagit
 
-**misc**
+**Misc**
 * _yt tutortube pl tools_
 * _yt self learning_
 * _firefox for seniors_
@@ -72,16 +76,30 @@ yt tutortube
 * _working backwards_
 * _50 tools writer_
 
-**QA** 
+
+
+**SDLC** 
 * blog test cases
 * QA gcreddy manl web testing
 * istqb gen ai
+* yt onsite bsa shorts 2hrs
+* yt pradeepa agile po
+* bk Mastering Reqs process
+* Reqs process RUP
 
-**FE**
+**Design**
 * ui patterns
 * yt ux sme glean ux 1.5h
 * dont make me think
 * st sm coding
+
+**Agile**
+Scrum guide 2020 
+yt define agile
+k jira agile sw 
+yt bhanu jira
+
+
 
 ## To be done
 
@@ -106,6 +124,7 @@ ETW
 Blogs
 * https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#working-backwards
 * https://github.com/alegunta-git/turbo-guide/blob/master/books/blogs.md#philippe-sw-blogs
+
 Design
 * **Leetcode 150**
 * **Web**
@@ -130,18 +149,6 @@ IT Cert
 * **AWS**
 
 
-Notes
-* **Stop DSA UPSC high effort ,low ROI** 
-* Daily 1 hr rdg , src : yt pl/ book gd 
-* highlight key pts ,2-3x revision
-* LIG : cooking , driving 
-* DSA : Leetcode 150
-* Tools : G search, gpt prompts , ms ofc , g suite
-* PM Tools : JIRA , PV , MS prj 
-* Devops tools : github , jenkins
-* SDLC : BSA , PM Int , QA
-* Design : FE , Web , DB , API , Mobile , 
-* IT Cert : PMP , Agile , SAFE , AWS,  BABOK , ISQA ,
 
 
 
