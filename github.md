@@ -80,6 +80,18 @@ resources
 * https://en.wikipedia.org/wiki/States_and_union_territories_of_India
 * https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population?wprov=srpw1_0
 * https://en.wikipedia.org/wiki/List_of_countries_by_real_GDP_growth_rate?wprov=srpw1_11
+* https://en.wikipedia.org/wiki/Indian_cuisine
+* https://en.wikipedia.org/wiki/List_of_Indian_dishes
+* https://en.wikipedia.org/wiki/List_of_snack_foods_from_the_Indian_subcontinent
+* https://en.wikipedia.org/wiki/List_of_Indian_soups_and_stews
+* https://en.wikipedia.org/wiki/Indian_bread
+* https://en.wikipedia.org/wiki/Lists_of_prepared_foods
+* https://en.wikipedia.org/wiki/List_of_Indian_drinks
+* https://en.wikipedia.org/wiki/List_of_Indian_pickles
+* https://en.wikipedia.org/wiki/List_of_Indian_sweets_and_desserts
+* https://en.wikipedia.org/wiki/Lists_of_food_and_beverage_topics
+* https://en.wikipedia.org/wiki/Lists_of_foods
+* https://veenasvegnation.com/recipe/how-to-cook-south-indian-meals-in-just-under-35-minutes/
 
 
 ## Suggested reading
