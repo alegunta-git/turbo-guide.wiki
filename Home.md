@@ -32,99 +32,49 @@ Welcome to the turbo-guide wiki!
 
 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
 
-
-## Daily 
-| Puja                  | Exercise                           | Others   |
-|-----------------------|------------------------------------|----------|
-| Listen Suprahabatam   | Breathing 5min                     | medicine |
-| Offer Water in Can    | Daily Walk 40 min , Post Meals 5 5 | 2w ride  |
-| AM Puja, Ghanta Aarti | Yoga 10 min                        |          |
-| 108 Japam             | Ortho Ex 4 sets 10 times           |          |
-| PM Diya               | Water Bucket (10 min) Salt         |          |
-
-**Update Trackers**
-- [ ] Diary Notes (Action items , Thoughts)
-- [ ] BLSD , Sleep , wakeup , exercise
-- [ ] Tasks at home , office
-- [ ] Daily Expense xls
-- [ ] Log Reading
-- [ ] List What to Read ( Align w Quarterly Goals)
-- [ ] gcal reminder
-- [ ] check gmail
-- [ ] Bill pmt reminder
-- [ ] List Skills
-- [ ] Log EPC
-- [ ] Log Travel
-- [ ] Log Doc vst
-
-## WEEK END
-**w/e GTD review**
-- [ ] Review sensex trends
-- [ ] Update all trackers (gd)
-- [ ] Reviews Tasks ( Week) 
-- [ ] Review ofc tasks week
-
-**Reconcile Expense xls**
-- [ ] Online, 
-- [ ] Cash txn , 
-- [ ] PP , Amz 
-- [ ] Hpy 
-- [ ] Milk basket bill
-
-**w/e Reading**
-- [ ] Review PIB imp release
-- [ ] Review TH Editorial analysis yt , mark the key pts NP
-- [ ] Read sunday np 
-- [ ] Read eenadu booklet 
-- [ ] Read etw magazine
-- [ ] Setup Reading List
+g
+* Trending Searches India https://trends.google.co.in/trending?geo=IN
+* https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
+* https://www.google.com/finance/?hl=en
+* https://www.google.com/advanced_search (iphone 15 Site: verge.com)
 
 
-## MONTHLY
-**Month-end**
-- Setup Monthly task backlog
-- Check OKR for Qtr
+The Hindu editorial analysis
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
-**Review month on month spend** 
-- [ ] current month spend areas % 
-- [ ] Review top 10 spend areas 
-- [ ] Investment areas , % change
-- [ ] Check B Statement
-- [ ] Check S
-- [ ] Update Income Tracker
-- [ ] Review Asset Liability Sheet
-- [ ] Review Finance Goal sheet
-- [ ] Review Investment 1p
-- [ ] Review Income Tax 
+Press Release
+* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+* https://thebetterindia.com/
+
+Radio
+* https://akashvani.gov.in/radio/live.php
+* https://radiosindia.com/fmrainbowvijayawada.html
 
 
-**Tools**
-| Daily             | Weekend               | Need basis        |
-|-------------------|-----------------------|-------------------|
-| BLSD timings      | What to Read List     | gcal reminder     |
-| Sleep wakeup      | Investment Tracker 1p | check gmail       |
-| Exercise          | I E xls               | Bill pmt reminder |
-| Task List         | A L xls               | Skills List       |
-| Daily Expense xls |                       | EPC Log           |
-| Reading Log       |                       | Travel Log        |
-|                   |                       | Doc Vst Log       |
+news
+* https://www.andhrajyothy.com/
+* https://epaper.sakshi.com/
+* [The Indian Express](https://indianexpress.com/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+* https://www.nytimes.com/
+* https://economictimes.indiatimes.com/?from=mdr
+* https://www.financialexpress.com/
 
-**List of Trackers**
-- uid 
-- Contacts list
-- 101 vendor 
-- List of Projects /SDMB 
-- List of ideas
-- Monthly Tasks
-- Tasks home
-- Income Expense xls 
-- Investment 1p
-- Reading Log
-- EPC Log
-- Doc Visit Log
-- Travel Log
-- Ofc OKR , leave plans
-- Tasks office
+## Tools 
+* https://table-magic.guntrip.co.uk/
+* https://www.ilovepdf.com/jpg_to_pdf
+* https://textcleaner.net/
+* [alt sw](https://alternative.me/)
+
+
+## Shopping
+* a 17 5g series 21k+ , realme P4 Pro 5G https://share.google/jIL3k4FPQZ090A0nW"
 
 
 
