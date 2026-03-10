@@ -1,7 +1,56 @@
 
 ## Project Management
 * What was the **budget** for the largest project you have managed?
-* **How do the audits cover planning activities?**
+
+**How do the audits cover planning activities?**
+Audits of planning activities are essentially a "health check" on the project's foundation. Auditors don't just look at whether you have a plan; they look at whether that plan is realistic, data-driven, and aligned with organizational goals.
+
+An audit typically evaluates planning through these four lenses:
+
+### 1. Alignment and Feasibility
+
+The auditor verifies that the project's objectives align with the company’s broader strategy. They look for evidence that the project is actually doable.
+
+* **Business Case Review:** Does the projected ROI (Return on Investment) justify the costs?
+* **Stakeholder Analysis:** Were the right people consulted during the planning phase to ensure requirements are accurate?
+
+### 2. Resource and Budget Accuracy
+
+Auditors examine the "Cost" and "Time" corners of the triangle to ensure the estimates aren't just "best guesses."
+
+* **Estimation Methods:** Did the team use historical data or industry standards to estimate costs and timelines?
+* **Resource Allocation:** Is there a clear plan for who is doing what, or is the team over-leveraged?
+
+### 3. Risk Management Planning
+
+This is a major focus for auditors. They want to see that you’ve anticipated what could go wrong before it happens.
+
+* **Risk Register:** Is there a documented list of potential risks?
+* **Mitigation Strategy:** For every high-priority risk, is there a clear "Plan B"?
+* **Contingency Reserves:** Has extra time or money been set aside to handle unforeseen issues?
+
+### 4. Governance and Controls
+
+The audit checks if the "rules of the game" were established early on.
+
+* **Change Management:** Is there a formal process for how to handle requests to change the scope?
+* **Communication Plan:** Is there a defined schedule for how and when progress will be reported to leadership?
+
+### The Audit Trail
+
+Auditors look for a "paper trail" (or digital trail) of planning artifacts. If a decision wasn't documented, from an auditor's perspective, it didn't happen.
+
+| Planning Element | Auditor's Question |
+| --- | --- |
+| **Work Breakdown Structure (WBS)** | Is the project broken down into manageable tasks? |
+| **Critical Path Analysis** | Has the team identified the sequence of tasks that determines the project duration? |
+| **Procurement Plan** | Are there clear criteria for selecting vendors or buying materials? |
+
+> **Pro Tip:** The best way to "ace" a planning audit is to maintain a **Project Management Plan (PMP)** that acts as a single source of truth for all the elements mentioned above.
+
+Would you like me to create a checklist of documents you should have ready for a project audit?
+
+
 * **How do you track the size or changes to to size of the work products in your project?**
 * **How many projects you handled in the past? Deadlines met? On time/ within budget? Obstacles you had to overcome?**
 * **Do you understand milestones, interdependencies? Resource allocation?**
@@ -61,8 +110,41 @@
 * What is important to consider when planning a (your type of project)?
 * What are things that you have found to be low priority when planning for (your type of of project)?
 * What distinguishes a project from routine operations?
-* What are the three constraints on a project?
 * What are the five control components of a project?
+
+**What are the three constraints on a project?**
+In the world of project management, these three constraints are known as the **Triple Constraint** (or the Project Management Triangle). The idea is that these three elements are inextricably linked: if you change one, at least one of the others must be adjusted to keep the project from collapsing.
+
+### 1. Scope
+
+Scope defines the **goals, deliverables, and tasks** that must be completed to finish the project. It’s the "what" of the project.
+
+* **The Trade-off:** If you decide to add more features (increasing scope) halfway through, you will almost certainly need more time or more money to get it done.
+
+### 2. Time (Schedule)
+
+This is the **project timeline**, including milestones and the final deadline.
+
+* **The Trade-off:** If a stakeholder suddenly moves the deadline up (decreasing time), you’ll likely need to cut features (decrease scope) or hire more people (increase cost) to meet the new date.
+
+### 3. Cost (Budget)
+
+This refers to the **financial resources** required, including labor, materials, and equipment.
+
+* **The Trade-off:** If your budget is slashed (decreasing cost), you’ll either have to simplify the project (decrease scope) or find a way to work more slowly with fewer resources (increase time).
+
+### The Hidden Fourth Factor: Quality
+
+While not one of the three primary constraints, **Quality** sits in the center of the triangle. If you try to push all three constraints—for example, by demanding a massive project (Scope) be done tomorrow (Time) for pennies (Cost)—the quality of the work is what inevitably breaks.
+
+> **The "Pick Two" Rule:** A common industry joke is: "Fast, Good, or Cheap. Pick two."
+> * **Fast + Cheap** = Low Quality
+> * **Fast + Good** = High Cost
+> * **Good + Cheap** = Long Timeline
+
+
+
+
 
 **Name five signs that indicate your project may fail**
 
