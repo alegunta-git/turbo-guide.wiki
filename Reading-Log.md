@@ -63,16 +63,12 @@ Design
 * **Mobile**
 
 Tools
-* **ms ofc**
-* **g suite**
 * **PV**
 * **MS prj**
-
 
 IT Cert
 * **PMP**
 * **BABOK**
-* **ISQA**
 * **Agile CSM**
 * **Agile CSPO**
 * **SAFE**
