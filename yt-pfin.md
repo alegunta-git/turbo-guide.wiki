@@ -18,6 +18,10 @@
 * [6 fin tools](https://www.youtube.com/watch?v=_ZvK35NlI8Q&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=30&pp=gAQBiAQB)
 * [6 fin rules](https://www.youtube.com/watch?v=RdVyjKRxZfs&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=25&pp=gAQBiAQB)
 
+dhirendra
+* invest 1 cr https://youtu.be/9MM9hfhqYLo?si=dBKNbIw2vS6i1EXa
+* LF Arb 1 cr https://youtu.be/SFOICa3c2Do?si=Lun3O4joWDzemZ-O
+
 ## yt pfin
 * [NISM Cert](https://www.youtube.com/playlist?list=PLHZhh8OWIA9S1GvYPCSuZTDuVo6ycPC-j)
 * calc money needs lic a : https://www.youtube.com/watch?v=5l4hbI9wpOI&list=WL&index=3&pp=gAQBiAQB
