@@ -1,10 +1,5 @@
-
-## Health Insurance Renewal
-* call rep
-* ask options , amt
-
 ## fin
-* Wa tenant rent 
+* Health Insurance Renewal call rep
 * ppf amt pmt : pwd , amt 
 * meals card : enable txn how ? , chk dmart 
 * wh is inv tracker
@@ -14,19 +9,12 @@
 * SM Ask 8k adv , 6k given for Dec and Jan 
 
 ## home
-* we expense
 * prayer schedule
-* co ornmt
 * by wlt
 * by jnym , tips
 * scrub Pfin docs
-* sb dr files
 * sb br2 books
 * sb gmail
-* sb gdrive
-
-
-## ideas
 * watch sonyliv serials
 * Download upsc topper notes ( id 20)
 * Check and scrub g drive finance tasks
