@@ -12,10 +12,6 @@
 | IT Cert      | PMP, Agile, SAFE, AWS, BABOK, ISQA     |
 
 
-
-## In Progress
-
-
 yt tutortube
 - [ ] Gemini
 - [ ] Copilot
@@ -26,12 +22,12 @@ yt tutortube
 - [ ] Whiteboard
 
 Backlog
-github docs
-g adv usage 
-yt pradeepa vid 100 (R1 ai , R2 rvw)
-bk RML Patterns
-Q 300            
-working-backwards
-philippe-sw-blogs
-PV
+1. github docs
+1. g adv usage 
+1. yt pradeepa vid 100 (R1 ai , R2 rvw)
+1. bk RML Patterns
+1. Q 300            
+1. working-backwards
+1. philippe-sw-blogs
+1. PV
 
