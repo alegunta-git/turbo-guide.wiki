@@ -10,7 +10,6 @@
 * Q 300            
 
 
-
 Notes
 * **Stop DSA UPSC high effort ,low ROI**  
 * Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision  
