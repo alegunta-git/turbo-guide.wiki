@@ -140,6 +140,8 @@ Windows
 * **Tableau Reprorts**  
 * Before : Check Manually , Excel Updates , Business count errors  
 * After : OneClick , Show user the graphs , Update results , Different Filter
+* Stop copy-pasting the same stuff and start using text expansion everywhere , "Start with five snippets — the rest will figure itself out
+
 
 
 
