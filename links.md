@@ -87,6 +87,7 @@
 ## ai gpt meta 
 * copilot basics https://youtu.be/5niZpsVPlC4?si=MLNxmzhDY4gF5-YA
 * meta ai https://youtu.be/z1cfdUEcK5I?si=2T4HWd1c0nXkhp1y
+* How to Effectively Copy & Paste from ChatGPT https://youtu.be/tFzeDU5xcaI?si=1HW7z1DcXuwn0sRt
 
 
 ## windows
