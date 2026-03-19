@@ -1,7 +1,67 @@
-Wishlist movies
-- BrokenArrow  
-- ABSholay,Deewar  
-- Swades  
+## Hotstar
+- Startup S1  
+- Startup S2  
+- Check out nat geo and discovery education series  
+- discovery study tips doc
+
+## Netflix
+* _English maid_
+* _Delhi Crime_
+* Kota Factory
+* https://www.gqindia.com/content/theseinternationalspythrillersonnetflixaresoaddictiveisuggestyouaddthemtoyourwatchlist
+
+## Sonyliv , 400 /mo
+* _Scam 1992: The Harshad Mehta Story_
+* _Rocket boys_
+* _The Whistleblower_
+* Cubicles
+* Bench Life
+* Scam 2003 - The Telgi Story
+* Gullak
+* Undekhi
+* Maharani
+* Freedom at Midnight
+* Girls Hostel
+* Raisinghani vs Raisinghani
+* Good Bad Girl
+* Family Aaj Kal
+
+
+## Amazon
+*  _Panchayat S1_
+*  _Panchayat S2_
+*  _Panchayat S3_
+*  _Panchayat S4_
+*  _Bandish bandits S2_
+*  _Telugu Series_
+*  _Medical Series_
+*  _aspirants S1_
+*  _aspirants S2_
+*  _aspirants S3_
+* Family Man
+
+
+## 2026 Movies
+
+Jan
+- 09 Single S  
+- 10 90s middle class  
+- 10 Andhra King  
+- 17 Vara Prasad , Nari Narii NM  
+- 23 Mardani 2 , 120 Bahadur
+
+Feb
+- 08 missamma yt  
+- 15 gundamma yt  
+- 22 yt clips OPM , Other people money  
+- 27 ikkis
+
+Mar
+- 04 Akki manipulator  
+- 05 akki padman , amz tanvi the great  
+- 06 nf war machine
+- 15 appu chesi pappu kudu
+
 
 ## 2025 Movies
 
@@ -32,71 +92,8 @@ Dec
 - 13 kaanta  
 - 14 Tamil movie
 
-## 2026 Movies
 
-Jan
-- 09 Single S  
-- 10 90s middle class  
-- 10 Andhra King  
-- 17 Vara Prasad , Nari Narii NM  
-- 23 Mardani 2 , 120 Bahadur
-
-Feb
-- 08 missamma yt  
-- 15 gundamma yt  
-- 22 yt clips OPM , Other people money  
-- 27 ikkis
-
-Mar
-- 04 Akki manipulator  
-- 05 akki padman , amz tanvi the great  
-- 06 nf war machine
-
-## Sonyliv , 400 /mo
-
-| Year | Webseries |
-| :---- | :---- |
-| 2025 | Scam 1992: The Harshad Mehta Story |
-| 2025 | Rocket boys |
-| 2025 | The Whistleblower |
-|  | Cubicles |
-|  | Bench Life |
-|  | Scam 2003 \- The Telgi Story |
-|  | Gullak |
-|  | Undekhi |
-|  | Maharani |
-|  | Freedom at Midnight |
-|  | Girls Hostel |
-|  | Raisinghani vs Raisinghani |
-|  | Good Bad Girl |
-|  | Family Aaj Kal |
-
-## Hotstar
-- Startup S1  
-- Startup S2  
-- Check out nat geo and discovery education series  
-- discovery study tips doc
-
-## Netflix
-* English maid , Y
-* Delhi Crime , Y
-* Kota Factory
-* https://www.gqindia.com/content/theseinternationalspythrillersonnetflixaresoaddictiveisuggestyouaddthemtoyourwatchlist
-
-
-## Amazon
-
-| Year | Webseries |
-| :---- | :---- |
-| 2022 | Panchayat S1 |
-| 2022 | Panchayat S2 |
-| 2024 | Panchayat S3 |
-| 2025 | Panchayat S4 |
-| 2022 | Medical Series |
-| 2022 | Telugu Series |
-| 2024 | Bandish bandits S2 |
-|  | Family Man |
-| 2024 | aspirants S1 |
-| 2025 | aspirants S2 |
-| 2026 | aspirants S3 |
-
+Wishlist movies
+- BrokenArrow  
+- ABSholay,Deewar  
+- Swades  
