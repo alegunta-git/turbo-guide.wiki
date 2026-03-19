@@ -1,33 +1,42 @@
 ## Backlog
+* Q 300            
 * g adv usage 
-* yt pradeepa vid 100 (R1 ai , R2 rvw)
-* bk RML Patterns
+* blogs philippe-sw-blogs
 * lonely planet 30 countries
+* blog working-backwards
 * docs github
 * docs PV
-* blogs philippe-sw-blogs
-* blog working-backwards
-* Q 300            
+
+## BSA
+| Book                                 | Date |
+|--------------------------------------|------|
+| yt onsite bsa shorts 2hrs            | Feb  |
+| yt pradeepa agile po                 | Feb  |
+| bk Mastering Reqs process            | Feb  |
+| Reqs process RUP                     | Feb  |
+| bk RML Patterns                      |      |
+| yt pradeepa vid 100 (R1 ai , R2 rvw) |      |
 
 
-Notes
-* **Stop DSA UPSC high effort ,low ROI**  
-* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision  
-* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs  
-* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
 
 **Themes**
 | Theme        | Topics                                 |
 |--------------|----------------------------------------|
 | LIG          | cooking, driving , s kannada           |
 | ETW          | rvw qs , tips read it - note action items |
+| SDLC         | BSA, PM Int, QA                        |
 | DSA          | Leetcode 150                           |
+| Design       | FE, Web, DB, API, Mobile               |
 | Tools        | G search, gpt prompts, ms ofc, g suite |
 | PM Tools     | JIRA, PV, MS prj                       |
 | Devops tools | github, jenkins                        |
-| SDLC         | BSA, PM Int, QA                        |
-| Design       | FE, Web, DB, API, Mobile               |
 | IT Cert      | PMP, Agile, SAFE, AWS, BABOK, ISQA     |
+
+Notes
+* **Stop DSA UPSC high effort ,low ROI**  
+* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision  
+* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs  
+* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
 
 syllabus
 * [iitg cse syllabus format](https://www.iitgoa.ac.in/~sreejithav/20Aug/cs220.html#time-and-plac)  
@@ -100,7 +109,7 @@ syllabus
 | Tom Mitchell ML | Sep 09 |
 | ML for Dummies | Sep 06 |
 | The 100pg ML Book | Sep 04 |
-| MACHINE LEARNING(R17A0534).pdf | Aug 30 |
+| ML R17A0534.pdf | Aug 30 |
 | ML Absolute Beginners | Aug 30 |
 | Prog Collective Intelligence | Aug 30 |
 | The Master Algorithm: P Domingos | Aug 16 |
@@ -139,75 +148,36 @@ syllabus
 
 ## 2026
 
-**SDLC**
-
+**QA**
 * blog test cases  
 * QA gcreddy manl web testing  
-* istqb gen ai  
-* yt onsite bsa shorts 2hrs  
-* yt pradeepa agile po  
-* bk Mastering Reqs process  
-* Reqs process RUP
-
-**Design**
-
-* ui patterns  
-* yt ux sme glean ux 1.5h  
-* dont make me think  
-* st sm coding
+* ISQA latest ai testing ge ai GREAT Concept  
 
 **Agile**
-
 * Scrum guide 2020  
 * yt define agile  
 * k jira agile sw  
 * yt bhanu jira
 
-**IT Cert**
-
-* ISQA latest ai testing ge ai GREAT Concept  
-* 
-
-**Tools**
-
-* Ms office   
-* G suite  
-* yt self learning  
-* yt tutortube pl tools  
-* firefox for seniors  
-* yt firefox  
-* opera br docs  
-* Digital Literacy ,60 vid  
+**yt**
+* tutortube : Chatgpt , gemini , TBD copilot
+* Win 10 , notepad , ms paint , planner , snagit
+* Ms project , teams , onenote , edge
+* Chrome , G drive , g keep , g cal , Youtube 
+* Evernote , Zoom , Slack , Whiteboard
+* docs opera , yt firefox , ff seniors
+* gpt sabrina , Dan 3 pdf g search
+* yt self learning , Digital Literacy ,60 vid 
 * Yt github nepali sme  
-* Yt gpt sabrina , t tube , others   
-* Dan 3 pdf g search
 
-**yt tutortube**
-* Chatgpt  
-* Windows 10  
-* Notepad  
-* Ms paint  
-* Ms project  
-* Ms Teams  
-* Ms onenote  
-* Ms planner  
-* Edge  
-* Chrome  
-* G drive  
-* G keep  
-* Calendar  
-* Snagit
-* Gemini
-* Youtube
-* Evernote
-* Zoom
-* Slack
-* Whiteboard
 
 **misc**
 * k reading  
 * working backwards  
 * 50 tools writer
+* neera m writer bk
 * blogs philippe sql 
-
-
+* st sm coding
+* ui patterns  
+* yt ux sme glean ux 1.5h  
+* dont make me think  
