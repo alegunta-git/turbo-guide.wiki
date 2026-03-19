@@ -83,11 +83,25 @@
 * get started firefox : https://youtu.be/HlHwB7KOTOc?si=NLv91yMwpX7TDoOo
 * Amazing PDF Tools in Edge Browser https://youtu.be/2nXAiJ1U4cY?si=dcvKa1SfsomS-1v2
 * How to Extract Text from a PDF or Image using the New Microsoft Edge https://youtu.be/IKNiW_3QDkY?si=6JrvrEu0Cr8B2Hte
+* gk hindi text https://youtu.be/5DmTR1SCGgc?si=lzo0cN_QAgW1TzRq
+* Chrome split pdf https://youtu.be/W0NlXkUMhS0?si=u8GWd-lkLwbBaKfz
+* How to Open/View PDF file with Chrome in Android  https://youtu.be/JeIgBYVyfyg?si=-Ou1dJ94oqtprhN8
+* chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
+* Google Chrome Quick Tips on Features  https://youtube.com/playlist?list=PLB35F86BF661AF6BE&si=vIshYws9aHQf5WgQ
+* 10 chrome https://youtu.be/Xlh8gSF_hhE?si=T_8324fufkYRCXVc
+* full page screenshot https://youtu.be/ttG0K74DoAw?si=OyoLyYQoS6lcmoeD
+
 
 ## ai gpt meta 
 * copilot basics https://youtu.be/5niZpsVPlC4?si=MLNxmzhDY4gF5-YA
 * meta ai https://youtu.be/z1cfdUEcK5I?si=2T4HWd1c0nXkhp1y
 * How to Effectively Copy & Paste from ChatGPT https://youtu.be/tFzeDU5xcaI?si=1HW7z1DcXuwn0sRt
+* Modify Selected Text https://youtu.be/_4ldyALDFfw?si=dJwrHfk5SoB5sSa2
+* Generating Tables https://youtu.be/UX-K7VyVetk?si=XxZ6zfHFgJWTW3ak
+* Google Flights Extension https://youtu.be/Kmt1C5HxEGU?si=FTPaQmZJjVMjemSo
+* Web Page Summary https://youtu.be/fFtBQthrizY?si=DP5RUG-Pupx0BJyD
+* Google Gemini Uses for Everyday Life! https://youtu.be/5LetLwpsiW0?si=v4QqUMFnSGRvMO3s
+
 
 
 ## windows
