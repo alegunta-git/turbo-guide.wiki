@@ -123,3 +123,6 @@
 * delete whole sentence mac https://youtu.be/0LxqUoGNokU?si=z49aSEST0R6cbtUY
 * wa read deleted msg https://youtu.be/spVJycy9HvA?si=9CtQp1N6q1vCZAX5
 * simplenote app , evernote , rdg (instapaper), joplin
+
+health
+* HealthPlix EMR Product Videos https://youtube.com/playlist?list=PLgzEAuCM2--EdXcqIrgGUziTenU2uYVFH&si=VCKJ1WpSLw95oYLL
