@@ -112,13 +112,7 @@ Chrome
 * site:lh.com keyboard shortcuts , site:ms.com win security 
 * filetype ft:xls checkbook , ft:pdf search cheat sheet
 * learn 101 blog titles , id the top 30 content types
-* gk hindi text https://youtu.be/5DmTR1SCGgc?si=lzo0cN_QAgW1TzRq
-* Chrome split pdf https://youtu.be/W0NlXkUMhS0?si=u8GWd-lkLwbBaKfz
-* How to Open/View PDF file with Chrome in Android  https://youtu.be/JeIgBYVyfyg?si=-Ou1dJ94oqtprhN8
-* chrome dev tools : https://youtu.be/oIrDcE4tG5A?si=4Db-3evbIYnqMUAz
-* Google Chrome Quick Tips on Features  https://youtube.com/playlist?list=PLB35F86BF661AF6BE&si=vIshYws9aHQf5WgQ
-* 10 chrome https://youtu.be/Xlh8gSF_hhE?si=T_8324fufkYRCXVc
-* full page screenshot https://youtu.be/ttG0K74DoAw?si=OyoLyYQoS6lcmoeD
+
 
 Windows
 * **Win 11 : text extractor from images**
