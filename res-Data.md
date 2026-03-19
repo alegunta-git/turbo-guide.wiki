@@ -138,3 +138,36 @@ mv this Hiring Process
 
 **Unstructured Data** This is where AI shines. Unstructured data includes text (news stories, analyst reports), audio (earnings call recordings), video (CEO interviews), and online chatter (tweets, Reddit posts).
 
+**tvl data**
+| Country      | No of Visitors (milliion) |
+|--------------|---------------------------|
+| France       | 82m                       |
+| Usa          | 75                        |
+| Spain        | 75                        |
+| China        | 59                        |
+| Italy        | 52                        |
+| Uk           | 36                        |
+| Germany      | 36                        |
+| Mexico       | 35                        |
+| Thailand     | 32                        |
+| Turkey       | 30                        |
+| Austria      | 28                        |
+| Malaysia     | 26                        |
+| Hong kong    | 27                        |
+| Greece       | 25                        |
+| Russia       | 25                        |
+| Japan        | 24                        |
+| Canada       | 20                        |
+| Saudi arabia | 18                        |
+| Poland       | 17                        |
+| S Korea      | 17                        |
+| Netherlands  | 15                        |
+| Macao        | 15                        |
+| Hungary      | 15                        |
+| Uae          | 15                        |
+| India        | 14                        |
+| Croatia      | 13                        |
+| Ukraine      | 13                        |
+| Singapore    | 13                        |
+| Indonesia    | 12                        |
+| Czech        | 12                        |
