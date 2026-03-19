@@ -1,103 +1,21 @@
-**Numbers**
-* Holy Trinity
-* 4 corners of the world , 4 seasons 
-* 5 elements of nature
-* Top 3 reasons 
-* Top 5 suggestions 
-* Top 10 spend areas
-* Top 20 queries
-* Top 50 news
-* Top 100 stocks
-* top 150 leetcode 
-* q300 PM
-* Top 500 companies
-
-**Searching Beyond Googling**
-* Searching for Books
-* Searching for Finance
-* Searching for Travel
-* Searching for Images
-* Searching for Maps
-* Searching for News
-* Searching for Products
-* Searching for Videos
-* Searching for You!
-
-**upsc exam prep g search commands**
-* gst upsc
-* gst wiki 
-* pt 365
-* padma award winners 2025 
-* geography previous years upsc prelims questions topic wise 
-* upsc prelims history topic wise questions
-* financial intelligence unit upsc
-* upsc previous years toppers answer booklet download
-* upsc monthly current affairs pdf
-* upsc mains gs2 ngo
-* child marriage amendment bill 2021 prs india
-* recent government policies
-* women reservation bill prs india
-
-
-Book Search cmds
-* book summary good to great
-* amz - amazon services in action - customers also viewed
-* amazon books best sellers 2024
-* G search : books business analyst / data structures and algorithms / devops / project management / agile 
-* intitle:index.of?pdf java complete reference
-
-
-g dork
-* Machine learning file type: pdf
-* Machine learning site : Wikipedia 
-* Customer care site: [amazon.in](http://amazon.in/)
-* Jio customer care intext email 
-* Stocks tcs
-* Movie ddlj
-* Map delhi
-* Weater delhi
-* Related [jio.com](http://jio.com/)
-* Link [jio.com](http://jio.com/)
-
-
-yt search
-- amazon online grocery shopping
-- Lehenga
-- Clothing
-- Gift boyfriend 
-- Amazon alexa ad
-- Gift card
-- How to order items from amazon
-- How tobtrack delivery on amazon
-- How to call customer care on amazon
-- Mobile phone
-- how to buy phone in amazon
-
-github dorks
-* GitHub Advanced Search Commands (Dorks)
-* Search by Readme, Description, Title : in:readme pandas
-* Search in Description/About: in:description docker in:about  docker
-* Search in Title: in:title terraform
-* Search by Repository Name:repo:pandas-dev/pandas
-* Search by User user:Jcharis
-* Search by Organization:org:facebook
-* Search by Programming Language: language:python
-* Combine Language and Keyword: pandas language:javascript
-* Search by Location location:"New Delhi"
-* Location + Language: language:python location:"Berlin"
-* Search by Engagement (Forks, Stars, Followers) 
-* Repos with Forks Greater Than: forks:>10000
-* Repos with Stars in a Range: stars:10000..20000
-* Users with Followers Greater Than: followers:>1000
-* Search by Activity (Push/Created Date) pushed:>=2022-07-11
-* Recently Created: created:>=2022-07-11
-* Search by Commits, Authors author:<username>
-* Search by Files, Extensions filename:<file> extension:<ext>
-* Search for Python repositories in Facebook organization: org:facebook language:python
-* Search for Pandas files in JavaScript: pandas language:javascript
-* Search for Python developers in Berlin: language:python location:"Berlin"
-* Search for repositories with high engagement: forks:>10000 stars:>50000
-
+## 101 blog titles
+* beginners/Intermediate/Expert guide
+* best advice / worst advice  , recommendations
+* buyers guide / alternatives for / considerations before../ which is better mac or pc
+* cheat sheet on / checklist for / top 10 
+* 100 most popular cross-platform free software , List of Resources for
+* 101 basics/courses ,Fundamentals  Know 
+* do you need / should you invest in / history of / 
+* hacks for / anatomy of  / practical guide / how i made
+* how to right way / how to in wrong way / best way / How to __ in X Steps
+* how to solve biggest problem in / habits of / ideas for / mistakes in 
+* how to troubleshoot / reasons marketing campaign is not working 
+* inspirational quotes , predictions about future of  ,  trends about , new in ...
+* key benefits , pros and cons , questions to ask
+* quick tips / fast facts / Hacks for 
+* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
+* timeline on , statistics on 
+* videos to watch / podcasts to listen / blogs to read
 
 ## ddg
 * !a books  , !a iPhone 15 cases (Amazon USA) ,
@@ -131,27 +49,9 @@ github dorks
 * google Map : !gmap Delhi , !m orlando  , Google Scholar !gsc  
 * news ios 15 , password 8 , 5 para lorem
 
-## 101 blog titles
-* beginners/Intermediate/Expert guide
-* best advice / worst advice  , recommendations
-* buyers guide / alternatives for / considerations before../ which is better mac or pc
-* cheat sheet on / checklist for / top 10 
-* 100 most popular cross-platform free software , List of Resources for
-* 101 basics/courses ,Fundamentals  Know 
-* do you need / should you invest in / history of / 
-* hacks for / anatomy of  / practical guide / how i made
-* how to right way / how to in wrong way / best way / How to __ in X Steps
-* how to solve biggest problem in / habits of / ideas for / mistakes in 
-* how to troubleshoot / reasons marketing campaign is not working 
-* inspirational quotes , predictions about future of  ,  trends about , new in ...
-* key benefits , pros and cons , questions to ask
-* quick tips / fast facts / Hacks for 
-* things we learned from (conf , seminars , workshops) , lessons learned , magic formula
-* timeline on , statistics on 
-* videos to watch / podcasts to listen / blogs to read
 
+## Google Search
 
-## G Search
 **Dan IRE Tipsheet 2016**
 * wikipedia , references , talk page , CATEGORY Wikipedia entries.
 * images -> “electric motor” motorcycle diagram ,
@@ -177,66 +77,22 @@ github dorks
 * Keyword + inurl:links/resources 
 * **windows cheatsheet** ,video easy recipes , life quotes
 
-## SDLC 
-**BSA**
-* wireframe tutorial , java ui , customer registration form 
-* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
-* meta data/web service example , mainframe systems screen
-* payroll processing features , Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
-* mobile banking , mobile banking products , oss
-* healthcare regulations in us
-* anti fraud system for banks ,  ,credit appraisal
-* anti money laundering ,aml system requirements , aml functionality , aml transaction monitoring , aml comliance
+**Operators**
+* “tesla coil” OR “jacobs ladder”
+* related:amazon.com 
+* business plan 2008..2011 , seo news 2021..2022 , business plan 000000..000000 
+* ohio car buyer statistics 2019 ( NOT : statistics )
+* “digital marketing news"   "search Marketing guides"  ,  "power user guide"  , "direct sales" training
+* "winter jackers for women" , dance classes +jazz , science books +children
+* digital marketing OR content marketing  , (baseball OR soccer) athletes
+* intitle:self help books , intitle index of mp3
+* allintitle: best thai food in chicago ,healthy snacks , science projects
+* inurl:resources , ranking websites , startups , allinURL:seo competitor research
 
-**Dev SME**
-* Java tutorial (not learn Java) , Try Java course , YouTube videos , courseera , 
-* Cyber security jobs LinkedIn -> Check JD -> Search ethical hacking course udemy , check out syllabus 
-* Intitle: cross site scripting , Indexof hacking books , Computer networking pdf , Cross site scripting pdf owasp 
-* Python decorators site: stackoverflow.com
-* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
-* frontend conferences location:DE
+**CSE**
+* Custom Search Engine	, Keyword : zss , URL with %S query : site:zapier.com/blog 
 
-**Site**
-* site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
-* related:github.com , site:livecodestream.dev machine learning
 
-**Src code** 	
-* linux command line history examples - Google Search , bash examples OR programs - Google Search
-* filetype:ppt algorithms 
-* hello world program filetype:py
-* filetype:py regression site:github.com
-* vuejs cheat sheet filetype:pdf
-
-**Tutorials**	
-* **javascript course for beginners udemy**
-* react hooks after 2020 , most starred github project after:2018 before:2019
-* vim editor * and replace examples ( “vim editor find|search )
-* Angular or React , data binding syntax -angularjs
-* "css center a div" , how to do * in python  , #100daysofcode
-* "ember.js tutorials" ,  Define inheritance in oops
-* frontend conferences location:DE
-* "guide to install php5 from source" - Google Search (~tutorial searches for keywords: guide, manual, reference)
-* nagios ~tutorial  (or)  debian installation ~tutorial  
-* “How to install drivers in Ubuntu?” instead of “Troubleshoot driver problems Ubuntu.”
-* intitle:learn regular expression regex 
-* inurl:unspalsh.com "keyboard" , allurl:javascript patterns
-
-**JS and Hashtags**
-* #jobs    #recruitment   #hiring   #careers  #itpm
-* site:linkedin.com "founder we're hiring"
-* site:docs.google.com/spreadsheets intitle:startups
-* top companies to work for in 2022  
-
-**Xray search queries**
-* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
-* resume tips intext:summary , abc jobs site:glassdoor.com
-* developer profile summary examples linkedin 
-
-**Interview Questions**
-* site:glassdoor.com Java Developer interview questions 
-* oracle sql queries OR Examples for interviews
-
-## Google Search
 **Google**
 * Google Tab search : ferrets | ferrets pictures | ferrests videos | ferrets news
 * single result - title , url , snippet , links into site
@@ -292,25 +148,6 @@ github dorks
 * "average length" elephant
 * Find Text web page Ctrl F
 
-**Google Images**
-* introduction to accounting book , machine intelligence diagram
-* parts of web page , Anatomy of a Landing Page , cichlid evolution
-* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
-* domain diagram ( planetary gear diagram , "electric motor" motorcycle diagram)
-* bicycle parts ,bicycle diagram , sailing tutorial ,ship sails diagram
-* Sales funnel png , customer relationship management ,  machine intelligence diagram 
-* cat gifs , "wild animals" , Education icon 
-* pizza  intitle:infographic inurl:infographic , gdpr intitle:infographic OR inurl:infographic 
-* gi : blue wildflowers henry coe image collection/album
-* tesla - face , tesla coil – images , Tesla , Type : Face , Photo , clip art
-* football field - green color - images ( filter : blue color) ,
-
-**Videos**
-* cats - click tabs for videos images , options more menu
-* how to make a pizza , how do i replace my bike chain
-* how to repair flat tyre , how to paint a room
-* Cichlid evolution - check images / yt videos
-
 **Filetype**
 * california condor filetype:pdf
 * the lewis and clark expedition filetype:kml
@@ -334,26 +171,132 @@ github dorks
 * bikes [site:.in] ,  einstein [site:.edu] , "fairy tales" [site:www.appuseries.com]
 * marketing + site:meetup.com  , blogging + site:quora.com
 * pizza site:tiktok.com OR site:vimeo.com OR Site:youtube.com
+* site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
+* related:github.com , site:livecodestream.dev machine learning
 
-**Operators**
-* “tesla coil” OR “jacobs ladder”
-* Custom Search Engine	, Keyword : zss , URL with %S query : site:zapier.com/blog 
-* related:amazon.com 
-* business plan 2008..2011 , seo news 2021..2022 , business plan 000000..000000 
-* ohio car buyer statistics 2019 ( NOT : statistics )
-* “digital marketing news"   "search Marketing guides"  ,  "power user guide"  , "direct sales" training
-* "winter jackers for women" , dance classes +jazz , science books +children
-* digital marketing OR content marketing  , (baseball OR soccer) athletes
-* intitle:self help books , intitle index of mp3
-* allintitle: best thai food in chicago ,healthy snacks , science projects
-* inurl:resources , ranking websites , startups , allinURL:seo competitor research
+## Vertical Search
 
-## Domain Search
+**Searching Beyond Googling**
+* Searching for Images
+* Searching for Videos
+* Searching for News
+* Searching for Books
+* Searching for Finance
+* Searching for Products
+* Searching for Travel
+* Searching for Maps
+* Searching for You!
+
+**Google Images**
+* introduction to accounting book , machine intelligence diagram
+* parts of web page , Anatomy of a Landing Page , cichlid evolution
+* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
+* domain diagram ( planetary gear diagram , "electric motor" motorcycle diagram)
+* bicycle parts ,bicycle diagram , sailing tutorial ,ship sails diagram
+* Sales funnel png , customer relationship management ,  machine intelligence diagram 
+* cat gifs , "wild animals" , Education icon 
+* pizza  intitle:infographic inurl:infographic , gdpr intitle:infographic OR inurl:infographic 
+* gi : blue wildflowers henry coe image collection/album
+* tesla - face , tesla coil – images , Tesla , Type : Face , Photo , clip art
+* football field - green color - images ( filter : blue color) ,
+
+**Videos**
+* cats - click tabs for videos images , options more menu
+* how to make a pizza , how do i replace my bike chain
+* how to repair flat tyre , how to paint a room
+* Cichlid evolution - check images / yt videos
+
+
+**youtube videos**
+* Youtube : Filters(PL/Viewcount) , Playlists , Shorts 
+* #youtubetipsandtricks 
+* 1940s passenger trains ,paper tricks 
+* movies trailers ,parks and recreation episodes 
+* latest songs , “avatar songs” , songs by creed , 
+* google hacks , this year ,short / python programming , short / math tricks , long  , 
+* startup , channel | learn german , channel
+* allintitle : "beautiful places" 
+
 **News**
 * top stories <Place> , Latest news  , headlines today 
 * shopping : hawaii , flights ,
 * Google News : Time range , fugu laws , timerange , japan news , presidents 1800.1900 , creative  writing
 
+**Social media search**
+* google search hacks reel , google search hacks instagram
+* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram :  site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
+* Twitter  : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+
+**Shopping**
+* bathroom redesign ideas  , "circular knitting needles"
+* photos professionally printed on canvas , “solar powered air conditioner,”  
+* google pixel 3 review , apple source :times of india , macbook pro store:amazon.com 
+* laptop rs30000..40000 ,intitle:2022 laptops for students  
+* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
+* ifb customer service number , (best | worst) office suite
+
+
+**yt amz search**
+- amazon online grocery shopping
+- Lehenga
+- Clothing
+- Gift boyfriend 
+- Amazon alexa ad
+- Gift card
+- How to order items from amazon
+- How tobtrack delivery on amazon
+- How to call customer care on amazon
+- Mobile phone
+- how to buy phone in amazon
+
+**upsc exam prep g search commands**
+* gst upsc
+* gst wiki 
+* pt 365
+* padma award winners 2025 
+* geography previous years upsc prelims questions topic wise 
+* upsc prelims history topic wise questions
+* financial intelligence unit upsc
+* upsc previous years toppers answer booklet download
+* upsc monthly current affairs pdf
+* upsc mains gs2 ngo
+* child marriage amendment bill 2021 prs india
+* recent government policies
+* women reservation bill prs india
+
+
+Book Search cmds
+* book summary good to great
+* amz - amazon services in action - customers also viewed
+* amazon books best sellers 2024
+* G search : books business analyst / data structures and algorithms / devops / project management / agile 
+* intitle:index.of?pdf java complete reference
+* books by Tom clancy , favorite * book 
+* new york times best sellers , Amazon Recommendations
+* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
+
+**Tutorial**
+* quadratic equation tutorial , sailing tutorial
+* Google talks OR lectures , model airplanes how-to
+* bay area resource for teachers ,  howard university lectures.
+* what is the area of a circle , solve rhombus
+* “machine intelligence” overview filetype:ppt site:.stanford.edu
+* “machine intelligence” overview filetype:ppt [site:.gov]
+
+**Trip planner**
+* paris destination guide filetype:pdf , itineraries, weather reports
+* Add "destination" or "vacation" (such as "Europe" or "Bangkok") ,  
+* "best family vacations" , things to do in london ,  top things to do in london 
+* airfare and hotel price  comparisons ,vacation package "usa"  discount or deal -cruise
+* new york map  ,  newyork  population , newyork weather , newyork sunrise
+* chicago attractions  , Chicago events , Chicago hotels ,
+* distance from Seattle to Taipei (distance , trains , flights)
+* restaurants near me  , food joints <pin code> , italian restaurant near abc 
+* hello in abc lang , festivals <year>
+
+## Domain Search
 **movies and tv shows**
 * movies near me , star wars release date
 * titanic casts | budget | characters | director
@@ -366,46 +309,6 @@ github dorks
 **recipes**
 * naan recipes site:.in
 
-**books**
-* books by Tom clancy , favorite * book 
-* new york times best sellers , Amazon Recommendations
-* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
-
-**ideas**
-* bathroom redesign ideas  , "circular knitting needles"
-* photos professionally printed on canvas , “solar powered air conditioner,”  
-
-**Shopping**
-* google pixel 3 review , apple source :times of india , macbook pro store:amazon.com 
-* laptop rs30000..40000 ,intitle:2022 laptops for students  
-* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
-* ifb customer service number , (best | worst) office suite
-
-**Tutorial**
-* quadratic equation tutorial , sailing tutorial
-* Google talks OR lectures , model airplanes how-to
-* bay area resource for teachers ,  howard university lectures.
-* what is the area of a circle , solve rhombus
-* “machine intelligence” overview filetype:ppt site:.stanford.edu
-* “machine intelligence” overview filetype:ppt [site:.gov]
-
-**youtube videos**
-* Youtube : Filters(PL/Viewcount) , Playlists , Shorts 
-* #youtubetipsandtricks 
-* 1940s passenger trains ,paper tricks 
-* movies trailers ,parks and recreation episodes 
-* latest songs , “avatar songs” , songs by creed , 
-* google hacks , this year ,short / python programming , short / math tricks , long  , 
-* startup , channel | learn german , channel
-* allintitle : "beautiful places" 
-
-**Social media search**
-* google search hacks reel , google search hacks instagram
-* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
-* Instagram :  site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
-* Twitter  : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
-* shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
-
 **seo queries**
 * Informational : how , what , who , where , why , guide , tutorial , resource , help , ideas , tips , learn , examples
 * Navigational : brand names , name of proaduct , name of service 
@@ -417,16 +320,105 @@ github dorks
 * Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
 * statistics , numbers , data set ,  fast facts , time series analysis
 
-**Trip planner**
-* paris destination guide filetype:pdf , itineraries, weather reports
-* Add "destination" or "vacation" (such as "Europe" or "Bangkok") ,  
-* "best family vacations" , things to do in london ,  top things to do in london 
-* airfare and hotel price  comparisons ,vacation package "usa"  discount or deal -cruise
-* new york map  ,  newyork  population , newyork weather , newyork sunrise
-* chicago attractions  , Chicago events , Chicago hotels ,
-* distance from Seattle to Taipei (distance , trains , flights)
-* restaurants near me  , food joints <pin code> , italian restaurant near abc 
-* hello in abc lang , festivals <year>
+
+
+
+
+## SDLC 
+
+**BSA**
+* wireframe tutorial , java ui , customer registration form 
+* requirement  risks  , agile types of projects ,  jad / alpha testing / ab testing 
+* meta data/web service example , mainframe systems screen
+* payroll processing features , Payroll processing systems (vb/java/documentation) , Top 10 payroll processing systems 
+* mobile banking , mobile banking products , oss
+* healthcare regulations in us
+* anti fraud system for banks ,  ,credit appraisal
+* anti money laundering ,aml system requirements , aml functionality , aml transaction monitoring , aml comliance
+
+**Dev SME**
+* Java tutorial (not learn Java) , Try Java course , YouTube videos , courseera , 
+* Cyber security jobs LinkedIn -> Check JD -> Search ethical hacking course udemy , check out syllabus 
+* Intitle: cross site scripting , Indexof hacking books , Computer networking pdf , Cross site scripting pdf owasp 
+* Python decorators site: stackoverflow.com
+* Oauth , jwt,json attack [site:hackingarticles.in](http://site:hackingarticles.in/) , medium.com
+* frontend conferences location:DE
+
+**Src code** 	
+* linux command line history examples - Google Search , bash examples OR programs - Google Search
+* filetype:ppt algorithms 
+* hello world program filetype:py
+* filetype:py regression site:github.com
+* vuejs cheat sheet filetype:pdf
+
+**Tutorials**	
+* **javascript course for beginners udemy**
+* react hooks after 2020 , most starred github project after:2018 before:2019
+* vim editor * and replace examples ( “vim editor find|search )
+* Angular or React , data binding syntax -angularjs
+* "css center a div" , how to do * in python  , #100daysofcode
+* "ember.js tutorials" ,  Define inheritance in oops
+* frontend conferences location:DE
+* "guide to install php5 from source" - Google Search (~tutorial searches for keywords: guide, manual, reference)
+* nagios ~tutorial  (or)  debian installation ~tutorial  
+* “How to install drivers in Ubuntu?” instead of “Troubleshoot driver problems Ubuntu.”
+* intitle:learn regular expression regex 
+* inurl:unspalsh.com "keyboard" , allurl:javascript patterns
+
+**JS and Hashtags**
+* #jobs    #recruitment   #hiring   #careers  #itpm
+* site:linkedin.com "founder we're hiring"
+* site:docs.google.com/spreadsheets intitle:startups
+* top companies to work for in 2022  
+
+**Xray search queries**
+* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
+* resume tips intext:summary , abc jobs site:glassdoor.com
+* developer profile summary examples linkedin 
+
+**Interview Questions**
+* site:glassdoor.com Java Developer interview questions 
+* oracle sql queries OR Examples for interviews
+
+**g dork**
+* Machine learning file type: pdf
+* Machine learning site : Wikipedia 
+* Customer care site: [amazon.in](http://amazon.in/)
+* Jio customer care intext email 
+* Stocks tcs
+* Movie ddlj
+* Map delhi
+* Weater delhi
+* Related [jio.com](http://jio.com/)
+* Link [jio.com](http://jio.com/)
+
+**github dorks**
+* GitHub Advanced Search Commands (Dorks)
+* Search by Readme, Description, Title : in:readme pandas
+* Search in Description/About: in:description docker in:about  docker
+* Search in Title: in:title terraform
+* Search by Repository Name:repo:pandas-dev/pandas
+* Search by User user:Jcharis
+* Search by Organization:org:facebook
+* Search by Programming Language: language:python
+* Combine Language and Keyword: pandas language:javascript
+* Search by Location location:"New Delhi"
+* Location + Language: language:python location:"Berlin"
+* Search by Engagement (Forks, Stars, Followers) 
+* Repos with Forks Greater Than: forks:>10000
+* Repos with Stars in a Range: stars:10000..20000
+* Users with Followers Greater Than: followers:>1000
+* Search by Activity (Push/Created Date) pushed:>=2022-07-11
+* Recently Created: created:>=2022-07-11
+* Search by Commits, Authors author:<username>
+* Search by Files, Extensions filename:<file> extension:<ext>
+* Search for Python repositories in Facebook organization: org:facebook language:python
+* Search for Pandas files in JavaScript: pandas language:javascript
+* Search for Python developers in Berlin: language:python location:"Berlin"
+* Search for repositories with high engagement: forks:>10000 stars:>50000
+
+
+
 
 
 ## MS Excel
