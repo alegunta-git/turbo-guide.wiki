@@ -171,3 +171,17 @@ mv this Hiring Process
 | Singapore    | 13                        |
 | Indonesia    | 12                        |
 | Czech        | 12                        |
+
+**Numbers**
+* Holy Trinity
+* 4 corners of the world , 4 seasons 
+* 5 elements of nature
+* Top 3 reasons 
+* Top 5 suggestions 
+* Top 10 spend areas
+* Top 20 queries
+* Top 50 news
+* Top 100 stocks
+* top 150 leetcode 
+* q300 PM
+* Top 500 companies
