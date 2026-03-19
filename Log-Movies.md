@@ -1,9 +1,7 @@
-## Wishlist movies
-
+Wishlist movies
 - BrokenArrow  
 - ABSholay,Deewar  
 - Swades  
-- https://www.gqindia.com/content/theseinternationalspythrillersonnetflixaresoaddictiveisuggestyouaddthemtoyourwatchlist
 
 ## 2025 Movies
 
@@ -74,19 +72,17 @@ Mar
 |  | Family Aaj Kal |
 
 ## Hotstar
-
 - Startup S1  
 - Startup S2  
 - Check out nat geo and discovery education series  
 - discovery study tips doc
 
 ## Netflix
+* English maid , Y
+* Delhi Crime , Y
+* Kota Factory
+* https://www.gqindia.com/content/theseinternationalspythrillersonnetflixaresoaddictiveisuggestyouaddthemtoyourwatchlist
 
-| Year | Webseries |
-| :---- | :---- |
-| 2022 | English maid |
-| 2022 | Delhi Crime |
-|  | Kota Factory |
 
 ## Amazon
 
