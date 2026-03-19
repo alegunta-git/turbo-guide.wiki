@@ -1,18 +1,46 @@
-**Unstructured Data** This is where AI shines. Unstructured data includes text (news stories, analyst reports), audio (earnings call recordings), video (CEO interviews), and online chatter (tweets, Reddit posts).
+**Top 10 webapps**
+| Rank | Website | Visits (Jan 2026\) | Avg Time per Visit |
+| :---- | :---- | :---- | :---- |
+| 1 | Google.com | 94.8B | 22m 07s |
+| 2 | YouTube.com | 49.7B | 38m 17s |
+| 3 | Facebook.com | 9.5B | 23m 23s |
+| 4 | Instagram.com | 6.1B | 18m 33s |
+| 5 | ChatGPT.com | 5.5B | 18m 13s |
+| 6 | Reddit.com | 5.1B | 19m 17s |
+| 7 | Wikipedia.org | 4.3B | 14m 54s |
+| 8 | Yahoo.com | 2.3B | 04m 32s |
+| 9 | X.com | 3.8B | 23m 03s |
+| 10 | WhatsApp.com | 2.7B | 38m 21s |
 
-mv this Hiring Process
 
-- Job Description  
-- Résumé Review  
-- Phone Screen  
-- In-House Interview  
-- Written Feedback  
-- Debrief/Hiring Meeting  
-- Reference Check  
-- Offer Through Onboarding
+**Top 35 apps Daily Active Users in India , [indiadispatch.com/s/charted](http://indiadispatch.com/s/charted)**
+1. WhatsApp Messenger , WhatsApp Business  
+2. Instagram , Facebook , Snapchat  
+3. YouTube , Hotstar , Spotify  
+4. Google , Chrome , ChatGPT  
+5. Messages , Gmail  
+6. PhonePe , Paytm , Google Pay  
+7. Google Maps , Calendar , Photos  
+8. Telegram , Google Messenger , Digital Wellbeing  
+9. Clock , Truecaller , POCO Launcher  
+10. Flipkart , Meesho ,  Amazon Shopping  
+11. Samsung One UI Home , Gallery  
+12. Samsung Calculator , Internet , Calendar , Notes
+
+**Webseries**
+* Action ,  Adventure  ,  Animated  ,  Anthology  ,   Asian  
+* Childrens / Tweens ,   Crime , Horror fiction , Sci Fi  
+* Documentary ,  Drama ,  Dystopian  ,  Experimental Fantasy  
+* LGBT ,  Legal  ,  Literary  ,  Martial arts  
+* Prison ,  Romance  ,,  Science  ,  Superhero  
+* Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy
+
+
+
+
+
 
 **Amazon Categories**
-
 - All Categories ,  
 - Alexa Skills ,  
 - Amazon Devices ,  
@@ -57,56 +85,22 @@ mv this Hiring Process
 - Watches
 
 **Most searched things google**
+* ai : Chatgpt, Gemini
+* Search : Google, Duckduckgo, 
+* Information : G scholar,Weather, Wikipedia , 
+* Finance : Bank of America, Wells fargo, Capitalone, 
+* Real estate : Zillow
+* News : Bbc news, News
+* Food and lifestyle : Mcdonalds, Food near me, Restaurants near me, Gumbo, How to tie a tie 
+* travel : G maps, Maps, G flights, American airlines, Hotels
+* Social Media : Facebook, Instagram login, Tik tok, Twitter, Reddit, Pinterest, Linkedin
+* Comms : Gmail, WhatsApp web,
+* Streaming & Entertainment : Youtube, Netflix, Amazon prime, Spotify, Cricbuzz, What to watch, 123movies, Ibomma, Movierulz
+* e-commerce : Amazon, Ebay, Flipkart, Walmart,
+* Retail : Target, Costco, Best buy, Etsy, Ikea, Home depot, Lowes, Walgreens
+* Productivity, Utilities & AI :  G docs, Translate, Canva, Calculator, Math solver, Speed test, Turbotax, Indeed |
 
-| Category | Applications |
-| :---- | :---- |
-| Search & Information | Google, Duckduckgo, G scholar, Weather, Wikipedia |
-| Communication & Social Media | Gmail, WhatsApp web, Facebook, Instagram login, Tik tok, Twitter, Reddit, Pinterest, Linkedin |
-| Streaming & Entertainment | Youtube, Netflix, Amazon prime, Spotify, Cricbuzz, What to watch, 123movies, Ibomma, Movierulz |
-| E-Commerce & Retail | Amazon, Ebay, Flipkart, Walmart, Target, Costco, Best buy, Etsy, Ikea, Home depot, Lowes, Walgreens |
-| Productivity, Utilities & AI | Chatgpt, Gemini, G docs, Translate, Canva, Calculator, Math solver, Speed test, Turbotax, Indeed |
-| Travel & Navigation | G maps, Maps, G flights, American airlines, Hotels |
-| Finance & Real Estate | Bank of America, Wells fargo, Capitalone, Zillow |
-| News, Food & Lifestyle | Bbc news, News, Mcdonalds, Food near me, Restaurants near me, Gumbo, How to tie a tie |
-| Lifestyle | Bbc news, News, Mcdonalds, Food near me, Restaurants near me, Gumbo, How to tie a tie |
-
-**Webseries**
-
-* Action ,  Adventure  ,  Animated  ,  Anthology  ,   Asian  
-* Childrens / Tweens ,   Crime , Horror fiction , Sci Fi  
-* Documentary ,  Drama ,  Dystopian  ,  Experimental Fantasy  
-* LGBT ,  Legal  ,  Literary  ,  Martial arts  
-* Prison ,  Romance  ,,  Science  ,  Superhero  
-* Thriller  ,  nonfiction  , Comedy  ,  Crime Drama  , Dark Fantasy
-
-**Top 35 apps Daily Active Users in India , [indiadispatch.com/s/charted](http://indiadispatch.com/s/charted)**
-
-1. WhatsApp Messenger , WhatsApp Business  
-2. Instagram , Facebook , Snapchat  
-3. YouTube , Hotstar , Spotify  
-4. Google , Chrome , ChatGPT  
-5. Messages , Gmail  
-6. PhonePe , Paytm , Google Pay  
-7. Google Maps , Calendar , Photos  
-8. Telegram , Google Messenger , Digital Wellbeing  
-9. Clock , Truecaller , POCO Launcher  
-10. Flipkart , Meesho ,  Amazon Shopping  
-11. Samsung One UI Home , Gallery  
-12. Samsung Calculator , Internet , Calendar , Notes
-
-| Rank | Website | Visits (Jan 2026\) | Avg Time per Visit |
-| :---- | :---- | :---- | :---- |
-| 1 | Google.com | 94.8B | 22m 07s |
-| 2 | YouTube.com | 49.7B | 38m 17s |
-| 3 | Facebook.com | 9.5B | 23m 23s |
-| 4 | Instagram.com | 6.1B | 18m 33s |
-| 5 | ChatGPT.com | 5.5B | 18m 13s |
-| 6 | Reddit.com | 5.1B | 19m 17s |
-| 7 | Wikipedia.org | 4.3B | 14m 54s |
-| 8 | Yahoo.com | 2.3B | 04m 32s |
-| 9 | X.com | 3.8B | 23m 03s |
-| 10 | WhatsApp.com | 2.7B | 38m 21s |
-
+**Startup hubs score**
 | Ranking | Country | Score |
 | :---- | :---- | :---- |
 | 1 | U.S. | 254.1 |
@@ -130,5 +124,17 @@ mv this Hiring Process
 | 19 | Lithuania | 17.5 |
 | 20 | South Korea | 16.6 |
 
-**travel**
-* https://onestep4ward.com/most-visited-countries-in-the-world/#:~:text=30%3A%20Czech%20Republic%20%E2%80%93%2011.9%20million,would%20I%20recommend%20you%20visiting%3F
+
+mv this Hiring Process
+
+- Job Description  
+- Résumé Review  
+- Phone Screen  
+- In-House Interview  
+- Written Feedback  
+- Debrief/Hiring Meeting  
+- Reference Check  
+- Offer Through Onboarding
+
+**Unstructured Data** This is where AI shines. Unstructured data includes text (news stories, analyst reports), audio (earnings call recordings), video (CEO interviews), and online chatter (tweets, Reddit posts).
+
