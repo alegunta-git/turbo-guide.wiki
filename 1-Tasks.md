@@ -15,7 +15,7 @@ buy
 * Q1 2026 Org fin papers, refer checklist  
 * Gain fin freedom case study
 
-* ## doc Dentist fup
+## doc Dentist fup
 * fup crown ,  
 * implant
 
