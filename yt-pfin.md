@@ -143,3 +143,6 @@ links
 * int value pe https://youtu.be/06vYGPTlVX0?si=47JaQ7ONK6O8gCxc
 * mf types https://www.youtube.com/shorts/kaIVeeIhsq4
 * hotel sme https://youtu.be/LpiKdOYGN44?si=N-jgl276rzUM4CnJ
+* One Fund Manager. 465 Stocks. 85% of Wealth From Just 55. https://youtu.be/tDllJzBy3xs?si=jJu3fBh31ueBSAFk
+* Funds that delivered 20%+ CAGR  https://youtu.be/QgvHyJjwcoU?si=OKTphu-zusW5zIpu
+* How to Build Wealth If You Start in Your 30s or 40s? https://youtu.be/6iZuT86G_GA?si=KhbXFriQpNDYsfWO
