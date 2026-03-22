@@ -185,3 +185,13 @@ mv this Hiring Process
 * top 150 leetcode 
 * q300 PM
 * Top 500 companies
+
+**Taxonomy**
+* Biology Clasisification
+* Study Blooms taxonomy 
+* books BISAC
+* Industry codes 
+* Health ICD code 
+* Chemistry Perioidic table
+* CMS Information architecture
+
