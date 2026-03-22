@@ -4,82 +4,60 @@ Notes
 * src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs  
 * “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
 
-## 2026
+**Themes**
+* LIG : cooking, driving
+* Lang : s kannada
+* ETW : rvw qs , read tips ,  note action items
+* SDLC	 : BSA series , PM Int, QA ISQA , Leetcode 150
+* Design : FE, Web, DB, API, Mobile
+* ai : G search , gpt prompts
+* Tools : ms ofc, g suite
+* PM Tools : JIRA, Planview , MS prj
+* Devops tools : github, jenkins
+* IT Cert : PMP, Agile, SAFE, AWS, BABOK, ISQA
 
-## Backlog
-* Q 300            
+## 2026
+Backlog
 * g adv usage 
+* Q 300            
 * blogs philippe-sw-blogs
-* lonely planet 30 countries
-* blog working-backwards
 * docs github
 * docs PV
+* lonely planet 30 countries
+* blog working-backwards
 
-## BSA
+**BSA**
+
 yt
-* _yt onsite bsa shorts 2hrs , Feb_
-* _yt pradeepa agile po , Feb_
+* _yt onsite bsa shorts 2hrs_
+* _yt pradeepa agile po_
 * yt pradeepa vid 100 (R1 ai , R2 rvw)
 
 books
-* _bk Mastering Reqs process , Feb_
-* _RUP reqs process , Feb _
+* _bk Mastering Reqs process_
+* _RUP reqs process_
 * RML Patterns
 
 ## Completed
-**QA**
-* blog test cases  
-* QA gcreddy manl web testing  
-* ISQA latest ai testing ge ai GREAT Concept  
+* QA : blog test cases , yt gcrdy web t , ISQA latest ai testing GREAT Concept  
+* Agile : Scrum guide 2020  
+* JIRA : yt define agile , k jira , yt bhanu jira
+* study : k reading 
+* writing : 50 tools writer ,  neera m writer bk
+* mgmt : working backwards 
+* sdlc : st sm coding , blogs philippe sql 
+* ui patterns , yt ux sme glean ux 1.5h , dont make me think 
 
-**Agile**
-* Scrum guide 2020  
-* yt define agile  
-* k jira agile sw  
-* yt bhanu jira
 
-**yt**
-* tutortube : Chatgpt , gemini , TBD copilot
-* Win 10 , notepad , ms paint , planner , snagit
-* Ms project , teams , onenote , edge
-* Chrome , G drive , g keep , g cal , Youtube 
-* Evernote , Zoom , Slack , Whiteboard
-* docs opera , yt firefox , ff seniors
-* gpt sabrina , Dan 3 pdf g search
+Tools
+*  g search : Dan 3 pdf g search
+* gpt : ttube  Chatgpt , gemini , gpt sabrina ,TBD copilot
+* gsuite : Chrome , G drive , g keep , g cal , Youtube 
+* browser : docs opera , yt firefox , ff seniors
+* devops : Yt github nepali sme  
 * yt self learning , Digital Literacy ,60 vid 
-* Yt github nepali sme  
-
-
-**misc**
-* k reading  
-* working backwards  
-* 50 tools writer
-* neera m writer bk
-* blogs philippe sql 
-* st sm coding
-* ui patterns  
-* yt ux sme glean ux 1.5h  
-* dont make me think  
-
-
-**Themes**
-| Theme        | Topics                                 |
-|--------------|----------------------------------------|
-| LIG          | cooking, driving , s kannada           |
-| ETW          | rvw qs , tips read it - note action items |
-| SDLC         | BSA, PM Int, QA                        |
-| DSA          | Leetcode 150                           |
-| Design       | FE, Web, DB, API, Mobile               |
-| Tools        | G search, gpt prompts, ms ofc, g suite |
-| PM Tools     | JIRA, PV, MS prj                       |
-| Devops tools | github, jenkins                        |
-| IT Cert      | PMP, Agile, SAFE, AWS, BABOK, ISQA     |
-
-
-
-
-
-
+* win : Win 10 , notepad , Ms project , teams , onenote , edge
+* utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit
 
 
 ## 2025
