@@ -1,21 +1,3 @@
-Notes
-* **Stop DSA UPSC high effort ,low ROI**  
-* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision  
-* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs  
-* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
-
-**Themes**
-* LIG : cooking, driving
-* Lang : s kannada
-* ETW : rvw qs , read tips ,  note action items
-* SDLC	 : BSA series , PM Int, QA ISQA , Leetcode 150
-* Design : FE, Web, DB, API, Mobile
-* ai : G search , gpt prompts
-* Tools : ms ofc, g suite
-* PM Tools : JIRA, Planview , MS prj
-* Devops tools : github, jenkins
-* IT Cert : PMP, Agile, SAFE, AWS, BABOK, ISQA
-
 ## 2026
 Backlog
 * g adv usage 
@@ -58,6 +40,25 @@ Tools
 * yt self learning , Digital Literacy ,60 vid 
 * win : Win 10 , notepad , Ms project , teams , onenote , edge
 * utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit
+
+
+**Notes**
+* **Stop DSA UPSC high effort ,low ROI**  
+* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision  
+* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs  
+* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
+
+**Themes**
+* LIG : cooking, driving
+* Lang : s kannada
+* ETW : rvw qs , read tips ,  note action items
+* SDLC	 : BSA series , PM Int, QA ISQA , Leetcode 150
+* Design : FE, Web, DB, API, Mobile
+* ai : G search , gpt prompts
+* Tools : ms ofc, g suite
+* PM Tools : JIRA, Planview , MS prj
+* Devops tools : github, jenkins
+* IT Cert : PMP, Agile, SAFE, AWS, BABOK, ISQA
 
 
 ## 2025
