@@ -1,4 +1,5 @@
 ## Themes
+* Q bank ; lt150 , pm300
 * LIG : cooking, driving , travel
 * Lang : s kannada
 * ETW : rvw qs , read tips ,  note action items
@@ -10,8 +11,9 @@
 * Design : FE, Web, DB, API, Mobile
 * IT Cert : PMP, Agile, SAFE, AWS, BABOK, ISQA
 
-## PM
-* Q 300            
+## Qbank
+* Q 300   
+* ltcode 150         
 * docs PV
 
 ## LIG 
