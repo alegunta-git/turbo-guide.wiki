@@ -18,28 +18,7 @@ misc
 * review fin checklist 1p refer to etw clippings
 * Q1 2026 Org fin papers, refer checklist
 * Gain fin freedom case study
-
-
-ofc
-* ofc h insurance Check docs , print
-* ofc ppf  uan , amt , passbook , nomination
 * SM Ask 8k adv , 6k given for Dec and Jan
-
-
-
-
-## Work
-* add 90d okr
-* photos TP C AI res tracker , inv
-* pht api docs 1 2 3
-* pht Estimation SheetP
-* sal docs
-* it returns
-* sb onedrive
-* sb local files
-* cleanup onenote
-* sb images
-* ofc h checkup
 
 ## scrub gd wi
 Mar
