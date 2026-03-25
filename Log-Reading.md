@@ -13,8 +13,11 @@
 
 ## Qbank
 * Q 300   
-* ltcode 150         
+* Leetcode 150    
 * docs PV
+* JIRA
+* Planview 
+* MS prj 
 
 ## LIG 
 * cooking
@@ -27,7 +30,6 @@
 ## ETW
 * rvw qs
 * read tips , note action items
-
 
 ## ai tools
 ### g search
@@ -51,9 +53,7 @@
 * utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit
 
 ## PM Tools
-* JIRA
-* Planview 
-* MS prj 
+
 
 ## Devops tools
 * docs github
@@ -70,23 +70,16 @@
 * _RUP reqs process_
 * RML Patterns
 
-### PM Int, 
-
-
 ### Dev
 * st sm coding
 * blogs philippe sql 
 * blogs philippe-sw-blogs
 * blog working-backwards
 
-
 ### QA 
 * QA : blog test cases 
 * yt gcrdy web t 
-*  ISQA latest ai testing GREAT Concept  
-
-### DSA
-* Leetcode 150
+* ISQA latest ai testing GREAT Concept  
 
 ## Design
 
@@ -103,7 +96,6 @@
 
 ### Mobile
 
-
 ## IT Cert
 ### PMP
 
@@ -111,12 +103,11 @@
 * _Agile : Scrum guide 2020_  
 * _JIRA : yt define agile , k jira , yt bhanu jira_
 
+### SAFE
 
-* SAFE
-* AWS
-* BABOK
+### AWS
 
-## Blogs
+### BABOK
 
 
 ## Misc
