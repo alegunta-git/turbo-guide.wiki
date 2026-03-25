@@ -1,13 +1,13 @@
 ## Themes
-* LIG : cooking, driving
+* LIG : cooking, driving , travel
 * Lang : s kannada
 * ETW : rvw qs , read tips ,  note action items
-* SDLC	 : BSA series , PM Int, QA ISQA , Leetcode 150
-* Design : FE, Web, DB, API, Mobile
-* ai : G search , gpt prompts
-* Tools : ms ofc, g suite
+* ai: G search , gpt prompts
+* tools: ms ofc, g suite
 * PM Tools : JIRA, Planview , MS prj
 * Devops tools : github, jenkins
+* SDLC	 : BSA series , PM Int, QA ISQA , Leetcode 150
+* Design : FE, Web, DB, API, Mobile
 * IT Cert : PMP, Agile, SAFE, AWS, BABOK, ISQA
 
 ## PM
