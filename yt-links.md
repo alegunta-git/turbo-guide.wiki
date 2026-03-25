@@ -31,9 +31,6 @@ th editorial
 * https://thebetterindia.com/
 
 
-## Shopping
-* a 17 5g series 21k+ , realme P4 Pro 5G https://share.google/jIL3k4FPQZ090A0nW"
-
 
 ## G Search adv
 * ggl a day https://youtu.be/X9X2iFKn01c?si=W1vWz7lF6frHLsRH
