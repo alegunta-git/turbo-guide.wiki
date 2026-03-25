@@ -1,3 +1,10 @@
+**Notes**
+* **Stop DSA UPSC high effort ,low ROI**  
+* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision  
+* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs  
+* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
+
+
 ## 2025
 
 **P Finance**
