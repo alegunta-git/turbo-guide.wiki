@@ -1,18 +1,8 @@
-## TV
-* watch sonyliv serials
-
 ## scrub
 * Download upsc topper notes ( id 20)
 * Check and scrub g drive finance tasks
 * scrub Pfin docs
 * sb gmail
-
-## home
-buy
-* by wlt
-* by jnym , tips
-* Shorts 
-* T shirts 
 
 ## Finance
 * Health Insurance Renewal call rep
@@ -35,12 +25,7 @@ ofc
 * ofc ppf  uan , amt , passbook , nomination
 * SM Ask 8k adv , 6k given for Dec and Jan
 
-buy 5g ph
-* ask ai cb 5g
-* bak wa img sms
-* battery reset
-* buy new phone
-* add card , install apps
+
 
 
 ## Work
@@ -55,21 +40,6 @@ buy 5g ph
 * cleanup onenote
 * sb images
 * ofc h checkup
-
-## dentist
-* fup crown ,
-* implant
-
-## JS prep
-* gs template docs
-* Update cv
-* li
-* rd gh Int handbook
-* pmp exam q bank
-* Yt pm qs
-* Yt agile qs
-* Yt bsa
-* Q bsa
 
 ## scrub gd wi
 Mar
