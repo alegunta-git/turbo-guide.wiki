@@ -15,15 +15,52 @@
 * docs PV
 
 ## LIG 
+* cooking
+* driving
 * tvl : lonely planet 30 countries
 
-## Scrub this 
-* g adv usage 
-* blogs philippe-sw-blogs
-* docs github
-* blog working-backwards
+## Lang
+* s kannada
 
-## BSA
+## ETW
+* rvw qs
+* read tips , note action items
+
+
+## ai tools
+### g search
+* g adv usage 
+* Dan 3 pdf g search
+
+### gpt
+* ttube chatgpt
+* tttube gemini
+* ttube copilot TBD
+* gpt sabrina
+* gpt prompts
+
+
+## Tools
+* ms ofc
+* g suite
+* gsuite : Chrome , G drive , g keep , g cal , Youtube 
+* browser : docs opera , yt firefox , ff seniors
+* win : Win 10 , notepad , Ms project , teams , onenote , edge
+* utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit
+
+## PM Tools
+* JIRA
+* Planview 
+* MS prj 
+
+## Devops tools
+* docs github
+* _Yt github nepali sme_  
+* jenkins
+
+
+## SDLC 
+### BSA series 
 * _yt onsite bsa shorts 2hrs_
 * _yt pradeepa agile po_
 * yt pradeepa vid 100 (R1 ai , R2 rvw)
@@ -31,24 +68,54 @@
 * _RUP reqs process_
 * RML Patterns
 
-## SDLC
-* QA : blog test cases , yt gcrdy web t , ISQA latest ai testing GREAT Concept  
-* dev : st sm coding , blogs philippe sql 
-* ui patterns , yt ux sme glean ux 1.5h , dont make me think 
+### PM Int, 
 
-## Agile
+
+### Dev
+* st sm coding
+* blogs philippe sql 
+* blogs philippe-sw-blogs
+* blog working-backwards
+
+
+### QA 
+* QA : blog test cases 
+* yt gcrdy web t 
+*  ISQA latest ai testing GREAT Concept  
+
+### DSA
+* Leetcode 150
+
+## Design
+
+### FE
+* ui patterns , 
+* yt ux sme glean ux 1.5h , 
+* dont make me think 
+
+### Web
+
+### DB
+
+### API
+
+### Mobile
+
+
+## IT Cert
+### PMP
+
+### Agile
 * _Agile : Scrum guide 2020_  
 * _JIRA : yt define agile , k jira , yt bhanu jira_
-* _devops : Yt github nepali sme_  
 
 
-## Tools
-* g search : Dan 3 pdf g search
-* gpt : ttube  Chatgpt , gemini , gpt sabrina ,TBD copilot
-* gsuite : Chrome , G drive , g keep , g cal , Youtube 
-* browser : docs opera , yt firefox , ff seniors
-* win : Win 10 , notepad , Ms project , teams , onenote , edge
-* utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit
+* SAFE
+* AWS
+* BABOK
+
+## Blogs
+
 
 ## Misc
 * study : k reading 
