@@ -1,13 +1,13 @@
 ## Themes
-* Q bank ; lt150 , pm300
+* Q bank ; Leetcode 150 , pm300
 * LIG : cooking, driving , travel
-* Lang : s kannada
+* Lang : s kannada , eng suffix prefix
 * ETW : rvw qs , read tips ,  note action items
+* SDLC	 : BSA series , PM Int, QA ISQA , 
 * ai: G search , gpt prompts
 * tools: ms ofc, g suite
 * PM Tools : JIRA, Planview , MS prj
 * Devops tools : github, jenkins
-* SDLC	 : BSA series , PM Int, QA ISQA , Leetcode 150
 * Design : FE, Web, DB, API, Mobile
 * IT Cert : PMP, Agile, SAFE, AWS, BABOK, ISQA
 
