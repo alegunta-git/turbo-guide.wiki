@@ -1,27 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-## scrub
-* dr file
-* br2 books from lib 
-* Download upsc topper notes ( id 20)
-* sb gmail - algo to triage emails 
-
-## scrub gd wi
-| Date | Tasks                                    |
-|------|------------------------------------------|
-| Mar  |                                          |
-| 9    | mv wi gd 6h                              |
-| 10   | mv wi gd 5h                              |
-| 12   | sb gd2 pins , rename folder              |
-| 13   | sb gd1 folders ,sb pins p 8h             |
-| 14   | sb pins mv gd2                           |
-| 19   | 10a 6p sb rdg ,tasks , vendor , bills , inv |
-| 21   | sb pins                                  |
-| 22   | sb pins                                  |
-| 24   | rollback , sb folders lost and found     |
-| 25   | trackers docs sb wi                      |
-
-
 ## mkt data 2026 - Mar.22
 |               | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
