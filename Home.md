@@ -56,32 +56,32 @@ Welcome to the turbo-guide wiki!
 
 
 ## completed
-* _Yt github nepali sme_  
-* st sm coding
-* blogs philippe sql 
-* blogs philippe-sw-blogs
-* blog working-backwards
-* QA : blog test cases 
-* yt gcrdy web t 
-* ISQA latest ai testing GREAT Concept  
-* ui patterns , 
-* yt ux sme glean ux 1.5h , 
-* dont make me think 
-* _Agile : Scrum guide 2020_  
-* _JIRA : yt define agile , k jira , yt bhanu jira_
-* study : k reading 
-* writing : 50 tools writer ,  neera m writer bk
-* mgmt : working backwards 
-* yt self learning , Digital Literacy ,60 vid 
-* ttube chatgpt
-* tttube gemini
-* ttube copilot TBD
-* gpt sabrina
-* gpt prompts
-* gsuite : Chrome , G drive , g keep , g cal , Youtube 
-* browser : docs opera , yt firefox , ff seniors
-* win : Win 10 , notepad , Ms project , teams , onenote , edge
-* utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit
+* *Yt github nepali sme*  
+* *st sm coding*  
+* *blogs philippe sql*  
+* *blogs philippe-sw-blogs*  
+* *blog working-backwards*  
+* *QA : blog test cases*  
+* *yt gcrdy web t*  
+* *ISQA latest ai testing GREAT Concept*  
+* *ui patterns ,*  
+* *yt ux sme glean ux 1.5h ,*  
+* *dont make me think*  
+* *Agile : Scrum guide 2020*  
+* *JIRA : yt define agile , k jira , yt bhanu jira*  
+* *study : k reading*  
+* *writing : 50 tools writer , neera m writer bk*  
+* *mgmt : working backwards*  
+* *yt self learning , Digital Literacy ,60 vid*  
+* *ttube chatgpt*  
+* *tttube gemini*  
+* *ttube copilot TBD*  
+* *gpt sabrina*  
+* *gpt prompts*  
+* *gsuite : Chrome , G drive , g keep , g cal , Youtube*  
+* *browser : docs opera , yt firefox , ff seniors*  
+* *win : Win 10 , notepad , Ms project , teams , onenote , edge*  
+* *utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit*
 
 
 
