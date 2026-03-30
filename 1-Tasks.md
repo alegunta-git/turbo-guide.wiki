@@ -1,3 +1,7 @@
+## gd wi
+* lt150 
+* t300
+
 ## April
 * bbmp tax
 * ppf amt 
@@ -24,10 +28,3 @@
 * Etw img for stocks analyze w gemini
 
 
-## gd wi
-* tasks single page 
-* links  normal
-* l misc
-* l tech
-* lt150 
-* t300
