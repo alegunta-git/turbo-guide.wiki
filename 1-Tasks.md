@@ -17,6 +17,7 @@
 * Pc Blsd tr
 * PC exercise tracker
 * sb gmail - algo to triage emails
+* doc dentist , fup crown , implant
 
 ## Ideas
 * Download upsc topper notes ( id 20)
