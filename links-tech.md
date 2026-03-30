@@ -11,6 +11,7 @@
 
 ## Chrome 
 * Browser basics : https://youtu.be/FxirRVJWUTs?si=Du_mphenwjEtgDeM
+* Split Tabs IMP : https://youtu.be/KzBs_Jwg7tM?si=OHCxvKmT2nO2pjOF
 * Chrome Split view  https://www.youtube.com/watch?v=EgiChXnQZM4&list=WL&index=5&pp=gAQBiAQBsAgC
 * [Read Webpages](https://www.youtube.com/watch?v=Iln9oG8Rsig&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=6)
 * [copy and paste content webpage](https://www.youtube.com/watch?v=eit7LZfWmGU)
@@ -52,6 +53,8 @@
 * filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
 * Self Learning Basics https://youtube.com/playlist?list=PLkW9FMxqUvya_GWnQ-xpdwe7BKVg4m7_x&si=9AI0TIJHufxQ6IKh
 * https://ceu.libguides.com/google-techniques/basic
+* srch g img https://youtu.be/lkVlcjeusjA?si=A1CoMVEBr4FUoDiS
+
 
 ## youtube viewers
 * recommendations https://youtu.be/Wn9twYUXw6w?si=WlofLRR26v8MF5pj
@@ -72,4 +75,18 @@
 * Google Flights Extension https://youtu.be/Kmt1C5HxEGU?si=FTPaQmZJjVMjemSo
 * Web Page Summary https://youtu.be/fFtBQthrizY?si=DP5RUG-Pupx0BJyD
 * Google Gemini Uses for Everyday Life! https://youtu.be/5LetLwpsiW0?si=v4QqUMFnSGRvMO3s
+* claude org data https://youtu.be/RStRk83HmMk?si=ao-f6mjuZG04BBES
+* cp paste gpt https://youtu.be/wbHeOOAFHSc?si=g6b1H0uUY1H4E-wn
+* cp gpt https://youtu.be/dl0VxUS0QFo?si=jwSPqFnnUcKTPlSZ
+* 
 
+## APA
+* apa table https://youtu.be/f7WomKsmeuI?si=iYpID3xBHtlQ_Kpz
+* table https://youtu.be/-Ll2VmUPJQY?si=QkXZjMUVn9DijGVl
+* IMP cp md g docs https://youtu.be/wFC9LjkoZwI?si=KCE-K5A7S1gW_glO
+* md code blocks https://youtu.be/pVrVsfmnwnc?si=IFXlH7hFYtmGiwNm
+
+## Health
+* vitamins discssusion https://youtu.be/r6RRYxMXQTI?si=m3VvA9oTZ2ib4jRR
+* walk after meal https://youtu.be/melXA2DWpIM?si=Fv0TM6-_gqI0G-qC
+* methulu https://youtu.be/MUhvbWv5Ubw?si=xeuBnKChkrcLwk87
