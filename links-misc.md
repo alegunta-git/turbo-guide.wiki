@@ -23,3 +23,7 @@
 * HealthPlix EMR Product Videos https://youtube.com/playlist?list=PLgzEAuCM2--EdXcqIrgGUziTenU2uYVFH&si=VCKJ1WpSLw95oYLL
 * Maps for UPSC Prep [https://mapsforupsc.com/important-maps-for-upsc-preparation/](https://mapsforupsc.com/important-maps-for-upsc-preparation/)  
 * Google sheets [https://support.google.com/docs/table/25273?hl=en](https://support.google.com/docs/table/25273?hl=en)
+* https://www.rediff.com/getahead/report/the-25-year-sip-strategy-to-retire-at-50/20260330.htm
+* GitHub - Michaelliv/markit: 🖍️ Convert anything to markdown. Mark it. · GitHub https://share.google/J2OJdyNLqkedaoTkW
+* https://www.gsmarena.com/top_10_trending_phones_of_week_13-news-72157.php
+* https://browser.samsung.com/board/news?slug=Samsung%20Takes%20Its%20Browser%20Beyond%20Mobile%2C%20Extending%20Agentic%20AI%20Across%20Devices
