@@ -3,17 +3,19 @@ Welcome to the turbo-guide wiki!
 ## Themes
 | Category | Topic                               | Status | Notes                                  |
 |----------|-------------------------------------|--------|----------------------------------------|
-| Language | s kannada                           |        |                                        |
-|          | eng prefix suffix                   |        |                                        |
-|          |                                     |        |                                        |
-| LIG      | cooking                             |        | how to                                 |
-|          | driving                             |        |                                        |
-|          | travel                              |        | lonely planet series                   |
-|          |                                     |        |                                        |
 | Q bank   | Leetcode 150                        |        | use ai , rvsn                          |
 |          | PM300                               |        | use ai for ans                         |
 |          |                                     |        |                                        |
 | ETW      | Qs                                  |        | rvw qs , read tips , note action items |
+|          |                                     |        |                                        |
+| Study    | s kannada                           |        |                                        |
+|          | eng prefix suffix                   |        |                                        |
+|          | eng grammar                         |        |                                        |
+|          | map reading IN                      |        |                                        |
+|          |                                     |        |                                        |
+| LIG      | cooking                             |        | how to                                 |
+|          | driving                             |        |                                        |
+|          | travel                              |        | lonely planet series                   |
 |          |                                     |        |                                        |
 | ai       | g search                            | ?      |                                        |
 |          | gpt prompts                         | WIP    |                                        |
@@ -26,7 +28,11 @@ Welcome to the turbo-guide wiki!
 |          | Github                              |        | read docs                              |
 |          | Jenkins                             |        |                                        |
 |          |                                     |        |                                        |
-| SDLC     | BSA series FE, Web, DB, API, Mobile |        |                                        |
+| SDLC     |  BSA Series                         |        |                                        |
+|          |  FE and Web                         |        |                                        |
+|          |  Database                           |        |                                        |
+|          |  API                                |        |                                        |
+|          |  Mobile                             |        |                                        |
 | IT Cert  | PMP, Agile, SAFE, AWS, BABOK, ISQA  |        |                                        |
 
 ## In Progress
