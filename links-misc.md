@@ -1,4 +1,7 @@
 ## Misc
+* delete apps mac https://youtu.be/mcKay1dYFmM?si=fFbIznDRPwdfuojW
+* ats resume https://youtu.be/6HPs3i2Nth0?si=RYr19SNMRHtfBhSF
+* xls pdf print https://youtu.be/1Gv-t18g6_s?si=2yavP0jHOv72SV6A
 * apple iphone user guide https://support.apple.com/en-in/guide/iphone/iph9e04f3be2/ios
 * evernote webclipper : https://youtu.be/q* iToNm6XH4?si=Y4wSZiLbhvh6zQqq
 * https://www.xda-developers.com/onenote-vs-bear-the-clash-of-note-taking-titans/
