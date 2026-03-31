@@ -9,7 +9,6 @@
 * buy  wallet
 * lib bks (a) q read (b) notes (c) ho bks vst mg road
 * uc (a) buy stuff (b) bk slot bathroom
-* uc slot for oven checkup
 
 
 ## todos
