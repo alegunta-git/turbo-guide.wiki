@@ -15,7 +15,6 @@
 ## todos
 * PC Expense xls
 * Pc Blsd tr
-* PC exercise tracker
 * sb gmail - algo to triage emails
 * doc dentist , fup crown , implant
 
