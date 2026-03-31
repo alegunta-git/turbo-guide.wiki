@@ -1,7 +1,3 @@
-## gd wi
-* lt150 
-* t300
-
 ## April
 * bbmp tax
 * ppf amt 
