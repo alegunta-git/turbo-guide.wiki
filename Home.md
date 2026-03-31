@@ -53,12 +53,19 @@ Welcome to the turbo-guide wiki!
 * Dan 3 pdf g search
 
 ## BSA series 
-* _yt onsite bsa shorts 2hrs_
-* _yt pradeepa agile po_
-* yt pradeepa vid 100 (R1 ai , R2 rvw)
-* _bk Mastering Reqs process_
-* _RUP reqs process_
-* RML Patterns
+
+
+
+|**Topic**|**Date**|
+|-|-|
+|yt onsite bsa shorts 2hrs|Jan|
+|yt pradeepa agile po|Jan|
+|yt pradeepa vid 100 (R1 ai , R2 rvw)||
+|Mastering Reqs process|Feb|
+|RUP reqs process|Feb|
+|RML Patterns||
+
+
 
 
 ## completed
