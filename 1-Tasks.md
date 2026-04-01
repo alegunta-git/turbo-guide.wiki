@@ -1,25 +1,21 @@
-## todos
-* PC Expense xls
-* Pc Blsd tr
-* sb gmail - algo to triage emails
-
 Leetcode 150    
 | Task                   | Status |
 |------------------------|--------|
-| add 150 to wi page     | Y , 30,     |
 | add hints              | WIP 31 ,       |
 | add constraints        |        |
 | add code to wi page    |        |
 | screenshots            |        |
-| revision               |        |
 
 Q 300   
 | Task                    | Status |
 |-------------------------|--------|
 | add 300 to wi page      | Y ,30     |
 | add solution to wi page |        |
-| revision                |        |
 
+
+## PC
+* PC Expense xls
+* Pc Blsd tr
 
 
 ## April
@@ -36,6 +32,8 @@ Q 300
 
 ## Later
 * doc dentist , fup crown , implant
+* sb gmail - algo to triage emails
+
 
 ## Ideas
 * Download upsc topper notes ( id 20)
