@@ -1,7 +1,6 @@
 Leetcode 150    
 | Task                   | Status |
 |------------------------|--------|
-| add hints              | WIP 31 ,       |
 | add constraints        |        |
 | add code to wi page    |        |
 | screenshots            |        |
