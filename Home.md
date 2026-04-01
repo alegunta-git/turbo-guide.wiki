@@ -32,6 +32,31 @@ Welcome to the turbo-guide wiki!
 * 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
 
 
+## Scrub Wiki
+March
+| Date | Hours | Tasks                                |
+|------|-------|--------------------------------------|
+| 9    | 6     | mv wi gd                             |
+| 10   | 5     | mv wi gd                             |
+| 12   | 6     | sb gd2 pins , rename folder          |
+| 13   | 8     | sb gd1 folders ,sb pins p            |
+| 14   | 6     | sb pins mv gd2                       |
+| 19   | 8     | sb rdg ,tasks , vendor , bills , inv |
+| 21   | 5     | sb pins                              |
+| 22   | 5     | sb pins                              |
+| 24   | 4     | rollback , sb folders lost and found |
+| 25   | 3     | trackers docs sb wi                  |
+| 26   | 6     | sb pins tools                        |
+| 27   | 2     | sb pins                              |
+| 28   | 3     | sb tasks ,sb etw pins                |
+| 30   | 2     | 12-2a , mv lt150 scrub it , q300     |
+| 31   | 1.5   | Rdg tables , sb misc                 |
+
+April
+| Date | Hours | Tasks            |
+|------|-------|------------------|
+| 1    |       | tasks , trackers |
+| 2    |       |                  |
 
 
 
