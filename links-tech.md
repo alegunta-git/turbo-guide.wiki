@@ -52,9 +52,14 @@
 * [g search reunion](https://youtu.be/gHGDN9*oFJE?si=Ddl0Rez84DM5OYNc)
 * filter copy g search :https://youtu.be/8tZuRKsfCps?si=EKqpcwEcI4XObapZ
 * Self Learning Basics https://youtube.com/playlist?list=PLkW9FMxqUvya_GWnQ-xpdwe7BKVg4m7_x&si=9AI0TIJHufxQ6IKh
-* https://ceu.libguides.com/google-techniques/basic
 * srch g img https://youtu.be/lkVlcjeusjA?si=A1CoMVEBr4FUoDiS
+* https://ceu.libguides.com/google-techniques/basic
 
+
+## websites
+* how to website https://youtube.com/playlist?list=PLcj1hoELXJTEiKGOnydN6KIGB6MpUMY71&si=6nPo-WZOeVqh_qvc
+* pdf ebook search https://youtu.be/wx4_UxjEX_k?si=7kcdole-ltl4QlQn
+* how to read textbook https://www.youtube.com/watch?v=MxvhJ5sO4Rg
 
 ## youtube viewers
 * recommendations https://youtu.be/Wn9twYUXw6w?si=WlofLRR26v8MF5pj
