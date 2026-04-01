@@ -1,15 +1,15 @@
-Leetcode 150    
-| Task                   | Status |
-|------------------------|--------|
-| add constraints        |        |
-| add code to wi page    |        |
-| screenshots            |        |
+## List Projects
+Places IN
+* refer to map , update names
 
-Q 300   
-| Task                    | Status |
-|-------------------------|--------|
-| add 300 to wi page      | Y ,30     |
-| add solution to wi page |        |
+Leetcode 150    
+* add constraints	
+* add code to wi page	
+* screenshots
+
+q 300
+* add 300 to wi page
+* add solution to wi page
 
 
 ## PC
