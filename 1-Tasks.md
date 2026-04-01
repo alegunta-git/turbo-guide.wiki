@@ -13,7 +13,6 @@ q 300
 
 
 ## PC
-* PC Expense xls
 * Pc Blsd tr
 
 
