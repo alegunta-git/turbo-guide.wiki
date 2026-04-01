@@ -1,3 +1,8 @@
+## todos
+* PC Expense xls
+* Pc Blsd tr
+* sb gmail - algo to triage emails
+
 ## April
 * bbmp tax
 * ppf amt 
@@ -10,11 +15,7 @@
 * lib bks (a) q read (b) notes (c) ho bks vst mg road
 * uc (a) buy stuff (b) bk slot bathroom
 
-
-## todos
-* PC Expense xls
-* Pc Blsd tr
-* sb gmail - algo to triage emails
+## Later
 * doc dentist , fup crown , implant
 
 ## Ideas
