@@ -417,6 +417,9 @@ Book Search cmds
 * Search for Python developers in Berlin: language:python location:"Berlin"
 * Search for repositories with high engagement: forks:>10000 stars:>50000
 
+## gpt prompts
+Looking for a new electric car with a budget of  $60,000. Requirements: Range >300 miles, seating for 5 people. Give a detailed comparison of specs, including cargo space. Put the results in a table.
+
 
 
 
