@@ -31,57 +31,38 @@ Welcome to the turbo-guide wiki!
 | TM   | 3  | 3  | 3  | 3  |
 * 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
 
+radio
+* https://akashvani.gov.in/radio/live.php
+* https://radiosindia.com/fmrainbowvijayawada.html
+* https://fortelabs.com/blog/the-design-of-a-weekly-review/
 
-## Scrub Wiki
-March
-| Date | Hours | Tasks                                |
-|------|-------|--------------------------------------|
-| 9    | 6     | mv wi gd                             |
-| 10   | 5     | mv wi gd                             |
-| 12   | 6     | sb gd2 pins , rename folder          |
-| 13   | 8     | sb gd1 folders ,sb pins p            |
-| 14   | 6     | sb pins mv gd2                       |
-| 19   | 8     | sb rdg ,tasks , vendor , bills , inv |
-| 21   | 5     | sb pins                              |
-| 22   | 5     | sb pins                              |
-| 24   | 4     | rollback , sb folders lost and found |
-| 25   | 3     | trackers docs sb wi                  |
-| 26   | 6     | sb pins tools                        |
-| 27   | 2     | sb pins                              |
-| 28   | 3     | sb tasks ,sb etw pins                |
-| 30   | 2     | 12-2a , mv lt150 scrub it , q300     |
-| 31   | 1.5   | Rdg tables , sb misc                 |
+gs
+* Trending Searches India https://trends.google.co.in/trending?geo=IN
+* https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
+* https://www.google.com/finance/?hl=en
+* https://www.google.com/advanced_search (iphone 15 Site: verge.com)
 
-April
-| Date | Hours | Tasks            |
-|------|-------|------------------|
-| 1    |       | tasks , trackers |
-| 2    |       |                  |
+th editorial
+* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 
+## Press Release
+* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## news
+* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
+* https://www.andhrajyothy.com/
+* https://epaper.sakshi.com/
+* [The Indian Express](https://indianexpress.com/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+* https://www.nytimes.com/
+* https://economictimes.indiatimes.com/?from=mdr
+* https://www.financialexpress.com/
+* https://thebetterindia.com/
 
 
 
