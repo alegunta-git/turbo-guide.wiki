@@ -157,3 +157,16 @@ Misc
 gadgets
 * https://www.gsmarena.com/top_10_trending_phones_of_week_13-news-72157.php
 * https://browser.samsung.com/board/news?slug=Samsung%20Takes%20Its%20Browser%20Beyond%20Mobile%2C%20Extending%20Agentic%20AI%20Across%20Devices
+
+
+**JOURNALISM**
+* [https://www.androidpolice.com/google-news-tips-and-tricks/](https://www.androidpolice.com/google-news-tips-and-tricks/)  
+* [https://www.easymedia.in/reporters-use-twitter-get-news/](https://www.easymedia.in/reporters-use-twitter-get-news/)  
+* [https://ashlit.in/category/journalism/](https://ashlit.in/category/journalism/)
+
+**BOOK publishing**
+* [https://www.bisg.org/complete-bisac-subject-headings-list](https://www.bisg.org/complete-bisac-subject-headings-list)  
+* How to format your book manuscript in Google Docs [https://youtu.be/n3FuYirs438?si=MaOdJBSgeDiILUeM](https://youtu.be/n3FuYirs438?si=MaOdJBSgeDiILUeM)  
+* [https://designingthemind.org/blog/how-to-read-a-book-10-tips-for-reading-nonfiction-and-organizing-knowledge/](https://designingthemind.org/blog/how-to-read-a-book-10-tips-for-reading-nonfiction-and-organizing-knowledge/)  
+* [https://rpc.cfainstitute.org/blogs/enterprising-investor/2016/how-to-read-financial-news-tips-from-portfolio-managers](https://rpc.cfainstitute.org/blogs/enterprising-investor/2016/how-to-read-financial-news-tips-from-portfolio-managers)  
+* [https://www.zorbabooks.com/pricing-strategies-for-indian-authors-courts-%E2%82%B949-%E2%82%B999-price-point-success/\#:\~:text=%E2%97%8F%20%240.99%E2%80%93%242.99%20%E2%86%92%20Promotional,%E2%97%8F%20Avoiding%20promotional%20discounts%20altogether](https://www.zorbabooks.com/pricing-strategies-for-indian-authors-courts-%E2%82%B949-%E2%82%B999-price-point-success/#:~:text=%E2%97%8F%20%240.99%E2%80%93%242.99%20%E2%86%92%20Promotional,%E2%97%8F%20Avoiding%20promotional%20discounts%20altogether)
