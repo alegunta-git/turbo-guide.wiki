@@ -1,4 +1,4 @@
-## Themes
+## Tools
 | Topic                              | Status | Notes                                  |
 |------------------------------------|--------|----------------------------------------|
 | **ai**                             |        |                                        |
@@ -13,19 +13,17 @@
 | Github                             |        | read docs                              |
 | Jenkins                            |        |                                        |
 
-## g search
-* g adv usage 
-* Dan 3 pdf g search
 
-## Tools
+Tools
 * docs github
 * jenkins
 * JIRA
 * Planview docs
-* MS prj 
+* g search
+* g adv usage 
 
 
-## completed
+**completed**
 devops tools
 * Yt github nepali sme 
 
