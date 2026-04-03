@@ -1,3 +1,29 @@
+**Searching Beyond Googling**
+* Searching for Images
+* Searching for Videos
+* Searching for News
+* Searching for Books
+* Searching for Finance
+* Searching for Products
+* Searching for Travel
+* Searching for Maps
+* Searching for You!
+
+IMP
+* **windows cheatsheet** ,video easy recipes , life quotes
+
+**keywords**
+* Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
+* Keyword + "top 10 tools" "favorite resources" "recommended sites" 
+* Keyword + "whitepapers" "videos"  "podcasts"  "research" 
+* "list of + Keyword + sites" ,  Keyword + site:.edu , Keyword + site:.info 
+* Keyword + "intitle:resources" "news"/"industry news" 
+* Keyword + filetype:doc/docx/xls/ppt/pdf 
+* Keyword + inurl:links/resources 
+
+
+
+
 ## Google Search
 
 **Dan IRE Tipsheet 2016**
@@ -15,15 +41,7 @@
 * [domain tutorial/seminar/training/lesson/lecture]
 * g shopping . amz shopping
 
-**keywords**
-* Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
-* Keyword + "top 10 tools" "favorite resources" "recommended sites" 
-* Keyword + "whitepapers" "videos"  "podcasts"  "research" 
-* "list of + Keyword + sites" ,  Keyword + site:.edu , Keyword + site:.info 
-* Keyword + "intitle:resources" "news"/"industry news" 
-* Keyword + filetype:doc/docx/xls/ppt/pdf 
-* Keyword + inurl:links/resources 
-* **windows cheatsheet** ,video easy recipes , life quotes
+
 
 **Operators**
 * “tesla coil” OR “jacobs ladder”
@@ -124,16 +142,7 @@
 
 ## Vertical Search
 
-**Searching Beyond Googling**
-* Searching for Images
-* Searching for Videos
-* Searching for News
-* Searching for Books
-* Searching for Finance
-* Searching for Products
-* Searching for Travel
-* Searching for Maps
-* Searching for You!
+
 
 **Google Images**
 * introduction to accounting book , machine intelligence diagram
@@ -269,9 +278,6 @@ Book Search cmds
 * statistics , numbers , data set ,  fast facts , time series analysis
 
 
-
-
-
 ## SDLC 
 
 **BSA**
@@ -327,6 +333,9 @@ Book Search cmds
 **Interview Questions**
 * site:glassdoor.com Java Developer interview questions 
 * oracle sql queries OR Examples for interviews
+
+
+## Dorks
 
 **g dork**
 * Machine learning file type: pdf
