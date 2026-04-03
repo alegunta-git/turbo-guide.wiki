@@ -1,3 +1,11 @@
+gtd
+* IMP read blogs 
+Analog Office - Make Your Paper Notebooks Useful
+https://analogoffice.net/2022/06/23/make-your-paper.html#:~:text=A%20capture%20notebook%20works%20like,I%20capture%20those%20too.
+* https://www.howtogeek.com/8-open-source-apps-that-save-money-and-beat-their-commercial-alternatives/
+
+
+
 ## Misc
 * delete apps mac https://youtu.be/mcKay1dYFmM?si=fFbIznDRPwdfuojW
 * ats resume https://youtu.be/6HPs3i2Nth0?si=RYr19SNMRHtfBhSF
