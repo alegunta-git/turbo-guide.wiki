@@ -20,6 +20,16 @@
 * Keyword + filetype:doc/docx/xls/ppt/pdf 
 * Keyword + inurl:links/resources 
 
+**seo queries**
+* Informational : how , what , who , where , why , guide , tutorial , resource , help , ideas , tips , learn , examples
+* Navigational : brand names , name of proaduct , name of service 
+* Investigation : best , top , pricing , review , attribute of product , comparison 
+* txn/shopping : buy , coupon , order , [city] type of store , purchase , cheap , price 
+* Financial : Spending, budget, balance sheets,  ratios, filing,
+* Demography : Census,population, estimates, projections, survey
+* Public Opinion : Sampling, survey, public opinion, polling
+* Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
+* statistics , numbers , data set ,  fast facts , time series analysis
 
 ## Images
 **Google Images**
@@ -61,6 +71,30 @@
 
 ## Edu
 
+**upsc exam prep g search commands**
+* gst upsc
+* gst wiki 
+* pt 365
+* padma award winners 2025 
+* geography previous years upsc prelims questions topic wise 
+* upsc prelims history topic wise questions
+* financial intelligence unit upsc
+* upsc previous years toppers answer booklet download
+* upsc monthly current affairs pdf
+* upsc mains gs2 ngo
+* child marriage amendment bill 2021 prs india
+* recent government policies
+* women reservation bill prs india
+
+**Tutorial**
+* quadratic equation tutorial , sailing tutorial
+* Google talks OR lectures , model airplanes how-to
+* bay area resource for teachers ,  howard university lectures.
+* what is the area of a circle , solve rhombus
+* “machine intelligence” overview filetype:ppt site:.stanford.edu
+* “machine intelligence” overview filetype:ppt [site:.gov]
+
+
 ## Books
 
 Book Search cmds
@@ -99,7 +133,16 @@ Book Search cmds
 - how to buy phone in amazon
 
 ## Travel
-
+**Trip planner**
+* paris destination guide filetype:pdf , itineraries, weather reports
+* Add "destination" or "vacation" (such as "Europe" or "Bangkok") ,  
+* "best family vacations" , things to do in london ,  top things to do in london 
+* airfare and hotel price  comparisons ,vacation package "usa"  discount or deal -cruise
+* new york map  ,  newyork  population , newyork weather , newyork sunrise
+* chicago attractions  , Chicago events , Chicago hotels ,
+* distance from Seattle to Taipei (distance , trains , flights)
+* restaurants near me  , food joints <pin code> , italian restaurant near abc 
+* hello in abc lang , festivals <year>
 
 ## JobS
 
@@ -118,11 +161,17 @@ Book Search cmds
 * site:glassdoor.com Java Developer interview questions 
 * oracle sql queries OR Examples for interviews
 
+## LIG
+**Health**
+* “headache relief”  ,  list of essential oils for colds  ,  
+* nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
+
+**recipes**
+* naan recipes site:.in
 
 
-## Google Search
 
-**Dan IRE Tipsheet 2016**
+## Google Search , Dan R Trg
 * wikipedia , references , talk page , CATEGORY Wikipedia entries.
 * images -> “electric motor” motorcycle diagram ,
 * youtube videos 
