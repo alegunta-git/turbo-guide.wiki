@@ -9,10 +9,9 @@
 * Searching for Maps
 * Searching for You!
 
-IMP
-* **windows cheatsheet** ,video easy recipes , life quotes
 
-**keywords**
+## SEO
+* **windows cheatsheet** ,video easy recipes , life quotes
 * Keyword + "top 10 resources"/"top resources" , "top 10 sites" , "top 10 articles" , 
 * Keyword + "top 10 tools" "favorite resources" "recommended sites" 
 * Keyword + "whitepapers" "videos"  "podcasts"  "research" 
@@ -21,6 +20,103 @@ IMP
 * Keyword + filetype:doc/docx/xls/ppt/pdf 
 * Keyword + inurl:links/resources 
 
+
+## Images
+**Google Images**
+* introduction to accounting book , machine intelligence diagram
+* parts of web page , Anatomy of a Landing Page , cichlid evolution
+* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
+* domain diagram ( planetary gear diagram , "electric motor" motorcycle diagram)
+* bicycle parts ,bicycle diagram , sailing tutorial ,ship sails diagram
+* Sales funnel png , customer relationship management ,  machine intelligence diagram 
+* cat gifs , "wild animals" , Education icon 
+* pizza  intitle:infographic inurl:infographic , gdpr intitle:infographic OR inurl:infographic 
+* gi : blue wildflowers henry coe image collection/album
+* tesla - face , tesla coil – images , Tesla , Type : Face , Photo , clip art
+* football field - green color - images ( filter : blue color) ,
+
+
+## Videos
+
+**youtube videos**
+* cats - click tabs for videos images , options more menu
+* how to make a pizza , how do i replace my bike chain
+* how to repair flat tyre , how to paint a room
+* Cichlid evolution - check images / yt videos
+* Youtube : Filters(PL/Viewcount) , Playlists , Shorts 
+* #youtubetipsandtricks 
+* 1940s passenger trains ,paper tricks 
+* movies trailers ,parks and recreation episodes 
+* latest songs , “avatar songs” , songs by creed , 
+* google hacks , this year ,short / python programming , short / math tricks , long  , 
+* startup , channel | learn german , channel
+* allintitle : "beautiful places" 
+
+## News
+
+**movies and tv shows**
+* movies near me , star wars release date
+* titanic casts | budget | characters | director
+* Lyrics , songs by creed , “avatar songs” , 
+
+## Edu
+
+## Books
+
+Book Search cmds
+* book summary good to great
+* amz - amazon services in action - customers also viewed
+* amazon books best sellers 2024
+* G search : books business analyst / data structures and algorithms / devops / project management / agile 
+* intitle:index.of?pdf java complete reference
+* books by Tom clancy , favorite * book 
+* new york times best sellers , Amazon Recommendations
+* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
+
+## Finance
+
+## Shopping
+**Shopping**
+* bathroom redesign ideas  , "circular knitting needles"
+* photos professionally printed on canvas , “solar powered air conditioner,”  
+* google pixel 3 review , apple source :times of india , macbook pro store:amazon.com 
+* laptop rs30000..40000 ,intitle:2022 laptops for students  
+* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
+* ifb customer service number , (best | worst) office suite
+
+
+**yt amz search**
+- amazon online grocery shopping
+- Lehenga
+- Clothing
+- Gift boyfriend 
+- Amazon alexa ad
+- Gift card
+- How to order items from amazon
+- How tobtrack delivery on amazon
+- How to call customer care on amazon
+- Mobile phone
+- how to buy phone in amazon
+
+## Travel
+
+
+## JobS
+
+**JS and Hashtags**
+* #jobs    #recruitment   #hiring   #careers  #itpm
+* site:linkedin.com "founder we're hiring"
+* site:docs.google.com/spreadsheets intitle:startups
+* top companies to work for in 2022  
+
+**Xray search queries**
+* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
+* resume tips intext:summary , abc jobs site:glassdoor.com
+* developer profile summary examples linkedin 
+
+**Interview Questions**
+* site:glassdoor.com Java Developer interview questions 
+* oracle sql queries OR Examples for interviews
 
 
 
@@ -140,39 +236,6 @@ IMP
 * site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
 * related:github.com , site:livecodestream.dev machine learning
 
-## Vertical Search
-
-
-
-**Google Images**
-* introduction to accounting book , machine intelligence diagram
-* parts of web page , Anatomy of a Landing Page , cichlid evolution
-* domain infographic ( gdpr intitle:infographic OR inurl:infographic)
-* domain diagram ( planetary gear diagram , "electric motor" motorcycle diagram)
-* bicycle parts ,bicycle diagram , sailing tutorial ,ship sails diagram
-* Sales funnel png , customer relationship management ,  machine intelligence diagram 
-* cat gifs , "wild animals" , Education icon 
-* pizza  intitle:infographic inurl:infographic , gdpr intitle:infographic OR inurl:infographic 
-* gi : blue wildflowers henry coe image collection/album
-* tesla - face , tesla coil – images , Tesla , Type : Face , Photo , clip art
-* football field - green color - images ( filter : blue color) ,
-
-**Videos**
-* cats - click tabs for videos images , options more menu
-* how to make a pizza , how do i replace my bike chain
-* how to repair flat tyre , how to paint a room
-* Cichlid evolution - check images / yt videos
-
-
-**youtube videos**
-* Youtube : Filters(PL/Viewcount) , Playlists , Shorts 
-* #youtubetipsandtricks 
-* 1940s passenger trains ,paper tricks 
-* movies trailers ,parks and recreation episodes 
-* latest songs , “avatar songs” , songs by creed , 
-* google hacks , this year ,short / python programming , short / math tricks , long  , 
-* startup , channel | learn german , channel
-* allintitle : "beautiful places" 
 
 **News**
 * top stories <Place> , Latest news  , headlines today 
@@ -186,27 +249,7 @@ IMP
 * Twitter  : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
 * shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
 
-**Shopping**
-* bathroom redesign ideas  , "circular knitting needles"
-* photos professionally printed on canvas , “solar powered air conditioner,”  
-* google pixel 3 review , apple source :times of india , macbook pro store:amazon.com 
-* laptop rs30000..40000 ,intitle:2022 laptops for students  
-* lenovo g62 + review + site:wordpress.com (ratings , price , comparison)
-* ifb customer service number , (best | worst) office suite
 
-
-**yt amz search**
-- amazon online grocery shopping
-- Lehenga
-- Clothing
-- Gift boyfriend 
-- Amazon alexa ad
-- Gift card
-- How to order items from amazon
-- How tobtrack delivery on amazon
-- How to call customer care on amazon
-- Mobile phone
-- how to buy phone in amazon
 
 **upsc exam prep g search commands**
 * gst upsc
@@ -224,15 +267,7 @@ IMP
 * women reservation bill prs india
 
 
-Book Search cmds
-* book summary good to great
-* amz - amazon services in action - customers also viewed
-* amazon books best sellers 2024
-* G search : books business analyst / data structures and algorithms / devops / project management / agile 
-* intitle:index.of?pdf java complete reference
-* books by Tom clancy , favorite * book 
-* new york times best sellers , Amazon Recommendations
-* Book Reviews : Refer to Good reads , Browse Amazon reviews , 
+
 
 **Tutorial**
 * quadratic equation tutorial , sailing tutorial
@@ -254,10 +289,7 @@ Book Search cmds
 * hello in abc lang , festivals <year>
 
 ## Domain Search
-**movies and tv shows**
-* movies near me , star wars release date
-* titanic casts | budget | characters | director
-* Lyrics , songs by creed , “avatar songs” , 
+
 
 **Health**
 * “headache relief”  ,  list of essential oils for colds  ,  
@@ -319,20 +351,6 @@ Book Search cmds
 * intitle:learn regular expression regex 
 * inurl:unspalsh.com "keyboard" , allurl:javascript patterns
 
-**JS and Hashtags**
-* #jobs    #recruitment   #hiring   #careers  #itpm
-* site:linkedin.com "founder we're hiring"
-* site:docs.google.com/spreadsheets intitle:startups
-* top companies to work for in 2022  
-
-**Xray search queries**
-* "software engineer"  (location) (intitle:"resume for" OR intitle:"resume of")
-* resume tips intext:summary , abc jobs site:glassdoor.com
-* developer profile summary examples linkedin 
-
-**Interview Questions**
-* site:glassdoor.com Java Developer interview questions 
-* oracle sql queries OR Examples for interviews
 
 
 ## Dorks
