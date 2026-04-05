@@ -187,39 +187,17 @@ Book Search cmds
 
 
 ## Google Search , Dan R Trg
+
+
+**src of information**
 * wikipedia , references , talk page , CATEGORY Wikipedia entries.
 * images -> “electric motor” motorcycle diagram ,
-* youtube videos 
-* define term , ["childhood * obesity"] , cold * treatment 
-* domain glossary , domain dictionary 
-* domain diagram , domain infographic
 * blogs , forums ,conference ,social nw , fb ,tw , association 
+* youtube videos 
 * QA sites Stack Exchange , reddit site search 
 * g books (toc) , best writers domain  ,  
 * g scholar ,ms research , papers , gov reports 
-* [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
-* [domain tutorial/seminar/training/lesson/lecture]
 * g shopping . amz shopping
-
-
-
-**Operators**
-* “tesla coil” OR “jacobs ladder”
-* related:amazon.com 
-* business plan 2008..2011 , seo news 2021..2022 , business plan 000000..000000 
-* ohio car buyer statistics 2019 ( NOT : statistics )
-* “digital marketing news"   "search Marketing guides"  ,  "power user guide"  , "direct sales" training
-* "winter jackers for women" , dance classes +jazz , science books +children
-* digital marketing OR content marketing  , (baseball OR soccer) athletes
-* intitle:self help books , intitle index of mp3
-* allintitle: best thai food in chicago ,healthy snacks , science projects
-* inurl:resources , ranking websites , startups , allinURL:seo competitor research
-
-**CSE**
-* Custom Search Engine	, Keyword : zss , URL with %S query : site:zapier.com/blog 
-
-
-**Google**
 * Google Tab search : ferrets | ferrets pictures | ferrests videos | ferrets news
 * single result - title , url , snippet , links into site
 * sagittarria : web images videos news shopping 
@@ -232,27 +210,86 @@ Book Search cmds
 * reviews "space.com" , **Lateral Browsing : Click command on links**
 * Search for communities; find conference; read proceedings
 
-**SERP pages**
-* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
-* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
-* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
-* Ads : Google Ads (Paid) , G Shopping  , Apps 
-* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
-* Knowledge Panel :  Container , Reviews , Streaming
-* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
 
 **Define**
 * define remittance / hdmi / pwned / gis
+* define term , ["childhood * obesity"] , cold * treatment 
+
+
+**domain**
+* domain glossary ,"cold recovery" , cold glossary ,
+* domain glossary , domain dictionary 
+* domain diagram , domain infographic
+* [domain tutorial/seminar/training/lesson/lecture]
+* [filetype:pdf domain] , Search for syllabi [site:.edu “machine intelligence” ] 
+
+
+**database**
+* fish/education/wildflower/medicine database
 * high technology industries ,
 * milk carton recycling pa
+* ohio car buyer statistics 2019 ( NOT : statistics )
 
-**Domain / Database**
-* domain glossary ,"cold recovery" , cold glossary , cold database
-* fish/education/wildflower/medicine database
+
+OR
+* “tesla coil” OR “jacobs ladder”
+* digital marketing OR content marketing  , (baseball OR soccer) athletes
+* dance classes +jazz , science books +children
+
+related
+* related:amazon.com 
+
+..oper
+* business plan 2008..2011 , seo news 2021..2022 , business plan 000000..000000 
+
+
+quotes
+* “digital marketing news"   "search Marketing guides"  ,  
+* "power user guide"  , "direct sales" training
+* "winter jackers for women" ,
+
+intitle
+* intitle:self help books , intitle index of mp3
+* allintitle: best thai food in chicago ,healthy snacks , science projects
+* inurl:resources , ranking websites , startups , allinURL:seo competitor research
+
+
+
+**CSE**
+* Custom Search Engine	, Keyword : zss , URL with %S query : site:zapier.com/blog 
+
 
 **How to queries**
 * outlook tips , outlook tricks 
 * “I have a flat tire” -> “repair a flat tire.” , “My head hurts” > “headache relief.”
+
+**Filetype**
+* filetype:pdf : search cheat sheet , tax forms , 
+* filetype:pdf technology trend report 2018 ,  consulting case interview ,
+* filetype:xls : checkbook , excel budget template , "super bowl winners" 
+* filetype:py regression
+* filetype:py regression [site:github.com]
+* marketing ebook filetype:pdf [site:neilpatel.com]
+* list of birds filetype:dat OR filetype:csv site:.edu
+* california condor filetype:pdf
+* the lewis and clark expedition filetype:kml
+* filetype:ppt high school geometry tutorial
+
+**SITE SEARCH**  
+* site:lifehacker.com keyboard shortcuts 
+* site:stackoverflow.com polymorphism 
+* site:makeuseof.com  productivity tips , python  , "laptop for students" 
+* site:kinsta.com "google search operators"  
+* site:gov tax forms | immigration statistics.
+* site:org OR site:edu "single-payer healthcare" 
+* site:quora.com  study tips  , site:org college admissions , site:nytimes.com college admissions 
+* site:microsoft.com windows security , site:apple.com iphone 4 scratches
+* bikes [site:.in] ,  einstein [site:.edu] , "fairy tales" [site:www.appuseries.com]
+* marketing + site:meetup.com  , blogging + site:quora.com
+* pizza site:tiktok.com OR site:vimeo.com OR Site:youtube.com
+* site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
+* related:github.com , site:livecodestream.dev machine learning
+
 
 **Maths/Coversion**
 * 978+456 ,   978-456 ,  978*456 ,  978/456  , 
@@ -274,104 +311,15 @@ Book Search cmds
 * "average length" elephant
 * Find Text web page Ctrl F
 
-**Filetype**
-* california condor filetype:pdf
-* the lewis and clark expedition filetype:kml
-* filetype:ppt high school geometry tutorial
-* filetype:py regression
-* filetype:py regression [site:github.com]
-* filetype:pdf : search cheat sheet , tax forms , technology trend report 2018 ,  consulting case interview ,
-* filetype:xls : checkbook , excel budget template , "super bowl winners" 
-* marketing ebook filetype:pdf [site:neilpatel.com]
-* list of birds filetype:dat OR filetype:csv site:.edu
+**SERP pages**
+* Local Search Results , Images , News , Videos , Events , Podcasts , Recipes
+* Web Results : Organic Results , Featured Snippets , Sitelinks  , Search by Photos , Voice
+* Related Searches , People Also Ask ,  , People Also Search For , Knowledge Graph ,Questions and Answers
+* Ads : Google Ads (Paid) , G Shopping  , Apps 
+* Travel: Guided Tours , Travel guide , Popular Destinations , Flight Info, Hotels ,Holiday Packages  ,Route Planner , Map
+* Knowledge Panel :  Container , Reviews , Streaming
+* Other results : Movies , Twitter , Sport Results , Stocks & Exchange Rates , Jobs
 
-**SITE SEARCH**  
-* site:kinsta.com "google search operators"  
-* site:gov tax forms | immigration statistics.
-* site:org OR site:edu "single-payer healthcare" 
-* site:quora.com  study tips  , site:org college admissions , site:nytimes.com college admissions 
-* site:lifehacker.com keyboard shortcuts 
-* site:stackoverflow.com polymorphism 
-* site:makeuseof.com  productivity tips , python  , "laptop for students" 
-* site:microsoft.com windows security , site:apple.com iphone 4 scratches
-* bikes [site:.in] ,  einstein [site:.edu] , "fairy tales" [site:www.appuseries.com]
-* marketing + site:meetup.com  , blogging + site:quora.com
-* pizza site:tiktok.com OR site:vimeo.com OR Site:youtube.com
-* site:Stackoverflow.com errors in stencil.js , site:fireship.io react hooks , 
-* related:github.com , site:livecodestream.dev machine learning
-
-
-**News**
-* top stories <Place> , Latest news  , headlines today 
-* shopping : hawaii , flights ,
-* Google News : Time range , fugu laws , timerange , japan news , presidents 1800.1900 , creative  writing
-
-**Social media search**
-* google search hacks reel , google search hacks instagram
-* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
-* Instagram :  site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
-* Twitter  : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
-* shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
-
-
-
-**upsc exam prep g search commands**
-* gst upsc
-* gst wiki 
-* pt 365
-* padma award winners 2025 
-* geography previous years upsc prelims questions topic wise 
-* upsc prelims history topic wise questions
-* financial intelligence unit upsc
-* upsc previous years toppers answer booklet download
-* upsc monthly current affairs pdf
-* upsc mains gs2 ngo
-* child marriage amendment bill 2021 prs india
-* recent government policies
-* women reservation bill prs india
-
-
-
-
-**Tutorial**
-* quadratic equation tutorial , sailing tutorial
-* Google talks OR lectures , model airplanes how-to
-* bay area resource for teachers ,  howard university lectures.
-* what is the area of a circle , solve rhombus
-* “machine intelligence” overview filetype:ppt site:.stanford.edu
-* “machine intelligence” overview filetype:ppt [site:.gov]
-
-**Trip planner**
-* paris destination guide filetype:pdf , itineraries, weather reports
-* Add "destination" or "vacation" (such as "Europe" or "Bangkok") ,  
-* "best family vacations" , things to do in london ,  top things to do in london 
-* airfare and hotel price  comparisons ,vacation package "usa"  discount or deal -cruise
-* new york map  ,  newyork  population , newyork weather , newyork sunrise
-* chicago attractions  , Chicago events , Chicago hotels ,
-* distance from Seattle to Taipei (distance , trains , flights)
-* restaurants near me  , food joints <pin code> , italian restaurant near abc 
-* hello in abc lang , festivals <year>
-
-## Domain Search
-
-
-**Health**
-* “headache relief”  ,  list of essential oils for colds  ,  
-* nutrition orange  , calories banana ,  cheeseburger vs spaghetti 
-
-**recipes**
-* naan recipes site:.in
-
-**seo queries**
-* Informational : how , what , who , where , why , guide , tutorial , resource , help , ideas , tips , learn , examples
-* Navigational : brand names , name of proaduct , name of service 
-* Investigation : best , top , pricing , review , attribute of product , comparison 
-* txn/shopping : buy , coupon , order , [city] type of store , purchase , cheap , price 
-* Financial : Spending, budget, balance sheets,  ratios, filing,
-* Demography : Census,population, estimates, projections, survey
-* Public Opinion : Sampling, survey, public opinion, polling
-* Statistics : abc population  , abc unemployment rate ,  search / Visualize Public Data 
-* statistics , numbers , data set ,  fast facts , time series analysis
 
 
 ## SDLC 
@@ -455,10 +403,6 @@ Book Search cmds
 * Search for Pandas files in JavaScript: pandas language:javascript
 * Search for Python developers in Berlin: language:python location:"Berlin"
 * Search for repositories with high engagement: forks:>10000 stars:>50000
-
-## gpt prompts
-Looking for a new electric car with a budget of  $60,000. Requirements: Range >300 miles, seating for 5 people. Give a detailed comparison of specs, including cargo space. Put the results in a table.
-
 
 
 
