@@ -63,11 +63,26 @@
 * allintitle : "beautiful places" 
 
 ## News
+**News**
+* top stories <Place> , Latest news  , headlines today 
+* shopping : hawaii , flights ,
+* Google News : Time range , fugu laws , timerange , japan news , presidents 1800.1900 , creative  writing
 
 **movies and tv shows**
 * movies near me , star wars release date
 * titanic casts | budget | characters | director
 * Lyrics , songs by creed , “avatar songs” , 
+
+
+## Social Media
+**Social media search**
+* google search hacks reel , google search hacks instagram
+* Pinterest : Infographics  , paris france , architecture , historical photos , art nouveau 
+* Instagram :  site:instagram.com ,  #libraries  , #illuminatedmansuscript  #shorts + "instagram story ideas"
+* Twitter  : Events, Threads , Top vs latest , Filters , Hashtags , Adv Search . Tech Support , Links , comments 
+* shopify twitter , phone recall @twitter  ,  #throwbackthursday  #windows ,bananas@twitter  @jsavitt
+
+
 
 ## Edu
 
