@@ -64,5 +64,11 @@ th editorial
 * https://www.financialexpress.com/
 * https://thebetterindia.com/
 
+## yt
+* https://learningcenter.unc.edu/tips-and-tools/annotating-texts/
+* ats resume https://youtu.be/6HPs3i2Nth0?si=IkHMMkCXaJOmmdK8
+* g search https://youtu.be/rn0s-luZfS8?si=VfwVPZsAKHS3AIo3
+* chrome now https://youtu.be/bEFNh4qEJTA?si=fRPFDwA9GXM1nQKA
+
 
 
