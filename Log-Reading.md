@@ -1,44 +1,32 @@
 ## Topics
 | Topic                              | Status | Notes                                  |
 |------------------------------------|--------|----------------------------------------|
-| **ai**                             |        |                                        |
+| Leetcode 150                       |  wip   | use ai , rvsn                          |
+| PM300                              |        | use ai for ans                         |
+| ETW Qs                             |        | rvw qs , read tips , note action items |
 | g search                           | Done   |                                        |
 | gpt prompts                        | WIP    | gemini , gpt , copilot                 |
-| **Tools**                          |        |                                        |
 | ms office                          | Done   |                                        |
 | g suite                            | Done   |                                        |
 | MS Project                         | Done   |                                        |
 | JIRA                               |        | yt videos                              |
 | Planview                           |        | help docs                              |
 | Github                             |        | read docs                              |
-| Jenkins                            |        |                                        |
-
-| Topic                              | Status | Notes                                  |
-|------------------------------------|--------|----------------------------------------|
-| **Q bank**                         |        |                                        |
-| Leetcode 150                       |        | use ai , rvsn                          |
-| PM300                              |        | use ai for ans                         |
-| **ETW**                            |        |                                        |
-| Qs                                 |        | rvw qs , read tips , note action items |
-| **Study**                          |        |                                        |
 | s kannada                          |        |                                        |
 | eng prefix suffix                  |        |                                        |
 | eng grammar                        |        |                                        |
 | map reading IN                     |        |                                        |
-| **LIG**                            |        |                                        |
 | cooking                            |        | how to                                 |
 | driving                            |        |                                        |
 | travel                             |        | lonely planet series                   |
 
 | Topic       | Status | Notes |
 |-------------|--------|-------|
-| **SDLC**    |        |       |
 | BSA Series  |        |       |
 | FE and Web  |        |       |
 | Database    |        |       |
 | API         |        |       |
 | Mobile      |        |       |
-| **IT Cert** |        |       |
 | PMP         |        |       |
 | Agile CSM   |        |       |
 | Agile CSPO  |        |       |
@@ -144,13 +132,6 @@ ms
 * win : Win 10 , notepad , Ms project , teams , onenote , edge 
 * utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit*
 
-
-misc
-* study : k reading 
-* writing : 50 tools writer , neera m writer bk 
-* mgmt : working backwards 
-* yt self learning , Digital Literacy ,60 vid 
-
 agile
 * Agile : Scrum guide 2020 
 * JIRA : yt define agile , k jira , yt bhanu jira 
@@ -165,3 +146,11 @@ ui
 * ui patterns , 
 * yt ux sme glean ux 1.5h , 
 * dont make me think 
+
+
+
+misc
+* study : k reading 
+* writing : 50 tools writer , neera m writer bk 
+* mgmt : working backwards 
+* yt self learning , Digital Literacy ,60 vid 
