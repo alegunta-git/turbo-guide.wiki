@@ -114,15 +114,19 @@ Lonely Planet
 
 
 ## Completed
-devops tools
+github
 * Yt github nepali sme 
 
-ai
+gpt
 * ttube chatgpt 
-* tttube gemini 
-* ttube copilot TBD 
 * gpt sabrina 
 * gpt prompts 
+
+gemini
+* tttube gemini 
+
+copilot
+* ttube copilot
 
 g suite
 * gsuite : Chrome , G drive , g keep , g cal , Youtube 
