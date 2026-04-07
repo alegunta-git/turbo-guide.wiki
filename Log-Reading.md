@@ -1,31 +1,44 @@
-## Backlog
-mit press
-* blogs philippe sql 
-* blogs philippe-sw-blogs TBD
-* blog working-backwards TBD
+## LIG
 
-BSA series 
-| Topic                                | Date |
-|--------------------------------------|------|
-| yt onsite bsa shorts 2hrs            | Jan  |
-| yt pradeepa agile po                 | Jan  |
-| yt pradeepa vid 100 (R1 ai , R2 rvw) |      |
-| Mastering Reqs process               | Feb  |
-| RUP reqs process                     | Feb  |
-| RML Patterns                         |      |
-
-pm int
-* PS Agile SM 270
-* pm
-
-
-Tools
-* docs github
-* JIRA
-* Planview docs
-* g adv usage 
+| Topic                              | Status | Notes                                  |
+|------------------------------------|--------|----------------------------------------|
+| gpt prompts                        | ong    | gemini , gpt , copilot                 |
+| g search                           | Done   |                                        |
+| ms office                          | Done   |                                        |
+| g suite                            | Done   |                                        |
+| MS Project                         | Done   |                                        |
+| Github                             |        | read docs                              |
+| JIRA                               |        | yt videos                              |
+| Planview                           |        | help docs                              |
+| Leetcode 150                       |  wip   | use ai , rvsn                          |
+| PM300                              |  next  | use ai for ans                         |
+| ETW Qs                             |        | rvw qs , read tips , note action items |
+| map reading IN                     |        |                                        |
+| eng prefix suffix                  |        |                                        |
+| eng grammar                        |        |                                        |
+| s kannada                          |        |                                        |
+| cooking                            |        | how to                                 |
+| driving                            |        |                                        |
+| travel                             |  wip   | lonely planet series                   |
 
 
+gpt
+| Topic            | Status |
+|------------------|--------|
+| yt ttube chatgpt | y      |
+| yt gpt sabrina   | y      |
+| yt gpt prompts   | y      |
+| yt tttube gemini | y      |
+| yt ttube copilot | y      |
+| amz gpt          | y      |
+| rvsn prompt gpt  | ong    |
+
+
+g search
+| Topic       | Status |
+|-------------|--------|
+| yt g search | y      |
+| dan trg     | y      |
 
 Lonely Planet
 | Book         | Status |
@@ -62,20 +75,45 @@ Lonely Planet
 | Czech        |        |
 
 
+
+
+
+
+mit press
+* blogs philippe sql 
+* blogs philippe-sw-blogs TBD
+* blog working-backwards TBD
+
+BSA series 
+| Topic                                | Date |
+|--------------------------------------|------|
+| yt onsite bsa shorts 2hrs            | Jan  |
+| yt pradeepa agile po                 | Jan  |
+| yt pradeepa vid 100 (R1 ai , R2 rvw) |      |
+| Mastering Reqs process               | Feb  |
+| RUP reqs process                     | Feb  |
+| RML Patterns                         |      |
+
+pm int
+* PS Agile SM 270
+* pm
+
+
+Tools
+* docs github
+* JIRA
+* Planview docs
+* g adv usage 
+
+
+
+
+
 ## Completed
 github
 * Yt github nepali sme 
 
-gpt
-* ttube chatgpt 
-* gpt sabrina 
-* gpt prompts 
 
-gemini
-* tttube gemini 
-
-copilot
-* ttube copilot
 
 g suite
 * gsuite : Chrome , G drive , g keep , g cal , Youtube 
@@ -110,27 +148,7 @@ misc
 
 
 
-## Topics
-| Topic                              | Status | Notes                                  |
-|------------------------------------|--------|----------------------------------------|
-| Leetcode 150                       |  wip   | use ai , rvsn                          |
-| PM300                              |  next  | use ai for ans                         |
-| ETW Qs                             |        | rvw qs , read tips , note action items |
-| travel                             |  wip   | lonely planet series                   |
-| Github                             |        | read docs                              |
-| JIRA                               |        | yt videos                              |
-| Planview                           |        | help docs                              |
-| map reading IN                     |        |                                        |
-| eng prefix suffix                  |        |                                        |
-| eng grammar                        |        |                                        |
-| s kannada                          |        |                                        |
-| cooking                            |        | how to                                 |
-| driving                            |        |                                        |
-| gpt prompts                        | ong    | gemini , gpt , copilot                 |
-| g search                           | Done   |                                        |
-| ms office                          | Done   |                                        |
-| g suite                            | Done   |                                        |
-| MS Project                         | Done   |                                        |
+## SDLC 
 
 
 | Topic       | Status | Notes |
@@ -148,6 +166,9 @@ misc
 | ISQA gen ai |        |       |
 | AWS         |        |       |
 
+
+
+## R18
 
 **r18**
 | R1 UPSC | R2 pdm tech | R2 pdm handson |
