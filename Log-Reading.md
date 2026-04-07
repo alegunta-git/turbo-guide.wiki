@@ -39,6 +39,51 @@ g search
 |-------------|--------|
 | yt g search | y      |
 | dan trg     | y      |
+| g adv cmds  |        |
+
+
+ms ofc , src ttube
+* win : Win 10 , notepad , Ms project , teams , onenote , edge 
+* utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit*
+
+g suite
+* gsuite : Chrome , G drive , g keep , g cal , Youtube 
+* browser : docs opera , yt firefox , ff seniors 
+
+ms prj
+* yt t point
+* t tube 
+
+github
+| Topic                | Status |
+|----------------------|--------|
+| Yt github nepali sme | y      |
+| docs github          | TBD    |
+
+JIRA
+
+
+github , pv
+| Topic                | Status |
+|----------------------|--------|
+| Yt github nepali sme | y      |
+| docs github          | TBD    |
+| docs Planview        |        |
+
+leetcode 150
+| Topic               | Status           |
+|---------------------|------------------|
+| scan 150 pbm        | Apr 07           |
+| use ai soln to wi   | Mar 31 to Apr 10 |
+| yt codelucky videos |                  |
+
+PM 300
+* tbd
+
+ETW Qs
+* sort files 
+
+
 
 Lonely Planet
 | Book         | Status |
@@ -79,7 +124,45 @@ Lonely Planet
 
 
 
-mit press
+
+
+
+
+
+
+
+
+
+
+
+
+
+## SDLC 
+
+
+| Topic       | Status | Notes |
+|-------------|--------|-------|
+| PM Int prep | wip    |       |
+| BSA Series  | wip    |       |
+| FE and Web  |        |       |
+| Database    |        |       |
+| API         |        |       |
+| Mobile      |        |       |
+| PMP         |        |       |
+| Agile CSM   |        |       |
+| Agile CSPO  |        |       |
+| SAFE        |        |       |
+| BABOK       |        |       |
+| ISQA gen ai |        |       |
+| AWS         |        |       |
+
+
+pm int
+* PS Agile SM 270
+* pm
+
+
+blogs
 * blogs philippe sql 
 * blogs philippe-sw-blogs TBD
 * blog working-backwards TBD
@@ -94,34 +177,6 @@ BSA series
 | RUP reqs process                     | Feb  |
 | RML Patterns                         |      |
 
-pm int
-* PS Agile SM 270
-* pm
-
-
-Tools
-* docs github
-* JIRA
-* Planview docs
-* g adv usage 
-
-
-
-
-
-## Completed
-github
-* Yt github nepali sme 
-
-
-
-g suite
-* gsuite : Chrome , G drive , g keep , g cal , Youtube 
-* browser : docs opera , yt firefox , ff seniors 
-
-ms 
-* win : Win 10 , notepad , Ms project , teams , onenote , edge 
-* utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit*
 
 agile
 * Agile : Scrum guide 2020 
@@ -139,33 +194,12 @@ ui
 * dont make me think 
 
 
-
 misc
 * study : k reading 
-* writing : 50 tools writer , neera m writer bk 
-* mgmt : working backwards 
+* 50 tools writer 
+* neera m writer bk 
+* working backwards 
 * yt self learning , Digital Literacy ,60 vid 
-
-
-
-## SDLC 
-
-
-| Topic       | Status | Notes |
-|-------------|--------|-------|
-| BSA Series  | wip    |       |
-| FE and Web  |        |       |
-| Database    |        |       |
-| API         |        |       |
-| Mobile      |        |       |
-| PMP         |        |       |
-| Agile CSM   |        |       |
-| Agile CSPO  |        |       |
-| SAFE        |        |       |
-| BABOK       |        |       |
-| ISQA gen ai |        |       |
-| AWS         |        |       |
-
 
 
 ## R18
