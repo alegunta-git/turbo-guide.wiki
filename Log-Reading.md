@@ -6,12 +6,6 @@
 | g search                           | Done   |                                        |
 | ms office                          | Done   |                                        |
 | g suite                            | Done   |                                        |
-| MS Project                         | Done   |                                        |
-| Github                             |        | read docs                              |
-| JIRA                               |        | yt videos                              |
-| Planview                           |        | help docs                              |
-| Leetcode 150                       |  wip   | use ai , rvsn                          |
-| PM300                              |  next  | use ai for ans                         |
 | ETW Qs                             |        | rvw qs , read tips , note action items |
 | map reading IN                     |        |                                        |
 | eng prefix suffix                  |        |                                        |
@@ -142,6 +136,12 @@ Lonely Planet
 
 | Topic       | Status | Notes |
 |-------------|--------|-------|
+| MS Project                         | Done   |                                        |
+| Github                             |        | read docs                              |
+| JIRA                               |        | yt videos                              |
+| Planview                           |        | help docs                              |
+| Leetcode 150                       |  wip   | use ai , rvsn                          |
+| PM300                              |  next  | use ai for ans                         |
 | PM Int prep | wip    |       |
 | BSA Series  | wip    |       |
 | FE and Web  |        |       |
