@@ -44,17 +44,8 @@ g suite
 * gsuite : Chrome , G drive , g keep , g cal , Youtube 
 * browser : docs opera , yt firefox , ff seniors 
 
-
-
-
-
-PM 300
-* tbd
-
 ETW Qs
 * sort files 
-
-
 
 Lonely Planet
 | Book         | Status |
