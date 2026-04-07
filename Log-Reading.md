@@ -1,62 +1,8 @@
-## Topics
-| Topic                              | Status | Notes                                  |
-|------------------------------------|--------|----------------------------------------|
-| Leetcode 150                       |  wip   | use ai , rvsn                          |
-| PM300                              |        | use ai for ans                         |
-| ETW Qs                             |        | rvw qs , read tips , note action items |
-| g search                           | Done   |                                        |
-| gpt prompts                        | WIP    | gemini , gpt , copilot                 |
-| ms office                          | Done   |                                        |
-| g suite                            | Done   |                                        |
-| MS Project                         | Done   |                                        |
-| JIRA                               |        | yt videos                              |
-| Planview                           |        | help docs                              |
-| Github                             |        | read docs                              |
-| s kannada                          |        |                                        |
-| eng prefix suffix                  |        |                                        |
-| eng grammar                        |        |                                        |
-| map reading IN                     |        |                                        |
-| cooking                            |        | how to                                 |
-| driving                            |        |                                        |
-| travel                             |        | lonely planet series                   |
-
-| Topic       | Status | Notes |
-|-------------|--------|-------|
-| BSA Series  |        |       |
-| FE and Web  |        |       |
-| Database    |        |       |
-| API         |        |       |
-| Mobile      |        |       |
-| PMP         |        |       |
-| Agile CSM   |        |       |
-| Agile CSPO  |        |       |
-| SAFE        |        |       |
-| BABOK       |        |       |
-| ISQA gen ai |        |       |
-| AWS         |        |       |
-
-**r18**
-| R1 UPSC | R2 pdm tech | R2 pdm handson |
-| :---- | :---- | :---- |
-| The hindu editorial PIB press release  | HTML  JSON SQL NP++ | amz press release amz white papers |
-| **R4 BSA** | **R4 PM** | **R5 Search / xls** |
-| yt bsa tell stories Test cases RML patterns user stories m goat use case alistair | WBS Estimation (prcl) PMBOK Rita PMP  Glassdoor Qs PM  300 qs  | G Search operator xls fin fx  xls Fin modeling |
-| **R5 mck ppt** | **R6 Devops** | **R7 design** |
-| minto pyramid mck deck  | CICD Github Jenkins | Design Interface DB Models API Design IA examples UI Patterns Web Design Mobile Patterns |
-| **R7 Dev Int**  | **R7 Case Int**  | **R7 PDM Int** |
-| DSA Grok OOAD SD1 SD2  | case wharton case in point guesstimation | Decode Crack PDM Product Design  |
-| **R8 P Fin**  | **R8 PFin Adv** |  |
-| online calc p fin india NISM IA1 NISM IA2 | etw mf etw qs yt case studies |  |
-
-
 ## Backlog
-Tools
-* docs github
-* jenkins
-* JIRA
-* Planview docs
-* g search
-* g adv usage 
+mit press
+* blogs philippe sql 
+* blogs philippe-sw-blogs TBD
+* blog working-backwards TBD
 
 BSA series 
 | Topic                                | Date |
@@ -68,14 +14,17 @@ BSA series
 | RUP reqs process                     | Feb  |
 | RML Patterns                         |      |
 
-mit press
-* blogs philippe sql 
-* blogs philippe-sw-blogs TBD
-* blog working-backwards TBD
-
 pm int
 * PS Agile SM 270
-* 
+* pm
+
+
+Tools
+* docs github
+* JIRA
+* Planview docs
+* g adv usage 
+
 
 
 Lonely Planet
@@ -158,3 +107,57 @@ misc
 * writing : 50 tools writer , neera m writer bk 
 * mgmt : working backwards 
 * yt self learning , Digital Literacy ,60 vid 
+
+
+
+## Topics
+| Topic                              | Status | Notes                                  |
+|------------------------------------|--------|----------------------------------------|
+| Leetcode 150                       |  wip   | use ai , rvsn                          |
+| PM300                              |  next  | use ai for ans                         |
+| ETW Qs                             |        | rvw qs , read tips , note action items |
+| travel                             |  wip   | lonely planet series                   |
+| Github                             |        | read docs                              |
+| JIRA                               |        | yt videos                              |
+| Planview                           |        | help docs                              |
+| map reading IN                     |        |                                        |
+| eng prefix suffix                  |        |                                        |
+| eng grammar                        |        |                                        |
+| s kannada                          |        |                                        |
+| cooking                            |        | how to                                 |
+| driving                            |        |                                        |
+| gpt prompts                        | ong    | gemini , gpt , copilot                 |
+| g search                           | Done   |                                        |
+| ms office                          | Done   |                                        |
+| g suite                            | Done   |                                        |
+| MS Project                         | Done   |                                        |
+
+
+| Topic       | Status | Notes |
+|-------------|--------|-------|
+| BSA Series  | wip    |       |
+| FE and Web  |        |       |
+| Database    |        |       |
+| API         |        |       |
+| Mobile      |        |       |
+| PMP         |        |       |
+| Agile CSM   |        |       |
+| Agile CSPO  |        |       |
+| SAFE        |        |       |
+| BABOK       |        |       |
+| ISQA gen ai |        |       |
+| AWS         |        |       |
+
+
+**r18**
+| R1 UPSC | R2 pdm tech | R2 pdm handson |
+| :---- | :---- | :---- |
+| The hindu editorial PIB press release  | HTML  JSON SQL NP++ | amz press release amz white papers |
+| **R4 BSA** | **R4 PM** | **R5 Search / xls** |
+| yt bsa tell stories Test cases RML patterns user stories m goat use case alistair | WBS Estimation (prcl) PMBOK Rita PMP  Glassdoor Qs PM  300 qs  | G Search operator xls fin fx  xls Fin modeling |
+| **R5 mck ppt** | **R6 Devops** | **R7 design** |
+| minto pyramid mck deck  | CICD Github Jenkins | Design Interface DB Models API Design IA examples UI Patterns Web Design Mobile Patterns |
+| **R7 Dev Int**  | **R7 Case Int**  | **R7 PDM Int** |
+| DSA Grok OOAD SD1 SD2  | case wharton case in point guesstimation | Decode Crack PDM Product Design  |
+| **R8 P Fin**  | **R8 PFin Adv** |  |
+| online calc p fin india NISM IA1 NISM IA2 | etw mf etw qs yt case studies |  |
