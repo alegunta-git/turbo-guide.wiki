@@ -60,16 +60,6 @@ Text Justification
 
 Apr 12
 
-Binary Search
-Search Insert Position
-Search a 2D Matrix
-Find Peak Element
-Search in Rotated Sorted Array
-Find First and Last Position of Element in Sorted Array
-Find Minimum in Rotated Sorted Array
-Median of Two Sorted Arrays
-
-
 Binary Tree General
 Maximum Depth of Binary Tree
 Same Tree
