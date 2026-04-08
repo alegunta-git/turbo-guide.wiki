@@ -39,6 +39,9 @@ radio
 * philippe sql 
 * philippe g seia https://philip.greenspun.com/seia/
 * web publishing https://philip.greenspun.com/panda/
+* https://growth.eladgil.com/book/introduction/how-to-use-this-book/
+* https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
+* https://analogoffice.net/archive/
 
 
 ## wiki 
