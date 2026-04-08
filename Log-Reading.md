@@ -84,21 +84,6 @@ Lonely Planet
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## SDLC 
 
 
@@ -123,12 +108,6 @@ Lonely Planet
 | BABOK       |        |       |
 | ISQA gen ai |        |       |
 | AWS         |        |       |
-
-blogs
-* blogs philippe sql 
-* TBD blogs philippe g seia https://philip.greenspun.com/seia/
-* blogs web publishing https://philip.greenspun.com/panda/
-* TBD blog working-backwards , https://www.allthingsdistributed.com/articles.html
 
 ms prj
 * yt t point
