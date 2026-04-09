@@ -36,16 +36,16 @@ g search
 
 ## SDLC
 
-
 BSA series 
-| Topic                                | Date |
-|--------------------------------------|------|
-| yt onsite bsa shorts 2hrs            | Jan  |
-| yt pradeepa agile po                 | Jan  |
-| yt pradeepa vid 100 (R1 ai , R2 rvw) |      |
-| Mastering Reqs process               | Feb  |
-| RUP reqs process                     | Feb  |
-| RML Patterns                         |      |
+* yt
+* yt onsite bsa shorts 2hrs, Jan
+* yt pradeepa agile po, Jan
+* yt pradeepa vid 100 (R1 ai , R2 rvw) 
+* books
+* Mastering Reqs process, Feb
+* RUP reqs process, Feb
+* RML Patterns, 
+
 
 agile
 * scrum guide 2020
@@ -55,6 +55,18 @@ agile
 * mock exams
 * mc user stories bk
 * usecase bk(case study)
+
+
+JIRA
+| Topic           | Status |
+|-----------------|--------|
+| yt define agile | y      |
+| yt bhanu jira   | y      |
+| yt jql          |        |
+| yt jira videos  |        |
+| k jira          | y      |
+| jira blogs      |        |
+
 
 
 QA 
@@ -91,9 +103,10 @@ Mobile
 
 
 ## Tools
-
-
-
+browser
+* docs opera
+* yt firefox
+* ff seniors 
 
 ms prj
 * yt t point , y
@@ -106,42 +119,21 @@ github
 planview
 * docs help 
 
-JIRA
-| Topic           | Status |
-|-----------------|--------|
-| yt define agile | y      |
-| yt bhanu jira   | y      |
-| yt jql          |        |
-| yt jira videos  |        |
-| k jira          | y      |
-| jira blogs      |        |
-
-
 
 ms ofc , src ttube
 * win : Win 10 , notepad , Ms project , teams , onenote , edge 
 * utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit*
 
 g suite
-* gsuite : Chrome , G drive , g keep , g cal , Youtube 
-* browser : docs opera , yt firefox , ff seniors 
-
+* chrome
+* g drive
+* g keep
+* g cal
+* youtube
 
 
 ## IT Cert
 PMP Exam
-
-
-
-* Agile CSM
-* Agile CSPO
-* SAFE
-* BABOK
-* ISQA gen ai
-* AWS
-
-
-PM Int
 * k PS Agile SM 270 , y
 * ai ans PM 300
 * PMP Q bank
@@ -149,7 +141,12 @@ PM Int
 * yt agile
 * yt mock interview
 
-
+* Agile CSM
+* Agile CSPO
+* SAFE
+* BABOK
+* ISQA gen ai
+* AWS
 
 ## misc
 * study : k reading 
