@@ -1,13 +1,13 @@
+add yt links
 
 ## Q bank
 **leetcode 150**
 * scan 150 qs , Apr 07
 * use ai soln , cp to wi , Mar.31 to Apr.10 
-* yt codelucky videos 
+* yt codelucky https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws
 
 **PM 300**
 * update wi for 300qs , Mar.31 to TBC
-
 
 ## gpt
 
@@ -26,8 +26,11 @@ g search
 * g adv cmds
 
 
+
+
+
 ## ETW 
-* rvw qs , read tips , note action items
+rvw qs , read tips , note action items
 * Qs
 * learn and keep
 * MF
@@ -41,10 +44,13 @@ BSA series
 * yt onsite bsa shorts 2hrs, Jan
 * yt pradeepa agile po, Jan
 * yt pradeepa vid 100 (R1 ai , R2 rvw) 
+* pradeepa bsa https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
 * books
 * Mastering Reqs process, Feb
 * RUP reqs process, Feb
 * RML Patterns, 
+
+
 
 
 agile
@@ -58,16 +64,12 @@ agile
 
 
 JIRA
-| Topic           | Status |
-|-----------------|--------|
-| yt define agile | y      |
-| yt bhanu jira   | y      |
-| yt jql          |        |
-| yt jira videos  |        |
-| k jira          | y      |
-| jira blogs      |        |
-
-
+* yt define agile , y
+* yt bhanu jira , y
+* k jira , y
+* yt jql
+* yt jira videos
+* jira blogs
 
 QA 
 * blog test cases 
@@ -76,7 +78,6 @@ QA
 
 dev
 * st sm coding 
-
 
 
 ## Design
@@ -103,6 +104,7 @@ Mobile
 
 
 ## Tools
+
 browser
 * docs opera
 * yt firefox
@@ -120,9 +122,23 @@ planview
 * docs help 
 
 
-ms ofc , src ttube
-* win : Win 10 , notepad , Ms project , teams , onenote , edge 
-* utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit*
+windows
+* src ttube
+* ttube https://www.youtube.com/@tutortube/playlists
+* Win 10
+* notepad 
+* ms teams
+* ms onenote
+* ms edge 
+
+utils
+* Evernote
+* Zoom
+* Slack 
+* Whiteboard
+* ms paint 
+* planner 
+* snagit*
 
 g suite
 * chrome
@@ -133,6 +149,21 @@ g suite
 
 
 ## IT Cert
+
+* Agile CSM
+* Agile CSPO
+* SAFE
+* BABOK
+* ISQA gen ai
+
+
+AWS
+* https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03
+* https://gist.github.com/leonardofed/bbf6459ad154ad5215d354f3825435dc
+* https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers
+
+
+
 PMP Exam
 * k PS Agile SM 270 , y
 * ai ans PM 300
@@ -140,13 +171,6 @@ PMP Exam
 * yt pmp exam
 * yt agile
 * yt mock interview
-
-* Agile CSM
-* Agile CSPO
-* SAFE
-* BABOK
-* ISQA gen ai
-* AWS
 
 ## misc
 * study : k reading 
@@ -156,7 +180,6 @@ PMP Exam
 * yt self learning , Digital Literacy ,60 vid 
 * os qr 
 * clutter last stand , time mgmt for admin 
-
 
 
 ## Travel
@@ -211,4 +234,8 @@ PMP Exam
 * eng grammar
 * s kannada
 
+
+
+## docs
+* https://docs.oracle.com/en/database/oracle/oracle-database/19/comsc/schema-diagrams.html#GUID-01BFEF14-C6BD-42CD-8558-DDD214DB3AE0
 
