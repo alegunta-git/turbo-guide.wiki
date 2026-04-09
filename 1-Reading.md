@@ -1,3 +1,84 @@
+
+## Q bank
+**leetcode 150**
+* scan 150 qs , Apr 07
+* use ai soln , cp to wi , Mar.31 to Apr.10 
+* yt codelucky videos 
+
+**PM 300**
+* update wi for 300qs , Mar.31 to TBC
+
+
+## gpt
+
+gpt
+* yt ttube chatgpt , y
+* yt gpt sabrina , y
+* yt gpt prompts , y
+* yt tttube gemini , y
+* yt ttube copilot , y
+* amz gpt , y
+* rvsn prompt gpt
+
+
+## ETW 
+
+
+
+
+## SDLC
+
+
+
+## Desing
+
+
+
+## Tools
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## LIG
 
 | Topic                              | Status | Notes                                  |
@@ -16,16 +97,6 @@
 | travel                             |  wip   | lonely planet series                   |
 
 
-gpt
-| Topic            | Status |
-|------------------|--------|
-| yt ttube chatgpt | y      |
-| yt gpt sabrina   | y      |
-| yt gpt prompts   | y      |
-| yt tttube gemini | y      |
-| yt ttube copilot | y      |
-| amz gpt          | y      |
-| rvsn prompt gpt  | ong    |
 
 
 g search
@@ -47,39 +118,7 @@ g suite
 ETW Qs
 * sort files 
 
-Lonely Planet
-| Book         | Status |
-|--------------|--------|
-| France       | Done   |
-| Usa          |        |
-| Spain        |        |
-| China        |        |
-| Italy        |        |
-| Uk           | Done   |
-| Germany      |        |
-| Mexico       |        |
-| Thailand     |        |
-| Turkey       |        |
-| Austria      |        |
-| Malaysia     |        |
-| Hong kong    |        |
-| Greece       |        |
-| Russia       |        |
-| Japan        | Done   |
-| Canada       |        |
-| Saudi arabia | Done   |
-| Poland       |        |
-| S Korea      |        |
-| Netherlands  |        |
-| Macao        |        |
-| Hungary      |        |
-| Uae          | Done   |
-| India        |        |
-| Croatia      |        |
-| Ukraine      |        |
-| Singapore    |        |
-| Indonesia    | Done   |
-| Czech        |        |
+
 
 
 
@@ -134,12 +173,6 @@ JIRA
 | k jira          | y      |
 | jira blogs      |        |
 
-leetcode 150
-| Topic               | Status           |
-|---------------------|------------------|
-| scan 150 pbm        | Apr 07           |
-| use ai soln to wi   | Mar 31 to Apr 10 |
-| yt codelucky videos |                  |
 
 
 PM Int
@@ -199,7 +232,30 @@ QA
 dev
 * st sm coding 
 
-misc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## misc
 * study : k reading 
 * 50 tools writer 
 * neera m writer bk 
@@ -207,17 +263,45 @@ misc
 * yt self learning , Digital Literacy ,60 vid 
 
 
-## R18
 
-**r18**
-| R1 UPSC | R2 pdm tech | R2 pdm handson |
-| :---- | :---- | :---- |
-| The hindu editorial PIB press release  | HTML  JSON SQL NP++ | amz press release amz white papers |
-| **R4 BSA** | **R4 PM** | **R5 Search / xls** |
-| yt bsa tell stories Test cases RML patterns user stories m goat use case alistair | WBS Estimation (prcl) PMBOK Rita PMP  Glassdoor Qs PM  300 qs  | G Search operator xls fin fx  xls Fin modeling |
-| **R5 mck ppt** | **R6 Devops** | **R7 design** |
-| minto pyramid mck deck  | CICD Github Jenkins | Design Interface DB Models API Design IA examples UI Patterns Web Design Mobile Patterns |
-| **R7 Dev Int**  | **R7 Case Int**  | **R7 PDM Int** |
-| DSA Grok OOAD SD1 SD2  | case wharton case in point guesstimation | Decode Crack PDM Product Design  |
-| **R8 P Fin**  | **R8 PFin Adv** |  |
-| online calc p fin india NISM IA1 NISM IA2 | etw mf etw qs yt case studies |  |
+## Travel
+**IND tvl**
+* list 180 places
+* rvw in yt 
+
+
+
+**Lonely Planet**
+| Book         | Status |
+|--------------|--------|
+| France       | Done   |
+| Usa          |        |
+| Spain        |        |
+| China        |        |
+| Italy        |        |
+| Uk           | Done   |
+| Germany      |        |
+| Mexico       |        |
+| Thailand     |        |
+| Turkey       |        |
+| Austria      |        |
+| Malaysia     |        |
+| Hong kong    |        |
+| Greece       |        |
+| Russia       |        |
+| Japan        | Done   |
+| Canada       |        |
+| Saudi arabia | Done   |
+| Poland       |        |
+| S Korea      |        |
+| Netherlands  |        |
+| Macao        |        |
+| Hungary      |        |
+| Uae          | Done   |
+| India        |        |
+| Croatia      |        |
+| Ukraine      |        |
+| Singapore    |        |
+| Indonesia    | Done   |
+| Czech        |        |
+
