@@ -37,6 +37,16 @@ g search
 ## SDLC
 
 
+BSA series 
+| Topic                                | Date |
+|--------------------------------------|------|
+| yt onsite bsa shorts 2hrs            | Jan  |
+| yt pradeepa agile po                 | Jan  |
+| yt pradeepa vid 100 (R1 ai , R2 rvw) |      |
+| Mastering Reqs process               | Feb  |
+| RUP reqs process                     | Feb  |
+| RML Patterns                         |      |
+
 agile
 * scrum guide 2020
 * m goat user stories
@@ -58,21 +68,36 @@ dev
 
 
 ## Design
+
 **Front End**
 * ui patterns
 * yt ux sme glean ux 1.5h
 * dont make me think
 
+Web
+* wireframes
+* guidelines
+
 **Database**
 * rvw oracle db schema
 * rvw dw schema  
 
+API
+* tbd
+
+Mobile 
+* tbd
+
+
 
 ## Tools
 
+
+
+
 ms prj
-* yt t point
-* t tube 
+* yt t point , y
+* t tube , y
 
 github
 * Yt github sme , y
@@ -93,54 +118,6 @@ JIRA
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ms ofc , src ttube
 * win : Win 10 , notepad , Ms project , teams , onenote , edge 
 * utils : Evernote , Zoom , Slack , Whiteboard , ms paint , planner , snagit*
@@ -151,78 +128,26 @@ g suite
 
 
 
-## SDLC 
+## IT Cert
+PMP Exam
 
 
-| Topic       | Status | Notes |
-|-------------|--------|-------|
-| MS Project                         | Done   |                                        |
-| Github                             |        | read docs                              |
-| JIRA                               |        | yt videos                              |
-| Planview                           |        | help docs                              |
-| Leetcode 150                       |  wip   | use ai , rvsn                          |
-| PM300                              |  next  | use ai for ans                         |
-| PM Int prep | wip    |       |
-| BSA Series  | wip    |       |
-| FE and Web  |        |       |
-| Database    |        |       |
-| API         |        |       |
-| Mobile      |        |       |
-| PMP         |        |       |
-| Agile CSM   |        |       |
-| Agile CSPO  |        |       |
-| SAFE        |        |       |
-| BABOK       |        |       |
-| ISQA gen ai |        |       |
-| AWS         |        |       |
+
+* Agile CSM
+* Agile CSPO
+* SAFE
+* BABOK
+* ISQA gen ai
+* AWS
 
 
 PM Int
-| Topic             | Status |
-|-------------------|--------|
-| k PS Agile SM 270 | y      |
-| ai ans PM 300     | wip    |
-| PMP Q bank        |        |
-| yt pmp exam       |        |
-| yt agile          |        |
-| yt mock interview |        |
-|                   |        |
-
-BSA series 
-| Topic                                | Date |
-|--------------------------------------|------|
-| yt onsite bsa shorts 2hrs            | Jan  |
-| yt pradeepa agile po                 | Jan  |
-| yt pradeepa vid 100 (R1 ai , R2 rvw) |      |
-| Mastering Reqs process               | Feb  |
-| RUP reqs process                     | Feb  |
-| RML Patterns                         |      |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* k PS Agile SM 270 , y
+* ai ans PM 300
+* PMP Q bank
+* yt pmp exam
+* yt agile
+* yt mock interview
 
 
 
@@ -232,6 +157,8 @@ BSA series
 * neera m writer bk 
 * working backwards 
 * yt self learning , Digital Literacy ,60 vid 
+* os qr 
+* clutter last stand , time mgmt for admin 
 
 
 
