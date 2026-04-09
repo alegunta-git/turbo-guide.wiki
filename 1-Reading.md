@@ -20,22 +20,76 @@ gpt
 * amz gpt , y
 * rvsn prompt gpt
 
+g search
+* yt g search , y
+* dan trg , y
+* g adv cmds
+
 
 ## ETW 
-
-
+* rvw qs , read tips , note action items
+* Qs
+* learn and keep
+* MF
+* pfin case studies
 
 
 ## SDLC
 
 
+agile
+* scrum guide 2020
+* m goat user stories
+* agile csm
+* agile cspo
+* mock exams
+* mc user stories bk
+* usecase bk(case study)
 
-## Desing
 
+QA 
+* blog test cases 
+* t gcrdy web t 
+* ISQA latest ai testing GREAT Concept 
+
+dev
+* st sm coding 
+
+
+
+## Design
+**Front End**
+* ui patterns
+* yt ux sme glean ux 1.5h
+* dont make me think
+
+**Database**
+* rvw oracle db schema
+* rvw dw schema  
 
 
 ## Tools
 
+ms prj
+* yt t point
+* t tube 
+
+github
+* Yt github sme , y
+* docs github
+
+planview
+* docs help 
+
+JIRA
+| Topic           | Status |
+|-----------------|--------|
+| yt define agile | y      |
+| yt bhanu jira   | y      |
+| yt jql          |        |
+| yt jira videos  |        |
+| k jira          | y      |
+| jira blogs      |        |
 
 
 
@@ -79,32 +133,12 @@ gpt
 
 
 
-## LIG
-
-| Topic                              | Status | Notes                                  |
-|------------------------------------|--------|----------------------------------------|
-| gpt prompts                        | ong    | gemini , gpt , copilot                 |
-| g search                           | Done   |                                        |
-| ms office                          | Done   |                                        |
-| g suite                            | Done   |                                        |
-| ETW Qs                             |        | rvw qs , read tips , note action items |
-| map reading IN                     |        |                                        |
-| eng prefix suffix                  |        |                                        |
-| eng grammar                        |        |                                        |
-| s kannada                          |        |                                        |
-| cooking                            |        | how to                                 |
-| driving                            |        |                                        |
-| travel                             |  wip   | lonely planet series                   |
 
 
 
 
-g search
-| Topic       | Status |
-|-------------|--------|
-| yt g search | y      |
-| dan trg     | y      |
-| g adv cmds  |        |
+
+
 
 
 ms ofc , src ttube
@@ -114,12 +148,6 @@ ms ofc , src ttube
 g suite
 * gsuite : Chrome , G drive , g keep , g cal , Youtube 
 * browser : docs opera , yt firefox , ff seniors 
-
-ETW Qs
-* sort files 
-
-
-
 
 
 
@@ -148,32 +176,6 @@ ETW Qs
 | ISQA gen ai |        |       |
 | AWS         |        |       |
 
-ms prj
-* yt t point
-* t tube 
-
-github
-| Topic                | Status |
-|----------------------|--------|
-| Yt github nepali sme | y      |
-| docs github          | TBD    |
-
-planview
-| Topic                | Status |
-|----------------------|--------|
-| docs Planview        |        |
-
-JIRA
-| Topic           | Status |
-|-----------------|--------|
-| yt define agile | y      |
-| yt bhanu jira   | y      |
-| yt jql          |        |
-| yt jira videos  |        |
-| k jira          | y      |
-| jira blogs      |        |
-
-
 
 PM Int
 | Topic             | Status |
@@ -196,41 +198,10 @@ BSA series
 | RUP reqs process                     | Feb  |
 | RML Patterns                         |      |
 
-Front End
-| Topic                   | Status |
-|-------------------------|--------|
-| ui patterns             | y      |
-| yt ux sme glean ux 1.5h | y      |
-| dont make me think      | y      |
-|                         |        |
-
-Database
-| Topic                | Status |
-|----------------------|--------|
-| rvw oracle db schema |        |
-| rvw dw schema        |        |
-|                      |        |
 
 
-agile
-| Topic                  | Status |
-|------------------------|--------|
-| scrum guide 2020       |        |
-| m goat user stories    |        |
-| agile csm              |        |
-| agile cspo             |        |
-| mock exams             |        |
-| mc user stories bk     |        |
-| usecase bk(case study) |        |
 
 
-QA 
-* blog test cases 
-* t gcrdy web t 
-* ISQA latest ai testing GREAT Concept 
-
-dev
-* st sm coding 
 
 
 
@@ -304,4 +275,16 @@ dev
 | Singapore    |        |
 | Indonesia    | Done   |
 | Czech        |        |
+
+
+
+## LIG
+* yt themes
+* cooking
+* driving
+* map reading IN
+* eng prefix suffix
+* eng grammar
+* s kannada
+
 
