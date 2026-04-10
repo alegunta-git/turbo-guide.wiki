@@ -38,3 +38,6 @@
 * https://analogoffice.net/archive/
 * https://growth.eladgil.com/book/introduction/how-to-use-this-book/
 
+
+## books
+* how solve computer https://mrajacse.wordpress.com/wp-content/uploads/2012/08/[how-to-solve-it-by-computer-r-g-dromey-for-unit-1.pdf](https://mrajacse.wordpress.com/wp-content/uploads/2012/08/how-to-solve-it-by-computer-r-g-dromey-for-unit-1.pdf)
