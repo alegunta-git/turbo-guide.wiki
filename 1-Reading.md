@@ -1,9 +1,4 @@
 ## Q bank
-**leetcode 150**
-* scan 150 qs , Apr 07
-* use ai soln , cp to wi , Mar.31 to Apr.10 
-
-
 **PM 300**
 * update wi for 300qs , Mar.31 to TBC
 
