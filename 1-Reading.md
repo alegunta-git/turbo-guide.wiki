@@ -2,11 +2,16 @@
 **leetcode 150**
 * scan 150 qs , Apr 07
 * use ai soln , cp to wi , Mar.31 to Apr.10 
-* yt codelucky https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws
 
 
 **PM 300**
 * update wi for 300qs , Mar.31 to TBC
+
+
+## DSA
+* yt codelucky https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws
+* abdul bari https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr
+* ml nptel https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
 
 ## ETW 
 rvw qs , read tips , note action items
