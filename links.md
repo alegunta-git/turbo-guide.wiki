@@ -38,6 +38,9 @@
 * https://analogoffice.net/archive/
 * https://growth.eladgil.com/book/introduction/how-to-use-this-book/
 
+## APA
+* apa owlp https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html
+
 
 ## books
 * internet archive https://archive.org/details/clutterslaststan01asle/page/n291/mode/1up
