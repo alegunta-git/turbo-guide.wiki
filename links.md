@@ -40,4 +40,5 @@
 
 
 ## books
+* internet archive https://archive.org/details/clutterslaststan01asle/page/n291/mode/1up
 * how solve computer https://mrajacse.wordpress.com/wp-content/uploads/2012/08/[how-to-solve-it-by-computer-r-g-dromey-for-unit-1.pdf](https://mrajacse.wordpress.com/wp-content/uploads/2012/08/how-to-solve-it-by-computer-r-g-dromey-for-unit-1.pdf)
