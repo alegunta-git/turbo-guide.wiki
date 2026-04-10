@@ -1,10 +1,9 @@
-add yt links
-
 ## Q bank
 **leetcode 150**
 * scan 150 qs , Apr 07
 * use ai soln , cp to wi , Mar.31 to Apr.10 
 * yt codelucky https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws
+
 
 **PM 300**
 * update wi for 300qs , Mar.31 to TBC
@@ -12,18 +11,21 @@ add yt links
 ## gpt
 
 gpt
-* yt ttube chatgpt , y
-* yt gpt sabrina , y
-* yt gpt prompts , y
-* yt tttube gemini , y
-* yt ttube copilot , y
-* amz gpt , y
+* yt ttube chatgpt , https://www.youtube.com/playlist?list=PL_dhPga7ruuf4tmDAmBmcjcoqrrD_N_fK
+* yt tttube gemini , https://www.youtube.com/playlist?list=PL_dhPga7ruueOQv_2OCzYWQjKFVdM32fp
+* yt ttube copilot , https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
+* yt gpt sabrina , https://www.youtube.com/playlist?list=PLy9mLEnHHo4XLPIgN0NQkY8rcqw-eMutg
 * rvsn prompt gpt
+* AI Training at Zilla Parishad Sangli https://www.youtube.com/live/AznfeY_JETY?si=2wUlC_KqiH91XPV-
+
 
 g search
 * yt g search , y
 * dan trg , y
 * g adv cmds
+* https://www.youtube.com/playlist?list=PLLSYVMOSFapOG5bCiGZe3ZsrDYHiFphvl
+* ps https://www.youtube.com/watch?v=qK-q_ZI-ink&pp=ygUhZ29vZ2xlIHNlYXJjaCBwb3dlciB1c2VyIHBsYXlsaXN0
+* 
 
 
 
@@ -103,6 +105,42 @@ Mobile
 
 
 
+
+
+## IT Cert
+
+* Agile CSM
+* Agile CSPO
+* SAFE
+* BABOK
+* ISQA gen ai
+
+
+AWS
+* https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03
+* https://gist.github.com/leonardofed/bbf6459ad154ad5215d354f3825435dc
+* https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers
+
+
+
+PMP Exam
+* k PS Agile SM 270 , y
+* ai ans PM 300
+* PMP Q bank
+* yt pmp exam
+* yt agile
+* yt mock interview
+
+## misc
+* study : k reading 
+* 50 tools writer 
+* neera m writer bk 
+* working backwards 
+* yt self learning , Digital Literacy ,60 vid 
+* os qr 
+* clutter last stand , time mgmt for admin 
+
+
 ## Tools
 
 browser
@@ -147,39 +185,6 @@ g suite
 * g cal
 * youtube
 
-
-## IT Cert
-
-* Agile CSM
-* Agile CSPO
-* SAFE
-* BABOK
-* ISQA gen ai
-
-
-AWS
-* https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03
-* https://gist.github.com/leonardofed/bbf6459ad154ad5215d354f3825435dc
-* https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers
-
-
-
-PMP Exam
-* k PS Agile SM 270 , y
-* ai ans PM 300
-* PMP Q bank
-* yt pmp exam
-* yt agile
-* yt mock interview
-
-## misc
-* study : k reading 
-* 50 tools writer 
-* neera m writer bk 
-* working backwards 
-* yt self learning , Digital Literacy ,60 vid 
-* os qr 
-* clutter last stand , time mgmt for admin 
 
 
 ## Travel
@@ -233,7 +238,7 @@ PMP Exam
 * eng prefix suffix
 * eng grammar
 * s kannada
-
+* 1 min kannada https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H&si=U5OBTt2rabp4rpBP
 
 
 ## docs
