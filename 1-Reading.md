@@ -8,6 +8,14 @@
 **PM 300**
 * update wi for 300qs , Mar.31 to TBC
 
+## ETW 
+rvw qs , read tips , note action items
+* Qs
+* learn and keep
+* MF
+* pfin case studies
+
+
 ## gpt
 
 gpt
@@ -25,38 +33,20 @@ g search
 * g adv cmds
 * https://www.youtube.com/playlist?list=PLLSYVMOSFapOG5bCiGZe3ZsrDYHiFphvl
 * ps https://www.youtube.com/watch?v=qK-q_ZI-ink&pp=ygUhZ29vZ2xlIHNlYXJjaCBwb3dlciB1c2VyIHBsYXlsaXN0
-* 
-
-
-
-
-
-## ETW 
-rvw qs , read tips , note action items
-* Qs
-* learn and keep
-* MF
-* pfin case studies
-
 
 ## SDLC
 
 BSA series 
-* yt
 * yt onsite bsa shorts 2hrs, Jan
 * yt pradeepa agile po, Jan
-* yt pradeepa vid 100 (R1 ai , R2 rvw) 
-* pradeepa bsa https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
-* books
+* yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
 * Mastering Reqs process, Feb
 * RUP reqs process, Feb
 * RML Patterns, 
 
 
-
-
 agile
-* scrum guide 2020
+* scrum guide 2020 https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
 * m goat user stories
 * agile csm
 * agile cspo
@@ -70,17 +60,13 @@ JIRA
 * yt bhanu jira , y
 * k jira , y
 * yt jql
-* yt jira videos
+* yt jira videos , https://www.youtube.com/@Atlassian/playlists
 * jira blogs
 
 QA 
 * blog test cases 
 * t gcrdy web t 
 * ISQA latest ai testing GREAT Concept 
-
-dev
-* st sm coding 
-
 
 ## Design
 
@@ -102,9 +88,6 @@ API
 
 Mobile 
 * tbd
-
-
-
 
 
 ## IT Cert
@@ -131,67 +114,25 @@ PMP Exam
 * yt agile
 * yt mock interview
 
-## misc
-* study : k reading 
-* 50 tools writer 
-* neera m writer bk 
-* working backwards 
-* yt self learning , Digital Literacy ,60 vid 
-* os qr 
-* clutter last stand , time mgmt for admin 
+
 
 
 ## Tools
-
-browser
-* docs opera
-* yt firefox
-* ff seniors 
-
-ms prj
-* yt t point , y
-* t tube , y
-
-github
-* Yt github sme , y
 * docs github
-
-planview
 * docs help 
-
-
-windows
-* src ttube
+* browser : docs opera , yt ff , ff snr
+* ms prj : yt t pt , tt
+* github : * Yt github sme , y
 * ttube https://www.youtube.com/@tutortube/playlists
-* Win 10
-* notepad 
-* ms teams
-* ms onenote
-* ms edge 
-
-utils
-* Evernote
-* Zoom
-* Slack 
-* Whiteboard
-* ms paint 
-* planner 
-* snagit*
-
-g suite
-* chrome
-* g drive
-* g keep
-* g cal
-* youtube
-
+* Win 10 , notepad , ms teams , ms onenote , ms edge
+* Evernote , zoom , slack , whiteboard , ms paint
+* g suite : chrome , g d , g k , g cal , yt
 
 
 ## Travel
 **IND tvl**
 * list 180 places
 * rvw in yt 
-
 
 
 **Lonely Planet**
@@ -237,10 +178,22 @@ g suite
 * map reading IN
 * eng prefix suffix
 * eng grammar
-* s kannada
+
+
+s kannada
 * 1 min kannada https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H&si=U5OBTt2rabp4rpBP
+* https://www.youtube.com/playlist?list=PLOb5Wwt1GhOkY5xCbbl_J6Tkd2-YmZ46B
 
 
 ## docs
 * https://docs.oracle.com/en/database/oracle/oracle-database/19/comsc/schema-diagrams.html#GUID-01BFEF14-C6BD-42CD-8558-DDD214DB3AE0
 
+## misc
+* study : k reading 
+* 50 tools writer 
+* neera m writer bk 
+* working backwards 
+* yt self learning , Digital Literacy ,60 vid 
+* os qr 
+* clutter last stand , time mgmt for admin 
+* st sm coding 
