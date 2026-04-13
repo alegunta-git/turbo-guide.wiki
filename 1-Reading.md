@@ -1,18 +1,11 @@
-## Q bank
-**PM 300**
+PM 300
 * update wi for 300qs , Mar.31 to TBC
 
 
-## DSA
-* yt codelucky https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws
-* abdul bari https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr
-* ml nptel https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC
-
 ## ETW 
-rvw qs , read tips , note action items
-* Qs
-* learn and keep
+* Rvw Qs , read tips , action items
 * MF
+* learn and keep
 * pfin case studies
 
 
@@ -23,16 +16,16 @@ gpt
 * yt tttube gemini , https://www.youtube.com/playlist?list=PL_dhPga7ruueOQv_2OCzYWQjKFVdM32fp
 * yt ttube copilot , https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
 * yt gpt sabrina , https://www.youtube.com/playlist?list=PLy9mLEnHHo4XLPIgN0NQkY8rcqw-eMutg
-* rvsn prompt gpt
 * AI Training at Zilla Parishad Sangli https://www.youtube.com/live/AznfeY_JETY?si=2wUlC_KqiH91XPV-
 
 
 g search
-* yt g search , y
 * dan trg , y
-* g adv cmds
 * https://www.youtube.com/playlist?list=PLLSYVMOSFapOG5bCiGZe3ZsrDYHiFphvl
 * ps https://www.youtube.com/watch?v=qK-q_ZI-ink&pp=ygUhZ29vZ2xlIHNlYXJjaCBwb3dlciB1c2VyIHBsYXlsaXN0
+
+
+* g adv cmds
 
 ## SDLC
 
@@ -68,26 +61,6 @@ QA
 * t gcrdy web t 
 * ISQA latest ai testing GREAT Concept 
 
-## Design
-
-**Front End**
-* ui patterns
-* yt ux sme glean ux 1.5h
-* dont make me think
-
-Web
-* wireframes
-* guidelines
-
-**Database**
-* rvw oracle db schema
-* rvw dw schema  
-
-API
-* tbd
-
-Mobile 
-* tbd
 
 
 ## IT Cert
@@ -169,8 +142,6 @@ PMP Exam
 | Indonesia    | Done   |
 | Czech        |        |
 
-
-
 ## LIG
 * yt themes
 * cooking
@@ -185,31 +156,3 @@ s kannada
 * https://www.youtube.com/playlist?list=PLOb5Wwt1GhOkY5xCbbl_J6Tkd2-YmZ46B
 
 
-## docs
-* https://docs.oracle.com/en/database/oracle/oracle-database/19/comsc/schema-diagrams.html#GUID-01BFEF14-C6BD-42CD-8558-DDD214DB3AE0
-
-## misc
-* study : k reading 
-* 50 tools writer 
-* neera m writer bk 
-* working backwards 
-* yt self learning , Digital Literacy ,60 vid 
-* os qr 
-* clutter last stand , time mgmt for admin 
-* st sm coding 
-
-
-## R18
-
-**r18**
-| R1 UPSC | R2 pdm tech | R2 pdm handson |
-| :---- | :---- | :---- |
-| The hindu editorial PIB press release  | HTML  JSON SQL NP++ | amz press release amz white papers |
-| **R4 BSA** | **R4 PM** | **R5 Search / xls** |
-| yt bsa tell stories Test cases RML patterns user stories m goat use case alistair | WBS Estimation (prcl) PMBOK Rita PMP  Glassdoor Qs PM  300 qs  | G Search operator xls fin fx  xls Fin modeling |
-| **R5 mck ppt** | **R6 Devops** | **R7 design** |
-| minto pyramid mck deck  | CICD Github Jenkins | Design Interface DB Models API Design IA examples UI Patterns Web Design Mobile Patterns |
-| **R7 Dev Int**  | **R7 Case Int**  | **R7 PDM Int** |
-| DSA Grok OOAD SD1 SD2  | case wharton case in point guesstimation | Decode Crack PDM Product Design  |
-| **R8 P Fin**  | **R8 PFin Adv** |  |
-| online calc p fin india NISM IA1 NISM IA2 | etw mf etw qs yt case studies |  |
