@@ -31,20 +31,3 @@
 * web publishing https://philip.greenspun.com/panda/
 * https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
 
-
-## blogs misc
-* https://fortelabs.com/blog/the-design-of-a-weekly-review/
-* https://learningcenter.unc.edu/tips-and-tools/annotating-texts/
-* https://analogoffice.net/archive/
-* https://growth.eladgil.com/book/introduction/how-to-use-this-book/
-* https://fullfocusplanner.com/beginners-guide-to-task-management/#:~:text=I%20then%20add%20a%20project,that%20need%20to%20be%20done. 
-
-## APA
-* apa owlp https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html
-
-## PKM
-* pkm sme https://youtube.com/playlist?list=PLXvBc8QJGtle5KNzX_59gDsZOAj9fg5zv&si=iAxtIpXxWQXnw68m
-
-## books
-* internet archive https://archive.org/details/clutterslaststan01asle/page/n291/mode/1up
-* https://mrajacse.wordpress.com/wp-content/uploads/2012/08/how-to-solve-it-by-computer-r-g-dromey-for-unit-1.pdf
