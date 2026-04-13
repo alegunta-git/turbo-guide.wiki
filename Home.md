@@ -20,16 +20,14 @@ Welcome to the turbo-guide wiki!
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  | 63.95  | 61.5   |     |
 
 
-## CRF 2025
-|      | Q1 | Q2 | Q3 | Q4 |
-|------|----|----|----|----|
-| C    | 1  | 2  | 3  | 3  |
-| R    | 3  | 2  | 2  | 2  |
-| F    | 1  | 1  | 1  | 1  |
-| H    | 2  | 3  | 3  | 3  |
-| Himp | 1  | 1  | 1  | 1  |
-| TM   | 3  | 3  | 3  | 3  |
-* 1: Poor , 2: Fair , 3: Good , 4: Very Good , 5: Excellent 
+
+## April
+Bbmp tax
+h insurance get docs
+ofc h insurance
+bescom joti enqry
+Nt American fiction  3 bottles metaphor
+Buy wlt
 
 
 
