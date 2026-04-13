@@ -29,7 +29,6 @@
 | Mexico       |        |
 | Thailand     |        |
 | Turkey       |        |
-| Austria      |        |
 | Malaysia     |        |
 | Hong kong    |        |
 | Greece       |        |
@@ -43,13 +42,12 @@
 | India        |        |
 | Ukraine      |        |
 | Singapore    |        |
-| Indonesia    | Done   |
 | Czech        |        |
-| France       | Done   |
-| Uk           | Done   |
-| Croatia      | Done   |
-| Uae          | Done   |
-| Saudi arabia | Done   |
-| Japan        | Done   |
 
+## blogs tech
+* IMP working-backwards , https://www.allthingsdistributed.com/articles.html
+* https://en.wikipedia.org/wiki/Outline_of_machine_learning#
+* philippe g seia https://philip.greenspun.com/seia/
+* web publishing https://philip.greenspun.com/panda/
+* https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
 
