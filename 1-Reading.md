@@ -7,6 +7,7 @@
 * docs github
 * docs help planview
 * yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
+* yt dsa codelucky
 
 
 
@@ -20,12 +21,10 @@
 ## Lonely Planet
 | Book         | Status |
 |--------------|--------|
-| France       | Done   |
 | Usa          |        |
 | Spain        |        |
 | China        |        |
 | Italy        |        |
-| Uk           | Done   |
 | Germany      |        |
 | Mexico       |        |
 | Thailand     |        |
@@ -35,20 +34,22 @@
 | Hong kong    |        |
 | Greece       |        |
 | Russia       |        |
-| Japan        | Done   |
 | Canada       |        |
-| Saudi arabia | Done   |
 | Poland       |        |
 | S Korea      |        |
 | Netherlands  |        |
 | Macao        |        |
 | Hungary      |        |
-| Uae          | Done   |
 | India        |        |
-| Croatia      |        |
 | Ukraine      |        |
 | Singapore    |        |
 | Indonesia    | Done   |
 | Czech        |        |
+| France       | Done   |
+| Uk           | Done   |
+| Croatia      | Done   |
+| Uae          | Done   |
+| Saudi arabia | Done   |
+| Japan        | Done   |
 
 
