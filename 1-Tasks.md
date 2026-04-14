@@ -15,17 +15,9 @@
 * sb gmail - algo to triage emails
 * Convert old paper CL to neat format
 * review fin checklist 1p refer to etw clippings
-* Q1 2026 Org fin papers, refer checklist
-* Gain fin freedom case study
-* Leetcode 150 , add code to wi page , Mar 31 Apr 10 , Done 
+* Org fin papers, refer checklist
 
 ## SDMB
 * learn K 
 * bus 507 , 300 
-
-## gd
-* gemini 
-* sb cse
-* sb r18 
-* chk blogs
 
