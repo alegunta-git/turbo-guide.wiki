@@ -1,14 +1,13 @@
 ## This week
+* yt dsa codelucky
 * Ind tvl - list the places 
+* yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
 
 ## Backlog 
 * update wi for 300qs , Mar.31 to TBC
 * g adv cmds
 * docs github
 * docs help planview
-* yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
-* yt dsa codelucky
-
 
 
 ## ETW 
@@ -22,27 +21,26 @@
 | Book         | Status |
 |--------------|--------|
 | Usa          |        |
-| Spain        |        |
 | China        |        |
+| India        |        |
+| Spain        |        |
 | Italy        |        |
 | Germany      |        |
-| Mexico       |        |
-| Thailand     |        |
 | Turkey       |        |
-| Malaysia     |        |
-| Hong kong    |        |
+| Ukraine      |        |
 | Greece       |        |
 | Russia       |        |
 | Canada       |        |
 | Poland       |        |
-| S Korea      |        |
 | Netherlands  |        |
+| Mexico       |        |
+| Thailand     |        |
+| Malaysia     |        |
+| Hong kong    |        |
+| S Korea      |        |
 | Macao        |        |
-| Hungary      |        |
-| India        |        |
-| Ukraine      |        |
 | Singapore    |        |
-| Czech        |        |
+
 
 ## blogs tech
 * IMP working-backwards , https://www.allthingsdistributed.com/articles.html
@@ -50,4 +48,11 @@
 * philippe g seia https://philip.greenspun.com/seia/
 * web publishing https://philip.greenspun.com/panda/
 * https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
+
+## Masters
+* Warrren B letters
+* Jeff bezos letters
+* Peter L 
+* CITR
+
 
