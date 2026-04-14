@@ -56,3 +56,20 @@
 * CITR
 
 
+## Themes
+|||||
+|-|-|-|-|
+|**Q bank**|PM300|lt150|Sysdesign case study|
+|**gpt**|gemini , prompts lib|copilot|chatgpt|
+|**g search**|basics \& domain|g adv||
+|**Design**|FE UI UX |Back end OLTP and DW|API, Mobile|
+|**Tools**|ms ofc (word excel onenote)|g suite (g docs)||
+||**JIRA**|**Planview**|MS project|
+|**LIG**|Cooking|Driving|yt themes|
+|**Travel**|IN180 map|T30||
+|**Masters**|WB|Blogs allthingsdistributed|Philip greenspun|
+|**Lang**|eng grammar , prefix suffix|spk k||
+|**SDLC** |BSA|QA testcases|Agile Concepts|
+|**IT Cert**|Agile CSM|Agile CSPO|SAFE|
+||BABOK|ISQA||
+
