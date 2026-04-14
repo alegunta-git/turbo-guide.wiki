@@ -22,3 +22,10 @@
 ## SDMB
 * learn K 
 * bus 507 , 300 
+
+## gd
+* gemini 
+* sb cse
+* sb r18 
+* chk blogs
+
