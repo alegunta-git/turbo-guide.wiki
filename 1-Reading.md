@@ -1,5 +1,4 @@
 ## This week
-* yt dsa codelucky
 * Ind tvl - list the places 
 * yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
 
