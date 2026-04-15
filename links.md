@@ -1,19 +1,28 @@
-## Press Release
+The hindu
 * vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
 * The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+
+
+Amz pr
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Google Blogs : https://blog.google/intl/en-in/
+
+Pib pr
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 
-## news
+Radio
 * https://akashvani.gov.in/radio/live.php
 * https://radiosindia.com/fmrainbowvijayawada.html
+
+G
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
 * https://www.google.com/advanced_search (iphone 15 Site: verge.com)
 * https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
 * https://www.google.com/finance/?hl=en
+
+Newspaper
 * https://www.nytimes.com/
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.financialexpress.com/
@@ -21,5 +30,7 @@
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://www.andhrajyothy.com/
 * https://epaper.sakshi.com/
+
+Magazine
 * https://thebetterindia.com/
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
