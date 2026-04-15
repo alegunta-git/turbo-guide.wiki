@@ -28,10 +28,6 @@
 | Turkey       |        |
 | Russia       |        |
 | Mexico       |        |
-| Thailand     |        |
-| Malaysia     |        |
-| S Korea      |        |
-
 
 
 ## blogs tech
