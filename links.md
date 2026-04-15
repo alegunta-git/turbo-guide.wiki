@@ -4,11 +4,9 @@ The hindu
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 
 
-Amz pr
+Press release 
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Google Blogs : https://blog.google/intl/en-in/
-
-Pib pr
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 
@@ -16,7 +14,7 @@ Radio
 * https://akashvani.gov.in/radio/live.php
 * https://radiosindia.com/fmrainbowvijayawada.html
 
-G
+G search
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
 * https://www.google.com/advanced_search (iphone 15 Site: verge.com)
 * https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN:en
