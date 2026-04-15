@@ -27,15 +27,11 @@
 | Germany      |        |
 | Turkey       |        |
 | Russia       |        |
-| Canada       |        |
-| Netherlands  |        |
 | Mexico       |        |
 | Thailand     |        |
 | Malaysia     |        |
-| Hong kong    |        |
 | S Korea      |        |
-| Macao        |        |
-| Singapore    |        |
+
 
 
 ## blogs tech
