@@ -9,3 +9,17 @@
 * revert to mean , law of large numbers 
 * 1sigma , 2 sigma , 3 sigma 
 
+
+
+
+
+
+
+
+
+## Others
+* Veni, vidi, vici — "I came, I saw, I conquered" , Si vis pacem, para bellum — "If you want peace, prepare for war" 
+* Alea iacta est — "The die is cast" ,  Vox populi, vox Dei — "The voice of the people is the voice of God" , 
+* Quis custodiet ipsos custodes? — "Who will guard the guards themselves?" ,
+* Audentes fortuna iuvat — "Fortune favours the bold". A call to decisive action and risk-taking, originating from Virgil. 
+* Carpe diem seize the day
