@@ -51,19 +51,12 @@ LIG
 
 SDLC
 * BSA , QA test cases , Agile concepts
-
-Design
-* FE UI and UX , 
-* BE db schema , DW 
-* API spec , docs
-* Mobile UI nuances
-
-IT Cert
-* CSM , CSPO , SAFE , PMP , BABOK , ISQA , AWS
+* Design : FE UI and UX ,  BE db schema , DW  , API docs , Mobile UI nuances
+* IT Cert : CSM , CSPO , SAFE , PMP , BABOK , ISQA , AWS
 
 Tools
+* **JIRA , Planview** 
 * G search basics , g adv , domain search
 * gpt : prompts lib , gemini , chatgpt , copilot
-* **JIRA , Planview** , MS Project
-* Ms ofc : word , excel , onenote , ppt?
+* Ms ofc : word , excel , onenote , ppt , MS Project
 * g suite , chrome , g docs , g sheets , g keep 
