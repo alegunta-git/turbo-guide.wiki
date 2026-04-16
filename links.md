@@ -32,3 +32,20 @@ Newspaper
 Magazine
 * https://thebetterindia.com/
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
+
+
+## blogs tech
+* IMP working-backwards , https://www.allthingsdistributed.com/articles.html
+* philippe g seia https://philip.greenspun.com/seia/
+* web publishing https://philip.greenspun.com/panda/
+
+## Wiki
+* https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
+* https://en.wikipedia.org/wiki/Outline_of_machine_learning#
+
+
+## Masters
+* Warrren B letters
+* Jeff bezos letters
+* Peter L 
+* CITR
