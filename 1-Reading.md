@@ -37,26 +37,4 @@
 
 
 
-## Themes
-Q Bank
-* PM 300 , case in pt 
-* lt 150 , sysdesign case study
 
-LIG 
-* cooking , driving 
-* yt themes niche areas
-* travel : IN 180 map ,  t30 lp bk
-* Masters : WB , Allthingsdistributed , PhilippGreenspun
-* Lang : s k , eng grammar , prefix suffix
-
-SDLC
-* BSA , QA test cases , Agile concepts
-* Design : FE UI and UX ,  BE db schema , DW  , API docs , Mobile UI nuances
-* IT Cert : CSM , CSPO , SAFE , PMP , BABOK , ISQA , AWS
-
-Tools
-* **JIRA , Planview** 
-* G search basics , g adv , domain search
-* gpt : prompts lib , gemini , chatgpt , copilot
-* Ms ofc : word , excel , onenote , ppt , MS Project
-* g suite , chrome , g docs , g sheets , g keep 
