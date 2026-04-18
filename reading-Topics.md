@@ -1,8 +1,6 @@
 
 Todos
-* add themes
 * add src of books
-* If posbl syllabus for key items
 
 ## Notes
 * **Stop DSA UPSC high effort ,low ROI**  
