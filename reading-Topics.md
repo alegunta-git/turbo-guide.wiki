@@ -1,8 +1,8 @@
 
 Todos
-add themes
-add src of books
-If posbl syllabus for key items
+* add themes
+* add src of books
+* If posbl syllabus for key items
 
 
 ## Themes
