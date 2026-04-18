@@ -18,3 +18,25 @@
 * st sm coding
 
 **lonely planet**
+* N AMERICA  
+  * Canada  
+* EUROPE  
+  * Uk  
+  * Germany   
+  * Switzerland   
+  * Austria  
+  * Netherlands  
+  * Hungary  
+  * Czech  
+  * Ukraine  
+  * Poland  
+  * Greece  
+* MIDDLE EAST  
+  * Turkey   
+  * Uae  
+  * Saudi arabia  
+* APAC  
+  * Japan  
+  * Indonesia  
+  * Hongkong  
+  * Singapore
