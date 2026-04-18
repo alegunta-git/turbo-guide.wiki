@@ -1,24 +1,82 @@
+## 2026
 
-## BSA
-* yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
-* try to view 20 per day , slow down on new , 2x familiar topics 
-
-| 14 | 15 | 16 | 17 | 18 | 19 | 20 |
-|----|----|----|----|----|----|----|
-| 34 | 0  |    |    |    |    |    |
-
-## Backlog 
-****
-
+Backlog
 * Ind tvl - list the places 
-* update wi for 300qs , Mar.31 to TBC
 * g adv cmds
 * docs github
 * docs help planview
 
+**Q Bank**
+* leetcode 150 , Mar 30 - Apr 10 
+* update wi for 300qs , Mar.31 to TBC
+
+**SDLC**
+
+BSA series
+* yt pradeepa PL : Apr 14(36) , 
+* yt onsite bsa shorts 2hrs, Jan  
+* yt pradeepa agile po, Jan  
+* Mastering Reqs process, Feb  
+* RUP reqs process, Feb  
+* RML Patterns,
+
+QA
+* blog test cases  
+* t gcrdy web t  
+* ISQA latest ai testing GREAT Concept
 
 
-## Lonely Planet
+
+
+
+**Design**
+* ui patterns  
+* yt ux sme glean ux 1.5h  
+* dont make me think  
+* wireframes  
+* Apple ui guidelines  
+* Material Design  
+* rvw oracle db schema  
+* rvw dw schema  
+* API Spec  
+* Mobile docs
+
+
+**IT Cert**
+* Agile CSM  
+* Agile CSPO  
+* SAFE  
+* BABOK  
+* ISQA gen ai
+
+**PMP Exam**
+* PMP Q bank  
+* yt pmp exam  
+* yt agile  
+* yt mock interview
+
+
+**Tools**
+* browser : docs opera , yt ff , ff snr  
+* ms prj : yt t pt , tt  
+* github : \* Yt github sme , y  
+* Win 10 , notepad , ms teams , ms onenote , ms edge  
+* Evernote , zoom , slack , whiteboard , ms paint  
+* g suite : chrome , g d , g k , g cal , yt
+
+**Misc**
+* study : k reading  
+* 50 tools writer  
+* neera m writer bk  
+* working backwards  
+* yt self learning , Digital Literacy ,60 vid  
+* os qr  
+* clutter last stand , time mgmt for admin  
+* st sm coding
+
+
+
+**Lonely Planet**
 | Book         | Status |
 |--------------|--------|
 | Usa          |        |
@@ -30,6 +88,8 @@
 | Turkey       |        |
 | Russia       |        |
 | Mexico       |        |
+
+
 
 ## 2025
 
@@ -128,7 +188,25 @@
 | GS4 Ethics moral thinkers | NA | NA |
 
 
-
+## Links
+* yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
+* ttube https://www.youtube.com/@tutortube/playlists
+* yt codelucky [https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws](https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws)  
+* abdul bari [https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr](https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr)  
+* ml nptel [https://www.youtube.com/playlist?list=PLJ5C\_6qdAvBGaabKHmVbtryZW9KpICiHC](https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC)
+* https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03
+* https://gist.github.com/leonardofed/bbf6459ad154ad5215d354f3825435dc
+* https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers
+* G power user https://www.youtube.com/playlist?list=PLLSYVMOSFapOG5bCiGZe3ZsrDYHiFphvl
+* ps https://www.youtube.com/watch?v=qK-q_ZI-ink&pp=ygUhZ29vZ2xlIHNlYXJjaCBwb3dlciB1c2VyIHBsYXlsaXN0
+* yt ttube chatgpt , https://www.youtube.com/playlist?list=PL_dhPga7ruuf4tmDAmBmcjcoqrrD_N_fK
+* yt tttube gemini , https://www.youtube.com/playlist?list=PL_dhPga7ruueOQv_2OCzYWQjKFVdM32fp
+* yt ttube copilot , https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
+* yt gpt sabrina , https://www.youtube.com/playlist?list=PLy9mLEnHHo4XLPIgN0NQkY8rcqw-eMutg
+* AI Training at Zilla Parishad Sangli https://www.youtube.com/live/AznfeY_JETY?si=2wUlC_KqiH91XPV-
+* scrum guide 2020 https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
+* yt define agile
+* yt jira videos , https://www.youtube.com/@Atlassian/playlists
 
 
 
