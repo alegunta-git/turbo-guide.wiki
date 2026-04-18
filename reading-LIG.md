@@ -18,8 +18,19 @@
 * st sm coding
 
 **lonely planet**
+
+Backlog
+* USA
+* China
+* India
+* Spain
+* Italy 
+
+
 * N AMERICA  
   * Canada  
+* S America
+  * Mexico
 * EUROPE  
   * Uk  
   * Germany   
