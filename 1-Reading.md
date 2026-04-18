@@ -60,20 +60,6 @@ QA
 * Evernote , zoom , slack , whiteboard , ms paint  
 * g suite : chrome , g d , g k , g cal , yt
 
-| Book         | Status |
-|--------------|--------|
-| Usa          |        |
-| China        |        |
-| India        |        |
-| Spain        |        |
-| Italy        |        |
-| Germany      |        |
-| Turkey       |        |
-| Russia       |        |
-| Mexico       |        |
-
-
-
 ## 2025
 
 **P Finance**
