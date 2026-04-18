@@ -1,7 +1,6 @@
 ## 2026
 
 Backlog
-* Ind tvl - list the places 
 * g adv cmds
 * docs github
 * docs help planview
@@ -24,9 +23,6 @@ QA
 * blog test cases  
 * t gcrdy web t  
 * ISQA latest ai testing GREAT Concept
-
-
-
 
 
 **Design**
@@ -64,19 +60,6 @@ QA
 * Evernote , zoom , slack , whiteboard , ms paint  
 * g suite : chrome , g d , g k , g cal , yt
 
-**Misc**
-* study : k reading  
-* 50 tools writer  
-* neera m writer bk  
-* working backwards  
-* yt self learning , Digital Literacy ,60 vid  
-* os qr  
-* clutter last stand , time mgmt for admin  
-* st sm coding
-
-
-
-**Lonely Planet**
 | Book         | Status |
 |--------------|--------|
 | Usa          |        |
