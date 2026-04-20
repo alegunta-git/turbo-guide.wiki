@@ -1,3 +1,14 @@
+## Sources
+* Prayer books , G1-18
+* NP read headlines , underline key pts , yt post , yt analysis
+* Press Release PIB AMZ
+* WE mgz eenadu , th , etw  
+* books R18 , kindle
+* yt pl , vid 
+* blogs amz sme , pfin
+* docs gh tools
+
+
 ## Themes
 Q Bank
 * PM 300 , case in pt 
