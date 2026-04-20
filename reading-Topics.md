@@ -1,14 +1,3 @@
-
-Todos
-* add src of books
-
-## Notes
-* **Stop DSA UPSC high effort ,low ROI**  
-* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision  
-* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs  
-* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
-
-
 ## Themes
 Q Bank
 * PM 300 , case in pt 
@@ -19,23 +8,37 @@ Pfin
 * cfp , fin fx , yt sme , pins tips
 * Masters : WB , Allthingsdistributed , PhilippGreenspun
 
-LIG 
-* cooking , driving 
-* yt themes niche areas
-* travel : IN 180 map ,  t30 lp bk
-* Lang : s k , eng grammar , prefix suffix
 
 SDLC
 * BSA , QA test cases , Agile concepts
 
-Design
-* FE UI and UX ,  BE db schema , DW 
-* API docs , Mobile UI nuances
+**Design**
+* ui patterns  
+* yt ux sme glean ux 1.5h  
+* dont make me think  
+* wireframes  
+* Apple ui guidelines  
+* Material Design  
+* rvw oracle db schema  
+* rvw dw schema  
+* API Spec  
+* Mobile docs
 
-IT Cert
-* PMP , BABOK , ISQA genai
-* CSM , CSPO , SAFE 
+
+**IT Cert**
+* Agile CSM  
+* Agile CSPO  
+* SAFE  
+* BABOK  
+* ISQA gen ai
 * AWS
+
+**PMP Exam**
+* PMP Q bank  
+* yt pmp exam  
+* yt agile  
+* yt mock interview
+
 
 Tools
 * **JIRA , Planview** 
@@ -43,3 +46,15 @@ Tools
 * gpt : prompts lib , gemini , chatgpt , copilot
 * Ms ofc : word , excel , onenote , ppt , MS Project
 * g suite , chrome , g docs , g sheets , g keep 
+
+
+
+## yt themes niche areas
+* cooking
+* driving 
+* Tvl IN 180 map
+* Tvl t30 lp bk
+* eng grammar 
+* prefix suffix
+
+
