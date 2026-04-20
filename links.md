@@ -49,3 +49,9 @@ Magazine
 * Jeff bezos letters
 * Peter L 
 * CITR
+
+
+## YT 
+* ai sme https://youtube.com/@the.rachelwoods?si=7C5AshbiT3CROFqO
+* ckg sme https://youtube.com/shorts/laiiiRyf6PE?si=RnpKlhsdGdQCnhob
+
