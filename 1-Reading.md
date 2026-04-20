@@ -1,55 +1,30 @@
-## 2026
+## 2026 TBD
 
-Backlog
+**Q Bank**
+* update wi for 300qs , Mar.31 to TBC
+
+Tools
 * g adv cmds
 * docs github
 * docs help planview
+* yt jira
+
+LP series
+* USA
+* China
+* India
+* Spain
+* Italy 
+
+BSA
+* RML Patterns,
+* yt 110 videos
+
+
+## 2026 Done
 
 **Q Bank**
 * leetcode 150 , Mar 30 - Apr 10 
-* update wi for 300qs , Mar.31 to TBC
-
-**SDLC**
-
-BSA series
-* yt pradeepa PL : Apr 14(36) , 
-* yt onsite bsa shorts 2hrs, Jan  
-* yt pradeepa agile po, Jan  
-* Mastering Reqs process, Feb  
-* RUP reqs process, Feb  
-* RML Patterns,
-
-QA
-* blog test cases  
-* t gcrdy web t  
-* ISQA latest ai testing GREAT Concept
-
-
-**Design**
-* ui patterns  
-* yt ux sme glean ux 1.5h  
-* dont make me think  
-* wireframes  
-* Apple ui guidelines  
-* Material Design  
-* rvw oracle db schema  
-* rvw dw schema  
-* API Spec  
-* Mobile docs
-
-
-**IT Cert**
-* Agile CSM  
-* Agile CSPO  
-* SAFE  
-* BABOK  
-* ISQA gen ai
-
-**PMP Exam**
-* PMP Q bank  
-* yt pmp exam  
-* yt agile  
-* yt mock interview
 
 
 **Tools**
@@ -59,6 +34,57 @@ QA
 * Win 10 , notepad , ms teams , ms onenote , ms edge  
 * Evernote , zoom , slack , whiteboard , ms paint  
 * g suite : chrome , g d , g k , g cal , yt
+
+BSA series
+* yt pradeepa PL : Apr 14(36) , 
+* yt onsite bsa shorts 2hrs, Jan  
+* yt pradeepa agile po, Jan  
+* Mastering Reqs process, Feb  
+* RUP reqs process, Feb  
+
+QA
+* blog test cases  
+* t gcrdy web t  
+* ISQA latest ai testing GREAT Concept
+
+
+**Misc**
+* study : k reading  
+* 50 tools writer  
+* neera m writer bk  
+* working backwards  
+* yt self learning , Digital Literacy ,60 vid  
+* os qr  
+* clutter last stand , time mgmt for admin  
+* st sm coding
+
+
+**lonely planet**
+
+* N AMERICA  
+  * Canada  
+* S America
+  * Mexico
+* EUROPE  
+  * Uk  
+  * Germany   
+  * Switzerland   
+  * Austria  
+  * Netherlands  
+  * Hungary  
+  * Czech  
+  * Ukraine  
+  * Poland  
+  * Greece  
+* MIDDLE EAST  
+  * Turkey   
+  * Uae  
+  * Saudi arabia  
+* APAC  
+  * Japan  
+  * Indonesia  
+  * Hongkong  
+  * Singapore
 
 ## 2025
 
