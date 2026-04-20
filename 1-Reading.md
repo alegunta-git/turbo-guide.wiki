@@ -61,30 +61,13 @@ QA
 
 **lonely planet**
 
-* N AMERICA  
-  * Canada  
-* S America
-  * Mexico
-* EUROPE  
-  * Uk  
-  * Germany   
-  * Switzerland   
-  * Austria  
-  * Netherlands  
-  * Hungary  
-  * Czech  
-  * Ukraine  
-  * Poland  
-  * Greece  
-* MIDDLE EAST  
-  * Turkey   
-  * Uae  
-  * Saudi arabia  
-* APAC  
-  * Japan  
-  * Indonesia  
-  * Hongkong  
-  * Singapore
+* N AMERICA  :  Canada  
+* S America  :  Mexico
+* EUROPE 
+* Uk  ,  Germany   , Switzerland   , Austria  ,  Netherlands ,  Hungary  
+* Czech , Ukraine , Poland , Greece  
+* MIDDLE EAST  : Turkey , Uae ,  Saudi arabia  
+* APAC  : Japan  ,  Indonesia  ,  Hongkong  , Singapore
 
 ## 2025
 
