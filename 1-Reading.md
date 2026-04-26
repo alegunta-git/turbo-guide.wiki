@@ -5,19 +5,12 @@ Tools
 * docs github
 * docs help planview
 * yt jira atlassian
-
-LP series
-* USA
-* India
-
+* LP series : USA , India
 
 QA
 * blog test cases  
 * t gcrdy web t  
 * ISQA latest ai testing GREAT Concept
-
-BSA
-
 
 
 **Tools**
@@ -37,6 +30,16 @@ Misc
 * clutter last stand , time mgmt for admin  
 * st sm coding
 * os qr  
+
+BSA
+| Topic                     | Date      |
+|---------------------------|-----------|
+| yt onsite bsa shorts 2hrs | Jan       |
+| yt pradeepa agile po      | Jan       |
+| yt pradeepa PL 110        | Apr 14-27 |
+| Mastering Reqs process    | Feb       |
+| RUP reqs process          | Feb       |
+| RML Patterns              |           |
 
 lonely planet
 | Region      | Countries                       |
