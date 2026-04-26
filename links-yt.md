@@ -4,6 +4,9 @@ Masters
 * Peter L 
 * CITR
 
+Revision
+* how watch yt effectively : https://www.youtube.com/watch?v=ZmOTOrmT_jo
+
 blogs tech
 * IMP working-backwards , https://www.allthingsdistributed.com/articles.html
 * philippe g seia https://philip.greenspun.com/seia/
