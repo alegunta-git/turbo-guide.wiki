@@ -8,6 +8,16 @@
 * blogs amz sme , pfin
 * docs gh tools
 
+## yt niche areas
+* cooking
+* driving 
+* Tvl IN 180 map
+* Tvl t30 lp bk
+
+## Study
+* eng grammar 
+* prefix suffix
+
 
 ## Themes
 Q Bank
@@ -19,11 +29,11 @@ Pfin
 * cfp , fin fx , yt sme , pins tips
 * Masters : WB , Allthingsdistributed , PhilippGreenspun
 
-
-SDLC
+## SDLC
+BSA
 * BSA , QA test cases , Agile concepts
 
-**Design**
+Design
 * ui patterns  
 * yt ux sme glean ux 1.5h  
 * dont make me think  
@@ -52,20 +62,12 @@ SDLC
 
 
 Tools
-* **JIRA , Planview** 
+* **JIRA**
+* **Planview** 
 * G search basics , g adv , domain search
 * gpt : prompts lib , gemini , chatgpt , copilot
 * Ms ofc : word , excel , onenote , ppt , MS Project
 * g suite , chrome , g docs , g sheets , g keep 
 
-
-
-## yt themes niche areas
-* cooking
-* driving 
-* Tvl IN 180 map
-* Tvl t30 lp bk
-* eng grammar 
-* prefix suffix
 
 
