@@ -1,10 +1,26 @@
+Masters
+* Warrren B letters
+* Jeff bezos letters
+* Peter L 
+* CITR
+
+blogs tech
+* IMP working-backwards , https://www.allthingsdistributed.com/articles.html
+* philippe g seia https://philip.greenspun.com/seia/
+* web publishing https://philip.greenspun.com/panda/
+* https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
+* https://en.wikipedia.org/wiki/Outline_of_machine_learning#
+
+cooking
+* ckg sme https://youtube.com/shorts/laiiiRyf6PE?si=RnpKlhsdGdQCnhob
+
 ai gpt
 * yt ttube chatgpt , https://www.youtube.com/playlist?list=PL_dhPga7ruuf4tmDAmBmcjcoqrrD_N_fK
 * yt tttube gemini , https://www.youtube.com/playlist?list=PL_dhPga7ruueOQv_2OCzYWQjKFVdM32fp
 * yt ttube copilot , https://www.youtube.com/playlist?list=PL_dhPga7ruudNJa_Tzx_7go8b24dGjqEJ
 * yt gpt sabrina , https://www.youtube.com/playlist?list=PLy9mLEnHHo4XLPIgN0NQkY8rcqw-eMutg
 * AI Training at Zilla Parishad Sangli https://www.youtube.com/live/AznfeY_JETY?si=2wUlC_KqiH91XPV-
-
+* ai sme https://youtube.com/@the.rachelwoods?si=7C5AshbiT3CROFqO
 
 BSA
 * yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
