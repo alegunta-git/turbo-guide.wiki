@@ -41,6 +41,6 @@ Note
 
 ## Completed
 * by wallet  , amz curtain
-* lt150 - cp solution from ai , 
+* lt150 - cp solution from ai , Mar 30 to Apr 10
 * Places in a) Update 180 names 
 * chng dr rope 
