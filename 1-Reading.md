@@ -1,31 +1,23 @@
-## Backlog
-
-Q Bank
-* update wi for 300qs , Mar.31 to TBC
-
+## 2026 
 
 Tools
 * g adv cmds
 * docs github
 * docs help planview
-* yt jira
+* yt jira atlassian
 
 LP series
 * USA
-* China
 * India
-* Spain
-* Italy 
+
+
+QA
+* blog test cases  
+* t gcrdy web t  
+* ISQA latest ai testing GREAT Concept
 
 BSA
-* RML Patterns,
-* yt 110 videos
 
-
-## 2026 Done
-
-**Q Bank**
-* leetcode 150 , Mar 30 - Apr 10 
 
 
 **Tools**
@@ -36,29 +28,6 @@ BSA
 * Evernote , zoom , slack , whiteboard , ms paint  
 * g suite : chrome , g d , g k , g cal , yt
 
-BSA series
-* yt pradeepa PL : Apr 14(36) , 
-* yt onsite bsa shorts 2hrs, Jan  
-* yt pradeepa agile po, Jan  
-* Mastering Reqs process, Feb  
-* RUP reqs process, Feb  
-
-QA
-* blog test cases  
-* t gcrdy web t  
-* ISQA latest ai testing GREAT Concept
-
-
-lonely planet
-* N AMERICA  :  Canada  
-* S America  :  Mexico
-* EUROPE : 
-  * Uk  ,  Germany   , Switzerland   , Spain , Italy ,  Netherlands ,  Hungary  
-  * Czech , Ukraine , Poland , Greece  , Austria
-* MIDDLE EAST  : Turkey , Uae ,  Saudi arabia  
-* APAC  : Japan  ,  Indonesia  ,  Hongkong  , Singapore , China
-
-
 Misc
 * study : k reading  
 * 50 tools writer  
@@ -68,6 +37,17 @@ Misc
 * clutter last stand , time mgmt for admin  
 * st sm coding
 * os qr  
+
+lonely planet
+| Region      | Countries                       |
+|-------------|---------------------------------|
+| America     | Canada ,Mexico ,                |
+| Europe      | UK ,Germany, France,Spain,Italy |
+|             | Switz,Nethl,Hungary , Austria   |
+|             | Ukraine,Poland,Czech,Greece     |
+| MIDDLE EAST | Turkey,UAE,Saudi Arabia         |
+| ASIA/APAC   | Indonesia,Hongkong,Singapore    |
+|             | China,Japan                     |
 
 
 
