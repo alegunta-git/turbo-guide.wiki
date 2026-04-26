@@ -22,14 +22,12 @@ Press release
 
 Newspaper
 * https://www.nytimes.com/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://www.financialexpress.com/
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.andhrajyothy.com/* https://epaper.sakshi.com/
+* https://www.financialexpress.com/
+* https://economictimes.indiatimes.com/?from=mdr
+* https://www.andhrajyothy.com/
+* https://epaper.sakshi.com/
 * https://thebetterindia.com/
-
-
-
 
 
