@@ -1,7 +1,8 @@
-## 2026 TBD
+## Backlog
 
-**Q Bank**
+Q Bank
 * update wi for 300qs , Mar.31 to TBC
+
 
 Tools
 * g adv cmds
@@ -48,26 +49,27 @@ QA
 * ISQA latest ai testing GREAT Concept
 
 
-**Misc**
+lonely planet
+* N AMERICA  :  Canada  
+* S America  :  Mexico
+* EUROPE : 
+  * Uk  ,  Germany   , Switzerland   , Spain , Italy ,  Netherlands ,  Hungary  
+  * Czech , Ukraine , Poland , Greece  , Austria
+* MIDDLE EAST  : Turkey , Uae ,  Saudi arabia  
+* APAC  : Japan  ,  Indonesia  ,  Hongkong  , Singapore , China
+
+
+Misc
 * study : k reading  
 * 50 tools writer  
 * neera m writer bk  
 * working backwards  
 * yt self learning , Digital Literacy ,60 vid  
-* os qr  
 * clutter last stand , time mgmt for admin  
 * st sm coding
+* os qr  
 
 
-**lonely planet**
-
-* N AMERICA  :  Canada  
-* S America  :  Mexico
-* EUROPE 
-* Uk  ,  Germany   , Switzerland   , Austria  ,  Netherlands ,  Hungary  
-* Czech , Ukraine , Poland , Greece  
-* MIDDLE EAST  : Turkey , Uae ,  Saudi arabia  
-* APAC  : Japan  ,  Indonesia  ,  Hongkong  , Singapore
 
 ## 2025
 
