@@ -53,25 +53,34 @@ Todos
 
 
 ## Design
+**Front End**
 * ui patterns  
+* wireframes  
 * yt ux sme glean ux 1.5h  
 * dont make me think  
-* wireframes  
-* Apple ui guidelines  
-* Material Design  
+
+**Back End**
 * rvw oracle db schema  
 * rvw dw schema  
+
+**API**
 * API Spec  
+* twitter api bk
+
+**Mobile**
+* Apple ui guidelines  
+* Material Design  
 * Mobile docs
 
 
-**IT Cert**
-**PMP Exam**
+## PMP Exam
 * PMP Q bank  
 * yt pmp exam  
 * yt agile  
 * yt mock interview
 
+
+## IT Cert
 Scrum
 * Agile CSM  
 * Agile CSPO  
