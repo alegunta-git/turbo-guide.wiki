@@ -1,12 +1,37 @@
+Todos
+1. scrub and add yt niche areas
+1. review other themes , update it 
+
 ## Sources
-* Prayer books , G1-18
-* NP read headlines , underline key pts , yt post , yt analysis
-* Press Release PIB AMZ
-* WE mgz eenadu , th , etw  
-* books R18 , kindle
-* yt pl , vid 
-* blogs amz sme , pfin
-* docs gh tools
+* **Prayer books**
+	* Basics
+	* 108 meaning
+	* Gita
+* **Press Release**
+	* Skim PRs
+	* PIB AMZ
+* **The Hindu Newspaper**
+	* Read headlines (Syllabus , 80 20)
+	*  Underline key pts 
+	* Review yt post , yt analysis
+* **Magazines ( W/e)**
+	* Eenadu
+	* The Hindu Sunday stories
+	* ETW Key items , Data a/s
+* **books**
+	* R18 themes
+	* kindle misc rdg
+	* ncert textbooks
+* **Others**
+	* yt playslists , channels ( Topics to know , lig)
+	* blogs : CTO amz blog ,  pfin SME blogs
+	* docs : tech prd , help docs , api specs
+
+## Pfin
+* pfin in , pfin USA
+* cfp , fin fx , yt sme , pins tips
+* Masters : WB , Allthingsdistributed , PhilippGreenspun
+
 
 ## yt niche areas
 * cooking
@@ -19,21 +44,15 @@
 * prefix suffix
 
 
-## Themes
-Q Bank
+## Q Bank
 * PM 300 , case in pt 
 * lt 150 , sysdesign case study
 
-Pfin
-* pfin in , pfin USA
-* cfp , fin fx , yt sme , pins tips
-* Masters : WB , Allthingsdistributed , PhilippGreenspun
 
-## SDLC
-BSA
+## BSA
 * BSA , QA test cases , Agile concepts
 
-Design
+## Design
 * ui patterns  
 * yt ux sme glean ux 1.5h  
 * dont make me think  
