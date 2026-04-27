@@ -1,22 +1,10 @@
-Note
-* w/e : 1 expense 2 Reading 3 Tasks list 
-
-## Buy
-* soap box 
-
 ## Ho
 * Uc - ac svc
 * Uc call plumber install soap box
 
-## Ideas
-* Q Bank : update wi for 300qs , Mar.31 to TBC
-* Places IN - b) wee wiki c) yt pl
-* Download upsc topper notes ( id 20)
-* Nt American fiction 3 bottles metaphor 
-* Etw img for stocks analyze w gemini
-* Convert old paper CL to neat format
-* review fin checklist 1p refer to etw clippings
-* Org fin papers, refer checklist
+
+## Buy
+* soap box 
 
 ## Wrk
 * leaves ly , cyr
@@ -28,6 +16,16 @@ Note
 * ppf : amt , nmn 
 * img : tp c ai res tracker , inv , api docs 123 , estmn sheet 
 
+## Ideas
+* Q Bank : update wi for 300qs , Mar.31 to TBC
+* Places IN - b) wee wiki c) yt pl
+* Download upsc topper notes ( id 20)
+* Nt American fiction 3 bottles metaphor 
+* Etw img for stocks analyze w gemini
+* Convert old paper CL to neat format
+* review fin checklist 1p refer to etw clippings
+* Org fin papers, refer checklist
+
 
 ## SDMB 
 * learn K 
@@ -35,7 +33,6 @@ Note
 * sb gmail - alg triage em
 
 ## H 
-* q1 vst
 * q2 vst 
 * dentist : crown , implant
 
@@ -44,3 +41,5 @@ Note
 * lt150 - cp solution from ai , Mar 30 to Apr 10
 * Places in a) Update 180 names 
 * chng dr rope 
+* q1 vst
+* tst grinder 
