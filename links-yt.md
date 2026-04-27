@@ -6,6 +6,7 @@ Masters
 
 Revision
 * how watch yt effectively : https://www.youtube.com/watch?v=ZmOTOrmT_jo
+* Org PARA Tiago https://youtu.be/T6Mfl1OywM8?si=VBLJjyvjZxK0qy2H&t=8m
 
 blogs tech
 * IMP working-backwards , https://www.allthingsdistributed.com/articles.html
