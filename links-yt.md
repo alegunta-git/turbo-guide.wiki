@@ -16,9 +16,6 @@ blogs tech
 * https://en.wikipedia.org/wiki/Outline_of_machine_learning#
 
 
-cooking
-* ckg sme https://youtube.com/shorts/laiiiRyf6PE?si=RnpKlhsdGdQCnhob
-
 s knda
 * 1 min kannada [https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H\&si=U5OBTt2rabp4rpBP](https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H&si=U5OBTt2rabp4rpBP)  
 * Learn Kannada thru eng old [https://www.youtube.com/playlist?list=PLOb5Wwt1GhOkY5xCbbl\_J6Tkd2-YmZ46B](https://www.youtube.com/playlist?list=PLOb5Wwt1GhOkY5xCbbl_J6Tkd2-YmZ46B)  
@@ -60,3 +57,12 @@ aws
 * https://github.com/ChathurangaVKD/AWS-Certified-Solutions-Architect-Associate-SAA-C03
 * https://gist.github.com/leonardofed/bbf6459ad154ad5215d354f3825435dc
 * https://github.com/Ditectrev/Amazon-Web-Services-AWS-Developer-Associate-DVA-C02-Practice-Tests-Exams-Questions-Answers
+
+
+## yt lig 
+links
+* [https://www.descript.com/blog/article/50-youtube-channel-ideas-for-2023\#:\~:text=1.,Cleaning/organization%20channel](https://www.descript.com/blog/article/50-youtube-channel-ideas-for-2023#:~:text=1.,Cleaning/organization%20channel)   
+* [https://vidiq.com/blog/post/best-youtube-niches/](https://vidiq.com/blog/post/best-youtube-niches/)
+
+cooking
+* ckg sme https://youtube.com/shorts/laiiiRyf6PE?si=RnpKlhsdGdQCnhob
