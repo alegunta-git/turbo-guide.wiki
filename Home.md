@@ -1,5 +1,6 @@
 Welcome to the turbo-guide wiki!
 
+* **w/e drill** : 1 Expense report 2 Reading List 3 Task Lis
 
 prayer
 * Vishnu Sahasranamam - M.S.Subbulakshmi https://youtu.be/ATflA6WOy0I?si=kBCLWBIuW7ckE2G0
