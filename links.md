@@ -31,4 +31,10 @@ Newspaper
 * https://epaper.sakshi.com/
 * https://thebetterindia.com/
 
+fin blogs
+* https://www.businesstoday.in/personal-finance/investment/story/from-rs20-lakh-to-rs1-crore-in-4-years-how-an-indian-couple-achieved-fire-without-big-salaries-496820-2025-10-04
+* 
 
+
+tech docs
+* https://mui.com/material-ui/react-container/
