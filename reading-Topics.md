@@ -1,6 +1,5 @@
 Todos
 1. scrub and add yt niche areas
-1. review other themes , update it 
 
 ## Sources
 * **Prayer books**
@@ -28,21 +27,10 @@ Todos
 	* docs : tech prd , help docs , api specs
 
 ## Pfin
-* pfin in , pfin USA
-* cfp , fin fx , yt sme , pins tips
-* Masters : WB , Allthingsdistributed , PhilippGreenspun
-
-
-## yt niche areas
-* cooking
-* driving 
-* Tvl IN 180 map
-* Tvl t30 lp bk
-
-## Study
-* eng grammar 
-* prefix suffix
-
+* fin fx , yt sme , pins tips
+* pfin in , pfin USA , cfp
+* Masters : WB 
+* blogs tech sme : Allthingsdistributed , PhilippGreenspun
 
 ## Q Bank
 * PM 300 , case in pt 
@@ -50,7 +38,19 @@ Todos
 
 
 ## BSA
-* BSA , QA test cases , Agile concepts
+* BSA (books , yt)
+* QA test cases
+
+## Tools
+* gpt basics : gemini , chatgpt , copilot
+* gpt : prompts lib 
+* g search basiscs , domain search ho 
+* g adv cmds
+* **JIRA**
+* **Planview** 
+* Ms ofc : onenote , word , excel , ppt , MS Project
+* g suite : chrome , g keep  ,g docs , g sheets , 
+
 
 ## Design
 * ui patterns  
@@ -66,27 +66,31 @@ Todos
 
 
 **IT Cert**
-* Agile CSM  
-* Agile CSPO  
-* SAFE  
-* BABOK  
-* ISQA gen ai
-* AWS
-
 **PMP Exam**
 * PMP Q bank  
 * yt pmp exam  
 * yt agile  
 * yt mock interview
 
+Scrum
+* Agile CSM  
+* Agile CSPO  
+* SAFE  
 
-Tools
-* **JIRA**
-* **Planview** 
-* G search basics , g adv , domain search
-* gpt : prompts lib , gemini , chatgpt , copilot
-* Ms ofc : word , excel , onenote , ppt , MS Project
-* g suite , chrome , g docs , g sheets , g keep 
+Others
+* BABOK  
+* ISQA gen ai
+* AWS
 
+
+## Study
+* eng grammar 
+* prefix suffix
+
+## yt niche areas TBD
+* cooking
+* driving 
+* Tvl IN 180 map
+* Tvl t30 lp bk
 
 
