@@ -32,7 +32,7 @@ Agile
 * scrum guide 2020 https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf
 
 JIRA
-* yt define agile
+* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
 * yt jira videos , https://www.youtube.com/@Atlassian/playlists
 
 
