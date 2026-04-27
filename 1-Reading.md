@@ -1,35 +1,15 @@
 ## 2026 
 
+Lonely Planet 
+* USA , India
+
 Tools
 * g adv cmds
 * docs github
 * docs help planview
+
+JIRA
 * yt jira atlassian
-* LP series : USA , India
-
-QA
-* blog test cases  
-* t gcrdy web t  
-* ISQA latest ai testing GREAT Concept
-
-
-**Tools**
-* browser : docs opera , yt ff , ff snr  
-* ms prj : yt t pt , tt  
-* github : \* Yt github sme , y  
-* Win 10 , notepad , ms teams , ms onenote , ms edge  
-* Evernote , zoom , slack , whiteboard , ms paint  
-* g suite : chrome , g d , g k , g cal , yt
-
-Misc
-* study : k reading  
-* 50 tools writer  
-* neera m writer bk  
-* working backwards  
-* yt self learning , Digital Literacy ,60 vid  
-* clutter last stand , time mgmt for admin  
-* st sm coding
-* os qr  
 
 BSA
 | Topic                     | Date      |
@@ -40,6 +20,31 @@ BSA
 | Mastering Reqs process    | Feb       |
 | RUP reqs process          | Feb       |
 | RML Patterns              |           |
+
+**Tools**
+* browser : docs opera , yt ff , ff snr  
+* ms prj : yt t pt , tt  
+* github : \* Yt github sme , y  
+* Win 10 , notepad , ms teams , ms onenote , ms edge  
+* Evernote , zoom , slack , whiteboard , ms paint  
+* g suite : chrome , g d , g k , g cal , yt
+
+Misc
+* study : k reading , 6 tips students chandan
+* 50 tools writer , neera m writer bk  
+* working backwards  
+* yt self learning , Digital Literacy ,60 vid  
+* clutter last stand , time mgmt for admin  
+* st sm coding
+* os qr  
+
+
+QA
+* blog test cases  
+* t gcrdy web t  
+* ISQA latest ai testing GREAT Concept
+
+
 
 lonely planet
 | Region      | Countries                       |
