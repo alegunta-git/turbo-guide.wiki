@@ -1,13 +1,5 @@
 ## 2026 
 
-Lonely Planet 
-* USA , India
-
-Tools
-* g adv cmds
-* docs github
-* docs help planview
-
 JIRA
 * yt jira atlassian
 
@@ -22,12 +14,22 @@ BSA
 | RML Patterns              |           |
 
 **Tools**
+WIP
+* g adv cmds
+* docs github
+* docs help planview
+
+Done
 * browser : docs opera , yt ff , ff snr  
 * ms prj : yt t pt , tt  
 * github : \* Yt github sme , y  
 * Win 10 , notepad , ms teams , ms onenote , ms edge  
 * Evernote , zoom , slack , whiteboard , ms paint  
 * g suite : chrome , g d , g k , g cal , yt
+
+
+
+
 
 Misc
 * study : k reading , 6 tips students chandan
@@ -56,6 +58,7 @@ lonely planet
 | MIDDLE EAST | Turkey,UAE,Saudi Arabia         |
 | ASIA/APAC   | Indonesia,Hongkong,Singapore    |
 |             | China,Japan                     |
+|on hold      | USA , India                     |
 
 
 
