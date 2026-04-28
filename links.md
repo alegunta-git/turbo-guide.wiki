@@ -1,3 +1,7 @@
+prayer
+* Vishnu Sahasranamam - M.S.Subbulakshmi https://youtu.be/ATflA6WOy0I?si=kBCLWBIuW7ckE2G0
+* Hanuman Chalisa by MS Rama Rao in Telugu https://youtu.be/nYL5itzirws?si=1a9_zug6ly6GfXd2
+
 Radio
 * https://akashvani.gov.in/radio/live.php
 * https://radiosindia.com/fmrainbowvijayawada.html
