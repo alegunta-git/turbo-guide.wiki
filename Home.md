@@ -1,11 +1,7 @@
 Welcome to the turbo-guide wiki!
 
-* **w/e drill** : 1 Expense report 2 Reading List 3 Task Lis
-
-prayer
-* Vishnu Sahasranamam - M.S.Subbulakshmi https://youtu.be/ATflA6WOy0I?si=kBCLWBIuW7ckE2G0
-* Hanuman Chalisa by MS Rama Rao in Telugu https://youtu.be/nYL5itzirws?si=1a9_zug6ly6GfXd2
-
+**w/e drill** 
+* 1 Expense report 2 Reading List 3 Task List 
 
 ## 2026 mkt data
 | 2026          | Jan | Feb | Mar    | Apr    | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
