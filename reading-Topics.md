@@ -1,30 +1,14 @@
-Todos
-1. scrub and add yt niche areas
-
 ## Sources
-* **Prayer books**
-	* Basics
-	* 108 meaning
-	* Gita
-* **Press Release**
-	* Skim PRs
-	* PIB AMZ
-* **The Hindu Newspaper**
-	* Read headlines (Syllabus , 80 20)
-	*  Underline key pts 
-	* Review yt post , yt analysis
-* **Magazines ( W/e)**
-	* Eenadu
-	* The Hindu Sunday stories
-	* ETW Key items , Data a/s
-* **books**
-	* R18 themes
-	* kindle misc rdg
-	* ncert textbooks
-* **Others**
-	* yt playslists , channels ( Topics to know , lig)
-	* blogs : CTO amz blog ,  pfin SME blogs
-	* docs : tech prd , help docs , api specs
+* **Prayer books** : Basics , 108m , Gita 
+* **Press Release** : Skim PRs ,PIB AMZ 
+* **books** : R18 , kindle , pfin , study skills , UPSC , Medicine 
+* **textbooks** : NCERT 6-12 , CSE t10 , Medicine
+* **The Hindu Newspaper** : Read headlines (Syllabus , 80 20) , UL key pts , rvw yt analysis
+* **Magazines ( W/e)** : Eenadu , TH Sunday stories , ETW Key items , Data a/s
+* **docs** : tech prd , help docs , api specs , whitepapers
+* yt playslists : channels ( Topics to know , lig)
+* blogs : CTO amz blog ,  pfin SME blogs
+
 
 ## Pfin
 * fin fx , yt sme , pins tips
