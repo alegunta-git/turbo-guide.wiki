@@ -96,10 +96,3 @@ Others
 * eng grammar 
 * prefix suffix
 
-## yt niche areas TBD
-* cooking
-* driving 
-* Tvl IN 180 map
-* Tvl t30 lp bk
-
-
