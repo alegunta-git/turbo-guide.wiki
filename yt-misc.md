@@ -45,11 +45,15 @@ Masters
 * Peter L 
 * CITR
 
+wiki
+* https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
+* https://en.wikipedia.org/wiki/Outline_of_machine_learning#
+
+## tech
 blogs tech
 * IMP working-backwards , https://www.allthingsdistributed.com/articles.html
 * philippe g seia https://philip.greenspun.com/seia/
 * web publishing https://philip.greenspun.com/panda/
 
-wiki
-* https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
-* https://en.wikipedia.org/wiki/Outline_of_machine_learning#
+yt tech
+* 4 27 phpecomm https://youtube.com/playlist?list=PL2iJHNeMemSVtVk5DxDIBnGQ1MTNisg7O&si=k9deernHzgp3qff-
