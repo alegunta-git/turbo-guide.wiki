@@ -1,15 +1,27 @@
 ##  yt niche areas
 
 Themes
-* Edu videos
-* Movie Trailers
-* tech videos 
-* Fashion 
-* Finance
+* World or local news
 * Health 
+* Finance
+* Make money online
+* Investment
+* Movie Trailers
+* Music 
 * Movie / TV Series review
+* Edu videos
 * Book review
 * Travel Vlogs
+* City Tours
+* tech videos 
+* Tech Reviews , Product Reviews
+* gadgets , unboxing
+* Fashion 
+* Game Reviews
+* Beauty hacks
+* Restaurant reviews
+* Life hacks
+* Kitchen Hacks
 
 
 LIG skills
@@ -51,8 +63,34 @@ Travel
 * Travel t30 lonely plant bk
 * Travel IN 180 map
 
+Study
+* How to study
+* How to proof read
+* Eng Grammar
+* Abacus / Vedic maths
+* Languages ( K T Ta Hi)
 
-Fin
+Hobbies
+* Yoga
+* Slokhas
+* Gardening
+* Carnatic Hindustani vocals
+* Tabla , Violin ,Mridangam
+* Keyboard
+* Theatre
+* Kathak
+* Western Dance
+* Bharatnatyam
+* painting 
+* Drawing
+* Art and craft 
+* Soap making 
+* Baking Classes 
+* make ice cream , cake 
+* millet cookies
+
+
+
 
 
 
