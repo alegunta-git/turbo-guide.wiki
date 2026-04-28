@@ -1,5 +1,11 @@
 ## 2026 
 
+IN 180
+* List places - done
+* read wiki - WIP
+* yt pl - oh
+
+
 BSA
 | Topic                     | Date      |
 |---------------------------|-----------|
