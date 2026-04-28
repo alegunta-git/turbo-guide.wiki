@@ -1,29 +1,12 @@
 ## Ho
 * Uc - ac svc
-* Uc call plumber install soap box
-
-
-## Buy
-* soap box 
-
-## Wrk
-* leaves ly , cyr
-* okr for q2 track it 
-* docs s , it ret
-* sb oned , img 
-* h checkup 
-* fin : h ins , docs , po 
-* ppf : amt , nmn 
-* img : tp c ai res tracker , inv , api docs 123 , estmn sheet 
+* Uc call plumber install soap box , by sp bx
 
 ## Ideas
-* Q Bank : update wi for 300qs , Mar.31 to TBC
-* Places IN - b) wee wiki c) yt pl
 * Download upsc topper notes ( id 20)
-* Nt American fiction 3 bottles metaphor 
+* Q Bank : update wi for 300qs , Mar.31 to TBC
 * Etw img for stocks analyze w gemini
 * Convert old paper CL to neat format
-* review fin checklist 1p refer to etw clippings
 * Org fin papers, refer checklist
 
 
@@ -35,6 +18,17 @@
 ## H 
 * q2 vst 
 * dentist : crown , implant
+
+## Wrk
+* leaves ly , cyr
+* okr for q2 track it 
+* docs s , it ret
+* sb oned , img 
+* h checkup 
+* fin : h ins , docs , po 
+* ppf : amt , nmn 
+* img : tp c ai res tracker , inv , api docs 123 , estmn sheet 
+
 
 ## Completed
 * by wallet  , amz curtain
