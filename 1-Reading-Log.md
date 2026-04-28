@@ -1,8 +1,5 @@
 ## 2026 
 
-JIRA
-* yt jira atlassian
-
 BSA
 | Topic                     | Date      |
 |---------------------------|-----------|
@@ -13,8 +10,17 @@ BSA
 | RUP reqs process          | Feb       |
 | RML Patterns              |           |
 
-**Tools**
-WIP
+
+QA
+* blog test cases  
+* t gcrdy web t  
+* ISQA latest ai testing GREAT Concept
+
+
+JIRA
+* yt jira atlassian
+
+Tools
 * g adv cmds
 * docs github
 * docs help planview
@@ -28,9 +34,6 @@ Done
 * g suite : chrome , g d , g k , g cal , yt
 
 
-
-
-
 Misc
 * study : k reading , 6 tips students chandan
 * 50 tools writer , neera m writer bk  
@@ -39,14 +42,6 @@ Misc
 * clutter last stand , time mgmt for admin  
 * st sm coding
 * os qr  
-
-
-QA
-* blog test cases  
-* t gcrdy web t  
-* ISQA latest ai testing GREAT Concept
-
-
 
 lonely planet
 | Region      | Countries                       |
