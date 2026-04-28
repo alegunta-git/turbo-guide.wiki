@@ -1,6 +1,8 @@
 ## Revision
 * how watch yt effectively : https://www.youtube.com/watch?v=ZmOTOrmT_jo
 * Org PARA Tiago https://youtu.be/T6Mfl1OywM8?si=VBLJjyvjZxK0qy2H&t=8m
+* wa tips https://youtu.be/IcIyPVN5OH4?si=Dz_I-Rhs7hnCSKIv&t=432
+
 
 ## Feeds
 * Google vi https://www.youtube.com/@Google/featured
