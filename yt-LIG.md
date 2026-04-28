@@ -1,16 +1,60 @@
-Todos
-Add the list from g dirve - basics for round 1 
-
 ##  yt niche areas
+
+Themes
+* Edu videos
+* Movie Trailers
+* tech videos 
+* Fashion 
+* Finance
+* Health 
+* Movie / TV Series review
+* Book review
+* Travel Vlogs
+
+
+LIG skills
 * cooking
 * driving
-* Travel t30 lonely plant bk
-* Travel IN 180 map
+* Basic first aid 
+
+
+Car and 2w
+* car maintenance 
+* Change a tire
+* 2w maintenance
+
+Device
+* Laptop Repair 
+* Mobile repair
+
+
+EPC
 * Build house
 * Electrician
 * Plumbing
 * Carpentry
 * Device maintenance 
+
+Tailoring 3m
+* basic stitching
+* Salwar kameez , saree
+* Shirt , Pant 
+
+
+Finance
+* Grocery shopping
+* Online shopping
+* use credit card
+
+
+Travel
+* Travel t30 lonely plant bk
+* Travel IN 180 map
+
+
+Fin
+
+
 
 
 ## yt links
