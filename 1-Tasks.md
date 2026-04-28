@@ -1,3 +1,8 @@
+## gd
+* yt lig topics
+* sb folders atasks etc
+* sb trackers
+
 ## Ho
 * Uc - ac svc
 * Uc call plumber install soap box , by sp bx
