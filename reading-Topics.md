@@ -8,6 +8,7 @@
 * **docs** : tech prd , help docs , api specs , whitepapers
 * yt playslists : channels ( Topics to know , lig)
 * blogs : CTO amz blog ,  pfin SME blogs
+* BISA https://www.bisg.org/complete-bisac-subject-headings-list
 
 
 ## Pfin
