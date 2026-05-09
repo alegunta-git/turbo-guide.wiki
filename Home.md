@@ -34,7 +34,12 @@ Welcome to the turbo-guide wiki!
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  | 63.95  | 61.5   |     |
 
 
-
+## Goals
+* scrub gd
+* mv wi to gd (effort ?)
+* OKR for q2 
+* Read etw qs 
+* Read BSA , PM 
 
 
 
