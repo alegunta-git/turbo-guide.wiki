@@ -1,4 +1,9 @@
+* Format the stuff as per sections relevant 
+* update reading topics list 
+
+
 ## 2026 
+
 
 IN 180
 * List places - done
