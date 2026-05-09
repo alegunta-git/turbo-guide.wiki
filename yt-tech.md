@@ -3,6 +3,7 @@ cp content from gd page
 ## wiki
 * https://mapsforupsc.com/important-maps-for-upsc-preparation/ 
 * https://en.wikipedia.org/wiki/Outline_of_machine_learning#
+* READ THIS https://gemini.google/release-notes/ 
 
 
 ## blogs
