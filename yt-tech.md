@@ -29,7 +29,7 @@ cp content from gd page
 * how watch yt effectively : https://www.youtube.com/watch?v=ZmOTOrmT_jo
 * Org PARA Tiago https://youtu.be/T6Mfl1OywM8?si=VBLJjyvjZxK0qy2H&t=8m
 * wa tips https://youtu.be/IcIyPVN5OH4?si=Dz_I-Rhs7hnCSKIv&t=432
-
+* Year to Date (YTD): What It Means and How to Use It https://www.bill.com/blog/what-does-ytd-mean
 
 ## SDLC
 BSA
@@ -70,3 +70,4 @@ misc mv this
 fin blogs
 * https://www.businesstoday.in/personal-finance/investment/story/from-rs20-lakh-to-rs1-crore-in-4-years-how-an-indian-couple-achieved-fire-without-big-salaries-496820-2025-10-04
 * https://trak.in/stories/sbi-customers-can-depost-rs-10-lakh-get-rs-25000-assured-interest-every-month/
+* https://www.moneycontrol.com/news/trends/no-9-5-jobs-2-hours-of-travel-each-way-mumbai-woman-s-rant-on-city-s-work-culture-goes-viral-13911914.html#webview=1
