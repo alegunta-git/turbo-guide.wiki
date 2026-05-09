@@ -1,18 +1,19 @@
-todos
-* refactor areas list 
 
-## Now
-* scrub wi pages WIP 
+## Wiki
 * massive - scrub g keep notes
+* scrub wi pages WIP 
+
+## gd
 * trip expense , report 
 * ud list
+* scrub fin inv notes
+* ofc notes rambling 
 
 
 ## Projects 
 * buy ph
 * Uc - ac svc
 * Uc call plumber install soap box , by sp bx
-
 
 
 ## Areas
