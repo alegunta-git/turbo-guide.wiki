@@ -1,11 +1,12 @@
 todos
-* refactor the tasks list 
+* refactor areas list 
 
 ## Now
 * scrub wi pages
 * scrub gd wi folder
 * massive - scrub g keep notes
 * trip expense , report 
+* ud list
 
 
 ## Projects 
