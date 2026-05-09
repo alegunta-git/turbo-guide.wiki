@@ -188,25 +188,79 @@ Others
 * Prcl PR SME review comments TB GD SP
 
 ## LIG
-* Cooking  
-* Driving 2w , 2w repair  
+
+Cooking  
+* tbd
+* Baking Classes 
+* make ice cream , cake 
+* millet cookies
+
+Driving
+* Driving Test , Rules
+* Driving 2w
+* 2w maintenance repair
 * Driving Car ,Car 2w repair ,  
+* Change a tire
+
+
+EPC
 * O&M Devices  
 * EPC skills  
+* Laptop Repair 
+* Mobile repair
+
+Car and 2w
+
+Others
+* Basic first aid 
 * Interviewing job search skills  
 * Anxiety management , Sales skills  
 * VA Exec Assistant skills
 
+EPC
+* Build house
+* Electrician
+* Plumbing
+* Carpentry
+* Device maintenance 
+
+Tailoring 3m
+* basic stitching
+* Salwar kameez , saree
+* Shirt , Pant 
+
+
+Finance
+* Grocery shopping
+* Online shopping
+* use credit card
+
+
+Travel
+* Travel t30 lonely plant bk
+* Travel IN 180 map
+
+
+
+
+
+
+
+
+
 ## Study
+* How to study
+* How to proof read
 * Org Study Material ,  
 * org files , declutter  
 * GTD : Bujo , Scriptwriting ,  
 * Speed reading ,  
-* Note Taking(Cornell , mindmap) ,  
+* Note Taking(Cornell , mindmap) , 
+* Abacus / Vedic maths 
 * cbse exam prep  
 * English Grammar  , elos , federal guidelines  
-* APA Format ,  
 * Essay Writing  
+* APA Format ,  
 * Book : write a book / ebook / book publishing , Copy Editing skills  
 * Consultant : Writing , Mckinsey deck , email writings ,
 
@@ -328,6 +382,8 @@ Home & DIY
 * Pets & animals
 
 Entertainment & Media
+* Movie Trailers
+* Movie / TV Series review
 * Comedy / Sitcomes / Dramedy  
 * Game Shows  
 * Hindi cinema / Indian soap operas / Pakistani dramas  
@@ -335,15 +391,19 @@ Entertainment & Media
 * Trailer and Movie Reactions  
 * Web series / Trending / Recently uploaded
 
+
 Tech & Digital
 * Digital Marketing & Blogging  
 * Helpful Software & Apps  
 * How to Create Videos  
 * Tech & Gadget / Tech & Gadget Reviews  
 * Unboxing
+* product reviews
+* Game Reviews
 
 Finance & Business
-
+* Make money online
+* Investment
 * Financial independence  
 * Mutual funds  
 * Stocks  
@@ -353,12 +413,11 @@ Education & Self-Improvement
 
 * Book Review  
 * Drawing & sketching tutorials  
-* Educational channel  
+* Educational channel  / Edu videos
 * Motivational & Inspirational Videos  
 * Seminars
 
 Travel & Outdoors
-
 * City Tours  
 * Travel Vlogging
 
@@ -368,13 +427,26 @@ Food & Dining
 * Food & Restaurant Reviews
 
 Sports & Hobbies
-
 * Dance tutorials  
 * Gaming Videos  
 * Sports
+* Yoga
+* Slokhas
+* Gardening
+* Carnatic Hindustani vocals
+* Tabla , Violin ,Mridangam
+* Keyboard
+* Theatre
+* Kathak
+* Western Dance
+* Bharatnatyam
+* painting 
+* Drawing
+* Art and craft 
+* Soap making 
+
 
 News & Information
-
 * Car & bike News/Reviews  
 * Review  
 * Top X Lists  
