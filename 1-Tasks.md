@@ -2,8 +2,7 @@ todos
 * refactor areas list 
 
 ## Now
-* scrub wi pages
-* scrub gd wi folder
+* scrub wi pages WIP 
 * massive - scrub g keep notes
 * trip expense , report 
 * ud list
@@ -17,58 +16,61 @@ todos
 
 
 ## Areas
-Health
-Family 
-Finance
-Work 
-## Education
-## Hobbies
-## Ideas 
 
-
-
-* Download upsc topper notes ( id 20)
-* Q Bank : update wi for 300qs , Mar.31 to TBC
-* Etw img for stocks analyze w gemini
-* Convert old paper CL to neat format
-* Org fin papers, refer checklist
-
-
-## SDMB 
-* learn K 
-* bus route 300 , 507
-* sb gmail - alg triage em
-
-## H 
+### Health
+* _q1 vst_
 * q2 vst 
 * dentist : crown , implant
 
-## Wrk
+### Family 
+
+### Finance
+* create new page 
+
+
+### Work 
+* **okr for q2 track it **
+* **img : tp c ai res tracker , inv , api docs 123 , estmn sheet** 
 * leaves ly , cyr
-* okr for q2 track it 
 * docs s , it ret
 * sb oned , img 
 * h checkup 
 * fin : h ins , docs , po 
 * ppf : amt , nmn 
-* img : tp c ai res tracker , inv , api docs 123 , estmn sheet 
 
 
-## Completed
-* by wallet  , amz curtain
-* lt150 - cp solution from ai , Mar 30 to Apr 10
+
+### Ideas 
+* Download upsc topper notes ( id 20)
+* Q Bank : update wi for 300qs , Mar.31 to TBC
+* Etw img for stocks analyze w gemini
+* Convert old paper CL to neat format
+* Org fin papers, refer checklist
 * Places in a) Update 180 names 
-* chng dr rope 
-* q1 vst
-* tst grinder 
 
 
+### SDMB 
+* learn K 
+* bus route 300 , 507
+* sb gmail - alg triage em
+
+
+### Education
+* Ref Reading https://github.com/alegunta-git/turbo-guide/wiki/2-Reading 
+
+### Hobbies
+* tbd 
 
 
 ## 2026 Calendar
 ### Q1 JFM
 
 ### Q2 AMJ
+
+Apr
+* Mar.30 to Apr.10 , lt150 - cp solution from ai
+* w/e grndr shpg
+* 28 test grinder
 
 May
 * 1-5 Trip KA 
