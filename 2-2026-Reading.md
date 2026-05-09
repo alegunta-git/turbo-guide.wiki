@@ -1,3 +1,6 @@
+Todos
+- clean jup the current reading log Category done and wip items
+
 **BISA**
 * https://www.bisg.org/complete-bisac-subject-headings-list
 
@@ -16,13 +19,6 @@
   * College : **CSE T10** , MBBS , MBA T10 
   * Others : UPSC prep , P Finance
 
-
-IN 180
-* List places - done
-* read wiki - WIP
-* yt pl - oh
-
-
 BSA
 | Topic                     | Date      |
 |---------------------------|-----------|
@@ -40,11 +36,9 @@ QA
 * ISQA latest ai testing GREAT Concept
 
 
-JIRA
-* yt jira atlassian
-
-Tools
+## Tools
 * g adv cmds
+* yt jira atlassian
 * docs github
 * docs help planview
 
@@ -57,14 +51,31 @@ Done
 * g suite : chrome , g d , g k , g cal , yt
 
 
-Misc
-* study : k reading , 6 tips students chandan
-* 50 tools writer , neera m writer bk  
+
+Mgmt
 * working backwards  
+
+
+Misc
+* study : k reading 
+* 6 tips students chandan
+* 50 tools writer
+* neera m writer bk  
 * yt self learning , Digital Literacy ,60 vid  
 * clutter last stand , time mgmt for admin  
 * st sm coding
 * os qr  
+
+
+
+## LIG
+
+IN 180
+* List places - done
+* read wiki - WIP
+* yt pl - oh
+
+
 
 lonely planet
 | Region      | Countries                       |
@@ -150,7 +161,221 @@ Others
 * AWS
 
 
+## Notes
+* **Stop DSA UPSC high effort ,low ROI**
+* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision
+* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs
+* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
 
+## Wishlist
+**Prayer**
+* Basic Sanskrit 
+* Meaning Daily Prayer Stotrams  
+* 1001 names meaning , Bhagvad Gita
+
+**To Learn**
+* Consultant : Mck Deck , Issue tree  
+* PM : WBS  , Finance Modeling  
+* PDM : Roadmap
+
+**ofc KT**
+* Prcl User guide , videos , Test cases  
+* Cx user guide , videos , Form processor docs  
+* Prcl PR SME review comments TB GD SP
+
+## LIG
+* Cooking  
+* Driving 2w , 2w repair  
+* Driving Car ,Car 2w repair ,  
+* O&M Devices  
+* EPC skills  
+* Interviewing job search skills  
+* Anxiety management , Sales skills  
+* VA Exec Assistant skills
+
+## Study
+* Org Study Material ,  
+* org files , declutter  
+* GTD : Bujo , Scriptwriting ,  
+* Speed reading ,  
+* Note Taking(Cornell , mindmap) ,  
+* cbse exam prep  
+* English Grammar  , elos , federal guidelines  
+* APA Format ,  
+* Essay Writing  
+* Book : write a book / ebook / book publishing , Copy Editing skills  
+* Consultant : Writing , Mckinsey deck , email writings ,
+
+
+## R18
+
+R1 UPSC
+* The hindu editorial , PIB press release  
+* ARC reports , Economy mind maps  
+* NCERT 6-12 class ( Art & culture , History , Polity , Geography , Economics)  
+* Core Books  ( Polity \- Lakshmikanth , Economics \- S Verma , IR \- Pavneet )  
+* Hindu editorials , Amazon PR , Amazon Whitepapers  
+* Answer scripts ( Topper )  
+* Essay scripts  
+* Optionals ( Geo , Eco , Public Admin , Anthropology , Political science , Sociology)
+
+R2 PDM tech
+
+| HTML/CSS | SQL queries | Python(code snippets) |  |
+| :---- | :---- | :---- | :---- |
+| HTTP | API | JSON | REST API |
+| Notepad++ | Chrome dev | G Analytics | ecomm tools |
+| batch prog | win cmd , tips | unix cmd / one liners | regex |
+
+
+R2 PDM Handson
+
+* amz press release , amz whitepapers ,  
+* Press Release , FAQs , prd Spec  
+* Roadmap , User Stories , User Journey  
+* UX , IA , DB models  
+* UI , U Persona , Wireframes
+
+R4 BSA
+
+* basics : yt bsa , tell stories , BSA SME yt  
+* Use case alistair  , user stories m goat , Test Cases  
+* Diagrams , BABOK , RML Patterns , bsa bks  
+* IT Service Domain : Front End , Back end DB , API , Mobile IOS Android , Cloud AWS  
+* IT Service Domain  : CMS PHP , ecom Magento , CRM Salesforce  
+* IT domain :  BFSI , Telecom , Healthcare , Supply chain  
+* Product Domains   : **Machine Learning/Gen AI** ,  Info Retrieval  , Search , NLP
+
+R4 PM
+
+* PM tools :  PV help docs , JIRA , MS project , MS Excel , Planview  
+* MS office : word , project WBS , teams , outlook  
+* PM Exam : PMP PMBOK Rita PMP , PMI ACP , CSM , CSPO , SAFE , Iso 9001 ,  Glassdoor Qs PM , 300 qs  
+* PM concepts : WBS , Estimation , schedule , WSR , Project Financials ,  Risk monitoring  
+* Quality tools : Run Charts , Combo , Pareto , Scatter , Flow chart  
+* Lessons Learned , 1p Prj slide , Prj Case studies Hx , Retro notes/Action items
+
+R5 mckinsey ppt
+
+* Mck : Minto Pyramid , Mckinsey deck , mckinsey way  
+* ppt : tips , shortcut keys , Bar chart , waterfall , gantt  
+* Analysis : Top 10 diagrams , Issue tree IMP , PST A B pbm set
+
+R5 Search xls
+
+* G Search : seo ,  keyword  , search operator , G Search (Dr Russell) ,  g trends  
+* Gpt search : chatgpt ,copilot, perplexity ai , notebook llm , gemini  
+* g suite : g keep , g docs , g sheets , g slides , g drive , gmail , g cal , g news , g fin ,  
+* xls : xls fin fx , fin modeling , Formulas 2016 , Statistics fx
+
+R6 Devops
+
+* Agile :  CSM , CSPO . SAFE  
+* JIRA : Basics , JQL\* , admin  
+* Devops : Integrate JIRA ,  Github , Jenkins , Docker , Maven , unix cmds, bash , tool tips and hacks  
+* IT exam : Aws soln architect , Aws cloud practitioner , Az 900 azure , Az 104 admin ,  Comptia
+
+R7 Design
+
+* Browser : chrome , firefox , edge  
+* Design Interface , UI Patterns  
+* Web Design , Canva , IA Examples , Interior design  
+* Mobile Patterns , Mobile app design  
+* DB Models  
+* API Design  
+* Tech : Concepts & DIY projects , read docs  
+* sql ,  Data modeling , Web dev (Js html css) ,Java , Python , Node js , React , Rest API  
+* Testing : Web testing , Mobile testing , Api testing , Automation testing , Postman , Playwright
+
+R7 Interview
+
+* focus on dev and scalability  
+* Dev : DSA , Grok OOAD , Sys Design 1 , SD2  
+* DSA : Dsa algorithms , Leetcodec150 , O(N)  
+* Scalability : System design , SRE , High Scalability blogs  
+* Case Int : Case wharton , case in point , 26 case i fx , case math  
+* PDM Int : Decode lin , Crack PDM , Product Design , guesstimation
+
+R8 P Fin
+* basics : online calc , NISM IA1 , NISM IA2 , Income Tax  
+* bks : pfin in , pfin us  
+* Masters : WB , CM , PL , Dr Alexander  
+* pfin adv : etw mf , etw qs , yt case studies  
+* CFP ( IMS Pro) , NCFM MF , Stocks , JAIIB , Treasury exam SBI
+
+
+
+## YT niche areas
+
+Lifestyle & Personal Care
+* Beauty / Makeup & Beauty / Makeup  
+* Fashion & Style Tips  
+* Haircare & Hairstyle Ideas  
+* Health / Health & Fitness Tips / Fitness Tips  
+* Yoga  
+* Lifestyle Advice
+
+Home & DIY
+* Cooking Videos  
+* DIY Crafts  
+* Gardening / Gardening Tips & Tricks  
+* Kitchen Hacks  
+* Life Hacks  
+* Pets & animals
+
+Entertainment & Media
+* Comedy / Sitcomes / Dramedy  
+* Game Shows  
+* Hindi cinema / Indian soap operas / Pakistani dramas  
+* Music / Music instrument / Music instrument tutorials  
+* Trailer and Movie Reactions  
+* Web series / Trending / Recently uploaded
+
+Tech & Digital
+* Digital Marketing & Blogging  
+* Helpful Software & Apps  
+* How to Create Videos  
+* Tech & Gadget / Tech & Gadget Reviews  
+* Unboxing
+
+Finance & Business
+
+* Financial independence  
+* Mutual funds  
+* Stocks  
+* Real estate investing
+
+Education & Self-Improvement
+
+* Book Review  
+* Drawing & sketching tutorials  
+* Educational channel  
+* Motivational & Inspirational Videos  
+* Seminars
+
+Travel & Outdoors
+
+* City Tours  
+* Travel Vlogging
+
+Food & Dining
+
+* Food & Restaurant  
+* Food & Restaurant Reviews
+
+Sports & Hobbies
+
+* Dance tutorials  
+* Gaming Videos  
+* Sports
+
+News & Information
+
+* Car & bike News/Reviews  
+* Review  
+* Top X Lists  
+* Viral Challenges  
+* World or Local News
 
 
 
