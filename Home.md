@@ -1,9 +1,21 @@
 Welcome to the turbo-guide wiki!
 
-**w/e drill** 
-* 1 Expense report 2 Reading List 3 Task List 
+## W/e drill
+1. Expense report 
+1. Task List 
+1. Reading List 
 
-## 2026 mkt data
+
+## Trackers
+* Refer to 1p update details
+* IEAL 
+* BLSD 
+* Meal Planner
+* How is Reading Plan going?
+* ofc leave tracker
+
+## Market Data
+2026
 | 2026          | Jan | Feb | Mar    | Apr    | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---------------|-----|-----|--------|--------|-----|-----|-----|-----|-----|-----|-----|-----|
 | Sensex-bse    | 83230    |82880     | 82183  | 78691  |     |     |     |     |     |     |     |     |
@@ -12,8 +24,7 @@ Welcome to the turbo-guide wiki!
 | US Dollar     | 92    |   91 | 91     | 94     |     |     |     |     |     |     |     |     |
 | Brent         |  64   |  71   | 72     | 95   |     |     |     |     |     |     |     |     |
 
-
-## 2025 mkt data
+2025
 | 2025          | Jan   | Feb    | Mar    | Apr    | May    | Jun    | Jul    | Aug    | Sep    | Oct    | Nov    | Dec |
 |---------------|-------|--------|--------|--------|--------|--------|--------|--------|--------|--------|--------|-----|
 | Sensex-bse    | 77073 | 73198  | 77414  | 77606  | 79805  | 81721  | 82408  | 79809  | 80953  | 833350 | 85706  |     |
