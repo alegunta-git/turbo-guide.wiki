@@ -17,7 +17,7 @@ Press release
 
 The hindu editorial
 * ask ai key article the Hindu today upsc
-* vishnu ias https://youtube.com/@vishnuiasacademy?si=k9IBoZp4ssU4G5Oc
+* vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts
 * The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
