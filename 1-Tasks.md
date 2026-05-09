@@ -1,8 +1,31 @@
-## Ho
+todos
+* refactor the tasks list 
+
+## Now
+* scrub wi pages
+* scrub gd wi folder
+* massive - scrub g keep notes
+* trip expense , report 
+
+
+## Projects 
+* buy ph
 * Uc - ac svc
 * Uc call plumber install soap box , by sp bx
 
-## Ideas
+
+
+## Areas
+Health
+Family 
+Finance
+Work 
+## Education
+## Hobbies
+## Ideas 
+
+
+
 * Download upsc topper notes ( id 20)
 * Q Bank : update wi for 300qs , Mar.31 to TBC
 * Etw img for stocks analyze w gemini
@@ -37,3 +60,19 @@
 * chng dr rope 
 * q1 vst
 * tst grinder 
+
+
+
+
+## 2026 Calendar
+### Q1 JFM
+
+### Q2 AMJ
+
+May
+* 1-5 Trip KA 
+
+### Q3 JAS
+
+### Q4 OND 
+
