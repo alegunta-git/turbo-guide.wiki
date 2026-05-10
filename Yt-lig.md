@@ -36,6 +36,7 @@ Bangalore Travel
 * [https://www.holidify.com/places/bangalore/sightseeing-and-things-to-do.html](https://www.holidify.com/places/bangalore/sightseeing-and-things-to-do.html)  
 * [https://www.newindianexpress.com/cities/bengaluru/2025/Nov/22/caught-in-a-cultural-web-website-on-malleswaram-set-for-launch\#webview=1](https://www.newindianexpress.com/cities/bengaluru/2025/Nov/22/caught-in-a-cultural-web-website-on-malleswaram-set-for-launch#webview=1)  
 * Landmarks in Basavanagudi : [https://youtu.be/B1oqWZMttGc?si=VSHXTwSTpM0IFzH](https://youtu.be/B1oqWZMttGc?si=VSHXTwSTpM0IFzH)
+* MUST VISIT PLACES in Bangalore!⭐️ |Sarees, Cubbon Park,  https://youtu.be/6JT1yrATwtA?si=cAqLOMW94-l6FvAe
 
 Mobile
 * Samsung setting [https://youtu.be/Qg5588ppA-c?si=Vojo-M0JUNE3XYsz](https://youtu.be/Qg5588ppA-c?si=Vojo-M0JUNE3XYsz)  
