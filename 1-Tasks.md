@@ -1,9 +1,5 @@
-
-## Wiki
-* massive - scrub g keep notes
-* scrub wi pages WIP 
-
 ## gd
+* scrub wi pages WIP 
 * trip expense , report 
 * ud list
 * scrub fin inv notes
@@ -23,24 +19,7 @@
 * q2 vst 
 * dentist : crown , implant
 
-### Family 
-
-### Finance
-* create new page 
-
-
-### Work 
-* **okr for q2 track it **
-* **img : tp c ai res tracker , inv , api docs 123 , estmn sheet** 
-* leaves ly , cyr
-* docs s , it ret
-* sb oned , img 
-* h checkup 
-* fin : h ins , docs , po 
-* ppf : amt , nmn 
-
-
-
+ 
 ### Ideas 
 * Download upsc topper notes ( id 20)
 * Q Bank : update wi for 300qs , Mar.31 to TBC
@@ -54,16 +33,10 @@
 * learn K 
 * bus route 300 , 507
 * sb gmail - alg triage em
-
-
-### Education
-* Ref Reading https://github.com/alegunta-git/turbo-guide/wiki/2-Reading 
-
-### Hobbies
-* tbd 
-
+ 
 
 ## 2026 Calendar
+
 ### Q1 JFM
 
 ### Q2 AMJ
