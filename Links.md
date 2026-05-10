@@ -1,5 +1,9 @@
 gpt 
-* add sites here
+* chatgpt
+* https://www.perplexity.ai/?login-source=oneTapHome&login-new=false
+* https://copilot.microsoft.com/
+* https://notebooklm.google.com/?original_referer=https:%2F%2Fgithub.com%23&pli=1
+
 
 Radio
 * https://akashvani.gov.in/radio/live.php
