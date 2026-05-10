@@ -7,6 +7,10 @@ cooking
 * ckg sme https://youtube.com/shorts/laiiiRyf6PE?si=RnpKlhsdGdQCnhob
 
 
+Car
+* car repair tips https://youtube.com/@learncartips?si=gckqpgYI6N-bMma_
+
+
 s kannada
 * 1 min kannada [https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H\&si=U5OBTt2rabp4rpBP](https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H&si=U5OBTt2rabp4rpBP)  
 * Learn Kannada thru eng old [https://www.youtube.com/playlist?list=PLOb5Wwt1GhOkY5xCbbl\_J6Tkd2-YmZ46B](https://www.youtube.com/playlist?list=PLOb5Wwt1GhOkY5xCbbl_J6Tkd2-YmZ46B)  
