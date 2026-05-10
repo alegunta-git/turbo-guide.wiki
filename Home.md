@@ -1,37 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-gpt 
-* add sites here
-
-Radio
-* https://akashvani.gov.in/radio/live.php
-* https://radiosindia.com/fmrainbowvijayawada.html
-* g finance https://www.google.com/finance/?hl=en
-* Trending Searches India https://trends.google.co.in/trending?geo=IN
-
-Press release 
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
-
-The hindu editorial
-* ask ai key article the Hindu today upsc
-* vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
-
-
-Newspaper
-* https://www.andhrajyothy.com/
-* https://epaper.sakshi.com/
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.financialexpress.com/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://thebetterindia.com/
-* https://www.nytimes.com/
 
 
 ## W/e drill
@@ -40,22 +8,6 @@ Newspaper
 1. Reading List 
 
 
-## Trackers
-* Refer to 1p update details
-* IEAL 
-* BLSD 
-* Meal Planner
-* How is Reading Plan going?
-* ofc leave tracker
-
-
-
-## Goals
-* scrub gd
-* mv wi to gd (effort ?)
-* OKR for q2 
-* Read etw qs 
-* Read BSA , PM 
 
 
 ## Market Data
@@ -78,7 +30,32 @@ Newspaper
 | Brent         | 75.74 | 71.53  | 71.87  | 59.55  | 66.42  | 65.02  | 72.4   | 67     | 66.45  | 63.95  | 61.5   |     |
 
 
+## Areas
+* Health
+* Family
+* Finance
+* Work
+* Learning 
+* Hobbies
+* Trip,hols
 
+
+## Trackers
+* Refer to 1p update details
+* IEAL 
+* BLSD 
+* Meal Planner
+* How is Reading Plan going?
+* ofc leave tracker
+
+
+
+## Goals
+* scrub gd
+* mv wi to gd (effort ?)
+* OKR for q2 
+* Read etw qs 
+* Read BSA , PM 
 
 
 
