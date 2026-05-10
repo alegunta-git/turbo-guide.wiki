@@ -58,6 +58,9 @@ Welcome to the turbo-guide wiki!
 * Read BSA , PM 
 
 
+## Notes
+* In his extensive research, Corley defines ‘rich’ as earning $160,000 or more in annual salary and a minimum $3.2 million net worth, and poor as earning a maximum $35,000 annual salary and a net worth of $5,000 or less.
+
 
 
 
