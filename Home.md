@@ -69,3 +69,17 @@ Welcome to the turbo-guide wiki!
 Done
 * mv wi to gd (effort ?)
 * lt150 
+
+
+**Work KRA**
+| Delivery (Project)                         | Process Improvement |
+|--------------------------------------------|---------------------|
+| Knowledge Management , Training needs Team | Collaboration       |
+
+**SDLC**
+| PM            | Reqs          | Design    | Coding     | QA                     | SCM    |
+|---------------|---------------|-----------|------------|------------------------|--------|
+| Anti patterns | Reqs patterns | Front end | DSA*       | Test Cases / scenarios | Devops |
+| PMP exam      | user story    | Back end  | Sys Design | Test automation        |        |
+| Scrum         | use case      | API spec  | OOAD       |                        |        |
+|               |               | Mobile    | DP         |                        |        |
