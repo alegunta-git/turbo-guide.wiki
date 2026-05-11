@@ -1,14 +1,9 @@
 Welcome to the turbo-guide wiki!
 
-
-
 ## W/e drill
 1. Expense report 
 1. Task List 
 1. Reading List 
-
-
-
 
 ## Market Data
 2026
@@ -31,6 +26,8 @@ Welcome to the turbo-guide wiki!
 
 
 ## Areas
+* Ideas List
+* Project List
 * Health
 * Family
 * Finance
@@ -41,28 +38,34 @@ Welcome to the turbo-guide wiki!
 
 
 ## Trackers
-* Refer to 1p update details
-* IEAL 
+* Prayer pdf
+* Notes Diary 
 * BLSD 
 * Meal Planner
-* How is Reading Plan going?
+* Bill pmt reminder , gk
+* gcal reminder , gc
+* Task List - Home , Ofc 
+* ofc OKR
 * ofc leave tracker
-
+* Log EPC
+* Log Doc Vst
+* Log Travel
+* Topics Reading
+* Log Reading
+* IE AL 
+* Expense xls 
+* Inv Tracker
+* uid 
+* 101 Vendor List 
+* Contact List
 
 
 ## Goals
 * scrub gd
-* mv wi to gd (effort ?)
 * OKR for q2 
 * Read etw qs 
 * Read BSA , PM 
 
-
-## Notes
-* John Doerr: Ideas are easy, execution is everything https://youtube.com/watch?v=4xWGSUZmkIc&t=330&si=xFTofyAZ_Fh7QR70
-* In his extensive research, Corley defines ‘rich’ as earning $160,000 or more in annual salary and a minimum $3.2 million net worth, and poor as earning a maximum $35,000 annual salary and a net worth of $5,000 or less.
-
-
-
-
-
+Done
+* mv wi to gd (effort ?)
+* lt150 
