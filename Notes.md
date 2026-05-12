@@ -12,3 +12,7 @@ https://www.facebook.com/reel/714158551287067/
 
 
 **Vijay, TVK: How social media turned Indian film star into a political force in Tamil Nadu** "But each of Vijay's appearances was amplified relentlessly online. His speeches and monologues were repackaged into Instagram Reels and YouTube Shorts, then blasted across WhatsApp groups and social platforms, finding old and new supporters who voted for the 'whistle' symbol in the hope that a new leader would usher in positive change."
+
+
+**Sam Altman removed as OpenAI CEO but then Satya Nadella saved him, fresh texts with Mira Murati reveal drama - India Today**
+"The exchanges also reveal a company split between loyalty to Altman and fears about his leadership style. During testimony, Murati said her concerns were largely management related. She described Altman as someone who would sometimes tell different things to different people and said his style often created “chaos” within the company. Yet even Murati later came to support Altman’s return, arguing that OpenAI itself risked collapsing if the situation continued."
