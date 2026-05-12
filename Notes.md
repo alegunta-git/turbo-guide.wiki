@@ -2,6 +2,18 @@
 https://youtube.com/watch?v=4xWGSUZmkIc&t=330&si=xFTofyAZ_Fh7QR70
 
 
+**Hiring Process**
+
+- Job Description  
+- Résumé Review  
+- Phone Screen  
+- In-House Interview  
+- Written Feedback  
+- Debrief/Hiring Meeting  
+- Reference Check  
+- Offer Through Onboarding
+
+
 **Segmentation**
 In his extensive research, Corley defines ‘rich’ as earning $160,000 or more in annual salary and a minimum $3.2 million net worth, and poor as earning a maximum $35,000 annual salary and a net worth of $5,000 or less.
 
