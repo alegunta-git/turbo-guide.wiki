@@ -1,3 +1,28 @@
+## Notes
+**W/e drill**
+1. Expense report 
+1. Task List 
+1. Reading List 
+
+**Work KRA**
+* Delivery (Project)
+* Process Improvement
+* Knowledge Management , Training needs Team
+* Collaboration 
+
+
+**Areas**
+* Ideas List
+* Health
+* Family
+* Finance
+* Work
+* Learning 
+* Project List
+* Hobbies
+* Trip,hols
+
+
 ## svc
 * uc soap box 
 * uc ac svc , filter etc 
@@ -6,26 +31,31 @@
 ## Ideas
 * Download upsc topper notes ( id 20)
 * Q Bank : update wi for 300qs ,
+
+## H
+* q2 doc endo , st 
+* dentist crown 
+
+## Fin
 * Etw img for stocks analyze w gemini
 * Org fin papers, refer checklist
 * Convert old paper CL to neat format
+* Fin docs and trackers 
+
+## Learning 
+* Read etw qs 
+* Read BSA
+* Read PM
+
 
 ## projects 
-H
-* q2 doc endo , st 
-* dentist crown 
 
 SDMB
 * learn K
 * bus route 300 , 507
 * Js ( Cv li)
-* Fin docs and trackers 
 * sb gmail - alg triage em
 
-Reading 
-* Read etw qs 
-* Read BSA
-* Read PM
 
 scrub
 * Mv notes to g blogs , done , 1y
