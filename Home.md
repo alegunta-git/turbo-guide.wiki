@@ -1,11 +1,6 @@
 Welcome to the turbo-guide wiki!
 
-
-
-## W/e drill
-1. Expense report 
-1. Task List 
-1. Reading List 
+Todo : add ohters items from 2p doc 
 
 ## Market Data
 2026
@@ -60,13 +55,6 @@ Welcome to the turbo-guide wiki!
 * uid 
 * 101 Vendor List 
 * Contact List
-
-
-**Work KRA**
-* Delivery (Project)
-* Process Improvement
-* Knowledge Management , Training needs Team
-*  Collaboration 
 
 
 **SDLC**
