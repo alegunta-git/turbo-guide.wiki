@@ -1,10 +1,46 @@
-## misc
+key
 * **Stop DSA UPSC high effort ,low ROI**
 * Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision
 * src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs
 * “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
 * **John Doerr: Ideas are easy, execution is everything**. 
 https://youtube.com/watch?v=4xWGSUZmkIc&t=330&si=xFTofyAZ_Fh7QR70
+
+**Numbers**  
+1-50
+
+* 3 Holy Trinity , Parts stry Begin middle end , Top 3 reasons or Qs to ask  
+* 4 Four Seasons , Four Directions NEWS  
+* 5 elements of nature , Top 5 suggestions  
+* 6 sigma  
+* 10 Top 10 spend areas ,  
+* 20 Top 20 Qs ML decision tree
+
+50-100
+
+* 50 Top 50 news  
+* 100 top 100 stocks
+
+100-200
+
+* 150 Top 150 leetcode
+
+200+
+
+* 300 Qs PM 300  
+* 500 Fortune 500 companies  
+* 1000 Q bank
+
+**Taxonomy**
+
+* Biology Classification  
+* Study Blooms taxonomy  
+* books BISAC  
+* Industry codes  
+* Health ICD code  
+* Chemistry Perioidic table  
+* CMS Information architecture
+
 
 
 **Hiring Process**
@@ -34,40 +70,8 @@ https://www.facebook.com/reel/714158551287067/
 **Sam Altman removed as OpenAI CEO but then Satya Nadella saved him, fresh texts with Mira Murati reveal drama - India Today**
 "The exchanges also reveal a company split between loyalty to Altman and fears about his leadership style. During testimony, Murati said her concerns were largely management related. She described Altman as someone who would sometimes tell different things to different people and said his style often created “chaos” within the company. Yet even Murati later came to support Altman’s return, arguing that OpenAI itself risked collapsing if the situation continued."
 
-**Taxonomy**
 
-* Biology Classification  
-* Study Blooms taxonomy  
-* books BISAC  
-* Industry codes  
-* Health ICD code  
-* Chemistry Perioidic table  
-* CMS Information architecture
 
-**Numbers**  
-1-50
-
-* 3 Holy Trinity , Parts stry Begin middle end , Top 3 reasons or Qs to ask  
-* 4 Four Seasons , Four Directions NEWS  
-* 5 elements of nature , Top 5 suggestions  
-* 6 sigma  
-* 10 Top 10 spend areas ,  
-* 20 Top 20 Qs ML decision tree
-
-50-100
-
-* 50 Top 50 news  
-* 100 top 100 stocks
-
-100-200
-
-* 150 Top 150 leetcode
-
-200+
-
-* 300 Qs PM 300  
-* 500 Fortune 500 companies  
-* 1000 Q bank
 
 **Unstructured Data** This is where AI shines. Unstructured data includes text (news stories, analyst reports), audio (earnings call recordings), video (CEO interviews), and online chatter (tweets, Reddit posts).
 
