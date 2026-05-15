@@ -52,3 +52,17 @@ Todo : add ohters items from 2p doc
 | PMP exam      | user story    | Back end  | Sys Design | Test automation        |        |
 | Scrum         | use case      | API spec  | OOAD       |                        |        |
 |               |               | Mobile    | DP         |                        |        |
+
+**why do we need process** 
+
+| Chaos             | Predictability          | Scaling                       | 
+|-------------------|-------------------------|-------------------------------|   
+| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |  
+| Dive into action  | Defined SOP             | Innovation                    |   
+| Lots of surprises |                         | Automation/ Use of Technology |
+
+
+**Analyze Problem**   
+| Problem Statement | Why RCA        | What done/changes | How to fix     | 
+|-------------------|----------------|-------------------|----------------|   
+| blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
