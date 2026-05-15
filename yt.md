@@ -1,60 +1,19 @@
-## links
-
-## Links
-gpt 
-* chatgpt
-* https://www.perplexity.ai/?login-source=oneTapHome&login-new=false
-* https://copilot.microsoft.com/
-* https://notebooklm.google.com/?original_referer=https:%2F%2Fgithub.com%23&pli=1
-
-
-Radio
-* https://akashvani.gov.in/radio/live.php
-* https://radiosindia.com/fmrainbowvijayawada.html
-* g finance https://www.google.com/finance/?hl=en
-* Trending Searches India https://trends.google.co.in/trending?geo=IN
-
-Press release 
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
-
-The hindu editorial
-* ask ai key article the Hindu today upsc
-* vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
-
-
-Newspaper
-* https://www.andhrajyothy.com/
-* https://epaper.sakshi.com/
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.financialexpress.com/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://thebetterindia.com/
-* https://www.nytimes.com/
-
-
-
 ## yt
-**Apple things**
-
+**101**
 * [culture code things](https://culturedcode.com/things/features/)  
 * [https://culturedcode.com/things/features/](https://culturedcode.com/things/features/)  
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)  
 * Get It Gone Paper Flow  [https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end](https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end)
+* Year to Date (YTD): What It Means and How to Use It https://www.bill.com/blog/what-does-ytd-mean
+* Org PARA Tiago https://youtu.be/T6Mfl1OywM8?si=VBLJjyvjZxK0qy2H&t=8m
+* wa tips https://youtu.be/IcIyPVN5OH4?si=Dz_I-Rhs7hnCSKIv&t=432
+* how watch yt effectively : https://www.youtube.com/watch?v=ZmOTOrmT_jo
 
-**WAP**
 
-* wap 7 [https://www.youtube.com/watch?v=Z0c019fyEow\&list=LL\&index=6\&pp=gAQBiAQBsAgC](https://www.youtube.com/watch?v=Z0c019fyEow&list=LL&index=6&pp=gAQBiAQBsAgC)  
-* wap 7 speed [https://www.youtube.com/watch?v=OTO-y6SvruE\&list=LL\&index=7\&pp=gAQBiAQBsAgC](https://www.youtube.com/watch?v=OTO-y6SvruE&list=LL&index=7&pp=gAQBiAQBsAgC)
 
 **bujo**
-
+* wap 7 [https://www.youtube.com/watch?v=Z0c019fyEow\&list=LL\&index=6\&pp=gAQBiAQBsAgC](https://www.youtube.com/watch?v=Z0c019fyEow&list=LL&index=6&pp=gAQBiAQBsAgC)  
+* wap 7 speed [https://www.youtube.com/watch?v=OTO-y6SvruE\&list=LL\&index=7\&pp=gAQBiAQBsAgC](https://www.youtube.com/watch?v=OTO-y6SvruE&list=LL&index=7&pp=gAQBiAQBsAgC)
 * **notebook [https://www.youtube.com/watch?v=DjEZM4RqaeY\&list=LL\&index=1\&pp=gAQBiAQBsAgC](https://www.youtube.com/watch?v=DjEZM4RqaeY&list=LL&index=1&pp=gAQBiAQBsAgC)**  
 * [bujo](https://youtu.be/fm15cmYU0IM?si=Kj_G8bhiOyx6jSeA)  
 * [bujo guide](https://youtu.be/DRt8j7H1GvE?si=urSpgB2tKbHMWILW)  
