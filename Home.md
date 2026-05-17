@@ -93,14 +93,6 @@ Press release
 * Contact List
 
 
-**SDLC**
-| PM            | Reqs          | Design    | Coding     | QA                     | SCM    |
-|---------------|---------------|-----------|------------|------------------------|--------|
-| Anti patterns | Reqs patterns | Front end | DSA*       | Test Cases / scenarios | Devops |
-| PMP exam      | user story    | Back end  | Sys Design | Test automation        |        |
-| Scrum         | use case      | API spec  | OOAD       |                        |        |
-|               |               | Mobile    | DP         |                        |        |
-
 **why do we need process** 
 
 | Chaos             | Predictability          | Scaling                       | 
@@ -114,3 +106,21 @@ Press release
 | Problem Statement | Why RCA        | What done/changes | How to fix     | 
 |-------------------|----------------|-------------------|----------------|   
 | blah blah blah    | blah blah blah | blah blah blah    | blah blah blah |
+
+**EPC**
+| Travel | Tax | Health | EPC | Electronic Items | Mobile/Cable | Gas Bkg | Kitchen Items | Sofa Svc | Vehicle |
+|---|---|---|---|---|---|---|---|---|---|
+| Log File | Income Tax | Test | Electrician | Laptop Win | Airtel | Gas booking | IFB Washing Mc | Sofa Cleaning | 2w Insurance |
+| | House tax | OPD Visit | Plumbing | Apple Mac | Vodafone | Gas servicing | IFB Dish Washer | | Emission Test |
+| | Bank Visit | | Carpentry | Samsung AC | D2H | | Grinder | | 2w Servicing |
+| | | | Painting | Sukam Svc | T Sky | | Fridge | | |
+| | | | Grill Work | | | | Kent Water filter | | |
+
+**SDLC**
+| PM            | Reqs          | Design    | Coding     | QA                     | SCM    |
+|---------------|---------------|-----------|------------|------------------------|--------|
+| Anti patterns | Reqs patterns | Front end | DSA*       | Test Cases / scenarios | Devops |
+| PMP exam      | user story    | Back end  | Sys Design | Test automation        |        |
+| Scrum         | use case      | API spec  | OOAD       |                        |        |
+|               |               | Mobile    | DP         |                        |        |
+
