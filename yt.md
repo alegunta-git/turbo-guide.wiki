@@ -1,13 +1,20 @@
 ## yt
 **101**
+* Year to Date (YTD): What It Means and How to Use It https://www.bill.com/blog/what-does-ytd-mean
+* how watch yt effectively : https://www.youtube.com/watch?v=ZmOTOrmT_jo
+* How I Organized My Entire Life Using Just Apple Notes   https://youtu.be/IMJSkU3rVNg?si=LZSg4F02jZ03o8pg
+* Org PARA Tiago https://youtu.be/T6Mfl1OywM8?si=VBLJjyvjZxK0qy2H&t=8m
 * [culture code things](https://culturedcode.com/things/features/)  
 * [https://culturedcode.com/things/features/](https://culturedcode.com/things/features/)  
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)  
 * Get It Gone Paper Flow  [https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end](https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end)
-* Year to Date (YTD): What It Means and How to Use It https://www.bill.com/blog/what-does-ytd-mean
-* Org PARA Tiago https://youtu.be/T6Mfl1OywM8?si=VBLJjyvjZxK0qy2H&t=8m
 * wa tips https://youtu.be/IcIyPVN5OH4?si=Dz_I-Rhs7hnCSKIv&t=432
-* how watch yt effectively : https://www.youtube.com/watch?v=ZmOTOrmT_jo
+
+
+Reading
+* Reading Instagram https://www.instagram.com/reel/DYHfCkZoXVy/
+* https://ryanholiday.net/read-to-lead-how-to-digest-books-above-your-level/
+* https://theinvisiblementor.com/learn-the-difference-between-speed-reading-and-effective-reading-which-is-better/
 
 
 
