@@ -1,13 +1,11 @@
 
 ## Next
+* ecomm shorts https://www.youtube.com/@techieglide/shorts
 * G power user https://www.youtube.com/playlist?list=PLLSYVMOSFapOG5bCiGZe3ZsrDYHiFphvl
-* power search https://www.youtube.com/watch?v=qK-q_ZI-ink&pp=ygUhZ29vZ2xlIHNlYXJjaCBwb3dlciB1c2VyIHBsYXlsaXN0
-* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
 * yt jira videos , https://www.youtube.com/@Atlassian/playlists
+* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
 * nptel machine learing [https://www.youtube.com/playlist?list=PLJ5C\_6qdAvBGaabKHmVbtryZW9KpICiHC](https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC)
 * abdul bari [https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr](https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr)  
-* ecomm shorts https://www.youtube.com/@techieglide/shorts
-
 
 
 ## Done
