@@ -10,6 +10,8 @@
 * Get It Gone Paper Flow  [https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end](https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end)
 * wa tips https://youtu.be/IcIyPVN5OH4?si=Dz_I-Rhs7hnCSKIv&t=432
 * doc mbbs notes https://youtu.be/AuT3CZen7S0?si=YuCI8v6xuJ0gMQto
+* **John Doerr: Ideas are easy, execution is everything**. 
+https://youtube.com/watch?v=4xWGSUZmkIc&t=330&si=xFTofyAZ_Fh7QR70
 
 Reading
 * Reading Instagram https://www.instagram.com/reel/DYHfCkZoXVy/
