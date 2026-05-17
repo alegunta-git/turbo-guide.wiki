@@ -3,6 +3,7 @@ G maps
 
 ## gemini
 * https://learnprompting.org/blog/guide-google-gemini 
+* https://www.google.com/chrome/ai-innovations/?utm_source=hpp&utm_medium=owned&utm_campaign=gemini_in_chrome_a2026&utm_content=v18
 * 10 Gemini prompts to help you keep your New Year's resolutions https://share.google/E0jwJWxzc3cHRgt
 * Gemini Prompting in 5 Minutes 
 * [https://youtu.be/mRWY7vpZ0b4?si=7w8l01NBefKPCffc](https://youtu.be/mRWY7vpZ0b4?si=7w8l01NBefKPCffc) 
