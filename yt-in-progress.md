@@ -1,3 +1,9 @@
+blogs
+* IMP working-backwards , https://www.allthingsdistributed.com/articles.html
+* philippe g seia https://philip.greenspun.com/seia/
+* web publishing https://philip.greenspun.com/panda/
+
+
 dsa
 * nptel machine learing [https://www.youtube.com/playlist?list=PLJ5C\_6qdAvBGaabKHmVbtryZW9KpICiHC](https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC)
 * abdul bari [https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr](https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr)  
