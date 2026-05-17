@@ -47,6 +47,12 @@ Press release
 * Health , Family , 
 * Finance , Work
 * Hobbies , Trip,hols
+* **Stop DSA UPSC high effort ,low ROI**
+* Daily 1 hr rdg , src : yt pl/ book gd , highlight key pts ,2-3x revision
+* src : A) yt pl B) Kindle bks C) ebooks D) books E) blogs F) Whitepapers G)Qs
+* “You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself to be the cause of the results of your activities, and never be attached to not doing your duty.”  — Bhagavad Gita
+* **John Doerr: Ideas are easy, execution is everything**. 
+https://youtube.com/watch?v=4xWGSUZmkIc&t=330&si=xFTofyAZ_Fh7QR70
 
 
 
