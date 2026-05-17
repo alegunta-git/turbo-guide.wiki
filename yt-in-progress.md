@@ -1,17 +1,20 @@
-
-## Next
-* ecomm shorts https://www.youtube.com/@techieglide/shorts
-* G power user https://www.youtube.com/playlist?list=PLLSYVMOSFapOG5bCiGZe3ZsrDYHiFphvl
-* yt jira videos , https://www.youtube.com/@Atlassian/playlists
-* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
+dsa
 * nptel machine learing [https://www.youtube.com/playlist?list=PLJ5C\_6qdAvBGaabKHmVbtryZW9KpICiHC](https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC)
 * abdul bari [https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr](https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr)  
-
-
-## Done
 * Mar yt codelucky [https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws](https://www.youtube.com/playlist?list=PLE3ovFxnzNpZBWfrGIvI6FoyRK-UgPiws)  
+
+jira
+* yt jira videos , https://www.youtube.com/@Atlassian/playlists
+* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
+
+domain
 * Apr yt pradeepa (R1 ai , R2 rvw)  https://www.youtube.com/playlist?list=PLb3xmJwjBYTvuNVC8iRReMAnV2uZ2q3_j
 * 4 27 phpecomm https://youtube.com/playlist?list=PL2iJHNeMemSVtVk5DxDIBnGQ1MTNisg7O&si=k9deernHzgp3qff-
+* ecomm shorts https://www.youtube.com/@techieglide/shorts
+
+
+ai 
+* G power user https://www.youtube.com/playlist?list=PLLSYVMOSFapOG5bCiGZe3ZsrDYHiFphvl
 * yt gpt sabrina , https://www.youtube.com/playlist?list=PLy9mLEnHHo4XLPIgN0NQkY8rcqw-eMutg
 * AI Training at Zilla Parishad Sangli https://www.youtube.com/live/AznfeY_JETY?si=2wUlC_KqiH91XPV-
 * ai sme https://youtube.com/@the.rachelwoods?si=7C5AshbiT3CROFqO
