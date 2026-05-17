@@ -56,10 +56,13 @@ Press release
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
 ## Notes
-* **W/e drill** : Expense report , Task List , Reading List 
-* **Work KRA** : Delivery (Project) , Process Improvement , Knowledge Management , Training needs Team , Collaboration 
+**W/e drill** 
+* Expense report , Task List , Reading List 
 
-* **Areas** 
+**Work KRA** 
+* Delivery (Project) , Process Improvement , Knowledge Management , Training needs Team , Collaboration 
+
+**Areas** 
 * Ideas List , Project List , Learning  
 * Health , Family , 
 * Finance , Work
