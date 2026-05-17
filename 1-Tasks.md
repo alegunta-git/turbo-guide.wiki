@@ -1,28 +1,4 @@
-## Notes
-**W/e drill**
-1. Expense report 
-1. Task List 
-1. Reading List 
-
-**Work KRA**
-* Delivery (Project)
-* Process Improvement
-* Knowledge Management , Training needs Team
-* Collaboration 
-
-
-**Areas**
-* Ideas List
-* Health
-* Family
-* Finance
-* Work
-* Learning 
-* Project List
-* Hobbies
-* Trip,hols
-
-
+mv this to gd 
 ## svc
 * uc soap box 
 * uc ac svc , filter etc 
