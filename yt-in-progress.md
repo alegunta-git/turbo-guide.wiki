@@ -6,6 +6,7 @@
 * yt jira videos , https://www.youtube.com/@Atlassian/playlists
 * nptel machine learing [https://www.youtube.com/playlist?list=PLJ5C\_6qdAvBGaabKHmVbtryZW9KpICiHC](https://www.youtube.com/playlist?list=PLJ5C_6qdAvBGaabKHmVbtryZW9KpICiHC)
 * abdul bari [https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr](https://www.youtube.com/playlist?list=PLAXnLdrLnQpRcveZTtD644gM9uzYqJCwr)  
+* ecomm shorts https://www.youtube.com/@techieglide/shorts
 
 
 
