@@ -9,7 +9,7 @@
 * [Apple Things](https://www.youtube.com/watch?v=2R6o5t0VK_A&list=WL&index=3&pp=gAQBiAQB)  
 * Get It Gone Paper Flow  [https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end](https://youtu.be/dmNW7lMhYto?si=GzzU6HYGThOH0end)
 * wa tips https://youtu.be/IcIyPVN5OH4?si=Dz_I-Rhs7hnCSKIv&t=432
-
+* doc mbbs notes https://youtu.be/AuT3CZen7S0?si=YuCI8v6xuJ0gMQto
 
 Reading
 * Reading Instagram https://www.instagram.com/reel/DYHfCkZoXVy/
