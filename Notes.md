@@ -1,3 +1,28 @@
+## Source
+* https://www.bisg.org/complete-bisac-subject-headings-list
+* **Prayer books** : Basics , 108m , Gita 
+* Kindle Books
+* yt playslists : channels ( Topics to know , lig)
+* **The Hindu Newspaper** : Read headlines (Syllabus , 80 20) , UL key pts , rvw yt analysis
+* **Press Release** : Skim PRs ,PIB AMZ 
+* **books** : R18 , kindle , study skills , Add categories t20 
+* **Magazines ( W/e)** : Eenadu , TH Sunday stories , ETW Key items , Data a/s
+* **docs** : tech prd , help docs , api specs , whitepapers
+* blogs : CTO amz blog ,  pfin SME blogs
+* **textbooks** 
+  * School : NCERT 6-12 , IIT NEET 
+  * College : **CSE T10** , MBBS , MBA T10 
+  * Others : UPSC prep , P Finance
+
+
+## Quotes
+* Archimedes : "Give me a place to stand, and a lever long enough, and I will move the world."
+* Newton : "If I have seen further than others, it is by standing on the shoulders of giants."
+* Charlie Munger : "Invert, always invert.”
+* Serentiy prayer : God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.
+
+
+
 ## Android Phone
 * tap , double tap , long press , swipe 
 * Text create edit , copy share select delete
