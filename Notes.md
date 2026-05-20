@@ -237,6 +237,7 @@ https://www.facebook.com/reel/714158551287067/
 **Vijay, TVK: How social media turned Indian film star into a political force in Tamil Nadu** "But each of Vijay's appearances was amplified relentlessly online. His speeches and monologues were repackaged into Instagram Reels and YouTube Shorts, then blasted across WhatsApp groups and social platforms, finding old and new supporters who voted for the 'whistle' symbol in the hope that a new leader would usher in positive change."
 
 
+
 **Sam Altman removed as OpenAI CEO but then Satya Nadella saved him, fresh texts with Mira Murati reveal drama - India Today**
 "The exchanges also reveal a company split between loyalty to Altman and fears about his leadership style. During testimony, Murati said her concerns were largely management related. She described Altman as someone who would sometimes tell different things to different people and said his style often created “chaos” within the company. Yet even Murati later came to support Altman’s return, arguing that OpenAI itself risked collapsing if the situation continued."
 
@@ -270,3 +271,31 @@ A list of key terms for students to focus on
 
 “Teachers have taken workshops about new tools that we could use. There is gamma AI for presentations. Of course, ChatGPT has always been there. Using ChatGPT, they can just upload the data, upload any document or a PDF, and generate a quiz from there, and generate questions, and give answers. It’s a lot easier for the teachers because we need to produce so many worksheets.”
 
+'The middle-class curse isn’t easy to escape': Ankur Warikoo opens up about how his mother offered stability after his father was unemployed - The Economic Times
+"Warikoo reflected on how that steady support helped the family survive emotionally and financially when things felt fragile. He also observed something deeper while growing up. According to him, his mother’s stability allowed his father to continue taking risks even after setbacks. While many of those risks did not eventually work out, she continued carrying the burden of maintaining normalcy at home."
+
+How a retired Latur chemistry teacher went from NEET mentor to CBI’s key accused? | Education News - The Indian Express
+"The case has unsettled Latur’s coaching industry, one of Maharashtra’s largest centres for NEET and engineering entrance preparation, where retired professors, private classes and mentoring networks often overlap. The CBI is now examining financial transactions, phone records and the movement of candidates across cities to determine the scale of the alleged racket and whether more people connected to the examination system were involved."
+
+
+**Divya mittal on education gaps**
+
+IIT Delhi to IIM Bangalore to IAS. I got the best education my country had  
+to offer. It taught me how to crack tough exams and manage big  
+responsibilities. But it never taught me how to quiet my own mind or  
+handle loneliness. We spend many years learning how to achieve, but  
+not a single day learning how to be happy. My thoughts on what is missing in school education.
+
+*Emotional Regulation:*  
+We memorized the periodic table, but no one explained the chemistry of  
+a broken heart. School demanded we stay quiet, confusing silence with  
+peace. Now, we don't know how to host our own storms without  
+drowning in them. We feel lost because we were taught to suppress, not  
+to process.
+
+*Deep Communication:*  
+We were taught to write perfect essays, but not how to say "I'm hurting"  
+or "No." While there is a strong emphasis on communication, we are not  
+taught the vocabulary of the adult life. There is no course on how to  
+stand our ground in face of bullying by a boss or how to protect our work  
+boundaries by saying"'No'
