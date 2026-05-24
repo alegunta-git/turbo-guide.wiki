@@ -50,4 +50,34 @@ Welcome to the turbo-guide wiki!
 | Scrum         | use case      | API spec  | OOAD       |                        |        |
 |               |               | Mobile    | DP         |                        |        |
 
+**W/e drill**
 
+* Expense report , Task List , Reading List
+
+**Work KRA**
+
+* Delivery (Project) ,   
+* Process Improvement ,   
+* Knowledge Management ,   
+* Training needs Team ,   
+* Collaboration w Peers 
+
+**Areas**
+
+* Ideas List , Project List , Learning  
+* Health , Family ,  
+* Finance , Work  
+* Hobbies , Trip,hols
+
+**Trackers**
+
+* Prayer pdf  
+* Meal Planner  
+* BLSD , Notes Diary  
+* gk Bill pmt reminder , gcal reminder ,  
+* Task List \- Home , Ofc  
+* ofc OKR , leave tracker  
+* Log EPC , Travel , Doc Vst ,  
+* Reading Topics , Reading Log  
+* Fin IE AL , Expense xls , Inv Tracker  
+* uid , 101 Vendor List , Contact List
