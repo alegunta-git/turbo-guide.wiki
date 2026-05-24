@@ -1,7 +1,7 @@
 ## Source
 * https://www.bisg.org/complete-bisac-subject-headings-list
 * **Prayer books** : Basics , 108m , Gita 
-* yt playlists : channels ( Topics to know , lig)
+* yt playlists : channels ( Topics to know , lig) , kindle
 * **The Hindu Newspaper** : 
 * Read headlines (Syllabus , 80 20) , UL key pts , rvw yt analysis
 * **Press Release** : Skim PRs ,PIB AMZ 
@@ -11,9 +11,8 @@
 
 **books** 
 * R18 , sw engg 
-* Kindle
 * T20 categories
-* Pfin , mf 
+* Pfin
 * **CSE T10**
 * Mba t5
 * NCERT 6-12
