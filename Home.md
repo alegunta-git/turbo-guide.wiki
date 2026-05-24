@@ -23,9 +23,9 @@ Welcome to the turbo-guide wiki!
 
 | Chaos             | Predictability          | Scaling                       | 
 |-------------------|-------------------------|-------------------------------|   
-| No Planning ,     | Planning ( WBS/Roadmap) | 3 yr roadmap wrt scalability  |  
-| Dive into action  | Defined SOP             | Innovation                    |   
-| Lots of surprises |                         | Automation/ Use of Technology |
+| No Planning ,     | Planning                | 3 yr roadmap wrt scalability  |  
+| Dive into action  | WBS/Roadmap             | Innovation                    |   
+| Lots of surprises |  Defined SOP            | Automation/ Use of Technology |
 
 
 **Analyze Problem**   
