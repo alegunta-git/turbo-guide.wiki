@@ -1,25 +1,20 @@
-## topics
+## Topics
 Cooking  
 * How to Cook Meals for 2-4 persons , 
-* Utensils , Food Items names , basic cooking skills  
-* cooking  : id dishes , rvw wiki cook items , collect recipes pint , watch demo , practice hands on  
-* Baking Classes 
-* make ice cream , cake 
+* Utensils , Food Items names , wiki dishes
+* Collect recipes po , watch demo , practice hands on  
+* Baking Classes , make ice cream
 * millet cookies
 
 Driving
-* 4w Driving : driving guide read it , road signs , yt  
-* guidelines , road signs , maintenance issues
-* Driving Test , 
-* DMV Rules
+* 4w Driving : driving guide read it ,  yt  
+* guidelines , road signs , Car repair
+* Driving Test , DMV Rules
 * Driving 2w
 * 2w maintenance repair
-* Car 2w repair
 * Change a tire
 
 EPC
-* EPC : electrician , plumbing , carpentry  
-* Device O\&M Kitchen , Electrical and Electronic  
 * Build house
 * Electrician
 * Plumbing
@@ -28,11 +23,12 @@ EPC
 Device maintenance 
 * Laptop Repair 
 * Mobile repair
+* Electrical 
+* Electronic
 
 Services
 * Laundry
 * Tailoring : basic stitching , Salwar kameez , saree , Shirt , Pant 
-
 
 News & Information
 * World or Local News
@@ -40,15 +36,13 @@ News & Information
 * Review  
 * Car & bike News/Reviews  
 * Viral Challenges  
-
-Travel & Outdoors
-* City Tours  
-* Travel Vlogging
-
 Food & Dining
 * Food & Restaurant  
 * Food & Restaurant Reviews
 
+Travel & Outdoors
+* City Tours  
+* Travel Vlogging
 
 Finance & Business
 * Make money online
@@ -72,7 +66,6 @@ Home & DIY
 * Kitchen Hacks  
 * Life Hacks  
 * Pets & animals
-
 
 Tech & Digital
 * Digital Marketing & Blogging  
@@ -102,13 +95,17 @@ Entertainment & Media
 * Trailer and Movie Reactions  
 * Web series / Trending / Recently uploaded
 
-Sports & Hobbies
-* Dance tutorials  
+Sports
 * Gaming Videos  
 * Sports
 * Yoga
+
+
+
+Hobbies
 * Slokhas
 * Gardening
+* Dance tutorials  
 * Carnatic Hindustani vocals
 * Tabla , Violin ,Mridangam
 * Keyboard
@@ -123,3 +120,4 @@ Sports & Hobbies
 
 
 ## links
+
