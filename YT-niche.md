@@ -121,3 +121,7 @@ Hobbies
 
 ## links
 
+
+
+Hobbies
+* Sketching https://youtube.com/playlist?list=PLb0rEFqJu9splEqOCx8DVjXu2Nf20xqyG&si=l162CuFqqlVScasR
