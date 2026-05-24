@@ -9,9 +9,12 @@
 * **docs** : tech prd , help docs , api specs , whitepapers
 * blogs : CTO amz blog ,  pfin SME blogs
 
-## yt
-* yt jira videos , https://www.youtube.com/@Atlassian/playlists
-* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
+**travel docs**
+* Travel IN 180 , read wiki 
+* Make yt pl
+* browse 8pager map 
+* Bglr City Map
+
 
 ##  reading pile
 * gita 1-18
@@ -22,4 +25,11 @@
 * PMP Q bank  
 * Apple ui guidelines, 
 * Material Design, 
+
+## yt
+* yt jira videos , https://www.youtube.com/@Atlassian/playlists
+* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
+* Build a Calculator in Python https://youtu.be/28tj-IBfGH4?si=_LPRT0kJFd1uuLtt
+* YouTube Mobile App Development Guide : Cost, Features [2026] https://www.octalsoftware.com/blog/youtube-app-development
+
 
