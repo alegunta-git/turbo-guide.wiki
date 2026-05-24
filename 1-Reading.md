@@ -31,5 +31,6 @@
 * yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
 * Build a Calculator in Python https://youtu.be/28tj-IBfGH4?si=_LPRT0kJFd1uuLtt
 * YouTube Mobile App Development Guide : Cost, Features [2026] https://www.octalsoftware.com/blog/youtube-app-development
+* Machine Learning Projects https://youtube.com/playlist?list=PLD_VhqDB7Sb-rVyGRJx-48xwQA3OG5Mkm&si=RA05zT4W4CyJX-9R
 
 
