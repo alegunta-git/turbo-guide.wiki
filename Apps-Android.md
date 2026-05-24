@@ -56,7 +56,7 @@
 * Airtel
 
 ## Android
-
+* Android tutorials https://youtube.com/playlist?list=PLk3xjyeTggSacQZYtkBsmyj0q9y3dSTUN&si=pjZ2Q1hJs5lVKfnm
 * android 101 : [https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw](https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw)  
 * [https://www.thesuccessmanual.in/chapter/android-for-seniors-basics-examples-specific-scenarios](https://www.thesuccessmanual.in/chapter/android-for-seniors-basics-examples-specific-scenarios)  
 * smartphone trg : [https://youtu.be/pWAjtuRU1-o?si=vXROu7JHDoCfNh4r](https://youtu.be/pWAjtuRU1-o?si=vXROu7JHDoCfNh4r)  
