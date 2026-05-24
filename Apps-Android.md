@@ -62,6 +62,9 @@
 * smartphone trg : [https://youtu.be/pWAjtuRU1-o?si=vXROu7JHDoCfNh4r](https://youtu.be/pWAjtuRU1-o?si=vXROu7JHDoCfNh4r)  
 * Connect mouse phone [https://youtu.be/QVOj-eUN1x0?si=XZOxUcYnAhcteuA6](https://youtu.be/QVOj-eUN1x0?si=XZOxUcYnAhcteuA6)  
 * Organizing and Sharing Digital Images \- [https://youtu.be/WphtTm3Sk0c?si=P9BC6ccCzeMoLaGx](https://youtu.be/WphtTm3Sk0c?si=P9BC6ccCzeMoLaGx)
+* Basics in smartphone https://youtube.com/playlist?list=PLOExv_gTrtJRPd6lyoXqJ8YXRoJ6cb9sd&si=WYp9L5xN00DTUON8
+* Android 📱App Development Course (Beginner to Advanced) | WsCube Tech 2.0 https://youtube.com/playlist?list=PLjVLYmrlmjGdDps6HAwOOVoAtBPAgIOXL&si=2AWf5t_zaMVT9ELq
+
 
 ## Enterprise apps
 
@@ -93,6 +96,10 @@
 * [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)  
 * [All tips and tricks about WhatsApp) \- YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)  
 * [yt share PowerPoint Presentation on WA](https://www.youtube.com/watch?v=-1yXbX1u8jY&list=WL&index=26)
+* Whatsapp speech to text tip https://youtu.be/pcKx_iFaWC8?si=_Driak3Iq4cNjQ0H
+* WHATSAPP TIPS N TRICKS  https://youtube.com/playlist?list=PLOExv_gTrtJSHPg1R6DJ4NIJaIEo8YDLV&si=H2AqqS_NdzNolqYe
+
+
 
 ## Pinterest
 
