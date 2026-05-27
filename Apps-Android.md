@@ -48,14 +48,7 @@ g
 
 
 
-## Pinterest
-* [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)  
-* [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)  
-* [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)  
-* bulk saver : [https://youtu.be/2wMqfqNdi0I?si=piwinRCmWkn7xKZ](https://youtu.be/2wMqfqNdi0I?si=piwinRCmWkn7xKZ)\_
-
 ## Twitter
-
 * [yt Social nw pl](https://www.youtube.com/@howtechweb/playlists)  
 * [How To Use Twitter (2022) \- YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)  
 * [yt twitter](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=17&pp=gAQBiAQB)  
@@ -95,25 +88,8 @@ g
 * Zoom  
 * FB Messenger
 
-## QandA
-
-* StackOverflow  
-* Medium  
-* Slideshare  
-* Quora   
-* [Bypass Quora](https://www.youtube.com/watch?v=6dLvjxliEwE&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)  
-* Wolfram Appha  
-* [A Quick Intro to Wolfram](https://www.youtube.com/watch?v=iYUGqX-qO_8&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=16)  
-* Wikipedia  
-* [yt wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=29&pp=gAQBiAQB)  
-* [use Wikipedia](https://www.youtube.com/watch?v=mslALFQMT_0&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=4)  
-* [Search on Wikipedia](https://www.youtube.com/watch?v=K6IlAwaC8dw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=14)  
-* Reddit  
-* [yt Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=14&pp=gAQBiAQB)  
-* [5min Reddit](https://www.youtube.com/watch?v=bxekpNmEClU&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)
 
 ## Streaming
-
 * [yt music](https://www.youtube.com/watch?v=CRJj3D_SAP0&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)  
 * [yt Netflix](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=15&pp=gAQBiAQB)  
 * [use NF Guide Part 2](https://www.youtube.com/watch?v=Hg4lC_BIHss&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=20)  
@@ -127,7 +103,6 @@ g
 * 
 
 ## Travel
-
 * booking.com  
 * Ola  
 * Uber  
