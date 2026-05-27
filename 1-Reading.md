@@ -19,6 +19,7 @@ apps
 ml
 * https://github.com/Projects-Developer/Top-50-Machine-Learning-Projects-for-Beginners
 * Machine Learning Projects https://youtube.com/playlist?list=PLD_VhqDB7Sb-rVyGRJx-48xwQA3OG5Mkm&si=RA05zT4W4CyJX-9R
+* nbems ai med edu pl https://www.youtube.com/playlist?list=PLWMtBxLWMvmQyraTRgfjYdzL6-USnKQbK
 
 dsa
 * 5-Hour LeetCode Course: Core DSA Patterns for Interviews https://youtu.be/ADWPbock-7U?si=PotAdnWn2Pf1emMy
