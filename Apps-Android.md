@@ -1,60 +1,4 @@
 
-**Android Phone**
-* tap , double tap , long press , swipe 
-* Text create edit , copy share select delete
-* Contacts , Calendar
-* Web browsing, google search, 
-* grab/download image , File download
-* Picture , gallery , album
-* Email , Skype video chat
-* Voice dictation 
-* Music , Youtube  Videos
-* Books PDF , Ebooks  epub , Kindle
-* news . Maps
-
-
-**Samsung Apps**
-* Contacts , Phone , Messages , Calendar , Calculator
-* File Explorer
-* Clock /Timer/Alarm
-* Camera ,  Gallery ,  Video
-* VoiceRecorder , Settings
-* pdf labs feature https://youtu.be/NMRAZUtDNjU?si=r0ejDV9GVZqkvrWR
-
-**Top 35 apps Daily Active Users in India , [indiadispatch.com/s/charted](http://indiadispatch.com/s/charted)**
-1. WhatsApp Messenger , WhatsApp Business  
-2. Instagram , Facebook , Snapchat  
-3. YouTube , Hotstar , Spotify  
-4. Google , Chrome , ChatGPT  
-5. Messages , Gmail  
-6. PhonePe , Paytm , Google Pay  
-7. Google Maps , Calendar , Photos  
-8. Telegram , Google Messenger , Digital Wellbeing  
-9. Clock , Truecaller , POCO Launcher  
-10. Flipkart , Meesho ,  Amazon Shopping  
-11. Samsung One UI Home , Gallery  
-12. Samsung Calculator , Internet , Calendar , Notes
-
-**Most searched things google**
-* ai : Chatgpt, Gemini  
-* Search : Google, Duckduckgo,  
-* Information : G scholar,Weather, Wikipedia ,  
-* Finance : Bank of America, Wells fargo, Capitalone,  
-* Real estate : Zillow  
-* News : Bbc news, News  
-* Food and lifestyle : Mcdonalds, Food near me, Restaurants near me, Gumbo, How to tie a tie  
-* travel : G maps, Maps, G flights, American airlines, Hotels  
-* Social Media : Facebook, Instagram login, Tik tok, Twitter, Reddit, Pinterest, Linkedin  
-* Comms : Gmail, WhatsApp web,  
-* Streaming & Entertainment : Youtube, Netflix, Amazon prime, Spotify, Cricbuzz, What to watch, 123movies, Ibomma, Movierulz  
-* e-commerce : Amazon, Ebay, Flipkart, Walmart,  
-* Retail : Target, Costco, Best buy, Etsy, Ikea, Home depot, Lowes, Walgreens  
-* Productivity, Utilities & AI :  G docs, Translate, Canva, Calculator, Math solver, Speed test, Turbotax, Indeed |
-
-## Mobile Provider
-* Jio
-* Airtel
-
 ## Android
 * Android tutorials https://youtube.com/playlist?list=PLk3xjyeTggSacQZYtkBsmyj0q9y3dSTUN&si=pjZ2Q1hJs5lVKfnm
 * android 101 : [https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw](https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw)  
@@ -102,7 +46,6 @@
 
 
 ## Pinterest
-
 * [yt Pinterest](https://www.youtube.com/watch?v=Q_YSFv4jWxY&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=18&pp=gAQBiAQB)  
 * [move Pins to another board](https://www.youtube.com/watch?v=L9YMI-8YeYw&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=22)  
 * [print pinterest board](https://www.youtube.com/watch?v=o-SspDWtwuU&list=WL&index=7&pp=gAQBiAQB)  
@@ -117,9 +60,6 @@
 * Twitter userguide [https://youtube.com/playlist?list=PLc7vt8YmJoYtSKU3sE47gf0NrLxwb1TJz\&si=iev7X60FRJ9vLqJD](https://youtube.com/playlist?list=PLc7vt8YmJoYtSKU3sE47gf0NrLxwb1TJz&si=iev7X60FRJ9vLqJD)
 
 ## Bill Payment
-
-* Paytm  
-* PhonePe  
 * AmazonPay  
 * MyGate
 
@@ -210,21 +150,8 @@
 * Practo
 
 ## Others
-
 * Truecaller  
 * JustDial  
 * AllRecipes  
 * Porter
 
-
-## yt Howto
-* [pvnr coding](https://www.youtube.com/watch?v=FbR6fesYU8M&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=52&pp=gAQBiAQB)  
-* Trello/Bring the milk app ,Todoist  
-* [How To Read A Paper Quickly & Effectively | Easy Research Reading Technique \- YouTube](https://www.youtube.com/watch?v=Gv5ku0eoY6k)  
-* [How to make Teaching Videos at home | How I record my videos | My Youtube Setup Tour (in Hindi) \- YouTube](https://www.youtube.com/watch?v=G3AMepxb5us&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)  
-* [How to create a Microsoft Account? \- YouTube](https://www.youtube.com/watch?v=68jGI6aXKfI&list=WL&index=16)  
-* [How to Convert Scanned Image to Editable Text](https://www.youtube.com/watch?v=O9nfRXDrwA4&list=PLmMyXRtEtJEaqENzpkEig2KfPsOkfhQWX&index=14)  
-* [How to make video using Power point presentation](https://www.youtube.com/watch?v=PWGT5-kELKQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=15)  
-* [clone website](https://www.youtube.com/watch?v=sePm-Bz1J34&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=13&pp=gAQBiAQB)  
-* [ideas for SMB](https://www.godigit.com/business-insurance/ideas/small-business-ideas-in-gujarat)  
-* [https://speechify.com/voice-cloning/?srsltid=AfmBOopLU-GT2YxzqOuoGJak8RmLIDkFm3HTWM7ITOFR9vyniHM3nbjm](https://speechify.com/voice-cloning/?srsltid=AfmBOopLU-GT2YxzqOuoGJak8RmLIDkFm3HTWM7ITOFR9vyniHM3nbjm)
