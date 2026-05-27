@@ -113,17 +113,12 @@ g
 * FlightRadar24  
 * Redbus
 
-## ebooks
-
-* ReadEra
 
 ## Video player
-
 * VLC  
 * Litphoto
 
 ## medicine
-
 * 1mgapp  
 * Practo
 
