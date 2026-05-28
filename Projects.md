@@ -1,6 +1,8 @@
 ## Key
-* Js ( Cv li)
+* ckg dishes , utensils 
+* ckg basics
 * Org fin papers, refer checklist  
+* Js ( Cv li)
 
 ## Ideas
 * Download upsc topper notes ( id 20)
@@ -19,7 +21,7 @@
 
 
 ## GTD 
-* sb old lp , done
+* sb old lp
 * sb gd , wip 
 * sb gm , 
 
