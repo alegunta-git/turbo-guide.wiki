@@ -55,16 +55,6 @@ g
 * [Using Twitter](https://help.twitter.com/en/using-twitter)  
 * Twitter userguide [https://youtube.com/playlist?list=PLc7vt8YmJoYtSKU3sE47gf0NrLxwb1TJz\&si=iev7X60FRJ9vLqJD](https://youtube.com/playlist?list=PLc7vt8YmJoYtSKU3sE47gf0NrLxwb1TJz&si=iev7X60FRJ9vLqJD)
 
-## Bill Payment
-* AmazonPay  
-* MyGate
-
-## Meals
-
-* Zomato  
-* Swiggy  
-* Grab  
-* Foodpanda
 
 ## Shopping Apps
 
