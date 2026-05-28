@@ -2,26 +2,6 @@ g
 * Learn GOOGLE NOW https://youtu.be/zNLBbQ7IFJ4?si=XJwkq8KfhZIs1kJK
 
 
-## Android
-* Android tutorials https://youtube.com/playlist?list=PLk3xjyeTggSacQZYtkBsmyj0q9y3dSTUN&si=pjZ2Q1hJs5lVKfnm
-* android 101 : [https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw](https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw)  
-* [https://www.thesuccessmanual.in/chapter/android-for-seniors-basics-examples-specific-scenarios](https://www.thesuccessmanual.in/chapter/android-for-seniors-basics-examples-specific-scenarios)  
-* smartphone trg : [https://youtu.be/pWAjtuRU1-o?si=vXROu7JHDoCfNh4r](https://youtu.be/pWAjtuRU1-o?si=vXROu7JHDoCfNh4r)  
-* Connect mouse phone [https://youtu.be/QVOj-eUN1x0?si=XZOxUcYnAhcteuA6](https://youtu.be/QVOj-eUN1x0?si=XZOxUcYnAhcteuA6)  
-* Organizing and Sharing Digital Images \- [https://youtu.be/WphtTm3Sk0c?si=P9BC6ccCzeMoLaGx](https://youtu.be/WphtTm3Sk0c?si=P9BC6ccCzeMoLaGx)
-* Basics in smartphone https://youtube.com/playlist?list=PLOExv_gTrtJRPd6lyoXqJ8YXRoJ6cb9sd&si=WYp9L5xN00DTUON8
-* Android 📱App Development Course (Beginner to Advanced) | WsCube Tech 2.0 https://youtube.com/playlist?list=PLjVLYmrlmjGdDps6HAwOOVoAtBPAgIOXL&si=2AWf5t_zaMVT9ELq
-
-
-## Enterprise apps
-
-* [Goldmine Training](https://www.goldmine.com/training/training_videos_basics.html)  
-* goldmine Training : [https://www.goldmine.com/training/training\_videos\_dashboards.html](https://www.goldmine.com/training/training_videos_dashboards.html)  
-* tract invoice flow : [https://youtu.be/gvctU4I7gd0?si=1GvYdCcJIoDdH-KB](https://youtu.be/gvctU4I7gd0?si=1GvYdCcJIoDdH-KB)  
-* [CFMS reconciliation](https://youtu.be/qqlgn7Y881k?si=e_Zra6DwHSVNMXZl)  
-* [pay bill herb](https://youtu.be/mRwOUuMKdjI?si=-4347Kol5rXCmGCu)  
-* [https://profitbooks.net/27-best-free-software-tools-for-small-businesses/](https://profitbooks.net/27-best-free-software-tools-for-small-businesses/)
-
 ## Amazon
 
 * Top 17 Most Popular Selling Items On Amazon : [https://qikink.com/blog/most-popular-selling-items-on-amazon/](https://qikink.com/blog/most-popular-selling-items-on-amazon/)  
