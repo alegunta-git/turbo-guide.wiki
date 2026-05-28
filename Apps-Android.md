@@ -1,20 +1,6 @@
 g
 * Learn GOOGLE NOW https://youtu.be/zNLBbQ7IFJ4?si=XJwkq8KfhZIs1kJK
 
-
-## WhatsApp
-* [yt Whatsapp](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEaMk5au5y8p8avI5kJuQPHS&index=31&pp=gAQBiAQB)  
-* [WA Tips](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)  
-* [The 12 Best WhatsApp Tricks and Tips in 2022](https://www.lifewire.com/whatsapp-tricks-and-tips-4782877)  
-* [How to use WhatsApp: A step-by-step beginner's guide \- Android Authority](https://www.androidauthority.com/how-to-use-whatsapp-1097088/)  
-* [WA  ui](https://faq.whatsapp.com/1690350561340616/?helpref=hc_global_nav)  
-* [All tips and tricks about WhatsApp) \- YouTube](https://www.youtube.com/watch?v=d3VWmsb0ZXA&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=3)  
-* [yt share PowerPoint Presentation on WA](https://www.youtube.com/watch?v=-1yXbX1u8jY&list=WL&index=26)
-* Whatsapp speech to text tip https://youtu.be/pcKx_iFaWC8?si=_Driak3Iq4cNjQ0H
-* WHATSAPP TIPS N TRICKS  https://youtube.com/playlist?list=PLOExv_gTrtJSHPg1R6DJ4NIJaIEo8YDLV&si=H2AqqS_NdzNolqYe
-
-
-
 ## Twitter
 * [yt Social nw pl](https://www.youtube.com/@howtechweb/playlists)  
 * [How To Use Twitter (2022) \- YouTube](https://www.youtube.com/watch?v=3-2Xomw92TQ&list=PLmMyXRtEtJEbp_c9Q3K7rT_9Z_76niO6X&index=19)  
@@ -69,19 +55,4 @@ g
 * Airbnb  
 * FlightRadar24  
 * Redbus
-
-
-## Video player
-* VLC  
-* Litphoto
-
-## medicine
-* 1mgapp  
-* Practo
-
-## Others
-* Truecaller  
-* JustDial  
-* AllRecipes  
-* Porter
 
