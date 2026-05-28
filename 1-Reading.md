@@ -1,16 +1,5 @@
-##  reading pile
-* yt 
-* kindle
-* etw Qs ( id the file)
-* docs help planview
-
-
-## yt
-jira
-* yt jira videos , https://www.youtube.com/@Atlassian/playlists
-* yt define agile , https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
-
 apps
+* yt jira videos , https://www.youtube.com/@Atlassian/playlists
 * Build a Calculator in Python https://youtu.be/28tj-IBfGH4?si=_LPRT0kJFd1uuLtt
 * YouTube Mobile App Development Guide : Cost, Features [2026] https://www.octalsoftware.com/blog/youtube-app-development
 * Hindi Basic Computer Course 2: Let's look at understand Hardware https://youtu.be/cXYrF_nCItY?si=7NDyFgKvF1iGl5DW
