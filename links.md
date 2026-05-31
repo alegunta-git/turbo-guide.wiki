@@ -1,23 +1,28 @@
 Radio
 * https://akashvani.gov.in/radio/live.php
 * https://radiosindia.com/fmrainbowvijayawada.html
-* g finance https://www.google.com/finance/?hl=en
-* Trending Searches India https://trends.google.co.in/trending?geo=IN
+* [Mausam](https://mausam.imd.gov.in)  
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
+* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
+* Jagoinvestor Wealth Club Budget Sheet  [https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-](https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-)
+
+The Hindu np editorial
+* ask ai key article the Hindu today upsc
+* vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts ( HL or underline headlines , which page)
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+
 
 Press release 
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* g finance https://www.google.com/finance/?hl=en
+* Trending Searches India https://trends.google.co.in/trending?geo=IN
+
+Amz press release
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * Google Blogs : https://blog.google/intl/en-in/
 * READ THIS https://gemini.google/release-notes/
 
-
-The Hindu analysis 
-* ask ai key article the Hindu today upsc
-* vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
 Newspaper
 * https://www.andhrajyothy.com/
@@ -25,9 +30,12 @@ Newspaper
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://www.financialexpress.com/
+* https://www.thehindubusinessline.com/news/
 * https://economictimes.indiatimes.com/?from=mdr
 * https://thebetterindia.com/
 * https://www.nytimes.com/
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
 
 ## yt news
@@ -44,15 +52,10 @@ Newspaper
 * బిజినెస్ ముచ్చట్లు 26-MARCH-2025 EX: RAJENDRAPRASAD REASEARCH ANALIST...  
 * [https://www.youtube.com/live/cD97muegfgI?si=JtaCURJubaiiu\_QM](https://www.youtube.com/live/cD97muegfgI?si=JtaCURJubaiiu_QM)
 
-## checkout
-
+gh
 * [https://github.com/saranshbht/msc-books](https://github.com/saranshbht/msc-books)  
 * [https://github.com/arkapg211002/System-Design-Preparation](https://github.com/arkapg211002/System-Design-Preparation)  
 * [https://leetcode.com/studyplan/top-interview-150/](https://leetcode.com/studyplan/top-interview-150/)  
-* [Mausam](https://mausam.imd.gov.in)  
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
-* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-* Jagoinvestor Wealth Club Budget Sheet  [https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-](https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-)
 
 ## Google
 
