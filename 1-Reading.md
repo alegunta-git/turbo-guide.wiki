@@ -1,6 +1,5 @@
-## YT 
-* SME ecomm php
 * upsc notes
+* SME ecomm php
 * Learn GOOGLE NOW https://youtu.be/zNLBbQ7IFJ4?si=XJwkq8KfhZIs1kJK
 * https://retail.sbi.bank.in/npersonal/rinb_videos.html
 * https://www.geeksforgeeks.org/websites-apps/google-docs-tutorial-for-beginners-to-advance/
