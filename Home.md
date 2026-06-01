@@ -11,15 +11,4 @@ Welcome to the turbo-guide wiki!
 * Apple guidelines
 * Material design
 
-## June
-* bill pmt
-* form 16 
-* scrub ofc lp
-
-## scrub gd
-* ofc leave add details
-* g cal to bujo check entries
-* checklist folder sb it format bullets
-
-
 
