@@ -20,3 +20,4 @@ web
 lig 
 * in map 8 pages
 * city map 1p 
+* 180 wiki 
