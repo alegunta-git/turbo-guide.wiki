@@ -38,11 +38,4 @@ Radio
 
 
 
-## June Reading
-* The Algorithm book
-* https://github.com/alegunta-git/turbo-guide/wiki/LIG-Android-Apps
-* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
-* Apple guidelines
-* Material design
-
 
