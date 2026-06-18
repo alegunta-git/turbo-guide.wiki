@@ -2,9 +2,5 @@ fin links
 * https://www.jagoinvestor.com/calculators
 * https://www.hdfcfund.com/calculators
 * https://www.sbisecurities.in/calculators/step-up-sip-calculator
-
-links
-* https://www.goodreads.com/
-* https://table-magic.guntrip.co.uk/#
-* https://www.ilovepdf.com/jpg_to_pdf
+* Jagoinvestor Wealth Club Budget Sheet  [https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-](https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-)
 
