@@ -1,5 +1,18 @@
+## sources reading
+**Source**
+* **Prayer books** : Basics , 108m , Gita  
+* **The Hindu Newspaper** : Daily , Read headlines , id stories syllabus , Underline key pts , rvw yt analysis  
+* **Press Release** : Daily , Skim PRs (Schemes) , PIB AMZ
+* yt playlists : channels , lig 
+* Books : r18 , upsc , cse , pfin , sh , tools
+* Kindle Books
+* **Magazines** : w/e , Eenadu , TH Sunday stories , ETW Key items , Data a/s with ai  
+* **docs** : tech prd , help docs , api specs , whitepapers  
+* blogs : CTO amz blog ,  pfin SME blogs
+* [https://www.bisg.org/complete-bisac-subject-headings-list](https://www.bisg.org/complete-bisac-subject-headings-list)  
 
 
+## market data
 | Month | 2025 Sensex | 2026 Sensex | 2025 Gold | 2026 Gold | 2025 Silver | 2026 Silver | 2025 USD | 2026 USD | 2025 Brent | 2026 Brent |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Jan | 77,073 | 83,230 | 84,355 | 159,000 | 94,170 | 238,000 | 86.58 | 92.00 | 75.74 | 64.00 |
