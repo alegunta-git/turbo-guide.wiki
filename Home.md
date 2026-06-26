@@ -65,6 +65,18 @@ Welcome to the turbo-guide wiki!
 | Dec | — | — | — | — | — | — | — | — | — | — |
 
 ## Data
+* Market Information : gold price today , silver price today , us dollar , Brent Oil
+* Economy : Inflation rate this month , Inflation Last 10 yrs trend
+* Bank Int Rates : Trend , Home loan  , car loan  , Personal Loan
+* Tax : Old Regime , New Regime , Income Tax calculator
+* Calculator : Stock Screener , Calculator : SIP , EMI , PPF , RD FD , IFSC Code Search
+* Stocks : sensex today , sensex this week , m/e sensex change % , Check for +-3% dips , Dividend stock
+* MF : Large cap , Flexicap , multicap ,  Midcap , Smallcap
+
+
+
+
+
 
 
 
