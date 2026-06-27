@@ -7,3 +7,22 @@ movies
 yt
 * sb pl
 
+## gd
+
+**tbd gemini**
+* sb img
+* sb pdf
+* consolidate notes
+
+
+**archives**
+* folder i need to access
+
+**gbooks**
+etw
+sme
+whdere invest
+pins finance
+
+
+
