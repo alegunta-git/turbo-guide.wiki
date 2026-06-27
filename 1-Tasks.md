@@ -1,9 +1,9 @@
 ## gd
-* id other tasks
 * 1p smry
+* trackers 
+* fin docs
+* prayer
 
-## wi
-* need to think
 
 ## yt
 * sb pl 
