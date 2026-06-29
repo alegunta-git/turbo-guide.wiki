@@ -1,3 +1,4 @@
+* https://www.calculatorsoup.com/calculators/math/basic.php
 * Jagoinvestor Wealth Club Budget Sheet  [https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-](https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-)
 * swp https://lakshmishree.com/blog/best-swp-plans-in-india-for-monthly-income/
 * hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
