@@ -1,5 +1,6 @@
 Welcome to the turbo-guide wiki!
 * https://akashvani.gov.in/radio/live.php
+* https://newsonair.gov.in/
 * https://radiosindia.com/fmrainbowvijayawada.html
 * [Mausam](https://mausam.imd.gov.in)  
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha  
