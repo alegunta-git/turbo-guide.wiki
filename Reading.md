@@ -8,3 +8,8 @@
 * 1% 
 * https://www.vajiraoiasacademy.com/old-ncert-books/
 * yt pl sbi 
+
+## webseries
+* titan
+* startup ind series  https://www.youtube.com/watch?v=jPO5SUVYVkg&list=WL&index=2&pp=iAQBsAgC
+* nf 
