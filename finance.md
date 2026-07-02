@@ -10,6 +10,7 @@
 * https://www.icicidirect.com/investonomics/articles/how-to-create-wealth-to-achieve-your-financial-goals
 * https://www.nism.ac.in/curriculum-investment-adviser-level-1/
 * https://www.nism.ac.in/curriculum-investment-adviser-level-2/
+* https://www.finnovate.in/learn/blog/how-to-calculate-your-financial-independence-number-guide
 
 
 
