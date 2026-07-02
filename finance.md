@@ -1,4 +1,6 @@
 * https://www.calculatorsoup.com/calculators/math/basic.php
+* Retire Rich: Invest Rs. 40 a day  https://youtube.com/playlist?list=PLh9fwt-7UrY9ZT0VyyIiqu10KsLNX3Rs_&si=qrfR40yfCXHG16-
+* Financial Planning https://youtube.com/playlist?list=PLh9fwt-7UrY-XA7sKleywfLxdtYXFNI_2&si=lNF_u791YBrvaH0T
 * Jagoinvestor Wealth Club Budget Sheet  [https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-](https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-)
 * swp https://lakshmishree.com/blog/best-swp-plans-in-india-for-monthly-income/
 * hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
