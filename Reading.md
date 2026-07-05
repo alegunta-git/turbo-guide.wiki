@@ -8,21 +8,7 @@
 * ETW MF list
 
 
-**P Fin India**
-* You Can Be Rich Too : Goal Based Investing  PVS , Yes
-* Retire Rich Invest 40/day  P V Subramanyam
-* From the rat race to Financial Freedom Manoj Arora
-* How to be Your Own Financial Planner in 10 steps  Manish Chauhan
-* 16 Personal Finance Principles Every Investor Should Know MC
-* 11 principles to achieve financial freedom  Nandish Desai
-* A Boring Way To Get Rich Dhirendra Kumar
-* Lets Talk Mutual Funds - Monika Halan
-* Gain Your Financial Freedom with the 1% Formula
-* 80-20 Money Makeover Arun Kumar
-* The Money Guide by Anushka Rathod
-* What Every Indian Should Know Before Investing  Vinod Pottayil
-* The Joys Of Compounding: Gautam Baid
-* How to avoid loss and earn consistently    Paul Prasenjit
+
 
 
 
@@ -41,6 +27,22 @@
 * CFP rattiners guide ,
 * IIFC CFP book,
 * YT CFP Case study (5) ,
+
+**P Fin India**
+* You Can Be Rich Too : Goal Based Investing  PVS , Yes
+* Retire Rich Invest 40/day  P V Subramanyam
+* From the rat race to Financial Freedom Manoj Arora
+* How to be Your Own Financial Planner in 10 steps  Manish Chauhan
+* 16 Personal Finance Principles Every Investor Should Know MC
+* 11 principles to achieve financial freedom  Nandish Desai
+* A Boring Way To Get Rich Dhirendra Kumar
+* Lets Talk Mutual Funds - Monika Halan
+* Gain Your Financial Freedom with the 1% Formula
+* 80-20 Money Makeover Arun Kumar
+* The Money Guide by Anushka Rathod
+* What Every Indian Should Know Before Investing  Vinod Pottayil
+* The Joys Of Compounding: Gautam Baid
+* How to avoid loss and earn consistently    Paul Prasenjit
 
 **P Fin USA**
 * WB Letters to Share holders
