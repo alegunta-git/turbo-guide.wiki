@@ -63,15 +63,6 @@
 * The Most Important Thing by Howard Marks
 
 
-
-## BSA
-* tbd
-
-## PM
-* 1000 qbank
-* Rita 
-
-
 ## Upsc
 * https://www.vajiraoiasacademy.com/old-ncert-books/
 
