@@ -65,8 +65,8 @@
 * The Most Important Thing by Howard Marks
 
 
-## Upsc
+## blogs
 * https://www.vajiraoiasacademy.com/old-ncert-books/
-
+* https://www.allthingsdistributed.com/articles.html
 
 
