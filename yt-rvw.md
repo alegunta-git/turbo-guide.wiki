@@ -12,6 +12,7 @@ Calc
 * https://www.icicidirect.com/investonomics/articles/how-to-create-wealth-to-achieve-your-financial-goals
 * swp https://lakshmishree.com/blog/best-swp-plans-in-india-for-monthly-income/
 * https://www.finnovate.in/learn/blog/how-to-calculate-your-financial-independence-number-guide
+* How I Turned AI Into My Personal Assistant  https://youtu.be/ZtdLP71VjJY?si=sRipaU72ZSyl-Ajs
 
 ## yt fin
 * Retire Rich: Invest Rs. 40 a day  https://youtube.com/playlist?list=PLh9fwt-7UrY9ZT0VyyIiqu10KsLNX3Rs_&si=qrfR40yfCXHG16-
