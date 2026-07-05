@@ -1,11 +1,3 @@
-## webseries
-* fin mv Margin call ,  too big fail , Enron , 
-* titan
-* startup ind series  https://www.youtube.com/watch?v=jPO5SUVYVkg&list=WL&index=2&pp=iAQBsAgC
-
-## Reading
-* https://www.vajiraoiasacademy.com/old-ncert-books/
-* kindle bks 
 
 ## Finance 
 **ETW**
@@ -64,7 +56,6 @@
 * Zebra Learn Series books on Stocks , Trading , P Finance
 
 
-
 **P Fin USA**
 * Charlie Munger : Almanac ,
 * WB Letters to Share holders
@@ -85,12 +76,16 @@
 * When Genius failed
 
 
+## BSA
+* tbd
+
+## PM
+* 1000 qbank
+* Rita 
 
 
-
-
-
-
+## Upsc
+* https://www.vajiraoiasacademy.com/old-ncert-books/
 
 
 
