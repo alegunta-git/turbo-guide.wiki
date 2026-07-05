@@ -8,11 +8,6 @@
 * ETW MF list
 
 
-
-
-
-
-
 **TVM**
 * tvm pbm set dpp
 * IMS 30 pdf
@@ -29,8 +24,6 @@
 * YT CFP Case study (5) ,
 
 **P Fin India**
-* You Can Be Rich Too : Goal Based Investing  PVS , Yes
-* Retire Rich Invest 40/day  P V Subramanyam
 * From the rat race to Financial Freedom Manoj Arora
 * How to be Your Own Financial Planner in 10 steps  Manish Chauhan
 * 16 Personal Finance Principles Every Investor Should Know MC
