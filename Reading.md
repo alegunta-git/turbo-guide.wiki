@@ -26,7 +26,6 @@
 **P Fin India**
 * How to be Your Own Financial Planner in 10 steps  Manish Chauhan
 * Lets Talk Mutual Funds - Monika Halan
-* 80-20 Money Makeover Arun Kumar
 * The Money Guide by Anushka Rathod
 * What Every Indian Should Know Before Investing  Vinod Pottayil
 * The Joys Of Compounding: Gautam Baid
