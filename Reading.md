@@ -35,7 +35,6 @@
 * WB Letters to Share holders
 * 1 page Finance Plan
 * Master personal finance math
-* Unconventional Success: A Fund Approach to Prsnl Investment  Swensen, David
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
 * Intelligent Investor
