@@ -24,11 +24,8 @@
 * YT CFP Case study (5) ,
 
 **P Fin India**
-* From the rat race to Financial Freedom Manoj Arora
 * How to be Your Own Financial Planner in 10 steps  Manish Chauhan
-* 11 principles to achieve financial freedom  Nandish Desai
 * Lets Talk Mutual Funds - Monika Halan
-* Gain Your Financial Freedom with the 1% Formula
 * 80-20 Money Makeover Arun Kumar
 * The Money Guide by Anushka Rathod
 * What Every Indian Should Know Before Investing  Vinod Pottayil
