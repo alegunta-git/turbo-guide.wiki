@@ -29,7 +29,7 @@
 * The Money Guide by Anushka Rathod
 * What Every Indian Should Know Before Investing  Vinod Pottayil
 * The Joys Of Compounding: Gautam Baid
-* How to avoid loss and earn consistently    Paul Prasenjit
+
 
 **P Fin USA**
 * WB Letters to Share holders
