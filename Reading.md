@@ -5,7 +5,6 @@
 * etw xls
 * ETW Learn IT
 * ETW Qs
-* ETW MF list
 
 
 **TVM**
@@ -26,7 +25,6 @@
 **P Fin India**
 * How to be Your Own Financial Planner in 10 steps  Manish Chauhan
 * Lets Talk Mutual Funds - Monika Halan
-* The Money Guide by Anushka Rathod
 * What Every Indian Should Know Before Investing  Vinod Pottayil
 * The Joys Of Compounding: Gautam Baid
 
