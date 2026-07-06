@@ -26,9 +26,7 @@
 **P Fin India**
 * From the rat race to Financial Freedom Manoj Arora
 * How to be Your Own Financial Planner in 10 steps  Manish Chauhan
-* 16 Personal Finance Principles Every Investor Should Know MC
 * 11 principles to achieve financial freedom  Nandish Desai
-* A Boring Way To Get Rich Dhirendra Kumar
 * Lets Talk Mutual Funds - Monika Halan
 * Gain Your Financial Freedom with the 1% Formula
 * 80-20 Money Makeover Arun Kumar
@@ -41,9 +39,6 @@
 * WB Letters to Share holders
 * 1 page Finance Plan
 * Master personal finance math
-* Richest Man in babylon
-* Rich Dad Poor Dad
-* "Total Money Makeover" by Dave Ramsey
 * Unconventional Success: A Fund Approach to Prsnl Investment  Swensen, David
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
