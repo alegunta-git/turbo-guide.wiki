@@ -27,7 +27,6 @@
 * Master personal finance math
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
-* Intelligent Investor
 * Zebra Learn Series books on Stocks , Trading , P Finance
 * Zvi Bodie 
 * Financial Shenanigans
