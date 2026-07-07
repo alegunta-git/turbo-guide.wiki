@@ -14,7 +14,6 @@
 * tvm pbm set dpp
 * IMS 30 pdf
 * Sample Fin Plan ,
-* Cfp formulas yt
 * Yt edu infily
 * Madhu sinha
 
@@ -22,6 +21,9 @@
 * NISM IA1 
 * NISM IA2
 * Nism TA
+
+**Cfp**
+* Cfp formulas yt
 * CFP rattiners guide ,
 * IIFC CFP book,
 * YT CFP Case study (5) ,
@@ -31,7 +33,6 @@
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
 * Zvi Bodie 
-* Financial Shenanigans
 * The Joys Of Compounding: Gautam Baid
 
 
