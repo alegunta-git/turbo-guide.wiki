@@ -24,9 +24,8 @@
 
 **P Fin India**
 * How to be Your Own Financial Planner in 10 steps  Manish Chauhan
-* Lets Talk Mutual Funds - Monika Halan
 * What Every Indian Should Know Before Investing  Vinod Pottayil
-* The Joys Of Compounding: Gautam Baid
+
 
 
 **P Fin USA**
@@ -44,6 +43,7 @@
 * Financial Shenanigans
 * When Genius failed
 * The Most Important Thing by Howard Marks
+* The Joys Of Compounding: Gautam Baid
 
 
 ## blogs
