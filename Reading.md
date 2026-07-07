@@ -24,7 +24,6 @@
 
 **P Fin USA**
 * WB Letters to Share holders
-* 1 page Finance Plan
 * Master personal finance math
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
