@@ -1,3 +1,6 @@
+## blogs
+* https://www.vajiraoiasacademy.com/old-ncert-books/
+* https://www.allthingsdistributed.com/articles.html
 
 ## Finance 
 
@@ -34,8 +37,6 @@
 * The Joys Of Compounding: Gautam Baid
 
 
-## blogs
-* https://www.vajiraoiasacademy.com/old-ncert-books/
-* https://www.allthingsdistributed.com/articles.html
+
 
 
