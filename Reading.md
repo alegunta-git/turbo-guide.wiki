@@ -33,7 +33,6 @@
 * Zebra Learn Series books on Stocks , Trading
 * Zvi Bodie 
 * Financial Shenanigans
-* When Genius failed
 * The Joys Of Compounding: Gautam Baid
 
 
