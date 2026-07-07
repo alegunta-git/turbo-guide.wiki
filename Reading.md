@@ -30,9 +30,7 @@
 * Trading Workbook
 * Intelligent Investor
 * Zebra Learn Series books on Stocks , Trading , P Finance
-* The Industry Handbook(Zebra Learn)
 * Damodaran on Valuation
-* the corporate lifecycle
 * Zvi Bodie 
 * Financial Shenanigans
 * When Genius failed
