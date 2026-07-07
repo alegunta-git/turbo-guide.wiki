@@ -19,7 +19,8 @@
 * Madhu sinha
 
 **NISM**
-* NISM IA1 NISM IA2
+* NISM IA1 
+* NISM IA2
 * Nism TA
 * CFP rattiners guide ,
 * IIFC CFP book,
@@ -27,10 +28,9 @@
 
 **P Fin USA**
 * WB Letters to Share holders
-* Master personal finance math
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
-* Zebra Learn Series books on Stocks , Trading , P Finance
+* Zebra Learn Series books on Stocks , Trading
 * Zvi Bodie 
 * Financial Shenanigans
 * When Genius failed
