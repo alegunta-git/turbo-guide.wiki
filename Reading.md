@@ -30,7 +30,6 @@
 * WB Letters to Share holders
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
-* Zebra Learn Series books on Stocks , Trading
 * Zvi Bodie 
 * Financial Shenanigans
 * The Joys Of Compounding: Gautam Baid
