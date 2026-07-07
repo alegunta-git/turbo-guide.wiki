@@ -33,7 +33,6 @@
 * Come into my Trading Room – Dr Alexander
 * Trading Workbook
 * Zvi Bodie 
-* The Joys Of Compounding: Gautam Baid
 
 
 
