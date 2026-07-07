@@ -22,12 +22,6 @@
 * IIFC CFP book,
 * YT CFP Case study (5) ,
 
-**P Fin India**
-* How to be Your Own Financial Planner in 10 steps  Manish Chauhan
-* What Every Indian Should Know Before Investing  Vinod Pottayil
-
-
-
 **P Fin USA**
 * WB Letters to Share holders
 * 1 page Finance Plan
