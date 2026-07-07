@@ -36,7 +36,6 @@
 * Zvi Bodie 
 * Financial Shenanigans
 * When Genius failed
-* The Most Important Thing by Howard Marks
 * The Joys Of Compounding: Gautam Baid
 
 
