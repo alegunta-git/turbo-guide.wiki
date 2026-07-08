@@ -18,6 +18,9 @@ Radio
 * https://akashvani.gov.in/radio/live.php
 * https://newsonair.gov.in/
 * https://radiosindia.com/fmrainbowvijayawada.html
+* [Mausam](https://mausam.imd.gov.in)  
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
+* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
 
 
 **finance**
@@ -34,25 +37,3 @@ Radio
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://thebetterindia.com/
 * https://www.nytimes.com/
-
-
-**Sources reading**
-* **Prayer books** : Basics , 108m , Gita  
-* **The Hindu Newspaper** : Daily , Read headlines , id stories syllabus , Underline key pts , rvw yt analysis  
-* **Press Release** : Daily , Skim PRs (Schemes) , PIB AMZ
-* Books : r18 , upsc , cse , pfin , sh , tools
-* Kindle Books
-* **Magazines** : w/e , Eenadu , TH Sunday stories , ETW Key items , Data a/s with ai  
-* yt playlists : channels , lig 
-* **docs** : tech prd , help docs , api specs , whitepapers  
-* blogs : CTO amz blog ,  pfin SME blogs
-* [https://www.bisg.org/complete-bisac-subject-headings-list](https://www.bisg.org/complete-bisac-subject-headings-list)  
-
-links
-* [Mausam](https://mausam.imd.gov.in)  
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
-* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-
-
-
-
