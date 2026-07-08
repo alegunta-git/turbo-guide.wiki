@@ -1,6 +1,7 @@
 ## blogs
 * https://www.vajiraoiasacademy.com/old-ncert-books/
 * https://www.allthingsdistributed.com/articles.html
+* https://github.com/bharaniabhishek123/some-investment-books/blob/master/INVESTMENT_BOOKS_SUMMARY.md
 
 ## Finance 
 
@@ -21,6 +22,7 @@
 * CFP rattiners guide ,
 * IIFC CFP book,
 * YT CFP Case study (1) ,
+* https://github.com/mskarthi95/NCFM-Module
 
 **P Fin USA**
 * WB Letters to Share holders
