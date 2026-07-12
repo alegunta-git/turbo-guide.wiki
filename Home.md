@@ -51,4 +51,14 @@ Radio
 * blogs : CTO amz blog ,  pfin SME blogs
 * [https://www.bisg.org/complete-bisac-subject-headings-list](https://www.bisg.org/complete-bisac-subject-headings-list)  
 
+pyq
+* Class 10 boards
+* Class 12 boards
+* Cfp case study
+* Iit
+* Neet
+* Dsa 150
+* Upsc
+* Cat
+
 
