@@ -62,12 +62,15 @@ pyq
 * Cat
 
 etw
-* qs
-* blogs uma direndra
-* file it 
-* excel fx
 * guidelines
-* mf 
-* data points
+* excel fx
+* fin plan
+* qs
+* mutual fund
 * tax
+* learn and keep it
+* blog Dhirendra
+* blog uma
 * health Insurance
+* travel
+* data points
