@@ -2,6 +2,7 @@
 Webseries
 * startup ind series  https://www.youtube.com/watch?v=jPO5SUVYVkg&list=WL&index=2&pp=iAQBsAgC
 * titan
+* sony series 
 
 yt
 * learn google https://www.youtube.com/watch?v=zNLBbQ7IFJ4&list=WL&index=7&t=5s&pp=iAQBsAgC
