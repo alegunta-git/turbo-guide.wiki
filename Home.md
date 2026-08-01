@@ -37,4 +37,17 @@ Radio
 1. ask ai key article the Hindu today upsc
 1. https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
+## Themes
+* fix b , 2 wk
+* try new m , 6/10
+* org s files
+* org cb files
+* inv tasks notes
+* sb wiki 
+* cb inv plan
+* okr q3 
+* cb js
+* t o docs
+* sdmb sp rd radio antennae 
+
 
