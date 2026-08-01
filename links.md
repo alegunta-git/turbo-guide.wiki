@@ -1,8 +1,10 @@
+qs
+* https://github.com/Devinterview-io/sql-interview-questions
+
 h
 * https://www.amazon.in/Bajaj-Lighting-Rechargeable-Charging-Brightness/dp/B0C3XNCTDX?th=1
 * https://devullu.com/books/srisuktam/?srsltid=AfmBOorknO6EREScTnzW6ZxWknosvcwiWJpxoVrgORjCdbofLilYRw_B
 * https://pustakanidhi.com/books/sri-sukta-rahasyardha-pradeepika/
-
 
 doc
 * https://www.health.com/how-long-to-walk-after-a-meal-to-stabilize-blood-sugar-12012231
