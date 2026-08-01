@@ -1,19 +1,13 @@
 
-links
-* https://www.ilovepdf.com/jpg_to_pdf
-* https://www.goodreads.com/
-* https://onedrive.live.com/view.aspx?resid=5904275E260F976F!2444&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBbS1YRHlaZUp3Ulprd3gtaG1BWXhaeEVZRV8y&wd=target%28Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F%29&wdorigin=NavigationUrl
-
-
-
-
 Calc
 * https://www.jagoinvestor.com/calculators
+* https://www.advisorkhoj.com/mutual-funds-research/mutual-fund-swp-investment-calculator
 * https://www.hdfcfund.com/calculators
 * https://www.sbisecurities.in/calculators/step-up-sip-calculator
 * https://www.calculatorsoup.com/calculators/math/basic.php
 * add swp from ofc links
 * hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
+* https://www.etmoney.com/tools-and-calculators/fire-calculator
 
 fin
 * https://www.vajiraoiasacademy.com/old-ncert-books/
