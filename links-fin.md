@@ -25,4 +25,8 @@ fin
 * https://github.com/bharaniabhishek123/some-investment-books/blob/master/INVESTMENT_BOOKS_SUMMARY.md
 * https://www.nism.ac.in/curriculum-investment-adviser-level-1/
 * https://www.nism.ac.in/curriculum-investment-adviser-level-2/
+* https://www-ndtv-com.cdn.ampproject.org/v/s/www.ndtv.com/offbeat/dont-spend-rs-20-lakh-to-impress-relatives-bengaluru-ca-urges-couples-to-rethink-lavish-weddings-11808972/amp/1?amp_js_v=0.1&amp_gsa=1#webview=1
+* https://www.businesstoday.in/amp/personal-finance/investment/story/annuity-plans-by-insurers-gain-traction-should-you-go-for-it-283521-2021-01-05
+* https://m-rediff-com.cdn.ampproject.org/v/s/m.rediff.com/amp/getahead/report/why-rs-5-lakh-health-cover-falls-short/20260728.htm?amp_js_v=0.1&amp_gsa=1#webview=1
+* https://1finance.co.in/publications/do-you-have-enough
 
