@@ -1,10 +1,9 @@
 ## Themes
 * fix b , 2 wk
-* try new m , 6/10
+* try new m , 3/10
 * org s files
 * org cb files
 * inv tasks notes
-* sb wiki 
 * cb inv plan
 * okr q3 
 * cb js
@@ -14,8 +13,7 @@
 
 ## gd
 * wiki folder
-* tasks folder
-
+* gemini folder
 
 ## home
 * clean table
