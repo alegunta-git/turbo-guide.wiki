@@ -6,20 +6,5 @@
 * inv tasks notes
 * cb inv plan
 * okr q3 
-* cb js
-* t o docs
 * sdmb sp rd radio antennae 
 
-
-## gd
-* wiki folder
-* gemini folder
-
-## home
-* clean table
-* clean study table 
-* clean tv table
-* wash socks
-* dry clothes
-* co almirah files
-* co br2 top files
