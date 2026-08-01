@@ -7,6 +7,7 @@ Webseries
 yt
 * learn google https://www.youtube.com/watch?v=zNLBbQ7IFJ4&list=WL&index=7&t=5s&pp=iAQBsAgC
 * sinus https://www.youtube.com/watch?v=-ponSxh8g3k&list=WL&index=8&pp=iAQBsAgC
+* 1Finance https://youtube.com/@1financehq?si=JlT49qMASUM2CtFU
 * How I Turned AI Into My Personal Assistant  https://youtu.be/ZtdLP71VjJY?si=sRipaU72ZSyl-Ajs
 * all fin calc https://www.youtube.com/watch?v=WVIxlhAMRo8&list=LL&index=1&pp=iAQBsAgC
 * Jagoinvestor Wealth Club Budget Sheet  [https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-](https://youtu.be/dQHyj5NOCYo?si=je9Lvr4KZiakDnh-)
