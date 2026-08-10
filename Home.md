@@ -1,5 +1,24 @@
 Welcome to the turbo-guide wiki!
 
+## Reading
+
+**masters**
+* WB Letters to Share holders
+* Come into my Trading Room – Dr Alexander
+* Trading Workbook
+* https://github.com/mskarthi95/NCFM-Module
+
+**Cert**
+* etw xls
+* ETW Qs
+* tvm pbm set dpp
+* Cfp formulas yt
+* YT CFP Case study (1) ,
+
+
+
+
+## links
 
 gs
 * g finance https://www.google.com/finance/?hl=en
@@ -116,7 +135,7 @@ inflation
 | 2026 (YTD Average) | 4.71% |
 
 
-## reading
+## notes
 **Sources reading**
 * **Prayer books** : Basics , 108m , Gita  
 * **The Hindu Newspaper** : Daily , Read headlines , id stories syllabus , Underline key pts , rvw yt analysis  
