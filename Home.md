@@ -1,36 +1,8 @@
 Welcome to the turbo-guide wiki!
 
-## links
 gs
 * g finance https://www.google.com/finance/?hl=en
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
-
-Radio
-* [Mausam](https://mausam.imd.gov.in)  
-* https://akashvani.gov.in/radio/live.php
-* https://newsonair.gov.in/
-* https://radiosindia.com/fmrainbowvijayawada.html
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
-* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-
-
-**press release**
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* Google Blogs : https://blog.google/intl/en-in/
-* READ THIS https://gemini.google/release-notes/
-
-**Newspaper**
-* https://www.nytimes.com/
-* https://www.andhrajyothy.com/
-* https://epaper.sakshi.com/
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.financialexpress.com/
-* https://www.thehindubusinessline.com/news/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://thebetterindia.com/
 
 **The Hindu np editorial**
 1. vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts ( HL or underline headlines , which page)
@@ -39,4 +11,31 @@ Radio
 1. ask ai key article the Hindu today upsc
 1. https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
+**press release**
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* Google Blogs : https://blog.google/intl/en-in/
+* READ THIS https://gemini.google/release-notes/
+
+
+
+**Newspaper**
+* https://www.andhrajyothy.com/
+* https://epaper.sakshi.com/
+* [The Indian Express](https://indianexpress.com/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+* https://www.financialexpress.com/
+* https://www.thehindubusinessline.com/news/
+* https://economictimes.indiatimes.com/?from=mdr
+* https://thebetterindia.com/
+* https://www.nytimes.com/
+
+Radio
+* [Mausam](https://mausam.imd.gov.in)  
+* https://akashvani.gov.in/radio/live.php
+* https://newsonair.gov.in/
+* https://radiosindia.com/fmrainbowvijayawada.html
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
+* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
 
