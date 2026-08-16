@@ -24,7 +24,13 @@
 * yt playlists : channels , lig 
 * **docs** : tech prd , help docs , api specs , whitepapers  
 * blogs : CTO amz blog ,  pfin SME blogs
-* [https://www.bisg.org/complete-bisac-subject-headings-list](https://www.bisg.org/complete-bisac-subject-headings-list)  
+* [https://www.bisg.org/complete-bisac-subject-headings-list](https://www.bisg.org/complete-bisac-subject-headings-list) 
+
+wr
+* 4% withdrawal → Portfolio = 25× annual expenses 
+* 3.5% withdrawal → Portfolio = 28.5× annual expenses 
+* 3% withdrawal → Portfolio = 33× annual expenses
+
 
 etw
 * guidelines
