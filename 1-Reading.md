@@ -1,17 +1,22 @@
 ## Reading
 
-**masters**
-* WB Letters to Share holders
-* Come into my Trading Room – Dr Alexander
-* Trading Workbook
-* https://github.com/mskarthi95/NCFM-Module
+etw
+* ETW Qs
+* mf
+* xls
+* fin notes - done
 
 **Cert**
-* etw xls
-* ETW Qs
 * tvm pbm set dpp
-* Cfp formulas yt
+* yt Cfp formulas
 * YT CFP Case study (1) ,
+* https://github.com/mskarthi95/NCFM-Module
+
+masters
+* WB Letters to Share holders
+* Come into my Trading Room – Dr Alexander - Done
+* Trading Workbook - done
+
 
 ## notes
 **Sources reading**
@@ -25,6 +30,7 @@
 * **docs** : tech prd , help docs , api specs , whitepapers  
 * blogs : CTO amz blog ,  pfin SME blogs
 * [https://www.bisg.org/complete-bisac-subject-headings-list](https://www.bisg.org/complete-bisac-subject-headings-list) 
+
 
 wr
 * 4% withdrawal → Portfolio = 25× annual expenses 
