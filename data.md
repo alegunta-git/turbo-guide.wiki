@@ -1,12 +1,3 @@
-Data
-* Economy : Inflation rate this month , Inflation Last 10 yrs trend
-* Market Information : gold price today , silver price today , us dollar , Brent Oil
-* Stocks : sensex today , sensex this week , m/e sensex change % , Check for +-3% dips , Dividend stock
-* MF : Large cap , Flexicap , multicap ,  Midcap , Smallcap
-* Bank Int Rates : Trend , Home loan  , car loan  , Personal Loan
-* Tax : Old Regime , New Regime , Income Tax calculator
-* Calculator : Stock Screener , SIP , EMI , PPF , RD FD , IFSC Code Search
-
 
 market data
 |             | Jan     | Feb     | Mar     | Apr     | May     | Jun     | Jul     | Aug     | Sep     | Oct     | Nov     | Dec    |
@@ -55,27 +46,4 @@ bse Sensex
 | 2026 | 85,220.60     | 77,763.91 (YTD) | -8.75%   |
 
 
-inflation
-| Year  | Inflation Rate |
-|---|---|
-| 2006 | 5.80% |
-| 2007 | 6.37% |
-| 2008 | 8.35% |
-| 2009 | 10.88% |
-| 2010 | 11.99% |
-| 2011 | 8.91% |
-| 2012 | 9.48% |
-| 2013 | 10.02% |
-| 2014 | 6.67% |
-| 2015 | 4.91% |
-| 2016 | 4.95% |
-| 2017 | 3.33% |
-| 2018 | 3.94% |
-| 2019 | 3.73% |
-| 2020 | 6.15% |
-| 2021 | 5.51% |
-| 2022 | 6.63% |
-| 2023 | 5.37% |
-| 2024 | 4.64% |
-| 2025 | 2.09% |
-| 2026 (YTD Average) | 4.71% |
+
