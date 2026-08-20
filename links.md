@@ -3,9 +3,13 @@ Radio
 * https://akashvani.gov.in/radio/live.php
 * https://newsonair.gov.in/
 * https://radiosindia.com/fmrainbowvijayawada.html
+
+apps
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha  
 * [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-
+* https://www.goodreads.com/
+* https://table-magic.guntrip.co.uk/#
+* https://onedrive.live.com/view.aspx?resid=5904275E260F976F!2444&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBbS1YRHlaZUp3Ulprd3gtaG1BWXhaeEVZRV8y&wd=target(Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F)&wdorigin=NavigationUrl
 
 
 **Newspaper**
