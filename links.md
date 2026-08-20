@@ -36,7 +36,7 @@ blogs
 * Google Blogs : https://blog.google/intl/en-in/
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * https://www.allthingsdistributed.com/articles.html
-* https://www.vajiraoiasacademy.com/old-ncert-books/
+
 
 Calc
 * add swp from ofc links
@@ -53,9 +53,10 @@ yt
 * How I Turned AI Into My Personal Assistant  https://youtu.be/ZtdLP71VjJY?si=sRipaU72ZSyl-Ajs
 * sinus https://www.youtube.com/watch?v=-ponSxh8g3k&list=WL&index=8&pp=iAQBsAgC
 
-
-
-
 qs
 * https://github.com/Devinterview-io/sql-interview-questions
+
+books
+* https://www.vajiraoiasacademy.com/old-ncert-books/
+* https://github.com/mskarthi95/NCFM-Module
 
