@@ -1,3 +1,7 @@
+ott
+* titan max
+* startup  https://www.youtube.com/watch?v=jPO5SUVYVkg&list=WL&index=2&pp=iAQBsAgC
+
 masters	
 * WB Letters to Share holders	WIP
 * Come into my Trading Room – Dr Alexander , y
