@@ -1,5 +1,9 @@
 Welcome to the turbo-guide wiki!
 
+CL
+* diary , daily exp , BLSD , walk 
+* w/e exp xls , trackers , log files , rvw okr , reading list , 
+
 Data
 * Economy : Inflation rate this month , Inflation Last 10 yrs trend
 * Market Information : gold price today , silver price today , us dollar , Brent Oil
