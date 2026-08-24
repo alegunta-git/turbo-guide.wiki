@@ -20,7 +20,7 @@ H
 * cb doc vst(ortho)
 
 F 
-* id key mf investment read t3 
+* mf investment id t3 funds
 * h ins online
 * update exp 1y data , fixed var expenses
-
+* scholarship
