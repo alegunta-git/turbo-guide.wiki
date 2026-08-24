@@ -1,12 +1,11 @@
 ## future log
-* chk wealth insight due 8 31
-* st 
 * 8 28 rakhi , leave , c jym 
 * 8 30 vst mutt
 * sep 1st cb tvl 
 * sep wk2 cooking 
 * sep wk3 tvl h mh 
 * oct wk2 tvl v
+* st 
 
 
 ## Errands
