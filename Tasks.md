@@ -1,8 +1,20 @@
-Errands
+## future log
+* chk wealth insight due 8 31
+* st 
+* 8 28 rakhi , leave , c jym 
+* 8 30 vst mutt
+* sep 1st cb tvl 
+* sep wk2 cooking 
+* sep wk3 tvl h mh 
+* oct wk2 tvl v
+
+
+## Errands
 * get photos
-* jnym
-* br2 org files , org books 
 * b jandhyam
+* br2 org files , org books 
+* org sajje files
+* 
 
 H 
 * cb doc vst(ortho)
@@ -12,7 +24,3 @@ F
 * h ins online
 * update exp 1y data , fixed var expenses
 
-Tvl 
-* cb sep wk1 
-* s sep wk2 
-* oct wk2 
