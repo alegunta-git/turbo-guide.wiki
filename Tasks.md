@@ -16,10 +16,10 @@
 * org sajje files
 * 
 
-H 
+## H
 * cb doc vst(ortho)
 
-F 
+## fin
 * mf investment id t3 funds
 * h ins online
 * update exp 1y data , fixed var expenses
