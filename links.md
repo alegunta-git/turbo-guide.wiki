@@ -4,9 +4,11 @@ Radio
 * https://newsonair.gov.in/
 * https://radiosindia.com/fmrainbowvijayawada.html
 
-apps
+cal
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha  
 * [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
+
+apps
 * https://www.goodreads.com/
 * https://table-magic.guntrip.co.uk/#
 * https://onedrive.live.com/view.aspx?resid=5904275E260F976F!2444&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBbS1YRHlaZUp3Ulprd3gtaG1BWXhaeEVZRV8y&wd=target(Laxmikanth.one%7Cdcef7156-2405-4084-8729-6f0a20a2faa6%2FLaxmikanth%20Syllabus%7C8583b152-2ead-4ac5-a77e-b18aa4d9b08c%2F)&wdorigin=NavigationUrl
@@ -41,16 +43,6 @@ blogs
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * https://www.allthingsdistributed.com/articles.html
 
-
-Calc
-* add swp from ofc links
-* https://www.jagoinvestor.com/calculators
-* https://www.advisorkhoj.com/mutual-funds-research/mutual-fund-swp-investment-calculator
-* https://www.hdfcfund.com/calculators
-* https://www.sbisecurities.in/calculators/step-up-sip-calculator
-* https://www.calculatorsoup.com/calculators/math/basic.php
-* hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
-* https://www.etmoney.com/tools-and-calculators/fire-calculator
 
 yt
 * learn google https://www.youtube.com/watch?v=zNLBbQ7IFJ4&list=WL&index=7&t=5s&pp=iAQBsAgC
