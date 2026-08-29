@@ -1,3 +1,9 @@
+mf
+* https://www.hdfcsec.com/
+* https://newmycams.camsonline.com/myCAMSUserGuide
+* https://www.camsonline.com/Investors
+
+
 Calc
 * add swp from ofc links
 * https://www.jagoinvestor.com/calculators
@@ -12,7 +18,5 @@ Calc
 fin
 * https://www.smallcase.com/collections/best-mutual-fund-for-lumpsum-investment/
 * https://ckredencewealth.com/our-resources/how-to-invest-1-crore-india
-
-others
 * https://citizenmatters.in/
 * https://blog.google/products-and-platforms/products/search/back-to-school-study-tools/?utm_source=kw-newsletter&utm_medium=email&utm_campaign=08212026&utm_content=cta
