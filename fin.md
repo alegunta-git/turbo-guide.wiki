@@ -1,2 +1,27 @@
+data
 * https://groww.in/mutual-funds/category/best-large-and-midcap-mutual-funds
+* https://www.smallcase.com/collections/best-mutual-fund-for-lumpsum-investment/
+* https://ckredencewealth.com/our-resources/how-to-invest-1-crore-india
+* https://groww.in/mutual-funds/icici-prudential-aggressive-hybrid-fund-direct-growth
+
+
+mf
+* https://www.hdfcsec.com/
+* https://newmycams.camsonline.com/myCAMSUserGuide
+* https://www.camsonline.com/Investors
+
+Calc
+* add swp from ofc links
+* https://www.jagoinvestor.com/calculators
+* https://www.advisorkhoj.com/mutual-funds-research/mutual-fund-swp-investment-calculator
+* https://www.hdfcfund.com/calculators
+* https://www.sbisecurities.in/calculators/step-up-sip-calculator
+* https://www.calculatorsoup.com/calculators/math/basic.php
+* hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
+* https://www.etmoney.com/tools-and-calculators/fire-calculator
+
+reading
 * https://www.hdfcfund.com/learn/deep-dives/weekend-bytes/4am-portfolio-check-when-investing-turns-anxiety?utm_source=Netcore&utm_campaign=Weekend+Bytes+290826&utm_medium=Email
+* https://www-financialexpress-com.cdn.ampproject.org/v/s/www.financialexpress.com/money/rs-2500-to-rs-70000-sip-10-lessons-from-a-pune-mans-rs-1-crore-portfolio-4327784/lite/?amp_js_v=0.1&amp_gsa=1#webview=1
+
+
