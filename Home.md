@@ -1,6 +1,7 @@
 Welcome to the turbo-guide wiki!
 
 books
+* https://www.goodreads.com/
 * https://www.vajiraoiasacademy.com/old-ncert-books/
 * https://github.com/mskarthi95/NCFM-Module
 
