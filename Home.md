@@ -3,6 +3,7 @@ Welcome to the turbo-guide wiki!
 ## Tasks
 * Scrub my pfin task list
 * Scrub cb fin task list
+* cams kyc , em
 * mf ahf
 * H ins 
 * update exp 1y data : fixed exp , var expenses
