@@ -1,25 +1,15 @@
 Welcome to the turbo-guide wiki!
 
 ## Tasks
-fin
-* Cams kyc Inv agg hf icici 
-* H ins 
-* update exp 1y data : fixed exp , var expenses
 * Scrub my pfin task list
 * Scrub cb fin task list
-
-Bujo
-* Clean table
-* Clean bag 
+* mf ahf
+* H ins 
+* update exp 1y data : fixed exp , var expenses
 * Sep bill pmt
-* st doc vst 
-* sep 1st cb tvl
 * sep wk2 cooking
 * sep wk3 tvl h mh
 * oct wk2 tvl v
-
-H
-* cb doc ortho 
 * cb sn
 * q3 st , doc 
 
