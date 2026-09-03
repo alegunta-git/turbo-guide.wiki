@@ -13,6 +13,7 @@ tvm
 ## Objectives 
 * ai tools ovw - Done
 * tutortube tools yt pl - done
+* kindle lonely planet browsing - done
 * pmo trg 
 * pm rvsn
 * agile and jira 
