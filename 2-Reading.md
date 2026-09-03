@@ -21,12 +21,29 @@ tvm
 * blogs : CTO amz blog ,  pfin SME blogs
 * **docs** : tech prd , help docs , api specs , whitepapers  
 
-## Objectives 
-* ai tools ovw - Done
-* tutortube tools yt pl - done
+**Objectives**
+lig
+* top 30 mobile apps
+* in tourist 180 places 
+* yt cooking basics
 * kindle lonely planet browsing - done
+
+pfin
+* Dr alexander - done
+* p fin in - done
+* p fin usa - done
+* etw qs - done 
+* etw xls - revise 
+sdlc
+* yt bsa sme pl - done
+* isqa ai - done
+* yt ui sme - done
 * pmo trg 
 * pm rvsn
 * agile and jira 
-* etw qs - done 
-* etw xls - revise 
+misc
+* mgmt - done
+* writers - done
+* ai tools ovw - Done
+* tutortube tools yt pl - done
+
