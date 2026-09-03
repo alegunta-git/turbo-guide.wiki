@@ -1,14 +1,8 @@
 Tasks
-* Scrub my pfin task list
-* Scrub cb fin task list
 * oct wk2 tvl v
 * mh trip 
 * img w
 
-
-H
-* cb sn
-* q3 st , doc 
 
 Fin
 * update exp 1y data : fixed exp , var expenses
@@ -23,6 +17,11 @@ Home
 * Br2 files cb 
 * sb br2 books , files
 * Scrub fin papers
+
+
+H
+* cb sn
+* q3 st , doc 
 
 Ideas
 * Etw img for stocks analyze w gemini
