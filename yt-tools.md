@@ -1,4 +1,5 @@
 * 2 Minute Tip: Cool Things the Omnibox in Chrome Can Do https://youtu.be/H2ekWERKHNQ?si=PSrRjSh17TtZQ5Wg
+* android 101 https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw
 * learn google https://www.youtube.com/watch?v=zNLBbQ7IFJ4&list=WL&index=7&t=5s&pp=iAQBsAgC
 * [Firefox: Browsing with Firefox - YouTube](https://www.youtube.com/watch?v=cC5uQR55rZs&list=LL&index=2) 
 * Google Maps - Complete Tutorial for Beginners 2025 (for desktop) https://youtube.com/watch?v=02m6FLqfxd4&si=MTGkaVvezghWyl12
