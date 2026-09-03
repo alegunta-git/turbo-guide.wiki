@@ -28,7 +28,9 @@ reading
 * Every Formula on the CFP Exam Sheet, Explained https://youtu.be/u8RjDMHdyJs?si=fgtXKmqcrbGxqQQ9
 * 🔥🔥 1 Crore in 10 years - 3 SIP Options https://youtube.com/shorts/zjYBNTqnmtY?si=T9-pTKg4vlH-wj8C
 * How I Turned ₹30k/Month SIP into ₹1 Crore 😱🔥 #investing #wealthcreation ... https://youtube.com/shorts/KNHTzLh5IeI?si=H_iIouPPmFrkSEFf
-* Perplexity Finance AI + GPT-5: The Future of Stock Trading? (Full Guide ... https://youtu.be/o2om2QYrbAU?si=O4HdYTDGUzhQKk-L
-
+* Perplexity Finance AI + GPT-5: The Future of Stock Trading? (Full Guide ... https://youtu.be/o2om2QYrbAU?si=O4H* dYTDGUzhQKk-L
+* The Forever Financial Plan https://youtu.be/Dn5tpWXLp-w?si=Ai9a6_4IlTo0j5jz
+* Clone top investors stock pf https://youtu.be/1iOc6i_EW8s?si=vJ3gW8gqGxKt0RDe
+* [How to do eKYC on CAMS Online - YouTube](https://www.youtube.com/watch?v=jtzW8FaJZBM&list=PLXiRhnFRB8pY&index=5)
 
 
