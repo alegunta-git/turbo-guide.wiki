@@ -62,17 +62,10 @@ Track only 5 numbers not 50
 * total investment per month
 
 
-**Sources reading**
-* **Prayer books** : Basics , 108m , Gita  
-* **Press Release** : Daily , Skim PRs (Schemes) , PIB AMZ
-* **The Hindu Newspaper** : Daily , Read headlines , id stories , Underline key pts , rvw yt analysis  
-* **Magazines** : w/e , Eenadu , TH Sunday stories , ETW Key items , Data a/s with ai  
-* Books : r18 , upsc , cse , pfin , sh , tools
-* Kindle Books
-* yt playlists : channels , lig 
-* blogs : CTO amz blog ,  pfin SME blogs
-* **docs** : tech prd , help docs , api specs , whitepapers  
-
+1cr in 10yrs @torahulj
+20000 sip , 10% top up , 20% return , small cap mid cap micro cap
+27000 sip , 10% top up , 15% return , flexi cap , large cap 
+31000 sip , 10% top up , 12% return , index mf 
 
 wr
 * 4% withdrawal → Portfolio = 25× annual expenses 
