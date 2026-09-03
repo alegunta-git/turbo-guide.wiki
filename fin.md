@@ -24,4 +24,11 @@ reading
 * https://www.hdfcfund.com/learn/deep-dives/weekend-bytes/4am-portfolio-check-when-investing-turns-anxiety?utm_source=Netcore&utm_campaign=Weekend+Bytes+290826&utm_medium=Email
 * https://www-financialexpress-com.cdn.ampproject.org/v/s/www.financialexpress.com/money/rs-2500-to-rs-70000-sip-10-lessons-from-a-pune-mans-rs-1-crore-portfolio-4327784/lite/?amp_js_v=0.1&amp_gsa=1#webview=1
 
+## yt
+* Every Formula on the CFP Exam Sheet, Explained https://youtu.be/u8RjDMHdyJs?si=fgtXKmqcrbGxqQQ9
+* 🔥🔥 1 Crore in 10 years - 3 SIP Options https://youtube.com/shorts/zjYBNTqnmtY?si=T9-pTKg4vlH-wj8C
+* How I Turned ₹30k/Month SIP into ₹1 Crore 😱🔥 #investing #wealthcreation ... https://youtube.com/shorts/KNHTzLh5IeI?si=H_iIouPPmFrkSEFf
+* Perplexity Finance AI + GPT-5: The Future of Stock Trading? (Full Guide ... https://youtu.be/o2om2QYrbAU?si=O4HdYTDGUzhQKk-L
+
+
 
