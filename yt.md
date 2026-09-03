@@ -1,15 +1,12 @@
 ## gtd
 * Organize Your ENTIRE Digital Life in Seconds (The PARA Method) https://youtu.be/T6Mfl1OywM8?t=622&si=uZiIU2P846KKn7V-
 
+## tools
+* Stop Watching Videos! Use Gemini Notebook to Learn Fast https://youtu.be/nTK8OUIq7HA?si=UuR1hp1VEFE96sN-
+* How to use Zerodha's Kite web trading platform: Complete tutorial https://youtu.be/G6saugMSM1Q?si=K2LHyBN2QkfpfKLb
+* Gemini Masterclass: Everything You Need to Know https://youtu.be/0EdQ-H0XkIY?si=M-gnLwF5XFMxEWYA
+* This 2 Minute Spread Will Organize Your Entire Life. https://youtu.be/nrjjvY7oItI?si=gGVtcHj5Nopex5pv
+* There are 5 types of Docs. Which are you?  https://youtu.be/hEAj0fEhZlg?si=mtZ0-CqGqFc5273s
 
-## travel 
-* TAJ MAHAL Complete Historical Tour Guide | Taj Mahal Agra Uttar Pradesh ...https://youtu.be/fEjgXLZULkM?si=dM0ky9LlfjlNMeE5
-* Bangalore in British India బెంగళూరు పట్టణ విచిత్ర కథ https://youtu.be/2ZD8W-w3wsY?si=-Yb7m-edNr7ETbIz
-
-## cooking
-* ID Fresh Coconut Chutney #shorts #readytoeat #food https://youtube.com/shorts/A_QIPnmoNHc?si=0EI0YCFsg52WHytO
-* Coconut Chutney Recipe 🥥 | 5-Min South Indian Chutney for Dosa & Idli | ...https://youtube.com/shorts/hf4vNexVkQs?si=rOKORrQajgmloXdr
-* Udupi Style Coconut Chutney | Hotel Style Idli Chutney | Perfect Side Di..https://youtube.com/shorts/4iICxSogRHI?si=lwomYKvWHg2zOj-h
-* MH_Foodie_Traveller https://youtube.com/@mh_foodie_traveller?si=xKJrFsokC1xomVtG
 
 
