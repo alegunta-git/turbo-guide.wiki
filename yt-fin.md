@@ -33,6 +33,26 @@ reading
 * Clone top investors stock pf https://youtu.be/1iOc6i_EW8s?si=vJ3gW8gqGxKt0RDe
 * [How to do eKYC on CAMS Online - YouTube](https://www.youtube.com/watch?v=jtzW8FaJZBM&list=PLXiRhnFRB8pY&index=5)
 
+## Health Insurance
+* Hdfc Buy life insurance [https://youtu.be/8YOJ4ItWp48?si=zqAFze7iSEnJE0So](https://youtu.be/8YOJ4ItWp48?si=zqAFze7iSEnJE0So)  
+* [HDFC ERGO Health Insurance Kaise Kharide Online? | Step by Step Guide in Hindi (2025) \- YouTube](https://www.youtube.com/watch?v=3o2nnGBhDUM&list=WL&index=10&t=3s)   
+* [Retirement Mistake 90% of Indian Investors Don't Realise Until It's Too Late. 2 Cr Retirement Plans \- YouTube](https://www.youtube.com/watch?v=iZIdWRIE7gM&list=WL&index=7&t=18s)   
+* [top 3 h ins plan](https://www.youtube.com/watch?v=vC6W5jqa7HQ&list=LL&index=1&pp=iAQBsAgC)
+
+
+
+## Banks
+* [sbi retail](https://retail.onlinesbi.sbi/npersonal/rinb_videos.html)  
+* [sb ac](https://www.youtube.com/watch?v=wpwwvk8tq9c&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=16&pp=gAQBiAQB)  
+* [fin web series](https://www.youtube.com/watch?v=50oe-lAiIZo&list=LL&index=4&pp=iAQBsAgC)  
+* State Bank of India home page [https://youtube.com/@theofficialsbi?si=fr8grR2lac44CB56](https://youtube.com/@theofficialsbi?si=fr8grR2lac44CB56)  
+* Sbi retail banking how to [https://retail.sbi.bank.in/npersonal/rinb\_videos.html](https://retail.sbi.bank.in/npersonal/rinb_videos.html)  
+* Ac opening [https://youtu.be/64hv0xLdiPs?si=vQ36Id82vRSTNC-G](https://youtu.be/64hv0xLdiPs?si=vQ36Id82vRSTNC-G)
+
+## MF
+* How to use HDFC MFOnline : [https://youtu.be/5ZxbJ38SHe0?si=Mmm3U4tX9U\_EBeZp](https://youtu.be/5ZxbJ38SHe0?si=Mmm3U4tX9U_EBeZp)  
+* SIP Series – Investor Awareness Initiative : [https://youtube.com/playlist?list=PL24irhV4I\_tdsLHFGmDOjavTVokVlxl4U\&si=9wiaZ93g33Re2SnW](https://youtube.com/playlist?list=PL24irhV4I_tdsLHFGmDOjavTVokVlxl4U&si=9wiaZ93g33Re2SnW)  
+* Sip Beginners : [https://youtube.com/playlist?list=PLpRxxGjml2K9EZMDy4knFc8jBahVD3G4F\&si=rBjy-Xx546NhjR76](https://youtube.com/playlist?list=PLpRxxGjml2K9EZMDy4knFc8jBahVD3G4F&si=rBjy-Xx546NhjR76)
 
 ## Stocks
 * [sec howto](https://www.youtube.com/watch?v=MMtd5BXcNnM&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)  
@@ -40,4 +60,7 @@ reading
 * [screener analysis](https://www.youtube.com/watch?v=cB331gXc310&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=1&pp=gAQBiAQB)  
 * [ultimate stock market course](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)  
 * [dividend stock](https://www.youtube.com/watch?v=KKtyQlRXoDQ&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=9&pp=gAQBiAQB)
+* [sbi secruirites app](https://youtube.com/playlist?list=PLqQQNuHyGNKwDZHq-f8o2Q3_gyJIjwcBk&si=PCeFpE3cikMtJ84Y)  
+* Invest Track : [https://youtu.be/talrsy-3NZs?si=h-XaD2vWxATxROhB](https://youtu.be/talrsy-3NZs?si=h-XaD2vWxATxROhB)
+
 
