@@ -63,4 +63,32 @@ reading
 * [sbi secruirites app](https://youtube.com/playlist?list=PLqQQNuHyGNKwDZHq-f8o2Q3_gyJIjwcBk&si=PCeFpE3cikMtJ84Y)  
 * Invest Track : [https://youtu.be/talrsy-3NZs?si=h-XaD2vWxATxROhB](https://youtu.be/talrsy-3NZs?si=h-XaD2vWxATxROhB)
 
+## Tax
+## yt tax
+
+* ## [బిజినెస్ ముచ్చట్లు 26-MARCH-2025 EX: RAJENDRAPRASAD REASEARCH ANALIST MOD: M BALA MURALI KRISHNA \- YouTube](https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEYb4RJA6d3mLT4bEepWZXS0&index=4) 
+
+* [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)  
+* [Home | Income Tax Department](https://www.incometax.gov.in/iec/foportal/)   
+* [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)  
+* [verify etax](https://cleartax.in/s/income-tax-e-verification-evc)  
+* [https://cleartax.in/filing/2024/0/I04jJuQ2s0CXEd4uuzjVPQ/upload-documents](https://cleartax.in/filing/2024/0/I04jJuQ2s0CXEd4uuzjVPQ/upload-documents)  
+* [Tax payment over the Counter User Manual | Income Tax Department](https://www.incometax.gov.in/iec/foportal/tax-payment-over-the-counter)   
+* [Identification and Generation of Applicable ITR User Manual | Income Tax Department](https://www.incometax.gov.in/iec/foportal/help/identification-and-generation-of-applicable-itr-individual)   
+* [How Rare Is Your Salary in India? Percentile Table Rs 3L–Rs 1Cr (2026) | ITR Stats](https://itrstats.in/blog/how-rare-is-salary-india/#the-top-1-percent)   
+* [10 Tax-Free Income Sources in India for AY 2026-27: Complete Guide to Exempt Income Under the Income Tax Act \- Ex-Servicemen Info Club](https://esminfoclub.com/10-tax-free-income-sources-in-india-for-ay-2026-27-complete-guide-to-exempt-income-under-the-income-tax-act/) 
+
+
+File it returns
+
+* [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 \- YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)  
+* [Income tax paid but still showing amount payable in ITR | Tax Payment challan download online \- YouTube](https://www.youtube.com/watch?v=kCNfoyQQMDc&list=WL&index=7)   
+* [ITR 2 online filing AY 2025-26 for Salary and Capital gain or loss on Share/Stock/Mutual Fund \- YouTube](https://www.youtube.com/watch?v=2Furq5xWsVY&list=WL&index=8)   
+* [ITR-2 User Manual | Income Tax Department](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online/itr-2-UM)   
+* [ITR2 online filing mutual funds AY 25-26| Debt and Equity mutual funds| itr2 capital gain/loss | \- YouTube](https://www.youtube.com/watch?v=PfSQs7-hGu0&list=LL&index=2)   
+* [how to file it returns online \- Google Search](https://www.google.com/search?q=how+to+file+it+returns+online&oq=&gs_lcrp=EgZjaHJvbWUqCQgAECMYJxjqAjIJCAAQIxgnGOoCMhEIARAAGAMYQhiPARi0AhjqAjIRCAIQABgDGEIYjwEYtAIY6gIyEQgDEAAYAxhCGI8BGLQCGOoCMhEIBBAAGAMYQhiPARi0AhjqAjIRCAUQABgDGEIYjwEYtAIY6gIyEQgGEAAYAxhCGI8BGLQCGOoC0gEJNDk5MGowajE1qAIHsAIB8QXS0RgRptTwcvEF0tEYEabU8HLxBdLRGBGm1PBy8QXS0RgRptTwcg&sourceid=chrome&ie=UTF-8)   
+* [How to File ITR Online FY 2025-26 (AY 2026-27) \- 7 Simple Steps](https://cleartax.in/s/how-to-efile-itr)   
+* [ITR Filing 2024: How to obtain the acknowledgement number after filing ITR? A step-by-step guide | Mint](https://www.livemint.com/money/personal-finance/itr-filing-2024-how-to-obtain-the-acknowledgement-number-after-filing-itr-a-step-by-step-guide-income-tax-11721662868069.html)   
+* [ITR Filing Online AY 2026-27 | ITR-1 filing AY 2026-27 | AY 2026-27 ITR Filing शुरू खुद Return भरें \- YouTube](https://www.youtube.com/watch?v=DpsO5rZ0k6M&list=WL&index=4)   
+* [143(2) Scrutiny Notice Received: What is it and How to Respond Online?](https://www.caclubindia.com/articles/1432-scrutiny-notice-received-what-is-it-and-how-to-respond-online-55809.asp) 
 
