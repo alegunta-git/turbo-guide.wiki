@@ -34,3 +34,10 @@ reading
 * [How to do eKYC on CAMS Online - YouTube](https://www.youtube.com/watch?v=jtzW8FaJZBM&list=PLXiRhnFRB8pY&index=5)
 
 
+## Stocks
+* [sec howto](https://www.youtube.com/watch?v=MMtd5BXcNnM&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=5&pp=gAQBiAQB)  
+* [barchart](https://www.youtube.com/watch?v=w3MGd4bOVws&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=20&pp=gAQBiAQB)  
+* [screener analysis](https://www.youtube.com/watch?v=cB331gXc310&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=1&pp=gAQBiAQB)  
+* [ultimate stock market course](https://www.youtube.com/watch?v=Y3kzzE9Elns&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=2&pp=gAQBiAQB)  
+* [dividend stock](https://www.youtube.com/watch?v=KKtyQlRXoDQ&list=PLmMyXRtEtJEZQgDhfwzneVk0C8deVJHCA&index=9&pp=gAQBiAQB)
+
