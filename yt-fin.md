@@ -66,8 +66,7 @@ reading
 ## Tax
 ## yt tax
 
-* ## [బిజినెస్ ముచ్చట్లు 26-MARCH-2025 EX: RAJENDRAPRASAD REASEARCH ANALIST MOD: M BALA MURALI KRISHNA \- YouTube](https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEYb4RJA6d3mLT4bEepWZXS0&index=4) 
-
+* [బిజినెస్ ముచ్చట్లు 26-MARCH-2025 EX: RAJENDRAPRASAD REASEARCH ANALIST MOD: M BALA MURALI KRISHNA \- YouTube](https://www.youtube.com/watch?v=cD97muegfgI&list=PLmMyXRtEtJEYb4RJA6d3mLT4bEepWZXS0&index=4) 
 * [Income Tax Portal, Government of India Login Page](https://eportal.incometax.gov.in/iec/foservices/#/login)  
 * [Home | Income Tax Department](https://www.incometax.gov.in/iec/foportal/)   
 * [Form26AS](https://cleartax.in/s/view-form-26as-tax-credit-statement)  
@@ -80,7 +79,6 @@ reading
 
 
 File it returns
-
 * [How to file ITR online? | ITR Filing tutorial for salaried employees AY 2024-25 \- YouTube](https://www.youtube.com/watch?v=ShWu6vniMgQ&t=1s)  
 * [Income tax paid but still showing amount payable in ITR | Tax Payment challan download online \- YouTube](https://www.youtube.com/watch?v=kCNfoyQQMDc&list=WL&index=7)   
 * [ITR 2 online filing AY 2025-26 for Salary and Capital gain or loss on Share/Stock/Mutual Fund \- YouTube](https://www.youtube.com/watch?v=2Furq5xWsVY&list=WL&index=8)   
