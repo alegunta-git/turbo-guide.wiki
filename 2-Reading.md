@@ -9,6 +9,59 @@ tvm
 * tvm pbm set dpp
 * YT CFP Case study (1)
 
+## Wishlist
+* Gita  
+* 1000 names meaning  
+* Prayer meanings  
+* JIRA  
+* Planview  
+* Agile CSM  
+* Agile CSPO  
+* AWS  
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/  
+  
+
+
+## LIG
+
+**Driving**
+
+* 2w and car riding  
+* Maintenance issues , DL test
+
+**Cooking**
+
+* Utensils  
+* Dishes , names , g lens usage  
+* Kitchen Organization   
+* Blogs top 10 daily items   
+* YT Sme blogs
+
+**Mobile apps**
+
+* Review android top 200 apps  
+* Top 30 mobile apps
+
+**Map reading**
+
+* Bglr city map  
+* Bglr Metro map   
+* In Map 8 pages  
+* Review 200 places pop size  
+* In tourist 180 places list   
+* YT playlist TBD
+
+**Travel lonely planet**
+
+* India OH  
+* NA Canada ,Mexico , usa  
+* APAC China,Japan, Indonesia,Hongkong,Singapore  
+* ME Turkey,UAE,Saudi Arabia , UK ,Germany, France,Spain,Italy  
+* EU Switz,Nethl,Hungary , Austria , Ukraine,Poland,Czech,Greece
+
+
+
+
 ## Notes
 
 **Sources reading**
