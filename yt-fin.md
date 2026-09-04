@@ -218,3 +218,64 @@ links
 * [https://www.livemint.com/money/personal-finance/how-much-salary-makes-you-rich-in-india-s-tier-2-cities-bengaluru-based-ceo-vishwas-mudagal-breaks-it-down-watch-11778906911971.html](https://www.livemint.com/money/personal-finance/how-much-salary-makes-you-rich-in-india-s-tier-2-cities-bengaluru-based-ceo-vishwas-mudagal-breaks-it-down-watch-11778906911971.html)  
 * [How to Create a Rental Agreement Online in Karnataka](https://youtu.be/F6bx1F2ON5k?si=NT4lXI0AJ0ZJSyUQ)   
 * [₹1 crore goal](https://youtu.be/EITlYe4NMTE?si=IGUMO64hbqoqy3dT):
+
+## kapil jain
+How to Invest a Retirement corpus of 1 Crore for a Monthly Income in Ind...
+
+[https://youtu.be/NwxeR\_D2onA?si=n0KL7Hb1sE2J8-RN](https://youtu.be/NwxeR_D2onA?si=n0KL7Hb1sE2J8-RN)
+
+How To Make ₹0 to ₹1 Crore: Practical Mutual Fund Strategy for Beginners...
+
+[https://youtu.be/eeGpqhHNQic?si=pO6HvJRcrcZRz4YC](https://youtu.be/eeGpqhHNQic?si=pO6HvJRcrcZRz4YC)
+
+How to invest a Retirement Corpus of ₹2 Crore for Monthly Income in Indi...
+
+[https://youtu.be/R2IvXkfDl28?si=R9GGtqCs0FG5UNvu](https://youtu.be/R2IvXkfDl28?si=R9GGtqCs0FG5UNvu)
+
+🔥🔥 1 Crore in 10 years \- 3 SIP Options
+
+[https://youtu.be/zjYBNTqnmtY?si=8B\_Io9J6oCw\_3hpx](https://youtu.be/zjYBNTqnmtY?si=8B_Io9J6oCw_3hpx)
+
+Retirement Planning With Free SWP Calculator For Everyone\! | Kirttan Shah
+
+[https://youtu.be/f\_0aXuvCcL8?si=jLWaFophDFtOglz-](https://youtu.be/f_0aXuvCcL8?si=jLWaFophDFtOglz-)
+
+Complete Retirement Planning For Everyone | Kirttan Shah
+
+[https://youtu.be/ZnPV8V59in8?si=hZy-UGpk7agu78wF](https://youtu.be/ZnPV8V59in8?si=hZy-UGpk7agu78wF)
+
+The Enrichwise wealth creation framework | Kapil Jain | Enrichwise
+
+[https://youtu.be/kBhtp26SjOk?si=CrJACFAgpUHrGZ2F](https://youtu.be/kBhtp26SjOk?si=CrJACFAgpUHrGZ2F)
+
+Don't Buy Health Insurance \- Before watching this | Kapil Jain | Enrichwise
+
+[https://youtu.be/C8WaTwrFErc?si=NKuqf0gvYPJC0ow6](https://youtu.be/C8WaTwrFErc?si=NKuqf0gvYPJC0ow6)
+
+"5Cr+" Investment Portfolio \- AVOID these "Common Mistakes" | Kapil Jain...
+
+[https://youtu.be/c\_y1CGqye\_M?si=wpC-83A2oxFTyk5A](https://youtu.be/c_y1CGqye_M?si=wpC-83A2oxFTyk5A)
+
+How Much Should You Invest Every Month to Retire in 20 Years?
+
+[https://youtu.be/YafBwahDZuM?si=dnS\_ecwjZ1wZJ0-c](https://youtu.be/YafBwahDZuM?si=dnS_ecwjZ1wZJ0-c)
+
+Your Returns Don't Matter\! (As Much)
+
+[https://youtu.be/IDBLZ0vX9zo?si=F3wsAcsOVt2DKB5P](https://youtu.be/IDBLZ0vX9zo?si=F3wsAcsOVt2DKB5P)
+
+1 Crore \- Is not the Finish line | Kapil Jain | Enrichwise
+
+[https://youtu.be/CmQ0hmfuQyI?si=3vOsSmHUlZ1bprvB](https://youtu.be/CmQ0hmfuQyI?si=3vOsSmHUlZ1bprvB)
+
+"SWP 3L per month" : What is the Number and How to do? | Kapil Jain | En...
+
+[https://youtu.be/zGfd3MsxOEo?si=OIxT5EFH5YNZ44n4](https://youtu.be/zGfd3MsxOEo?si=OIxT5EFH5YNZ44n4)
+
+Retiring With ₹3 Crore in PF? What Should You Do? | Kapil Jain | Enrichwise
+
+[https://youtu.be/EFzY\_h52dUI?si=dr3P1LsG0au7YwTL](https://youtu.be/EFzY_h52dUI?si=dr3P1LsG0au7YwTL)
+
+How to Invest ₹1 Crore for Passive Income\! 💰| Subscribe @sanjay\_kathuria...
+
+[https://youtu.be/nM7lRVHltdI?si=dZETXYjk\_sOISC11](https://youtu.be/nM7lRVHltdI?si=dZETXYjk_sOISC11)
