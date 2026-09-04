@@ -29,8 +29,7 @@ Edu
 
 
 **Reading Topics**
-
-* https://www.bisg.org/complete-bisac-subject-headings-list\](https://www.bisg.org/complete-bisac-subject-headings-list
+* https://www.bisg.org/complete-bisac-subject-headings-list
 
 **pyq**
 
