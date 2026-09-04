@@ -26,6 +26,12 @@ If I don't know one of the attendees, my assistant may add a few notes about tha
 
 Take notes to help you shift contexts later. As I mentioned , I always try to add background infor-mation to a new calendar entry. If it's a business meeting, my as-sistant or I will add notes to the appointment entry about whom I'm meeting with, what the meeting's goals are, the location's ad-dress and driving directions to it (if it's off-site), and so on. That way, I've got some background information to help me transition into the business meeting's context. I don't have to waste my time or anyone else's trying to recall basic stuff from long-term memory, like what the meeting is about. The information I need to transition into the meeting without feeling disoriented is right in front of me. And it's searchable too, so I can find it again later, if needed.
 
+**First 100 orders**
+Reaching 100 orders means you’ve proven yourself. Scaling to 1,000 orders means you’ve built a system. Scaling beyond 10,000 orders means you’ve built a brand.
+
+Here’s what happens when someone buys from your Shopify site: Order Placed → Customer pays (prepaid or COD). Notification → You receive email/app ping. Shiprocket Sync → Courier auto-assigned (Bluedart, Delhivery, XpressBees, etc.). Label Generated → Print invoice + label. Packing → Box the product, stick label, slip invoice inside. Pickup → Courier picks up same/next day. Tracking → Customer gets SMS/email/WhatsApp link.
+
+Act as a world-class consumer goods strategist and market analyst. Identify gaps and unmet opportunities in the e-commerce brand world. Look at categories such as beauty, wellness, fitness, home, food & beverage, lifestyle, and intimate wellness. For each category, list: Consumer pain points Existing solutions and where they fail White-space opportunities Potential TAM (total addressable market)” Don’t stop at the first response. Push it further: “Make it India-specific.” “Focus on products under ₹500 MRP.” “Which categories have repeat purchase potential?”.
 
 
 
