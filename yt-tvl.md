@@ -9,6 +9,8 @@ Bangalore
 * [https://www.newindianexpress.com/cities/bengaluru/2025/Nov/22/caught-in-a-cultural-web-website-on-malleswaram-set-for-launch\#webview=1](https://www.newindianexpress.com/cities/bengaluru/2025/Nov/22/caught-in-a-cultural-web-website-on-malleswaram-set-for-launch#webview=1)  
 * Landmarks in Basavanagudi : [https://youtu.be/B1oqWZMttGc?si=VSHXTwSTpM0IFzH](https://youtu.be/B1oqWZMttGc?si=VSHXTwSTpM0IFzH)  
 * MUST VISIT PLACES in Bangalore\!⭐️ |Sarees, Cubbon Park,  [https://youtu.be/6JT1yrATwtA?si=cAqLOMW94-l6FvAe](https://youtu.be/6JT1yrATwtA?si=cAqLOMW94-l6FvAe)
+* Reality of life in Bangalore 🙂 https://youtu.be/QkXWo8dk7Ps?si=dNMKYt4Sqz2XQIhq
+
 
 learn Kannada
 * 1 min kannada [https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H\&si=U5OBTt2rabp4rpBP](https://youtube.com/playlist?list=PLlLGXHUQIqhYDeOQppcQr1L3IHRlEvA3H&si=U5OBTt2rabp4rpBP)  
