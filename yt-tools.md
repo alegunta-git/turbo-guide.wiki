@@ -2,6 +2,7 @@
 * android 101 https://www.youtube.com/playlist?list=PLPRhQEDGqsFC4NL3DiYpPVnDKP9o1dnTw
 * learn google https://www.youtube.com/watch?v=zNLBbQ7IFJ4&list=WL&index=7&t=5s&pp=iAQBsAgC
 * [Firefox: Browsing with Firefox - YouTube](https://www.youtube.com/watch?v=cC5uQR55rZs&list=LL&index=2) 
+* How RIP Person Appeared in Wedding Video | AI Magic Telugu | Gemini AI...https://youtu.be/W-nTqFGUPyk?si=fNLKXlJ4olQClOk6
 * Google Maps - Complete Tutorial for Beginners 2025 (for desktop) https://youtube.com/watch?v=02m6FLqfxd4&si=MTGkaVvezghWyl12
 * How to use Google Lens in Chrome Desktop (Search Faster)  https://youtu.be/kqrURUUuvgs?si=Qnnjh2444ETV0IcS
 * How I Turned AI Into My Personal Assistant  https://youtu.be/ZtdLP71VjJY?si=sRipaU72ZSyl-Ajs
