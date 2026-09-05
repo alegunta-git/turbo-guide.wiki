@@ -1,6 +1,3 @@
-* TAJ MAHAL Complete Historical Tour Guide | Taj Mahal Agra Uttar Pradesh ...https://youtu.be/fEjgXLZULkM?si=dM0ky9LlfjlNMeE5
-* Amazing Travel Tours   https://youtube.com/@amazingtraveltours?si=QJUiqb8_LaajasX4
-* Chardham https://www.easydarshan.com/chardham-yatra-by-helicopter-tours-package/?utm_source=netcore&utm_campaign=20260902&utm_medium=promo_email&utm_content=email_ed_chardham
 
 ## Bangalore
 * Bangalore in British India బెంగళూరు పట్టణ విచిత్ర కథ https://youtu.be/2ZD8W-w3wsY?si=-Yb7m-edNr7ETbIz
@@ -23,6 +20,7 @@
 ## Travel vloggers
 * **nandas journey** : [https://www.youtube.com/watch?v=1lsiIXQBaag\&list=WL\&index=2\&pp=gAQBiAQB](https://www.youtube.com/watch?v=1lsiIXQBaag&list=WL&index=2&pp=gAQBiAQB)  
 * **Manis Solanki** : [https://www.youtube.com/@ManishSolankiVlogs/playlists](https://www.youtube.com/@ManishSolankiVlogs/playlists)  
+* Amazing Travel Tours   https://youtube.com/@amazingtraveltours?si=QJUiqb8_LaajasX4
 * Temple girl [https://youtube.com/@thetemplegirl?si=pbOW1k\_IpsLx3cvY](https://youtube.com/@thetemplegirl?si=pbOW1k_IpsLx3cvY)  
 * Happy Groovy Lucky  [https://youtube.com/@happygroovylucky?si=FqoZ9u9o7BQZ8F6S](https://youtube.com/@happygroovylucky?si=FqoZ9u9o7BQZ8F6S)  
 * These travel vloggers share their exciting adventures and cultural experiences from around the world\!  
@@ -82,9 +80,9 @@ Gujarat
 * [Guj Tour](https://www.indovacations.net/Gujarat-tour-Package/Best_Gujarat_Tour.htm)
 
 UP
-
 * Haridwar to Badrinath : [https://youtu.be/GG3el2JO-5o?si=zEsoImryp1tSbkbO](https://youtu.be/GG3el2JO-5o?si=zEsoImryp1tSbkbO)  
 * 2d kashi [https://youtu.be/a74cGVDTAng?si=wMApnw8\_CfRcwpAX](https://youtu.be/a74cGVDTAng?si=wMApnw8_CfRcwpAX)
+* TAJ MAHAL Complete Historical Tour Guide | Taj Mahal Agra Uttar Pradesh ...https://youtu.be/fEjgXLZULkM?si=dM0ky9LlfjlNMeE5
 
 Telangana
 
@@ -106,6 +104,8 @@ NE
 
 * Meghalay itinerary [https://youtu.be/0SJW03E-N64?si=SnXWnN8zQpI5kXfU](https://youtu.be/0SJW03E-N64?si=SnXWnN8zQpI5kXfU)
 
+Uttarakhand
+* Chardham https://www.easydarshan.com/chardham-yatra-by-helicopter-tours-package/?utm_source=netcore&utm_campaign=20260902&utm_medium=promo_email&utm_content=email_ed_chardham
 
 
 ## World
