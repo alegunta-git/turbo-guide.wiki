@@ -6,6 +6,9 @@
 * [yt dandelion med](https://youtu.be/s-Xpa5UZAZs?si=fAjvDKb5A6MOtQ-a)  
 * [Diabetes Mellitus Treatment USMLE  YouTube](https://www.youtube.com/watch?v=fVSMzcQfeSM&list=WL&index=3)  
 * [lower back pain ex](https://www.youtube.com/shorts/R9XTmO8DnEo)
+* Exercise in Diabetes Build Muscles, Burn Sugar https://share.google/ZCHzzbkHAiV3W5P1a
+* ONE Exercise to Walk Strong for Life (60+) https://youtu.be/pZi_F-2udek?si=ZG2WX6QqzTX8JQby
+
 
 ## newspaper
 
