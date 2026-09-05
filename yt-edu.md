@@ -60,6 +60,12 @@
 * street smart vs book smart [https://share.google/SzyOkHcdLDVFIjOPG](https://share.google/SzyOkHcdLDVFIjOPG)  
 * goals b tracy : [https://www.youtube.com/watch?v=yLs47OZMvUk\&list=LL\&index=42\&pp=gAQBiAQB](https://www.youtube.com/watch?v=yLs47OZMvUk&list=LL&index=42&pp=gAQBiAQB)  
 * ncert ai based lesson plans [https://www.youtube.com/live/GMTmzpqHgzc?si=0mCeli2wOg0SqlUZ](https://www.youtube.com/live/GMTmzpqHgzc?si=0mCeli2wOg0SqlUZ)
+* Reading Instagram [https://www.instagram.com/reel/DYHfCkZoXVy/](https://www.instagram.com/reel/DYHfCkZoXVy/)  
+* [https://ryanholiday.net/read-to-lead-how-to-digest-books-above-your-level/](https://ryanholiday.net/read-to-lead-how-to-digest-books-above-your-level/)  
+* [https://theinvisiblementor.com/learn-the-difference-between-speed-reading-and-effective-reading-which-is-better/](https://theinvisiblementor.com/learn-the-difference-between-speed-reading-and-effective-reading-which-is-better/)
+
+
+
 
 **cbse**
 * Aaj Aayi Full Marks Vali Copy | Maths Exam Copy Checking #boardexams https://youtu.be/SwbeN2VA9p4?si=HTXfhmcu89j3G_zI
