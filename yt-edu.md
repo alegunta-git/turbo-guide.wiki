@@ -62,7 +62,8 @@
 * ncert ai based lesson plans [https://www.youtube.com/live/GMTmzpqHgzc?si=0mCeli2wOg0SqlUZ](https://www.youtube.com/live/GMTmzpqHgzc?si=0mCeli2wOg0SqlUZ)
 
 **cbse**
-
+* Aaj Aayi Full Marks Vali Copy | Maths Exam Copy Checking #boardexams https://youtu.be/SwbeN2VA9p4?si=HTXfhmcu89j3G_zI
+* [https://www.oswaal360.com/pages/cbse-class-12-previous-year-question-papers-with-solution-free-pdf-download](https://www.oswaal360.com/pages/cbse-class-12-previous-year-question-papers-with-solution-free-pdf-download)
 * [ms-class-x-2010.pdf](https://www.cbse.gov.in/curric~1/ms-class-x-2010.pdf)   
 * [How to Score Above 90% in CBSE Board Exams | Glendale India](https://glendaleschool.org/in/how-to/how-to-score-above-90-in-cbse-board-exams-complete-strategy-for-students/)   
 * [gcse paper](https://www.youtube.com/watch?v=PJqsL_uaSko&list=WL&index=4&pp=gAQBiAQB)  
@@ -128,6 +129,7 @@
 * [https://www.vidyalankar.org/iitjee/recommended-books](https://www.vidyalankar.org/iitjee/recommended-books)  
 * [https://www.susanrigetti.com/physics](https://www.susanrigetti.com/physics)  
 * Math notes [https://drive.google.com/drive/folders/1DxhP6ZpFr9H\_2797Tb2pcXiaoz7WdBQh](https://drive.google.com/drive/folders/1DxhP6ZpFr9H_2797Tb2pcXiaoz7WdBQh)
+* [https://competishun.com/dpp-strategy-for-jee-class-11-how-to-solve-daily-practice-problems-effectively-to-build-speed-and-accuracy-from-day-one/](https://competishun.com/dpp-strategy-for-jee-class-11-how-to-solve-daily-practice-problems-effectively-to-build-speed-and-accuracy-from-day-one/)
 
 **NEET links**
 
@@ -135,9 +137,30 @@
 * [https://www.pw.live/exams/neet/neet-2024//](https://www.pw.live/exams/neet/neet-2024//)  
 * [https://www.pw.live/exams/neet/neet-result-2023/](https://www.pw.live/exams/neet/neet-result-2023/)  
 * [https://medicostimes.com/all-mbbs-books-pdf/](https://medicostimes.com/all-mbbs-books-pdf/)
+* 🔥 Can You Crack NEET Only From YouTube? 😱 | Real NEET Strategy for 650+ ...  
+* [https://youtu.be/aEITKQRLnL0?si=PCYbXxPYS1Tnwu0t](https://youtu.be/aEITKQRLnL0?si=PCYbXxPYS1Tnwu0t)  
+* 🚀\*PW Mission 30\* Strategy for 600+ in ReNEET 2026 💯 \#neet \#shorts  
+* [https://youtu.be/qWgg1wgfZm4?si=24vHvBlvxKvKDlXL](https://youtu.be/qWgg1wgfZm4?si=24vHvBlvxKvKDlXL)  
+* 🔥Only 0.1% NEET Aspirants know this truth of UMMED BATCH🤫💯|NEET 2026 \#ne...  
+* [https://youtu.be/9FmlzpifC\_8?si=jyn8KHxyG3m1wX4T](https://youtu.be/9FmlzpifC_8?si=jyn8KHxyG3m1wX4T)  
+* 2 Basic Mantras for Selection in NEET Exam 🤫💯| Crack \#neet | \#aiims \#yts...  
+* [https://youtu.be/-0K4vbnPc10?si=meSchv2qPNlW6B09](https://youtu.be/-0K4vbnPc10?si=meSchv2qPNlW6B09)  
+* 📝4 Steps To Make \*\*Mistake Notebook\*\* for NEET Exam⁉️Score 600 Marks💯 \#n...  
+* [https://youtu.be/hOcvil-pISs?si=Xz4MHFPDXYWq7JUj](https://youtu.be/hOcvil-pISs?si=Xz4MHFPDXYWq7JUj)  
+* This One Copy For \*\*600+ Marks\*\* in NEET📝💯| NEET HACKS😱👩‍⚕️ \#neet \#mbbs ...  
+* [https://youtu.be/kSiwIvlfYfA?si=p3MB3o1fbYaJkvdg](https://youtu.be/kSiwIvlfYfA?si=p3MB3o1fbYaJkvdg)  
+* How to make Mistake Notebook for NEET2023 \#neet2023 \#neetpreparation  
+* [https://youtu.be/ZGL1ldXVeuc?si=OG5FeSPMzY9xSFe2](https://youtu.be/ZGL1ldXVeuc?si=OG5FeSPMzY9xSFe2)
 
 **yt tips**
-
+* This is how I made my handwriting look aesthetic ✍🏻✨\#study \#motivation \#...  
+* [https://youtu.be/dCf\_xBQww68?si=SjuFMn5b9muE3vfm](https://youtu.be/dCf_xBQww68?si=SjuFMn5b9muE3vfm)  
+* Lets set up my desk 💕 \#neet \#study \#jee \#trending \#shorts \#motivation \#v...  
+* [https://youtu.be/CqJc-hEtKdc?si=iW75xKTFS4yRJtE0](https://youtu.be/CqJc-hEtKdc?si=iW75xKTFS4yRJtE0)  
+* This is how I made my coding notes\!  
+* [https://youtu.be/70Mh3Etsz\_k?si=dLU4aI560ysJOgW2](https://youtu.be/70Mh3Etsz_k?si=dLU4aI560ysJOgW2)  
+* AVERAGE STUDENT MISTAKES  
+* [https://youtu.be/vf2E2rnRrsk?si=8MBTnotsejaK6sLP](https://youtu.be/vf2E2rnRrsk?si=8MBTnotsejaK6sLP)
 * how to website [https://youtube.com/playlist?list=PLcj1hoELXJTEiKGOnydN6KIGB6MpUMY71\&si=6nPo-WZOeVqh\_qvc](https://youtube.com/playlist?list=PLcj1hoELXJTEiKGOnydN6KIGB6MpUMY71&si=6nPo-WZOeVqh_qvc)  
 * pdf ebook search [https://youtu.be/wx4\_UxjEX\_k?si=7kcdole-ltl4QlQn](https://youtu.be/wx4_UxjEX_k?si=7kcdole-ltl4QlQn)  
 * how to read textbook [https://www.youtube.com/watch?v=MxvhJ5sO4Rg](https://www.youtube.com/watch?v=MxvhJ5sO4Rg)  
