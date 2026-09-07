@@ -13,15 +13,6 @@ Fin
 * mf ahf
 * H ins - online , options 
 
-Home
-* org sajje files
-* Co almirah files
-* Rvw drawing room bills
-* Br2 files cb 
-* sb br2 books , files
-* Scrub fin papers
-
-
 H
 * cb sn
 * q3 st , doc 
@@ -33,42 +24,9 @@ Ideas
 * Explore 2w nearby areas
 * bus route 300 , 507
 
-## Reading
-
-
-
-
-## LIG Reading
-
-**Prayer**
-* Gita  
-* 1000 names meaning  
-* Prayer meanings  
-
-
-**Mobile apps**
-* Review android top 200 apps  
-* Top 30 mobile apps
-
-**Map reading**
-* Bglr city map  
-* Bglr Metro map   
-* In Map 8 pages  
-* Review 200 places pop size  
-* In tourist 180 places list   
-* YT playlist TBD
-
-**Cooking**
-* Utensils  
-* Dishes , names , g lens usage  
-* Kitchen Organization   
-* Blogs top 10 daily items   
-* YT Sme blogs
-
-
-
 
 ## Projects TBD grp as categories
+Refactor as per categories
 | Project              | Status | ETA | Notes                             |
 |----------------------|--------|-----|-----------------------------------|
 | SIR                  | WIP    | Oct | Submitted docs for rvw 9 5        |
