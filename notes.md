@@ -42,12 +42,12 @@ h ins
 
 ## Tools
 Yt search tricks
-Marvel infinity war trailer 
-There's still time to change the road you are on
-"Black mirror"
-Intitle waterproof drone
-Pie , channel
-Ac/dc , playlist 
-Epic fails , short , long 
-Dd business, filter channel
+* Marvel infinity war trailer 
+* There's still time to change the road you are on
+* "Black mirror"
+* Intitle waterproof drone
+* Pie , channel
+* Ac/dc , playlist 
+* Epic fails , short , long 
+* Dd business, filter channel
 
