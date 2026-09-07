@@ -48,7 +48,8 @@
 * gongura rice  
 * [yt Rice](https://www.youtube.com/watch?v=bP0vOcIarKM&list=PLmMyXRtEtJEba7aQjFMh0E-sI8KPcC6Ds&index=2&pp=gAQBiAQB)  
 * [Sambhar](https://www.indianhealthyrecipes.com/andhra-sambar-recipe-how-to-make-south-indian-sambar/)  
-* sambhara recipe : [https://youtu.be/6poaIzfzw4U?si=UbhZGHEI66O3qY9L](https://youtu.be/6poaIzfzw4U?si=UbhZGHEI66O3qY9L)  
+* sambhara recipe : [https://youtu.be/6poaIzfzw4U?si=UbhZGHEI66O3qY9L](https://youtu.be/6poaIzfzw4U?si=UbhZGHEI66O3qY9L) 
+* Sambhar https://www.youtube.com/shorts/SKjRkigwSTo 
 * Sambar podi recipe : [https://youtu.be/ENReE450qJk?si=L0zc-0VY4apk-qRI](https://youtu.be/ENReE450qJk?si=L0zc-0VY4apk-qRI)  
 * Sambhar sadhya : [https://www.youtube.com/watch?v=R2k-7ftu8bY\&list=WL\&index=3\&pp=gAQBiAQB](https://www.youtube.com/watch?v=R2k-7ftu8bY&list=WL&index=3&pp=gAQBiAQB)
 
