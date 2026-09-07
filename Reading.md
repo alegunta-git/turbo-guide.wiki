@@ -2,6 +2,38 @@
 * Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
 * https://www.youtube.com/@cityscaping
 
+## Backlog 
+* k ias bk
+* k warren b 
+
+## LIG Reading
+
+**Prayer**
+* Gita  
+* 1000 names meaning  
+* Prayer meanings  
+
+
+**Mobile apps**
+* Review android top 200 apps  
+* Top 30 mobile apps
+
+**Map reading**
+* Bglr city map  
+* Bglr Metro map   
+* In Map 8 pages  
+* Review 200 places pop size  
+* In tourist 180 places list   
+* YT playlist TBD
+
+**Cooking**
+* Utensils  
+* Dishes , names , g lens usage  
+* Kitchen Organization   
+* Blogs top 10 daily items   
+* YT Sme blogs
+
+
 ## Reading scrub this section
 
 **Sources reading**
@@ -25,27 +57,12 @@ Edu
 * https://www.bisg.org/complete-bisac-subject-headings-list
 
 **pyq**
-
-* Class 10 boards  
-* Class 12 boards  
-* Iit  
-* Neet  
-* Cat  
-* Upsc  
-* Dsa 150  
-* Cfp case study
+* Board : Class 10 , class 12 
+* Exam prep : IIT , NEET , CAT , UPSC 
+* Adv : Dsa 150  , Algorithms Design ,  Cfp case study
 
 **Etw reading list**
-
-* guidelines  
-* excel fx  
-* fin plan  
-* qs  
-* mutual fund  
-* tax  
-* learn and keep it  
-* blog Dhirendra  
-* blog uma  
-* health Insurance  
-* travel  
-* data points
+* guidelines , excel fx  , learn and keep it  
+* fin plan  , qs  , mutual fund  
+* tax  , health Insurance , travel , data points
+* blog Dhirendra  , Uma 
