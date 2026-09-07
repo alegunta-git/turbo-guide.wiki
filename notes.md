@@ -40,5 +40,14 @@ h ins
 * Cost of 1 Cigarette is Rs.15, interestingly cost of cardiac care cover of 20L is less than Rs.15 per day.
 
 
-
+## Tools
+Yt search tricks
+Marvel infinity war trailer 
+There's still time to change the road you are on
+"Black mirror"
+Intitle waterproof drone
+Pie , channel
+Ac/dc , playlist 
+Epic fails , short , long 
+Dd business, filter channel
 
