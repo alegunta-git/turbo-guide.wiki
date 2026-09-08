@@ -1,5 +1,3 @@
-Todo
-* add r18 and pfin topics lsit here
 
 ## SOP Reading
 * **Daily Reading**  
@@ -132,3 +130,37 @@ Todo
 | **R7 PDM Int**      | Decode, Crack PDM, Product Design                                                              |
 | **R8 P Fin**        | online calc, p fin india, NISM IA1, NISM IA2                                                   |
 | **R8 PFin Adv**     | etw mf, etw qs, yt case studies                                                                |
+
+
+## Tools
+* Android 
+* G Suite
+* MS prj , pv , JIRA 
+* Devops 
+* MS office
+
+## Self Help 
+* Tiago books PARA BASB 
+* Gurus Productivity 
+* Charles G 
+* Brian Tracy 
+
+## Writing 
+* APA
+
+
+## Algorithm Design
+* tbd
+
+## DSA
+* tbd
+
+## leetcode 
+* tbd
+
+## system design
+* tbd
+
+## machine learning
+* tbd
+
