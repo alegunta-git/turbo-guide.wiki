@@ -132,6 +132,17 @@
 | **R8 PFin Adv**     | etw mf, etw qs, yt case studies                                                                |
 
 
+## Pfin
+| Income tax | Tools | Tvm problem set |
+| :---- | :---- | :---- |
+| booklet | Value research site Stock screener Tvm calculator Loan calculator | Yt edu infily  Nism workbook  Tvm pdf Madhu sinha |
+| **NISM** | **CFP** | **Mutual Fund** |
+| NISM IA1 NISM IA2 | Yt case studies 3 Cfp formulas | Monika MF Dhirendra MF ETW MF list |
+| **P Finance Basics** | **Blogs** | **ETW** |
+| Amz P Fin Basics Monika p fin IMS 30 pdf | Blogs Fincal Uma s articles Dhirendra articles | ETW Learn IT  ETW Qs Rule of thumb Tax q's |
+| **P Fin India** | **P Fin USA** | **masters** |
+| Manish C (2) Nandish (1) PVS retire rich MA rat race to fin freedom MA Stock autobiography | Richest man babylon Rich dad poor dad Master p fin math 1 page fin plan Dave r money makeover | Amz Jeff B Letters  WB Ltr shareholders Essays of WB  Come into trading room |
+
 ## IT Domain
 
 IT Product Domain
