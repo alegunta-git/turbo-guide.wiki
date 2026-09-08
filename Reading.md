@@ -20,18 +20,14 @@ books
 * 1000 names meaning  
 * Prayer meanings  
 
-
 **Mobile apps**
-* Review android top 200 apps  
 * Top 30 mobile apps
 
 **Map reading**
 * Bglr city map  
 * Bglr Metro map   
-* In Map 8 pages  
-* Review 200 places pop size  
-* In tourist 180 places list   
-* YT playlist TBD
+* In tourist 180 places list  mk yt pl
+
 
 **Cooking**
 * Utensils  
