@@ -1,23 +1,22 @@
 Welcome to the turbo-guide wiki!
 
 ## Tasks
-Tasks
 * oct wk2 tvl v
 * mh trip 
 * img w
 
 
-Fin
+## Fin
 * update exp 1y data : fixed exp , var expenses
 * cams kyc : docs , verification ,test 
 * mf ahf
 * H ins - online , options 
 
-H
+## H
 * cb sn
 * q3 st , doc 
 
-Ideas
+## Ideas
 * Etw img for stocks analyze w gemini
 * Download upsc topper notes ( id 20)
 * Q Bank : update wi for 300qs ,
