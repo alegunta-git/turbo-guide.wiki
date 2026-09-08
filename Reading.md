@@ -1,3 +1,9 @@
+books
+* https://www.goodreads.com/
+* https://www.vajiraoiasacademy.com/old-ncert-books/
+* https://github.com/mskarthi95/NCFM-Module
+
+
 ## yt 
 * Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
 * https://www.youtube.com/@cityscaping
