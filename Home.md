@@ -24,11 +24,39 @@ Ideas
 * Explore 2w nearby areas
 * bus route 300 , 507
 
+## yt 
+* Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
+* https://www.youtube.com/@cityscaping
 
-## Projects TBD grp as categories
-Refactor as per categories
-| Project              | Status | ETA | Notes                             |
-|----------------------|--------|-----|-----------------------------------|
-| SIR                  | WIP    | Oct | Submitted docs for rvw 9 5        |
-| Cams kyc             | Wip    | Sep | docs rvw in progress              |
-| id mf p/f allocation | wip    | Oct | id the rt fund and amt allocation |
+## Backlog 
+* k ias bk
+* k warren b 
+
+## LIG Reading
+
+**Prayer**
+* Gita  
+* 1000 names meaning  
+* Prayer meanings  
+
+
+**Mobile apps**
+* Review android top 200 apps  
+* Top 30 mobile apps
+
+**Map reading**
+* Bglr city map  
+* Bglr Metro map   
+* In Map 8 pages  
+* Review 200 places pop size  
+* In tourist 180 places list   
+* YT playlist TBD
+
+**Cooking**
+* Utensils  
+* Dishes , names , g lens usage  
+* Kitchen Organization   
+* Blogs top 10 daily items   
+* YT Sme blogs
+
+
