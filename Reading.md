@@ -13,13 +13,14 @@ Todo
     * Amz Press release ,  google blogs  
     * **Magazines** : Eenadu , TH Sunday stories , ETW Key items , Data a/s with ai  
 
-* **Need basis**
-  * Books( R18 , pfin , Writing , LIG , Tools , Self Help )
-  * Textbooks ( CSE , MBBS ,)
-  * Adv : Dsa 150  , Algorithms Design ,  Cfp case study
-  * Exam prep : IIT , NEET , CAT , UPSC , Board exam pyq : class 10 , class 12 
-  * Kindle books
-  * Books (novels , DIY , non fiction , fiction)  
+* **Need basis**  
+  * P FIn : Pfin IN , Pfin USA , CFP Case Study   
+  * Books( R18 , LIG , UPSC , Writing , Tools , Self Help )  
+  * Kindle Books (novels , DIY , non fiction , fiction)  
+  * Textbooks ( CSE , MBBS )  
+  * Adv : Dsa  , Algorithms Design , leetcode 150  
+  * Exam prep : IIT , NEET , CAT    
+  * Board exam pyq : class 10 , class 12
 
 
 * **edu**
