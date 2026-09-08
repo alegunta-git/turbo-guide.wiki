@@ -6,6 +6,11 @@ CL
 * diary , daily exp , BLSD , walk 
 * w/e exp xls , trackers , log files , rvw okr , reading list , 
 
+P Fin Products
+* Emergency Fund - Term insurance - tax savings - Short/Med term goals - long
+* term/retirement - post retirement
+* last year annual cash inflows ( 1 pt ) , cash outflows( 2 pt) , roi investment ( 3 pts)
+
 
 
 ## Finance
