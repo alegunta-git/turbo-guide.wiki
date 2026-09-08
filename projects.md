@@ -1,3 +1,12 @@
+## Ideas
+* Etw img for stocks analyze w gemini
+* Download upsc topper notes ( id 20)
+* Q Bank : update wi for 300qs ,
+* Explore 2w nearby areas
+* bus route 300 , 507
+
+
+## Projects
 Refactor as per categories
 | Project              | Status | ETA | Notes                             |
 |----------------------|--------|-----|-----------------------------------|
