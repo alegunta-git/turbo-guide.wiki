@@ -1,4 +1,4 @@
-add the tips from gd 
+add yt notes from k 
 
 ## GTD
 
