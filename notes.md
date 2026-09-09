@@ -92,6 +92,19 @@ Yt search tricks
 * Ac/dc , playlist 
 * Epic fails , short , long 
 * Dd business, filter channel
-
+* Search the way you would ask a person. 
+* Examples: Easy dinner recipes Gardening for beginners 
+* Travel in Italy Bible study lessons Chair exercises for seniors 
+* How to use a smartphone Healthy breakfast ideas 
+* Home organization tips Simple technology lessons
+* exercise videos music hobbies home improvement learning resources
+* fixing appliances walking tours
+* recipes travel ideas gardening lessons history documentaries 
+* Cooking channels. History programs. Nature videos. 
+* Travel documentaries. Exercise lessons.
+* learning smartphone features organizing the home exercise routines
+* healthy recipes technology guidance repairing household items
+* vegetable gardens flowers seasonal tips landscape ideas
+* Cooking. Travel. History. Gardening. Music. Exercise.
 
 
