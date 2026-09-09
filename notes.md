@@ -1,4 +1,3 @@
-add yt notes from k 
 
 ## GTD
 
@@ -46,42 +45,6 @@ h ins
 
 
 ## Tools
-Tips
-
-**Apple simplify simplify simplify**   
-**org life in text files (np++) prj.txt , todo.txt , sdmb.txt**   
-**CG Engineer , notepad txt files to track pwd , mutual fund investment , review progress at work**   
-**Dont start AT Level zero \* search internet for ideas (g image search w/ domain words ,frameworks)**   
-**Dont REINVENT WHEEL , Dont boil ocean ( Simplest doable NEXT Step , analyze tradeoffs)**   
-**When in Doubt Minimize/Throw out**   
-**Dont Solve A LOT OF of problems \* Aim Top 3 Initiatives**   
-**PEEP(Place for everything , everything has its own place) \-\> Don’t search things twice**   
-**thinking vs action mode ( list 20 doable tasks , action verbs : Call Bob re q2 sales ) , habits chain calendar**   
-**use Right click of mouse**   
-**Use QAT toolbar in xls word and ppt ( 20% of ops done 80% of time)**   
-**Search : Ctrl K(Browser), windows cmd glass , Blog 101 titles(Search content)**   
-**Use macros(xls) , Templates(word) ,**  
-**Use gcal(tickler file/reminders) ,  canned responses(outlook) ,**   
-**gmail/outlook Master message search , Common Replies (canned response) , quick text , filter low priority msg**  
-**Onenote(Ideas and Revision note)**   
-**Onsite DBA Swiss \- set 15 min reminder to meet up**   
-**IMP Productivity tip Learn and Use ddg bangs-\> Customize for chrome(Custome search engines) (\!gi image)**   
-**Customize good approaches , write SOP for working soution**   
-**Steal like an Artist \- look for patterns ( Steve J) , Know First principles( Elon M )**   
-**DSA : divide and conquer pbm space , MVP , scale what works , dynamic programming , binary search log n , merge sort pivot**   
-**Start somewhere \!\!\! , Start with what you have**   
-**You May Wonder "How much should I give?" The answer is always, "Start where you are. Do what works for you. The teaching will unfold naturally."**   
-**Knowledge in the Head vs Knowledge in the world**   
-**Form follows function , Design Thinking , User experience**   
-**work smart vs work dumb , Street smart vs Realities ,**   
-**Simplicity vs complexity , wastage vs efficiency , good enough vs perfection Embrace technology, simplify life , reduce clutter**   
-**80 20 tech usage : tools know basic path ,search for hacks and tips , master power user concepts , learn shortcut keys freq used operations**   
-**Break complex problem into doable chunks ( Map Reduce , Merge Sort , unite and build )**   
-**Invert problem (Charlie Munger), Check Constraints and Assumptions ,**   
-**Occams Razor Key takeaways ,**  
-**present info to SLT , deck mckinsey format , data to backup proposal your next move matters more than your last mistake**   
-
-
 
 Yt search tricks
 * Marvel infinity war trailer 
@@ -108,3 +71,42 @@ Yt search tricks
 * Cooking. Travel. History. Gardening. Music. Exercise.
 
 
+## Tips
+
+Here is a structured grouping of the notes into logical, themed categories:
+
+**Core Mindset & Problem-Solving**
+
+* **Start Small & Iterate:** Start somewhere and begin with what you have. "Start where you are. Do what works for you. The teaching will unfold naturally."
+* **First Principles & Mental Models:** Apply first principles thinking (Elon Musk), steal like an artist by looking for patterns (Steve Jobs), invert problems (Charlie Munger), and apply Occam's Razor key takeaways.
+* **Simplification:** "Apple simplify simplify simplify." When in doubt, minimize or throw out. Don't try to solve too many problems at once—aim for the top 3 initiatives. Don't start at level zero; search the internet for existing frameworks or ideas, don't reinvent the wheel, and avoid boiling the ocean (find the simplest doable next step and analyze trade-offs).
+* **Focus on Action:** Distinguish between thinking mode and action mode (e.g., list 20 doable tasks using action verbs like "Call Bob re Q2 sales"). Use habit chain calendars.
+
+**Productivity, Organization & Workflow**
+
+* **Organization Systems:** PEEP (Place For Everything, Everything Has Its Place)—don't search for things twice. Keep knowledge in the world vs. knowledge in the head. Organize life using text files in Notepad++ (`prj.txt`, `todo.txt`, `sdmb.txt`).
+* **Text & Note Management:** Use standard Notepad/txt files to track passwords, mutual fund investments, and review progress at work. Use OneNote for ideas and revision notes.
+* **Communication & Search Efficiency:**
+* Use DDG (DuckDuckGo) bangs customized for Chrome custom search engines (e.g., `!gi` for image search).
+* Master browser search (`Ctrl + K`), Windows command bar (`cmd`), and search content using blog title frameworks.
+* Use Quick Access Toolbar (QAT) in Excel, Word, and PowerPoint (where 20% of operations cover 80% of time spent).
+* Standardize common workflows: write Standard Operating Procedures (SOPs) for working solutions.
+
+
+* **Email & Calendar Automation:**
+* Use Google Calendar for tickler files and reminders (e.g., set a 15-minute reminder for meetings).
+* Optimize email (Gmail/Outlook) with master message search, canned responses/common replies, quick text, and filtering for low-priority messages.
+
+
+
+**Technical & Computer Science Concepts**
+
+* **Software Engineering & DSA:** Apply Divide and Conquer to problem spaces, build MVPs, scale what works, and leverage concepts like dynamic programming, binary search ($O(\log n)$), and merge sort/pivot logic.
+* **Complex Problem Handling:** Break complex problems into doable chunks (MapReduce, Merge Sort, unite and build).
+* **Design & User Experience:** Form follows function, design thinking, and user experience (UX).
+* **Tech Efficiency (80/20 Rule):** Learn basic paths for tools, search for hacks and tips, master power user concepts, and memorize shortcut keys for frequently used operations.
+
+**Professional & Workplace Performance**
+
+* **Executive Presentation:** Present information to Senior Leadership Teams (SLT) using McKinsey deck formats, backed by data to support proposals.
+* **Mindset:** "Your next move matters more than your last mistake." Work smart vs. work dumb, balancing street smarts with practical realities, simplicity vs. complexity, wastage vs. efficiency, and good enough vs. perfection. Embrace technology to simplify life and reduce clutter.
