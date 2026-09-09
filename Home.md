@@ -46,6 +46,7 @@ g blogs
 
 qs
 * https://github.com/Devinterview-io/sql-interview-questions
+* https://mui.com/material-ui/material-icons/
 
 ## links fin
 data
