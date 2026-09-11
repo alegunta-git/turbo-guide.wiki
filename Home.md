@@ -1,19 +1,16 @@
 Welcome to the turbo-guide wiki!
 
-cal
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
-* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-
-g
+## Radio
 * g finance https://www.google.com/finance/?hl=en
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
-
-Radio
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
+* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
 * [Mausam](https://mausam.imd.gov.in)  
 * https://akashvani.gov.in/radio/live.php
 * https://newsonair.gov.in/
 * https://radiosindia.com/fmrainbowvijayawada.html
 
+## Press release
 PIB Press release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
@@ -26,6 +23,7 @@ TH Analysis
 * ask ai key article the Hindu today upsc
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
+## blogs
 amz blogs
 * READ THIS https://www.allthingsdistributed.com/articles.html
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
@@ -34,7 +32,7 @@ g blogs
 * READ THIS https://gemini.google/release-notes/
 * Google Blogs : https://blog.google/intl/en-in/
 
-**Newspaper**
+## Newspaper
 * https://www.andhrajyothy.com/
 * https://epaper.sakshi.com/
 * [The Indian Express](https://indianexpress.com/)
@@ -44,9 +42,7 @@ g blogs
 * https://thebetterindia.com/
 * https://www.nytimes.com/
 
-qs
-* https://github.com/Devinterview-io/sql-interview-questions
-* https://mui.com/material-ui/material-icons/
+
 
 ## links fin
 data
@@ -69,6 +65,22 @@ Calc
 * https://www.calculatorsoup.com/calculators/math/basic.php
 * hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
 * https://www.etmoney.com/tools-and-calculators/fire-calculator
+
+## Qs ref
+* https://github.com/Devinterview-io/sql-interview-questions
+* https://mui.com/material-ui/material-icons/
+
+## books
+* https://www.amazon.com/
+* https://www.goodreads.com/
+* https://www.vajiraoiasacademy.com/old-ncert-books/
+* https://github.com/mskarthi95/NCFM-Module
+
+## yt 
+* Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
+* https://www.youtube.com/@cityscaping
+
+
 
 
 
