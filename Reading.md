@@ -1,20 +1,17 @@
-## LIG Reading
-
-**Mobile apps**
+## Mobile apps
 * Top 30 mobile apps
 
-
-**Prayer**
+## Prayer
 * Gita  
 * 1000 names meaning  
 * Prayer meanings  
 
-**Map reading**
+## Map reading
 * Bglr city map  
 * Bglr Metro map   
 * In tourist 180 places list  mk yt pl
 
-**Cooking**
+## Cooking
 * Utensils  
 * Dishes , names , g lens usage  
 * Kitchen Organization   
