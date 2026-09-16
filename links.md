@@ -15,6 +15,7 @@ g blogs
 ## training
 * https://www.goldmine.com/training/training_videos_dashboards.html
 * https://developer.apple.com/design/human-interface-guidelines/layout
+* https://6amtech.com/blog/test-cases-for-ecommerce-website/
 
 ## books
 * https://www.amazon.com/
