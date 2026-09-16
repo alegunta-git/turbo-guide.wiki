@@ -2,6 +2,15 @@
 * https://github.com/Devinterview-io/sql-interview-questions
 * https://mui.com/material-ui/material-icons/
 
+## blogs
+amz blogs
+* READ THIS https://www.allthingsdistributed.com/articles.html
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+
+g blogs
+* READ THIS https://gemini.google/release-notes/
+* Google Blogs : https://blog.google/intl/en-in/
+
 
 ## training
 * https://www.goldmine.com/training/training_videos_dashboards.html
@@ -16,11 +25,3 @@
 
 
 
-## blogs
-amz blogs
-* READ THIS https://www.allthingsdistributed.com/articles.html
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-
-g blogs
-* READ THIS https://gemini.google/release-notes/
-* Google Blogs : https://blog.google/intl/en-in/
