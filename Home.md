@@ -35,15 +35,6 @@ TH Analysis
 * ask ai key article the Hindu today upsc
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
-## blogs
-amz blogs
-* READ THIS https://www.allthingsdistributed.com/articles.html
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-
-g blogs
-* READ THIS https://gemini.google/release-notes/
-* Google Blogs : https://blog.google/intl/en-in/
-
 
 ## yt 
 * Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
