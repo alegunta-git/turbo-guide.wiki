@@ -25,6 +25,7 @@ Welcome to the turbo-guide wiki!
 ## Press release
 PIB Press release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* PRS IN https://prsindia.org/
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 
 TH Analysis
