@@ -3,12 +3,24 @@ Welcome to the turbo-guide wiki!
 g
 * g finance https://www.google.com/finance/?hl=en
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
+* https://www.amazon.com/
+* https://www.goodreads.com/
+
 
 ## Press release
 PIB Press release
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * PRS IN https://prsindia.org/
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+
+amz blogs
+* READ THIS https://www.allthingsdistributed.com/articles.html
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+
+g blogs
+* READ THIS https://gemini.google/release-notes/
+* Google Blogs : https://blog.google/intl/en-in/
+
 
 TH Analysis
 * https://www.thehindubusinessline.com/news/
