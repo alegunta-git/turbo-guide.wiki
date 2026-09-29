@@ -1,26 +1,8 @@
 Welcome to the turbo-guide wiki!
 
-## Radio
+g
 * g finance https://www.google.com/finance/?hl=en
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
-* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-* [Mausam](https://mausam.imd.gov.in)  
-* https://akashvani.gov.in/radio/live.php
-* https://newsonair.gov.in/
-* https://radiosindia.com/fmrainbowvijayawada.html
-
-
-## Newspaper
-* https://www.andhrajyothy.com/
-* https://epaper.sakshi.com/
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.financialexpress.com/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://thebetterindia.com/
-* https://www.nytimes.com/
-
 
 ## Press release
 PIB Press release
@@ -36,6 +18,25 @@ TH Analysis
 * ask ai key article the Hindu today upsc
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
+
+
+## Radio
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
+* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
+* [Mausam](https://mausam.imd.gov.in)  
+* https://akashvani.gov.in/radio/live.php
+* https://newsonair.gov.in/
+* https://radiosindia.com/fmrainbowvijayawada.html
+
+## Newspaper
+* https://www.andhrajyothy.com/
+* https://epaper.sakshi.com/
+* [The Indian Express](https://indianexpress.com/)
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+* https://www.financialexpress.com/
+* https://economictimes.indiatimes.com/?from=mdr
+* https://thebetterindia.com/
+* https://www.nytimes.com/
 
 ## yt 
 * Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
