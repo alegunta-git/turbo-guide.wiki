@@ -1,17 +1,23 @@
-## yt
+## misc
+* jj bks 4
 * fk pl 
+* infy nm 
+* bpo
+
+## r18 
+* g search
+* bsa
+
 
 ## k
 * lig event bks
 * wb letters? 
 
 ## PM
-* q bank
 * rita m 
 * agile links
+* q bank
 
-## misc
-* narayana m 
 
 ## Notes
 **Sop reading**
