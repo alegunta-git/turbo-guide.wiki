@@ -1,3 +1,7 @@
+## lig 
+* gita
+* cooking basics 
+
 ## misc
 * jj bks 4
 * fk pl 
