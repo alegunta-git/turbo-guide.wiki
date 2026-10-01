@@ -4,6 +4,10 @@
 * infy nm 
 * bpo
 
+## tools
+* jira
+* pv 
+
 ## r18 
 * g search
 * bsa
