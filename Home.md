@@ -3,9 +3,10 @@ Welcome to the turbo-guide wiki!
 g
 * g finance https://www.google.com/finance/?hl=en
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
+
+amz
 * https://www.amazon.com/
 * https://www.goodreads.com/
-
 
 ## Press release
 PIB Press release
@@ -50,27 +51,20 @@ TH Analysis
 * https://thebetterindia.com/
 * https://www.nytimes.com/
 
-## yt 
-* Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
-* https://www.youtube.com/@cityscaping
-
-
-## training
-* https://mui.com/material-ui/material-icons/
-* https://6amtech.com/blog/test-cases-for-ecommerce-website/
-
-## docs
-* https://www.goldmine.com/training/training_videos_dashboards.html
-* https://developer.apple.com/design/human-interface-guidelines/layout
-
-## books
-* https://www.vajiraoiasacademy.com/old-ncert-books/
-
-
-## github
-* https://github.com/Devinterview-io/sql-interview-questions
-* https://github.com/mskarthi95/NCFM-Module
-* https://github.com/ever-works/awesome-startup-books/blob/master/details/working-in-public-the-making-and-maintenance-of-open-source-software.md
+## Reading
+* Gita
+* yt cooking
+* kindle books
+* jira 
+* pv
+* g search 
+* bsa usr story reqs 
+* pm rita q300
+* wb letters
+* agile links
+* gov acts
+* ind constitution
+* amz cto blog
 
 
 
