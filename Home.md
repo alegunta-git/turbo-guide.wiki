@@ -3,6 +3,8 @@ Welcome to the turbo-guide wiki!
 g
 * g finance https://www.google.com/finance/?hl=en
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
+* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
 
 amz
 * https://www.amazon.com/
@@ -32,15 +34,6 @@ TH Analysis
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 
 
-
-## Radio
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
-* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-* [Mausam](https://mausam.imd.gov.in)  
-* https://akashvani.gov.in/radio/live.php
-* https://newsonair.gov.in/
-* https://radiosindia.com/fmrainbowvijayawada.html
-
 ## Newspaper
 * https://www.andhrajyothy.com/
 * https://epaper.sakshi.com/
@@ -51,23 +44,12 @@ TH Analysis
 * https://thebetterindia.com/
 * https://www.nytimes.com/
 
-## Reading
-* Gita
-* yt cooking
-* kindle books
-* jira 
-* pv
-* g search 
-* bsa usr story reqs 
-* pm rita q300
-* wb letters
-* agile links
-* gov acts
-* ind constitution
-* amz cto blog
 
-
-
+## Radio
+* [Mausam](https://mausam.imd.gov.in)  
+* https://akashvani.gov.in/radio/live.php
+* https://newsonair.gov.in/
+* https://radiosindia.com/fmrainbowvijayawada.html
 
 
 
