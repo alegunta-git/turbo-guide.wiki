@@ -27,6 +27,8 @@
 * R18 : Bsa , Pm , It Cert gd folder bks
 * UPSC  : Ncert books , Top textbooks subjecst mains anthro , Map reading , Pib prs , Eco survey , Monthly gk , np Editorials 
 
+prayer
+* https://www.hindupedia.com/en/Main_Page
 
 
 docs
@@ -47,6 +49,7 @@ books
 tools
 * https://search.google/intl/en-IN/tips-tricks/
 * https://ceu.libguides.com/google-techniques/advanced
+* https://www.makeuseof.com/how-to-use-the-google-keep-chrome-extension/
 
 jira
 * https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html
