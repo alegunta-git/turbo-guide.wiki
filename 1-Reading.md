@@ -1,7 +1,6 @@
 ## Backlog
 * Gita
 * yt cooking
-* kindle books
 * jira 
 * pv
 * g search 
