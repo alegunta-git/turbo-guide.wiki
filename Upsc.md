@@ -71,4 +71,37 @@
 * Eco - Sanjiv Verma
 * https://www.vajiraoiasacademy.com/old-ncert-books/
 
+## newspaper
+
+**What to Read**
+
+* events , facts , issues \- views/oped , 2.5hrs to 45 min ,  
+* **Know what is and what is NOT important , waste of time to study out of syllabus topics**  
+* **mark essential topics** , Understand the developments instead of memorizing  
+* First, read the syllabus thoroughly and choose articles, which are relevant to the syllabus.  
+* Don't focus on political news, remarks, local politics, sports , entertainment, d, awards 
+
+**Focus on following NP Themes**
+
+* Gov policies and schemes ( administrator/policy maker)  
+  * knowledge on current and past schemes  
+  * their features, weaknesses, strengths, performances etc.  
+  * background of a scheme as well and the context in which it is released,  
+  * (poverty alleviation scheme ,wage employment must be understood)  
+* Gov Dept  
+  * Women and Child Development, Social Justice, Education, Health and Family Welfare  
+* Supreme Court and high court verdict  
+  * constitution, const amendment, judiciary,  
+  * rights and duties of citizens,  
+  * history of revolutionary judgments  
+  * keep an eye on the Supreme Court's and High Court's judgments on constitutional matters is important  
+* Economics  
+  * Monetary policy, bank rates , inflation, unemployment  
+* Int Relations and Int news  
+  * India-US relations, changes or events ,  
+* Environment  
+  * Forest and Climate Change, Disaster Management,  
+* Science and Technology  
+  * challenges we are facing are dealt with by these departments  
+  * Note global event , coup in a country, MNC major decision
 
