@@ -23,3 +23,6 @@
 * Mbbs : Top 10 bks , Yt pl 
 * R18 : Bsa , Pm , It Cert gd folder bks
 * UPSC : Ncert , subj mains anthro , Maps , Pib prs , Eco survey , gk m, np Editorials 
+
+Tasks
+* review roadmaps.sh 
