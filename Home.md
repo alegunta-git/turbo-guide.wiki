@@ -1,16 +1,15 @@
 ## Backlog
 * Gita
-* yt cooking
 * jira 
-* pv
-* g search 
-* bsa usr story reqs 
-* pm rita q300
-* wb letters
 * agile links
 * ind constitution
+* pv
+* g search 
+* wb letters
+* bsa usr story reqs 
+* pm rita q300
+* yt cooking
 * amz cto blog
-
 
 
 ## Topics
