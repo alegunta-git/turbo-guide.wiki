@@ -8,6 +8,9 @@
 
 ## Gov 
 * List of gov acts
+* https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/10/202407091369269213.pdf
+* https://prsindia.org/acts/parliament
+* https://www.clearias.com/100-must-know-acts-indian-parliament/
 * Committees
 * Ask ai ministry, key issue 
 * Ask ai sector, key issues and solutions 
