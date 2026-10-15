@@ -13,7 +13,6 @@ Tasks
 * pm rita q300
 * yt cooking
 * amz cto blog
-* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 
 
 
@@ -42,3 +41,6 @@ Done
 * Fin 2 by 2 Quadrant 
 * add key imgs gd 
 
+## YT
+* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
+* Swathy Gouda Yt https://youtube.com/@swathigowdayt3103?si=Amf2gmk9_uGbqV9U
