@@ -6,8 +6,10 @@
 * https://support.google.com/websearch/answer/2466433?hl=en
 * https://www.spyfu.com/blog/search-features-defined/
 
-## gsuite
+## Chrome
 * chrome://whats-new/
+
+## gsuite
 * https://www.makeuseof.com/how-to-use-the-google-keep-chrome-extension/
 * Using the Web to Get Stuff Done https://youtube.com/playlist?list=PLpQQipWcxwt8g_WjGyKC14-PaxTpkz1FG&si=B46lBIOPDBp08koI
 * 60 Second Tech https://youtube.com/playlist?list=PLDnqa-gf6kA_PRsliP-Tm568Pczhc40Fz&si=C9N9ylMBX0fXmXQq
