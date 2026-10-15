@@ -6,8 +6,14 @@
 * https://support.google.com/websearch/answer/2466433?hl=en
 * https://www.spyfu.com/blog/search-features-defined/
 
+## aigpt
+* voice gpt https://youtu.be/kykP8fy1a9Q?si=7DJmUvV5tC8OzSrP
+
+
 ## Chrome
 * chrome://whats-new/
+* reading mode chrome https://www.youtube.com/watch?v=c5eFL5LfdRA&list=LL&index=8
+
 
 ## Android
 * Take Screenshots on Samsung Without Buttons. https://youtu.be/328xagy8-KA?si=8GR0D3EYWP8kjKY5
