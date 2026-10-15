@@ -5,8 +5,6 @@ Tasks
 * Gita
 * jira 
 * agile links
-* ind constitution
-* pv
 * g search 
 * wb letters
 * bsa usr story reqs 
