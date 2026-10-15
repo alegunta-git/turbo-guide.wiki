@@ -30,6 +30,12 @@
 * Annual reports by central ministries
 * Niti Aayog Action Agenda
 
+## Sectors
+* https://zerodha.com/markets/sector/
+* https://www.makeinindia.com/sectors
+* https://igod.gov.in/sectors
+
+
 
 
 ## Polity
