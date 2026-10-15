@@ -1,4 +1,3 @@
-* [Krishna murthy pammi videos](http://agile-home.blogspot.com/2015/06/what-is-agile.html?m=1)
 * [Scrum master and other videos - Sunand sharma](https://youtube.com/c/CareersTalk )
 * [Agile digest - Niladri Mahapatra](https://youtube.com/c/AgileDigest)
 * [Agile maturity and agile assessment](https://youtu.be/XtESMQ2wcm8)
