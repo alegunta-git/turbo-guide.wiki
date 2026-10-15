@@ -1,5 +1,6 @@
 **JIRA Topics**
-* tbd ref to yt and add topcis here
+
+
 
 
 JIRA training - Oct.2026
