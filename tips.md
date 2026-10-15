@@ -8,6 +8,7 @@
 
 ## aigpt
 * voice gpt https://youtu.be/kykP8fy1a9Q?si=7DJmUvV5tC8OzSrP
+* nano bana editing pic https://www.youtube.com/watch?v=nsH415vbzUo&list=LL&index=9
 
 
 ## Chrome
@@ -19,7 +20,14 @@
 * Take Screenshots on Samsung Without Buttons. https://youtu.be/328xagy8-KA?si=8GR0D3EYWP8kjKY5
 
 ## gsuite
+* assign tasks comments in gdocs https://www.youtube.com/watch?v=DtkQyPAAyVc&list=LL&index=5
+* custom blokcs gdocs https://www.youtube.com/watch?v=6qMIpuQmAOk&list=LL&index=7
+* g lens https://www.youtube.com/watch?v=UUqIS9db-Q4&list=LL&index=6
 * https://www.makeuseof.com/how-to-use-the-google-keep-chrome-extension/
 * Using the Web to Get Stuff Done https://youtube.com/playlist?list=PLpQQipWcxwt8g_WjGyKC14-PaxTpkz1FG&si=B46lBIOPDBp08koI
 * 60 Second Tech https://youtube.com/playlist?list=PLDnqa-gf6kA_PRsliP-Tm568Pczhc40Fz&si=C9N9ylMBX0fXmXQq
 
+## gtd
+* todo list https://www.youtube.com/watch?v=vdM2rz88bUk&list=LL&index=3
+* journaling https://www.youtube.com/watch?v=eckRNoACcjI&list=LL&index=4
+* 
