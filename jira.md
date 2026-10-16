@@ -1,10 +1,13 @@
 JIRA training - Oct.2026
 | Date | Topic                                                                                                         |
 |------|---------------------------------------------------------------------------------------------------------------|
+|      | Jira Administration   https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=2lfUC51WPMfu4o9h       |
 | 14   | yt pratap                                                                                                     |
 | 14   | Learn Atlassian Jira https://youtube.com/playlist?list=PLs3DY-Wn823F3vr2VyVdfJaihZSUTR5Fq&si=YNPaLcnoDhEywuVN |
 | 15   | JIRA HowTo  https://youtube.com/playlist?list=PLdhCuN0RYhlf4DzOv2tERkt1bvd2pyiVy&si=UvkbD2fK3V8QZRZU          |
-|      | Jira Administration   https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=2lfUC51WPMfu4o9h       |
+| 15   | THE PRACTICAL JIRA FIELD GUIDE: Use JIRA  Without Hating It by Yudha Pratama |
+| 15   | basic pl on jira admin                                                       |
+| 16   | Define Agile PL                                                              |
 
 docs
 * https://support.atlassian.com/jira-software-cloud/docs/jql-functions/
