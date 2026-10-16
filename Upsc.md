@@ -1,3 +1,7 @@
+Oct 
+* 15 read ind const , scrub list 
+* todo : extract bold sections from pdf 
+
 
 ## Reports
 * list of ministries goi
