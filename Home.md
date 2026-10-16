@@ -44,3 +44,7 @@ Version 2
 * Swathy Gouda Yt https://youtube.com/@swathigowdayt3103?si=Amf2gmk9_uGbqV9U
 * Fundamentals of Generative AI and LLM https://youtube.com/playlist?list=PLgMDNELGJ1Ca_DduFvH6qfI1eapL48xOr&si=FPvugJ3jN975O7Cn
 * dsa long 8h https://www.youtube.com/watch?v=RBSGKlAvoiM&list=WL&index=8&pp=iAQB0gcJCTsMAYcqIYzvsAgC
+
+
+co
+* https://shareatdoorstep.com/our-story/
