@@ -2,28 +2,41 @@ Tasks
 * review roadmaps.sh 
 
 ## Reading Backlog
-* Gita
-* jira 
-* agile links
+Version 1
 * g search 
-* wb letters
+* jira 
+* amz cto blog
+* agile links
 * bsa usr story reqs 
 * pm rita q300
 * yt cooking
-* amz cto blog
+* Gita
+* wb letters
 
+Version 2 
+| Date      | Topic               | Comments                                        |
+|-----------|---------------------|-------------------------------------------------|
+| ong       | gsearch             | read key commands, blog 101 titles, ddg 10 cmd  |
+| Oct 14-17 | jira                | yt pl , k bks , prac sc keys                    |
+| Oct       | amz cto blog        | start from btm rdg pile , pdf key items         |
+| Oct       | agile links         | list pl (use ai) , rvw imp ones , glance others |
+| Nov       | bsa usr story reqs  | bsa clips , key bks practice , rvw reqs         |
+| Nov       | pm rita q300        | rd chapters , 2 per day , prac qs               |
+| Oct - Nov | yt cooking          | id items , wi , blogs , yt pl                   |
+| Oct - Nov | Gita                | daily 1 chapter , read summary                  |
+| Oct       | WB Letters          | daily 1 year                                    |
 
 ## Topics
 * Lig : List key topics , Ref yt pl
-* Pfin : pfin IN , Etw qs , Summary key sme books
 * Writing : Eng grammar , APA , Press release , Legal writing
 * PM tools : JIRA , pv , confluence 
 * Tools : chatgpt , gemini , g search  , g suite , MS ofc , sc keys
+* R18 : Bsa , Pm , It Cert gd folder bks
 * Algorithms Design : Dsa , Machine learning t20 , Sys design
+* UPSC : Ncert , subj mains anthro , Maps , Pib prs , Eco survey , gk m, np Editorials 
+* Pfin : pfin IN , Etw qs , Summary key sme books
 * CSE : Top 10 books , Gate pl
 * Mbbs : Top 10 bks , Yt pl 
-* R18 : Bsa , Pm , It Cert gd folder bks
-* UPSC : Ncert , subj mains anthro , Maps , Pib prs , Eco survey , gk m, np Editorials 
 
 
 ## YT
