@@ -7,6 +7,7 @@ JIRA training - Oct.2026
 | 15   | JIRA HowTo  https://youtube.com/playlist?list=PLdhCuN0RYhlf4DzOv2tERkt1bvd2pyiVy&si=UvkbD2fK3V8QZRZU          |
 | 15   | THE PRACTICAL JIRA FIELD GUIDE: Use JIRA  Without Hating It by Yudha Pratama |
 | 15   | basic pl on jira admin                                                       |
+| 15   | use ai to list jira training topics                                          |
 | 16   | Define Agile PL                                                              |
 
 docs
