@@ -1,3 +1,5 @@
+* add PM and scrum master qs , read 
+
 ## SDLC
 
 docs
