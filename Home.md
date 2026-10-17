@@ -59,6 +59,8 @@ Topics
 * Swathy Gouda Yt https://youtube.com/@swathigowdayt3103?si=Amf2gmk9_uGbqV9U
 * Fundamentals of Generative AI and LLM https://youtube.com/playlist?list=PLgMDNELGJ1Ca_DduFvH6qfI1eapL48xOr&si=FPvugJ3jN975O7Cn
 * dsa long 8h https://www.youtube.com/watch?v=RBSGKlAvoiM&list=WL&index=8&pp=iAQB0gcJCTsMAYcqIYzvsAgC
+* Analysis of Algorithms  https://youtube.com/playlist?list=PLgPbN3w-ia_MzatWGASfuPg9hon_Fsz1V&si=baXE2IqrSusmr9kI
+* WilliamFiset - YouTube https://m.youtube.com/@WilliamFiset-videos/playlists
 
 links jira
 * Learn Atlassian Jira https://youtube.com/playlist?list=PLs3DY-Wn823F3vr2VyVdfJaihZSUTR5Fq&si=YNPaLcnoDhEywuVN
