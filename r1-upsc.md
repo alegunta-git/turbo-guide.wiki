@@ -1,11 +1,15 @@
 * R1 UPSC : The hindu editorial , PIB press release
 
+links
+* UPSC CSE 2028 Beginner Strategy by AIR 207 Sugandha  Gupta https://youtu.be/ySVohhqDQxY?si=xdrr6sPW54CUXFpb
+
 
 ## PIB Press Release
 * Press Information Bureau Releases
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * PRS IN https://prsindia.org/
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* https://indianexpress.com/about/upsc-essentials/
 
 ## Current affairs THE Hindu
 * The Hindu Newspaper
