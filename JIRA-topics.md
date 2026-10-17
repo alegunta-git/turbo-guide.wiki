@@ -1,4 +1,5 @@
-How : refer to yt define agile title lists , extract links online tool , ask gemini to sort the list , use it for revision
+**How**
+refer to yt define agile title lists , extract links online tool , ask gemini to sort the list , use it for revision
 
 ## JIRA Topics
 
