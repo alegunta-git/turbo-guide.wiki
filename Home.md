@@ -1,32 +1,37 @@
-Tasks
+## Tasks
 * review roadmaps.sh 
+* tasks normal xls think nice format
+* 1p of cse i use at chrome 
+* travel log  cp data from cb wa
 
-## Reading Backlog
-Version 1
-* g search 
-* jira 
-* amz cto blog
-* agile links
-* bsa usr story reqs 
-* pm rita q300
-* yt cooking
-* Gita
-* wb letters
 
-Version 2 
-| Date      | Topic               | Comments                                        |
-|-----------|---------------------|-------------------------------------------------|
-| ong       | gsearch             | read key commands, blog 101 titles, ddg 10 cmd  |
-| Oct 14-17 | jira                | yt pl , k bks , prac sc keys                    |
-| Oct       | amz cto blog        | start from btm rdg pile , pdf key items         |
-| Oct       | agile links         | list pl (use ai) , rvw imp ones , glance others |
-| Nov       | bsa usr story reqs  | bsa clips , key bks practice , rvw reqs         |
-| Nov       | pm rita q300        | rd chapters , 2 per day , prac qs               |
-| Oct - Nov | yt cooking          | id items , wi , blogs , yt pl                   |
-| Oct - Nov | Gita                | daily 1 chapter , read summary                  |
-| Oct       | WB Letters          | daily 1 year                                    |
+## Home
+* Cln mirror 
+* Sb br2 bks
+* Dr files
+* Eenadu files
+* Maps
+* sb dr files and bks sort usage patterns
 
-## Topics
+
+
+## pfin
+* we exp 
+
+
+
+## Wrk 
+* Rel , Plan , jira tickets , milestones 
+* reqs , backlog tickets
+* sb lp make a list of todos 
+
+
+
+## Reading
+
+
+
+Topics
 * Lig : List key topics , Ref yt pl
 * Writing : Eng grammar , APA , Press release , Legal writing
 * PM tools : JIRA , pv , confluence 
@@ -39,11 +44,19 @@ Version 2
 * Mbbs : Top 10 bks , Yt pl 
 
 
-## YT
+## YT mv these to lig or whatever
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 * Swathy Gouda Yt https://youtube.com/@swathigowdayt3103?si=Amf2gmk9_uGbqV9U
 * Fundamentals of Generative AI and LLM https://youtube.com/playlist?list=PLgMDNELGJ1Ca_DduFvH6qfI1eapL48xOr&si=FPvugJ3jN975O7Cn
 * dsa long 8h https://www.youtube.com/watch?v=RBSGKlAvoiM&list=WL&index=8&pp=iAQB0gcJCTsMAYcqIYzvsAgC
+
+links jira
+* Learn Atlassian Jira https://youtube.com/playlist?list=PLs3DY-Wn823F3vr2VyVdfJaihZSUTR5Fq&si=YNPaLcnoDhEywuVN
+* Jira Administration   https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=2lfUC51WPMfu4o9h
+* JIRA HowTo  https://youtube.com/playlist?list=PLdhCuN0RYhlf4DzOv2tERkt1bvd2pyiVy&si=UvkbD2fK3V8QZRZU    
+* https://support.atlassian.com/jira-software-cloud/docs/jql-functions/
+* https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html
+* define agile pl https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
 
 
 co
