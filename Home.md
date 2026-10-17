@@ -14,6 +14,8 @@
 * sb dr files and bks sort usage patterns
 
 
+## Ideas 
+
 
 ## pfin
 * we exp 
@@ -28,7 +30,15 @@
 
 
 ## Reading
-
+* gsearch
+* WB Letters
+* agile links
+* yt lig
+* yt cooking
+* Gita
+* bsa usr story reqs
+* pm rita q300
+* amz cto blog https://www.allthingsdistributed.com/articles.html
 
 
 Topics
