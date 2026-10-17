@@ -6,19 +6,6 @@ Welcome to the turbo-guide wiki!
 * copilot https://copilot.microsoft.com/
 * gemini notebook https://notebook.google.com/?pli=1
 
-## PIB Press Release
-* Press Information Bureau Releases
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* PRS IN https://prsindia.org/
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-
-## Current affairs THE Hindu
-* The Hindu Newspaper
-* https://www.thehindubusinessline.com/news/
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts ( HL or underline headlines , which page)
-* ask ai key article the Hindu today upsc
 
 ## CTO
 * amz cto blog https://www.allthingsdistributed.com/articles.html
