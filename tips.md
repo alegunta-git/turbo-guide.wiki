@@ -32,3 +32,6 @@
 * todo list https://www.youtube.com/watch?v=vdM2rz88bUk&list=LL&index=3
 * journaling https://www.youtube.com/watch?v=eckRNoACcjI&list=LL&index=4
 * 
+
+## pdf
+* Annotate PDFs with a stylus or freehand on Android https://support.google.com/drive/answer/13207179?hl=en
