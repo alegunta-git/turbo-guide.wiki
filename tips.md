@@ -74,6 +74,11 @@
 ## Android
 * Take Screenshots on Samsung Without Buttons. https://youtu.be/328xagy8-KA?si=8GR0D3EYWP8kjKY5
 
+## ddg
+* https://www.hongkiat.com/blog/duckduckgo-search-tips/
+* https://www.popsci.com/diy/duckduckgo-tips/
+
+
 ## Chrome
 * chrome://whats-new/
 * reading mode chrome https://www.youtube.com/watch?v=c5eFL5LfdRA&list=LL&index=8
