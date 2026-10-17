@@ -1,37 +1,9 @@
 Welcome to the turbo-guide wiki!
 
-
 ## ai
 * chatgpt https://chatgpt.com/
 * copilot https://copilot.microsoft.com/
 * gemini notebook https://notebook.google.com/?pli=1
-
-
-## CTO
-* amz cto blog https://www.allthingsdistributed.com/articles.html
-* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
-
-## AMZ
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* amazon https://www.amazon.com/
-* goodreads https://www.goodreads.com/
-
-## Google
-* Google Blogs : https://blog.google/intl/en-in/
-* gemini release notes https://gemini.google/release-notes/
-* g finance https://www.google.com/finance/?hl=en
-* Trending Searches India https://trends.google.co.in/trending?geo=IN
-
-
-## Newspaper
-* https://www.andhrajyothy.com/
-* https://epaper.sakshi.com/
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.financialexpress.com/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://thebetterindia.com/
-* https://www.nytimes.com/
 
 ## Radio
 * [Mausam](https://mausam.imd.gov.in)  
@@ -42,9 +14,22 @@ Welcome to the turbo-guide wiki!
 * https://radiosindia.com/fmrainbowvijayawada.html
 
 
-## yt 
-* Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
-* https://www.youtube.com/@cityscaping
+## Newspaper
+* https://www.andhrajyothy.com/
+* https://epaper.sakshi.com/
+* [The Indian Express](https://indianexpress.com/)
+* https://www.financialexpress.com/
+* https://economictimes.indiatimes.com/?from=mdr
+* https://thebetterindia.com/
+* https://www.nytimes.com/
+* https://indianexpress.com/profile/columnist/tavleen-singh/
+
+## Sites
+* g finance https://www.google.com/finance/?hl=en
+* Trending Searches India https://trends.google.co.in/trending?geo=IN
+* amazon https://www.amazon.com/
+* goodreads https://www.goodreads.com/
+
 
 ## links fin
 data
