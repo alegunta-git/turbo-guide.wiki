@@ -57,6 +57,8 @@
 * https://youtu.be/oozRsI-EUic?si=MuR0F0PWwjcLYUqX
 * Pinch to zoom in and out of a video ft. OnlyJayus � �
 * https://youtu.be/-o81n-heK-A?si=Opz2zEAL101ZLb-q
+* yt to learn https://simpledecisionmaker.onrender.com/blogs/how-i-use-youtube-playlists-to-learn-fast-my-3-secret-steps/
+* copy url title https://gist.github.com/Subham-Maity/e6f499003c66d9329a2d0d8b34b5015a?permalink_comment_id=5751326
 
 ## gsearch
 * https://search.google/intl/en-IN/tips-tricks/
