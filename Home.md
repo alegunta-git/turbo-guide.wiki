@@ -1,9 +1,10 @@
 ## Tasks
+* Puja rvw prayer notes , print docs 
 * review roadmaps.sh 
 * tasks normal xls think nice format
 * 1p of cse i use at chrome 
 * travel log  cp data from cb wa
-
+* img  img g suite wbs tools
 
 ## Home
 * Cln mirror 
@@ -12,10 +13,6 @@
 * Eenadu files
 * Maps
 * sb dr files and bks sort usage patterns
-
-
-## Ideas 
-
 
 ## pfin
 * we exp 
