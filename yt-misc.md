@@ -1,4 +1,27 @@
 ## gtd
 
+
+## Study
+How to read a book & remember it well
+
+https://youtu.be/mL7pB0eTY7g?si=Tz_FQOZtgJEsDqGi
+
+Condensed notes, how to make & use
+
+https://youtu.be/R1GZYfINs-k?si=HrId7U8IB5QiL3RN
+
+How to Outline a Book with a PLOT GRID (Updated: 2025)
+
+https://youtu.be/Fd9_4efYEYQ?si=0uofQnOa-LS1nGBl
+
+Stay Organized with a Good Binder Setup
+
+https://youtu.be/OlroO42F4y0?si=wXpJoUO0d5GNCv3c
+
+10 best study habits for back to school 📖 how to keep them
+
+https://youtu.be/BdfoFY3Sp9k?si=EvCH233ej0GSHIm1
+
+
 ## warikoo
 * Printer Kharidein Ya Blinkit Se Print Mangayein? #shorts https://youtu.be/AL5lKkYuQuQ?si=Xb58E2OYddhm7GqV
