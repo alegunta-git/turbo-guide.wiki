@@ -5,6 +5,14 @@ SimpleGhar Hindi
 https://youtube.com/@simpleghar?si=nPUKY8PCN2LGk97A
 
 
+## Ms word
+http://ebook.online-convert.com/convert-to-epub
+
+MS-Word Time saving Trick: How to Delete Extra Blank Lines in a Word Doc...
+
+https://youtube.com/shorts/VrkeSPh-qPg?si=1DSXg4ufcDdgUURm
+
+
 
 ## Study
 How to read a book & remember it well
