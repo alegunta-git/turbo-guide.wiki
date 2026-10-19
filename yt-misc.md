@@ -4,6 +4,11 @@ SimpleGhar Hindi
 
 https://youtube.com/@simpleghar?si=nPUKY8PCN2LGk97A
 
+todo list https://www.youtube.com/watch?v=vdM2rz88bUk&list=LL&index=3
+
+journaling https://www.youtube.com/watch?v=eckRNoACcjI&list=LL&index=4
+
+This 2 Minute Spread Will Organize Your Entire Life. https://youtu.be/nrjjvY7oItI?si=QWK-uplbGOcIhUQB
 
 ## Ms word
 http://ebook.online-convert.com/convert-to-epub
@@ -15,6 +20,10 @@ https://youtube.com/shorts/VrkeSPh-qPg?si=1DSXg4ufcDdgUURm
 
 
 ## Study
+
+Expected Questions https://youtube.com/playlist?list=PLREWA51xRKys6qRKyIlhqmrNKSxjqVYtM&si=4Aj7OUuyAYEmnxcm
+
+
 How to read a book & remember it well
 
 https://youtu.be/mL7pB0eTY7g?si=Tz_FQOZtgJEsDqGi
