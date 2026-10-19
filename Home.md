@@ -1,13 +1,20 @@
 ## Reading
-* gsearch
+next
 * WB Letters
 * agile links
+
+sdlc
+* yt dsa shorts 
+* amz cto blog https://www.allthingsdistributed.com/articles.html
+* gsearch
+* bsa usr story reqs
+* pm rita q300
+
+
+lig 
 * yt lig
 * yt cooking
 * Gita
-* bsa usr story reqs
-* pm rita q300
-* amz cto blog https://www.allthingsdistributed.com/articles.html
 
 ## Notes
 Reading Topics
