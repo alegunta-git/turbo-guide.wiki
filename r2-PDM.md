@@ -1,8 +1,11 @@
-* R2 pdm handson : amz press release , amz white papers
-* R2 pdm tech : HTML , JSON , SQL , NP++
 
+todo
 add amz whitepapers or cert link from github
 add pm and sm qs links 
+
+## R2 PDM
+* R2 pdm handson : amz press release , amz white papers
+* R2 pdm tech : HTML , JSON , SQL , NP++
 
 ## amz 
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
@@ -10,8 +13,6 @@ add pm and sm qs links
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 * Google Blogs : https://blog.google/intl/en-in/
 * gemini release notes https://gemini.google/release-notes/
-
-
 
 ## tech
 
@@ -43,3 +44,44 @@ add pm and sm qs links
 * https://www.smartsheet.com/complete-glossary-project-management-terminology?srsltid=AU7gw4XO6p06trm1xA_zV3DZSyxsUqPTzNTdQUWBEH_7WwJcRBnQ7-wL
 * https://community.atlassian.com/forums/discussion/2285173/jira-terms-and-definitions-for-beginners-from-a-z-weekly-knowledge-growth-with-jira-guru-%E2%80%8D
 * https://definitiveglossary.com/jira-glossary
+
+## R4 BSA 
+* R4 BSA : yt bsa ,  tell stories , Test cases , RML patterns , user stories m goat , use case alistair
+
+## R4 PM
+R4 PM : WBS , Estimation (prcl) , PMBOK , Rita PMP , Glassdoor Qs PM , 300 qs , 
+
+
+## R5 mck tools
+* R5 mck ppt : minto pyramid , mck deck
+* R5 Search / xls : G Search operator , xls fin fx , xls Fin modeling
+
+
+## R6 devops
+* R6 Devops : CICD , GitHub , Jenkins , JIRA 
+
+JIRA
+links jira
+* Learn Atlassian Jira https://youtube.com/playlist?list=PLs3DY-Wn823F3vr2VyVdfJaihZSUTR5Fq&si=YNPaLcnoDhEywuVN
+* Jira Administration   https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=2lfUC51WPMfu4o9h
+* JIRA HowTo  https://youtube.com/playlist?list=PLdhCuN0RYhlf4DzOv2tERkt1bvd2pyiVy&si=UvkbD2fK3V8QZRZU    
+* https://support.atlassian.com/jira-software-cloud/docs/jql-functions/
+* https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html
+* define agile pl https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
+
+
+## R7 Design
+R7 design
+* Design Interface
+* DB Models
+* API Design
+* IA examples
+* UI Patterns
+* Web Design
+* Mobile Patterns
+
+
+o
+* R7 Dev Int : DSA , Grok OOAD , SD1 , SD2
+* R7 Case Int : case Wharton , case in point , guesstimation
+* R7 PDM Int : Decode , Crack PDM ,  Product Design
