@@ -85,3 +85,8 @@ o
 * R7 Dev Int : DSA , Grok OOAD , SD1 , SD2
 * R7 Case Int : case Wharton , case in point , guesstimation
 * R7 PDM Int : Decode , Crack PDM ,  Product Design
+
+
+## R8 pfin
+* R8 P Fin : online calc , p fin india , NISM IA1 , NISM IA2
+* R8 PFin Adv : etw mf , etw qs , yt case studies
