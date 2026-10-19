@@ -10,6 +10,12 @@ journaling https://www.youtube.com/watch?v=eckRNoACcjI&list=LL&index=4
 
 This 2 Minute Spread Will Organize Your Entire Life. https://youtu.be/nrjjvY7oItI?si=QWK-uplbGOcIhUQB
 
+## Notepad
+Notepad++ Tips & Tricks
+
+https://youtube.com/playlist?list=PLM8g-Wj2IylLKkMxyQDDLYXJC0_zUwqq8&si=R5rSapFKKRwk_cbM
+
+
 ## Ms word
 http://ebook.online-convert.com/convert-to-epub
 
