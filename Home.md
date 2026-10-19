@@ -16,6 +16,37 @@ lig
 * yt cooking
 * Gita
 
+## Ideas
+* capture random thoughts for CRF areas
+
+**Next**
+
+* Explore [roadmap.sh](http://roadmap.sh) find key items 
+
+## 
+
+**SDMB**
+
+* Explore 2w nearby areas  
+* krp explore shop near v temple , find donne small size , donate  
+* Etw img for stocks analyze w gemini  
+* bus route 300 , 507  
+* Q Bank : update wi for 300qs ,
+
+**Done**
+
+* *Download upsc topper notes ( id 20\)*  
+  * *id key themes*  
+  * *Download relevant docs*   
+* *Fin 2 by 2 Quadrant*  
+  * *reading etw , pins , ask ai specific scenario qs*  
+  * *Investment*  
+* *add key imgs gd*  
+  * *Copied a lot of items from pinterest*  
+  * *This is a mess , find a solution*
+
+
+
 ## Notes
 Reading Topics
 * Lig : List key topics , Ref yt pl
