@@ -175,7 +175,10 @@
 ## devices
 * Keyboard or mouse connect in tablet & mobile | android tablet important ... https://youtu.be/rrtpaytOYR0?si=7z89c_Nw3ZdpbokO
 * https://www.guidingtech.com/run-google-chrome-on-amazon-fire-tv-stick/
+* Every Hidden iPhone App Feature Explained in 16 Minutes https://youtu.be/L_og3jgbyT8?si=aX6MVyG8MLWh0B7k
+* How to Download any Book Pdf for Free | 5 websites to download any book ... https://youtu.be/D3P2zcIXSOk?si=xpQClNhZ6cjS8hEI
 
 
 ## pfin
 * https://timesofindia.indiatimes.com/business/india-business/you-earn-save-and-invest-but-are-you-financially-literate-10-questions-to-ask/articleshow/135010869.cms
+* Studied 100+ Rejected Family Health Insurance Claims, Here Are the 12 ... https://youtu.be/nANvK9OLuUQ?si=YIqR_h_gZjKvxKmH
