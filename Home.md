@@ -9,11 +9,6 @@
 * pm rita q300
 * amz cto blog https://www.allthingsdistributed.com/articles.html
 
-## Wrk 
-* Rel , Plan , jira tickets , milestones 
-* reqs , backlog tickets
-* sb lp make a list of todos 
-
 ## Notes
 Reading Topics
 * Lig : List key topics , Ref yt pl
