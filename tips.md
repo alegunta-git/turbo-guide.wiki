@@ -66,6 +66,7 @@
 * https://www.google.com/intl/en_us/search/howsearchworks/features/
 * https://support.google.com/websearch/answer/2466433?hl=en
 * https://www.spyfu.com/blog/search-features-defined/
+* https://www.sistrix.com/ask-sistrix/google-index-google-bot-crawler/google-serp-features-result-types-in-the-search-results/
 
 ## pdf
 * Annotate PDFs with a stylus or freehand on Android https://support.google.com/drive/answer/13207179?hl=en
@@ -79,7 +80,7 @@
 ## ddg
 * https://www.hongkiat.com/blog/duckduckgo-search-tips/
 * https://www.popsci.com/diy/duckduckgo-tips/
-
+* https://jerrynsh.com/how-to-google-with-a-bang/
 
 ## Chrome
 * chrome://whats-new/
@@ -179,4 +180,8 @@
 
 ## devices
 * Keyboard or mouse connect in tablet & mobile | android tablet important ... https://youtu.be/rrtpaytOYR0?si=7z89c_Nw3ZdpbokO
+* https://www.guidingtech.com/run-google-chrome-on-amazon-fire-tv-stick/
 
+
+## pfin
+* https://timesofindia.indiatimes.com/business/india-business/you-earn-save-and-invest-but-are-you-financially-literate-10-questions-to-ask/articleshow/135010869.cms
