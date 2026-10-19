@@ -1,12 +1,5 @@
 * id list of tools , img gd , cp url links from yt rvsn section 2h effort 
 
-## gtd
-* todo list https://www.youtube.com/watch?v=vdM2rz88bUk&list=LL&index=3
-* journaling https://www.youtube.com/watch?v=eckRNoACcjI&list=LL&index=4
-* Expected Questions https://youtube.com/playlist?list=PLREWA51xRKys6qRKyIlhqmrNKSxjqVYtM&si=4Aj7OUuyAYEmnxcm
-* This 2 Minute Spread Will Organize Your Entire Life. https://youtu.be/nrjjvY7oItI?si=QWK-uplbGOcIhUQB
-
-
 ## ai
 * voice gpt https://youtu.be/kykP8fy1a9Q?si=7DJmUvV5tC8OzSrP
 * nano bana editing pic https://www.youtube.com/watch?v=nsH415vbzUo&list=LL&index=9
@@ -131,6 +124,7 @@
 
 
 ## gsuite
+* How to Use Google Keep Formatting Tools on Web (Rich Text Controls) https://youtu.be/i9vdrMfJm9g?si=L8P2FV6t6jN_E7bp
 * assign tasks comments in gdocs https://www.youtube.com/watch?v=DtkQyPAAyVc&list=LL&index=5
 * custom blokcs gdocs https://www.youtube.com/watch?v=6qMIpuQmAOk&list=LL&index=7
 * g lens https://www.youtube.com/watch?v=UUqIS9db-Q4&list=LL&index=6
