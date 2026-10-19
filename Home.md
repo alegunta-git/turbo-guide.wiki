@@ -1,31 +1,3 @@
-## Tasks
-* Puja rvw prayer notes , print docs 
-* review roadmaps.sh 
-* tasks normal xls think nice format
-* 1p of cse i use at chrome 
-* travel log  cp data from cb wa
-* img  img g suite wbs tools
-
-## Home
-* Cln mirror 
-* Sb br2 bks
-* Dr files
-* Eenadu files
-* Maps
-* sb dr files and bks sort usage patterns
-
-## pfin
-* we exp 
-
-
-
-## Wrk 
-* Rel , Plan , jira tickets , milestones 
-* reqs , backlog tickets
-* sb lp make a list of todos 
-
-
-
 ## Reading
 * gsearch
 * WB Letters
@@ -37,15 +9,10 @@
 * pm rita q300
 * amz cto blog https://www.allthingsdistributed.com/articles.html
 
-
-## YT
-* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
-* Swathy Gouda Yt https://youtube.com/@swathigowdayt3103?si=Amf2gmk9_uGbqV9U
-* https://shareatdoorstep.com/our-story/
-* Jeetu Bhaiya Best Dialogue & Scenes https://youtube.com/playlist?list=PLpuX4JsGC8D0T30nWRt-NhS59i3fLewc0&si=tTJpQe3UZ9uTIlpK
-* https://www.youtube.com/@cityscaping
-
-
+## Wrk 
+* Rel , Plan , jira tickets , milestones 
+* reqs , backlog tickets
+* sb lp make a list of todos 
 
 ## Notes
 Reading Topics
