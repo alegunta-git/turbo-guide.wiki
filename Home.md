@@ -9,6 +9,7 @@
 * bsa usr story reqs
 * Gita
 * pm rita q300
+* https://www.androidpolice.com/author/anu-joy/
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 
 
