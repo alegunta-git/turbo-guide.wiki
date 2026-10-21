@@ -1,5 +1,3 @@
-* R1 UPSC : The hindu editorial , PIB press release
-
 ## Reports
 * list of ministries goi
 * Committees
@@ -14,23 +12,14 @@
 
 
 ## Polity
-* 2nd ARC Report
-* Constitution of India  https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf
 * Usa constitution https://www.govinfo.gov/content/pkg/CDOC-106sdoc27/pdf/CDOC-106sdoc27.pdf
-* Imp acts
-* List of gov acts
-* https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/10/202407091369269213.pdf
-* https://prsindia.org/acts/parliament
-* https://www.clearias.com/100-must-know-acts-indian-parliament/
 * Imp judgement 
 
 ## Economy
-* Economic Survey (Latest)
 * eco survey https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf
 * Budget (Latest)
 * Finance Commission Report (Latest)
 * Niti Aayog Action Agenda
-* vikaspedia
 * Arthapedia https://ies.gov.in/arthapedia/concept-index
 
 
