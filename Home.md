@@ -27,9 +27,17 @@ Reading Topics
 * CSE : Top 10 books , Gate pl
 * Mbbs : Top 10 bks , Yt pl 
 
-**Etw reading list**
+Etw reading list
 * guidelines , fin plan   
 * excel fx  , learn and keep it  
 * Qs  , mutual fund  
 * tax  , health Insurance , travel , data points  
 * blog Dhirendra  , Uma
+
+
+Yt niche
+* Cooking Videos , interview, fashion and style tips
+* Health & Fitness Tips , DIY Crafts ,  Drawing & sketching tutorials
+* City tour , travel vlogging, Food & Restaurant Reviews
+* Book review , Car & bike News/Reviews , Trailer and Movie Reactions
+* Gardening Tips & Tricks
