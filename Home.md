@@ -9,6 +9,8 @@
 * bsa usr story reqs
 * Gita
 * pm rita q300
+* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
+
 
 
 ## Notes
