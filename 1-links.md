@@ -1,10 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-## ai
-* chatgpt https://chatgpt.com/
-* copilot https://copilot.microsoft.com/
-* gemini notebook https://notebook.google.com/?pli=1
-
 ## PIB Press Release
 * Press Information Bureau Releases
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
