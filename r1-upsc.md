@@ -1,24 +1,5 @@
 * R1 UPSC : The hindu editorial , PIB press release
 
-links
-* UPSC CSE 2028 Beginner Strategy by AIR 207 Sugandha  Gupta https://youtu.be/ySVohhqDQxY?si=xdrr6sPW54CUXFpb
-
-
-## PIB Press Release
-* Press Information Bureau Releases
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* PRS IN https://prsindia.org/
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* https://indianexpress.com/about/upsc-essentials/
-
-## Current affairs THE Hindu
-* The Hindu Newspaper
-* https://www.thehindubusinessline.com/news/
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* vishnuias posts https://www.youtube.com/@VISHNUIASACADEMY/posts ( HL or underline headlines , which page)
-* ask ai key article the Hindu today upsc
-
 ## Reports
 * list of ministries goi
 * Committees
@@ -52,39 +33,6 @@ links
 * vikaspedia
 * Arthapedia https://ies.gov.in/arthapedia/concept-index
 
-## Geopgraphy
-* Maps
-* Geography : Oxford Atlas ( Map Reading) , Leo
-
-
-## History
-* History : Timelines
-
-## Books
-**IIT 10-12**
-* Maths
-* Chemistry
-* Physics
-* Biology
-
-**NCERT 6-12**
-* History
-* Geography
-* Old history 
-* Old geography
-* Polity
-* Economics
-* Science
-
-**Core Books**
-* Polity lakshmikant h
-* IR - Pavneet
-* Eco - Sanjiv Verma
-* https://www.vajiraoiasacademy.com/old-ncert-books/
-
-## Others
-* Essay Writing : Essays Disha 151 (Prewriting / Refine / Revise)
-* DAR : SWOT analysis
 
 ## newspaper
 
