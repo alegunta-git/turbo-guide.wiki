@@ -1,6 +1,7 @@
 add amz whitepapers or cert link from github
 
 ## Topics
+* R1 UPSC : The hindu editorial , PIB press release
 * R2 pdm handson : amz press release , amz white papers
 * R2 pdm tech : HTML , JSON , SQL , NP++
 * R4 BSA : yt bsa ,  tell stories , Test cases , RML patterns , user stories m goat , use case alistair
