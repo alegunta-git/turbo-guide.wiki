@@ -8,6 +8,7 @@ add amz whitepapers or cert link from github
 * R4 PM : WBS , Estimation (prcl) , PMBOK , Rita PMP , Glassdoor Qs PM , 300 qs , 
 * R5 mck ppt : minto pyramid , mck deck
 * R5 Search / xls : G Search operator , xls fin fx , xls Fin modeling
+* R6 Devops : CICD , GitHub , Jenkins , JIRA 
 * R7 Design Design Interface , DB Models , API design , Mobile Patterns, IA eg , UI Patterns , Web design 
 * R7 Dev Int : DSA , Grok OOAD , SD1 , SD2
 * R7 Case Int : case Wharton , case in point , guesstimation
@@ -45,13 +46,7 @@ SDLC
 * https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/
 
 
-
-
-## R6 devops
-* R6 Devops : CICD , GitHub , Jenkins , JIRA 
-
 JIRA
-links jira
 * Learn Atlassian Jira https://youtube.com/playlist?list=PLs3DY-Wn823F3vr2VyVdfJaihZSUTR5Fq&si=YNPaLcnoDhEywuVN
 * Jira Administration   https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=2lfUC51WPMfu4o9h
 * JIRA HowTo  https://youtube.com/playlist?list=PLdhCuN0RYhlf4DzOv2tERkt1bvd2pyiVy&si=UvkbD2fK3V8QZRZU    
