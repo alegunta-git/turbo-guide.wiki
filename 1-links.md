@@ -5,6 +5,7 @@ Welcome to the turbo-guide wiki!
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * PRS IN https://prsindia.org/
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* https://prsindia.org/acts/parliament
 
 ## Current affairs THE Hindu
 * https://indianexpress.com/about/upsc-essentials/
