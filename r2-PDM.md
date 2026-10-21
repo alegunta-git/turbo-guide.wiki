@@ -1,23 +1,8 @@
-
-todo
 add amz whitepapers or cert link from github
-add pm and sm qs links 
 
 ## R2 PDM
 * R2 pdm handson : amz press release , amz white papers
 * R2 pdm tech : HTML , JSON , SQL , NP++
-
-## amz 
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* amz cto blog https://www.allthingsdistributed.com/articles.html
-* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
-* Google Blogs : https://blog.google/intl/en-in/
-* gemini release notes https://gemini.google/release-notes/
-
-## tech
-
-
-
 
 ## DSA
 * Fundamentals of Generative AI and LLM https://youtube.com/playlist?list=PLgMDNELGJ1Ca_DduFvH6qfI1eapL48xOr&si=FPvugJ3jN975O7Cn
@@ -80,12 +65,10 @@ R7 design
 * Web Design
 * Mobile Patterns
 
-
 o
 * R7 Dev Int : DSA , Grok OOAD , SD1 , SD2
 * R7 Case Int : case Wharton , case in point , guesstimation
 * R7 PDM Int : Decode , Crack PDM ,  Product Design
-
 
 ## R8 pfin
 * R8 P Fin : online calc , p fin india , NISM IA1 , NISM IA2
