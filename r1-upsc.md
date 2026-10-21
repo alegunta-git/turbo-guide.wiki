@@ -12,7 +12,6 @@
 
 
 ## Polity
-* Usa constitution https://www.govinfo.gov/content/pkg/CDOC-106sdoc27/pdf/CDOC-106sdoc27.pdf
 * Imp judgement 
 
 ## Economy
