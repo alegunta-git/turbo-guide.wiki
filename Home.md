@@ -27,3 +27,9 @@ Reading Topics
 * CSE : Top 10 books , Gate pl
 * Mbbs : Top 10 bks , Yt pl 
 
+**Etw reading list**
+* guidelines , fin plan   
+* excel fx  , learn and keep it  
+* Qs  , mutual fund  
+* tax  , health Insurance , travel , data points  
+* blog Dhirendra  , Uma
