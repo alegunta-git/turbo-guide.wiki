@@ -1,5 +1,5 @@
 ## Reading
-* agile links
+* agile links https://github.com/alegunta-git/turbo-guide/wiki/yt-agile
 * jt niche type kw
 * amz cto blog https://www.allthingsdistributed.com/articles.html
 * gsearch
