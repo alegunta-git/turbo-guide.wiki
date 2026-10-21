@@ -1,15 +1,3 @@
-## gtd
-
-SimpleGhar Hindi
-
-https://youtube.com/@simpleghar?si=nPUKY8PCN2LGk97A
-
-todo list https://www.youtube.com/watch?v=vdM2rz88bUk&list=LL&index=3
-
-journaling https://www.youtube.com/watch?v=eckRNoACcjI&list=LL&index=4
-
-This 2 Minute Spread Will Organize Your Entire Life. https://youtu.be/nrjjvY7oItI?si=QWK-uplbGOcIhUQB
-
 ## Notepad
 Notepad++ Tips & Tricks
 
