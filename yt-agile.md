@@ -1,12 +1,4 @@
 
-* [When can a SPRINT BE CANCELLED in Agile / Scrum project? | Interview Tips](https://www.youtube.com/watch?v=hmLFf78UOZY&t=37s)
-* [Agile Transformation Explained](https://www.youtube.com/watch?v=Casc8LymOKw)
-* [Agile transofrmation DECK link](https://www.leadingagile.com/2017/10/talk-agile-transformations-explained-mike-cottmeyer-live-agile-dc/)
-* [Story Points vs Hours: What’s Better and Why You Should Care](https://www.youtube.com/watch?v=uPEXeFBNG5g)
-* [ASB #3 - Story Points Vs Hours (the real story)](https://www.youtube.com/watch?v=TfPo95bWxU4)
-
-
-
 * [Agile Estimation Reference Story Technique with Examples](https://www.youtube.com/watch?v=-TLQNoPoyEE)
 * [Effort Estimation Vs Story Point Estimation for Scrum Master, Product Owner and Agile teams]( youtube.com/watch?v=FY2WtRZUl5A)
 * [Effort Estimation Vs Story Point Estimation for Scrum Master, Product Owner and Agile teams]( youtube.com/watch?v=FY2WtRZUl5A)
