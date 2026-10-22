@@ -12,6 +12,7 @@
 * [CSM®️ or PSM™ - Which Certificate Is More Valuable?](https://www.knowledgehut.com/blog/agile/csm-or-psm-which-certificate-is-more-valuable)
 * [Test Driven Development vs Behavior Driven Development](https://www.youtube.com/watch?v=Bq_oz7nCNUA)
 * [Using a Whole Team Approach for Agile Testing](https://www.youtube.com/watch?v=Y7cvGEQb1mA)
+***
 * [Scrum Pocket Guide](https://guntherverheyen.com/tag/scrum-pocket-guide/)
 * [Scrum and Agile Best Practices (English) - Conference for EPAM](https://www.youtube.com/watch?v=4ogN-l5b9Ks)
 * [Agile Scrum Full Course In 4 Hours | Agile Scrum Master Training | Agile Training Video |Simplilearn](https://www.youtube.com/watch?v=VFQtSqChlsk)
