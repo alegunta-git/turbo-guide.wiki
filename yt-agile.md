@@ -1,6 +1,7 @@
-* [Scrum master and other videos - Sunand sharma](https://youtube.com/c/CareersTalk )
-* [Agile digest - Niladri Mahapatra](https://youtube.com/c/AgileDigest)
-* [Agile maturity and agile assessment](https://youtu.be/XtESMQ2wcm8)
+
+
+
+
 * [Scrum master interview questions series - Saket Bansal](https://www.youtube.com/watch?v=BW5zaagUqKo&list=PLWcvFkRbuunn534zhHAQ0pn0uJ2sCXgjo)
 * [Agile discussion videos](https://youtube.com/c/AgileforHumans)
 * [Agile mindset](https://youtu.be/_D07r_II-4I)
@@ -13,6 +14,9 @@
 * [Can Kanban be used with/instead of LeSS or Scrum? WHO is asking and WHY?](https://www.youtube.com/watch?v=Ryw_3UKL05U)
 * [SORTING THINGS OUT: DESIGN VS. LEAN VS. SYSTEM THINKING, WITH TOM MELLOR](https://www.youtube.com/watch?v=7ptRWj6QjQI)
 * [Scaling Agile | WHAT IS SCALING AGILE? | Scaled Agile Introduction | What is scaled agile?](https://www.youtube.com/watch?v=JUr2iuxLX0Y)
+
+
+*** 
 * [What is the Product Owner Career Path?](https://www.youtube.com/watch?v=bGhKyfj01A0)
 * [Product Owner Vs Product Manager | Product Management | Invensis Learning](https://www.youtube.com/watch?v=Zp-Xd495gik)
 * [Agile Scrum Full Course In 4 Hours | Agile Scrum Master Training | Agile Training Video |Simplilearn](https://www.youtube.com/watch?v=VFQtSqChlsk)
