@@ -1,22 +1,4 @@
 
-* [Defining Success in Large Scale Agile Transformation](https://www.youtube.com/watch?v=6a5mC2BtkGQ)
-* [How does Agile coaching help Agile transformations?](https://www.youtube.com/watch?v=QIB7Jxldmns)
-* [Keys to Success in Agile Transformations](https://www.youtube.com/watch?v=ecOkffvmGMk)
-* [Webinar: Increasing the Efficiency of Agile Transformations](https://www.youtube.com/watch?v=t4VC5cFthbw)
-* [Agile Transformation Myths with Jesse Fewell](https://www.youtube.com/watch?v=UM6VKuVJKF8)
-* [EP21 - Enterprise Agile Planning - [ITBM ValueTalks]](https://www.youtube.com/watch?v=_AvCCKwypgk)
-* [Digital Transformation for SMEs](https://www.youtube.com/watch?v=ObilETcBHYk)
-* [Certified Scrum Master Full Course | Scrum Master Training | Scrum Master Course | Simplilearn](https://www.youtube.com/watch?v=YqAZi5poCmo)
-* [WHAT IS AGILE LEADERSHIP? // The Top 3 Principles of Leading for Business Agility](https://www.youtube.com/watch?v=JQQZ5bmrtSg)
-* "[Agility in Leadership](WATCH MORE OF MY VIDEOS
-* ○ My channel - https://www.youtube.com/channel/UCPMe...
-* ○ The 6 Enablers of Business Agility - https://www.youtube.com/watch?v=ZSLPj...
-* ○ VUCA, Extinction Events & Business Agility - https://www.youtube.com/watch?v=r_0Dz...
-* ○ Exploiting vs Exploring: Maning for Innovation - https://www.youtube.com/watch?v=wXmwb...
-* ○ What is Business Agility - https://www.youtube.com/watch?v=13fOH...
-* )"
-* [Agile Leadership: The Journey from Doing Agile to Being Agile](https://www.youtube.com/watch?v=mlWJg5jcfbI)
-* [Twenty years of agile - Thoughtworks Technology Podcast](https://www.youtube.com/watch?v=BIbYIiLpf8Y)
 ***
 * [Agile Leadership Practices | Webinar | Learnovative](https://www.youtube.com/watch?v=-LIPkr6UD_k)
 * [Open Mic : Agile Banking – Developing applications that customers love in a rigid environment!](https://www.youtube.com/watch?v=yQGUDOGRWrg)
