@@ -1,14 +1,4 @@
 
-* [Agile Afternoon Panel - Episode 1](https://www.youtube.com/watch?v=rgFD6JZoAZk)
-* [Agile Afternoon Panel - Episode 2](https://www.youtube.com/watch?v=Iebf_Pw8YBg&t=304s)
-* [Agile Afternoon Panel - Episode 3](https://www.youtube.com/watch?v=_7UeLocAP68)
-* [Agile Stories - What is Agile to You?](https://www.youtube.com/watch?v=FCBVsSw5Jtw&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o)
-* [Agile Stories - How Long Does It Take To Become Agile?](https://www.youtube.com/watch?v=VvIhdjUBT5s&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=2)
-* [Agile Stories: Scrum Framework and Roles](https://www.youtube.com/watch?v=qyUjA1U6Fuc&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=3)
-* [Agile Stories - How does Scrum work?](https://www.youtube.com/watch?v=BfMi3sYT1Ss&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=4)
-* [Agile Stories - Scrum Master Role in practice (Part 1)](https://www.youtube.com/watch?v=z1W8DCmiga4&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=5)
-* [Agile Stories - Scrum Master role in practice (Part 2)](https://www.youtube.com/watch?v=OUhtg_2uzn4&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=6)
-* [Agile Stories - Product Owner Role in practice (Part I)](https://www.youtube.com/watch?v=wwlX3reWIak&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=7)
 ***
 * [Let's talk about Agile #1: Scrum Master & Product Owner – Two sides of the same coin](https://www.youtube.com/watch?v=Zlimt2JGhoc&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=8)
 * [Let's talk about Agile #2: 10 years of Agile in Serbia – Where do we go from here?](https://www.youtube.com/watch?v=QdzBtbnYIB0&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=9)
@@ -23,6 +13,7 @@
 * [Tribal Qonf: "The Business Value of Testing" by Pradeep Soundararajan](https://www.youtube.com/watch?v=samQjS4rOIk)
 * [The Test tribe](https://www.youtube.com/channel/UC09Myr77xB6vAOZ7qky3MdQ)
 * [Webinar - Agile Transformation Case Study](https://www.youtube.com/watch?v=FqT4sBvwmW0)
+***
 * [Introduction to Agile - Transformation, Best Practices and Common Problems](https://www.youtube.com/watch?v=fCE1PmtbGXQ)
 * [everaging Disciplined Agile® and Agile Transformation Challenges](https://www.youtube.com/watch?v=q2LP0nE02XY&t=4315s)
 * [Agile Transformation at Bosch](https://www.youtube.com/watch?v=jYpAVKgqFig)
