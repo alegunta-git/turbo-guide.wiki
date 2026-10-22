@@ -1,18 +1,5 @@
 
 ***
-* [Agile Leadership Practices | Webinar | Learnovative](https://www.youtube.com/watch?v=-LIPkr6UD_k)
-* [Open Mic : Agile Banking – Developing applications that customers love in a rigid environment!](https://www.youtube.com/watch?v=yQGUDOGRWrg)
-* [5 REASONS YOUR AGILE TRANSFORMATION WILL FAIL // and What You Can Do About it](https://www.youtube.com/watch?v=gdgUmaJeNwA)
-* [Aligning Leadership Using Value Stream Mapping By Eshwar Jakkula](https://www.youtube.com/watch?v=fj3ihXvX1-4)
-* [Measuring Success With SAFe – Some Practical Tips By Ashwinee Kalkura](https://www.youtube.com/watch?v=RzgR4H08_Uk)
-* [KANBAN Class Of Service](https://www.youtube.com/watch?v=8rCOKp6fMh0)
-* [WIP: why limiting work in progress makes sense (Kanban)](https://www.youtube.com/watch?v=W92wG-HW8gg)
-* [A guide to PI Planning in Jira (+ plugins)](https://jexo.io/blog/guide-to-pi-planning-jira/)
-* [USER STORY MAPS – WHEN TO USE?](https://thediaryofanagilecoach.wordpress.com/2021/10/09/user-story-maps-when-to-use/)
-* [CSM®️ or PSM™ - Which Certificate Is More Valuable?](https://www.knowledgehut.com/blog/agile/csm-or-psm-which-certificate-is-more-valuable)
-* [Test Driven Development vs Behavior Driven Development](https://www.youtube.com/watch?v=Bq_oz7nCNUA)
-* [Using a Whole Team Approach for Agile Testing](https://www.youtube.com/watch?v=Y7cvGEQb1mA)
-***
 * [Scrum Pocket Guide](https://guntherverheyen.com/tag/scrum-pocket-guide/)
 * [Scrum and Agile Best Practices (English) - Conference for EPAM](https://www.youtube.com/watch?v=4ogN-l5b9Ks)
 * [Agile Scrum Full Course In 4 Hours | Agile Scrum Master Training | Agile Training Video |Simplilearn](https://www.youtube.com/watch?v=VFQtSqChlsk)
@@ -35,6 +22,7 @@
 * [User Stories & More with Mike Cohn from Mountain Goat Software! - The Agile Standup Podcast](https://www.youtube.com/watch?v=_RTgjJaVFn0)
 * [Using The ROAM Model – How to Stop Risks from Screwing Up Your Projects!](https://www.youtube.com/watch?v=_RTgjJaVFn0)
 * [A guide to understanding story points in Agile](https://jexo.io/blog/guide-to-understanding-story-points/)
+***
 * [THE FIBONACCI SEQUENCE AND THE CONE OF UNCERTAINTY](https://blog.agileskills.de/en/the-fibonacci-sequence-and-the-cone-of-uncertainty/)
 * [AGILE RETROSPECTIVES IDEAS: GAMES FOR YOUR NEXT RETROSPECTIVE](https://luis-goncalves.com/agile-retrospectives-ideas-exercises/)
 * [Top 50 Agile & Scrum FAQ Course](https://www.youtube.com/watch?v=-o9bAedUYg8)
