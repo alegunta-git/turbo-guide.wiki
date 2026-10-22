@@ -1,10 +1,4 @@
 
-
-
-
-* [Scrum master interview questions series - Saket Bansal](https://www.youtube.com/watch?v=BW5zaagUqKo&list=PLWcvFkRbuunn534zhHAQ0pn0uJ2sCXgjo)
-* [Agile discussion videos](https://youtube.com/c/AgileforHumans)
-* [Agile mindset](https://youtu.be/_D07r_II-4I)
 * [Infosys scrum master interview questions](https://www.youtube.com/watch?v=PP4D2suWrt0)
 * [Agile digest - Scrum metrics](https://www.youtube.com/watch?v=O_gzadW_Sb8)
 * [How to measure your organization agility](https://www.youtube.com/watch?v=J1x7Tw_mP9k)
