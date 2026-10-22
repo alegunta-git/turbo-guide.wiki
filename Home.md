@@ -1,15 +1,5 @@
-## Reading
-* agile links https://github.com/alegunta-git/turbo-guide/wiki/yt-agile
-* amz cto blog https://www.allthingsdistributed.com/articles.html
-* https://www.androidpolice.com/author/anu-joy/
-* gsearch
-* yt dsa shorts - need syllabus 
-* bsa usr story reqs
-* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
-* Gita
-* pm rita q300
-* yt lig
-* yt cooking
+Add quotes
+Table scalability 
 
 
 
