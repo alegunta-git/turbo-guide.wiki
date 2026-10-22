@@ -1,21 +1,5 @@
 
-***
-* [Agile 2, The Next Iteration of Agile](https://www.youtube.com/watch?v=D-1APFZvwVg)
-* [35 Fleshed-Out Scrum Master Interview Questions and Answers [2020]](https://blog.codegiant.io/scrum-master-interview-questions-26987f833050)
-* [McKinsey’s “Agile Transformation Office” is the Final Nail in the Coffin](https://hackernoon.com/mckinseys-agile-transformation-office-is-the-final-nail-in-the-coffin-7x3937vn)
-* [agile scrum DUMP 3.2GB ( may be spam)](https://send.cm/d2cstudtgvg5)
-* [CREATE A TEAM AGREEMENT FOR YOUR REMOTE TEAM](https://www.collaborationsuperpowers.com/42-how-to-create-a-team-agreement-for-your-remote-team/)
-* [50+ Short videos on Agile, Scrum and Job Interview Q&A](https://www.youtube.com/playlist?list=PLAcuRjqINIMRLeZLnUHwAkMbAyqVca53w)
-* [Scrum Questions: Seven Simple Issues and Complex Answers from LinkedIn Polls](https://www.scrum.org/resources/blog/scrum-questions-seven-simple-issues-and-complex-answers-linkedin-polls)
-* [The Top 3 Challenges Companies Face During the Transition to Scrum](https://resources.scrumalliance.org/Article/3-challenges-companies-face-transition-scrum?utm_content=171623055&utm_medium=social&utm_source=linkedin&hss_channel=lcp-871226)
-* [Top Scrum Master Challenges & Ways To Overcome Them](https://www.knowledgehut.com/blog/agile/5-hurdles-that-scrum-masters-commonly-face)
-* [New Scrum Masters starting their journey- Scrum Masters Guild UK](https://www.youtube.com/watch?v=pxgps0EY5sE)
-* [How to run more effective daily standup meetings](https://www.range.co/blog/complete-guide-daily-standup-meeting-agenda)
-* [Agile Estimation - event by Scrum Masters Guild UK (Telegram group)](https://www.youtube.com/watch?v=Jh-7fRDgvG4)
-* [Role of Product Owner in Digital Transformation Webinar](https://www.youtube.com/watch?v=3U6Os-lXm2Q&t=1330s)
-* [User Stories & More with Mike Cohn from Mountain Goat Software! - The Agile Standup Podcast](https://www.youtube.com/watch?v=_RTgjJaVFn0)
-* [Using The ROAM Model – How to Stop Risks from Screwing Up Your Projects!](https://www.youtube.com/watch?v=_RTgjJaVFn0)
-* [A guide to understanding story points in Agile](https://jexo.io/blog/guide-to-understanding-story-points/)
+
 ***
 * [THE FIBONACCI SEQUENCE AND THE CONE OF UNCERTAINTY](https://blog.agileskills.de/en/the-fibonacci-sequence-and-the-cone-of-uncertainty/)
 * [AGILE RETROSPECTIVES IDEAS: GAMES FOR YOUR NEXT RETROSPECTIVE](https://luis-goncalves.com/agile-retrospectives-ideas-exercises/)
