@@ -1,16 +1,4 @@
 
-* [What is the Product Owner Career Path?](https://www.youtube.com/watch?v=bGhKyfj01A0)
-* [Product Owner Vs Product Manager | Product Management | Invensis Learning](https://www.youtube.com/watch?v=Zp-Xd495gik)
-* [Agile Scrum Full Course In 4 Hours | Agile Scrum Master Training | Agile Training Video |Simplilearn](https://www.youtube.com/watch?v=VFQtSqChlsk)
-* [Agile Metrics on the field](https://youtu.be/Z24ERfL1F0A)
-* [Using Agile + OCM: For better outcomes](https://youtu.be/BCbI_yHe-Ho)
-* [Why the Nexus Daily Scrum is not Scrum of Scrums: 4 Differences Every Scrum Master Needs to Know](https://www.scrum.org/resources/blog/why-nexus-daily-scrum-not-scrum-scrums-4-differences-every-scrum-master-needs-know)
-* [NEELAN CHOKSI: Beyond DevOps: Measuring the Flow of Business Value in software](https://www.youtube.com/watch?v=84RGYPVAuKo)
-* [Scrum Guide 2020 - Ask an expert](https://www.youtube.com/watch?v=aynOQk0GzKQ)
-* [Humanising Organisations with Scrum - Episode # 1 - Interview with Mike Cohn](https://www.youtube.com/watch?v=wTD1Z-L8oaw)
-* [Humanising Organisations with Scrum - Episode # 3 - with Steve](https://www.youtube.com/watch?v=OcZl3az9OdQ)
-* [Webinar on "Top 10 Scrum Anti-Patterns to avoid"](https://www.youtube.com/watch?v=GqPdroOEww0)
-***
 * [Agile Afternoon Panel - Episode 1](https://www.youtube.com/watch?v=rgFD6JZoAZk)
 * [Agile Afternoon Panel - Episode 2](https://www.youtube.com/watch?v=Iebf_Pw8YBg&t=304s)
 * [Agile Afternoon Panel - Episode 3](https://www.youtube.com/watch?v=_7UeLocAP68)
