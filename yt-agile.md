@@ -1,19 +1,4 @@
 
-* [Tribal Qonf: "The Business Value of Testing" by Pradeep Soundararajan](https://www.youtube.com/watch?v=samQjS4rOIk)
-* [The Test tribe](https://www.youtube.com/channel/UC09Myr77xB6vAOZ7qky3MdQ)
-* [Webinar - Agile Transformation Case Study](https://www.youtube.com/watch?v=FqT4sBvwmW0)
-* [Introduction to Agile - Transformation, Best Practices and Common Problems](https://www.youtube.com/watch?v=fCE1PmtbGXQ)
-* [everaging Disciplined Agile® and Agile Transformation Challenges](https://www.youtube.com/watch?v=q2LP0nE02XY&t=4315s)
-* [Agile Transformation at Bosch](https://www.youtube.com/watch?v=jYpAVKgqFig)
-* [PayPal's Agile Transformation Story](https://www.youtube.com/watch?v=FtzJjbEATKk)
-* [NG's AGILE transformation in 5 MINUTES](https://www.youtube.com/watch?v=QO9vbwLcgdg)
-* [Agile Transformation Journey](https://www.youtube.com/watch?v=D4Sw0AFbc7Y)
-* [6 Keys to Agile Transformation Success - Recorded Webinar](https://www.youtube.com/watch?v=hOtZDLvdX_k)
-* [An Agile Transformation Case Study with Giles Lindsay](https://www.youtube.com/watch?v=KwpVaUgtN9Q)
-* [AGILE TRANSFORMATION VS DIGITAL TRANSFORMATION (IN 10 MINUTES)](https://www.youtube.com/watch?v=WB--kMwosbM)
-* [Agile Network India - Tips to make Agile Transformation Successful | 29 Aug 2021](https://www.youtube.com/watch?v=n2sQ1UnWTrA)
-* [Lessons and experiences of leading a large agile transformation - Sławek Zając](https://www.youtube.com/watch?v=aAYbn-s37Bg)
-***
 * [Defining Success in Large Scale Agile Transformation](https://www.youtube.com/watch?v=6a5mC2BtkGQ)
 * [How does Agile coaching help Agile transformations?](https://www.youtube.com/watch?v=QIB7Jxldmns)
 * [Keys to Success in Agile Transformations](https://www.youtube.com/watch?v=ecOkffvmGMk)
@@ -32,6 +17,7 @@
 * )"
 * [Agile Leadership: The Journey from Doing Agile to Being Agile](https://www.youtube.com/watch?v=mlWJg5jcfbI)
 * [Twenty years of agile - Thoughtworks Technology Podcast](https://www.youtube.com/watch?v=BIbYIiLpf8Y)
+***
 * [Agile Leadership Practices | Webinar | Learnovative](https://www.youtube.com/watch?v=-LIPkr6UD_k)
 * [Open Mic : Agile Banking – Developing applications that customers love in a rigid environment!](https://www.youtube.com/watch?v=yQGUDOGRWrg)
 * [5 REASONS YOUR AGILE TRANSFORMATION WILL FAIL // and What You Can Do About it](https://www.youtube.com/watch?v=gdgUmaJeNwA)
