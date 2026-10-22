@@ -1,13 +1,3 @@
-
-* [Agile Estimation Reference Story Technique with Examples](https://www.youtube.com/watch?v=-TLQNoPoyEE)
-* [Effort Estimation Vs Story Point Estimation for Scrum Master, Product Owner and Agile teams]( youtube.com/watch?v=FY2WtRZUl5A)
-* [Effort Estimation Vs Story Point Estimation for Scrum Master, Product Owner and Agile teams]( youtube.com/watch?v=FY2WtRZUl5A)
-* [Burndown & Burnup Chart: In-depth & Shocking Information](https://www.youtube.com/watch?v=ReFCI1HixpA)
-* [Kanban For IT projects](https://www.youtube.com/watch?v=KBGKH8tdRII)
-* [In Sprint Automation](https://www.youtube.com/watch?v=uXrM3mFM9ik)
-
-
-
 * [5 Steps to Succeed at In-Sprint Test Automation](https://spr.com/5-steps-to-succeed-at-in-sprint-test-automation/)
 * [What is TDD (Test Driven Development)? | How to do TDD with Example | Day19](https://www.youtube.com/watch?v=h26wrTxF94k)
 * [Test Driven Development - What? Why? And How?](https://www.youtube.com/watch?v=llaUBH5oayw)
