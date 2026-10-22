@@ -2,7 +2,6 @@ add amz whitepapers or cert link from github
 
 
 ## Reading
-* agile links https://github.com/alegunta-git/turbo-guide/wiki/yt-agile
 * amz cto blog https://www.allthingsdistributed.com/articles.html
 * https://www.androidpolice.com/author/anu-joy/
 * gsearch
