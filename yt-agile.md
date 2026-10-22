@@ -1,20 +1,3 @@
-* [5 Steps to Succeed at In-Sprint Test Automation](https://spr.com/5-steps-to-succeed-at-in-sprint-test-automation/)
-* [What is TDD (Test Driven Development)? | How to do TDD with Example | Day19](https://www.youtube.com/watch?v=h26wrTxF94k)
-* [Test Driven Development - What? Why? And How?](https://www.youtube.com/watch?v=llaUBH5oayw)
-* [BDD (Behavior Driven Development) | Better Executable Specifications](https://www.youtube.com/watch?v=5CXSEINRojM)
-* [KANBAN COMPLETE COURSE GUIDE](https://kanbanize.com/kanban-resources/getting-started/kanban-retrospective)
-* [Servant Leadership](https://www.youtube.com/watch?v=H8rdRFVG0rE)
-* [Return on Time Invested (ROTI) Retrospective Pattern](https://zenexmachina.com/return-on-time-invested-roti-retrospective-pattern/)
-* [Webinar - Agile Transformation Case Study (good for prepping transformation plan slides)](https://www.youtube.com/watch?v=FqT4sBvwmW0)
-
-
-
-* [Regular Scrum Master Vs Safe Scrum Master](https://www.youtube.com/watch?v=_GzQ0-5YyLw)
-* [PSM practice video link](https://www.thescrummaster.co.uk/scrum/how-to-pass-the-professional-scrum-master-i-psm-i-assessment/)
-* [Agile sparks blogs](https://www.agilesparks.com/blog/page/13/)
-
-
-
 ***
 * [Professional Scrum Master practical training and PSM certification part 01](https://www.youtube.com/watch?v=iB43yIj96VE)
 * [Professional Scrum Master practical training and PSM certification part 02](https://www.youtube.com/watch?v=AQm5v9pADvg)
