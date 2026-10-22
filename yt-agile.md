@@ -1,11 +1,5 @@
 
 ***
-* [Scrum Pocket Guide](https://guntherverheyen.com/tag/scrum-pocket-guide/)
-* [Scrum and Agile Best Practices (English) - Conference for EPAM](https://www.youtube.com/watch?v=4ogN-l5b9Ks)
-* [Agile Scrum Full Course In 4 Hours | Agile Scrum Master Training | Agile Training Video |Simplilearn](https://www.youtube.com/watch?v=VFQtSqChlsk)
-* [CSM Practice exam link](https://www.redagile.com/csm-practice-exam)
-* [Scrum Master’s Anti-Patterns written by a Scrum Master](https://medium.com/@shivaksk0403/scrum-masters-anti-patterns-written-by-a-scrum-master-47c17d18b6e5)
-* [Shikha Jain on LinkedIn: #Myth #agile #scrum](https://www.linkedin.com/posts/shikha30jain_myth-agile-scrum-activity-6845005528611999744-8dVM/)
 * [Agile 2, The Next Iteration of Agile](https://www.youtube.com/watch?v=D-1APFZvwVg)
 * [35 Fleshed-Out Scrum Master Interview Questions and Answers [2020]](https://blog.codegiant.io/scrum-master-interview-questions-26987f833050)
 * [McKinsey’s “Agile Transformation Office” is the Final Nail in the Coffin](https://hackernoon.com/mckinseys-agile-transformation-office-is-the-final-nail-in-the-coffin-7x3937vn)
