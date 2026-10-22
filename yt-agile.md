@@ -24,17 +24,7 @@
 * [Humanising Organisations with Scrum - Episode # 1 - Interview with Mike Cohn](https://www.youtube.com/watch?v=wTD1Z-L8oaw)
 * [Humanising Organisations with Scrum - Episode # 3 - with Steve](https://www.youtube.com/watch?v=OcZl3az9OdQ)
 * [Webinar on "Top 10 Scrum Anti-Patterns to avoid"](https://www.youtube.com/watch?v=GqPdroOEww0)
-* [Professional Scrum Master practical training and PSM certification part 01](https://www.youtube.com/watch?v=iB43yIj96VE)
-* [Professional Scrum Master practical training and PSM certification part 02](https://www.youtube.com/watch?v=AQm5v9pADvg)
-* [Professional Scrum Master practical training and PSM certification part 03](https://www.youtube.com/watch?v=lNUtc8MVL58)
-* [Professional Scrum Master practical training and PSM certification part 04](https://www.youtube.com/watch?v=7tpbZOCPiJw)
-* [Professional Scrum Master practical training and PSM certification part 05](https://www.youtube.com/watch?v=NZpAZl-ejfY)
-* [Professional Scrum Master practical training and PSM certification part 06](https://www.youtube.com/watch?v=B3OCuIUscSA&t=20s)
-* [Professional Scrum Master practical training and PSM certification part 07](https://www.youtube.com/watch?v=vKXOOibJOe0)
-* [Professional Scrum Master practical training and PSM certification part 08](https://www.youtube.com/watch?v=fj3lKWlPf3o)
-* [Professional Scrum Master practical training and PSM certification part 09](https://www.youtube.com/watch?v=EwF4Y2EdJpI)
-* [Professional Scrum Master practical training and PSM certification part 10](https://www.youtube.com/watch?v=z6ZXTS6toxo)
-* [Professional Scrum Master practical training and PSM certification part 11](https://www.youtube.com/watch?v=gT4pWozYY3k)
+
 * [Agile Afternoon Panel - Episode 1](https://www.youtube.com/watch?v=rgFD6JZoAZk)
 * [Agile Afternoon Panel - Episode 2](https://www.youtube.com/watch?v=Iebf_Pw8YBg&t=304s)
 * [Agile Afternoon Panel - Episode 3](https://www.youtube.com/watch?v=_7UeLocAP68)
@@ -158,3 +148,18 @@
 * [Regular Scrum Master Vs Safe Scrum Master](https://www.youtube.com/watch?v=_GzQ0-5YyLw)
 * [PSM practice video link](https://www.thescrummaster.co.uk/scrum/how-to-pass-the-professional-scrum-master-i-psm-i-assessment/)
 * [Agile sparks blogs](https://www.agilesparks.com/blog/page/13/)
+
+
+
+***
+* [Professional Scrum Master practical training and PSM certification part 01](https://www.youtube.com/watch?v=iB43yIj96VE)
+* [Professional Scrum Master practical training and PSM certification part 02](https://www.youtube.com/watch?v=AQm5v9pADvg)
+* [Professional Scrum Master practical training and PSM certification part 03](https://www.youtube.com/watch?v=lNUtc8MVL58)
+* [Professional Scrum Master practical training and PSM certification part 04](https://www.youtube.com/watch?v=7tpbZOCPiJw)
+* [Professional Scrum Master practical training and PSM certification part 05](https://www.youtube.com/watch?v=NZpAZl-ejfY)
+* [Professional Scrum Master practical training and PSM certification part 06](https://www.youtube.com/watch?v=B3OCuIUscSA&t=20s)
+* [Professional Scrum Master practical training and PSM certification part 07](https://www.youtube.com/watch?v=vKXOOibJOe0)
+* [Professional Scrum Master practical training and PSM certification part 08](https://www.youtube.com/watch?v=fj3lKWlPf3o)
+* [Professional Scrum Master practical training and PSM certification part 09](https://www.youtube.com/watch?v=EwF4Y2EdJpI)
+* [Professional Scrum Master practical training and PSM certification part 10](https://www.youtube.com/watch?v=z6ZXTS6toxo)
+* [Professional Scrum Master practical training and PSM certification part 11](https://www.youtube.com/watch?v=gT4pWozYY3k)
