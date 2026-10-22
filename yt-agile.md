@@ -1,10 +1,3 @@
-* [User Stories & More with Mike Cohn from Mountain Goat Software! - The Agile Standup Podcast](https://www.youtube.com/watch?v=_RTgjJaVFn0)
-* [User Story Splitting Techniques in Agile | SLICE the User Story | How to SPLIT the User Story?](https://www.youtube.com/watch?v=ejbPY9qW6xU)
-* [Reflections on the Product Owner Role - Roman Pichler at Newbury Agile Group](https://www.youtube.com/watch?v=ghjYExymtT0&t=1287s)
-* [Definition of Done in Scrum | Definition of done in Agile | Definition of Done Scrum](https://www.youtube.com/watch?v=l_lLjT-1Z_4)
-* [How to Prove the Value of Scrum Masters to the Organization?](https://medium.com/the-liberators/how-to-prove-the-value-of-scrum-masters-to-the-organization-ead53d9db77a)
-
-
 
 * [When can a SPRINT BE CANCELLED in Agile / Scrum project? | Interview Tips](https://www.youtube.com/watch?v=hmLFf78UOZY&t=37s)
 * [Agile Transformation Explained](https://www.youtube.com/watch?v=Casc8LymOKw)
