@@ -1,16 +1,4 @@
 
-* [Infosys scrum master interview questions](https://www.youtube.com/watch?v=PP4D2suWrt0)
-* [Agile digest - Scrum metrics](https://www.youtube.com/watch?v=O_gzadW_Sb8)
-* [How to measure your organization agility](https://www.youtube.com/watch?v=J1x7Tw_mP9k)
-* [Create High performance teams](https://www.youtube.com/watch?v=YOOLpsf0qc4)
-* [Leading with Agility](https://www.youtube.com/watch?v=AMU43Sf_kwk)
-* [Agility in Leadership](https://www.youtube.com/watch?v=MTYq13mCeeo)
-* [Can Kanban be used with/instead of LeSS or Scrum? WHO is asking and WHY?](https://www.youtube.com/watch?v=Ryw_3UKL05U)
-* [SORTING THINGS OUT: DESIGN VS. LEAN VS. SYSTEM THINKING, WITH TOM MELLOR](https://www.youtube.com/watch?v=7ptRWj6QjQI)
-* [Scaling Agile | WHAT IS SCALING AGILE? | Scaled Agile Introduction | What is scaled agile?](https://www.youtube.com/watch?v=JUr2iuxLX0Y)
-
-
-*** 
 * [What is the Product Owner Career Path?](https://www.youtube.com/watch?v=bGhKyfj01A0)
 * [Product Owner Vs Product Manager | Product Management | Invensis Learning](https://www.youtube.com/watch?v=Zp-Xd495gik)
 * [Agile Scrum Full Course In 4 Hours | Agile Scrum Master Training | Agile Training Video |Simplilearn](https://www.youtube.com/watch?v=VFQtSqChlsk)
@@ -22,7 +10,7 @@
 * [Humanising Organisations with Scrum - Episode # 1 - Interview with Mike Cohn](https://www.youtube.com/watch?v=wTD1Z-L8oaw)
 * [Humanising Organisations with Scrum - Episode # 3 - with Steve](https://www.youtube.com/watch?v=OcZl3az9OdQ)
 * [Webinar on "Top 10 Scrum Anti-Patterns to avoid"](https://www.youtube.com/watch?v=GqPdroOEww0)
-
+***
 * [Agile Afternoon Panel - Episode 1](https://www.youtube.com/watch?v=rgFD6JZoAZk)
 * [Agile Afternoon Panel - Episode 2](https://www.youtube.com/watch?v=Iebf_Pw8YBg&t=304s)
 * [Agile Afternoon Panel - Episode 3](https://www.youtube.com/watch?v=_7UeLocAP68)
@@ -33,6 +21,7 @@
 * [Agile Stories - Scrum Master Role in practice (Part 1)](https://www.youtube.com/watch?v=z1W8DCmiga4&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=5)
 * [Agile Stories - Scrum Master role in practice (Part 2)](https://www.youtube.com/watch?v=OUhtg_2uzn4&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=6)
 * [Agile Stories - Product Owner Role in practice (Part I)](https://www.youtube.com/watch?v=wwlX3reWIak&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=7)
+***
 * [Let's talk about Agile #1: Scrum Master & Product Owner – Two sides of the same coin](https://www.youtube.com/watch?v=Zlimt2JGhoc&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=8)
 * [Let's talk about Agile #2: 10 years of Agile in Serbia – Where do we go from here?](https://www.youtube.com/watch?v=QdzBtbnYIB0&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=9)
 * [Let's talk about Agile #3: Leadership is a mindset not a role?](https://www.youtube.com/watch?v=rNQ9AH950W0&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=10)
