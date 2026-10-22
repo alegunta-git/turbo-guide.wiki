@@ -1,19 +1,7 @@
 
-***
-* [Let's talk about Agile #1: Scrum Master & Product Owner – Two sides of the same coin](https://www.youtube.com/watch?v=Zlimt2JGhoc&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=8)
-* [Let's talk about Agile #2: 10 years of Agile in Serbia – Where do we go from here?](https://www.youtube.com/watch?v=QdzBtbnYIB0&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=9)
-* [Let's talk about Agile #3: Leadership is a mindset not a role?](https://www.youtube.com/watch?v=rNQ9AH950W0&list=PLrVeNvw2lA8e0Vl2VXVYixQX4gpzMgc4o&index=10)
-* [Successful Agile Transformations Using Lean Change: Achieve Business Agility with Mark Lines](https://www.youtube.com/watch?v=Y6eWz_g16Ro)
-* [Disciplined Agile Delivery (DAD) by Mark Lines, Agile Coach at Scott Ambler](https://www.youtube.com/watch?v=0FSI0HEKOSg)
-* [Disciplined Agile Delivery Is Goal Driven](https://www.youtube.com/watch?v=GTp1C6yL5Bo)
-* [Disciplined Agile Delivery Is Enterprise Aware](https://www.youtube.com/watch?v=4BHoVh8FdBA)
-* [Disciplined Agile Delivery with Mark Lines Part 1 of 3](https://www.youtube.com/watch?v=-ZCLwpc5yj8)
-* [Disciplined Agile Delivery with Mark Lines Part 2 of 3](https://www.youtube.com/watch?v=3y53-ydlvq8)
-* [Disciplined Agile Delivery with Mark Lines Part 3 of 3](https://www.youtube.com/watch?v=iSniNVDQZ4I)
 * [Tribal Qonf: "The Business Value of Testing" by Pradeep Soundararajan](https://www.youtube.com/watch?v=samQjS4rOIk)
 * [The Test tribe](https://www.youtube.com/channel/UC09Myr77xB6vAOZ7qky3MdQ)
 * [Webinar - Agile Transformation Case Study](https://www.youtube.com/watch?v=FqT4sBvwmW0)
-***
 * [Introduction to Agile - Transformation, Best Practices and Common Problems](https://www.youtube.com/watch?v=fCE1PmtbGXQ)
 * [everaging Disciplined Agile® and Agile Transformation Challenges](https://www.youtube.com/watch?v=q2LP0nE02XY&t=4315s)
 * [Agile Transformation at Bosch](https://www.youtube.com/watch?v=jYpAVKgqFig)
@@ -25,6 +13,7 @@
 * [AGILE TRANSFORMATION VS DIGITAL TRANSFORMATION (IN 10 MINUTES)](https://www.youtube.com/watch?v=WB--kMwosbM)
 * [Agile Network India - Tips to make Agile Transformation Successful | 29 Aug 2021](https://www.youtube.com/watch?v=n2sQ1UnWTrA)
 * [Lessons and experiences of leading a large agile transformation - Sławek Zając](https://www.youtube.com/watch?v=aAYbn-s37Bg)
+***
 * [Defining Success in Large Scale Agile Transformation](https://www.youtube.com/watch?v=6a5mC2BtkGQ)
 * [How does Agile coaching help Agile transformations?](https://www.youtube.com/watch?v=QIB7Jxldmns)
 * [Keys to Success in Agile Transformations](https://www.youtube.com/watch?v=ecOkffvmGMk)
