@@ -1,16 +1,3 @@
-
-
-***
-* [THE FIBONACCI SEQUENCE AND THE CONE OF UNCERTAINTY](https://blog.agileskills.de/en/the-fibonacci-sequence-and-the-cone-of-uncertainty/)
-* [AGILE RETROSPECTIVES IDEAS: GAMES FOR YOUR NEXT RETROSPECTIVE](https://luis-goncalves.com/agile-retrospectives-ideas-exercises/)
-* [Top 50 Agile & Scrum FAQ Course](https://www.youtube.com/watch?v=-o9bAedUYg8)
-* [Emotional Intelligence and links to Agile - Rob Hoblin at Newbury Agile Group](https://www.youtube.com/watch?v=_JfCuQHp6Gs)
-* [5 minutes with Lyssa: the daily standup](https://www.youtube.com/watch?v=_lRVMtSkkLY)
-* [User Story Splitting Techniques in Agile | SLICE the User Story | How to SPLIT the User Story?](https://www.youtube.com/watch?v=ejbPY9qW6xU)
-* [Split Stories Using SPIDR](https://www.mountaingoatsoftware.com/exclusive/spidr-poster-download)
-* [How To Split A User Story?](https://www.youtube.com/watch?v=B_xQKX_x5Hs)
-* [Agile Scrum Transformation | Requirement for Scrum transformation | Transiting to Scrum](https://www.youtube.com/watch?v=n5Sd9ussdyI)
-* [How To Split A User Story? | #7](https://www.youtube.com/watch?v=B_xQKX_x5Hs&t=424s)
 * [User Stories & More with Mike Cohn from Mountain Goat Software! - The Agile Standup Podcast](https://www.youtube.com/watch?v=_RTgjJaVFn0)
 * [User Story Splitting Techniques in Agile | SLICE the User Story | How to SPLIT the User Story?](https://www.youtube.com/watch?v=ejbPY9qW6xU)
 * [Reflections on the Product Owner Role - Roman Pichler at Newbury Agile Group](https://www.youtube.com/watch?v=ghjYExymtT0&t=1287s)
