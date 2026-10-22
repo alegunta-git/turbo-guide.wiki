@@ -3,17 +3,26 @@
 * [Reflections on the Product Owner Role - Roman Pichler at Newbury Agile Group](https://www.youtube.com/watch?v=ghjYExymtT0&t=1287s)
 * [Definition of Done in Scrum | Definition of done in Agile | Definition of Done Scrum](https://www.youtube.com/watch?v=l_lLjT-1Z_4)
 * [How to Prove the Value of Scrum Masters to the Organization?](https://medium.com/the-liberators/how-to-prove-the-value-of-scrum-masters-to-the-organization-ead53d9db77a)
+
+
+
 * [When can a SPRINT BE CANCELLED in Agile / Scrum project? | Interview Tips](https://www.youtube.com/watch?v=hmLFf78UOZY&t=37s)
 * [Agile Transformation Explained](https://www.youtube.com/watch?v=Casc8LymOKw)
 * [Agile transofrmation DECK link](https://www.leadingagile.com/2017/10/talk-agile-transformations-explained-mike-cottmeyer-live-agile-dc/)
 * [Story Points vs Hours: What’s Better and Why You Should Care](https://www.youtube.com/watch?v=uPEXeFBNG5g)
 * [ASB #3 - Story Points Vs Hours (the real story)](https://www.youtube.com/watch?v=TfPo95bWxU4)
+
+
+
 * [Agile Estimation Reference Story Technique with Examples](https://www.youtube.com/watch?v=-TLQNoPoyEE)
 * [Effort Estimation Vs Story Point Estimation for Scrum Master, Product Owner and Agile teams]( youtube.com/watch?v=FY2WtRZUl5A)
 * [Effort Estimation Vs Story Point Estimation for Scrum Master, Product Owner and Agile teams]( youtube.com/watch?v=FY2WtRZUl5A)
 * [Burndown & Burnup Chart: In-depth & Shocking Information](https://www.youtube.com/watch?v=ReFCI1HixpA)
 * [Kanban For IT projects](https://www.youtube.com/watch?v=KBGKH8tdRII)
 * [In Sprint Automation](https://www.youtube.com/watch?v=uXrM3mFM9ik)
+
+
+
 * [5 Steps to Succeed at In-Sprint Test Automation](https://spr.com/5-steps-to-succeed-at-in-sprint-test-automation/)
 * [What is TDD (Test Driven Development)? | How to do TDD with Example | Day19](https://www.youtube.com/watch?v=h26wrTxF94k)
 * [Test Driven Development - What? Why? And How?](https://www.youtube.com/watch?v=llaUBH5oayw)
@@ -22,6 +31,9 @@
 * [Servant Leadership](https://www.youtube.com/watch?v=H8rdRFVG0rE)
 * [Return on Time Invested (ROTI) Retrospective Pattern](https://zenexmachina.com/return-on-time-invested-roti-retrospective-pattern/)
 * [Webinar - Agile Transformation Case Study (good for prepping transformation plan slides)](https://www.youtube.com/watch?v=FqT4sBvwmW0)
+
+
+
 * [Regular Scrum Master Vs Safe Scrum Master](https://www.youtube.com/watch?v=_GzQ0-5YyLw)
 * [PSM practice video link](https://www.thescrummaster.co.uk/scrum/how-to-pass-the-professional-scrum-master-i-psm-i-assessment/)
 * [Agile sparks blogs](https://www.agilesparks.com/blog/page/13/)
