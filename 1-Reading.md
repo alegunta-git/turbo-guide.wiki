@@ -52,34 +52,8 @@ DSA
 * Analysis of Algorithms  https://youtube.com/playlist?list=PLgPbN3w-ia_MzatWGASfuPg9hon_Fsz1V&si=baXE2IqrSusmr9kI
 * WilliamFiset - YouTube https://m.youtube.com/@WilliamFiset-videos/playlists
 
-
 SDLC
 * https://www.goldmine.com/training/training_videos_dashboards.html
 * https://developer.apple.com/design/human-interface-guidelines/layout
 * https://6amtech.com/blog/test-cases-for-ecommerce-website/
 * https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/
-
-
-JIRA
-* Learn Atlassian Jira https://youtube.com/playlist?list=PLs3DY-Wn823F3vr2VyVdfJaihZSUTR5Fq&si=YNPaLcnoDhEywuVN
-* Jira Administration   https://youtube.com/playlist?list=PLqWD37Mj2te0BZqI6FksEn3AjBJZhD-EB&si=2lfUC51WPMfu4o9h
-* JIRA HowTo  https://youtube.com/playlist?list=PLdhCuN0RYhlf4DzOv2tERkt1bvd2pyiVy&si=UvkbD2fK3V8QZRZU    
-* https://support.atlassian.com/jira-software-cloud/docs/jql-functions/
-* https://www.dumpsbase.com/freedumps/jira-administrator-acp-100-dumps-questions-and-answers.html
-* define agile pl https://www.youtube.com/playlist?list=PLAucYnTm2adzZtkgw4-zRXN-1NNjmZWAu
-
-Agile
-* [Professional Scrum Master practical training and PSM certification part 01](https://www.youtube.com/watch?v=iB43yIj96VE)
-* [Professional Scrum Master practical training and PSM certification part 02](https://www.youtube.com/watch?v=AQm5v9pADvg)
-* [Professional Scrum Master practical training and PSM certification part 03](https://www.youtube.com/watch?v=lNUtc8MVL58)
-* [Professional Scrum Master practical training and PSM certification part 04](https://www.youtube.com/watch?v=7tpbZOCPiJw)
-* [Professional Scrum Master practical training and PSM certification part 05](https://www.youtube.com/watch?v=NZpAZl-ejfY)
-* [Professional Scrum Master practical training and PSM certification part 06](https://www.youtube.com/watch?v=B3OCuIUscSA&t=20s)
-* [Professional Scrum Master practical training and PSM certification part 07](https://www.youtube.com/watch?v=vKXOOibJOe0)
-* [Professional Scrum Master practical training and PSM certification part 08](https://www.youtube.com/watch?v=fj3lKWlPf3o)
-* [Professional Scrum Master practical training and PSM certification part 09](https://www.youtube.com/watch?v=EwF4Y2EdJpI)
-* [Professional Scrum Master practical training and PSM certification part 10](https://www.youtube.com/watch?v=z6ZXTS6toxo)
-* [Professional Scrum Master practical training and PSM certification part 11](https://www.youtube.com/watch?v=gT4pWozYY3k)
-* https://www.redagile.com/resources
-* https://m.youtube.com/@KrishnamurtyPammi/videos
-* Servant leadership https://m.youtube.com/watch?v=H8rdRFVG0rE&pp=iggCQAE%3D
