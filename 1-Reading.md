@@ -23,9 +23,6 @@
 * https://github.com/mskarthi95/NCFM-Module
 * https://github.com/ever-works/awesome-startup-books/blob/master/details/working-in-public-the-making-and-maintenance-of-open-source-software.md
 
-
-## links
-
 DSA
 * Fundamentals of Generative AI and LLM https://youtube.com/playlist?list=PLgMDNELGJ1Ca_DduFvH6qfI1eapL48xOr&si=FPvugJ3jN975O7Cn
 * dsa long 8h https://www.youtube.com/watch?v=RBSGKlAvoiM&list=WL&index=8&pp=iAQB0gcJCTsMAYcqIYzvsAgC
@@ -37,3 +34,7 @@ SDLC
 * https://developer.apple.com/design/human-interface-guidelines/layout
 * https://6amtech.com/blog/test-cases-for-ecommerce-website/
 * https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/
+
+gsearch
+* https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
+* https://upscnewmethods.wordpress.com/refined-search/
