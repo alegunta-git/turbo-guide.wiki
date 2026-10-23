@@ -1,5 +1,13 @@
 Welcome to the turbo-guide wiki!
 
+## Radio
+* [Mausam](https://mausam.imd.gov.in)  
+* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
+* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
+* https://akashvani.gov.in/radio/live.php
+* https://newsonair.gov.in/
+* https://radiosindia.com/fmrainbowvijayawada.html
+
 ## PIB Press Release
 * Press Information Bureau Releases
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
@@ -23,15 +31,6 @@ Welcome to the turbo-guide wiki!
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 * Google Blogs : https://blog.google/intl/en-in/
 * gemini release notes https://gemini.google/release-notes/
-
-
-## Radio
-* [Mausam](https://mausam.imd.gov.in)  
-* Almanac : Update Dates for Pournami , Amavasya , Pradosha  
-* [https://venkatramacalendar.com/2025-Venkatrama-Calendar.html](https://venkatramacalendar.com/2025-Venkatrama-Calendar.html)  
-* https://akashvani.gov.in/radio/live.php
-* https://newsonair.gov.in/
-* https://radiosindia.com/fmrainbowvijayawada.html
 
 
 ## Newspaper
@@ -72,4 +71,8 @@ Calc
 * https://www.calculatorsoup.com/calculators/math/basic.php
 * hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
 * https://www.etmoney.com/tools-and-calculators/fire-calculator
+
+syllabus
+https://jntuh.ac.in/uploads/academics/[R22B.Tech.CSE(DATASCIENCE)CourseStructureSyllabus2.pdf](https://jntuh.ac.in/uploads/academics/R22B.Tech.CSE(DATASCIENCE)CourseStructureSyllabus2.pdf)
+
 
