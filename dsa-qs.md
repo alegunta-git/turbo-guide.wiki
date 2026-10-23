@@ -1,6 +1,6 @@
-**1. Write a program that uses functions to perform the following operations on singly linked list.:  i) Creation ii) Insertion iii) Deletion iv) Traversal **
+**1. Write a program that uses functions to perform the following operations on singly linked list.:  i) Creation ii) Insertion iii) Deletion iv) Traversal**
 
-``c
+```c
 #include <stdio.h>
 #include <stdlib.h>
 
@@ -236,4 +236,4 @@ void traverseList(struct Node* head) {
     }
     printf("NULL\n");
 }
-``
+```
