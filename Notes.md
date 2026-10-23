@@ -2,6 +2,8 @@ Quotes
 * Ope opk opm.
 * God, grant me the serenity to accept the things I cannot change, the courage to change the things I can, and the wisdom to know the difference.
 * "If I have seen further, it is by standing on the shoulders of giants" in a letter to fellow scientist Robert Hooke in February 1675.
+* **Know what is  what is NOT important , waste of time to study out of syllabus topics**  
+* **mark essential topics** ,  read the syllabus thoroughly and choose articles, which are relevant to the syllabus.  
 
 
 
