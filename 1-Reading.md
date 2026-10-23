@@ -10,12 +10,7 @@
 * Gita
 * gsearch
 
-## Glossary
-* https://agilealliance.org/agile101/agile-glossary/
-* https://www.zenhub.com/blog-posts/agile-terminology-100-agile-definitions
-* https://www.smartsheet.com/complete-glossary-project-management-terminology?srsltid=AU7gw4XO6p06trm1xA_zV3DZSyxsUqPTzNTdQUWBEH_7WwJcRBnQ7-wL
-* https://community.atlassian.com/forums/discussion/2285173/jira-terms-and-definitions-for-beginners-from-a-z-weekly-knowledge-growth-with-jira-guru-%E2%80%8D
-* https://definitiveglossary.com/jira-glossary
+
 
 
 ## Qs
@@ -29,12 +24,12 @@ DSA
 * Analysis of Algorithms  https://youtube.com/playlist?list=PLgPbN3w-ia_MzatWGASfuPg9hon_Fsz1V&si=baXE2IqrSusmr9kI
 * WilliamFiset - YouTube https://m.youtube.com/@WilliamFiset-videos/playlists
 
-SDLC
+
+## links rvsn
+* https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
+* https://upscnewmethods.wordpress.com/refined-search/
+* https://www.smartsheet.com/complete-glossary-project-management-terminology?srsltid=AU7gw4XO6p06trm1xA_zV3DZSyxsUqPTzNTdQUWBEH_7WwJcRBnQ7-wL
 * https://www.goldmine.com/training/training_videos_dashboards.html
 * https://developer.apple.com/design/human-interface-guidelines/layout
 * https://6amtech.com/blog/test-cases-for-ecommerce-website/
 * https://www.softwaretestinghelp.com/sample-test-cases-testing-web-desktop-applications/
-
-gsearch
-* https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
-* https://upscnewmethods.wordpress.com/refined-search/
