@@ -16,7 +16,6 @@
 
 ## Economy
 * eco survey https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf
-* Budget (Latest)
 * Finance Commission Report (Latest)
 * Niti Aayog Action Agenda
 * Arthapedia https://ies.gov.in/arthapedia/concept-index
