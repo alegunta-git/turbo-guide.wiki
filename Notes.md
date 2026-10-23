@@ -5,6 +5,21 @@ Quotes
 * **Know what is  what is NOT important , waste of time to study out of syllabus topics**  
 * **mark essential topics** ,  read the syllabus thoroughly and choose articles, which are relevant to the syllabus.  
 
+r18 topics
+* R1 UPSC : The hindu editorial , PIB press release
+* R2 pdm handson : amz press release , amz white papers
+* R2 pdm tech : HTML , JSON , SQL , NP++
+* R4 BSA : yt bsa ,  tell stories , Test cases , RML patterns , user stories m goat , use case alistair
+* R4 PM : WBS , Estimation (prcl) , PMBOK , Rita PMP , Glassdoor Qs PM , 300 qs , 
+* R5 mck ppt : minto pyramid , mck deck
+* R5 Search / xls : G Search operator , xls fin fx , xls Fin modeling
+* R6 Devops : CICD , GitHub , Jenkins , JIRA 
+* R7 Design Design Interface , DB Models , API design , Mobile Patterns, IA eg , UI Patterns , Web design 
+* R7 Dev Int : DSA , Grok OOAD , SD1 , SD2
+* R7 Case Int : case Wharton , case in point , guesstimation
+* R7 PDM Int : Decode , Crack PDM ,  Product Design
+* R8 P Fin : online calc , p fin india , NISM IA1 , NISM IA2
+* R8 PFin Adv : etw mf , etw qs , yt case studies
 
 
 
@@ -27,6 +42,10 @@ Etw reading list
 * tax  , health Insurance , travel , data points  
 * blog Dhirendra  , Uma
 
+top us websites
+* google , yt , fb , amz , reddit , yahoo , Instagram , x , chatgpt 
+* wi , li , ofc , ebay , NYTimes , Walmart , espn , weather , TikTok , Zillow , bing
+
 
 Yt niche
 * Cooking Videos , interview, fashion and style tips
@@ -34,3 +53,10 @@ Yt niche
 * City tour , travel vlogging, Food & Restaurant Reviews
 * Book review , Car & bike News/Reviews , Trailer and Movie Reactions
 * Gardening Tips & Tricks
+
+g search cmds
+* "Coral reefs formation infographic". 
+
+ms off and gsuite tools
+* tbd
+
