@@ -14,8 +14,5 @@
 
 ## Economy
 * eco survey https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf
-* Finance Commission Report (Latest)
-
-
 * Arthapedia https://ies.gov.in/arthapedia/concept-index
 
