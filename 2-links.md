@@ -6,6 +6,7 @@ Welcome to the turbo-guide wiki!
 * PRS IN https://prsindia.org/
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 * https://prsindia.org/acts/parliament
+* https://workingbackwards.com/resources/working-backwards-pr-faq/
 
 ## Current affairs THE Hindu
 * https://indianexpress.com/about/upsc-essentials/
