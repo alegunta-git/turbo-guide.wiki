@@ -1,6 +1,4 @@
 ## Reports
-* list of ministries goi
-* Committees
 * Ask ai ministry, key issue 
 * Annual reports by central ministries
 
@@ -17,6 +15,7 @@
 ## Economy
 * eco survey https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf
 * Finance Commission Report (Latest)
-* Niti Aayog Action Agenda
+
+
 * Arthapedia https://ies.gov.in/arthapedia/concept-index
 
