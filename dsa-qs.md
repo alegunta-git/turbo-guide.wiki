@@ -239,64 +239,23 @@ void traverseList(struct Node* head) {
 ```
 
 
-UNIT - I 
-Introduction to Data Structures, abstract data types, 
-Linear list – singly linked list implementation, insertion, deletion and searching operations on linear list, Stacks- Operations, array and linked 
-representations of stacks, stack applications, Queues- operations, array and linked representations. 
-
-UNIT - II 
-Dictionaries: linear list representation, skip list representation, operations - insertion, deletion and 
-searching. 
-Hash Table Representation: hash functions, collision resolution-separate chaining, open addressing-
-linear probing, quadratic probing, double hashing, rehashing, extendible hashing. 
-
-UNIT - III 
-Search Trees: Binary Search Trees, Definition, Implementation, Operations- Searching, Insertion and 
-Deletion, B- Trees, B+ Trees, AVL Trees, Definition, Height of an AVL Tree, Operations – Insertion, 
-Deletion and Searching, Red –Black, Splay Trees. 
-
-UNIT - IV 
-Graphs: Graph Implementation Methods. Graph Traversal Methods. 
-Sorting: Quick Sort, Heap Sort, External Sorting- Model for external sorting, Merge Sort. 
- 
-UNIT - V 
-Pattern Matching and Tries: Pattern matching algorithms-Brute force, the Boyer –Moore algorithm, the 
-Knuth-Morris-Pratt algorithm, Standard Tries, Compressed Tries, Suffix tries.
-
-List of Experiments: 
-
 2. Write a program that uses functions to perform the following operations on doubly linked 
-list.: 
- i) Creation ii) Insertion iii) Deletion iv) Traversal 
+list.:  i) Creation ii) Insertion iii) Deletion iv) Traversal 
 
 3. Write a program that uses functions to perform the following operations on circular linked 
-list.: 
- i) Creation ii) Insertion iii) Deletion iv) Traversal 
+list.: i) Creation ii) Insertion iii) Deletion iv) Traversal 
 
-4. Write a program that implement stack (its operations) using 
- i) Arrays ii) Pointers 
+4. Write a program that implement stack (its operations) using  i) Arrays ii) Pointers 
 
-
-
-5. Write a program that implement Queue (its operations) using 
- i) Arrays ii) Pointers 
-
-
+5. Write a program that implement Queue (its operations) using  i) Arrays ii) Pointers 
 
 6. Write a program that implements the following sorting methods to sort a given list of integers in ascending order 
- i) Quick sort ii) Heap sort iii) Merge sort 
-
+i) Quick sort ii) Heap sort iii) Merge sort 
 
 7. Write a program to implement the tree traversal methods( Recursive and Non Recursive). 
 
 
-
-8. Write a program to implement 
-i) Binary Search tree ii) B Trees iii) B+ Trees iv) AVL 
-trees v) Red - Black trees 
-
-
-
+8. Write a program to implement  i) Binary Search tree ii) B Trees iii) B+ Trees iv) AVL  trees v) Red - Black trees 
 
 9. Write a program to implement the graph traversal methods. 
 
