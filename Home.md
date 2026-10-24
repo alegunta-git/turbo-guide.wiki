@@ -1,7 +1,6 @@
 Table scalability 
 
 ## wigk
-* yt links poc
 * Qs dsa , 
 * Books to be read
 * add amz whitepapers or cert link from github
