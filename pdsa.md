@@ -24,24 +24,26 @@ Pattern Matching and Tries: Pattern matching algorithms-Brute force, the Boyer �
 Knuth-Morris-Pratt algorithm, Standard Tries, Compressed Tries, Suffix tries.
 
 ## DAA
-Daa
-
 Introduction: Algorithm, Performance Analysis-Space complexity, Time complexity, Asymptotic 
 Notations- Big oh notation, Omega notation, Theta notation and Little oh notation. 
 Divide and conquer: General method, applications-Binary search, Quick sort, Merge sort, Strassen’s 
 matrix multiplication. 
+
 UNIT - II
 Disjoint Sets: Disjoint set operations, union and find algorithms, Priority Queue- Heaps, Heapsort 
 Backtracking: General method, applications, n-queen’s problem, sum of subsets problem, graph 
 Coloring, Hamiltonian cycles. 
+
 UNIT - III
 Dynamic Programming: General method, applications- Optimal binary search tree, 0/1 knapsack 
 problem, All pairs shortest path problem, Traveling sales person problem, Reliability design. 
+
 UNIT - IV
 Greedy method: General method, applications- Job sequencing with deadlines, knapsack problem, 
 Minimum cost spanning trees, Single source shortest path problem. 
 Basic Traversal and Search Techniques: Techniques for Binary Trees, Techniques for Graphs, 
 Connected components, Biconnected components. 
+
 UNIT - V
 Branch and Bound: General method, applications - Travelling sales person problem, 0/1 knapsack 
 problem - LC Branch and Bound solution, FIFO Branch and Bound solution. 
