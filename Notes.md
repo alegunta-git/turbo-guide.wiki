@@ -54,9 +54,28 @@ Yt niche
 * Book review , Car & bike News/Reviews , Trailer and Movie Reactions
 * Gardening Tips & Tricks
 
-g search cmds
-* "Coral reefs formation infographic". 
-
 ms off and gsuite tools
 * tbd
 
+
+
+
+## Tools
+Jira glossary
+* Work Items : Work type , epic , story , task , bug , Subtask , parent , issue key , summary , assignee , reporter , watcher , label , component , priority , issue link , linked work item , clone 
+* Projects and Planning : Project , team and co managed prj , backlog , sprint , sprint goal , story points , estimate , velocity , rank , version , fix version , affects version , timeline , roadmap , plans 
+* Boards and reports : board , scrum board , Kanban board , column , swimlane , wip limit , quick filter , burndown chart , cumulative flow diagram
+* Workflows : workflow , status , status category , transition , resolution 
+* Search, dashboards and admin : jql , filter , dashboard , gadget , custom field , screen , Permission scheme , Notification scheme , automation rule
+
+
+## g search cmds
+* "Coral reefs formation infographic". 
+* "search youtube like pro , 20 tips"
+* Find reddit threads or blog posts where students share their experiences using chatgpt for studying 
+* "Summarize the core arguments of this article into 3 concise bullet points, highlighting the key facts and any potential biases." 
+* Government Reports (e.g., Arc, NITI Aayog): "administrative reforms" site:gov.in
+* Targeting Specific Newspapers: India-China relations site:thehindu.com or site:indianexpress.com
+* Policy Tracking: data protection bill site:prsindia.org
+* Economic Survey 2026 filetype:pdf or Sarkaria Commission report filetype:pdf
+* "Digital Currency" issues site:[thehindu.com](http://thehindu.com/)).
