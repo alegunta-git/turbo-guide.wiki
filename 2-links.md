@@ -72,7 +72,3 @@ Calc
 * hp calc https://www.hp.com/ctg/Manual/c02989763.pdf
 * https://www.etmoney.com/tools-and-calculators/fire-calculator
 
-syllabus
-https://jntuh.ac.in/uploads/academics/[R22B.Tech.CSE(DATASCIENCE)CourseStructureSyllabus2.pdf](https://jntuh.ac.in/uploads/academics/R22B.Tech.CSE(DATASCIENCE)CourseStructureSyllabus2.pdf)
-
-
