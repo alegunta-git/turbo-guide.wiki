@@ -4,25 +4,22 @@
 * yt dsa shorts - need syllabus 
 * bsa usr story reqs
 * pm rita q300
-* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
-* yt lig
-* yt cooking
-* Gita
+
+## Tools
 * gsearch
 
 
+## lig
+* Gita
+* yt lig
+* yt cooking
+* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 
 
 ## Qs
 * https://github.com/Devinterview-io/sql-interview-questions
 * https://github.com/mskarthi95/NCFM-Module
 * https://github.com/ever-works/awesome-startup-books/blob/master/details/working-in-public-the-making-and-maintenance-of-open-source-software.md
-
-DSA
-* Fundamentals of Generative AI and LLM https://youtube.com/playlist?list=PLgMDNELGJ1Ca_DduFvH6qfI1eapL48xOr&si=FPvugJ3jN975O7Cn
-* dsa long 8h https://www.youtube.com/watch?v=RBSGKlAvoiM&list=WL&index=8&pp=iAQB0gcJCTsMAYcqIYzvsAgC
-* Analysis of Algorithms  https://youtube.com/playlist?list=PLgPbN3w-ia_MzatWGASfuPg9hon_Fsz1V&si=baXE2IqrSusmr9kI
-* WilliamFiset - YouTube https://m.youtube.com/@WilliamFiset-videos/playlists
 
 
 ## links rvsn
