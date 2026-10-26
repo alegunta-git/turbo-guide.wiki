@@ -1,19 +1,5 @@
 Welcome to the turbo-guide wiki!
 
-
-## wigk
-* Qs dsa , 
-* Books to be read
-* add amz whitepapers or cert link from github
-
-Table scalability 
-
-## gd
-* review [roadmaps.sh](http://roadmaps.sh/)
-* 1p of cse i use at chrome
-* travel log cp data from cb wa
-
-
 ## Radio
 * [Mausam](https://mausam.imd.gov.in)  
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha  
