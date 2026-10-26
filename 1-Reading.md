@@ -73,4 +73,14 @@ it skills
 * Html css , Js , React  , Nodejs
 * Php , Ios  , Android  , Magento , Ui path rpa
 
+Devops
+- Jira , Playwright  , Selenium
+- Maven , Jenkins , Chef , Puppet
+- Docker , Kubernetes 
 
+It cert
+- Pmp , Csm cspo 
+- Cbap, Istb
+- Sql java dba
+- AWS azure , Cism 
+- 
