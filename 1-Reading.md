@@ -1,12 +1,8 @@
 ## Reading
 * amz cto blog https://www.allthingsdistributed.com/articles.html
 * https://www.androidpolice.com/author/anu-joy/
-* yt dsa shorts - need syllabus 
 * bsa usr story reqs
 * pm rita q300
-
-## Tools
-* gsearch
 
 
 ## lig
