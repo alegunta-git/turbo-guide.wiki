@@ -50,5 +50,17 @@ r18 topics
 * R8 P Fin : online calc , p fin india , NISM IA1 , NISM IA2
 * R8 PFin Adv : etw mf , etw qs , yt case studies
 
+sw apps
+* Md file , np++ 
+* Chrome , ff ,Youtube, 
+* G search, ddg , gpt 
+* G cal g keep , G drive, g mail
+* G docs , word , ppt , xls 
+* g fin , maps ,Adobe reader
+* Onenote , File explorer, Ms paint , snipit
+
+it skills
+* Html css , Js , React  , Nodejs
+* Php , Ios  , Android  , Magento , Ui path rpa
 
 
