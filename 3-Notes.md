@@ -1,5 +1,13 @@
 add list of ml algo 
 
+**Why Process**
+| Chaos              | Predictability      | Scaling                       |
+|--------------------|---------------------|-------------------------------|
+| No Planning        | Roadmap             | 3 yr roadmap wrt scalability  |
+| Dive into action   | Planning WBS Phases | Innovation                    |
+| Lots of surprises  | Defined SOP         | Automation/ Use of Technology |
+
+
 Quotes
 * Ope opk opm.
 * God, grant me the serenity to accept the things I cannot change, the courage to change the things I can, and the wisdom to know the difference.
