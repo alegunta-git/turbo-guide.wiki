@@ -1,3 +1,5 @@
+add list of ml algo 
+
 Quotes
 * Ope opk opm.
 * God, grant me the serenity to accept the things I cannot change, the courage to change the things I can, and the wisdom to know the difference.
@@ -89,7 +91,32 @@ It cert
 - AWS azure , Cism 
 
 **Leetcode pattern**
-- tbd
+- Two Pointers
+- Fast and Slow Pointer
+- Sliding Window
+- Merge Intervals
+- Two Heaps
+- K-Way Merge
+- Top K Elements
+- Modified Binary Search
+- Subsets
+- Greedy Techniques
+- Backtracking
+- Dynamic Programming
+- Cyclic Sort
+- Topological Sort
+- Matrices
+- Stacks
+- Graphs
+- DFS (Depth-First Search)
+- BFS (Breadth-First Search)
+- Trie
+- Hash Maps
+- Union Find (Disjoint Set Union - DSU)
+- Bitwise Manipulation
+- Mathematical Patterns (GCD, Sieve of Eratosthenes, Fast Exponentiation)
+
+
 
 **Data Structures**
 - Bit Manipulation
