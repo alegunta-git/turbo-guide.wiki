@@ -21,3 +21,6 @@
 Find reddit threads or blog posts where students share their experiences using chatgpt for studying
 "Summarize the core arguments of this article into 3 concise bullet points, highlighting the key facts and any potential biases."
 
+links
+* https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
+* https://upscnewmethods.wordpress.com/refined-search/
