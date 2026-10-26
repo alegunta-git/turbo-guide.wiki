@@ -1,3 +1,5 @@
+align topics as headers , ai notes , pdf 
+
 ## DSA
 UNIT - I 
 Introduction to Data Structures, abstract data types, 
