@@ -7,7 +7,11 @@
 * Policy Tracking: data protection bill site:prsindia.org
 * Economic Survey 2026 filetype:pdf or Sarkaria Commission report filetype:pdf
 * "Digital Currency" issues site:[thehindu.com](http://thehindu.com/)).
-
+* why is samsung f70 sold only online
+* f17 vs a17 samsung comparison
+* a17 samsung
+* samsung a17 operating system
+* samsung latest phone 2026
 
 ## gpt
 * compare loan with 6.5% no down payment, loan 5% down payment
