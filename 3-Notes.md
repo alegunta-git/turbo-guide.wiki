@@ -214,6 +214,20 @@ Ooad
 
 **Sys design**
 
+_SD Basics_
+-  Key chars of Dist System
+-  Load Balancing
+-  Caching
+-  Data Partition
+-  Indexes
+-  Proxies
+-  Redundancy & Replication
+-  SQL vs NOSQL
+-  CAP theorem
+-  Consistency hashing
+-  Long-Polling vs WebSockets vs Server-Sent Events
+
+
 _Functional_
 
 - Security (OAuth , Encryption)
@@ -229,12 +243,12 @@ _Functional_
 - Connecting Protocols ( TCP , UDP , HTTPS , Websockets)
 
 _Non-Functional_
-
 - Scalability
 - Consistency vs Availability (CAP theorem)
 - Concurrency ( Concurrent Processing , Multithreading , Synchronization)
 - Reliability ( Data replication , Single Point of Failure , System Failover)
 - Cost Optimization
+
 
 _User Facing Products_
 
