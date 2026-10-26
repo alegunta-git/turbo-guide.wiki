@@ -1,5 +1,7 @@
 Welcome to the turbo-guide wiki!
 
+https://mermd.tech/blog/markdown-note-taking-guide/
+
 ## Radio
 * [Mausam](https://mausam.imd.gov.in)  
 * Almanac : Update Dates for Pournami , Amavasya , Pradosha  
