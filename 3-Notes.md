@@ -81,6 +81,15 @@ r18 topics
 * R8 P Fin : online calc , p fin india , NISM IA1 , NISM IA2
 * R8 PFin Adv : etw mf , etw qs , yt case studies
 
+CSE subjects
+* Data Structures , Design and Analysis of Algorithms , DBMS , OS 
+* Devops , Android dev / Mobile Apps , UI Flutter , Full Stack Dev , Cloud 
+* INFORMATION RETRIEVAL SYSTEMS ,Machine Learning , 
+* Deep Learning & AI , NATURAL LANGUAGE PROCESSING , 
+* STATISTICAL METHODS , DISCRETE MATHEMATICS, DATA ANALYTICS
+* OO Prog Java , Python , R  , NODE JS/ REACT JS/ DJANGO
+
+
 sw apps
 * Md file , np++ 
 * Chrome , ff ,Youtube, 
