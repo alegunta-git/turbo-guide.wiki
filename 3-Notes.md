@@ -1,5 +1,3 @@
-add list of ml algo 
-
 **Why Process**
 | Chaos              | Predictability      | Scaling                       |
 |--------------------|---------------------|-------------------------------|
