@@ -15,6 +15,9 @@
 * https://www.youtube.com/watch?app=desktop&v=reDRM0tqhNs
 * https://www.youtube.com/watch?app=desktop&v=C_1QKZAcJjk
 
+## pCkg
+* id topics , yt pl 
+
 ## upsc
 * Annual reports by central ministries
 * eco survey https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf
