@@ -53,22 +53,3 @@ Machine Learning
 * [https\://github.com/binhnguyennus/awesome-scalability?tab=readme-ov-file](https://github.com/binhnguyennus/awesome-scalability?tab=readme-ov-file)  
 * [https\://github.com/checkcheckzz/system-design-interview?tab=readme-ov-file](https://github.com/checkcheckzz/system-design-interview?tab=readme-ov-file)  
 * [https\://github.com/aadi1011/AI-ML-Roadmap-from-scratch/tree/main?tab=readme-ov-file\#module-8---natural-language-processing](https://github.com/aadi1011/AI-ML-Roadmap-from-scratch/tree/main?tab=readme-ov-file#module-8---natural-language-processing)
-
-resources
-
-* [https\://github.com/moparisthebest](https://github.com/moparisthebest)  
-* [https\://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file](https://github.com/kamranahmedse/developer-roadmap?tab=readme-ov-file)  
-* [https\://github.com/dotproject/dotProject/wiki/Module-Development](https://github.com/dotproject/dotProject/wiki/Module-Development)  
-* [https\://github.com/InterviewReady/system-design-resources?tab=readme-ov-file\#location-based-services](https://github.com/InterviewReady/system-design-resources?tab=readme-ov-file#location-based-services)  
-* [https\://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file](https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file)  
-* [https\://roadmap.sh/backend/project-ideas](https://roadmap.sh/backend/project-ideas)  
-* [https\://github.com/sindresorhus/awesome?tab=readme-ov-file](https://github.com/sindresorhus/awesome?tab=readme-ov-file)  
-* [https\://github.com/markodenic/web-development-resources](https://github.com/markodenic/web-development-resources)  
-* [https\://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file\#microservices--api-services-nodejs](https://github.com/dexteryy/spellbook-of-modern-webdev?tab=readme-ov-file#microservices--api-services-nodejs)  
-* [https\://github.com/RishikeshOps/DevOps-Learning-Resources?tab=readme-ov-file](https://github.com/RishikeshOps/DevOps-Learning-Resources?tab=readme-ov-file)  
-* [https\://github.com/nareshbhatia/react-learning-resources?tab=readme-ov-file](https://github.com/nareshbhatia/react-learning-resources?tab=readme-ov-file)  
-* [https\://github.com/flyeralarm/onboarding](https://github.com/flyeralarm/onboarding)  
-* [https\://github.com/apptension/developer-handbook?tab=readme-ov-file\#apptension-technical-onboarding-checklist](https://github.com/apptension/developer-handbook?tab=readme-ov-file#apptension-technical-onboarding-checklist)  
-* [https\://github.com/elsewhencode/project-guidelines](https://github.com/elsewhencode/project-guidelines)  
-* [https\://github.com/kettanaito/naming-cheatsheet](https://github.com/kettanaito/naming-cheatsheet)  
-* [https\://github.com/AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics)
