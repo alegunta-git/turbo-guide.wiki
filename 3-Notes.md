@@ -14,18 +14,19 @@ Quotes
 * **mark essential topics** ,  read the syllabus thoroughly and choose articles, which are relevant to the syllabus.  
 
 
-## Data
-top us websites
-* google , yt , fb , amz , reddit , yahoo , Instagram , x , chatgpt 
-* wi , li , ofc , ebay , NYTimes , Walmart , espn , weather , TikTok , Zillow , bing
-
-
-Yt niche
+## Yt niche
 * Cooking Videos , interview, fashion and style tips
 * Health & Fitness Tips , DIY Crafts ,  Drawing & sketching tutorials
 * City tour , travel vlogging, Food & Restaurant Reviews
 * Book review , Car & bike News/Reviews , Trailer and Movie Reactions
 * Gardening Tips & Tricks
+
+
+
+## Data
+top us websites
+* google , yt , fb , amz , reddit , yahoo , Instagram , x , chatgpt 
+* wi , li , ofc , ebay , NYTimes , Walmart , espn , weather , TikTok , Zillow , bing
 
 top mobile apps in
 * 💬 Social Media \& Communication : WhatsApp, YouTube, Instagram, Facebook, Snapchat, Truecaller, Telegram, WhatsApp Business ,
