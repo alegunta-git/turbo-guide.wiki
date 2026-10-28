@@ -39,12 +39,12 @@ Welcome to the turbo-guide wiki!
 * https://www.andhrajyothy.com/
 * https://epaper.sakshi.com/
 * [The Indian Express](https://indianexpress.com/)
-* https://www.thehindubusinessline.com/news/
+* https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://www.financialexpress.com/
+* https://www.thehindubusinessline.com/news/
 * https://economictimes.indiatimes.com/?from=mdr
 * https://thebetterindia.com/
 * https://www.nytimes.com/
-* https://indianexpress.com/profile/columnist/tavleen-singh/
 
 ## Sites
 * amazon https://www.amazon.com/
