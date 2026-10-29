@@ -50,5 +50,6 @@ Welcome to the turbo-guide wiki!
 ## Sites
 * amazon https://www.amazon.com/
 * goodreads https://www.goodreads.com/
+* gh new issue https://github.com/alegunta-git/turbo-guide/issues/new
 * loneytools https://loney.tools/
 
