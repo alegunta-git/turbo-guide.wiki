@@ -34,3 +34,8 @@ tbd
 links
 * https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
 * https://upscnewmethods.wordpress.com/refined-search/
+
+https://www.reddit.com/r/ChatGPTPromptGenius/comments/1q4b0k8/use_these_75_chatgpt_code_words_to_get_great/
+
+https://www.customguide.com/cheat-sheet/[chatgpt-cheat-sheet.pdf](https://www.customguide.com/cheat-sheet/chatgpt-cheat-sheet.pdf)
+
