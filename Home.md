@@ -17,6 +17,7 @@ Welcome to the turbo-guide wiki!
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* amz whitepapers https://aws.amazon.com/whitepapers/
 * gemini release notes https://gemini.google/release-notes/
 
 ## Current affairs THE Hindu
