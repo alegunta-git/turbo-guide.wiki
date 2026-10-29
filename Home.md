@@ -50,5 +50,5 @@ Welcome to the turbo-guide wiki!
 ## Sites
 * amazon https://www.amazon.com/
 * goodreads https://www.goodreads.com/
-
+* loneytools https://loney.tools/
 
