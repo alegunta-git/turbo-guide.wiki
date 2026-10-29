@@ -14,12 +14,7 @@ Quotes
 * **mark essential topics** ,  read the syllabus thoroughly and choose articles, which are relevant to the syllabus.  
 
 
-## Yt niche
-* Cooking Videos , interview, fashion and style tips
-* Health & Fitness Tips , DIY Crafts ,  Drawing & sketching tutorials
-* City tour , travel vlogging, Food & Restaurant Reviews
-* Book review , Car & bike News/Reviews , Trailer and Movie Reactions
-* Gardening Tips & Tricks
+
 
 
 
@@ -337,4 +332,30 @@ _Technical products_
 - Logging Service ( High throughput , Low latency , Easily Searchable)
 - Distributed File Storage Service ( S3/Dropbox , Data Sharding , Replication , Fault Tolerance)
 - Real-time Analytics Dashboard ( Collection of data , Process data , Data Visualization)
+
+## Yt niche
+* Cooking Videos , interview, fashion and style tips
+* Health & Fitness Tips , DIY Crafts ,  Drawing & sketching tutorials
+* City tour , travel vlogging, Food & Restaurant Reviews
+* Book review , Car & bike News/Reviews , Trailer and Movie Reactions
+* Gardening Tips & Tricks
+
+| Category                      | Items                                                                                                                                                                      |
+| :---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **EPC/Services**              | Build house, Electrician, Plumbing, Carpentry Laundry, Tailoring : basic stitching. Salwar kameez, saree, Shirt, Pant Find 150 small business ideas ask ai how to run them |
+| **Device maintenance**        | Laptop Repair, Mobile repair, Electrical, Electronic                                                                                                                       |
+| **News & Information**        | World or Local News Top X Lists Review Car & bike News/Reviews, Viral Challenges Food & Dining Food & Restaurant Food & Restaurant Reviews                                 |
+| **Travel & Outdoors**         | City Tours Travel Vlogging                                                                                                                                                 |
+| **Finance & Business**        | Make money online, Investment, Financial independence, Mutual funds, Stocks Real estate investing                                                                          |
+| **Edu & Self-Improvement**    | Book Review, Drawing & sketching tutorials, Educational channel / Edu videos, Motivational & Inspirational Videos Seminars                                                 |
+| **Home & DIY**                | Cooking Videos, DIY Crafts, Gardening / Gardening Tips & Tricks Kitchen Hacks Life Hacks, Pets & animals                                                                   |
+| **Tech & Digital**            | Digital Marketing & Blogging, Helpful Software & Apps How to Create Videos, Tech & Gadget / Tech & Gadget Reviews, Unboxing product reviews, Game Reviews                  |
+| **Lifestyle & Personal Care** | Beauty / Makeup & Beauty / Makeup, Fashion & Style Tips Haircare & Hairstyle Ideas, Health / Health & Fitness Tips / Fitness Tips Yoga, Lifestyle Advice                   |
+
+| Category                  | Items                                                                                                                                                                                                                                                             |
+| :------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Entertainment & Media** | Movie Trailers, Movie / TV Series review Comedy / Sitcomes / Dramedy Game Shows Hindi cinema / Indian soap operas / Pakistani dramas, Music / Music instrument / Music instrument tutorials Trailer and Movie Reactions Web series / Trending / Recently uploaded |
+| **Sports**                | Gaming Videos, Sports Yoga                                                                                                                                                                                                                                        |
+| **Hobbies**               | Slokhas Gardening, Dance tutorials, Carnatic, Hindustani vocals, Tabla, Violin, Mridangam, Keyboard Theatre, Kathak Western Dance, Bharatnatyam painting Drawing, Art and craft Soap making                                                                       |
+
 
