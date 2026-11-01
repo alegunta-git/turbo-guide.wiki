@@ -27,13 +27,16 @@ top us websites
 * wi , li , ofc , ebay , NYTimes , Walmart , espn , weather , TikTok , Zillow , bing
 
 top mobile apps in
-* 💬 Social Media \& Communication : WhatsApp, YouTube, Instagram, Facebook, Snapchat, Truecaller, Telegram, WhatsApp Business ,
-* 💸 Fintech \& Digital Payments : PhonePe, Google Pay, Paytm, Groww, Zerodha Kite 
-* 🛍️ E-Commerce \& Retail Shopping : Flipkart, Meesho, Amazon India, Myntra, Nykaa 
-* &#x20;Quick Commerce \& Food Delivery : Blinkit, Swiggy, Zomato, Zepto
-* 🚗 Mobility \& Travel : Rapido, Uber, Ola,IRCTC Rail Connect ,
-* 🎬 OTT, AI \& Entertainment : JioHotstar , ChatGPT , Spotify , Story TV,
-* 🎮 Mobile Gaming : BGMI , Free Fire MAX,
+| Category | Apps / Platforms |
+|---|---|
+| 💬 Social Media & Communication | WhatsApp, YouTube, Instagram, Facebook, Snapchat, Truecaller, Telegram, WhatsApp Business |
+| Fintech & Digital Payments | PhonePe, Google Pay, Paytm, Groww, Zerodha Kite |
+| E-Commerce & Retail Shopping | Flipkart, Meesho, Amazon India, Myntra, Nykaa |
+| Quick Commerce & Food Delivery | Blinkit, Swiggy, Zomato, Zepto |
+| Mobility & Travel | Rapido, Uber, Ola, IRCTC Rail Connect |
+| OTT, AI & Entertainment | JioHotstar, ChatGPT, Spotify, Story TV |
+| Mobile Gaming | BGMI, Free Fire MAX |
+
 
 **film genres**
 * Drama, Comedy, Action, Thriller, Romance
