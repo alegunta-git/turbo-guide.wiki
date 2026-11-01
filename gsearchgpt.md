@@ -4,6 +4,44 @@ todo
 ## blog prompts 
 todo 
 
+## yt search
+🔍 Refining Text & Titles
+
+• "productivity hacks"
+• laptop review -shorts
+• intitle:"python tutorial"
+• allintitle:unboxing iphone18
+• description:"coupon code"
+• how to fix a * pipe
+
+⏳ Video Length & Type Filters
+
+• chicken recipe, short
+• lofi music, long
+• coldplay, playlist
+• spaceX, channel
+• sherlock holmes, movie
+
+📅 Timeframe & Recency
+
+• tech news, today
+• gaming review, week
+• chatgpt tutorial after:2025-01-01
+• unboxing video before:2015-12-31
+
+🛠️ Hardware, Resolution & Features
+
+• nature documentary, HD
+• space footage, 4K
+• french lecture, CC
+• nasa launch, live
+• roller coaster, 360
+
+🔗 The Stack Method (Chained Commands)
+
+• excel tutorial, long, HD, this month
+
+
 
 ## g search
 * agile glossary 100 term
@@ -19,14 +57,6 @@ todo
 * a17 samsung
 * samsung a17 operating system
 * samsung latest phone 2026
-
-## gpt
-* compare loan with 6.5% no down payment, loan 5% down payment
-* Create mnemonics for articles of constitution in india 
-* Concise notes "salient features of India constitution"
-* Simplify concept of repo rate 
-* Find reddit threads or blog posts where students share their experiences using chatgpt for studying
-* "Summarize the core arguments of this article into 3 concise bullet points, highlighting the key facts and any potential biases."
 
 ## links
 https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
