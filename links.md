@@ -30,6 +30,8 @@
 * https://www.thehindu.com/profile/author/sahana-venugopal-16644/
 * Google Blogs : https://blog.google/intl/en-in/
 * https://blog.google/innovation-and-ai/products/gemini-app/
+* https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
+* https://github.com/ietf/authors.ietf.org/tree/main
 
 ## Newspaper
 * https://www.andhrajyothy.com/
