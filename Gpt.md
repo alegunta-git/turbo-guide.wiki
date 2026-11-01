@@ -15,3 +15,13 @@
 * Iphone vs samsung format as table
 * Audit this proposal 
 
+**Gpt qs**
+* compare loan with 6.5% no down payment, loan 5% down payment
+* Create mnemonics for articles of constitution in india 
+* Concise notes "salient features of India constitution"
+* Simplify concept of repo rate 
+* Find reddit threads or blog posts where students share their experiences using chatgpt for studying
+* "Summarize the core arguments of this article into 3 concise bullet points, highlighting the key facts and any potential biases."
+
+
+
