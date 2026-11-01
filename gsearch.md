@@ -5,18 +5,14 @@ todo
 todo 
 
 ## yt search
-🔍 Refining Text & Titles
-
-• "productivity hacks"
+🔍 Refining Text & Titles • "productivity hacks"
 • laptop review -shorts
 • intitle:"python tutorial"
 • allintitle:unboxing iphone18
 • description:"coupon code"
 • how to fix a * pipe
 
-⏳ Video Length & Type Filters
-
-• chicken recipe, short
+⏳ Video Length & Type Filters • chicken recipe, short
 • lofi music, long
 • coldplay, playlist
 • spaceX, channel
