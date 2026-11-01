@@ -1,24 +1,35 @@
+## Now
+* k series
+* k mcp
+* yt th oct
 
+## Next
 * Gita
-* https://www.androidpolice.com/author/anu-joy/
-* amz cto blog https://www.allthingsdistributed.com/articles.html
-* https://www.smartsheet.com/complete-glossary-project-management-terminology?srsltid=AU7gw4XO6p06trm1xA_zV3DZSyxsUqPTzNTdQUWBEH_7WwJcRBnQ7-wL
-* https://www.goldmine.com/training/training_videos_dashboards.html
 * bsa usr story reqs
 * pm rita q300
-* yt cooking
+* yt cooking ,  id topics , yt pl 
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 
+## Wishlist
 
-## Claude
+### glossary
+* https://www.smartsheet.com/complete-glossary-project-management-terminology?srsltid=AU7gw4XO6p06trm1xA_zV3DZSyxsUqPTzNTdQUWBEH_7WwJcRBnQ7-wL
+
+### AIIMS pdf
+* syllabus residents manual https://www.aiims.edu/images/pdf/notice/syllabus-residents%20manual.pdf
+* https://www.aiims.edu/aiims/academic/aiims-syllabus/Syllabus%20-%20MBBS.pdf
+
+### blogs
+* https://www.androidpolice.com/author/anu-joy/
+* amz cto blog https://www.allthingsdistributed.com/articles.html
+* https://www.goldmine.com/training/training_videos_dashboards.html
+
+###  Claude
 * https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS
 * https://www.youtube.com/watch?app=desktop&v=reDRM0tqhNs
 * https://www.youtube.com/watch?app=desktop&v=C_1QKZAcJjk
 
-## pCkg
-* id topics , yt pl 
-
-## upsc
+### upsc
 * Annual reports by central ministries
 * eco survey https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf
 * Arthapedia https://ies.gov.in/arthapedia/concept-index
@@ -28,7 +39,7 @@
 * Ask ai ministry, key issue 
 * Ask ai sector, key issues and solutions 
 
-## github
+### github
 * https://github.com/karanpratapsingh/system-design
 * https://github.com/dotproject/dotProject/wiki/Dynamically-Linking-Modules
 * https://github.com/nilbuild/developer-roadmap?tab=readme-ov-file
@@ -43,7 +54,11 @@
 * https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/GenAI%20System%20Design%20Interview.md
 * https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/ML%20System%20Design%20Interview.md
 * https://github.com/junfanz1/Awesome-Senior-Engineer-Algorithms-Review/blob/main/Princeton%20Algorithm/Princeton%20Algorithm%20Coursera%20Notes.md
-r18
+
+
+## topics
+
+### r18
 | Category        | Topics / Items                                         |
 |-----------------|--------------------------------------------------------|
 | R2 pdm tech     | HTML JSON SQL NP++                                     |
@@ -60,9 +75,10 @@ r18
 | R7 Case Int     | case wharton case in point  guesstimation              |
 | R7 PDM Int      | Decode Crack PDM Product Design                        |
 | R8 P Fin        | online calc  p fin india NISM IA1  NISM IA2            |
-| R8 PFin Adv     | etw mf etw qs  yt case studies  |
+| R8 PFin Adv     | etw mf etw qs  yt case studies                         |
 
-## Yt niche
+
+###  Yt niche
 * Cooking Videos , interview, fashion and style tips
 * Health & Fitness Tips , DIY Crafts ,  Drawing & sketching tutorials
 * City tour , travel vlogging, Food & Restaurant Reviews
@@ -70,7 +86,7 @@ r18
 * Gardening Tips & Tricks
 
 
-lig
+###  lig
 | Category      | Items                                                                                                                                                                                                                                       |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Prayer**    | Gita 1000 names meaning Prayer meanings                                                                                                                                                                                                     |
