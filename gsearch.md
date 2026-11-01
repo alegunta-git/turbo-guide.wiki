@@ -67,3 +67,7 @@ https://www.reddit.com/r/ChatGPTPromptGenius/comments/1q4b0k8/use_these_75_chatg
 
 https://www.customguide.com/cheat-sheet/chatgpt-cheat-sheet.pdf
 
+https://granwehr.com/blog/youtube-search-operators
+
+https://searchoperatorsguide.com/youtube-search-operators/
+
