@@ -43,15 +43,6 @@
 * https://economictimes.indiatimes.com/?from=mdr
 * https://www.nytimes.com/
 
-## Sites
-* amazon https://www.amazon.com/
-* goodreads https://www.goodreads.com/
-
-
-## Tools
-* loneytools https://loney.tools/
-* gh new issue https://github.com/alegunta-git/turbo-guide/issues/new
-
 
 
 ## upsc ca
@@ -59,5 +50,9 @@
 * PRS IN https://prsindia.org/
 * https://prsindia.org/acts/parliament
 * https://indianexpress.com/about/upsc-essentials/
+
+## Sites
+* amazon https://www.amazon.com/
+* goodreads https://www.goodreads.com/
 
 
