@@ -35,6 +35,17 @@ top mobile apps in
 * 🎬 OTT, AI \& Entertainment : JioHotstar , ChatGPT , Spotify , Story TV,
 * 🎮 Mobile Gaming : BGMI , Free Fire MAX,
 
+**film genres**
+* Drama, Comedy, Action, Thriller, Romance
+* Crime, Adventure, Horror, Sci-Fi, Fantasy
+* Mystery, Family, Animation, Documentary, Biography
+* History, War, Western, Musical, Music
+* Film-Noir, Sport, Short, News, Reality-TV
+* Talk-Show, Game-Show, Adult
+
+
+
+
 
 ## Tools
 Jira glossary
