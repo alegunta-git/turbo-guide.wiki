@@ -11,6 +11,22 @@
 * yt cooking ,  id topics , yt pl 
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 
+
+## spy movies
+
+| Movie | Release Year | Key Elements |
+| :--- | :--- | :--- |
+| **Three Days of the Condor** | 1975 | Paranoia, CIA on the run, Robert Redford |
+| **Clear and Present Danger** | 1994 | Jack Ryan, bureaucratic corruption, covert war |
+| **Ronin** | 1998 | Real tradecraft, team dynamics, high-stakes heist |
+| **The Bourne Identity** | 2002 | Amnesia, black-ops conspiracy, grounded action |
+| **The Recruit** | 2003 | Mentor-protege dynamic, CIA training, mind games |
+| **Bridge of Spies** | 2006 | Cold War, spy exchange, intellectual statecraft |
+| **Body of Lies** | 2008 | Field agent vs. remote handler, Middle East operations |
+| **The International** | 2009 | Global investigation, banking conspiracy, high tension |
+
+
+
 ## Wishlist
 
 ### glossary
