@@ -2,6 +2,7 @@
 * k series
 * k mcp
 * yt th oct
+* https://docs.github.com/en
 
 ## Next
 * Gita
