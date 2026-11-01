@@ -5,9 +5,6 @@ todo
 todo 
 
 
-## gptcodes 
-tbd 
-
 ## g search
 * agile glossary 100 term
 * "Coral reefs formation infographic".
@@ -31,11 +28,12 @@ tbd
 * Find reddit threads or blog posts where students share their experiences using chatgpt for studying
 * "Summarize the core arguments of this article into 3 concise bullet points, highlighting the key facts and any potential biases."
 
-links
-* https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
-* https://upscnewmethods.wordpress.com/refined-search/
+## links
+https://m.economictimes.com/tech-life/10-ways-to-get-what-you-are-looking-for-in-google/using-a-time-frame/slideshow/55243323.cms
+
+https://upscnewmethods.wordpress.com/refined-search/
 
 https://www.reddit.com/r/ChatGPTPromptGenius/comments/1q4b0k8/use_these_75_chatgpt_code_words_to_get_great/
 
-https://www.customguide.com/cheat-sheet/[chatgpt-cheat-sheet.pdf](https://www.customguide.com/cheat-sheet/chatgpt-cheat-sheet.pdf)
+https://www.customguide.com/cheat-sheet/chatgpt-cheat-sheet.pdf
 
