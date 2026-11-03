@@ -2,7 +2,33 @@
 todo 
 
 ## blog prompts 
-todo 
+
+* How to drive two wheeler  , what big-box retailers don’t want you to know.
+* Myths about , Things we learned from ui conf' , future of
+* Inspirational quotes , Worst and best advice you can hear about
+* 101: All the Basics You Need to Know.
+* Beginner , Intermediate guide to seo
+* Experts guide to cooking
+* Ultimate List of Resources for
+* Videos abt , blogs abt , podcasts ,
+* How to Troubleshoot
+* what will be stock market in 5 years
+* common misconception
+* Funniest stories , tweets abt
+* Quick tips , fast facts ,  fact sheet , cheat sheet windows short cut keys
+* checklist for , top 10 ,
+* buyers guide , alternatives , considerations , lessons learned from
+* history of pc , how to solve biggest problems in aviation industry
+* habits of , tools , new in coding what to do ,
+* practical guide to tailoring  , hacks , anatomy of web page
+* trends to know , questions to ask before , ways to research
+* ways become better writer , sign wasting time on
+* key benefits of , pros and cons , which is better mac or pc , new ideas , strategies
+* fundamentals , magic formula , how can be more efficient
+* things to do before , ways recover from , realities stay place
+* Embarrassing Mistakes You Can Learn From , Employees or boss know abt
+* best way to , what would happen if ,
+* timeline on , statistics on , what to read next
 
 ## yt search
 🔍 Refining Text & Titles • "productivity hacks"
