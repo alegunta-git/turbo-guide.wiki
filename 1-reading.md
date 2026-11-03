@@ -25,9 +25,7 @@ Here is a summary of the key sections available on the GitHub Documentation home
 ### glossary
 * https://www.smartsheet.com/complete-glossary-project-management-terminology?srsltid=AU7gw4XO6p06trm1xA_zV3DZSyxsUqPTzNTdQUWBEH_7WwJcRBnQ7-wL
 
-### AIIMS pdf
-* syllabus residents manual https://www.aiims.edu/images/pdf/notice/syllabus-residents%20manual.pdf
-* https://www.aiims.edu/aiims/academic/aiims-syllabus/Syllabus%20-%20MBBS.pdf
+
 
 ### blogs
 * https://www.androidpolice.com/author/anu-joy/
