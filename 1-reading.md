@@ -2,6 +2,16 @@
 * k mcp
 * https://docs.github.com/en
 
+github
+Here is a summary of the key sections available on the GitHub Documentation homepage:
+* • Get Started: Covers account setup, profile management, billing, notifications, and initial authentication steps.  
+* • Collaborative Coding: Guides for using repositories, managing pull requests, utilizing GitHub Discussions, and working within Codespaces.  
+* • GitHub Copilot: Documentation on AI plans, customization libraries, the Copilot CLI, and specific tutorials.  
+* • CI/CD and DevOps: Core automation resources covering GitHub Actions, Packages, and hosting via GitHub Pages.  
+* • Security and Code Quality: Tools for securing secrets, finding and fixing code vulnerabilities, and scaling security practices.  
+* • Developers: Technical documentation for building Apps, as well as managing the REST API, GraphQL API, and 
+
+
 ## Next
 * Gita
 * bsa usr story reqs
