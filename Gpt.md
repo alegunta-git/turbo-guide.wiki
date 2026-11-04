@@ -1,5 +1,5 @@
 
-**Gpt codes**
+## gptcodes
 * ELI5 — Make complicated topics easy to understand
 * TL;DR — Summarize long articles, emails, or documents
 * Steel Man — Find the strongest arguments against your idea
@@ -15,7 +15,7 @@
 * Iphone vs samsung format as table
 * Audit this proposal 
 
-**Gpt qs**
+## gptqs
 * compare loan with 6.5% no down payment, loan 5% down payment
 * Create mnemonics for articles of constitution in india 
 * Concise notes "salient features of India constitution"
@@ -27,4 +27,16 @@
 * To fix visual layout: "Add bullet points to the key takeaways and bold the first two words of each bullet for readability."
 * To clean up transcripts: "Remove the conversational filler words, correct the punctuation, and format this into clean, paragraphs."
 * To create summaries: "Turn this long text into a 3-sentence summary at the top, followed by a bolded action-item list.
+
+“Here are my raw notes from today's client meeting: [paste notes]. Turn this into a one-page internal report with these sections: Overview, Decisions Made, Open Questions, and Next Steps. Keep it strictly factual — don't add anything I didn't include.”.
+
+“Summarize this document for a busy manager. Give me the five most important findings, three risks, all explicit deadlines, and five actions I should take next.”.
+
+VISION PROMPTS WORTH KNOWING “I'm stuck on this screen. What should I do next?” “Explain this chart.” “Help me understand this interface.” “What stands out in this image?” “Walk me through this visible task.”.
+
+
+## links
+
+Gemini
+https://youtu.be/dJ-SIBF1nJQ
 
