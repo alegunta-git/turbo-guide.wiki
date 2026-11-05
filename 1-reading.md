@@ -9,18 +9,15 @@
 * yt cooking ,  id topics , yt pl 
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 
-### glossary
-* https://www.smartsheet.com/complete-glossary-project-management-terminology?srsltid=AU7gw4XO6p06trm1xA_zV3DZSyxsUqPTzNTdQUWBEH_7WwJcRBnQ7-wL
+
 
 ### blogs
 * https://www.androidpolice.com/author/anu-joy/
-* amz cto blog https://www.allthingsdistributed.com/articles.html
 * https://www.goldmine.com/training/training_videos_dashboards.html
 
 ###  Claude
 * https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS
-* https://www.youtube.com/watch?app=desktop&v=reDRM0tqhNs
-* https://www.youtube.com/watch?app=desktop&v=C_1QKZAcJjk
+
 
 ### upsc
 * Annual reports by central ministries
