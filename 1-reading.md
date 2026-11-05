@@ -8,14 +8,6 @@
 * https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS
 
 
-## upsc
-* Annual reports by central ministries
-* Arthapedia https://ies.gov.in/arthapedia/concept-index
-* https://www.makeinindia.com/sectors
-* https://igod.gov.in/sectors
-* Ask ai ministry, key issue 
-* Ask ai sector, key issues and solutions 
-
 ## github
 * https://github.com/karanpratapsingh/system-design
 * https://github.com/dotproject/dotProject/wiki/Dynamically-Linking-Modules
