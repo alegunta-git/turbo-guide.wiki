@@ -36,6 +36,8 @@
 * PRS IN https://prsindia.org/
 * https://prsindia.org/acts/parliament
 * https://indianexpress.com/about/upsc-essentials/
+* https://zerodha.com/markets/sector/
+* https://www.makeinindia.com/sectors
 
 ## Sites
 * amazon https://www.amazon.com/
