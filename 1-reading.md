@@ -1,34 +1,22 @@
 ## Now
 * k mcp
 * https://docs.github.com/en
-
-## Next
 * Gita
-* bsa usr story reqs
-* pm rita q300
-* yt cooking ,  id topics , yt pl 
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
-
-
-
-### blogs
 * https://www.androidpolice.com/author/anu-joy/
 * https://www.goldmine.com/training/training_videos_dashboards.html
-
-###  Claude
 * https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS
 
 
-### upsc
+## upsc
 * Annual reports by central ministries
 * Arthapedia https://ies.gov.in/arthapedia/concept-index
-* https://zerodha.com/markets/sector/
 * https://www.makeinindia.com/sectors
 * https://igod.gov.in/sectors
 * Ask ai ministry, key issue 
 * Ask ai sector, key issues and solutions 
 
-### github
+## github
 * https://github.com/karanpratapsingh/system-design
 * https://github.com/dotproject/dotProject/wiki/Dynamically-Linking-Modules
 * https://github.com/nilbuild/developer-roadmap?tab=readme-ov-file
@@ -44,10 +32,7 @@
 * https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/ML%20System%20Design%20Interview.md
 * https://github.com/junfanz1/Awesome-Senior-Engineer-Algorithms-Review/blob/main/Princeton%20Algorithm/Princeton%20Algorithm%20Coursera%20Notes.md
 
-
-## topics
-
-### r18
+## r18
 | Category        | Topics / Items                                         |
 |-----------------|--------------------------------------------------------|
 | R2 pdm tech     | HTML JSON SQL NP++                                     |
@@ -66,16 +51,7 @@
 | R8 P Fin        | online calc  p fin india NISM IA1  NISM IA2            |
 | R8 PFin Adv     | etw mf etw qs  yt case studies                         |
 
-
-###  Yt niche
-* Cooking Videos , interview, fashion and style tips
-* Health & Fitness Tips , DIY Crafts ,  Drawing & sketching tutorials
-* City tour , travel vlogging, Food & Restaurant Reviews
-* Book review , Car & bike News/Reviews , Trailer and Movie Reactions
-* Gardening Tips & Tricks
-
-
-###  lig
+##  lig
 | Category      | Items                                                                                                                                                                                                                                       |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Prayer**    | Gita 1000 names meaning Prayer meanings                                                                                                                                                                                                     |
@@ -86,21 +62,9 @@
 | **Cooking**   | How Cook Meals for 2-4 persons, Utensils, Food Items names, wiki dishes Collect recipes po, watch demo, practice hands on Baking Classes, ice cream millet cookies, g lens usage Kitchen Organization Blogs top 10 daily items YT Sme blogs |
 | **Driving**   | 2w Driving, 2w maintenance DMV Rules, DL Test IN Car Driving, Car repair guidelines, road signs Change a tire           
 
-| Category                      | Items                                                                                                                                                                      |
-| :---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **EPC/Services**              | Build house, Electrician, Plumbing, Carpentry Laundry, Tailoring : basic stitching. Salwar kameez, saree, Shirt, Pant Find 150 small business ideas ask ai how to run them |
-| **Device maintenance**        | Laptop Repair, Mobile repair, Electrical, Electronic                                                                                                                       |
-| **News & Information**        | World or Local News Top X Lists Review Car & bike News/Reviews, Viral Challenges Food & Dining Food & Restaurant Food & Restaurant Reviews                                 |
-| **Travel & Outdoors**         | City Tours Travel Vlogging                                                                                                                                                 |
-| **Finance & Business**        | Make money online, Investment, Financial independence, Mutual funds, Stocks Real estate investing                                                                          |
-| **Edu & Self-Improvement**    | Book Review, Drawing & sketching tutorials, Educational channel / Edu videos, Motivational & Inspirational Videos Seminars                                                 |
-| **Home & DIY**                | Cooking Videos, DIY Crafts, Gardening / Gardening Tips & Tricks Kitchen Hacks Life Hacks, Pets & animals                                                                   |
-| **Tech & Digital**            | Digital Marketing & Blogging, Helpful Software & Apps How to Create Videos, Tech & Gadget / Tech & Gadget Reviews, Unboxing product reviews, Game Reviews                  |
-| **Lifestyle & Personal Care** | Beauty / Makeup & Beauty / Makeup, Fashion & Style Tips Haircare & Hairstyle Ideas, Health / Health & Fitness Tips / Fitness Tips Yoga, Lifestyle Advice                   |
 
-| Category                  | Items                                                                                                                                                                                                                                                             |
-| :------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Entertainment & Media** | Movie Trailers, Movie / TV Series review Comedy / Sitcomes / Dramedy Game Shows Hindi cinema / Indian soap operas / Pakistani dramas, Music / Music instrument / Music instrument tutorials Trailer and Movie Reactions Web series / Trending / Recently uploaded |
-| **Sports**                | Gaming Videos, Sports Yoga                                                                                                                                                                                                                                        |
-| **Hobbies**               | Slokhas Gardening, Dance tutorials, Carnatic, Hindustani vocals, Tabla, Violin, Mridangam, Keyboard Theatre, Kathak Western Dance, Bharatnatyam painting Drawing, Art and craft Soap making                                                                       |
+
+
+## mbbs
+* Tbd
 
