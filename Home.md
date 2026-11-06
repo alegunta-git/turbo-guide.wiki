@@ -15,6 +15,7 @@ Welcome to the turbo-guide wiki
 * "If I have seen further, it is by standing on the shoulders of giants" in a letter to fellow scientist Robert Hooke in February 1675.
 * **Know what is  what is NOT important , waste of time to study out of syllabus topics**  
 * **mark essential topics** ,  read the syllabus thoroughly and choose articles, which are relevant to the syllabus.  
+* this works https://youtube.com/shorts/ZsaENt8O_X8?si=IwGCDGEcoajoZyYd
 
 
 ## skills
