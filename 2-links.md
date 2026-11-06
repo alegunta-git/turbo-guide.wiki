@@ -1,9 +1,13 @@
 ## g
 * g finance https://www.google.com/finance/?hl=en
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
+
+radio
 * [Mausam](https://mausam.imd.gov.in)  
 * https://akashvani.gov.in/radio/live.php
 * https://radiosindia.com/fmrainbowvijayawada.html
+* https://newsonair.gov.in/
+* https://onlineradiofm.in/karnataka/bangalore/fm-rainbow
 
 n
 * https://mermd.tech/blog/markdown-note-taking-guide/
@@ -50,7 +54,6 @@ writers
 * https://prsindia.org/acts/parliament
 * https://indianexpress.com/about/upsc-essentials/
 * https://www.makeinindia.com/sectors
-* https://newsonair.gov.in/
 * https://thebetterindia.com/
 
 ## Sites
