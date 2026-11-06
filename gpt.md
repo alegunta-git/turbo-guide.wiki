@@ -34,6 +34,12 @@
 
 VISION PROMPTS WORTH KNOWING “I'm stuck on this screen. What should I do next?” “Explain this chart.” “Help me understand this interface.” “What stands out in this image?” “Walk me through this visible task.”.
 
+Iterate: If the prompt Gemini gives you is too broad, click the "Edit" (pencil) icon or reply: "Make this prompt more specific by adding a constraint for a professional tone."
+
+You are an expert prompt engineer specializing in large language models like Gemini. My goal is to create a highly effective prompt for [insert your task, e.g., writing a weekly newsletter / building a study plan]. 
+
+Before you write the prompt, I want you to interview me. Ask me questions one at a time to gather the necessary persona, context, task details, and formatting requirements. Do not write the final prompt until you have all the information you need. Let's start with the first question.
+
 
 ## links
 
