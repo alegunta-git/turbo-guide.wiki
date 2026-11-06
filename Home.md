@@ -1,5 +1,15 @@
 Welcome to the turbo-guide wiki
 
+## To Read
+* k mcp
+* https://docs.github.com/en
+* Gita
+* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
+* https://www.androidpolice.com/author/anu-joy/
+* https://www.goldmine.com/training/training_videos_dashboards.html
+* gfg machine learning projects
+
+
 ## notes
 
 **Why Process**
@@ -45,6 +55,44 @@ CSE subjects
 * Deep Learning & AI , NATURAL LANGUAGE PROCESSING , 
 * STATISTICAL METHODS , DISCRETE MATHEMATICS, DATA ANALYTICS
 * OO Prog Java , Python , R  , NODE JS/ REACT JS/ DJANGO
+
+CSE
+* CSE : Top 10 books , Gate pl
+* Data Str
+* Design analysis algo
+* Machine learning 
+* Data mining 
+* DWBI 
+* DBMS
+* OS
+* ai and nlp
+* ooad
+* discrete math
+* stats probability
+* networking
+
+mbbs
+* Mbbs : Top 10 bks , Yt pl 
+* Human Anatomy
+* Human Physiology
+* Biochemistry
+* Pathology
+* Microbiology
+* Pharmacology
+* Community Medicine / Preventive & Social Medicine (PSM)
+* Forensic Medicine & Toxicology (FMT)
+* Ophthalmology
+* Otorhinolaryngology (ENT)
+* General Medicine
+* Dermatology, Venereology & Leprosy (DVL)
+* Psychiatry
+* Respiratory / Pulmonary Medicine
+* General Surgery
+* Orthopedics
+* Anaesthesiology & Critical Care
+* Radiodiagnosis & Imaging
+* Obstetrics & Gynaecology (OBG)
+* Pediatrics
 
 
 ## Tools
@@ -112,4 +160,5 @@ service sector
 10. Medical Value Travel
 11. Tourism and Hospitality Services
 12. Transport and Logistics Services
+
 
