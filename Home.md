@@ -91,3 +91,36 @@ Jira glossary
 * History, War, Western, Musical, Music
 * Film-Noir, Sport, Short, News, Reality-TV
 * Talk-Show, Game-Show, Adult
+
+## IN Sectors
+manufacturing sectors
+1. Aerospace and Defence
+2. Automotive and Auto Components
+3. Bio-Technology
+4. Capital Goods
+5. Chemicals and Petro chemicals
+6. Construction
+7. Electronics System Design and Manufacturing (ESDM)
+8. Food Processing
+9. Gems and Jewellery
+10. Leather & Footwear
+11. New and Renewable Energy
+12. Pharmaceuticals and Medical Devices
+13. Railways
+14. Shipping
+15. Textile and Apparels
+
+service sector
+1. Accounting and Finance Services
+2. Audio Visual Services
+3. Communication Services
+4. Construction and Related Engineering Services
+5. Education Services
+6. Environmental Services
+7. Financial Services
+8. Information Technology & Information Technology enabled Services (IT &ITeS)
+9. Legal Services
+10. Medical Value Travel
+11. Tourism and Hospitality Services
+12. Transport and Logistics Services
+
