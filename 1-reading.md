@@ -45,33 +45,6 @@
 * **Driving**, "2w Driving, 2w maintenance DMV Rules, DL Test IN Car Driving, Car repair guidelines, road signs Change a tire"
 
 
-## CSE
-* CSE : Top 10 books , Gate pl
-
-
-
-## mbbs
-* Mbbs : Top 10 bks , Yt pl 
-* Human Anatomy
-* Human Physiology
-* Biochemistry
-* Pathology
-* Microbiology
-* Pharmacology
-* Community Medicine / Preventive & Social Medicine (PSM)
-* Forensic Medicine & Toxicology (FMT)
-* Ophthalmology
-* Otorhinolaryngology (ENT)
-* General Medicine
-* Dermatology, Venereology & Leprosy (DVL)
-* Psychiatry
-* Respiratory / Pulmonary Medicine
-* General Surgery
-* Orthopedics
-* Anaesthesiology & Critical Care
-* Radiodiagnosis & Imaging
-* Obstetrics & Gynaecology (OBG)
-* Pediatrics
 
 
 ## writing
@@ -142,3 +115,32 @@
 * https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/GenAI%20System%20Design%20Interview.md
 * https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/ML%20System%20Design%20Interview.md
 * https://github.com/junfanz1/Awesome-Senior-Engineer-Algorithms-Review/blob/main/Princeton%20Algorithm/Princeton%20Algorithm%20Coursera%20Notes.md
+
+
+## CSE
+* CSE : Top 10 books , Gate pl
+
+
+
+## mbbs
+* Mbbs : Top 10 bks , Yt pl 
+* Human Anatomy
+* Human Physiology
+* Biochemistry
+* Pathology
+* Microbiology
+* Pharmacology
+* Community Medicine / Preventive & Social Medicine (PSM)
+* Forensic Medicine & Toxicology (FMT)
+* Ophthalmology
+* Otorhinolaryngology (ENT)
+* General Medicine
+* Dermatology, Venereology & Leprosy (DVL)
+* Psychiatry
+* Respiratory / Pulmonary Medicine
+* General Surgery
+* Orthopedics
+* Anaesthesiology & Critical Care
+* Radiodiagnosis & Imaging
+* Obstetrics & Gynaecology (OBG)
+* Pediatrics
