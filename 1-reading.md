@@ -52,6 +52,26 @@
 
 ## mbbs
 * Mbbs : Top 10 bks , Yt pl 
+* Human Anatomy
+* Human Physiology
+* Biochemistry
+* Pathology
+* Microbiology
+* Pharmacology
+* Community Medicine / Preventive & Social Medicine (PSM)
+* Forensic Medicine & Toxicology (FMT)
+* Ophthalmology
+* Otorhinolaryngology (ENT)
+* General Medicine
+* Dermatology, Venereology & Leprosy (DVL)
+* Psychiatry
+* Respiratory / Pulmonary Medicine
+* General Surgery
+* Orthopedics
+* Anaesthesiology & Critical Care
+* Radiodiagnosis & Imaging
+* Obstetrics & Gynaecology (OBG)
+* Pediatrics
 
 
 ## writing
