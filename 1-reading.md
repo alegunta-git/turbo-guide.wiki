@@ -6,19 +6,37 @@
 * https://www.androidpolice.com/author/anu-joy/
 * https://www.goldmine.com/training/training_videos_dashboards.html
 
+## writing
+* Writing : Eng grammar , APA , Press release , Legal writing
+
+## IT Cert
+* pmp exam
+* bsa 
+* CSM
+* CSPO 
+* aws cloud
+* azure 
+* claude
+* gfg machine learning projects
+
+
 ## Tools
 
 ### ai tools
 * chatgpt , gemini , Claude
 
 ### pm tools
-* PM tools : JIRA , pv , confluence 
+* PM tools : JIRA , pv , confluence , ms prj 
 
 ### dev tools
 * HTML , JSON , SQL , NP++
 
 ### ofc tools
-*  g search  , g suite , MS ofc , sc keys
+*  g search  , g docs , g sheets , g keep g cal
+* win 10 , ms teams , ms paint , onenote , word , xls , ppt 
+
+### top 30 mobile apps
+ 
 
 ## r18
 * R4 BSA, yt bsa  tell stories Test cases  RML patterns, user stories m goat use case alistair
@@ -31,7 +49,6 @@
 * R7 PDM Int, Decode Crack PDM Product Design
 * R8 P Fin, online calc  p fin india NISM IA1  NISM IA2
 * R8 PFin Adv, etw mf etw qs  yt case studies
-
 
 
 ##  lig
@@ -47,11 +64,7 @@
 
 
 
-## writing
-* Writing : Eng grammar , APA , Press release , Legal writing
 
-
-## IT Cert 
 
 ## IT domain
 
@@ -119,6 +132,19 @@
 
 ## CSE
 * CSE : Top 10 books , Gate pl
+* Data Str
+* Design analysis algo
+* Machine learning 
+* Data mining 
+* DWBI 
+* DBMS
+* OS
+* ai and nlp
+* ooad
+* discrete math
+* stats probability
+* networking
+
 
 
 
