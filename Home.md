@@ -20,14 +20,6 @@ Welcome to the turbo-guide wiki
 
 ## skills
 
-CSE subjects
-* Data Structures , Design and Analysis of Algorithms , DBMS , OS 
-* Devops , Android dev / Mobile Apps , UI Flutter , Full Stack Dev , Cloud 
-* INFORMATION RETRIEVAL SYSTEMS ,Machine Learning , 
-* Deep Learning & AI , NATURAL LANGUAGE PROCESSING , 
-* STATISTICAL METHODS , DISCRETE MATHEMATICS, DATA ANALYTICS
-* OO Prog Java , Python , R  , NODE JS/ REACT JS/ DJANGO
-
 
 sw apps
 * Md file , np++ 
@@ -41,21 +33,18 @@ sw apps
 it skills
 * Html css , Js , React  , Nodejs
 * Php , Ios  , Android  , Magento , Ui path rpa
+* Devops : Maven , Jenkins , Chef , Puppet , Docker , Kubernetes
+* PM tools : JIRA , PV , Confluence 
+* Automation :  Playwright  , Selenium
+* IT Cert : PMP , CSM , CSPO , CBAP BSA , ISTB gen ai , Sql java dba ,  AWS azure , Cism 
 
-Devops
-- Jira , Playwright  , Selenium
-- Maven , Jenkins , Chef , Puppet
-- Docker , Kubernetes 
-
-It cert
-- Pmp , Csm cspo 
-- Cbap, Istb
-- Sql java dba
-- AWS azure , Cism 
-
-
-
-
+CSE subjects
+* Data Structures , Design and Analysis of Algorithms , DBMS , OS 
+* Devops , Android dev / Mobile Apps , UI Flutter , Full Stack Dev , Cloud 
+* INFORMATION RETRIEVAL SYSTEMS ,Machine Learning , 
+* Deep Learning & AI , NATURAL LANGUAGE PROCESSING , 
+* STATISTICAL METHODS , DISCRETE MATHEMATICS, DATA ANALYTICS
+* OO Prog Java , Python , R  , NODE JS/ REACT JS/ DJANGO
 
 
 ## Tools
