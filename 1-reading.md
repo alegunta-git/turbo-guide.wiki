@@ -5,24 +5,21 @@
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 * https://www.androidpolice.com/author/anu-joy/
 * https://www.goldmine.com/training/training_videos_dashboards.html
-* https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS
 
+## ai tools
+* chatgpt , gemini , Claude
 
-## github
-* https://github.com/karanpratapsingh/system-design
-* https://github.com/dotproject/dotProject/wiki/Dynamically-Linking-Modules
-* https://github.com/nilbuild/developer-roadmap?tab=readme-ov-file
-* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
-* https://roadmap.sh/backend/project-ideas
-* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
-* https://github.com/lorabv/awesome-agile
-* https://github.com/donnemartin/system-design-primer
-* https://github.com/arkapg211002/System-Design-Preparation
-* https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file
-* https://gist.github.com/mberman84/663a7eba2450afb06d3667b8c284515b
-* https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/GenAI%20System%20Design%20Interview.md
-* https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/ML%20System%20Design%20Interview.md
-* https://github.com/junfanz1/Awesome-Senior-Engineer-Algorithms-Review/blob/main/Princeton%20Algorithm/Princeton%20Algorithm%20Coursera%20Notes.md
+## pm tools
+* PM tools : JIRA , pv , confluence 
+
+## dev tools
+* HTML , JSON , SQL , NP++
+
+## ofc tools
+*  g search  , g suite , MS ofc , sc keys
+
+## Devops tools
+* CICD , GitHub , Jenkins , add more 
 
 ## r18
 | Category        | Topics / Items                                         |
@@ -44,6 +41,8 @@
 | R8 PFin Adv     | etw mf etw qs  yt case studies                         |
 
 ##  lig
+* Lig : Ref yt pl
+
 | Category      | Items                                                                                                                                                                                                                                       |
 | :------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Prayer**    | Gita 1000 names meaning Prayer meanings                                                                                                                                                                                                     |
@@ -56,7 +55,30 @@
 
 
 
+## CSE
+* CSE : Top 10 books , Gate pl
 
 ## mbbs
-* Tbd
+* Mbbs : Top 10 bks , Yt pl 
 
+
+## writing
+* Writing : Eng grammar , APA , Press release , Legal writing
+
+
+
+## github
+* https://github.com/karanpratapsingh/system-design
+* https://github.com/dotproject/dotProject/wiki/Dynamically-Linking-Modules
+* https://github.com/nilbuild/developer-roadmap?tab=readme-ov-file
+* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* https://roadmap.sh/backend/project-ideas
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* https://github.com/lorabv/awesome-agile
+* https://github.com/donnemartin/system-design-primer
+* https://github.com/arkapg211002/System-Design-Preparation
+* https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file
+* https://gist.github.com/mberman84/663a7eba2450afb06d3667b8c284515b
+* https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/GenAI%20System%20Design%20Interview.md
+* https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/ML%20System%20Design%20Interview.md
+* https://github.com/junfanz1/Awesome-Senior-Engineer-Algorithms-Review/blob/main/Princeton%20Algorithm/Princeton%20Algorithm%20Coursera%20Notes.md
