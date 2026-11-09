@@ -1,6 +1,5 @@
+https://www.allthingsdistributed.com/articles.html
 
-
----
 * 2025
 * 2024
 * 2023
@@ -22,9 +21,6 @@
 * 2007
 * 2006
 * 2005
----
-
-https://www.allthingsdistributed.com/articles.html
 
 ## 2026
 
