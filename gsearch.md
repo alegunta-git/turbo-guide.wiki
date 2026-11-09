@@ -31,37 +31,35 @@ todo
 * timeline on , statistics on , what to read next
 
 ## yt search
-🔍 Refining Text & Titles • "productivity hacks"
-• laptop review -shorts
-• intitle:"python tutorial"
-• allintitle:unboxing iphone18
-• description:"coupon code"
-• how to fix a * pipe
+🔍 Refining Text & Titles 
+* "productivity hacks"
+* laptop review -shorts
+* intitle:"python tutorial"
+* allintitle:unboxing iphone18
+* description:"coupon code"
+* how to fix a * pipe
 
-⏳ Video Length & Type Filters • chicken recipe, short
-• lofi music, long
-• coldplay, playlist
-• spaceX, channel
-• sherlock holmes, movie
+⏳ Video Length & Type Filters * chicken recipe, short
+* lofi music, long
+* coldplay, playlist
+* spaceX, channel
+* sherlock holmes, movie
 
 📅 Timeframe & Recency
-
-• tech news, today
-• gaming review, week
-• chatgpt tutorial after:2025-01-01
-• unboxing video before:2015-12-31
+* tech news, today
+* gaming review, week
+* chatgpt tutorial after:2025-01-01
+* unboxing video before:2015-12-31
 
 🛠️ Hardware, Resolution & Features
-
-• nature documentary, HD
-• space footage, 4K
-• french lecture, CC
-• nasa launch, live
-• roller coaster, 360
+* nature documentary, HD
+* space footage, 4K
+* french lecture, CC
+* nasa launch, live
+* roller coaster, 360
 
 🔗 The Stack Method (Chained Commands)
-
-• excel tutorial, long, HD, this month
+* excel tutorial, long, HD, this month
 
 
 
