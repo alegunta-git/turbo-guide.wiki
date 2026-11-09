@@ -32,9 +32,8 @@
 * summary , assignee , reporter , watcher , label , component , priority , issue link , linked work item , clone  
 * **Projects and Planning** : Project , team and co managed prj , backlog , sprint , sprint goal , story points , 
 * estimate , velocity , rank , version , fix version , affects version , timeline , roadmap , plans  
-* **Boards and reports** : board , scrum board , Kanban board , column , swimlane , wip limit , quick filter , 
-* burndown chart , cumulative flow diagram  
-*** Workflows** : workflow , status , status category , transition , resolution  
+* **Boards and reports** : board , scrum board , Kanban board , column , swimlane , wip limit , quick filter , burndown chart , cumulative flow diagram  
+* ** Workflows** : workflow , status , status category , transition , resolution  
 * Search, dashboards and admin : jql , filter , dashboard , gadget , custom field , screen , Permission scheme , Notification scheme , automation rule
 
 
