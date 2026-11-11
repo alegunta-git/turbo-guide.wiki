@@ -22,7 +22,6 @@ todo
 * 2008
 * 2007
 * 2006
-* 2005
 
 ## 2026
 
@@ -86,3 +85,18 @@ What is a contro"
 
 "One place where the physics have changed an awful lot and have wildly influenced system design is in data processing. Processing data, especially for reasonably sophisticated queries, turns into a very complicated systems problem very quickly. There’s a direct tension between the complexity of the query and the scale of the data being processed, which is that data dependencies between data in different parts of a data set make parallelization difficult and inefficient because you need more and more fast memory to work across those dependent bits of data, and parallelization, either because of distribution or concurrency control, inevitably means doing stuff that complicates and slows down that memory. For this reason, processing tasks are always easiest and most efficient to deal with on a single, fast computer, BUT, the volume of data that we deal with just keeps growing and growing. And so, when we need to process really big data sets and the constrained resource (the physics of the day) is our ability to read it fast enough – where the NIC or the disk on a single server just can’t even make it through the volume of data we want to process in, say, a single day — we tend to reach for distributed processing tools. We find ways to partition the processing task, we spread it out across a lot of parallel servers, we do as much as we can in partitioned parallel execution, and then we combine the results (hopefully as a much more compact set of intermediate data with a lot less work required) into a single answer."  
 [https\://www\.allthingsdistributed.com/2026/08/duckdb-and-the-changing-physics-of-analytics.html\#:\~:text=One%20place%20where,a%20single%20answer](https://www.allthingsdistributed.com/2026/08/duckdb-and-the-changing-physics-of-analytics.html#:~:text=One%20place%20where,a%20single%20answer).
+
+
+## 2005
+
+**Feeds Redirected**
+
+December 22, 2005 • 143 words
+
+I have redirected the rss & atom feeds at weblogs.cs.cornell.edu to the their new home at http://www.allthingsdistributed.com/. I used a permanent redirect so I am hoping that bloglines and other aggregators will eventually figure out that they should start polling those feeds directly instead of continue to be redirected by the old site.
+
+**The Return & The Move**
+A lot of things happened in that past months that were worthwhile writing about. New distributed systems and architectural insights, great conversations, new gadgets, good books, interesting articles and conferences, and some very cool new Amazon.com technologies (e.g. [Mechanical Turk](http://www.mturk.com/) and [the public access to Alexa](http://websearch.alexa.com/welcome.html)). However I thought that it was appropriate to first move the weblog from the Cornell servers to a personal place. That took a while to materialize, but I believe I now have everything in place to execute this move.
+
+**Two Recommended Essayists**
+There are two online technology essay writers who I truly enjoy reading: [Scott Berkun](http://www.scottberkun.com/) and [Paul Graham](http://www.paulgraham.com/). Paul is probably the more well known of the two given his [Hacker and Painters](http://www.amazon.com/exec/obidos/tg/detail/-/0596006624/) book, but I think that both have a unique insights in the software industry and the development process. Both are excellent writers who take a deeper, philosophical look at human nature and the specifically the traits of professionals,
