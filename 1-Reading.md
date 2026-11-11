@@ -1,8 +1,8 @@
 ## This week
-1. 1. dsa karumachi 
-1. 1. yt gpt
-1. 1. k mcp 5 
-1. 1. cto blog
+1. dsa karumachi 
+1. yt gpt
+1. k mcp 5 
+1. cto blog
 
 
 ## backlog
