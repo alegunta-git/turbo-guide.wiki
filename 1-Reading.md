@@ -1,4 +1,7 @@
+## ai
 * k mcp
+* yt gpt ovw 
+* img prompt rvw
 
 
 ## ytlig
