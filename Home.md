@@ -21,6 +21,7 @@ amz
 * amz whitepapers https://aws.amazon.com/whitepapers/
 * amz cto blog https://www.allthingsdistributed.com/articles.html
 * https://workingbackwards.com/resources/working-backwards-pr-faq/
+
 ggl
 * Google Blogs : https://blog.google/intl/en-in/
 * https://blog.google/innovation-and-ai/products/gemini-app/
