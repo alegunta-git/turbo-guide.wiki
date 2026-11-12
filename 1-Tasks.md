@@ -4,18 +4,17 @@
 * sb t folder
 * sb links
 
+## Nov 
+* Chk amz m
+* Chk lp mintor
+* ride locale'
+* st en 
+* t sky em amt refund
+* h new tv vendor ?
 
 ## Fin
 * sip 
 * Sip 3 10 y
 
-
-## Nov 
-Chk amz m
-Chk lp mintor
-ride locale'
-s test vst doc endo 
-* t sky em amt refund
-* h new tv vendor ?
 
 ## sbtaskshome
