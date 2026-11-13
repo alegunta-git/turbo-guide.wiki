@@ -147,6 +147,71 @@ https://www.allthingsdistributed.com/2024/08/empowering-builders-with-new-aws-as
 
 
 ## 2023
+
+https://www.allthingsdistributed.com/2023/11/tech-predictions-for-2024-and-beyond.html#:~:text=The%20lines%20between%20product,additional%20changes%20as%20needed.
+
+The lines between product managers, front- and back-end engineers, DBAs, UI/UX designers, DevOps engineers, and architects will blur. With contextual understanding of entire systems, not just isolated modules, AI assistants will provide recommendations that augment human creativity, such as translating a napkin sketch into scaffolding code, generating templates from a requirements doc, or recommending the best infrastructure for your task (e.g., serverless vs. containers).
+These assistants will be highly customizable—personalized at the individual, team, or company level. They’ll be able to explain the internals of complex distributed systems, like Amazon S3, in simple terms, making them invaluable educational tools. Junior developers will leverage them to quickly get up to speed on unfamiliar infrastructure. Senior engineers will use them to swiftly comprehend new projects or codebases and begin making meaningful contributions. Whereas before it may have taken weeks to fully grasp the downstream impacts of a code change, assistants can instantly assess modifications, summarize their effects on other parts of the system, and suggest additional changes as needed.
+
+To be clear, this concept is not without precedent: when you think about skilled workers like electricians, welders, and carpenters, the bulk of their skills are not gained in the classroom. They move from trainee to apprentice to journeyperson, and possibly master tradesperson. Learning is continuous on the job, and there are well defined paths to upskill. This style of lifelong education—to learn and be curious—bodes well for individuals and businesses alike 
+
+https://www.allthingsdistributed.com/2023/11/standing-on-the-shoulders-of-giants-colm-on-constant-work.html#:~:text=The%20value%20of,in%20a%20loop.%E2%80%9D
+
+The value of a simple design
+I’ve used the word “simple” several times in this article. The designs I’ve covered, including coffee urns, don’t have a lot of moving parts. That’s a kind of simplicity, but it’s not what I mean. Counting moving parts can be deceptive. A unicycle has fewer moving parts than a bicycle, but it’s much harder to ride. That’s not simpler. A good design has to handle many stresses and faults, and over enough time “survival of the fittest” tends to eliminate designs that have too many or too few moving parts or are not practical.
+When I say a simple design, I mean a design that is easy to understand, use, and operate. If a design makes sense to a team that had nothing to do with its inception, that’s a good sign. At AWS, we’ve re-used the constant work design pattern many times. You might be surprised how many configuration systems can be as simple as “apply a full configuration each time in a loop.”
+
+
+https://www.allthingsdistributed.com/2023/07/building-and-operating-a-pretty-big-storage-system.html#:~:text=How%20S3%20works,that%20you%E2%80%99ve%20seen.
+
+How S3 works
+When I joined Amazon in 2017, I arranged to spend most of my first day at work with Seth Markle. Seth is one of S3’s early engineers, and he took me into a little room with a whiteboard and then spent six hours explaining how S3 worked.
+It was awesome. We drew pictures, and I asked question after question non-stop and I couldn’t stump Seth. It was exhausting, but in the best kind of way. Even then S3 was a very large system, but in broad strokes — which was what we started with on the whiteboard — it probably looks like most other storage systems that you’ve seen.
+
+https://www.allthingsdistributed.com/2023/07/building-and-operating-a-pretty-big-storage-system.html#:~:text=The%20human%20factors,lot%20of%20stuff.
+
+
+The human factors
+Beyond the technology itself, there are human factors that make S3 - or any complex system - what it is. One of the core tenets at Amazon is that we want engineers and teams to fail fast, and safely. We want them to always have the confidence to move quickly as builders, while still remaining completely obsessed with delivering highly durable storage. One strategy we use to help with this in S3 is a process called “durability reviews.” It’s a human mechanism that’s not in the statistical 11 9s model, but it’s every bit as important.
+When an engineer makes changes that can result in a change to our durability posture, we do a durability review. The process borrows an idea from security research: the threat model. The goal is to provide a summary of the change, a comprehensive list of threats, then describe how the change is resilient to those threats. In security, writing down a threat model encourages you to think like an adversary and imagine all the nasty things that they might try to do to your system. In a durability review, we encourage the same “what are all the things that might go wrong” thinking, and really encourage engineers to be creatively critical of their own code. The process does two things very well:
+It encourages authors and reviewers to really think critically about the risks we should be protecting against.
+It separates risk from countermeasures, and lets us have separate discussions about the two sides.
+When working through durability reviews we take the durability threat model, and then we evaluate whether we have the right countermeasures and protections in place. When we are identifying those protections, we really focus on identifying coarse-grained “guardrails”. These are simple mechanisms that protect you from a large class of risks. Rather than nitpicking through each risk and identifying individual mitigations, we like simple and broad strategies that protect against a lot of stuff.
+
+
+Now that I’ve worked at Amazon for a while, I’ve come to realize that my interpretation wasn’t all that far from the truth — in terms of how the services that we run are hardly “just” the software. I’ve also realized that there’s a bit more to it than what I’d gotten out of the paper when teaching it. Amazon spends a lot of time really focused on the idea of “ownership.” The term comes up in a lot of conversations — like “does this action item have an owner?” — meaning who is the single person that is on the hook to really drive this thing to completion and make it successful. 
+
+The focus on ownership actually helps understand a lot of the organizational structure and engineering approaches that exist within Amazon, and especially in S3. To move fast, to keep a really high bar for quality, teams need to be owners. They need to own the API contracts with other systems their service interacts with, they need to be completely on the hook for durability and performance and availability, and ultimately, they need to step in and fix stuff at three in the morning when an unexpected bug hurts availability. But they also need to be empowered to reflect on that bug fix and improve the system so that it doesn’t happen again. Ownership carries a lot of responsibility, but it also carries a lot of trust – because to let an individual or a team own a service, you have to give them the leeway to make their own decisions about how they are going to deliver it. It’s been a great lesson for me to realize how much allowing individuals and teams to directly own software, and more generally own a portion of the business, allows them to be passionate about what they do and really push on it. It’s also remarkable how much getting ownership wrong can have the opposite result. 
+
+As a professor, that was a pivotal moment for me. From that point forward, when I worked with students, I tried really hard to ask questions, and listen, and be excited and enthusiastic. But ultimately, my most successful research projects were never mine. They were my students and I was lucky to be involved. The thing that I don’t think I really internalized until much later, working with teams at Amazon, was that one big contribution to those projects being successful was that the students really did own them. Once students really felt like they were working on their own ideas, and that they could personally evolve it and drive it to a new result or insight, it was never difficult to get them to really invest in the work and the thinking to develop and deliver it. They just had to own it. 
+
+Using ML and generative AI
+There is a lot of value in the act of taking notes and actively synthesising information. But we live in a world with more data than we could ever reasonably expect to comb through. This is an area where ML and generative AI will play an increasingly important role. A few examples that come to mind are:
+Using a transcription service with speaker identification to supplement the notes you take during a meeting.
+Using computer vision and optical character recognition (OCR) to convert your handwritten notes into docs that you can easily share with others or store in a central location. (Assuming that you’re not already using something like Kindle Scribe).
+Near-instant summarisation.
+Iterating over an entire corpus of notes using an LLM to identify themes, trends, and important people across hundreds of pages from meetings, lectures, doc reviews, on-site visits, etc.
+
+
+Take notes, lots of them
+I’ll leave you with a quote from the writer Anne Lamott: “[…] one of the worst feelings I can think of, [is] to have had a wonderful moment or insight or vision or phrase, to know you had it, then lose it.” My advice: take notes, lots of them.
+Now, go build!
+
+
+However, I want to reiterate, that there is not one architectural pattern to rule them all. How you choose to develop, deploy, and manage services will always be driven by the product you’re designing, the skillset of the team building it, and the experience you want to deliver to customers (and of course things like cost, speed, and resiliency). For example, a startup with five engineers may choose a monolithic architecture because it is easier to deploy and doesn’t require their small team to learn multiple programming languages. Their needs are fundamentally different than an enterprise with dozens of engineering teams, each managing an individual subservice. And that’s okay. It’s about choosing the right tools for the job.
+There are few one-way doors
+
+. Evaluating your systems regularly is as important, if not more so, than building them in the first place. Because your systems will run much longer than the time it takes to design them. So, monoliths aren’t dead (quite the contrary), but evolvable architectures are playing an increasingly important role in a changing technology landscape, and it’s possible because of cloud technologies.
+
+The long distances between pickup and delivery, the middle miles, represent one of the biggest opportunities for autonomous trucking, and mapping plays a very important role. It’s more than simple point-to-point navigation and routing. These are high-definition, three-dimensional maps, encoded with extensive knowledge of the road environment that are continuously updated over time. They include information, such as speed limits, accidents and road hazards, construction zones, pedestrian crossings, traffic signals, even road surface composition, gradient, and curvature.
+
+To create these maps, sensor-equipped vehicles drive the routes well before any trucks, collecting imagery, GPS, LiDAR, and inertial motion measurements. They are so detailed that they mark every white stripe on the road. From here, data is offloaded to Amazon S3, and an event driven architecture kicks off the process to create an HD map, which is then stored back in S3, and cached in a CDN where it’s available for download. When a truck drives the route, it compares that map to what it sees in real-time, and when it detects a difference, using onboard LTE, it communicates the change to other autonomous trucks on the route — similar to how drivers have used CB radios for decades.
+
+AI doesn't plant trees
+April 21, 2023 • 147 words
+
+One thing that I have learned from this experience, is that no matter how advanced a technology system is, it can never replace the power of a community coming together for a common cause. As we celebrate the Earth Day today, I encourage you all, to take a break from the AI discussions, go get out there, and plant some real trees! 
+
 ## 2022
 ## 2021
 ## 2020
