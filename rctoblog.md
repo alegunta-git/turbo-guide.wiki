@@ -1,7 +1,3 @@
-links
-* https://www.allthingsdistributed.com/articles.html
-
-
 ## 2026
 
 **The invisible engineering behind Lambda’s network \| All Things Distributed**
