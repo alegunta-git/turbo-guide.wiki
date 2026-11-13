@@ -1,27 +1,6 @@
 links
 * https://www.allthingsdistributed.com/articles.html
 
-todo
-* 2025
-* 2024
-* 2023
-* 2022
-* 2021
-* 2020
-* 2019
-* 2018
-* 2017
-* 2016
-* 2015
-* 2014
-* 2013
-* 2012
-* 2011
-* 2010
-* 2009
-* 2008
-* 2007
-* 2006
 
 ## 2026
 
@@ -85,6 +64,59 @@ What is a contro"
 
 "One place where the physics have changed an awful lot and have wildly influenced system design is in data processing. Processing data, especially for reasonably sophisticated queries, turns into a very complicated systems problem very quickly. There’s a direct tension between the complexity of the query and the scale of the data being processed, which is that data dependencies between data in different parts of a data set make parallelization difficult and inefficient because you need more and more fast memory to work across those dependent bits of data, and parallelization, either because of distribution or concurrency control, inevitably means doing stuff that complicates and slows down that memory. For this reason, processing tasks are always easiest and most efficient to deal with on a single, fast computer, BUT, the volume of data that we deal with just keeps growing and growing. And so, when we need to process really big data sets and the constrained resource (the physics of the day) is our ability to read it fast enough – where the NIC or the disk on a single server just can’t even make it through the volume of data we want to process in, say, a single day — we tend to reach for distributed processing tools. We find ways to partition the processing task, we spread it out across a lot of parallel servers, we do as much as we can in partitioned parallel execution, and then we combine the results (hopefully as a much more compact set of intermediate data with a lot less work required) into a single answer."  
 [https\://www\.allthingsdistributed.com/2026/08/duckdb-and-the-changing-physics-of-analytics.html\#:\~:text=One%20place%20where,a%20single%20answer](https://www.allthingsdistributed.com/2026/08/duckdb-and-the-changing-physics-of-analytics.html#:~:text=One%20place%20where,a%20single%20answer).
+
+
+## 2025
+
+https://www.allthingsdistributed.com/2025/05/just-make-it-scale-an-aurora-dsql-story.html
+
+But after a few weeks, it compiled and the results surprised us. The code was 10x faster than our carefully tuned Kotlin implementation – despite no attempt to make it faster. To put this in perspective, we had spent years incrementally improving the Kotlin version from 2,000 to 3,000 transactions per second (TPS). The Rust version, written by Java developers who were new to the language, clocked 30,000 TPS.
+
+This was one of those moments that fundamentally shifts your thinking. Suddenly, the couple of weeks spent learning Rust no longer looked like a big deal, when compared with how long it’d have taken us to get the same results on the JVM. We stopped asking, “Should we be using Rust?” and started asking “Where else could Rust help us solve our problems?
+
+https://www.allthingsdistributed.com/2025/11/tech-predictions-for-2026-and-beyond.html
+
+Time and time again we have seen that lowering the barrier for entry doesn’t eliminate the need for human expertise, it amplifies it. Generative AI lets us generate code in seconds, but if you put garbage in, you get really convincing garbage out. The AI doesn’t sit in budget meetings where leadership debates whether to optimize for cost or performance. It doesn’t understand that the customer service system needs five 9s of uptime while the internal reporting dashboard can go down during peak sales periods. It can’t read between the lines when a stakeholder says, “make it fast” but might mean “make it cheap.” The politics, the constraints, the unspoken priorities that shape every technical decision are nuanced and require a developer who understands why it matters to the humans who pay for it and the humans that will use it.
+
+https://www.allthingsdistributed.com/2025/11/tech-predictions-for-2026-and-beyond.html#:~:text=Time%20and%20time,will%20use%20it.
+
+https://www.allthingsdistributed.com/2025/05/just-make-it-scale-an-aurora-dsql-story.html
+
+https://www.allthingsdistributed.com/2025/08/removing-friction-from-sage-maker-development.html
+
+https://www.allthingsdistributed.com/2025/10/better-with-age.html
+
+https://www.allthingsdistributed.com/2025/10/what-is-ussd-and-who-cares.html
+
+Not everything needs to be engineered to the level of Apollo 11’s guidance computer. Sure, it’s a pinnacle of constraints-driven design using a measly 4KB of RAM to get astronauts to the moon and back safely. But that’s bespoke engineering for an extraordinary mission. The best engineering blends into the background of everyday life. You don’t think about driving your car or paying for groceries. No one writes headlines when someone sends money from Lagos to Kigali or uploads a file to S3. When technology works so well that it’s practically invisible—that’s probably the best compliment you can get.
+
+As builders, it’s our job to abstract away the complex, to find elegant solutions for hard problems. And when we get it right, it can be a beautiful thing. But we need to avoid the temptation to engineer for the sake of engineering, and to always work backward from the needs of our customer.
+
+That’s why what’s happening in Sub-Saharan Africa isn’t just impressive in a regional context, it’s a blueprint to build more resilient, efficient, cost-aware systems anywhere in the world.
+
+
+
+
+## 2024
+## 2023
+## 2022
+## 2021
+## 2020
+## 2019
+## 2018
+## 2017
+## 2016
+## 2015
+## 2014
+## 2013
+## 2012
+## 2011
+## 2010
+## 2009
+## 2008
+## 2007
+## 2006
+
 
 
 ## 2005
