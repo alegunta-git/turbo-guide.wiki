@@ -90,10 +90,62 @@ As builders, it’s our job to abstract away the complex, to find elegant soluti
 
 That’s why what’s happening in Sub-Saharan Africa isn’t just impressive in a regional context, it’s a blueprint to build more resilient, efficient, cost-aware systems anywhere in the world.
 
-
-
-
 ## 2024
+
+[imp faq example]
+https://www.allthingsdistributed.com/2024/11/aws-lambda-turns-10-a-rare-look-at-the-doc-that-started-it.html
+
+As an Amazonian, regardless of role or seniority, there is an expectation that when you have a good idea, you’ll put pen to paper and craft a compelling narrative. These docs take many forms: one-pagers, two-pagers, the infamous six-pager, and of course PR/FAQs – a press release followed by frequently asked questions we anticipate our customers will have, or that our internal stakeholders will (and often do) have. These press releases are internal tools, not shared broadly, designed to ensure we clearly define what we will deliver for customers. And while each of these docs has a different purpose, the rationale remains the same. Writing forces the author to be clear, precise, and detailed. To string sentences together, take a position, and support that position with data. It places the burden on the author to avoid anything confusing or that could be misinterpreted by the reader. It’s hard work. I’ve never seen someone get it right the first time. It takes collecting feedback and revising and then revising again. But a good idea backed by a crisp doc has proven it can produce wonderful products – it’s something we’ve seen over-and-over again from 1-click buying and Amazon Prime to the launch of AWS and Kindle. So today, on Lambda’s tenth anniversary, I’d like to share the PR/FAQ that launched one of AWS’s foundational services. It’s been slightly modified for length, repetition, and readability, but it provides a peek behind the curtain at the customer problems we were observing in the early 2010s, and our vision for serverless compute. 
+
+[read this]
+https://www.allthingsdistributed.com/2024/08/continuous-reinvention-a-brief-history-of-block-storage-at-aws.html
+
+https://www.allthingsdistributed.com/2024/06/introducing-distill-cli.html#:~:text=A%20few%20weeks,support%20for%20Markdown)
+
+A few weeks ago, I wrote about a project our team has been working on called Distill. A simple application that summarizes and extracts important details from our daily meetings. At the end of that post, I promised you a CLI version written in Rust. After a few code reviews from Rustaceans at Amazon and a bit of polish, today, I’m ready to share the Distill CLI.
+After you build from source, simply pass Distill CLI a media file and select the S3 bucket where you’d like to store the file. Today, Distill supports outputting summaries as Word documents, text files, and printing directly to terminal (the default). You’ll find that it’s easily extensible – my team (OCTO) is already using it to export summaries of our team meetings directly to Slack (and working on support for Markdown)
+
+Rust has a reputation for being a difficult language to learn and I won’t dispute that there is a learning curve. It will take time to get familiar with the borrow checker, and you will fight with the compiler. It’s a lot like writing a PRFAQ for a new idea at Amazon. There is a lot of friction up front, which is sometimes hard when all you really want to do is jump into the IDE and start building. But once you’re on the other side, there is tremendous potential to pick up velocity. Remember, the cost to build a system, service, or application is nothing compared to the cost of operating it, so the way you build should be continually under scrutiny. 
+
+If you take nothing else away from this post, I encourage you to actively look for efficiencies in all aspects of your work. Tinker. Measure. Because everything has a cost, and cost is a pretty good proxy for a sustainable system.
+
+Now, go build!
+
+Faced with these problems on a daily basis, my team – a small tiger team I like to call OCTO (Office of the CTO) – saw an opportunity to use AI to augment our team meetings. They have developed a simple, and straightforward proof of concept for ourselves, that uses AWS services like Lambda, Transcribe, and Bedrock to transcribe and summarize our virtual team meetings. It allows us to gather notes from our meetings, but stay focused on the conversation itself, as the granular details of the discussion are automatically captured (it even creates a list of to-dos). And today, we’re open sourcing the tool, which our team calls “Distill”, in the hopes that others might find this useful as well: https://github.com/aws-samples/amazon-bedrock-audio-summarizer. 
+
+
+https://www.allthingsdistributed.com/2024/05/hacking-our-way-to-better-team-meetings.html#:~:text=The%20app%20itself,our%20S3%20bucket.
+
+The app itself is simple — and this is intentional. I subscribe to the idea that systems should be made as simple as possible, but no simpler. First, we upload an audio file of our meeting to an S3 bucket. Then an S3 trigger notifies a Lambda function, which initiates the transcription process. An Event Bridge rule is used to automatically invoke a second Lambda function when any Transcribe job beginning with summarizer- has a newly updated status of COMPLETED. Once the transcription is complete, this Lambda function takes the transcript and sends it with an instruction prompt to Bedrock to create a summary. In our case, we’re using Claude 3 Sonnet for inference, but you can adapt the code to use any model available to you in Bedrock. When inference is complete, the summary of our meeting — including high-level takeaways and any to-dos — is stored back in our S3 bucket. 
+
+It’s not always about solving the “big” problem in one swoop with technology. Sometimes it’s about chipping away at everyday problems. Finding simple solutions that become the foundation for incremental and meaningful innovation. 
+
+I’m particularly interested in where this goes next. We now live in a world where an AI powered bot can sit on your calls and can act in real time. Taking notes, answering questions, tracking tasks, removing PII, even looking things up that would have otherwise been distracting and slowing down the call while one individual tried to find the data. By sharing our simple app, the intention isn’t to show off “something shiny and new”, it’s to show you that if we can build it, so can you. And I’m curious to see how the open-source community will use it. How they’ll extend it. What they’ll create on top of it. And this is what I find really exciting — the potential for simple AI-based tools to help us in more and more ways. Not as replacements for human ingenuity, but aides that make us better. 
+
+https://www.allthingsdistributed.com/2024/03/district-heating-using-data-centers-to-heat-communities.html#:~:text=And%20just%20as,years%20to%20come
+
+And just as important as the district heating program itself, is the transformation underway in Tallaght. They have welcomed industries like cloud computing, they’re investing in their youth with education programs that run from primary school through university, and the local hospital has embraced machine learning and other cloud technologies to improve outcomes for patients in their community. Like the many components of the network delivering heat, this model of cross-industry collaboration shows that when everyone plays their part, everyone benefits. Give and take, input and output. In a world seeking to balance sustainability with connectivity and consumption, Tallaght is a blueprint for how industry and communities can come together to achieve amazing outcomes. It’s a model I hope to see widely adopted in the years to come 
+
+
+
+
+https://www.allthingsdistributed.com/2024/08/continuous-reinvention-a-brief-history-of-block-storage-at-aws.html#:~:text=When%20I%20was,well%2Ddefined%20APIs.
+
+When I was an undergraduate student, while I loved most of my classes, there were a couple that I had a love-hate relationship with. “Algorithms” was taught at a graduate level at my university for both undergraduates and graduates. I found the coursework intense, but I eventually fell in love with the topic, and Introduction to Algorithms, commonly referred to as CLR, is one of the few textbooks I retained, and still occasionally reference. What I didn’t realize until I joined Amazon, and seems obvious in hindsight, is that you can design an organization much the same way you can design a software system. Different algorithms have different benefits and tradeoffs in how your organization functions. Where practical, Amazon chooses a divide and conquer approach, and keeps teams small and focused on a self-contained component with well-defined APIs. 
+
+
+During this trip, I met with Aerodyne, a Malaysian-based drone and drone data company that got its start in aerial mapping data and imagery. When devastating floods struck the region in 2014, the company saw an opportunity to use its drone technology for search and rescue. They deployed their drones to map water flows and gather data, which aided in creating evacuation routes and mapping rescue paths. This pivot showed how the company’s innovative technology could create massive positive impact in times of crisis. 
+
+https://www.allthingsdistributed.com/2024/12/tech-predictions-for-2025-and-beyond.html#:~:text=In%20the%20past,misinformation%20and%20disinformation.
+
+https://www.allthingsdistributed.com/2024/12/tech-predictions-for-2025-and-beyond.html#:~:text=diverse%2C%20on%2Dthe,guide%20response%20efforts.
+
+https://www.allthingsdistributed.com/2024/12/tech-predictions-for-2025-and-beyond.html#:~:text=recently%20announced%20the,communication%20systems%20fail
+
+
+https://www.allthingsdistributed.com/2024/08/empowering-builders-with-new-aws-asia-pacific-malaysia-region.html#:~:text=During%20this%20trip,times%20of%20crisis.
+
+
 ## 2023
 ## 2022
 ## 2021
