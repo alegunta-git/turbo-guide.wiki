@@ -6,17 +6,11 @@
 * Gita
 * https://www.androidpolice.com/author/anu-joy/
 * https://www.goldmine.com/training/training_videos_dashboards.html
-
-## docs
-* https://docs.github.com/en
+* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 * gfg machine learning projects
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
-
-## yt
-* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
-
-
+* https://docs.github.com/en
 
 ## github
 * https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
