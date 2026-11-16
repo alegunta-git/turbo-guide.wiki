@@ -45,6 +45,9 @@ ggl
 * The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
 
 
+## nasdaq2026
+
+
 ## bse2026
 | Month                          | Start_of_Month_Close | End_of_Month_Close | Point_Change | Percent_Change |
 |--------------------------------|----------------------|--------------------|--------------|----------------|
