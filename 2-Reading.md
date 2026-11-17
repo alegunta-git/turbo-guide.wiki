@@ -1,5 +1,18 @@
 ## Topics 
-* add topics from gd 
+* prayer meanings , 1000 names 
+* lig ckg driving laws
+* top 30 mobile apps
+* browser : ms edge , chrome , firefox 
+* g search  , ddg bangs , yt search , blog prompts , 
+* ai tools : chatgpt , gemini , Claude
+* PM tools : JIRA , pv , confluence , ms prj
+* HTML , JSON , SQL , NP++
+* g docs , g sheets , g keep g cal
+* windows : win 10 , ms teams , ms paint , onenote , word , xls , ppt
+* r18 (bsa and pm)
+* dsa , ltcode 150 , sysdesign , ooad , dbms
+* machine learning algo , GitHub articles 
+
 
 
 ## Blogs
