@@ -6,6 +6,14 @@
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 
+## Blogs
+* amz whitepapers https://aws.amazon.com/whitepapers/
+* amz cto blog https://www.allthingsdistributed.com/articles.html
+* https://workingbackwards.com/resources/working-backwards-pr-faq/
+* Google Blogs : https://blog.google/intl/en-in/
+* https://blog.google/innovation-and-ai/products/gemini-app/
+* https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
+
 
 ## github
 * https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/GenAI%20System%20Design%20Interview.md
@@ -22,6 +30,7 @@
 * https://roadmap.sh/backend/project-ideas
 * https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
 * https://github.com/karanpratapsingh/system-design
+
 
 
 ## sites
