@@ -1,6 +1,8 @@
 ## Topics 
 * prayer meanings , 1000 names 
-* lig ckg driving laws
+* lig ckg driving laws , yt lig top themes
+* Product Knowledge P and C 
+* Travel In , Travel World , 
 * top 30 mobile apps
 * browser : ms edge , chrome , firefox 
 * g search  , ddg bangs , yt search , blog prompts , 
@@ -12,7 +14,6 @@
 * r18 (bsa and pm)
 * dsa , ltcode 150 , sysdesign , ooad , dbms
 * machine learning algo , GitHub articles 
-
 
 
 ## Blogs
