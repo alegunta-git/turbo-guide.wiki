@@ -1,72 +1,98 @@
 Welcome to the turbo-guide wiki
 
-## Radio
-* [Mausam](https://mausam.imd.gov.in)  
-* https://akashvani.gov.in/radio/live.php
-* https://radiosindia.com/fmrainbowvijayawada.html
-* https://onlineradiofm.in/karnataka/bangalore/fm-rainbow
-* g finance https://www.google.com/finance/?hl=en
-* Trending Searches India https://trends.google.co.in/trending?geo=IN
-* https://zerodha.com/markets/sector/
+## 1 Tasks
 
-## Press Release (EOD Rvw)
-* ask ai key article the Hindu today upsc
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* gemini release notes https://gemini.google/release-notes/
+bujo 2026
+* mv gcal items to md
+
+sb reading list
+* sb as per reading list 
+
+sb gmail
+* fin 840
+* zuser 300
+
+
+Later
+* ride locale'
 
 
 
-## Newspaper
-* https://www.andhrajyothy.com/
-* https://epaper.sakshi.com/
-* https://www.thehindubusinessline.com/news/
-* https://www.thehindu.com/profile/author/sahana-venugopal-16644/
-* https://economictimes.indiatimes.com/?from=mdr
-* https://www.nytimes.com/
-* [The Indian Express](https://indianexpress.com/)
-* https://indianexpress.com/profile/columnist/tavleen-singh/
-* https://www.financialexpress.com/
+## 2 Reading
+
+## cto blog
+1. 2021
+1. 2017
+1. 2016
+1. 2015
+1. 2013
+1. 2012
+1. 2011
+1. 2007
+1. 2006
+
+## This week rdg
+* dsa karumachi 
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
+
+## Blogs
+* Gita
+* CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
+* amz whitepapers https://aws.amazon.com/whitepapers/
+* amz cto blog https://www.allthingsdistributed.com/articles.html
+* https://workingbackwards.com/resources/working-backwards-pr-faq/
+* Google Blogs : https://blog.google/intl/en-in/
+* https://blog.google/innovation-and-ai/products/gemini-app/
+* https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
+
+
+## github
+* https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/GenAI%20System%20Design%20Interview.md
+* https://github.com/junfanz1/Awesome-AI-Review/blob/main/System%20Design/ML%20System%20Design%20Interview.md
+* https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
+* https://github.com/dotproject/dotProject/wiki/Dynamically-Linking-Modules
+* https://github.com/nilbuild/developer-roadmap?tab=readme-ov-file
+* https://gist.github.com/mberman84/663a7eba2450afb06d3667b8c284515b
+* https://github.com/junfanz1/Awesome-Senior-Engineer-Algorithms-Review/blob/main/Princeton%20Algorithm/Princeton%20Algorithm%20Coursera%20Notes.md
+* https://github.com/arkapg211002/System-Design-Preparation
+* https://github.com/lorabv/awesome-agile
+* https://github.com/tssovi/grokking-the-object-oriented-design-interview?tab=readme-ov-file
+* https://github.com/donnemartin/system-design-primer
+* https://roadmap.sh/backend/project-ideas
+* https://github.com/tajpouria/algorithms-and-data-structures-cheat-sheet
+* https://github.com/karanpratapsingh/system-design
 
 
 
-## nasdaq2026
+## sites
+* https://github.com/ietf/authors.ietf.org/tree/main
+* https://mermd.tech/blog/markdown-note-taking-guide/
+* https://www.androidpolice.com/author/anu-joy/
+* https://www.goldmine.com/training/training_videos_dashboards.html
+* https://docs.github.com/en
+* Using Google Keep to Research https://youtu.be/rnxoPlhdnYs?si=-5DM65XBHbvt-Ylt
+* Indigo airlines business breakdown #telugu #telugushorts #businessbreakd... https://youtu.be/SYEBhP3DeAQ?si=FXa65SxQGQ0l0t-7
 
 
-## bse2026
-| Month                          | Start_of_Month_Close | End_of_Month_Close | Point_Change | Percent_Change |
-|--------------------------------|----------------------|--------------------|--------------|----------------|
-| January 2026                   | 85188.6              | 82269.78           | -2918.82     | -3.43          |
-| February 2026                  | 81666.46             | 81287.19           | -379.27      | -0.46          |
-| March 2026                     | 80238.85             | 71947.55           | -8291.3      | -10.33         |
-| April 2026                     | 73134.32             | 76913.5            | 3779.18      | 5.17           |
-| May 2026                       | 77269.4              | 74775.74           | -2493.66     | -3.23          |
-| June 2026                      | 74267.34             | 76478.67           | 2211.33      | 2.98           |
-| July 2026                      | 76922.64             | 78094.64           | 1172         | 1.52           |
-| August 2026                    | 78639.03             | 76957.27           | -1681.76     | -2.14          |
-| September 2026                 | 76944.28             | 72480.29           | -4463.99     | -5.8           |
-| October 2026                   | 71909.7              | 74459.53           | 2549.83      | 3.55           |
-| November 2026                  | 75692.78             | 81592.45           | 5899.67      | 7.79           |
+
+## Topics 
+* prayer meanings , 1000 names 
+* lig ckg driving laws , yt lig top themes
+* Travel In , Travel World , 
+* top 30 mobile apps
+* browser : ms edge , chrome , firefox 
+* g search  , ddg bangs , yt search , blog prompts , 
+* ai tools : chatgpt , gemini , Claude
+* PM tools : JIRA , pv , confluence , ms prj
+* HTML , JSON , SQL , NP++
+* g docs , g sheets , g keep g cal
+* windows : win 10 , ms teams , ms paint , onenote , word , xls , ppt
+* r18 (bsa and pm)
+* dsa , ltcode 150 , sysdesign , ooad , dbms
+* machine learning algo , GitHub articles 
 
 
-## mktdata
-|     | Sensex |        | Gold    |         | Silver  |         | US Dollar |       | Brent |       |
-|-----|--------|--------|---------|---------|---------|---------|-----------|-------|-------|-------|
-| yoy | 2,025  | 2,026  | 2,025   | 2,026   | 2,025   | 2,026   | 2,025     | 2,026 | 2,025 | 2,026 |
-| Jan | 77,073 | 83,230 | 84,355  | 159,000 | 94,170  | 238,000 | 86.58     | 92    | 75.74 | 64    |
-| Feb | 73,198 | 82,880 | 88,115  | 159,000 | 101,000 | 265,652 | 87.47     | 91    | 71.53 | 71    |
-| Mar | 77,414 | 82,183 | 91,910  | 162,990 | 105,000 | 275,000 | 85.47     | 91    | 71.87 | 72    |
-| Apr | 77,606 | 78,691 | 101,375 | 155,290 | 105,000 | 280,000 | 84.53     | 94    | 59.55 | 95    |
-| May | 79,805 | 74,775 | 99,180  | 162,565 | 101,000 | 265,100 | 85.35     | 95    | 66.42 | 92    |
-| Jun | 81,721 | 76,731 | 99,460  | 139873  | 112,000 | 240000  | 85.17     | 94    | 65.02 | 72    |
-| Jul | 82,408 | 77540  | 102,090 | 158130  | 119,000 | 260000  | 86.58     | 95.7  | 72.4  | 94    |
-| Aug | 79,809 | 76957  | 106,845 | 154013  | 121,000 | 233500  | 88.15     | 95    | 67    | 90    |
-| Sep | 80,953 | 72480  | 111,420 | 149570  | 130,000 | 223830  | 88.08     | 95    | 66.45 | 90    |
-| Oct | 833,35 | 73855  | 126,245 | 148470  | 160,000 | 212700  | 88.71     | 94    | 63.95 | 107   |
-| Nov | 85,706 | 81,971 | 131,910 | 136,800 | 161,000 | 190000  | 89.36     | 94    | 61.5  | 95    |
-| Dec | 84675  |        | 137000  |         | 247520  |         | 89.87     |       | 62.23 |       |
+
 
 
