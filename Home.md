@@ -15,15 +15,12 @@ Later
 ## 2 Reading
 
 ## cto blog
-1. 2021
 1. 2017
 1. 2016
 1. 2015
 1. 2013
 1. 2012
 1. 2011
-1. 2007
-1. 2006
 
 ## This week rdg
 * dsa karumachi 
