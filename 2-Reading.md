@@ -1,20 +1,8 @@
-## Topics 
-* prayer meanings , 1000 names 
-* lig ckg driving laws , yt lig top themes
-* Product Knowledge P and C 
-* Travel In , Travel World , 
-* top 30 mobile apps
-* browser : ms edge , chrome , firefox 
-* g search  , ddg bangs , yt search , blog prompts , 
-* ai tools : chatgpt , gemini , Claude
-* PM tools : JIRA , pv , confluence , ms prj
-* HTML , JSON , SQL , NP++
-* g docs , g sheets , g keep g cal
-* windows : win 10 , ms teams , ms paint , onenote , word , xls , ppt
-* r18 (bsa and pm)
-* dsa , ltcode 150 , sysdesign , ooad , dbms
-* machine learning algo , GitHub articles 
-
+## This week rdg
+* cto blog
+* dsa karumachi 
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 
 ## Blogs
 * Gita
@@ -54,3 +42,21 @@
 * Using Google Keep to Research https://youtu.be/rnxoPlhdnYs?si=-5DM65XBHbvt-Ylt
 * Indigo airlines business breakdown #telugu #telugushorts #businessbreakd... https://youtu.be/SYEBhP3DeAQ?si=FXa65SxQGQ0l0t-7
 
+
+
+## Topics 
+* prayer meanings , 1000 names 
+* lig ckg driving laws , yt lig top themes
+* Product Knowledge P and C 
+* Travel In , Travel World , 
+* top 30 mobile apps
+* browser : ms edge , chrome , firefox 
+* g search  , ddg bangs , yt search , blog prompts , 
+* ai tools : chatgpt , gemini , Claude
+* PM tools : JIRA , pv , confluence , ms prj
+* HTML , JSON , SQL , NP++
+* g docs , g sheets , g keep g cal
+* windows : win 10 , ms teams , ms paint , onenote , word , xls , ppt
+* r18 (bsa and pm)
+* dsa , ltcode 150 , sysdesign , ooad , dbms
+* machine learning algo , GitHub articles 
