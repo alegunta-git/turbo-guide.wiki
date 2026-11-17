@@ -39,4 +39,6 @@
 * https://www.androidpolice.com/author/anu-joy/
 * https://www.goldmine.com/training/training_videos_dashboards.html
 * https://docs.github.com/en
+* Using Google Keep to Research https://youtu.be/rnxoPlhdnYs?si=-5DM65XBHbvt-Ylt
+* Indigo airlines business breakdown #telugu #telugushorts #businessbreakd... https://youtu.be/SYEBhP3DeAQ?si=FXa65SxQGQ0l0t-7
 
