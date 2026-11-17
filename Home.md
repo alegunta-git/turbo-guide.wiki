@@ -14,18 +14,18 @@ Later
 
 ## 2 Reading
 
-## cto blog
+## This week rdg
+* dsa karumachi 
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
+
+cto blog
 1. 2017
 1. 2016
 1. 2015
 1. 2013
 1. 2012
 1. 2011
-
-## This week rdg
-* dsa karumachi 
-* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
-* https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 
 ## Blogs
 * Gita
