@@ -18,13 +18,7 @@ Welcome to the turbo-guide wiki
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * gemini release notes https://gemini.google/release-notes/
 
-## Blogs
-* amz whitepapers https://aws.amazon.com/whitepapers/
-* amz cto blog https://www.allthingsdistributed.com/articles.html
-* https://workingbackwards.com/resources/working-backwards-pr-faq/
-* Google Blogs : https://blog.google/intl/en-in/
-* https://blog.google/innovation-and-ai/products/gemini-app/
-* https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
+
 
 ## Newspaper
 * https://www.andhrajyothy.com/
