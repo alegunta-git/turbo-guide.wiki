@@ -1,10 +1,12 @@
 ## backlog
 * Gita
 * dsa karumachi 
-* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
-* https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
 * https://www.goldmine.com/training/training_videos_dashboards.html
+
+## ML
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
+* https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 
 
 ## yt
@@ -13,6 +15,7 @@
 * Indigo airlines business breakdown #telugu #telugushorts #businessbreakd... https://youtu.be/SYEBhP3DeAQ?si=FXa65SxQGQ0l0t-7
 
 ## github
+
 now
 * https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
 * https://github.com/dotproject/dotProject/wiki/Dynamically-Linking-Modules
@@ -31,14 +34,15 @@ next
 * https://roadmap.sh/backend/project-ideas
 * https://github.com/karanpratapsingh/system-design
 
-
-
-
-## Topics 
+## lig
 * prayer meanings , 1000 names 
-* machine learning algo , GitHub articles 
-* r18 (bsa and pm) ,  
+* lig ckg driving laws , Travel In , top 30 mobile apps
+
+## R18
+* BSA
+* PM
+
+## Tools  
 * g search  , ddg bangs , np++ , pv 
 * ai tools : chatgpt , gemini , Claude
-* lig ckg driving laws , Travel In , top 30 mobile apps
 
