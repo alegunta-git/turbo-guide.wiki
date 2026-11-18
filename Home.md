@@ -1,19 +1,12 @@
 Welcome to the turbo-guide wiki
 
 ## Tasks
-
-bujo 2026
-* mv gcal items to md
-
-sb gmail
-* fin 840
-
-Later
-* ride locale'
+1. bujo 2026 mv gcal items to md
+1. sb gmail fin 840
+1. ride locale'
 
 ## This week rdg
 cto blog
-1. 2017
 1. 2016
 1. 2015
 1. 2013
