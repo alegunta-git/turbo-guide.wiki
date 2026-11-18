@@ -7,17 +7,6 @@
 * Trending Searches India https://trends.google.co.in/trending?geo=IN
 * https://zerodha.com/markets/sector/
 
-## Press Release (EOD Rvw)
-* ask ai key article the Hindu today upsc
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* gemini release notes https://gemini.google/release-notes/
-
-
-
 ## Newspaper
 * https://www.andhrajyothy.com/
 * https://epaper.sakshi.com/
@@ -28,6 +17,33 @@
 * [The Indian Express](https://indianexpress.com/)
 * https://indianexpress.com/profile/columnist/tavleen-singh/
 * https://www.financialexpress.com/
+
+
+## Press Release
+
+amz
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* gemini release notes https://gemini.google/release-notes/
+* amz whitepapers https://aws.amazon.com/whitepapers/
+
+pib
+* ask ai key article the Hindu today upsc
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+
+blogs
+* amz cto blog https://www.allthingsdistributed.com/articles.html
+* https://workingbackwards.com/resources/working-backwards-pr-faq/
+* Google Blogs : https://blog.google/intl/en-in/
+* https://blog.google/innovation-and-ai/products/gemini-app/
+* https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
+* https://github.com/ietf/authors.ietf.org/tree/main
+* https://mermd.tech/blog/markdown-note-taking-guide/
+* https://www.androidpolice.com/author/anu-joy/
+
+
 
 
 
