@@ -1,103 +1,48 @@
-
 ## Daily
+- [ ] Exercise : Wall Push ups 3x , Ortho 4sets , Yoga 5m , Walk 40m B L 10m
+- [ ] AM Pryr 1 2 3 , bell , water(can)
+- [ ] PM diya
+- [ ] Update Diary 
 
-| Puja | Exercise | Others |
-| --- | --- | --- |
-| Listen Suprahabatam | Breathing 5min | medicine |
-| Offer Water in Can | Daily Walk 40 min, Post Meals 5 5 | 2w ride |
-| AM Puja, Ghanta Aarti | Yoga 10 min | |
-| 108 Japam | Ortho Ex 4 sets 10 times | |
-| PM Diya | Water Bucket (10 min) Salt | |
-
-# Update Trackers
-
-Diary Notes (Action items, Thoughts)
-BLSD, Sleep, wakeup, exercise
-Tasks at home, office
-Daily Expense xls
-Log Reading
-List What to Read (Align w Quarterly Goals)
-gcal reminder
-- [ ] check gmail
-- [ ] Bill pmt reminder
-- [ ] List Skills
-- [ ] Log EPC
-- [ ] Log Travel
-- [ ] Log Doc vst
-
-# WEEK END
-
-# w/e GTD review
-
+## w/e GTD review
 - [ ] Review sensex trends
 - [ ] Update all trackers (gd)
 - [ ] Reviews Tasks (Week)
 - [ ] Review ofc tasks week
 
-# Reconcile Expense xls
+## Reading
+- [ ] Setup Reading List
+- [ ] Review TH Editorial analysis yt, mark the key pts NP
+- [ ] Review PIB imp release
+- [ ] Read eenadu booklet
+- [ ] Read sunday np
+- [ ] Read etw magazine , key pts & data
 
+## Finance
+**Reconcile Expense xls**
 - [ ] Online
 - [ ] Cash txn
 - [ ] PP, Amz
 - [ ] Hpy
 - [ ] Milk basket bill
 
-# w/e Reading
-
-- [ ] Review PIB imp release
-- [ ] Review TH Editorial analysis yt, mark the key pts NP
-- [ ] Read sunday np
-- [ ] Read eenadu booklet
-- [ ] Read etw magazine
-- [ ] Setup Reading List
-
-# MONTHLY
-
-# Month-end
-
-• Setup Monthly task backlog
-• Check OKR for Qtr
-
-# Review month on month spend
-
+**Review month on month spend**
 - [ ] current month spend areas %
 - [ ] Review top 10 spend areas
 - [ ] Investment areas, % change
-- [ ] Check B Statement
-- [ ] Check S
-- [ ] Update Income Tracker
-- [ ] Review Asset Liability Sheet
-- [ ] Review Finance Goal sheet
-- [ ] Review Investment 1p
-- [ ] Review Income Tax
+- [ ] Review and Update IEAL 
+- [ ] Review Goals ,1p I , yearly pmt
 
-# Tools
+## Month-end
+* Check OKR for Qtr
+* Setup Monthly task backlog
 
-| Daily | Weekend | Need basis |
-| --- | --- | --- |
-| BLSD timings | What to Read List | gcal reminder |
-| Sleep wakeup | Investment Tracker 1p | check gmail |
-| Exercise | I E xls | Bill pmt reminder |
-| Task List | A L xls | Skills List |
-| Daily Expense xls | | EPC Log |
-| Reading Log | | Travel Log |
-| Doc Vst Log | | |
+## Trackers
+* Diary : BLSD , SlWa , TasksH , TasksO , daily exp 
+* Diary Notes (Action items, Thoughts)
+* Reading ( This week , Backlog) , Movies
+* Log : Reading , EPC , Doc Vst , Tvl , OKR , Bill Pmt 
+* Tools : contacts , 101 vendor , List Projects(ideas,smdb) , skills , 
+* sb gc , gk , gm , gd 
 
-# List of Trackers
-
-• uid
-• Contacts list
-• 101 vendor
-• List of Projects /SDMB
-• List of ideas
-• Monthly Tasks
-• Tasks home
-• Income Expense xls
-• Investment 1p
-• Reading Log
-• EPC Log
-• Doc Visit Log
-• Travel Log
-• Ofc OKR, leave plans
-• Tasks office
 
