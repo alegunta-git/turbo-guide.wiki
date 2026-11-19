@@ -1,15 +1,5 @@
-Here is the extracted text formatted in Markdown:
 
-``` markdown
-alegunta-git / turbo-guide
-
-Code | Issues 1 | Pull requests | Actions | Projects | Wiki | Security | Insights
-
-CL WE review
-Edit | New page | Jump to bottom
-alegunta-git edited this page now. 1 revision
-
-# Daily
+## Daily
 
 | Puja | Exercise | Others |
 | --- | --- | --- |
@@ -111,22 +101,3 @@ gcal reminder
 • Ofc OKR, leave plans
 • Tasks office
 
-Pages 9
-Find a page or section...
-Home
-CL WE review
-Daily
-WEEK END
-MONTHLY
-Qs
-Reading Log
-  reading topics
-  rvsn tech
-Tasks
-Tips
-  yt pfin
-
-# Clone this wiki locally
-https://github.com/alegunta-git/turbo-guide.wiki.git
-
-```
