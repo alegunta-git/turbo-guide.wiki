@@ -1,21 +1,16 @@
 ## This week rdg
+
 cto blog
 1. 2013
 1. 2012
-
 
 ## Next
 * Gita
 * dsa karumachi 
 * https://roadmap.sh/devops
-
-ML
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 
-## lig
-* prayer meanings , 1000 names 
-* lig ckg driving laws , Travel In , top 30 mobile apps
 
 ## BSA
 * reqs patterns
@@ -26,12 +21,15 @@ ML
 * basic pm bk
 * 300qs 
 
-## gsearch  
-* g search  , ddg bangs , np++ , pv 
+## lig
+* prayer meanings , 1000 names 
+* lig ckg driving laws , Travel In , top 30 mobile apps
 
-## ai 
+## Tools 
+* g search  , ddg bangs , np++ , pv 
 * ai tools : chatgpt , gemini , Claude
 
+## it cert
 
 ## yt
 * https://docs.github.com/en
