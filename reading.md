@@ -1,6 +1,5 @@
 ## This week rdg
 cto blog
-1. 2016
 1. 2015
 1. 2013
 1. 2012
