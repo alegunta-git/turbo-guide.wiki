@@ -1,12 +1,8 @@
 ## This week rdg
-
-cto blog
-1. 2013
-1. 2012
+* dsa karumachi 
 
 ## Next
 * Gita
-* dsa karumachi 
 * https://roadmap.sh/devops
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
