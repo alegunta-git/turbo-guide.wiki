@@ -10,6 +10,7 @@ cto blog
 ## Next
 * Gita
 * dsa karumachi 
+* https://roadmap.sh/devops
 
 ML
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
