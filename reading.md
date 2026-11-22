@@ -4,6 +4,13 @@
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 
+## Devops
+* CICD concepts
+* Jenkins
+* Yt Github
+* Docker
+
+
 ## BSA
 * reqs patterns
 * basic bks bsa 
@@ -22,7 +29,14 @@
 * ai tools : chatgpt , gemini , Claude
 
 ## it cert
-* tbd
+* PMP Exam 
+* BSA
+* Agile CSM
+* Agile CSPO
+* AWS Cloud
+* Azure cloud
+* Qa ai
+
 
 
 
