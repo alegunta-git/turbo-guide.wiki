@@ -3,6 +3,17 @@
 * https://roadmap.sh/devops
 * https://docs.github.com/en
 
+## blogs
+* amz cto blog https://www.allthingsdistributed.com/articles.html
+* https://workingbackwards.com/resources/working-backwards-pr-faq/
+* Google Blogs : https://blog.google/intl/en-in/
+* https://blog.google/innovation-and-ai/products/gemini-app/
+* https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
+* https://github.com/ietf/authors.ietf.org/tree/main
+* https://mermd.tech/blog/markdown-note-taking-guide/
+* https://www.androidpolice.com/author/anu-joy/
+
+
 ## github
 now
 * https://github.com/Ibexoft/awesome-startup-tools-list?tab=readme-ov-file
