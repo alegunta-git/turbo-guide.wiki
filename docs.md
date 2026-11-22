@@ -1,5 +1,7 @@
 
-
+## docs
+* https://roadmap.sh/devops
+* https://docs.github.com/en
 
 ## github
 now
@@ -20,9 +22,7 @@ next
 * https://roadmap.sh/backend/project-ideas
 * https://github.com/karanpratapsingh/system-design
 
-
 ## yt
-* https://docs.github.com/en
 * Using Google Keep to Research https://youtu.be/rnxoPlhdnYs?si=-5DM65XBHbvt-Ylt
 * Indigo airlines business breakdown #telugu #telugushorts #businessbreakd... https://youtu.be/SYEBhP3DeAQ?si=FXa65SxQGQ0l0t-7
 * CFP Advance Financial Planning Exam CASE STUDY https://youtube.com/playlist?list=PLnOWbCQBwDS_uLoJue7ryJn3PvoIke5iZ&si=uZ-Ok1SqaSmkB2j4
