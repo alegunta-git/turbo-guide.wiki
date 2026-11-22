@@ -1,14 +1,16 @@
 Welcome to the turbo-guide wiki
 
 
+## g
+* g finance https://www.google.com/finance/?hl=en
+* Trending Searches India https://trends.google.co.in/trending?geo=IN
+* https://zerodha.com/markets/sector/
+
 ## Radio
 * [Mausam](https://mausam.imd.gov.in)  
 * https://akashvani.gov.in/radio/live.php
 * https://radiosindia.com/fmrainbowvijayawada.html
 * https://onlineradiofm.in/karnataka/bangalore/fm-rainbow
-* g finance https://www.google.com/finance/?hl=en
-* Trending Searches India https://trends.google.co.in/trending?geo=IN
-* https://zerodha.com/markets/sector/
 
 ## Newspaper
 * https://www.andhrajyothy.com/
@@ -23,7 +25,6 @@ Welcome to the turbo-guide wiki
 
 
 ## Press Release
-
 amz
 * Amazon Press Release : https://press.aboutamazon.com/press-release-archive
 * gemini release notes https://gemini.google/release-notes/
@@ -36,15 +37,6 @@ pib
 * PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
 * MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 
-blogs
-* amz cto blog https://www.allthingsdistributed.com/articles.html
-* https://workingbackwards.com/resources/working-backwards-pr-faq/
-* Google Blogs : https://blog.google/intl/en-in/
-* https://blog.google/innovation-and-ai/products/gemini-app/
-* https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
-* https://github.com/ietf/authors.ietf.org/tree/main
-* https://mermd.tech/blog/markdown-note-taking-guide/
-* https://www.androidpolice.com/author/anu-joy/
 
 
 ## nasdaq2026
@@ -80,13 +72,6 @@ blogs
 | Aug | 79,809 | 76957  | 106,845 | 154013  | 121,000 | 233500  | 88.15     | 95    | 67    | 90    |
 | Sep | 80,953 | 72480  | 111,420 | 149570  | 130,000 | 223830  | 88.08     | 95    | 66.45 | 90    |
 | Oct | 833,35 | 73855  | 126,245 | 148470  | 160,000 | 212700  | 88.71     | 94    | 63.95 | 107   |
-| Nov | 85,706 | 81,971 | 131,910 | 136,800 | 161,000 | 190000  | 89.36     | 94    | 61.5  | 95    |
+| Nov | 85,706 | 83919 | 131,910 | 125570 | 161,000 | 148870  | 89.36     | 93    | 61.5  | 93    |
 | Dec | 84675  |        | 137000  |         | 247520  |         | 89.87     |       | 62.23 |       |
-
-
-
-
-
-
-
 
