@@ -59,6 +59,8 @@ pib
 
 
 ## mktdata
+* value of sensex , gold , silver , brent dollar this week end
+
 |     | Sensex |        | Gold    |         | Silver  |         | US Dollar |       | Brent |       |
 |-----|--------|--------|---------|---------|---------|---------|-----------|-------|-------|-------|
 | yoy | 2,025  | 2,026  | 2,025   | 2,026   | 2,025   | 2,026   | 2,025     | 2,026 | 2,025 | 2,026 |
