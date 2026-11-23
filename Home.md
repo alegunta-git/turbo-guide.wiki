@@ -1,5 +1,17 @@
 Welcome to the turbo-guide wiki
 
+## Press Release Daily
+* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
+* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
+* ask ai key article the Hindu today upsc
+* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
+* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
+
+## Press Release NB
+* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
+* amz whitepapers https://aws.amazon.com/whitepapers/
+* gemini release notes https://gemini.google/release-notes/
+
 
 ## g
 * g finance https://www.google.com/finance/?hl=en
@@ -24,18 +36,6 @@ Welcome to the turbo-guide wiki
 * https://www.financialexpress.com/
 
 
-## Press Release
-amz
-* Amazon Press Release : https://press.aboutamazon.com/press-release-archive
-* gemini release notes https://gemini.google/release-notes/
-* amz whitepapers https://aws.amazon.com/whitepapers/
-
-pib
-* ask ai key article the Hindu today upsc
-* The Hindu Newspaper Analysis LIVE https://youtube.com/playlist?list=PLJxZBt-LTVo8Q8X9QzRg5HqJK4rbYcIwt&si=BgNNuVBlA86meluf
-* The hindu editorial : https://chahalacademy.com/the-hindu-editorial-analysis
-* PIB press release : https://pib.gov.in/Allrel.aspx?reg=3&lang=1
-* MEA : https://www.mea.gov.in/press-releases.htm?51/Press_Releases
 
 
 
