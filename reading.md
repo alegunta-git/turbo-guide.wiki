@@ -1,14 +1,23 @@
 ## Next
-* dsa karumachi 
 * Gita
+* Prcl 
+
+## ml
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 
 ## Devops
 * CICD concepts
-* Jenkins
-* Yt Github
+* Jira
+* Github
+* Junit
+* Selenium, playwright
+* Maven , ant
+* Jenkins 
+* Chef , puppet 
 * Docker
+* Kubernetes 
+
 
 
 ## BSA
@@ -21,14 +30,36 @@
 * 300qs 
 
 ## lig
-* prayer meanings , 1000 names 
-* lig ckg driving laws , Travel In , top 30 mobile apps
+* Prayer : gita , 1000 names , prayer meaning
+* Study skills
+* Self help
+* In 180
+* Bangalore 
+* Cooking 
+* Driving 
+
 
 ## Tools 
-* g search  , ddg bangs , np++ , pv 
-* ai tools : chatgpt , gemini , Claude
+
+### core
+- jira
+- pv
+- ms project 
+- notepad++
+
+### Mobile apps
+- top 30 in
+- top 200 playstore
+
+### search
+- gemini
+- chatgpt 
+- claude
+- g search 
+- ddg bangs , blog titles
 
 ## it cert
+
 * PMP Exam 
 * BSA
 * Agile CSM
@@ -37,6 +68,19 @@
 * Azure cloud
 * Qa ai
 
-
+## cse
+- data structure and algorithms 
+- algorithms design 
+- machine learning 
+- ai nlp
+- data mining 
+- dwbi
+- database
+- ooad
+- operating system 
+- discrete math
+- statistics 
+- probability 
+- networking 
 
 
