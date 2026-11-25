@@ -30,13 +30,16 @@
 * 300qs 
 
 ## lig
-* Prayer : gita , 1000 names , prayer meaning
 * Study skills
 * Self help
 * In 180
 * Bangalore 
 * Cooking 
 * Driving 
+
+### Prayer
+* gita , 1000 names , prayer meaning
+
 
 
 ## Tools 
@@ -57,6 +60,27 @@
 - claude
 - g search 
 - ddg bangs , blog titles
+
+### webapps
+* Chrome edge
+* Youtube 
+* G cal
+* G keep
+* G drive
+* G mail
+* G docs 
+* G lens , g news , g fin , maps 
+
+### msofc
+* Onenote
+* Ppt xlsc 
+* Win 11 file explorer 
+* Ms paint snipit
+* Notepad
+
+
+
+
 
 ## it cert
 
@@ -83,4 +107,25 @@
 - probability 
 - networking 
 
+## it svc domain
+* Tbd
+
+## tech
+* Html css
+* JavaScript 
+* React
+* Nodejs
+* Php Drupal 
+* Ios android 
+* Magento
+* Ui path
+* Spring 
+* Iis tomcat apache
+* Kafka
+* Redis , mongodb nosql
+* Oracle 
+* Http
+* Opencrm
+* Lucene 
+* Api integration parse stripe
 
