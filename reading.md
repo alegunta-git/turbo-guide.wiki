@@ -1,6 +1,10 @@
 ## wl
 * Gita
-* Prcl 
+* home bks
+* Functional P C
+* Dev tools
+* reqs and design
+* pmo
 
 ## Prayer
 * gita
