@@ -16,6 +16,9 @@ https://loney.tools/
 * https://roadmap.sh/devops
 * https://roadmap.sh/backend/project-ideas
 * https://docs.github.com/en
+* https://opentextbc.ca/studentsuccess/chapter/note-taking/
+* https://culturedcode.com/things/features/
+* https://github.com/elder-plinius/CL4R1T4S/blob/main/ANTHROPIC/Claude-Fable-5.1.md
 
 
 ## blogs
