@@ -1,10 +1,4 @@
-## wl
-* Gita
-* home bks
-* Functional P C
-* Dev tools
-* reqs and design
-* pmo
+## home bks
 
 ## Prayer
 * gita
@@ -12,17 +6,16 @@
 * prayer meaning
 
 
+
 ## ml
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
 
 ## Devops
-* CICD concepts
-* Jira
 * Github
-* Maven
 * Jenkins 
 * Docker
+* Redis
 
 ## BSA
 * reqs patterns
@@ -37,27 +30,5 @@
 - pv
 - ms project 
 - notepad++
-
-## Mobile apps
-- top 30 in
-- top 200 playstore
-
-
-## it cert
-* AWS Cloud
-* Azure cloud
-
-## tech
-* Http
-* Html css
-* JavaScript 
-* JSON
-* React
-* Nodejs
-* tomcat
-* Kafka
-* redis
-* mongodb nosql
-* Api integration parse stripe
 
 
