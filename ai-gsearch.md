@@ -31,6 +31,24 @@ todo
 * best way to , what would happen if ,  
 * timeline on , statistics on , what to read next
 
+  
+**Most searched things google**
+* ai : Chatgpt, Gemini  
+* Search : Google, Duckduckgo,  
+* Information : G scholar,Weather, Wikipedia ,  
+* Finance : Bank of America, Wells fargo, Capitalone,  
+* Real estate : Zillow  
+* News : Bbc news, News  
+* Food and lifestyle : Mcdonalds, Food near me, Restaurants near me, Gumbo, How to tie a tie  
+* travel : G maps, Maps, G flights, American airlines, Hotels  
+* Social Media : Facebook, Instagram login, Tik tok, Twitter, Reddit, Pinterest, Linkedin  
+* Comms : Gmail, WhatsApp web,  
+* Streaming & Entertainment : Youtube, Netflix, Amazon prime, Spotify, Cricbuzz, What to watch, 123movies, Ibomma, Movierulz  
+* e-commerce : Amazon, Ebay, Flipkart, Walmart,  
+* Retail : Target, Costco, Best buy, Etsy, Ikea, Home depot, Lowes, Walgreens  
+* Productivity, Utilities & AI :  G docs, Translate, Canva, Calculator, Math solver, Speed test, Turbotax, Indeed \|
+
+
 
 
 ## yt search
