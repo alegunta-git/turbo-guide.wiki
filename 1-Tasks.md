@@ -1,6 +1,5 @@
 ## gd
 * we exp
-* yt utils ms ofc
 * mv img ph to gd
 * yt links sb it 
 
