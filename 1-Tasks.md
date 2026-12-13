@@ -1,9 +1,8 @@
 ## gd
-* ofc reading , tasks , okr IMP 
+* we exp
+* yt utils ms ofc
 * mv img ph to gd
 * yt links sb it 
-* we exp
-
 
 ## this week
 * st doc vst 
