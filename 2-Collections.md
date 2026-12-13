@@ -1,3 +1,14 @@
+# Movies
+* once time hw 
+
+
+# Ideas
+* okc okr
+
+
+
+# Books
+
 ## home bks
 
 ## Prayer
