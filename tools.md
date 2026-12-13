@@ -98,7 +98,30 @@
 
 
 ## windows
-* win 10 , ms teams , ms paint , onenote , word , xls , ppt
+* windows , ms teams , ms paint , onenote , word , xls , ppt
+
+### windows
+
+* **Win 11 : text extractor from images**  
+* Windows 11 : Use tabs feature , Snipit 11 ,  quick readact ,screen recorder  
+* logical naming scheme (files)  
+* run prompt lifehacker \*.doc , mac spotlight  
+* Learn shortcut keys Win 10 cmd , Explorer , Paint , xls , PPT , Chrome , gcal , gdrive  
+* Win: use F4 address bar , multiple desktops ( Ctrl Windows D )  
+* windows breadcrumb address bar, arrows to navigate sub folders ,  
+* %Windir% , %homepath% , %appdata% , %programfiles% , taskmgr ,  
+* win : learn cmd names \-\> win R \| Work : quick logger script vbs  
+* Automation : VBA , VB script , batch , selenium , unix shell  
+* blogs : copy snippets to wiki , read docs offline (pdfs)  
+* Use md format for win 11 notepad  
+* np++ lang option (hands on sql/python/DSA) , cmd file : md dir1 dir 2  
+* SME : manish chokani , louis yamada  
+* Use sites \<www\.pricewatch.com\>  
+* Visualize Data w/ Dashboard and Line graphs  
+* **Tableau Reprorts**  
+* Before : Check Manually , Excel Updates , Business count errors  
+* After : OneClick , Show user the graphs , Update results , Different Filter  
+* Stop copy-pasting the same stuff and start using text expansion everywhere , "Start with five snippets — the rest will figure itself out
 
 
 ## browser
