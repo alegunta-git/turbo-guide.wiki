@@ -1,11 +1,8 @@
 ## gd
-* co wi pages
-* we exp
 * ofc reading , tasks , okr IMP 
-* img key items 
 * mv img ph to gd
-* yt sb links
 * yt links sb it 
+* we exp
 
 
 ## this week
