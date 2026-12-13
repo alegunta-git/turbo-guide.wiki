@@ -4,8 +4,9 @@
 
 # Ideas
 * okc okr
-
-
+* Rvw roadmap.sh
+* ride locale
+* Explore 2w nearby lanes
 
 # Books
 
