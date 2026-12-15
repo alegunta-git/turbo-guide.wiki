@@ -1,3 +1,6 @@
+## ai tools
+* chatgpt , gemini , Claude
+
 ## Tips
 * **OPM , OPK , OPE Other People Money , Knowledge , Effort**  
 * **Apple : Simplify , simplify , simplify**  
