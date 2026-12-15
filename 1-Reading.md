@@ -1,14 +1,10 @@
-# Movies
-* once time hw 
-
-
 # Ideas
-* okc okr
 * Rvw roadmap.sh
-* ride locale
 * Explore 2w nearby lanes
 
-# Books
+
+# Movies
+
 
 ## home bks
 
@@ -16,8 +12,6 @@
 * gita
 * 1000 names
 * prayer meaning
-
-
 
 ## ml
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
@@ -39,8 +33,6 @@
 * 300qs 
 
 ## core tools
-- pv
-- ms project 
-- notepad++
-
-
+* pv
+* ms project 
+* notepad++
