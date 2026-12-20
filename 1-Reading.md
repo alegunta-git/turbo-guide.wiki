@@ -2,37 +2,19 @@
 * Rvw roadmap.sh
 * Explore 2w nearby lanes
 
-
-# Movies
-
-
-## home bks
-
-## Prayer
+## Reading
 * gita
 * 1000 names
 * prayer meaning
-
-## ml
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-projects/
 * https://www.geeksforgeeks.org/machine-learning/machine-learning-algorithms/
-
-## Devops
+* ofc rdg
 * Github
 * Jenkins 
-* Docker
-* Redis
-
-## BSA
 * reqs patterns
-* basic bks bsa 
 * revise Amz writeup 30x times
-
-## PM
 * basic pm bk
 * 300qs 
-
-## core tools
 * pv
 * ms project 
 * notepad++
