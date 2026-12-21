@@ -51,16 +51,17 @@ Welcome to the turbo-guide wiki
 * https://opentextbc.ca/studentsuccess/chapter/note-taking/
 * https://culturedcode.com/things/features/
 * https://github.com/elder-plinius/CL4R1T4S/blob/main/ANTHROPIC/Claude-Fable-5.1.md
-
+* https://blog.google/products-and-platforms/products/workspace/capture-ideas-google-keep-bring-them-life-google-docs/
 
 ## blogs
+* amz cto blog https://www.allthingsdistributed.com/articles.html
 * https://workingbackwards.com/resources/working-backwards-pr-faq/
 * https://mermd.tech/blog/markdown-note-taking-guide/
-* https://www.androidpolice.com/author/anu-joy/
-* amz cto blog https://www.allthingsdistributed.com/articles.html
 * Google Blogs : https://blog.google/intl/en-in/
 * https://blog.google/innovation-and-ai/products/gemini-app/
 * https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/
+* https://www.androidpolice.com/author/anu-joy/
+* https://aws.amazon.com/blogs/aws/
 
 
 ## github
